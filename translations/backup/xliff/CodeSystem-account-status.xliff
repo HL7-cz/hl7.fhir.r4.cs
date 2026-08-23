@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-account-status" original="Resource CodeSystem-account-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-account-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="active@definition">
+        <source>This account is active and may be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="inactive@definition">
+        <source>This account is inactive and should not be used to track financial information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="entered-in-error">
+        <source>Entered in error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="on-hold@definition">
+        <source>This account is on hold.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="unknown@definition">
+        <source>The account status is unknown.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"active"">
+        <source>Active</source>
+        <target>aktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"active@definition"">
+        <source>This account is active and may be used.</source>
+        <target>Tento účet je aktivní a může být použit.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"inactive"">
+        <source>Inactive</source>
+        <target>neaktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"inactive@definition"">
+        <source>This account is inactive and should not be used to track financial information.</source>
+        <target>Tento účet je neaktivní a neměl by být používán ke sledování finančních informací.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"entered-in-error"">
+        <source>Entered in error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"entered-in-error@definition"">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target>Tento údaj neměl být součástí zdravotnické dokumentace tohoto pacienta.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"on-hold"">
+        <source>On Hold</source>
+        <target>pozastaven</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"on-hold@definition"">
+        <source>This account is on hold.</source>
+        <target>Tento účet je pozastaven.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"unknown"">
+        <source>Unknown</source>
+        <target>neznámý</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-account-status" resname="!!"unknown@definition"">
+        <source>The account status is unknown.</source>
+        <target>Stav účtu není znám.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

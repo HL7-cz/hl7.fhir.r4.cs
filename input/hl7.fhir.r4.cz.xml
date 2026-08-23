@@ -10,17 +10,25 @@ including changing realm -->
   overridden -->
   <version value="0.1.0" />
   <name value="FHIRLangPackCzech" />
-  <title value="Language pack FHIR - čeština" />
+  <title value="Czech Language pack" />
   <status value="active" />
   <experimental value="false" />
   <publisher value="HL7 Czech Republic" />
-  <description value="FHIR Language Pack - Czech Translations" />
+  <description value="FHIR Language Pack - Czech Translations of HL7 resources" />
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166" />
       <code value="CZ" />
     </coding>
   </jurisdiction>
+  <!-- Added -->
+  <!--   <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166" />
+      <code value="R4" />
+    </coding>
+  </jurisdiction>
+ -->
   <packageId value="hl7.fhir.r4.cz" />
   <license value="CC0-1.0" />
   <fhirVersion value="4.0.1" />
@@ -35,7 +43,12 @@ including changing realm -->
       <title value="Home Page" />
       <generation value="html" />
     </page>
-    <!-- copyright year is a mandatory parameter -->
+    <!--     <page>
+      <nameUrl value="translation-principles.html" />
+      <title value="Translation Principles" />
+      <generation value="html" />
+    </page>
+ -->    <!-- copyright year is a mandatory parameter -->
     <parameter>
       <code value="copyrightyear" />
       <value value="2025+" />
@@ -48,12 +61,20 @@ including changing realm -->
     <!-- The actual default working language -->
     <parameter>
       <code value="i18n-default-lang" />
+      <value value="en" />
+    </parameter>
+    <parameter>
+      <code value="i18n-lang" />
       <value value="cs" />
     </parameter>
     <!-- folder to scan for translations to turn into supplements -->
     <parameter>
       <code value="translation-supplements" />
-      <value value="input/translations" />
+      <value value="input/translations/cs" />
+    </parameter>
+    <parameter>
+      <code value="translation-sources" />
+      <value value="input/translations/cs" />
     </parameter>
   </definition>
 </ImplementationGuide>

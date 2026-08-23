@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-address-type" original="Resource CodeSystem-address-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-address-type" resname="postal">
+        <source>Postal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="postal@definition">
+        <source>Mailing addresses - PO Boxes and care-of addresses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="physical">
+        <source>Physical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="physical@definition">
+        <source>A physical address that can be visited.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="both">
+        <source>Postal &amp; Physical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="both@definition">
+        <source>An address that is both physical and postal.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"home"">
+        <source>Home</source>
+        <target>domů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"home@definition"">
+        <source>A communication address at a home.</source>
+        <target>Komunikační adresa v místě bydliště.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"work"">
+        <source>Work</source>
+        <target>práce</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"work@definition"">
+        <source>An office address. First choice for business related contacts during business hours.</source>
+        <target>Adresa pracoviště. První volba pro obchodní kontakty v pracovní době.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"temp"">
+        <source>Temporary</source>
+        <target>dočasná</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"temp@definition"">
+        <source>A temporary address. The period can provide more detailed information.</source>
+        <target>Přechodná adresa. Období může poskytnout podrobnější informace.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"old"">
+        <source>Old / Incorrect</source>
+        <target>předchozí/neaktuální</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"old@definition"">
+        <source>This address is no longer in use (or was never correct but retained for records).</source>
+        <target>Tato adresa se již nepoužívá (nebo nikdy nebyla správná, ale byla ponechána pro evidenci).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"billing"">
+        <source>Billing</source>
+        <target>fakturace</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="!!"billing@definition"">
+        <source>An address to be used to send bills, invoices, receipts etc.</source>
+        <target>Adresa pro zasílání účtů, faktur, stvrzenek atd.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

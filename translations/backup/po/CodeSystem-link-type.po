@@ -1,0 +1,81 @@
+
+# null
+#: replaced-by
+msgid "Replaced-by"
+msgstr ""
+
+# null
+#: replaced-by@definition
+msgid "The patient resource containing this link must no longer be used. The link points forward to another patient resource that must be used in lieu of the patient resource that contains this link."
+msgstr ""
+
+# null
+#: replaces
+msgid "Replaces"
+msgstr ""
+
+# null
+#: replaces@definition
+msgid "The patient resource containing this link is the current active patient record. The link points back to an inactive patient resource that has been merged into this resource, and should be consulted to retrieve additional referenced information."
+msgstr ""
+
+# null
+#: refer
+msgid "Refer"
+msgstr ""
+
+# null
+#: refer@definition
+msgid "The patient resource containing this link is in use and valid but not considered the main source of information about a patient. The link points forward to another patient resource that should be consulted to retrieve additional patient information."
+msgstr ""
+
+# null
+#: seealso
+msgid "See also"
+msgstr ""
+
+# null
+#: seealso@definition
+msgid "The patient resource containing this link is in use and valid, but points to another patient resource that is known to contain data about the same person. Data in this resource might overlap or contradict information found in the other patient resource. This link does not indicate any relative importance of the resources concerned, and both should be regarded as equally valid."
+msgstr ""
+
+# null
+#: !!"replaced-by"
+msgid "Replaced-by"
+msgstr "je-nahrazen"
+
+# null
+#: !!"replaced-by@definition"
+msgid "The patient resource containing this link must no longer be used. The link points forward to another patient resource that must be used in lieu of the patient resource that contains this link."
+msgstr "Pacientský zdroj obsahující tento odkaz se již nesmí používat. Odkaz směřuje na jiný pacientský zdroj, který musí být použit místo pacientského zdroje obsahujícího tento odkaz."
+
+# null
+#: !!"replaces"
+msgid "Replaces"
+msgstr "nahrazuje"
+
+# null
+#: !!"replaces@definition"
+msgid "The patient resource containing this link is the current active patient record. The link points back to an inactive patient resource that has been merged into this resource, and should be consulted to retrieve additional referenced information."
+msgstr "Zdroj pacient obsahující tento odkaz je aktuální aktivní záznam pacienta. Odkaz odkazuje zpět na neaktivní zdroj pacienta, který byl sloučen s tímto zdrojem a měl by být vyhledán pro získání dalších odkazovaných informací."
+
+# null
+#: !!"refer"
+msgid "Refer"
+msgstr "odkazuje na"
+
+# null
+#: !!"refer@definition"
+msgid "The patient resource containing this link is in use and valid but not considered the main source of information about a patient. The link points forward to another patient resource that should be consulted to retrieve additional patient information."
+msgstr "Zdroj pacient obsahující tento odkaz je používaný a platný, ale není považován za hlavní zdroj informací o pacientovi. Odkaz odkazuje na jiný zdroj pacienta, který by měl být vyhledán za účelem získání dalších informací o pacientovi."
+
+# null
+#: !!"seealso"
+msgid "See also"
+msgstr "viz též"
+
+# null
+#: !!"seealso@definition"
+msgid "The patient resource containing this link is in use and valid, but points to another patient resource that is known to contain data about the same person. Data in this resource might overlap or contradict information found in the other patient resource. This link does not indicate any relative importance of the resources concerned, and both should be regarded as equally valid."
+msgstr "Zdroj pacient obsahující tento odkaz je používán a je platný, ale odkazuje na jiný zdroj pacienta, o kterém je známo, že obsahuje údaje o stejné osobě. Údaje v tomto zdroji se mohou překrývat nebo být v rozporu s informacemi nalezenými v druhém pacientském zdroji. Tento odkaz nevypovídá o relativní důležitosti dotčených zdrojů a oba by měly být považovány za stejně platné."
+

@@ -1,0 +1,91 @@
+{
+  "id" : "CodeSystem-address-type",
+  "baseLang" : "en",
+  "languages" : [
+    {
+      "targetLang" : "cs",
+      "entries" : [
+        {
+          "id" : "postal",
+          "source" : "Postal",
+          "target" : null
+        },
+        {
+          "id" : "postal@definition",
+          "source" : "Mailing addresses - PO Boxes and care-of addresses.",
+          "target" : null
+        },
+        {
+          "id" : "physical",
+          "source" : "Physical",
+          "target" : null
+        },
+        {
+          "id" : "physical@definition",
+          "source" : "A physical address that can be visited.",
+          "target" : null
+        },
+        {
+          "id" : "both",
+          "source" : "Postal & Physical",
+          "target" : null
+        },
+        {
+          "id" : "both@definition",
+          "source" : "An address that is both physical and postal.",
+          "target" : null
+        },
+        {
+          "id" : "!!\"home\"",
+          "source" : "Home",
+          "target" : "domů"
+        },
+        {
+          "id" : "!!\"home@definition\"",
+          "source" : "A communication address at a home.",
+          "target" : "Komunikační adresa v místě bydliště."
+        },
+        {
+          "id" : "!!\"work\"",
+          "source" : "Work",
+          "target" : "práce"
+        },
+        {
+          "id" : "!!\"work@definition\"",
+          "source" : "An office address. First choice for business related contacts during business hours.",
+          "target" : "Adresa pracoviště. První volba pro obchodní kontakty v pracovní době."
+        },
+        {
+          "id" : "!!\"temp\"",
+          "source" : "Temporary",
+          "target" : "dočasná"
+        },
+        {
+          "id" : "!!\"temp@definition\"",
+          "source" : "A temporary address. The period can provide more detailed information.",
+          "target" : "Přechodná adresa. Období může poskytnout podrobnější informace."
+        },
+        {
+          "id" : "!!\"old\"",
+          "source" : "Old / Incorrect",
+          "target" : "předchozí/neaktuální"
+        },
+        {
+          "id" : "!!\"old@definition\"",
+          "source" : "This address is no longer in use (or was never correct but retained for records).",
+          "target" : "Tato adresa se již nepoužívá (nebo nikdy nebyla správná, ale byla ponechána pro evidenci)."
+        },
+        {
+          "id" : "!!\"billing\"",
+          "source" : "Billing",
+          "target" : "fakturace"
+        },
+        {
+          "id" : "!!\"billing@definition\"",
+          "source" : "An address to be used to send bills, invoices, receipts etc.",
+          "target" : "Adresa pro zasílání účtů, faktur, stvrzenek atd."
+        }
+      ]
+    }
+  ]
+}

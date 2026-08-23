@@ -1,0 +1,111 @@
+{
+  "id" : "CodeSystem-account-status",
+  "baseLang" : "en",
+  "languages" : [
+    {
+      "targetLang" : "cs",
+      "entries" : [
+        {
+          "id" : "active",
+          "source" : "Active",
+          "target" : null
+        },
+        {
+          "id" : "active@definition",
+          "source" : "This account is active and may be used.",
+          "target" : null
+        },
+        {
+          "id" : "inactive",
+          "source" : "Inactive",
+          "target" : null
+        },
+        {
+          "id" : "inactive@definition",
+          "source" : "This account is inactive and should not be used to track financial information.",
+          "target" : null
+        },
+        {
+          "id" : "entered-in-error",
+          "source" : "Entered in error",
+          "target" : null
+        },
+        {
+          "id" : "entered-in-error@definition",
+          "source" : "This instance should not have been part of this patient's medical record.",
+          "target" : null
+        },
+        {
+          "id" : "on-hold",
+          "source" : "On Hold",
+          "target" : null
+        },
+        {
+          "id" : "on-hold@definition",
+          "source" : "This account is on hold.",
+          "target" : null
+        },
+        {
+          "id" : "unknown",
+          "source" : "Unknown",
+          "target" : null
+        },
+        {
+          "id" : "unknown@definition",
+          "source" : "The account status is unknown.",
+          "target" : null
+        },
+        {
+          "id" : "!!\"active\"",
+          "source" : "Active",
+          "target" : "aktivní"
+        },
+        {
+          "id" : "!!\"active@definition\"",
+          "source" : "This account is active and may be used.",
+          "target" : "Tento účet je aktivní a může být použit."
+        },
+        {
+          "id" : "!!\"inactive\"",
+          "source" : "Inactive",
+          "target" : "neaktivní"
+        },
+        {
+          "id" : "!!\"inactive@definition\"",
+          "source" : "This account is inactive and should not be used to track financial information.",
+          "target" : "Tento účet je neaktivní a neměl by být používán ke sledování finančních informací."
+        },
+        {
+          "id" : "!!\"entered-in-error\"",
+          "source" : "Entered in error",
+          "target" : "zadáno chybně"
+        },
+        {
+          "id" : "!!\"entered-in-error@definition\"",
+          "source" : "This instance should not have been part of this patient's medical record.",
+          "target" : "Tento údaj neměl být součástí zdravotnické dokumentace tohoto pacienta."
+        },
+        {
+          "id" : "!!\"on-hold\"",
+          "source" : "On Hold",
+          "target" : "pozastaven"
+        },
+        {
+          "id" : "!!\"on-hold@definition\"",
+          "source" : "This account is on hold.",
+          "target" : "Tento účet je pozastaven."
+        },
+        {
+          "id" : "!!\"unknown\"",
+          "source" : "Unknown",
+          "target" : "neznámý"
+        },
+        {
+          "id" : "!!\"unknown@definition\"",
+          "source" : "The account status is unknown.",
+          "target" : "Stav účtu není znám."
+        }
+      ]
+    }
+  ]
+}
