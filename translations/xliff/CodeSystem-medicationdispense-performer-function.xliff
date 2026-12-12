@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medicationdispense-performer-function" original="Resource CodeSystem-medicationdispense-performer-function" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="dataenterer">
+        <source>Data Enterer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="dataenterer@definition">
+        <source>Recorded the details of the request</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="packager">
+        <source>Packager</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="packager@definition">
+        <source>Prepared the medication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="checker">
+        <source>Checker</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="checker@definition">
+        <source>Performed initial quality assurance on the prepared medication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="finalchecker">
+        <source>Final Checker</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="finalchecker@definition">
+        <source>Performed the final quality assurance on the prepared medication against the request. Typically, this is a pharmacist function.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="counsellor">
+        <source>Counsellor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-performer-function" resname="counsellor@definition">
+        <source>Provided the drug information to the patient at the time of dispensing.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

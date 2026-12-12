@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: contact
+msgctxt "contact"
+msgid "contact"
+msgstr ""
+
+#: contact@definition
+msgctxt "contact@definition"
+msgid "Description: Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number."
+msgstr ""
+
+#: identified
+msgctxt "identified"
+msgid "identified"
+msgstr ""
+
+#: identified@definition
+msgctxt "identified@definition"
+msgid "Description: This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime."
+msgstr ""
+
+#: identified-confirmable
+msgctxt "identified-confirmable"
+msgid "identified-confirmable"
+msgstr ""
+
+#: identified-confirmable@definition
+msgctxt "identified-confirmable@definition"
+msgid "Description: This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information."
+msgstr ""
+
+#: identified-informational
+msgctxt "identified-informational"
+msgid "identified-informational"
+msgstr ""
+
+#: identified-informational@definition
+msgctxt "identified-informational@definition"
+msgid "Description: Generally the same information content as \"contactable\" but using new \"informational\" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known."
+msgstr ""
+
+#: informational
+msgctxt "informational"
+msgid "informational"
+msgstr ""
+
+#: informational@definition
+msgctxt "informational@definition"
+msgid "Description: Generally the same information content as \"contactable\", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known."
+msgstr ""
+
+#: minimal
+msgctxt "minimal"
+msgid "minimal"
+msgstr ""
+
+#: minimal@definition
+msgctxt "minimal@definition"
+msgid "Description: Provides more than identified, but not as much as universal. There are not expected to be many of these."
+msgstr ""
+
+#: universal
+msgctxt "universal"
+msgid "universal"
+msgstr ""
+
+#: universal@definition
+msgctxt "universal@definition"
+msgid "Description: This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints."
+msgstr ""

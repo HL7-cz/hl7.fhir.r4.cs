@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-publication-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "This resource is still under development and is not yet considered to be ready for normal use.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "This resource is ready for normal use.",
+      "target" : ""
+    },
+    {
+      "id" : "retired",
+      "source" : "Retired",
+      "target" : ""
+    },
+    {
+      "id" : "retired@definition",
+      "source" : "This resource has been withdrawn or superseded and should no longer be used.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The authoring system does not know which of the status values currently applies for this resource.  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, it's just not known which one.",
+      "target" : ""
+    }]
+  }]
+}

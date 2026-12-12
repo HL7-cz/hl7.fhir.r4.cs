@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-relation-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "triggers",
+      "source" : "Triggers",
+      "target" : ""
+    },
+    {
+      "id" : "triggers@definition",
+      "source" : "the related entry represents an activity that may be triggered by the current item.",
+      "target" : ""
+    },
+    {
+      "id" : "is-replaced-by",
+      "source" : "Replaced By",
+      "target" : ""
+    },
+    {
+      "id" : "is-replaced-by@definition",
+      "source" : "the related entry represents an item that replaces the current retired item.",
+      "target" : ""
+    }]
+  }]
+}

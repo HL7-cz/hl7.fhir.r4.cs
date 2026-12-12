@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-consent-state-codes" original="Resource CodeSystem-consent-state-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="draft">
+        <source>Pending</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="draft@definition">
+        <source>The consent is in development or awaiting use but is not yet intended to be acted upon.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="proposed">
+        <source>Proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="proposed@definition">
+        <source>The consent has been proposed but not yet agreed to by all parties. The negotiation stage.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="active@definition">
+        <source>The consent is to be followed and enforced.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="rejected">
+        <source>Rejected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="rejected@definition">
+        <source>The consent has been rejected by one or more of the parties.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="inactive@definition">
+        <source>The consent is terminated or replaced.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-state-codes" resname="entered-in-error@definition">
+        <source>The consent was created wrongly (e.g. wrong patient) and should be ignored.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

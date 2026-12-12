@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-composition-altcode-kind",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "alternate",
+      "source" : "Alternate Code",
+      "target" : ""
+    },
+    {
+      "id" : "alternate@definition",
+      "source" : "The code is an alternative code that can be used in any of the circumstances that the primary code can be used.",
+      "target" : ""
+    },
+    {
+      "id" : "deprecated",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "deprecated@definition",
+      "source" : "The code should no longer be used, but was used in the past.",
+      "target" : ""
+    },
+    {
+      "id" : "case-insensitive",
+      "source" : "Case Insensitive",
+      "target" : ""
+    },
+    {
+      "id" : "case-insensitive@definition",
+      "source" : "The code is an alternative to be used when a case insensitive code is required (when the primary codes are case sensitive).",
+      "target" : ""
+    },
+    {
+      "id" : "case-sensitive",
+      "source" : "Case Sensitive",
+      "target" : ""
+    },
+    {
+      "id" : "case-sensitive@definition",
+      "source" : "The code is an alternative to be used when a case sensitive code is required (when the primary codes are case insensitive).",
+      "target" : ""
+    },
+    {
+      "id" : "expression",
+      "source" : "Expression",
+      "target" : ""
+    },
+    {
+      "id" : "expression@definition",
+      "source" : "The code is an alternative for the primary code that is built using the expression grammar defined by the code system.",
+      "target" : ""
+    }]
+  }]
+}

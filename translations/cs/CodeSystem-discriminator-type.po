@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: value
+msgctxt "value"
+msgid "Value"
+msgstr ""
+
+#: value@definition
+msgctxt "value@definition"
+msgid "The slices have different values in the nominated element."
+msgstr ""
+
+#: exists
+msgctxt "exists"
+msgid "Exists"
+msgstr ""
+
+#: exists@definition
+msgctxt "exists@definition"
+msgid "The slices are differentiated by the presence or absence of the nominated element."
+msgstr ""
+
+#: pattern
+msgctxt "pattern"
+msgid "Pattern"
+msgstr ""
+
+#: pattern@definition
+msgctxt "pattern@definition"
+msgid "The slices have different values in the nominated element, as determined by testing them against the applicable ElementDefinition.pattern[x]."
+msgstr ""
+
+#: type
+msgctxt "type"
+msgid "Type"
+msgstr ""
+
+#: type@definition
+msgctxt "type@definition"
+msgid "The slices are differentiated by type of the nominated element."
+msgstr ""
+
+#: profile
+msgctxt "profile"
+msgid "Profile"
+msgstr ""
+
+#: profile@definition
+msgctxt "profile@definition"
+msgid "The slices are differentiated by conformance of the nominated element to a specified profile. Note that if the path specifies .resolve() then the profile is the target profile on the reference. In this case, validation by the possible profiles is required to differentiate the slices."
+msgstr ""

@@ -1,0 +1,128 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-cdshooks-card-type" original="Resource CodeSystem-cdshooks-card-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="coverage-info">
+        <source>Coverage Information</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="coverage-info@definition">
+        <source>Information related to the patient's coverage, including whether a service is covered, requires prior authorization, is approved without seeking prior authorization, and/or requires additional documentation or data collection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="unsolicited-determ">
+        <source>Unsolicited Determination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="unsolicited-determ@definition">
+        <source>An unsolicited approval of the service as having prior authorization requirements met without a formal submission of a prior authorization request</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="claim">
+        <source>Claim</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="claim@definition">
+        <source>Information about what steps need to be taken to submit a claim for the service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="insurance">
+        <source>Insurance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="insurance@definition">
+        <source>Allows a provider to update the patient's coverage information with additional details from the payer (e.g. expiry date, coverage extensions)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="limits">
+        <source>Limits</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="limits@definition">
+        <source>Messages warning about the patient approaching or exceeding their limits for a particular type of coverage or expiry date for coverage in general</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="network">
+        <source>Network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="network@definition">
+        <source>Providing information about in-network providers that could deliver the order (or in-network alternatives for an order directed out-of-network)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="appropriate-use">
+        <source>Appropriate Use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="appropriate-use@definition">
+        <source>Guidance on whether appropriate-use documentation is needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="cost">
+        <source>Cost</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="cost@definition">
+        <source>What is the anticipated cost to the patient based on their coverage</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="therapy-alternatives-opt">
+        <source>Optional Therapy Alternatives</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="therapy-alternatives-opt@definition">
+        <source>Are there alternative therapies that have better coverage and/or are lower-cost for the patient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="therapy-alternatives-req">
+        <source>Required Therapy Alternatives</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="therapy-alternatives-req@definition">
+        <source>Are there alternative therapies that must be tried first prior to coverage being available for the proposed therapy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="clinical-reminder">
+        <source>Clinical Reminder</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="clinical-reminder@definition">
+        <source>Reminders that a patient is due for certain screening or other therapy (based on payer recorded date of last intervention)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="duplicate-therapy">
+        <source>Duplicate Therapy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="duplicate-therapy@definition">
+        <source>Notice that the proposed intervention has already recently occurred with a different provider when that information isn't already available in the provider system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="contraindication">
+        <source>Contraindication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="contraindication@definition">
+        <source>Notice that the proposed intervention may be contraindicated based on information the payer has in their record that the provider doesn't have in theirs</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="guideline">
+        <source>Guideline</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="guideline@definition">
+        <source>Indication that there is a guideline available for the proposed therapy (with an option to view)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="off-guideline">
+        <source>Off Guideline</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-cdshooks-card-type" resname="off-guideline@definition">
+        <source>Notice that the proposed therapy may be contrary to best-practice guidelines, typically with an option to view the relevant guideline</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-narrative-status" original="Resource CodeSystem-narrative-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-narrative-status" resname="generated">
+        <source>Generated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="generated@definition">
+        <source>The contents of the narrative are entirely generated from the core elements in the content.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="extensions">
+        <source>Extensions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="extensions@definition">
+        <source>The contents of the narrative are entirely generated from the core elements in the content and some of the content is generated from extensions. The narrative SHALL reflect the impact of all modifier extensions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="additional">
+        <source>Additional</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="additional@definition">
+        <source>The contents of the narrative may contain additional information not found in the structured data. Note that there is no computable way to determine what the extra information is, other than by human inspection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="empty">
+        <source>Empty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-narrative-status" resname="empty@definition">
+        <source>The contents of the narrative are some equivalent of &quot;No human-readable text provided in this case&quot;.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

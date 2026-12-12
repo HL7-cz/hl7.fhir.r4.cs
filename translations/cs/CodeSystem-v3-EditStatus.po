@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: A
+msgctxt "A"
+msgid "Active"
+msgstr ""
+
+#: A@definition
+msgctxt "A@definition"
+msgid "The item has been reviewed and approved and is now valid for use in HL7 standards and messages."
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "Inactive"
+msgstr ""
+
+#: I@definition
+msgctxt "I@definition"
+msgid "A previously active item has been retired from use. The item may exist as previously stored data in a database, but no current or new HL7 standards or messges should use this item. The code for an inactive item will not be reused by HL7."
+msgstr ""
+
+#: O
+msgctxt "O"
+msgid "Obsolete"
+msgstr ""
+
+#: O@definition
+msgctxt "O@definition"
+msgid "A previously active item that is scheduled to be retired from use, but for practical reasons can not be immediately inactivated. It is still legal to use an obsolete item in HL7 standards or messages, but those creating new messages should make every effort to use an active concept instead."
+msgstr ""
+
+#: P
+msgctxt "P"
+msgid "Proposed"
+msgstr ""
+
+#: P@definition
+msgctxt "P@definition"
+msgid "The item has been suggested for incorporation but has not been officially approved. The item is not yet legal for use in HL7 standards and messages."
+msgstr ""
+
+#: R
+msgctxt "R"
+msgid "Rejected"
+msgstr ""
+
+#: R@definition
+msgctxt "R@definition"
+msgid "The item has been reviewed and rejected. The item is not legal for use in HL7 standards and messages."
+msgstr ""

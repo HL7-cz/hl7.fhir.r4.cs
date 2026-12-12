@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v3-RelationalOperator",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CT",
+      "source" : "Contains",
+      "target" : ""
+    },
+    {
+      "id" : "CT@definition",
+      "source" : "Specified set of things includes value being evaluated.",
+      "target" : ""
+    },
+    {
+      "id" : "EQ",
+      "source" : "Equal",
+      "target" : ""
+    },
+    {
+      "id" : "EQ@definition",
+      "source" : "Equal condition applied to comparisons.",
+      "target" : ""
+    },
+    {
+      "id" : "GE",
+      "source" : "Greater than or equal",
+      "target" : ""
+    },
+    {
+      "id" : "GE@definition",
+      "source" : "Greater than or equal condition applied to comparisons.",
+      "target" : ""
+    },
+    {
+      "id" : "GN",
+      "source" : "Generic",
+      "target" : ""
+    },
+    {
+      "id" : "GN@definition",
+      "source" : "A generic comparison selects a record for inclusion in the response if the beginning of the designated element value matches the select string.",
+      "target" : ""
+    },
+    {
+      "id" : "GT",
+      "source" : "Greater than",
+      "target" : ""
+    },
+    {
+      "id" : "GT@definition",
+      "source" : "Greater than condition applied to comparisons.",
+      "target" : ""
+    },
+    {
+      "id" : "LE",
+      "source" : "Less than or equal",
+      "target" : ""
+    },
+    {
+      "id" : "LE@definition",
+      "source" : "Less than or equal condition applied to comparisons.",
+      "target" : ""
+    },
+    {
+      "id" : "LT",
+      "source" : "Less than",
+      "target" : ""
+    },
+    {
+      "id" : "LT@definition",
+      "source" : "Less than condition applied to comparisons.",
+      "target" : ""
+    },
+    {
+      "id" : "NE",
+      "source" : "Not Equal",
+      "target" : ""
+    },
+    {
+      "id" : "NE@definition",
+      "source" : "Not equal condition applied to comparisons.",
+      "target" : ""
+    }]
+  }]
+}

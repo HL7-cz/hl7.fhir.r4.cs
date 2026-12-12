@@ -1,0 +1,458 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: read
+msgctxt "read"
+msgid "Read"
+msgstr ""
+
+#: read@definition
+msgctxt "read@definition"
+msgid "Read the current state of the resource."
+msgstr ""
+
+#: vread
+msgctxt "vread"
+msgid "Version Read"
+msgstr ""
+
+#: vread@definition
+msgctxt "vread@definition"
+msgid "Read the state of a specific version of the resource."
+msgstr ""
+
+#: update
+msgctxt "update"
+msgid "Update"
+msgstr ""
+
+#: update@definition
+msgctxt "update@definition"
+msgid "Update an existing resource by its id."
+msgstr ""
+
+#: updateCreate
+msgctxt "updateCreate"
+msgid "Create using Update"
+msgstr ""
+
+#: updateCreate@definition
+msgctxt "updateCreate@definition"
+msgid "Update an existing resource by its id (or create it if it is new)."
+msgstr ""
+
+#: patch
+msgctxt "patch"
+msgid "Patch"
+msgstr ""
+
+#: patch@definition
+msgctxt "patch@definition"
+msgid "Patch an existing resource by its id."
+msgstr ""
+
+#: delete
+msgctxt "delete"
+msgid "Delete"
+msgstr ""
+
+#: delete@definition
+msgctxt "delete@definition"
+msgid "Delete a resource."
+msgstr ""
+
+#: deleteCondSingle
+msgctxt "deleteCondSingle"
+msgid "Conditional Delete Single"
+msgstr ""
+
+#: deleteCondSingle@definition
+msgctxt "deleteCondSingle@definition"
+msgid "Conditionally delete a single resource based on search parameters."
+msgstr ""
+
+#: deleteCondMultiple
+msgctxt "deleteCondMultiple"
+msgid "Conditional Delete Multiple"
+msgstr ""
+
+#: deleteCondMultiple@definition
+msgctxt "deleteCondMultiple@definition"
+msgid "Conditionally delete one or more resources based on search parameters."
+msgstr ""
+
+#: history
+msgctxt "history"
+msgid "History"
+msgstr ""
+
+#: history@definition
+msgctxt "history@definition"
+msgid "Retrieve the change history for a particular resource or resource type."
+msgstr ""
+
+#: create
+msgctxt "create"
+msgid "Create"
+msgstr ""
+
+#: create@definition
+msgctxt "create@definition"
+msgid "Create a new resource with a server assigned id."
+msgstr ""
+
+#: search
+msgctxt "search"
+msgid "Search"
+msgstr ""
+
+#: search@definition
+msgctxt "search@definition"
+msgid "Search based on some filter criteria."
+msgstr ""
+
+#: batch
+msgctxt "batch"
+msgid "Batch"
+msgstr ""
+
+#: batch@definition
+msgctxt "batch@definition"
+msgid "Update, create or delete a set of resources as independent actions."
+msgstr ""
+
+#: transaction
+msgctxt "transaction"
+msgid "Transaction"
+msgstr ""
+
+#: transaction@definition
+msgctxt "transaction@definition"
+msgid "Update, create or delete a set of resources as a single transaction."
+msgstr ""
+
+#: capabilities
+msgctxt "capabilities"
+msgid "Capabilities"
+msgstr ""
+
+#: capabilities@definition
+msgctxt "capabilities@definition"
+msgid "Get a capability statement for the system."
+msgstr ""
+
+#: apply
+msgctxt "apply"
+msgid "$apply"
+msgstr ""
+
+#: apply@definition
+msgctxt "apply@definition"
+msgid "Realizes an ActivityDefinition in a specific context"
+msgstr ""
+
+#: closure
+msgctxt "closure"
+msgid "$closure"
+msgstr ""
+
+#: closure@definition
+msgctxt "closure@definition"
+msgid "Closure Table Maintenance"
+msgstr ""
+
+#: find-matches
+msgctxt "find-matches"
+msgid "$find-matches"
+msgstr ""
+
+#: find-matches@definition
+msgctxt "find-matches@definition"
+msgid "Finding Codes based on supplied properties"
+msgstr ""
+
+#: conforms
+msgctxt "conforms"
+msgid "$conforms"
+msgstr ""
+
+#: conforms@definition
+msgctxt "conforms@definition"
+msgid "Compare two systems CapabilityStatements"
+msgstr ""
+
+#: data-requirements
+msgctxt "data-requirements"
+msgid "$data-requirements"
+msgstr ""
+
+#: data-requirements@definition
+msgctxt "data-requirements@definition"
+msgid "Aggregates and returns the parameters and data requirements for a resource and all its dependencies as a single module definition"
+msgstr ""
+
+#: document
+msgctxt "document"
+msgid "$document"
+msgstr ""
+
+#: document@definition
+msgctxt "document@definition"
+msgid "Generate a Document"
+msgstr ""
+
+#: evaluate
+msgctxt "evaluate"
+msgid "$evaluate"
+msgstr ""
+
+#: evaluate@definition
+msgctxt "evaluate@definition"
+msgid "Request clinical decision support guidance based on a specific decision support module"
+msgstr ""
+
+#: evaluate-measure
+msgctxt "evaluate-measure"
+msgid "$evaluate-measure"
+msgstr ""
+
+#: evaluate-measure@definition
+msgctxt "evaluate-measure@definition"
+msgid "Invoke an eMeasure and obtain the results"
+msgstr ""
+
+#: everything
+msgctxt "everything"
+msgid "$everything"
+msgstr ""
+
+#: everything@definition
+msgctxt "everything@definition"
+msgid "Return all the related information as described in the Encounter or Patient"
+msgstr ""
+
+#: expand
+msgctxt "expand"
+msgid "$expand"
+msgstr ""
+
+#: expand@definition
+msgctxt "expand@definition"
+msgid "Value Set Expansion"
+msgstr ""
+
+#: find
+msgctxt "find"
+msgid "$find"
+msgstr ""
+
+#: find@definition
+msgctxt "find@definition"
+msgid "Find a functional list"
+msgstr ""
+
+#: graphql
+msgctxt "graphql"
+msgid "$graphql"
+msgstr ""
+
+#: graphql@definition
+msgctxt "graphql@definition"
+msgid "Invoke a GraphQL query"
+msgstr ""
+
+#: implements
+msgctxt "implements"
+msgid "$implements"
+msgstr ""
+
+#: implements@definition
+msgctxt "implements@definition"
+msgid "Test if a server implements a client's required operations"
+msgstr ""
+
+#: lastn
+msgctxt "lastn"
+msgid "$lastn"
+msgstr ""
+
+#: lastn@definition
+msgctxt "lastn@definition"
+msgid "Last N Observations Query"
+msgstr ""
+
+#: lookup
+msgctxt "lookup"
+msgid "$lookup"
+msgstr ""
+
+#: lookup@definition
+msgctxt "lookup@definition"
+msgid "Concept Look Up and Decomposition"
+msgstr ""
+
+#: match
+msgctxt "match"
+msgid "$match"
+msgstr ""
+
+#: match@definition
+msgctxt "match@definition"
+msgid "Find patient matches using MPI based logic"
+msgstr ""
+
+#: meta
+msgctxt "meta"
+msgid "$meta"
+msgstr ""
+
+#: meta@definition
+msgctxt "meta@definition"
+msgid "Access a list of profiles, tags, and security labels"
+msgstr ""
+
+#: meta-add
+msgctxt "meta-add"
+msgid "$meta-add"
+msgstr ""
+
+#: meta-add@definition
+msgctxt "meta-add@definition"
+msgid "Add profiles, tags, and security labels to a resource"
+msgstr ""
+
+#: meta-delete
+msgctxt "meta-delete"
+msgid "$meta-delete"
+msgstr ""
+
+#: meta-delete@definition
+msgctxt "meta-delete@definition"
+msgid "Delete profiles, tags, and security labels for a resource"
+msgstr ""
+
+#: populate
+msgctxt "populate"
+msgid "$populate"
+msgstr ""
+
+#: populate@definition
+msgctxt "populate@definition"
+msgid "Populate Questionnaire"
+msgstr ""
+
+#: populatehtml
+msgctxt "populatehtml"
+msgid "$populatehtml"
+msgstr ""
+
+#: populatehtml@definition
+msgctxt "populatehtml@definition"
+msgid "Generate HTML for Questionnaire"
+msgstr ""
+
+#: populatelink
+msgctxt "populatelink"
+msgid "$populatelink"
+msgstr ""
+
+#: populatelink@definition
+msgctxt "populatelink@definition"
+msgid "Generate a link to a Questionnaire completion webpage"
+msgstr ""
+
+#: process-message
+msgctxt "process-message"
+msgid "$process-message"
+msgstr ""
+
+#: process-message@definition
+msgctxt "process-message@definition"
+msgid "Process a message according to the defined event"
+msgstr ""
+
+#: questionnaire
+msgctxt "questionnaire"
+msgid "$questionnaire"
+msgstr ""
+
+#: questionnaire@definition
+msgctxt "questionnaire@definition"
+msgid "Build Questionnaire"
+msgstr ""
+
+#: stats
+msgctxt "stats"
+msgid "$stats"
+msgstr ""
+
+#: stats@definition
+msgctxt "stats@definition"
+msgid "Observation Statistics"
+msgstr ""
+
+#: subset
+msgctxt "subset"
+msgid "$subset"
+msgstr ""
+
+#: subset@definition
+msgctxt "subset@definition"
+msgid "Fetch a subset of the CapabilityStatement resource"
+msgstr ""
+
+#: subsumes
+msgctxt "subsumes"
+msgid "$subsumes"
+msgstr ""
+
+#: subsumes@definition
+msgctxt "subsumes@definition"
+msgid "CodeSystem Subsumption Testing"
+msgstr ""
+
+#: transform
+msgctxt "transform"
+msgid "$transform"
+msgstr ""
+
+#: transform@definition
+msgctxt "transform@definition"
+msgid "Model Instance Transformation"
+msgstr ""
+
+#: translate
+msgctxt "translate"
+msgid "$translate"
+msgstr ""
+
+#: translate@definition
+msgctxt "translate@definition"
+msgid "Concept Translation"
+msgstr ""
+
+#: validate
+msgctxt "validate"
+msgid "$validate"
+msgstr ""
+
+#: validate@definition
+msgctxt "validate@definition"
+msgid "Validate a resource"
+msgstr ""
+
+#: validate-code
+msgctxt "validate-code"
+msgid "$validate-code"
+msgstr ""
+
+#: validate-code@definition
+msgctxt "validate-code@definition"
+msgid "ValueSet based Validation"
+msgstr ""

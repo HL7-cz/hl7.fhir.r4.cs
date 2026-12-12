@@ -1,0 +1,43 @@
+{
+  "id" : "CodeSystem-evidence-variable-constraint",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "alphanumeric-only",
+      "source" : "Alphanumeric Characters Only",
+      "target" : ""
+    },
+    {
+      "id" : "alphanumeric-only@definition",
+      "source" : "String values that are restricted to only numbers and letters [A-Za-z0-9].",
+      "target" : ""
+    },
+    {
+      "id" : "alphanumeric-space-only",
+      "source" : "Alphanumeric and Space Characters Only",
+      "target" : ""
+    },
+    {
+      "id" : "alphanumeric-space-only@definition",
+      "original" : "String values that are restricted to only numbers, letters, and spaces [A-Za-z0-9\\\\s].",
+      "source" : "String values that are restricted to only numbers, letters, and spaces [A-Za-z0-9\\s].",
+      "target" : "!!"
+    },
+    {
+      "id" : "range-zero-to-one",
+      "source" : "Range Zero to One",
+      "target" : ""
+    },
+    {
+      "id" : "range-zero-to-one@definition",
+      "source" : "Numeric value between 0 and 1, inclusive.",
+      "target" : ""
+    },
+    {
+      "id" : "!!alphanumeric-space-only@definition",
+      "source" : "String values that are restricted to only numbers, letters, and spaces [A-Za-z0-9\\\\s].",
+      "target" : ""
+    }]
+  }]
+}

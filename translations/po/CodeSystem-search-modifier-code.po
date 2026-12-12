@@ -1,0 +1,166 @@
+
+# null
+#: missing
+msgid "Missing"
+msgstr ""
+
+# null
+#: missing@definition
+msgid "The search parameter returns resources that have a value or not."
+msgstr ""
+
+# null
+#: exact
+msgid "Exact"
+msgstr ""
+
+# null
+#: exact@definition
+msgid "The search parameter returns resources that have a value that exactly matches the supplied parameter (the whole string, including casing and accents)."
+msgstr ""
+
+# null
+#: contains
+msgid "Contains"
+msgstr ""
+
+# null
+#: contains@definition
+msgid "The search parameter returns resources that include the supplied parameter value anywhere within the field being searched."
+msgstr ""
+
+# null
+#: not
+msgid "Not"
+msgstr ""
+
+# null
+#: not@definition
+msgid "The search parameter returns resources that do not contain a match."
+msgstr ""
+
+# null
+#: text
+msgid "Text"
+msgstr ""
+
+# null (!!when last translated was: The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, or Identifier.type.text.)
+#: text@definition
+msgid "The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, Identifier.type.text, or Reference.display."
+msgstr "!!"
+
+# null
+#: in
+msgid "In"
+msgstr ""
+
+# null
+#: in@definition
+msgid "The search parameter is a URI (relative or absolute) that identifies a value set, and the search parameter tests whether the coding is in the specified value set."
+msgstr ""
+
+# null
+#: not-in
+msgid "Not In"
+msgstr ""
+
+# null
+#: not-in@definition
+msgid "The search parameter is a URI (relative or absolute) that identifies a value set, and the search parameter tests whether the coding is not in the specified value set."
+msgstr ""
+
+# null
+#: below
+msgid "Below"
+msgstr ""
+
+# null
+#: below@definition
+msgid "The search parameter tests whether the value in a resource is subsumed by the specified value (is-a, or hierarchical relationships)."
+msgstr ""
+
+# null
+#: above
+msgid "Above"
+msgstr ""
+
+# null
+#: above@definition
+msgid "The search parameter tests whether the value in a resource subsumes the specified value (is-a, or hierarchical relationships)."
+msgstr ""
+
+# null
+#: type
+msgid "Type"
+msgstr ""
+
+# null
+#: type@definition
+msgid "The search parameter only applies to the Resource Type specified as a modifier (e.g. the modifier is not actually :type, but :Patient etc.)."
+msgstr ""
+
+# null
+#: identifier
+msgid "Identifier"
+msgstr ""
+
+# null
+#: identifier@definition
+msgid "The search parameter applies to the identifier on the resource, not the reference."
+msgstr ""
+
+# null
+#: of-type
+msgid "Of Type"
+msgstr ""
+
+# null
+#: of-type@definition
+msgid "The search parameter has the format system|code|value, where the system and code refer to an Identifier.type.coding.system and .code, and match if any of the type codes match. All 3 parts must be present."
+msgstr ""
+
+# null
+#: code-text
+msgid "Code Text"
+msgstr ""
+
+# null
+#: code-text@definition
+msgid "Tests whether the textual display value in a resource (e.g., CodeableConcept.text, Coding.display, or Reference.display) matches the supplied parameter value."
+msgstr ""
+
+# null
+#: text-advanced
+msgid "Text Advanced"
+msgstr ""
+
+# null
+#: text-advanced@definition
+msgid "Tests whether the value in a resource matches the supplied parameter value using advanced text handling that searches text associated with the code/value - e.g., CodeableConcept.text, Coding.display, or Identifier.type.text."
+msgstr ""
+
+# null
+#: iterate
+msgid "Iterate"
+msgstr ""
+
+# null
+#: iterate@definition
+msgid "The search parameter indicates an inclusion directive (_include, _revinclude) that is applied to an included resource instead of the matching resource."
+msgstr ""
+
+# null
+#: !!text@definition
+msgid "The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, or Identifier.type.text."
+msgstr ""
+
+# null
+#: !!ofType
+msgid "Of Type"
+msgstr ""
+
+# null
+#: !!ofType@definition
+msgid "The search parameter has the format system|code|value, where the system and code refer to an Identifier.type.coding.system and .code, and match if any of the type codes match. All 3 parts must be present."
+msgstr ""
+

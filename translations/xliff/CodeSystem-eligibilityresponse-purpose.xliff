@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-eligibilityresponse-purpose" original="Resource CodeSystem-eligibilityresponse-purpose" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="auth-requirements">
+        <source>Coverage auth-requirements</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="auth-requirements@definition">
+        <source>The prior authorization requirements for the listed, or discovered if specified, converages for the categories of service and/or specifed biling codes are requested.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="benefits">
+        <source>Coverage benefits</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="benefits@definition">
+        <source>The plan benefits and optionally benefits consumed  for the listed, or discovered if specified, converages are requested.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="discovery">
+        <source>Coverage Discovery</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="discovery@definition">
+        <source>The insurer is requested to report on any coverages which they are aware of in addition to any specifed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="validation">
+        <source>Coverage Validation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-eligibilityresponse-purpose" resname="validation@definition">
+        <source>A check that the specified coverages are in-force is requested.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

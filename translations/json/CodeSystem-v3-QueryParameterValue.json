@@ -1,0 +1,215 @@
+{
+  "id" : "CodeSystem-v3-QueryParameterValue",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_DispenseQueryFilterCode",
+      "source" : "dispense query filter code",
+      "target" : ""
+    },
+    {
+      "id" : "_DispenseQueryFilterCode@definition",
+      "original" : "Description:Filter codes used to manage volume of dispenses returned by  a parameter-based queries.",
+      "source" : "**Description:**Filter codes used to manage volume of dispenses returned by a parameter-based queries.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ALLDISP",
+      "source" : "all dispenses",
+      "target" : ""
+    },
+    {
+      "id" : "ALLDISP@definition",
+      "original" : "Description:Returns all dispenses to date for a prescription.",
+      "source" : "**Description:**Returns all dispenses to date for a prescription.",
+      "target" : "!!"
+    },
+    {
+      "id" : "LASTDISP",
+      "source" : "last dispense",
+      "target" : ""
+    },
+    {
+      "id" : "LASTDISP@definition",
+      "original" : "Description:Returns the most recent dispense for a prescription.",
+      "source" : "**Description:**Returns the most recent dispense for a prescription.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NODISP",
+      "source" : "no dispense",
+      "target" : ""
+    },
+    {
+      "id" : "NODISP@definition",
+      "original" : "Description:Returns no dispense for a prescription.",
+      "source" : "**Description:**Returns no dispense for a prescription.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_OrderFilterCode",
+      "source" : "_OrderFilterCode",
+      "target" : ""
+    },
+    {
+      "id" : "_OrderFilterCode@definition",
+      "source" : "Filter codes used to manage types of orders being returned by a parameter-based query.",
+      "target" : ""
+    },
+    {
+      "id" : "AO",
+      "source" : "all orders",
+      "target" : ""
+    },
+    {
+      "id" : "AO@definition",
+      "source" : "Return all orders.",
+      "target" : ""
+    },
+    {
+      "id" : "ONR",
+      "source" : "orders without results",
+      "target" : ""
+    },
+    {
+      "id" : "ONR@definition",
+      "source" : "Return only those orders that do not have results.",
+      "target" : ""
+    },
+    {
+      "id" : "OWR",
+      "source" : "orders with results",
+      "target" : ""
+    },
+    {
+      "id" : "OWR@definition",
+      "source" : "Return only those orders that have results.",
+      "target" : ""
+    },
+    {
+      "id" : "_PrescriptionDispenseFilterCode",
+      "source" : "Prescription Dispense Filter Code",
+      "target" : ""
+    },
+    {
+      "id" : "_PrescriptionDispenseFilterCode@definition",
+      "source" : "A \"helper\" vocabulary used to construct complex query filters based on how and whether a prescription has been dispensed.",
+      "target" : ""
+    },
+    {
+      "id" : "C",
+      "source" : "Completely dispensed",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Filter to only include SubstanceAdministration orders which have no remaining quantity authorized to be dispensed.",
+      "target" : ""
+    },
+    {
+      "id" : "N",
+      "source" : "Never Dispensed",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Filter to only include SubstanceAdministration orders which have no fulfilling supply events performed.",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Dispensed with remaining fills",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Filter to only include SubstanceAdministration orders which have had at least one fulfilling supply event, but which still have outstanding quantity remaining to be authorized.",
+      "target" : ""
+    },
+    {
+      "id" : "_QueryParameterValue",
+      "source" : "QueryParameterValue",
+      "target" : ""
+    },
+    {
+      "id" : "_QueryParameterValue@definition",
+      "original" : "Description:Indicates how result sets should be filtered based on whether they have associated issues.",
+      "source" : "**Description:**Indicates how result sets should be filtered based on whether they have associated issues.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ISSFA",
+      "source" : "all",
+      "target" : ""
+    },
+    {
+      "id" : "ISSFA@definition",
+      "original" : "Description:Result set should not be filtered based on the presence of issues.",
+      "source" : "**Description:**Result set should not be filtered based on the presence of issues.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ISSFI",
+      "source" : "with issues",
+      "target" : ""
+    },
+    {
+      "id" : "ISSFI@definition",
+      "original" : "Description:Result set should be filtered to only include records with associated issues.",
+      "source" : "**Description:**Result set should be filtered to only include records with associated issues.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ISSFU",
+      "source" : "with unmanaged issues",
+      "target" : ""
+    },
+    {
+      "id" : "ISSFU@definition",
+      "original" : "Description:Result set should be filtered to only include records with associated unmanaged issues.",
+      "source" : "**Description:**Result set should be filtered to only include records with associated unmanaged issues.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!_DispenseQueryFilterCode@definition",
+      "source" : "Description:Filter codes used to manage volume of dispenses returned by  a parameter-based queries.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ALLDISP@definition",
+      "source" : "Description:Returns all dispenses to date for a prescription.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LASTDISP@definition",
+      "source" : "Description:Returns the most recent dispense for a prescription.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NODISP@definition",
+      "source" : "Description:Returns no dispense for a prescription.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_QueryParameterValue@definition",
+      "source" : "Description:Indicates how result sets should be filtered based on whether they have associated issues.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ISSFA@definition",
+      "source" : "Description:Result set should not be filtered based on the presence of issues.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ISSFI@definition",
+      "source" : "Description:Result set should be filtered to only include records with associated issues.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ISSFU@definition",
+      "source" : "Description:Result set should be filtered to only include records with associated unmanaged issues.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-IntegrityCheckAlgorithm" original="Resource CodeSystem-v3-IntegrityCheckAlgorithm" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-IntegrityCheckAlgorithm" resname="SHA-1">
+        <source>secure hash algorithm - 1</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IntegrityCheckAlgorithm" resname="SHA-1@definition">
+        <source>This algorithm is defined in FIPS PUB 180-1: Secure Hash Standard. As of April 17, 1995.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IntegrityCheckAlgorithm" resname="SHA-256">
+        <source>secure hash algorithm - 256</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IntegrityCheckAlgorithm" resname="SHA-256@definition">
+        <source>This algorithm is defined in FIPS PUB 180-2: Secure Hash Standard.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IntegrityCheckAlgorithm" resname="!!SHA-1@definition">
+        <source>This algorithm is defined in FIPS PUB 180-1: Secure Hash Standard.  As of April 17, 1995.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

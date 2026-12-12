@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-observation-range-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "reference",
+      "source" : "reference range",
+      "target" : ""
+    },
+    {
+      "id" : "reference@definition",
+      "source" : "Reference (Normal) Range for Ordinal and Continuous Observations.",
+      "target" : ""
+    },
+    {
+      "id" : "critical",
+      "source" : "critical range",
+      "target" : ""
+    },
+    {
+      "id" : "critical@definition",
+      "source" : "Critical Range for Ordinal and Continuous Observations.",
+      "target" : ""
+    },
+    {
+      "id" : "absolute",
+      "source" : "absolute range",
+      "target" : ""
+    },
+    {
+      "id" : "absolute@definition",
+      "source" : "Absolute Range for Ordinal and Continuous Observations. Results outside this range are not possible.",
+      "target" : ""
+    }]
+  }]
+}

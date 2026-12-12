@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: active
+msgctxt "active"
+msgid "Active"
+msgstr ""
+
+#: active@definition
+msgctxt "active@definition"
+msgid "The prescription is 'actionable', but not all actions that are implied by it have occurred yet."
+msgstr ""
+
+#: on-hold
+msgctxt "on-hold"
+msgid "On Hold"
+msgstr ""
+
+#: on-hold@definition
+msgctxt "on-hold@definition"
+msgid "Actions implied by the prescription are to be temporarily halted, but are expected to continue later.  May also be called 'suspended'."
+msgstr ""
+
+#: cancelled
+msgctxt "cancelled"
+msgid "Cancelled"
+msgstr ""
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The prescription has been withdrawn before any administrations have occurred"
+msgstr ""
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr ""
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "All actions that are implied by the prescription have occurred."
+msgstr ""
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr ""
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "Some of the actions that are implied by the medication request may have occurred.  For example, the medication may have been dispensed and the patient may have taken some of the medication.  Clinical decision support systems should take this status into account"
+msgstr ""
+
+#: stopped
+msgctxt "stopped"
+msgid "Stopped"
+msgstr ""
+
+#: stopped@definition
+msgctxt "stopped@definition"
+msgid "Actions implied by the prescription are to be permanently halted, before all of the administrations occurred. This should not be used if the original order was entered in error"
+msgstr ""
+
+#: draft
+msgctxt "draft"
+msgid "Draft"
+msgstr ""
+
+#: draft@definition
+msgctxt "draft@definition"
+msgid "The prescription is not yet 'actionable', e.g. it is a work in progress, requires sign-off, verification or needs to be run through decision support process."
+msgstr ""
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr ""
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, but the authoring/source system does not know which."
+msgstr ""

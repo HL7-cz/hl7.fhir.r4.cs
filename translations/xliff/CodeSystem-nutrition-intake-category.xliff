@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-nutrition-intake-category" original="Resource CodeSystem-nutrition-intake-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="inpatient">
+        <source>Inpatient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="inpatient@definition">
+        <source>Includes orders for nutrition to be administered or consumed in an inpatient or acute care setting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="outpatient">
+        <source>Outpatient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="outpatient@definition">
+        <source>Includes orders for nutrition to be administered or consumed in an outpatient setting (for example, Emergency Department, Outpatient Clinic, Outpatient Surgery, Doctor's office)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="community">
+        <source>Community</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="community@definition">
+        <source>Includes orders for nutrition to be administered or consumed by the patient in their home (this would include long term care or nursing homes, hospices, etc.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="patientspecified">
+        <source>Patient Specified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutrition-intake-category" resname="patientspecified@definition">
+        <source>Includes statements about nutrition use, including over the counter medication, provided by the patient, agent or another provider</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

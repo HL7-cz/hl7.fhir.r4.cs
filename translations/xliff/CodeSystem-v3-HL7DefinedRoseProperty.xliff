@@ -1,0 +1,268 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-HL7DefinedRoseProperty" original="Resource CodeSystem-v3-HL7DefinedRoseProperty" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ApplicationRoleI">
+        <source>Application Role</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ApplicationRoleI@definition">
+        <source>Holds the unique identifier of an Application Role (stereotype of class).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Cardinality">
+        <source>Attribute Cardinality</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Cardinality@definition">
+        <source>Records the constraints on the cardinality of attributes as documented in the RIM and in MIMs.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="DeleteFromMIM">
+        <source>MIM Delete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="DeleteFromMIM@definition">
+        <source>Used in constructing a Message Information Model to indicate which attributes to omit from the MIM.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="DevelopingCommit">
+        <source>Developing committee</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="DevelopingCommit@definition">
+        <source>Holds the id of the HL7 committee developing the model like &quot;C00.&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="DTsymbol">
+        <source>Data type symbol</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="DTsymbol@definition">
+        <source>Holds the symbol for a defined data type (stereotype of class).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="EndState">
+        <source>End state</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="EndState@definition">
+        <source>The HL7 MDF says that leaf level use cases should be connected to a state transition of the subject class. The use case diagram provides the link to the subject class. The modeler must use three properties to identify the state transition -- this property and the two following ones named StartState and StateTransition. The first two are, as their names imply, the names of the starting state and ending state of the transition, and the third is the name of the transition.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="HMD">
+        <source>HMD identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="HMD@definition">
+        <source>The identifier of the HMD from which the message structure for the message transferred by an interaction is drawn.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ID">
+        <source>Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ID@definition">
+        <source>Holds the unique identifier of use cases, interactions and storyboards.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="InstancedDTsymbo">
+        <source>Data type instantiated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="InstancedDTsymbo@definition">
+        <source>Holds the data type assigned to the generic type parameter when an instantiation of generic type is recorded.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="IsPrimitiveDT">
+        <source>Primitive data type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="IsPrimitiveDT@definition">
+        <source>Indicates that a data type definition is for a primitive data type (stereotype of class).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="IsReferenceDT">
+        <source>Reference data type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="IsReferenceDT@definition">
+        <source>Indicates that the type for a data type component (attribute of a data type stereotype of class) is found by reference.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="IsSubjectClass">
+        <source>Subject class</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="IsSubjectClass@definition">
+        <source>Set true for classes that are subject classes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MandatoryInclusi">
+        <source>Mandatory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MandatoryInclusi@definition">
+        <source>Indicates with a value of &quot;True&quot; whether the inclusion of an attribute in an HMD and in the messages derived from that HMD is mandatory. The default is not mandatory, and use of mandatory inclusion in the RIM is deprecated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MayRepeat">
+        <source>Attribute may repeat</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MayRepeat@definition">
+        <source>Indicates with values of &quot;True&quot; or &quot;False&quot; whether an attribute may repeat in an HMD. The default is non-repeating.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MIM_id">
+        <source>MIM Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MIM_id@definition">
+        <source>Used in a subject area category that holds a MIM. It provides the unique identifier for the MIM. The first portion of this identifier should be the ModelID of the RIM from which the MIM is derived.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelDate">
+        <source>Model date</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelDate@definition">
+        <source>A text version of the last modified date formatted like &quot;19970606&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelDescription">
+        <source>Model description</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelDescription@definition">
+        <source>Contains the textual description of the model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelID">
+        <source>Model identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelID@definition">
+        <source>Holds the unique identifier assigned to this model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelName">
+        <source>Model name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelName@definition">
+        <source>Holds the formal name for the model</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelVersion">
+        <source>Model version</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="ModelVersion@definition">
+        <source>A text version of the version number like &quot;V 30-08&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MsgID">
+        <source>Message type identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="MsgID@definition">
+        <source>The identifier of the message structure within the HMD (above) that defines the message transferred by an interaction.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Organization">
+        <source>Developing organization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Organization@definition">
+        <source>This is the organization defining the model, &quot;Health\_Level\_Seven&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="RcvResp">
+        <source>Receiver responsibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="RcvResp@definition">
+        <source>This property holds the identifier of the follow-on interaction, when the receiving application role for an interaction has the responsibility to initiate a follow-on interaction.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="RespComm_id">
+        <source>Responsible committee ID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="RespComm_id@definition">
+        <source>Captures the identifier of the responsible committee for all subject areas and categories.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="StartState">
+        <source>Start state</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="StartState@definition">
+        <source>(See description of EndState above).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="StateAttribute">
+        <source>State attribute</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="StateAttribute@definition">
+        <source>For classes that are subject classes, this component provides the name of the state attribute for the class. Only one state attribute component may appear for a given class.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="StateTransition">
+        <source>State transition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="StateTransition@definition">
+        <source>(See description of EndState above.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="V23_Datatype">
+        <source>Version 2 data type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="V23_Datatype@definition">
+        <source>This component can document the Version 2.3 datatype for an attribute that is related to or derived from data fields in HL7 Version 2.3.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="V23_Fields">
+        <source>Version 2 Field reference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="V23_Fields@definition">
+        <source>This component provides a reference to the source Version 2.x field for an attribute that is related to or derived from data fields in HL7 Version 2.3 standard. Concatenate multiple values with commas, if multiple references to Version 2.x exist for an attribute.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Vocab_domain">
+        <source>Vocabulary domain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Vocab_domain@definition">
+        <source>Captures the identifier (name) of the vocabulary domain that constrains the values of coded attributes. This property is captured both for RIM attributes and in MIMs.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Vocab_strength">
+        <source>Vocabulary strength</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="Vocab_strength@definition">
+        <source>Captures the strength of encoding for the elements of a coded attribute. This property is captured both for RIM attributes and in MIMs.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="zhxID">
+        <source>History identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="zhxID@definition">
+        <source>This component tracks the version history of each element of the model. It contains the unique element identifier assigned to each model element. The repository assigns values for this element. Modelers should not change these values or assign new ones, but they may copy them to indicate an element's historic predecessor.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7DefinedRoseProperty" resname="!!Organization@definition">
+        <source>This is the organization defining the model, &quot;Health\\_Level\\_Seven&quot;</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-match-grade",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "certain",
+      "source" : "Certain Match",
+      "target" : ""
+    },
+    {
+      "id" : "certain@definition",
+      "source" : "This record meets the matching criteria to be automatically considered as a full match.",
+      "target" : ""
+    },
+    {
+      "id" : "probable",
+      "source" : "Probable Match",
+      "target" : ""
+    },
+    {
+      "id" : "probable@definition",
+      "source" : "This record is a close match, but not a certain match. Additional review (e.g. by a human) may be required before using this as a match.",
+      "target" : ""
+    },
+    {
+      "id" : "possible",
+      "source" : "Possible Match",
+      "target" : ""
+    },
+    {
+      "id" : "possible@definition",
+      "source" : "This record may be a matching one. Additional review (e.g. by a human) SHOULD be performed before using this as a match.",
+      "target" : ""
+    },
+    {
+      "id" : "certainly-not",
+      "source" : "Certainly Not a Match",
+      "target" : ""
+    },
+    {
+      "id" : "certainly-not@definition",
+      "source" : "This record is known not to be a match. Note that usually non-matching records are not returned, but in some cases records previously or likely considered as a match may specifically be negated by the matching engine.",
+      "target" : ""
+    }]
+  }]
+}

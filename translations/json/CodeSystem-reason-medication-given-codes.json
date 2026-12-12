@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-reason-medication-given-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "a",
+      "source" : "None",
+      "target" : ""
+    },
+    {
+      "id" : "a@definition",
+      "source" : "No reason known.",
+      "target" : ""
+    },
+    {
+      "id" : "b",
+      "source" : "Given as Ordered",
+      "target" : ""
+    },
+    {
+      "id" : "b@definition",
+      "source" : "The administration was following an ordered protocol.",
+      "target" : ""
+    },
+    {
+      "id" : "c",
+      "source" : "Emergency",
+      "target" : ""
+    },
+    {
+      "id" : "c@definition",
+      "source" : "The administration was needed to treat an emergency.",
+      "target" : ""
+    }]
+  }]
+}

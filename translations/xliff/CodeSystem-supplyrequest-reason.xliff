@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-supplyrequest-reason" original="Resource CodeSystem-supplyrequest-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-supplyrequest-reason" resname="patient-care">
+        <source>Patient Care</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-supplyrequest-reason" resname="patient-care@definition">
+        <source>The supply has been requested for use in direct patient care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-supplyrequest-reason" resname="ward-stock">
+        <source>Ward Stock</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-supplyrequest-reason" resname="ward-stock@definition">
+        <source>The supply has been requested for creating or replenishing ward stock.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

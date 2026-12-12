@@ -1,0 +1,807 @@
+{
+  "id" : "CodeSystem-v3-ParticipationType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PART",
+      "source" : "Participation",
+      "target" : ""
+    },
+    {
+      "id" : "PART@definition",
+      "source" : "Indicates that the target of the participation is involved in some manner in the act, but does not qualify how.",
+      "target" : ""
+    },
+    {
+      "id" : "_ParticipationAncillary",
+      "source" : "ParticipationAncillary",
+      "target" : ""
+    },
+    {
+      "id" : "_ParticipationAncillary@definition",
+      "source" : "Participations related, but not primary to an act. The Referring, Admitting, and Discharging practitioners must be the same person as those authoring the ControlAct event for their respective trigger events.",
+      "target" : ""
+    },
+    {
+      "id" : "ADM",
+      "source" : "admitter",
+      "target" : ""
+    },
+    {
+      "id" : "ADM@definition",
+      "source" : "The practitioner who is responsible for admitting a patient to a patient encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "ATND",
+      "source" : "attender",
+      "target" : ""
+    },
+    {
+      "id" : "ATND@definition",
+      "source" : "The practitioner that has responsibility for overseeing a patient's care during a patient encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "CALLBCK",
+      "source" : "callback contact",
+      "target" : ""
+    },
+    {
+      "id" : "CALLBCK@definition",
+      "source" : "A person or organization who should be contacted for follow-up questions about the act in place of the author.",
+      "target" : ""
+    },
+    {
+      "id" : "CON",
+      "source" : "consultant",
+      "target" : ""
+    },
+    {
+      "id" : "CON@definition",
+      "source" : "An advisor participating in the service by performing evaluations and making recommendations.",
+      "target" : ""
+    },
+    {
+      "id" : "DIS",
+      "source" : "discharger",
+      "target" : ""
+    },
+    {
+      "id" : "DIS@definition",
+      "source" : "The practitioner who is responsible for the discharge of a patient from a patient encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "ESC",
+      "source" : "escort",
+      "target" : ""
+    },
+    {
+      "id" : "ESC@definition",
+      "original" : "Only with Transportation services.  A person who escorts the patient.",
+      "source" : "Only with Transportation services. A person who escorts the patient.",
+      "target" : "!!"
+    },
+    {
+      "id" : "REF",
+      "source" : "referrer",
+      "target" : ""
+    },
+    {
+      "id" : "REF@definition",
+      "original" : "A person having referred the subject of the service to the performer (referring physician).  Typically, a referring physician will receive a report.",
+      "source" : "A person having referred the subject of the service to the performer (referring physician). Typically, a referring physician will receive a report.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ParticipationInformationGenerator",
+      "source" : "ParticipationInformationGenerator",
+      "target" : ""
+    },
+    {
+      "id" : "_ParticipationInformationGenerator@definition",
+      "source" : "Parties that may or should contribute or have contributed information to the Act. Such information includes information leading to the decision to perform the Act and how to perform the Act (e.g., consultant), information that the Act itself seeks to reveal (e.g., informant of clinical history), or information about what Act was performed (e.g., informant witness).",
+      "target" : ""
+    },
+    {
+      "id" : "AUT",
+      "source" : "author (originator)",
+      "target" : ""
+    },
+    {
+      "id" : "AUT@definition",
+      "original" : "Definition: A party that originates the Act and therefore has responsibility for the information given in the Act and ownership of this Act.\\r\\n\\n                        \\n                           Example: the report writer, the person writing the act definition, the guideline author, the placer of an order, the EKG cart (device) creating a report etc. Every Act should have an author. Authorship is regardless of mood always actual authorship. \\r\\n\\n                        Examples of such policies might include:\\r\\n\\n                        \\n                           \\n                              The author and anyone they explicitly delegate may update the report;\\r\\n\\n                           \\n                           \\n                              All administrators within the same clinic may cancel and reschedule appointments created by other administrators within that clinic;\\r\\n\\n                           \\n                        \\n                        A party that is neither an author nor a party who is extended authorship maintenance rights by policy, may only amend, reverse, override, replace, or follow up in other ways on this Act, whereby the Act remains intact and is linked to another Act authored by that other party.",
+      "source" : "**Definition:** A party that originates the Act and therefore has responsibility for the information given in the Act and ownership of this Act.\r\n\r\n**Example:** the report writer, the person writing the act definition, the guideline author, the placer of an order, the EKG cart (device) creating a report etc. Every Act should have an author. Authorship is regardless of mood always actual authorship.\r\n\r\nExamples of such policies might include:\r\n\r\n *  The author and anyone they explicitly delegate may update the report;\r\n *  All administrators within the same clinic may cancel and reschedule appointments created by other administrators within that clinic;\r\n\r\nA party that is neither an author nor a party who is extended authorship maintenance rights by policy, may only amend, reverse, override, replace, or follow up in other ways on this Act, whereby the Act remains intact and is linked to another Act authored by that other party.",
+      "target" : "!!"
+    },
+    {
+      "id" : "INF",
+      "source" : "informant",
+      "target" : ""
+    },
+    {
+      "id" : "INF@definition",
+      "original" : "A source of reported information (e.g., a next of kin who answers questions about the patient's history).  For history questions, the patient is logically an informant, yet the informant of history questions is implicitly the subject.",
+      "source" : "A source of reported information (e.g., a next of kin who answers questions about the patient's history). For history questions, the patient is logically an informant, yet the informant of history questions is implicitly the subject.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TRANS",
+      "source" : "Transcriber",
+      "target" : ""
+    },
+    {
+      "id" : "TRANS@definition",
+      "source" : "An entity entering the data into the originating system. The data entry entity is collected optionally for internal quality control purposes. This includes the transcriptionist for dictated text transcribed into electronic form.",
+      "target" : ""
+    },
+    {
+      "id" : "ENT",
+      "source" : "data entry person",
+      "target" : ""
+    },
+    {
+      "id" : "ENT@definition",
+      "original" : "A person entering the data into the originating system.  The data entry person is collected optionally for internal quality control purposes.  This includes the transcriptionist for dictated text.",
+      "source" : "A person entering the data into the originating system. The data entry person is collected optionally for internal quality control purposes. This includes the transcriptionist for dictated text.",
+      "target" : "!!"
+    },
+    {
+      "id" : "WIT",
+      "source" : "witness",
+      "target" : ""
+    },
+    {
+      "id" : "WIT@definition",
+      "original" : "Only with service events.  A person witnessing the action happening without doing anything.  A witness is not necessarily aware, much less approves of anything stated in the service event.  Example for a witness is students watching an operation or an advanced directive witness.",
+      "source" : "Only with service events. A person witnessing the action happening without doing anything. A witness is not necessarily aware, much less approves of anything stated in the service event. Example for a witness is students watching an operation or an advanced directive witness.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NOTARY",
+      "source" : "notary",
+      "target" : null
+    },
+    {
+      "id" : "NOTARY@definition",
+      "source" : "The entity (person or organization) who legally attests that the information present in the Act is a true replica of an original.",
+      "target" : null
+    },
+    {
+      "id" : "CST",
+      "source" : "custodian",
+      "target" : ""
+    },
+    {
+      "id" : "CST@definition",
+      "source" : "An entity (person, organization or device) that is in charge of maintaining the information of this act (e.g., who maintains the report or the master service catalog item, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "DIR",
+      "source" : "direct target",
+      "target" : ""
+    },
+    {
+      "id" : "DIR@definition",
+      "original" : "Target participant  that is substantially present in the act  and which is directly involved in the action (includes consumed material, devices, etc.).",
+      "source" : "Target participant that is substantially present in the act and which is directly involved in the action (includes consumed material, devices, etc.).",
+      "target" : "!!"
+    },
+    {
+      "id" : "ALY",
+      "source" : "analyte",
+      "target" : ""
+    },
+    {
+      "id" : "ALY@definition",
+      "original" : "The target of an Observation action. Links an observation to a Role whose player is the substance or most specific component entity (material, micro-organism, etc.) being measured within the subject.\\r\\n\\n                        \\n                           Examples: A \"plasma porcelain substance concentration\" has analyte a Role with player substance Entity \"porcelain\".\\r\\n\\n                        \\n                           UsageNotes: The Role that this participation connects to may be any Role whose player is that substance measured. Very often, the scoper may indicate the system in which the component is being measured. E.g., for \"plasma porcelain\" the scoper could be \"Plasma\".",
+      "source" : "The target of an Observation action. Links an observation to a Role whose player is the substance or most specific component entity (material, micro-organism, etc.) being measured within the subject.\r\n\r\n*Examples:* A \"plasma porcelain substance concentration\" has analyte a Role with player substance Entity \"porcelain\".\r\n\r\n*UsageNotes:* The Role that this participation connects to may be any Role whose player is that substance measured. Very often, the scoper may indicate the system in which the component is being measured. E.g., for \"plasma porcelain\" the scoper could be \"Plasma\".",
+      "target" : "!!"
+    },
+    {
+      "id" : "BBY",
+      "source" : "baby",
+      "target" : ""
+    },
+    {
+      "id" : "BBY@definition",
+      "source" : "In an obstetric service, the baby.",
+      "target" : ""
+    },
+    {
+      "id" : "CAT",
+      "source" : "catalyst",
+      "target" : ""
+    },
+    {
+      "id" : "CAT@definition",
+      "source" : "The catalyst of a chemical reaction, such as an enzyme or a platinum surface. In biochemical reactions, connects the enzyme with the molecular interaction",
+      "target" : ""
+    },
+    {
+      "id" : "CSM",
+      "source" : "consumable",
+      "target" : ""
+    },
+    {
+      "id" : "CSM@definition",
+      "source" : "Participant material that is taken up, diminished, altered, or disappears in the act.",
+      "target" : ""
+    },
+    {
+      "id" : "TPA",
+      "source" : "therapeutic agent",
+      "target" : ""
+    },
+    {
+      "id" : "TPA@definition",
+      "original" : "Something incorporated in the subject of a therapy service to achieve a physiologic effect (e.g., heal, relieve, provoke a condition, etc.) on the subject.  In an administration service the therapeutic agent is a consumable, in a preparation or dispense service, it is a product.  Thus, consumable or product must be specified in accordance with the kind of service.",
+      "source" : "Something incorporated in the subject of a therapy service to achieve a physiologic effect (e.g., heal, relieve, provoke a condition, etc.) on the subject. In an administration service the therapeutic agent is a consumable, in a preparation or dispense service, it is a product. Thus, consumable or product must be specified in accordance with the kind of service.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DEV",
+      "source" : "device",
+      "target" : ""
+    },
+    {
+      "id" : "DEV@definition",
+      "original" : "Participant used in performing the act without being substantially affected by the act (i.e. durable or inert with respect to that particular service).\\r\\n\\n                        \\n                           Examples: monitoring equipment, tools, but also access/drainage lines, prostheses, pace maker, etc.",
+      "source" : "Participant used in performing the act without being substantially affected by the act (i.e. durable or inert with respect to that particular service).\r\n\r\n*Examples:* monitoring equipment, tools, but also access/drainage lines, prostheses, pace maker, etc.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NRD",
+      "source" : "non-reuseable device",
+      "target" : ""
+    },
+    {
+      "id" : "NRD@definition",
+      "original" : "A device that changes ownership due to the service, e.g., a pacemaker, a prosthesis, an insulin injection equipment (pen), etc.  Such material may need to be restocked after he service.",
+      "source" : "A device that changes ownership due to the service, e.g., a pacemaker, a prosthesis, an insulin injection equipment (pen), etc. Such material may need to be restocked after he service.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RDV",
+      "source" : "reusable device",
+      "target" : ""
+    },
+    {
+      "id" : "RDV@definition",
+      "original" : "A device that does not change ownership due to the service, i.e., a surgical instrument or tool or an endoscope.  The distinction between reuseable and non-reuseable must be made in order to know whether material must be re-stocked.",
+      "source" : "A device that does not change ownership due to the service, i.e., a surgical instrument or tool or an endoscope. The distinction between reuseable and non-reuseable must be made in order to know whether material must be re-stocked.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DON",
+      "source" : "donor",
+      "target" : ""
+    },
+    {
+      "id" : "DON@definition",
+      "original" : "In some organ transplantation services and rarely in transfusion services a donor will be a target participant in the service.  However, in most cases transplantation is decomposed in three services: explantation, transport, and implantation.  The identity of the donor (recipient) is often irrelevant for the explantation (implantation) service.",
+      "source" : "In some organ transplantation services and rarely in transfusion services a donor will be a target participant in the service. However, in most cases transplantation is decomposed in three services: explantation, transport, and implantation. The identity of the donor (recipient) is often irrelevant for the explantation (implantation) service.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXPAGNT",
+      "source" : "ExposureAgent",
+      "target" : ""
+    },
+    {
+      "id" : "EXPAGNT@definition",
+      "original" : "Description: The entity playing the associated role is the physical (including energy), chemical or biological substance that is participating in the exposure.  For example in communicable diseases, the associated playing entity is the disease causing pathogen.",
+      "source" : "**Description:** The entity playing the associated role is the physical (including energy), chemical or biological substance that is participating in the exposure. For example in communicable diseases, the associated playing entity is the disease causing pathogen.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXPART",
+      "source" : "ExposureParticipation",
+      "target" : ""
+    },
+    {
+      "id" : "EXPART@definition",
+      "original" : "Description:Direct participation in an exposure act where it is unknown that the participant is the source or subject of the exposure.  If the participant is known to be the contact of an exposure then the SBJ participation type should be used.  If the participant is known to be the source then the EXSRC participation type should be used.",
+      "source" : "**Description:**Direct participation in an exposure act where it is unknown that the participant is the source or subject of the exposure. If the participant is known to be the contact of an exposure then the SBJ participation type should be used. If the participant is known to be the source then the EXSRC participation type should be used.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXPTRGT",
+      "source" : "ExposureTarget",
+      "target" : ""
+    },
+    {
+      "id" : "EXPTRGT@definition",
+      "original" : "Description: The entity playing the associated role is the target (contact) of exposure.",
+      "source" : "**Description:** The entity playing the associated role is the target (contact) of exposure.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXSRC",
+      "source" : "ExposureSource",
+      "target" : ""
+    },
+    {
+      "id" : "EXSRC@definition",
+      "original" : "Description:The entity playing the associated role is the source of exposure.",
+      "source" : "**Description:**The entity playing the associated role is the source of exposure.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PRD",
+      "source" : "product",
+      "target" : ""
+    },
+    {
+      "id" : "PRD@definition",
+      "source" : "Participant material that is brought forth (produced) in the act (e.g., specimen in a specimen collection, access or drainage in a placement service, medication package in a dispense service). It does not matter whether the material produced had existence prior to the service, or whether it is created in the service (e.g., in supply services the product is taken from a stock).",
+      "target" : ""
+    },
+    {
+      "id" : "SBJ",
+      "source" : "subject",
+      "target" : ""
+    },
+    {
+      "id" : "SBJ@definition",
+      "original" : "The principle target on which the action happens.\\r\\n\\n                        \\n                           Examples: The patient in physical examination, a specimen in a lab observation. May also be a patient's family member (teaching) or a device or room (cleaning, disinfecting, housekeeping). \\r\\n\\n                        \\n                           UsageNotes: Not all direct targets are subjects. Consumables and devices used as tools for an act are not subjects. However, a device may be a subject of a maintenance action.",
+      "source" : "The principle target on which the action happens.\r\n\r\n*Examples:* The patient in physical examination, a specimen in a lab observation. May also be a patient's family member (teaching) or a device or room (cleaning, disinfecting, housekeeping).\r\n\r\n*UsageNotes:* Not all direct targets are subjects. Consumables and devices used as tools for an act are not subjects. However, a device may be a subject of a maintenance action.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SPC",
+      "source" : "specimen",
+      "target" : ""
+    },
+    {
+      "id" : "SPC@definition",
+      "source" : "The subject of non-clinical (e.g. laboratory) observation services is a specimen.",
+      "target" : ""
+    },
+    {
+      "id" : "IND",
+      "source" : "indirect target",
+      "target" : ""
+    },
+    {
+      "id" : "IND@definition",
+      "source" : "Target that is not substantially present in the act and which is not directly affected by the act, but which will be a focus of the record or documentation of the act.",
+      "target" : ""
+    },
+    {
+      "id" : "BEN",
+      "source" : "beneficiary",
+      "target" : ""
+    },
+    {
+      "id" : "BEN@definition",
+      "original" : "Target on behalf of whom the service happens, but that is not necessarily present in the service.  Can occur together with direct target to indicate that a target is both, as in the case where the patient is the indirect beneficiary of a service rendered to a family member, e.g. counseling or given home care instructions.  This concept includes a participant, such as a covered party, who derives benefits from a service act covered by a coverage act.\\r\\n\\n                        Note that the semantic role of the intended recipient who benefits from the happening denoted by the verb in the clause.  Thus, a patient who has no coverage under a policy or program may be a beneficiary of a health service while not being the beneficiary of coverage for that service.",
+      "source" : "Target on behalf of whom the service happens, but that is not necessarily present in the service. Can occur together with direct target to indicate that a target is both, as in the case where the patient is the indirect beneficiary of a service rendered to a family member, e.g. counseling or given home care instructions. This concept includes a participant, such as a covered party, who derives benefits from a service act covered by a coverage act.\r\n\r\nNote that the semantic role of the intended recipient who benefits from the happening denoted by the verb in the clause. Thus, a patient who has no coverage under a policy or program may be a beneficiary of a health service while not being the beneficiary of coverage for that service.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CAGNT",
+      "source" : "causative agent",
+      "target" : ""
+    },
+    {
+      "id" : "CAGNT@definition",
+      "original" : "Definition: A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential, in whole or in part, for the occurrence of a condition.\\r\\n\\n                        Constraint:  The use of this participation is limited to observations.",
+      "source" : "Definition: A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential, in whole or in part, for the occurrence of a condition.\r\n\r\nConstraint: The use of this participation is limited to observations.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COV",
+      "source" : "coverage target",
+      "target" : ""
+    },
+    {
+      "id" : "COV@definition",
+      "source" : "The target participation for an individual in a health care coverage act in which the target role is either the policy holder of the coverage, or a covered party under the coverage.",
+      "target" : ""
+    },
+    {
+      "id" : "GUAR",
+      "source" : "guarantor party",
+      "target" : ""
+    },
+    {
+      "id" : "GUAR@definition",
+      "original" : "The target person or organization contractually recognized by the issuer as a participant who has assumed fiscal responsibility for another personaTMs financial obligations by guaranteeing to pay for amounts owed to a particular account\\r\\n\\n                        \\n                           Example:The subscriber of the patientaTMs health insurance policy signs a contract with the provider to be fiscally responsible for the patient billing account balance amount owed.",
+      "source" : "The target person or organization contractually recognized by the issuer as a participant who has assumed fiscal responsibility for another personaTMs financial obligations by guaranteeing to pay for amounts owed to a particular account\r\n\r\n*Example:*The subscriber of the patientaTMs health insurance policy signs a contract with the provider to be fiscally responsible for the patient billing account balance amount owed.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HLD",
+      "source" : "holder",
+      "target" : ""
+    },
+    {
+      "id" : "HLD@definition",
+      "source" : "Participant who posses an instrument such as a financial contract (insurance policy) usually based on some agreement with the author.",
+      "target" : ""
+    },
+    {
+      "id" : "RCT",
+      "source" : "record target",
+      "target" : ""
+    },
+    {
+      "id" : "RCT@definition",
+      "original" : "The record target indicates whose medical record holds the documentation of this act.  This is especially important when the subject of a service is not the patient himself.",
+      "source" : "The record target indicates whose medical record holds the documentation of this act. This is especially important when the subject of a service is not the patient himself.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RCV",
+      "source" : "receiver",
+      "target" : ""
+    },
+    {
+      "id" : "RCV@definition",
+      "source" : "The person (or organization) who receives the product of an Act.",
+      "target" : ""
+    },
+    {
+      "id" : "IRCP",
+      "source" : "information recipient",
+      "target" : ""
+    },
+    {
+      "id" : "IRCP@definition",
+      "source" : "A party, who may or should receive or who has recieved the Act or subsequent or derivative information of that Act. Information recipient is inert, i.e., independent of mood.\" Rationale: this is a generalization of a too diverse family that the definition can't be any more specific, and the concept is abstract so one of the specializations should be used.",
+      "target" : ""
+    },
+    {
+      "id" : "NOT",
+      "source" : "ugent notification contact",
+      "target" : ""
+    },
+    {
+      "id" : "NOT@definition",
+      "source" : "An information recipient to notify for urgent matters about this Act. (e.g., in a laboratory order, critical results are being called by phone right away, this is the contact to call; or for an inpatient encounter, a next of kin to notify when the patient becomes critically ill).",
+      "target" : ""
+    },
+    {
+      "id" : "PRCP",
+      "source" : "primary information recipient",
+      "target" : ""
+    },
+    {
+      "id" : "PRCP@definition",
+      "source" : "Information recipient to whom an act statement is primarily directed. E.g., a primary care provider receiving a discharge letter from a hospitalist, a health department receiving information on a suspected case of infectious disease. Multiple of these participations may exist on the same act without requiring that recipients be ranked as primary vs. secondary.",
+      "target" : ""
+    },
+    {
+      "id" : "REFB",
+      "source" : "Referred By",
+      "target" : ""
+    },
+    {
+      "id" : "REFB@definition",
+      "original" : "A participant (e.g. provider) who has referred the subject of an act (e.g. patient).\\r\\n\\n                        Typically, a referred by participant will provide a report (e.g. referral).",
+      "source" : "A participant (e.g. provider) who has referred the subject of an act (e.g. patient).\r\n\r\nTypically, a referred by participant will provide a report (e.g. referral).",
+      "target" : "!!"
+    },
+    {
+      "id" : "REFT",
+      "source" : "Referred to",
+      "target" : ""
+    },
+    {
+      "id" : "REFT@definition",
+      "source" : "The person who receives the patient",
+      "target" : ""
+    },
+    {
+      "id" : "TRC",
+      "source" : "tracker",
+      "target" : ""
+    },
+    {
+      "id" : "TRC@definition",
+      "source" : "A secondary information recipient, who receives copies (e.g., a primary care provider receiving copies of results as ordered by specialist).",
+      "target" : ""
+    },
+    {
+      "id" : "LOC",
+      "source" : "location",
+      "target" : ""
+    },
+    {
+      "id" : "LOC@definition",
+      "original" : "The facility where the service is done.  May be a static building (or room therein) or a moving location (e.g., ambulance, helicopter, aircraft, train, truck, ship, etc.)",
+      "source" : "The facility where the service is done. May be a static building (or room therein) or a moving location (e.g., ambulance, helicopter, aircraft, train, truck, ship, etc.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "DST",
+      "source" : "destination",
+      "target" : ""
+    },
+    {
+      "id" : "DST@definition",
+      "original" : "The destination for services.  May be a static building (or room therein) or a movable facility (e.g., ship).",
+      "source" : "The destination for services. May be a static building (or room therein) or a movable facility (e.g., ship).",
+      "target" : "!!"
+    },
+    {
+      "id" : "ELOC",
+      "source" : "entry location",
+      "target" : ""
+    },
+    {
+      "id" : "ELOC@definition",
+      "source" : "A location where data about an Act was entered.",
+      "target" : ""
+    },
+    {
+      "id" : "ORG",
+      "source" : "origin",
+      "target" : ""
+    },
+    {
+      "id" : "ORG@definition",
+      "original" : "The location of origin for services.  May be a static building (or room therein) or a movable facility (e.g., ship).",
+      "source" : "The location of origin for services. May be a static building (or room therein) or a movable facility (e.g., ship).",
+      "target" : "!!"
+    },
+    {
+      "id" : "RML",
+      "source" : "remote",
+      "target" : ""
+    },
+    {
+      "id" : "RML@definition",
+      "original" : "Some services take place at multiple concurrent locations (e.g., telemedicine, telephone consultation).  The location where the principal performing actor is located is taken as the primary location (LOC) while the other location(s) are considered \"remote.\"",
+      "source" : "Some services take place at multiple concurrent locations (e.g., telemedicine, telephone consultation). The location where the principal performing actor is located is taken as the primary location (LOC) while the other location(s) are considered \"remote.\"",
+      "target" : "!!"
+    },
+    {
+      "id" : "VIA",
+      "source" : "via",
+      "target" : ""
+    },
+    {
+      "id" : "VIA@definition",
+      "source" : "For services, an intermediate location that specifies a path between origin an destination.",
+      "target" : ""
+    },
+    {
+      "id" : "PRF",
+      "source" : "performer",
+      "target" : ""
+    },
+    {
+      "id" : "PRF@definition",
+      "original" : "Definition: A person, non-person living subject, organization or device that who actually and principally carries out the action. Device should only be assigned as a performer in circumstances where the device is performing independent of human intervention.  Need not be the principal responsible actor.\\r\\n\\n                        \\n                           Exampe: A surgery resident operating under supervision of attending surgeon, a search and rescue dog locating survivors, an electronic laboratory analyzer or the laboratory discipline requested to perform a laboratory test. The performer may also be the patient in self-care, e.g. fingerstick blood sugar. The traditional order filler is a performer. This information should accompany every service event.\\r\\n\\n                        \\n                           Note: that existing HL7 designs assign an organization as the playing entity of the Role that is the performer.  These designs should be revised in subsequent releases to make this the scooping entity for the role involved.",
+      "source" : "**Definition:** A person, non-person living subject, organization or device that who actually and principally carries out the action. Device should only be assigned as a performer in circumstances where the device is performing independent of human intervention. Need not be the principal responsible actor.\r\n\r\n**Exampe:** A surgery resident operating under supervision of attending surgeon, a search and rescue dog locating survivors, an electronic laboratory analyzer or the laboratory discipline requested to perform a laboratory test. The performer may also be the patient in self-care, e.g. fingerstick blood sugar. The traditional order filler is a performer. This information should accompany every service event.\r\n\r\n**Note:** that existing HL7 designs assign an organization as the playing entity of the Role that is the performer. These designs should be revised in subsequent releases to make this the scooping entity for the role involved.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DIST",
+      "source" : "distributor",
+      "target" : ""
+    },
+    {
+      "id" : "DIST@definition",
+      "source" : "Distributes material used in or generated during the act.",
+      "target" : ""
+    },
+    {
+      "id" : "PPRF",
+      "source" : "primary performer",
+      "target" : ""
+    },
+    {
+      "id" : "PPRF@definition",
+      "source" : "The principal or primary performer of the act.",
+      "target" : ""
+    },
+    {
+      "id" : "SPRF",
+      "source" : "secondary performer",
+      "target" : ""
+    },
+    {
+      "id" : "SPRF@definition",
+      "original" : "A person assisting in an act through his substantial presence and involvement   This includes: assistants, technicians, associates, or whatever the job titles may be.",
+      "source" : "A person assisting in an act through his substantial presence and involvement This includes: assistants, technicians, associates, or whatever the job titles may be.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RESP",
+      "source" : "responsible party",
+      "target" : ""
+    },
+    {
+      "id" : "RESP@definition",
+      "original" : "The person or organization that has primary responsibility for the act.  The responsible party is not necessarily present in an action, but is accountable for the action through the power to delegate, and the duty to review actions with the performing actor after the fact.  This responsibility may be ethical, legal, contractual, fiscal, or fiduciary in nature.\\r\\n\\n                        \\n                           Example: A person who is the head of a biochemical laboratory; a sponsor for a policy or government program.",
+      "source" : "The person or organization that has primary responsibility for the act. The responsible party is not necessarily present in an action, but is accountable for the action through the power to delegate, and the duty to review actions with the performing actor after the fact. This responsibility may be ethical, legal, contractual, fiscal, or fiduciary in nature.\r\n\r\n*Example:* A person who is the head of a biochemical laboratory; a sponsor for a policy or government program.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VRF",
+      "source" : "verifier",
+      "target" : ""
+    },
+    {
+      "id" : "VRF@definition",
+      "source" : "A person who verifies the correctness and appropriateness of the service (plan, order, event, etc.) and hence takes on accountability.",
+      "target" : ""
+    },
+    {
+      "id" : "AUTHEN",
+      "source" : "authenticator",
+      "target" : ""
+    },
+    {
+      "id" : "AUTHEN@definition",
+      "source" : "A verifier who attests to the accuracy of an act, but who does not have privileges to legally authenticate the act. An example would be a resident physician who sees a patient and dictates a note, then later signs it. Their signature constitutes an authentication.",
+      "target" : ""
+    },
+    {
+      "id" : "LA",
+      "source" : "legal authenticator",
+      "target" : ""
+    },
+    {
+      "id" : "LA@definition",
+      "source" : "A verifier who legally authenticates the accuracy of an act. An example would be a staff physician who sees a patient and dictates a note, then later signs it. Their signature constitutes a legal authentication.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ESC@definition",
+      "source" : "Only with Transportation services.  A person who escorts the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REF@definition",
+      "source" : "A person having referred the subject of the service to the performer (referring physician).  Typically, a referring physician will receive a report.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUT@definition",
+      "source" : "Definition: A party that originates the Act and therefore has responsibility for the information given in the Act and ownership of this Act.\\r\\n\\n                        \\n                           Example: the report writer, the person writing the act definition, the guideline author, the placer of an order, the EKG cart (device) creating a report etc. Every Act should have an author. Authorship is regardless of mood always actual authorship. \\r\\n\\n                        Examples of such policies might include:\\r\\n\\n                        \\n                           \\n                              The author and anyone they explicitly delegate may update the report;\\r\\n\\n                           \\n                           \\n                              All administrators within the same clinic may cancel and reschedule appointments created by other administrators within that clinic;\\r\\n\\n                           \\n                        \\n                        A party that is neither an author nor a party who is extended authorship maintenance rights by policy, may only amend, reverse, override, replace, or follow up in other ways on this Act, whereby the Act remains intact and is linked to another Act authored by that other party.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INF@definition",
+      "source" : "A source of reported information (e.g., a next of kin who answers questions about the patient's history).  For history questions, the patient is logically an informant, yet the informant of history questions is implicitly the subject.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENT@definition",
+      "source" : "A person entering the data into the originating system.  The data entry person is collected optionally for internal quality control purposes.  This includes the transcriptionist for dictated text.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WIT@definition",
+      "source" : "Only with service events.  A person witnessing the action happening without doing anything.  A witness is not necessarily aware, much less approves of anything stated in the service event.  Example for a witness is students watching an operation or an advanced directive witness.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DIR@definition",
+      "source" : "Target participant  that is substantially present in the act  and which is directly involved in the action (includes consumed material, devices, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ALY@definition",
+      "source" : "The target of an Observation action. Links an observation to a Role whose player is the substance or most specific component entity (material, micro-organism, etc.) being measured within the subject.\\r\\n\\n                        \\n                           Examples: A \"plasma porcelain substance concentration\" has analyte a Role with player substance Entity \"porcelain\".\\r\\n\\n                        \\n                           UsageNotes: The Role that this participation connects to may be any Role whose player is that substance measured. Very often, the scoper may indicate the system in which the component is being measured. E.g., for \"plasma porcelain\" the scoper could be \"Plasma\".",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPA@definition",
+      "source" : "Something incorporated in the subject of a therapy service to achieve a physiologic effect (e.g., heal, relieve, provoke a condition, etc.) on the subject.  In an administration service the therapeutic agent is a consumable, in a preparation or dispense service, it is a product.  Thus, consumable or product must be specified in accordance with the kind of service.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEV@definition",
+      "source" : "Participant used in performing the act without being substantially affected by the act (i.e. durable or inert with respect to that particular service).\\r\\n\\n                        \\n                           Examples: monitoring equipment, tools, but also access/drainage lines, prostheses, pace maker, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NRD@definition",
+      "source" : "A device that changes ownership due to the service, e.g., a pacemaker, a prosthesis, an insulin injection equipment (pen), etc.  Such material may need to be restocked after he service.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RDV@definition",
+      "source" : "A device that does not change ownership due to the service, i.e., a surgical instrument or tool or an endoscope.  The distinction between reuseable and non-reuseable must be made in order to know whether material must be re-stocked.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DON@definition",
+      "source" : "In some organ transplantation services and rarely in transfusion services a donor will be a target participant in the service.  However, in most cases transplantation is decomposed in three services: explantation, transport, and implantation.  The identity of the donor (recipient) is often irrelevant for the explantation (implantation) service.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPAGNT@definition",
+      "source" : "Description: The entity playing the associated role is the physical (including energy), chemical or biological substance that is participating in the exposure.  For example in communicable diseases, the associated playing entity is the disease causing pathogen.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPART@definition",
+      "source" : "Description:Direct participation in an exposure act where it is unknown that the participant is the source or subject of the exposure.  If the participant is known to be the contact of an exposure then the SBJ participation type should be used.  If the participant is known to be the source then the EXSRC participation type should be used.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPTRGT@definition",
+      "source" : "Description: The entity playing the associated role is the target (contact) of exposure.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXSRC@definition",
+      "source" : "Description:The entity playing the associated role is the source of exposure.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBJ@definition",
+      "source" : "The principle target on which the action happens.\\r\\n\\n                        \\n                           Examples: The patient in physical examination, a specimen in a lab observation. May also be a patient's family member (teaching) or a device or room (cleaning, disinfecting, housekeeping). \\r\\n\\n                        \\n                           UsageNotes: Not all direct targets are subjects. Consumables and devices used as tools for an act are not subjects. However, a device may be a subject of a maintenance action.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BEN@definition",
+      "source" : "Target on behalf of whom the service happens, but that is not necessarily present in the service.  Can occur together with direct target to indicate that a target is both, as in the case where the patient is the indirect beneficiary of a service rendered to a family member, e.g. counseling or given home care instructions.  This concept includes a participant, such as a covered party, who derives benefits from a service act covered by a coverage act.\\r\\n\\n                        Note that the semantic role of the intended recipient who benefits from the happening denoted by the verb in the clause.  Thus, a patient who has no coverage under a policy or program may be a beneficiary of a health service while not being the beneficiary of coverage for that service.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CAGNT@definition",
+      "source" : "Definition: A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential, in whole or in part, for the occurrence of a condition.\\r\\n\\n                        Constraint:  The use of this participation is limited to observations.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GUAR@definition",
+      "source" : "The target person or organization contractually recognized by the issuer as a participant who has assumed fiscal responsibility for another personaTMs financial obligations by guaranteeing to pay for amounts owed to a particular account\\r\\n\\n                        \\n                           Example:The subscriber of the patientaTMs health insurance policy signs a contract with the provider to be fiscally responsible for the patient billing account balance amount owed.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCT@definition",
+      "source" : "The record target indicates whose medical record holds the documentation of this act.  This is especially important when the subject of a service is not the patient himself.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REFB@definition",
+      "source" : "A participant (e.g. provider) who has referred the subject of an act (e.g. patient).\\r\\n\\n                        Typically, a referred by participant will provide a report (e.g. referral).",
+      "target" : ""
+    },
+    {
+      "id" : "!!LOC@definition",
+      "source" : "The facility where the service is done.  May be a static building (or room therein) or a moving location (e.g., ambulance, helicopter, aircraft, train, truck, ship, etc.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!DST@definition",
+      "source" : "The destination for services.  May be a static building (or room therein) or a movable facility (e.g., ship).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORG@definition",
+      "source" : "The location of origin for services.  May be a static building (or room therein) or a movable facility (e.g., ship).",
+      "target" : ""
+    },
+    {
+      "id" : "!!RML@definition",
+      "source" : "Some services take place at multiple concurrent locations (e.g., telemedicine, telephone consultation).  The location where the principal performing actor is located is taken as the primary location (LOC) while the other location(s) are considered \"remote.\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRF@definition",
+      "source" : "Definition: A person, non-person living subject, organization or device that who actually and principally carries out the action. Device should only be assigned as a performer in circumstances where the device is performing independent of human intervention.  Need not be the principal responsible actor.\\r\\n\\n                        \\n                           Exampe: A surgery resident operating under supervision of attending surgeon, a search and rescue dog locating survivors, an electronic laboratory analyzer or the laboratory discipline requested to perform a laboratory test. The performer may also be the patient in self-care, e.g. fingerstick blood sugar. The traditional order filler is a performer. This information should accompany every service event.\\r\\n\\n                        \\n                           Note: that existing HL7 designs assign an organization as the playing entity of the Role that is the performer.  These designs should be revised in subsequent releases to make this the scooping entity for the role involved.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPRF@definition",
+      "source" : "A person assisting in an act through his substantial presence and involvement   This includes: assistants, technicians, associates, or whatever the job titles may be.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RESP@definition",
+      "source" : "The person or organization that has primary responsibility for the act.  The responsible party is not necessarily present in an action, but is accountable for the action through the power to delegate, and the duty to review actions with the performing actor after the fact.  This responsibility may be ethical, legal, contractual, fiscal, or fiduciary in nature.\\r\\n\\n                        \\n                           Example: A person who is the head of a biochemical laboratory; a sponsor for a policy or government program.",
+      "target" : ""
+    }]
+  }]
+}

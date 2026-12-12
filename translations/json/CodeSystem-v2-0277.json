@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0277",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "COMPLETE",
+      "source" : "A request to add a completed appointment, used to maintain records of completed appointments that did not appear in the schedule (e.g., STAT, walk-in, etc.)",
+      "target" : null
+    },
+    {
+      "id" : "COMPLETE@definition",
+      "source" : "A request to add a completed appointment, used to maintain records of completed appointments that did not appear in the schedule (e.g., STAT, walk-in, etc.)",
+      "target" : null
+    },
+    {
+      "id" : "NORMAL",
+      "source" : "Routine schedule request type - default if not valued",
+      "target" : null
+    },
+    {
+      "id" : "NORMAL@definition",
+      "source" : "Routine schedule request type - default if not valued",
+      "target" : null
+    },
+    {
+      "id" : "TENTATIVE",
+      "source" : "A request for a tentative (e.g., “penciled in”) appointment",
+      "target" : null
+    },
+    {
+      "id" : "TENTATIVE@definition",
+      "source" : "A request for a tentative (e.g., “penciled in”) appointment",
+      "target" : null
+    },
+    {
+      "id" : "Normal",
+      "source" : "Routine schedule request type – default if not valued",
+      "target" : ""
+    },
+    {
+      "id" : "Normal@definition",
+      "source" : "Routine schedule request type – default if not valued",
+      "target" : null
+    },
+    {
+      "id" : "Tentative",
+      "source" : "A request for a tentative (e.g., “penciled in”) appointment",
+      "target" : ""
+    },
+    {
+      "id" : "Tentative@definition",
+      "source" : "A request for a tentative (e.g., “penciled in”) appointment",
+      "target" : null
+    },
+    {
+      "id" : "Complete",
+      "source" : "A request to add a completed appointment, used to maintain records of completed appointments that did not appear in the schedule (e.g., STAT, walk-in, etc.)",
+      "target" : ""
+    },
+    {
+      "id" : "Complete@definition",
+      "source" : "A request to add a completed appointment, used to maintain records of completed appointments that did not appear in the schedule (e.g., STAT, walk-in, etc.)",
+      "target" : null
+    }]
+  }]
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-search-xpath-usage" original="Resource CodeSystem-search-xpath-usage" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="normal">
+        <source>Normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="normal@definition">
+        <source>The search parameter is derived directly from the selected nodes based on the type definitions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="phonetic">
+        <source>Phonetic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="phonetic@definition">
+        <source>The search parameter is derived by a phonetic transform from the selected nodes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="nearby">
+        <source>Nearby</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="nearby@definition">
+        <source>The search parameter is based on a spatial transform of the selected nodes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="distance">
+        <source>Distance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="distance@definition">
+        <source>The search parameter is based on a spatial transform of the selected nodes, using physical distance from the middle.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-xpath-usage" resname="other@definition">
+        <source>The interpretation of the xpath statement is unknown (and can't be automated).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

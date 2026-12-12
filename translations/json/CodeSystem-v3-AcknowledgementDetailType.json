@@ -1,0 +1,70 @@
+{
+  "id" : "CodeSystem-v3-AcknowledgementDetailType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "E",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "original" : "Definition:An issue which has prevented, or will prevent (unless a management is provided for the issue by the sender), the successful processing of an interaction.  Response interactions which include an issue which is an Error are a 'rejection', indicating that the request was not successfully processed. \\r\\n\\n                        \\n                           Example:Unable to find specified patient.",
+      "source" : "**Definition:**An issue which has prevented, or will prevent (unless a management is provided for the issue by the sender), the successful processing of an interaction. Response interactions which include an issue which is an Error are a 'rejection', indicating that the request was not successfully processed.\r\n\r\n**Example:**Unable to find specified patient.",
+      "target" : "!!"
+    },
+    {
+      "id" : "I",
+      "source" : "Information",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "original" : "Definition: The message relates to an issue which has no bearing on the successful processing of the request.  Information issues cannot be overridden by specifying a management.\\r\\n\\n                        \\n                           Example: A Patient's coverage will expire in 5 days.",
+      "source" : "**Definition:** The message relates to an issue which has no bearing on the successful processing of the request. Information issues cannot be overridden by specifying a management.\r\n\r\n**Example:** A Patient's coverage will expire in 5 days.",
+      "target" : "!!"
+    },
+    {
+      "id" : "W",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "original" : "Definition: The message relates to an issue which cannot prevent the successful processing of a request, but which could result in the processing not having the ideal or intended effect.  Managing a warning issue is not required for successful processing, but will suppress the warning from being raised. \\r\\n\\n                        \\n                           Example:\\n                        \\r\\n\\n                        Unexpected additional repetitions of phone number have been ignored.",
+      "source" : "**Definition:** The message relates to an issue which cannot prevent the successful processing of a request, but which could result in the processing not having the ideal or intended effect. Managing a warning issue is not required for successful processing, but will suppress the warning from being raised.\r\n\r\n**Example:**\r\n\r\nUnexpected additional repetitions of phone number have been ignored.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ERR",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "INFO",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "WARN",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "!!E@definition",
+      "source" : "Definition:An issue which has prevented, or will prevent (unless a management is provided for the issue by the sender), the successful processing of an interaction.  Response interactions which include an issue which is an Error are a 'rejection', indicating that the request was not successfully processed. \\r\\n\\n                        \\n                           Example:Unable to find specified patient.",
+      "target" : ""
+    },
+    {
+      "id" : "!!I@definition",
+      "source" : "Definition: The message relates to an issue which has no bearing on the successful processing of the request.  Information issues cannot be overridden by specifying a management.\\r\\n\\n                        \\n                           Example: A Patient's coverage will expire in 5 days.",
+      "target" : ""
+    },
+    {
+      "id" : "!!W@definition",
+      "source" : "Definition: The message relates to an issue which cannot prevent the successful processing of a request, but which could result in the processing not having the ideal or intended effect.  Managing a warning issue is not required for successful processing, but will suppress the warning from being raised. \\r\\n\\n                        \\n                           Example:\\n                        \\r\\n\\n                        Unexpected additional repetitions of phone number have been ignored.",
+      "target" : ""
+    }]
+  }]
+}

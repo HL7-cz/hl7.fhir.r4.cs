@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-devicealert-activationState",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "on",
+      "source" : "On",
+      "target" : ""
+    },
+    {
+      "id" : "on@definition",
+      "source" : "The signal will be announciated during an alert condition",
+      "target" : ""
+    },
+    {
+      "id" : "off",
+      "source" : "Off",
+      "target" : ""
+    },
+    {
+      "id" : "off@definition",
+      "source" : "The signal will not be announciated during an alert condition",
+      "target" : ""
+    },
+    {
+      "id" : "paused",
+      "source" : "Paused",
+      "target" : ""
+    },
+    {
+      "id" : "paused@definition",
+      "source" : "Annunciation of the signal during an alert condition has been suppressed temporarily",
+      "target" : ""
+    }]
+  }]
+}

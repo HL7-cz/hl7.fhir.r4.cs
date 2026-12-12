@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-concept-subsumption-outcome",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "equivalent",
+      "source" : "Equivalent",
+      "target" : ""
+    },
+    {
+      "id" : "equivalent@definition",
+      "source" : "The two concepts are equivalent (have the same properties).",
+      "target" : ""
+    },
+    {
+      "id" : "subsumes",
+      "source" : "Subsumes",
+      "target" : ""
+    },
+    {
+      "id" : "subsumes@definition",
+      "source" : "Coding/code \"A\" subsumes Coding/code \"B\" (e.g. B has all the properties A has, and some of it's own).",
+      "target" : ""
+    },
+    {
+      "id" : "subsumed-by",
+      "source" : "Subsumed-By",
+      "target" : ""
+    },
+    {
+      "id" : "subsumed-by@definition",
+      "source" : "Coding/code \"A\" is subsumed by Coding/code \"B\" (e.g. A has all the properties B has, and some of it's own).",
+      "target" : ""
+    },
+    {
+      "id" : "not-subsumed",
+      "source" : "Not-Subsumed",
+      "target" : ""
+    },
+    {
+      "id" : "not-subsumed@definition",
+      "source" : "Coding/code \"A\" and Coding/code \"B\" are disjoint (e.g. each has propeties that the other doesn't have).",
+      "target" : ""
+    }]
+  }]
+}

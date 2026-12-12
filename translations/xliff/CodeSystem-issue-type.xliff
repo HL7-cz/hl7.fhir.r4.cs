@@ -1,0 +1,256 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-issue-type" original="Resource CodeSystem-issue-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-issue-type" resname="invalid">
+        <source>Invalid Content</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="invalid@definition">
+        <source>Content invalid against the specification or a profile.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="structure">
+        <source>Structural Issue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="structure@definition">
+        <source>A structural issue in the content such as wrong namespace, unable to parse the content completely, invalid syntax, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="required">
+        <source>Required element missing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="required@definition">
+        <source>A required element is missing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="value">
+        <source>Element value invalid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="value@definition">
+        <source>An element or header value is invalid.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="invariant">
+        <source>Validation rule failed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="invariant@definition">
+        <source>A content validation rule failed - e.g. a schematron rule.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="security">
+        <source>Security Problem</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="security@definition">
+        <source>An authentication/authorization/permissions issue of some kind.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="login">
+        <source>Login Required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="login@definition">
+        <source>The client needs to initiate an authentication process.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="unknown">
+        <source>Unknown User</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="unknown@definition">
+        <source>The user or system was not able to be authenticated (either there is no process, or the proferred token is unacceptable).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="expired">
+        <source>Session Expired</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="expired@definition">
+        <source>User session expired; a login may be required.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="forbidden">
+        <source>Forbidden</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="forbidden@definition">
+        <source>The user does not have the rights to perform this action.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="suppressed">
+        <source>Information  Suppressed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="suppressed@definition">
+        <source>Some information was not or might not have been returned due to business rules, consent or privacy rules, or access permission constraints.  This information may be accessible through alternate processes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="processing">
+        <source>Processing Failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="processing@definition">
+        <source>Processing issues. These are expected to be final e.g. there is no point resubmitting the same content unchanged.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="not-supported">
+        <source>Content not supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="not-supported@definition">
+        <source>The interaction, operation, resource or profile is not supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="duplicate">
+        <source>Duplicate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="duplicate@definition">
+        <source>An attempt was made to create a duplicate record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="multiple-matches">
+        <source>Multiple Matches</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="multiple-matches@definition">
+        <source>Multiple matching records were found when the operation required only one match.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="not-found">
+        <source>Not Found</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="not-found@definition">
+        <source>The reference provided was not found. In a pure RESTful environment, this would be an HTTP 404 error, but this code may be used where the content is not found further into the application architecture.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="deleted">
+        <source>Deleted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="deleted@definition">
+        <source>The reference pointed to content (usually a resource) that has been deleted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="too-long">
+        <source>Content Too Long</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="too-long@definition">
+        <source>Provided content is too long (typically, this is a denial of service protection type of error).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="code-invalid">
+        <source>Invalid Code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="code-invalid@definition">
+        <source>The code or system could not be understood, or it was not valid in the context of a particular ValueSet.code.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="extension">
+        <source>Unacceptable Extension</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="extension@definition">
+        <source>An extension was found that was not acceptable, could not be resolved, or a modifierExtension was not recognized.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="too-costly">
+        <source>Operation Too Costly</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="too-costly@definition">
+        <source>The operation was stopped to protect server resources; e.g. a request for a value set expansion on all of SNOMED CT.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="business-rule">
+        <source>Business Rule Violation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="business-rule@definition">
+        <source>The content/operation failed to pass some business rule and so could not proceed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="conflict">
+        <source>Edit Version Conflict</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="conflict@definition">
+        <source>Content could not be accepted because of an edit conflict (i.e. version aware updates). (In a pure RESTful environment, this would be an HTTP 409 error, but this code may be used where the conflict is discovered further into the application architecture.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="transient">
+        <source>Transient Issue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="transient@definition">
+        <source>Transient processing issues. The system receiving the message may be able to resubmit the same content once an underlying issue is resolved.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="lock-error">
+        <source>Lock Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="lock-error@definition">
+        <source>A resource/record locking failure (usually in an underlying database).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="no-store">
+        <source>No Store Available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="no-store@definition">
+        <source>The persistent store is unavailable; e.g. the database is down for maintenance or similar action, and the interaction or operation cannot be processed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="exception">
+        <source>Exception</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="exception@definition">
+        <source>An unexpected internal error has occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="timeout">
+        <source>Timeout</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="timeout@definition">
+        <source>An internal timeout has occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="incomplete">
+        <source>Incomplete Results</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="incomplete@definition">
+        <source>Not all data sources typically accessed could be reached or responded in time, so the returned information might not be complete (applies to search interactions and some operations).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="throttled">
+        <source>Throttled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="throttled@definition">
+        <source>The system is not prepared to handle this request due to load management.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="informational">
+        <source>Informational Note</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-type" resname="informational@definition">
+        <source>A message unrelated to the processing success of the completed operation (examples of the latter include things like reminders of password expiry, system maintenance times, etc.).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

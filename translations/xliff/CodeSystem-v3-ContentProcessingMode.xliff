@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ContentProcessingMode" original="Resource CodeSystem-v3-ContentProcessingMode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ContentProcessingMode" resname="SEQL">
+        <source>Sequential</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ContentProcessingMode" resname="SEQL@definition">
+        <source>**Description:**The content should be processed in a sequential fashion.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ContentProcessingMode" resname="UNOR">
+        <source>Unordered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ContentProcessingMode" resname="UNOR@definition">
+        <source>**Description:**The content may be processed in any order.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ContentProcessingMode" resname="!!SEQL@definition">
+        <source>Description:The content should be processed in a sequential fashion.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ContentProcessingMode" resname="!!UNOR@definition">
+        <source>Description:The content may be processed in any order.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

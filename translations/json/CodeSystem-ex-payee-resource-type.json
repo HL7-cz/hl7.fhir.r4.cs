@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-ex-payee-resource-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "organization",
+      "source" : "Organization",
+      "target" : ""
+    },
+    {
+      "id" : "organization@definition",
+      "source" : "Organization resource.",
+      "target" : ""
+    },
+    {
+      "id" : "patient",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "patient@definition",
+      "source" : "Patient resource.",
+      "target" : ""
+    },
+    {
+      "id" : "practitioner",
+      "source" : "Practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "practitioner@definition",
+      "source" : "Practitioner resource.",
+      "target" : ""
+    },
+    {
+      "id" : "relatedperson",
+      "source" : "RelatedPerson",
+      "target" : ""
+    },
+    {
+      "id" : "relatedperson@definition",
+      "source" : "RelatedPerson resource.",
+      "target" : ""
+    }]
+  }]
+}

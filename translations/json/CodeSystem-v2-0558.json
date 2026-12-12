@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0558",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PT",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "PT@definition",
+      "source" : "Patient",
+      "target" : null
+    },
+    {
+      "id" : "FM",
+      "source" : "Family Member",
+      "target" : ""
+    },
+    {
+      "id" : "FM@definition",
+      "source" : "Family Member",
+      "target" : null
+    },
+    {
+      "id" : "SB",
+      "source" : "Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "SB@definition",
+      "source" : "Subscriber",
+      "target" : null
+    },
+    {
+      "id" : "GT",
+      "source" : "Guarantor",
+      "target" : ""
+    },
+    {
+      "id" : "GT@definition",
+      "source" : "Guarantor",
+      "target" : null
+    }]
+  }]
+}

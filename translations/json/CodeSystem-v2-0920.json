@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v2-0920",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "P",
+      "source" : "Preferred",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Preferred",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Alternate",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Alternate",
+      "target" : null
+    },
+    {
+      "id" : "!!A@codesystem-concept-comments",
+      "source" : "This is a specimen that is acceptable as a replacement for a preferred specimen.  In the following field (OM4-17), the sequence number of the preferred specimen must be messaged.",
+      "target" : ""
+    },
+    {
+      "id" : "!!P@codesystem-concept-comments",
+      "source" : "This specimen is Preferred for all attributes (Container and Additive) identified in the OM4 segment.",
+      "target" : ""
+    }]
+  }]
+}

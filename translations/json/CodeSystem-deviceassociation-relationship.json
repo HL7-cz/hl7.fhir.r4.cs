@@ -1,0 +1,217 @@
+{
+  "id" : "CodeSystem-deviceassociation-relationship",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "used-by",
+      "source" : "Used By",
+      "target" : ""
+    },
+    {
+      "id" : "used-by@definition",
+      "source" : "The device is used by the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "assigned-to",
+      "source" : "Assigned To",
+      "target" : ""
+    },
+    {
+      "id" : "assigned-to@definition",
+      "source" : "The device is assigned to the referenced subject for use or responsibility.",
+      "target" : ""
+    },
+    {
+      "id" : "leased-by",
+      "source" : "Leased By",
+      "target" : ""
+    },
+    {
+      "id" : "leased-by@definition",
+      "source" : "The device is leased by the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "worn-by",
+      "source" : "Worn By",
+      "target" : ""
+    },
+    {
+      "id" : "worn-by@definition",
+      "source" : "The device is worn by the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "carried-by",
+      "source" : "Carried By",
+      "target" : ""
+    },
+    {
+      "id" : "carried-by@definition",
+      "source" : "The device is carried by the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "monitored-by",
+      "source" : "Monitored By",
+      "target" : ""
+    },
+    {
+      "id" : "monitored-by@definition",
+      "source" : "The device is monitored by the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "implanted-in",
+      "source" : "Implanted In",
+      "target" : ""
+    },
+    {
+      "id" : "implanted-in@definition",
+      "source" : "The device is implanted in the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "attached-to",
+      "source" : "Attached To",
+      "target" : ""
+    },
+    {
+      "id" : "attached-to@definition",
+      "source" : "The device is physically attached to the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "installed-at",
+      "source" : "Installed At",
+      "target" : ""
+    },
+    {
+      "id" : "installed-at@definition",
+      "source" : "The device is installed at the referenced location.",
+      "target" : ""
+    },
+    {
+      "id" : "located-at",
+      "source" : "Located At",
+      "target" : ""
+    },
+    {
+      "id" : "located-at@definition",
+      "source" : "The device is located at the referenced location.",
+      "target" : ""
+    },
+    {
+      "id" : "stored-at",
+      "source" : "Stored At",
+      "target" : ""
+    },
+    {
+      "id" : "stored-at@definition",
+      "source" : "The device is stored at the referenced location.",
+      "target" : ""
+    },
+    {
+      "id" : "connected-to",
+      "source" : "Connected To",
+      "target" : ""
+    },
+    {
+      "id" : "connected-to@definition",
+      "source" : "The device is connected to the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "controls",
+      "source" : "Controls",
+      "target" : ""
+    },
+    {
+      "id" : "controls@definition",
+      "source" : "The device controls the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "programs",
+      "source" : "Programs",
+      "target" : ""
+    },
+    {
+      "id" : "programs@definition",
+      "source" : "The device programs the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "calibrates",
+      "source" : "Calibrates",
+      "target" : ""
+    },
+    {
+      "id" : "calibrates@definition",
+      "source" : "The device calibrates the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "maintains",
+      "source" : "Maintains",
+      "target" : ""
+    },
+    {
+      "id" : "maintains@definition",
+      "source" : "The device maintains the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "powers",
+      "source" : "Powers",
+      "target" : ""
+    },
+    {
+      "id" : "powers@definition",
+      "source" : "The device supplies power to the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "communicates-with",
+      "source" : "Communicates With",
+      "target" : ""
+    },
+    {
+      "id" : "communicates-with@definition",
+      "source" : "The device communicates with the referenced device or entity.",
+      "target" : ""
+    },
+    {
+      "id" : "managed-by",
+      "source" : "Managed By",
+      "target" : ""
+    },
+    {
+      "id" : "managed-by@definition",
+      "source" : "The device is managed by the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "in-custody-of",
+      "source" : "In Custody Of",
+      "target" : ""
+    },
+    {
+      "id" : "in-custody-of@definition",
+      "source" : "The device is in the custody of the referenced subject.",
+      "target" : ""
+    },
+    {
+      "id" : "maintained-by",
+      "source" : "Maintained By",
+      "target" : ""
+    },
+    {
+      "id" : "maintained-by@definition",
+      "source" : "The device is maintained by the referenced subject.",
+      "target" : ""
+    }]
+  }]
+}

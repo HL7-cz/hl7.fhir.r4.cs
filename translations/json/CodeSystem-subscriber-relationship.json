@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-subscriber-relationship",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "child",
+      "source" : "Child",
+      "target" : ""
+    },
+    {
+      "id" : "child@definition",
+      "source" : "The Beneficiary is a child of the Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "parent",
+      "source" : "Parent",
+      "target" : ""
+    },
+    {
+      "id" : "parent@definition",
+      "source" : "The Beneficiary is a parent of the Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "spouse",
+      "source" : "Spouse",
+      "target" : ""
+    },
+    {
+      "id" : "spouse@definition",
+      "source" : "The Beneficiary is a spouse or equivalent of the Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "common",
+      "source" : "Common Law Spouse",
+      "target" : ""
+    },
+    {
+      "id" : "common@definition",
+      "source" : "The Beneficiary is a common law spouse or equivalent of the Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "The Beneficiary has some other relationship the Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "self",
+      "source" : "Self",
+      "target" : ""
+    },
+    {
+      "id" : "self@definition",
+      "source" : "The Beneficiary is the Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "injured",
+      "source" : "Injured Party",
+      "target" : ""
+    },
+    {
+      "id" : "injured@definition",
+      "source" : "The Beneficiary is covered under insurance of the subscriber due to an injury.",
+      "target" : ""
+    }]
+  }]
+}

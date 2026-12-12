@@ -1,0 +1,191 @@
+
+# null
+#: unknown
+msgid "Unknown"
+msgstr ""
+
+# null
+#: unknown@definition
+msgid "The value is expected to exist but is not known."
+msgstr ""
+
+# null
+#: asked-unknown
+msgid "Asked But Unknown"
+msgstr ""
+
+# null
+#: asked-unknown@definition
+msgid "The source was asked but does not know the value."
+msgstr ""
+
+# null
+#: temp-unknown
+msgid "Temporarily Unknown"
+msgstr ""
+
+# null
+#: temp-unknown@definition
+msgid "There is reason to expect (from the workflow) that the value may become known."
+msgstr ""
+
+# null
+#: not-asked
+msgid "Not Asked"
+msgstr ""
+
+# null
+#: not-asked@definition
+msgid "The workflow didn't lead to this value being known."
+msgstr ""
+
+# null
+#: asked-declined
+msgid "Asked But Declined"
+msgstr ""
+
+# null
+#: asked-declined@definition
+msgid "The source was asked but declined to answer."
+msgstr ""
+
+# null
+#: masked
+msgid "Masked"
+msgstr ""
+
+# null
+#: masked@definition
+msgid "The information is not available due to security, privacy or related reasons."
+msgstr ""
+
+# null
+#: not-applicable
+msgid "Not Applicable"
+msgstr ""
+
+# null
+#: not-applicable@definition
+msgid "There is no proper value for this element (e.g. last menstrual period for a male)."
+msgstr ""
+
+# null
+#: unsupported
+msgid "Unsupported"
+msgstr ""
+
+# null
+#: unsupported@definition
+msgid "The source system wasn't capable of supporting this element."
+msgstr ""
+
+# null
+#: as-text
+msgid "As Text"
+msgstr ""
+
+# null
+#: as-text@definition
+msgid "The content of the data is represented in the resource narrative."
+msgstr ""
+
+# null
+#: error
+msgid "Error"
+msgstr ""
+
+# null
+#: error@definition
+msgid "Some system or workflow process error means that the information is not available."
+msgstr ""
+
+# null
+#: not-a-number
+msgid "Not a Number (NaN)"
+msgstr ""
+
+# null
+#: not-a-number@definition
+msgid "The numeric value is undefined or unrepresentable due to a floating point processing error."
+msgstr ""
+
+# null
+#: negative-infinity
+msgid "Negative Infinity (NINF)"
+msgstr ""
+
+# null (!!when last translated was: The numeric value is excessively low and unrepresentable due to a floating point processing error.)
+#: negative-infinity@definition
+msgid "The numeric value is excessively low and unrepresentable due to a floating point processing        error."
+msgstr "!!"
+
+# null
+#: positive-infinity
+msgid "Positive Infinity (PINF)"
+msgstr ""
+
+# null (!!when last translated was: The numeric value is excessively high and unrepresentable due to a floating point processing error.)
+#: positive-infinity@definition
+msgid "The numeric value is excessively high and unrepresentable due to a floating point processing        error."
+msgstr "!!"
+
+# null
+#: not-performed
+msgid "Not Performed"
+msgstr ""
+
+# null
+#: not-performed@definition
+msgid "The value is not available because the observation procedure (test, etc.) was not performed."
+msgstr ""
+
+# null
+#: not-permitted
+msgid "Not Permitted"
+msgstr ""
+
+# null
+#: not-permitted@definition
+msgid "The value is not permitted in this context (e.g. due to profiles, or the base data types)."
+msgstr ""
+
+# null
+#: !!masked@codesystem-concept-comments
+msgid "Using \"masked\" may be breach of security or confidentiality, but there are times when its use is required to support alternate workflows for gaining access to denied information."
+msgstr ""
+
+# null
+#: !!as-text@codesystem-concept-comments
+msgid "It may be linked by internal references (e.g. xml:id). This usually implies that the value could not be represented in the correct format - this may be due to system limitations, or this particular data value."
+msgstr ""
+
+# null
+#: !!not-a-number@codesystem-concept-comments
+msgid "This is sometimes an output value from measuring devices."
+msgstr ""
+
+# null
+#: !!negative-infinity@definition
+msgid "The numeric value is excessively low and unrepresentable due to a floating point processing error."
+msgstr ""
+
+# null
+#: !!negative-infinity@codesystem-concept-comments
+msgid "This is sometimes an output value from measuring devices."
+msgstr ""
+
+# null
+#: !!positive-infinity@definition
+msgid "The numeric value is excessively high and unrepresentable due to a floating point processing error."
+msgstr ""
+
+# null
+#: !!positive-infinity@codesystem-concept-comments
+msgid "This is sometimes an output value from measuring devices."
+msgstr ""
+
+# null
+#: !!not-permitted@codesystem-concept-comments
+msgid "This is most often associated with required bindings that do not include the actual code used, but may be used with other data types."
+msgstr ""
+

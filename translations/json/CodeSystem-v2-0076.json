@@ -1,0 +1,2327 @@
+{
+  "id" : "CodeSystem-v2-0076",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ACK",
+      "source" : "General acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ACK@definition",
+      "source" : "General acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ADR",
+      "source" : "ADT response",
+      "target" : ""
+    },
+    {
+      "id" : "ADR@definition",
+      "source" : "ADT response",
+      "target" : null
+    },
+    {
+      "id" : "ARD",
+      "source" : "Ancillary RPT (display) (for backward compatibility only)",
+      "target" : ""
+    },
+    {
+      "id" : "ARD@definition",
+      "source" : "Ancillary RPT (display) (for backward compatibility only)",
+      "target" : null
+    },
+    {
+      "id" : "ADT",
+      "source" : "ADT message",
+      "target" : ""
+    },
+    {
+      "id" : "ADT@definition",
+      "source" : "ADT message",
+      "target" : null
+    },
+    {
+      "id" : "BAR",
+      "source" : "Add/change billing account",
+      "target" : ""
+    },
+    {
+      "id" : "BAR@definition",
+      "source" : "Add/change billing account",
+      "target" : null
+    },
+    {
+      "id" : "BPS",
+      "source" : "Blood product dispense status message",
+      "target" : ""
+    },
+    {
+      "id" : "BPS@definition",
+      "source" : "Blood product dispense status message",
+      "target" : null
+    },
+    {
+      "id" : "CNQ",
+      "source" : "Cancel query",
+      "target" : ""
+    },
+    {
+      "id" : "CNQ@definition",
+      "source" : "Cancel query",
+      "target" : null
+    },
+    {
+      "id" : "BRP",
+      "source" : "Blood product dispense status acknowledgement message",
+      "target" : ""
+    },
+    {
+      "id" : "BRP@definition",
+      "source" : "Blood product dispense status acknowledgement message",
+      "target" : null
+    },
+    {
+      "id" : "BRT",
+      "source" : "Blood product transfusion/disposition acknowledgement message",
+      "target" : ""
+    },
+    {
+      "id" : "BRT@definition",
+      "source" : "Blood product transfusion/disposition acknowledgement message",
+      "target" : null
+    },
+    {
+      "id" : "BTS",
+      "source" : "Blood product transfusion/disposition message",
+      "target" : ""
+    },
+    {
+      "id" : "BTS@definition",
+      "source" : "Blood product transfusion/disposition message",
+      "target" : null
+    },
+    {
+      "id" : "CCF",
+      "source" : "Collaborative Care Fetch",
+      "target" : ""
+    },
+    {
+      "id" : "CCF@definition",
+      "source" : "Collaborative Care Fetch",
+      "target" : null
+    },
+    {
+      "id" : "CCI",
+      "source" : "Collaborative Care Information",
+      "target" : ""
+    },
+    {
+      "id" : "CCI@definition",
+      "source" : "Collaborative Care Information",
+      "target" : null
+    },
+    {
+      "id" : "CCM",
+      "source" : "Collaborative Care Message",
+      "target" : ""
+    },
+    {
+      "id" : "CCM@definition",
+      "source" : "Collaborative Care Message",
+      "target" : null
+    },
+    {
+      "id" : "CCQ",
+      "source" : "Collaborative Care Referral",
+      "target" : ""
+    },
+    {
+      "id" : "CCQ@definition",
+      "source" : "Collaborative Care Referral",
+      "target" : null
+    },
+    {
+      "id" : "ERQ",
+      "source" : "Event replay query",
+      "target" : ""
+    },
+    {
+      "id" : "ERQ@definition",
+      "source" : "Event replay query",
+      "target" : null
+    },
+    {
+      "id" : "CCU",
+      "source" : "Collaborative Care Referral",
+      "target" : ""
+    },
+    {
+      "id" : "CCU@definition",
+      "source" : "Collaborative Care Referral",
+      "target" : null
+    },
+    {
+      "id" : "CQU",
+      "source" : "Collaborative Care Referral",
+      "target" : ""
+    },
+    {
+      "id" : "CQU@definition",
+      "source" : "Collaborative Care Referral",
+      "target" : null
+    },
+    {
+      "id" : "CRM",
+      "source" : "Clinical study registration message",
+      "target" : ""
+    },
+    {
+      "id" : "CRM@definition",
+      "source" : "Clinical study registration message",
+      "target" : null
+    },
+    {
+      "id" : "CSU",
+      "source" : "Unsolicited study data message",
+      "target" : ""
+    },
+    {
+      "id" : "CSU@definition",
+      "source" : "Unsolicited study data message",
+      "target" : null
+    },
+    {
+      "id" : "EDR",
+      "source" : "Enhanced display response",
+      "target" : ""
+    },
+    {
+      "id" : "EDR@definition",
+      "source" : "Enhanced display response",
+      "target" : null
+    },
+    {
+      "id" : "DBC",
+      "source" : "Create Donor Record",
+      "target" : ""
+    },
+    {
+      "id" : "DBC@definition",
+      "source" : "Create Donor Record",
+      "target" : null
+    },
+    {
+      "id" : "EQQ",
+      "source" : "Embedded query language query",
+      "target" : ""
+    },
+    {
+      "id" : "EQQ@definition",
+      "source" : "Embedded query language query",
+      "target" : null
+    },
+    {
+      "id" : "DBU",
+      "source" : "Update Donor Record",
+      "target" : ""
+    },
+    {
+      "id" : "DBU@definition",
+      "source" : "Update Donor Record",
+      "target" : null
+    },
+    {
+      "id" : "ERP",
+      "source" : "Event replay response",
+      "target" : ""
+    },
+    {
+      "id" : "ERP@definition",
+      "source" : "Event replay response",
+      "target" : null
+    },
+    {
+      "id" : "DEL",
+      "source" : "Donor Eligibility",
+      "target" : ""
+    },
+    {
+      "id" : "DEL@definition",
+      "source" : "Donor Eligibility",
+      "target" : null
+    },
+    {
+      "id" : "DEO",
+      "source" : "Donor Eligibility Observation",
+      "target" : ""
+    },
+    {
+      "id" : "DEO@definition",
+      "source" : "Donor Eligibility Observation",
+      "target" : null
+    },
+    {
+      "id" : "DER",
+      "source" : "Donor Eligibility Request",
+      "target" : ""
+    },
+    {
+      "id" : "DER@definition",
+      "source" : "Donor Eligibility Request",
+      "target" : null
+    },
+    {
+      "id" : "DFT",
+      "source" : "Detail financial transactions",
+      "target" : ""
+    },
+    {
+      "id" : "DFT@definition",
+      "source" : "Detail financial transactions",
+      "target" : null
+    },
+    {
+      "id" : "DOC",
+      "source" : "Document response",
+      "target" : ""
+    },
+    {
+      "id" : "DOC@definition",
+      "source" : "Document response",
+      "target" : null
+    },
+    {
+      "id" : "DPR",
+      "source" : "Donation Procedure",
+      "target" : ""
+    },
+    {
+      "id" : "DPR@definition",
+      "source" : "Donation Procedure",
+      "target" : null
+    },
+    {
+      "id" : "DRC",
+      "source" : "Donor Request to Collect",
+      "target" : ""
+    },
+    {
+      "id" : "DRC@definition",
+      "source" : "Donor Request to Collect",
+      "target" : null
+    },
+    {
+      "id" : "DSR",
+      "source" : "Display response",
+      "target" : ""
+    },
+    {
+      "id" : "DSR@definition",
+      "source" : "Display response",
+      "target" : null
+    },
+    {
+      "id" : "MCF",
+      "source" : "Delayed Acknowledgment (Retained for backward compatibility only)",
+      "target" : ""
+    },
+    {
+      "id" : "MCF@definition",
+      "source" : "Delayed Acknowledgment (Retained for backward compatibility only)",
+      "target" : null
+    },
+    {
+      "id" : "EAC",
+      "source" : "Automated equipment command message",
+      "target" : ""
+    },
+    {
+      "id" : "EAC@definition",
+      "source" : "Automated equipment command message",
+      "target" : null
+    },
+    {
+      "id" : "EAN",
+      "source" : "Automated equipment notification message",
+      "target" : ""
+    },
+    {
+      "id" : "EAN@definition",
+      "source" : "Automated equipment notification message",
+      "target" : null
+    },
+    {
+      "id" : "EAR",
+      "source" : "Automated equipment response message",
+      "target" : ""
+    },
+    {
+      "id" : "EAR@definition",
+      "source" : "Automated equipment response message",
+      "target" : null
+    },
+    {
+      "id" : "EHC",
+      "source" : "Health Care Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "EHC@definition",
+      "source" : "Health Care Invoice",
+      "target" : null
+    },
+    {
+      "id" : "ESR",
+      "source" : "Automated equipment status update acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ESR@definition",
+      "source" : "Automated equipment status update acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ESU",
+      "source" : "Automated equipment status update message",
+      "target" : ""
+    },
+    {
+      "id" : "ESU@definition",
+      "source" : "Automated equipment status update message",
+      "target" : null
+    },
+    {
+      "id" : "INR",
+      "source" : "Automated equipment inventory request message",
+      "target" : ""
+    },
+    {
+      "id" : "INR@definition",
+      "source" : "Automated equipment inventory request message",
+      "target" : null
+    },
+    {
+      "id" : "INU",
+      "source" : "Automated equipment inventory update message",
+      "target" : ""
+    },
+    {
+      "id" : "INU@definition",
+      "source" : "Automated equipment inventory update message",
+      "target" : null
+    },
+    {
+      "id" : "LSR",
+      "source" : "Automated equipment log/service request message",
+      "target" : ""
+    },
+    {
+      "id" : "LSR@definition",
+      "source" : "Automated equipment log/service request message",
+      "target" : null
+    },
+    {
+      "id" : "LSU",
+      "source" : "Automated equipment log/service update message",
+      "target" : ""
+    },
+    {
+      "id" : "LSU@definition",
+      "source" : "Automated equipment log/service update message",
+      "target" : null
+    },
+    {
+      "id" : "MDM",
+      "source" : "Medical document management",
+      "target" : ""
+    },
+    {
+      "id" : "MDM@definition",
+      "source" : "Medical document management",
+      "target" : null
+    },
+    {
+      "id" : "MFD",
+      "source" : "Master files delayed application acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "MFD@definition",
+      "source" : "Master files delayed application acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "MFK",
+      "source" : "Master files application acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "MFK@definition",
+      "source" : "Master files application acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "MFN",
+      "source" : "Master files notification",
+      "target" : ""
+    },
+    {
+      "id" : "MFN@definition",
+      "source" : "Master files notification",
+      "target" : null
+    },
+    {
+      "id" : "MFQ",
+      "source" : "Master files query",
+      "target" : ""
+    },
+    {
+      "id" : "MFQ@definition",
+      "source" : "Master files query",
+      "target" : null
+    },
+    {
+      "id" : "MFR",
+      "source" : "Master files response",
+      "target" : ""
+    },
+    {
+      "id" : "MFR@definition",
+      "source" : "Master files response",
+      "target" : null
+    },
+    {
+      "id" : "NMD",
+      "source" : "Application management data message",
+      "target" : ""
+    },
+    {
+      "id" : "NMD@definition",
+      "source" : "Application management data message",
+      "target" : null
+    },
+    {
+      "id" : "NMQ",
+      "source" : "Application management query message",
+      "target" : ""
+    },
+    {
+      "id" : "NMQ@definition",
+      "source" : "Application management query message",
+      "target" : null
+    },
+    {
+      "id" : "NMR",
+      "source" : "Application management response message",
+      "target" : ""
+    },
+    {
+      "id" : "NMR@definition",
+      "source" : "Application management response message",
+      "target" : null
+    },
+    {
+      "id" : "OMB",
+      "source" : "Blood product order message",
+      "target" : ""
+    },
+    {
+      "id" : "OMB@definition",
+      "source" : "Blood product order message",
+      "target" : null
+    },
+    {
+      "id" : "OMD",
+      "source" : "Dietary order",
+      "target" : ""
+    },
+    {
+      "id" : "OMD@definition",
+      "source" : "Dietary order",
+      "target" : null
+    },
+    {
+      "id" : "OMG",
+      "source" : "General clinical order message",
+      "target" : ""
+    },
+    {
+      "id" : "OMG@definition",
+      "source" : "General clinical order message",
+      "target" : null
+    },
+    {
+      "id" : "OMI",
+      "source" : "Imaging order",
+      "target" : ""
+    },
+    {
+      "id" : "OMI@definition",
+      "source" : "Imaging order",
+      "target" : null
+    },
+    {
+      "id" : "ROC",
+      "source" : "Request clinical information",
+      "target" : ""
+    },
+    {
+      "id" : "ROC@definition",
+      "source" : "Request clinical information",
+      "target" : null
+    },
+    {
+      "id" : "ROD",
+      "source" : "Request pateint demographics",
+      "target" : ""
+    },
+    {
+      "id" : "ROD@definition",
+      "source" : "Request pateint demographics",
+      "target" : null
+    },
+    {
+      "id" : "OML",
+      "source" : "Laboratory order message",
+      "target" : ""
+    },
+    {
+      "id" : "OML@definition",
+      "source" : "Laboratory order message",
+      "target" : null
+    },
+    {
+      "id" : "OMN",
+      "source" : "Non-stock requisition order message",
+      "target" : ""
+    },
+    {
+      "id" : "OMN@definition",
+      "source" : "Non-stock requisition order message",
+      "target" : null
+    },
+    {
+      "id" : "OMP",
+      "source" : "Pharmacy/treatment order message",
+      "target" : ""
+    },
+    {
+      "id" : "OMP@definition",
+      "source" : "Pharmacy/treatment order message",
+      "target" : null
+    },
+    {
+      "id" : "OMQ",
+      "source" : "General order message with document payload",
+      "target" : ""
+    },
+    {
+      "id" : "OMQ@definition",
+      "source" : "General order message with document payload",
+      "target" : null
+    },
+    {
+      "id" : "OMS",
+      "source" : "Stock requisition order message",
+      "target" : ""
+    },
+    {
+      "id" : "OMS@definition",
+      "source" : "Stock requisition order message",
+      "target" : null
+    },
+    {
+      "id" : "OPL",
+      "source" : "Population/Location-Based Laboratory Order Message",
+      "target" : ""
+    },
+    {
+      "id" : "OPL@definition",
+      "source" : "Population/Location-Based Laboratory Order Message",
+      "target" : null
+    },
+    {
+      "id" : "OPR",
+      "source" : "Population/Location-Based Laboratory Order Acknowledgment Message",
+      "target" : ""
+    },
+    {
+      "id" : "OPR@definition",
+      "source" : "Population/Location-Based Laboratory Order Acknowledgment Message",
+      "target" : null
+    },
+    {
+      "id" : "OPU",
+      "source" : "Unsolicited Population/Location-Based Laboratory Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "OPU@definition",
+      "source" : "Unsolicited Population/Location-Based Laboratory Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "ORA",
+      "source" : "Observation Report Acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "ORA@definition",
+      "source" : "Observation Report Acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "ORB",
+      "source" : "Blood product order acknowledgement message",
+      "target" : ""
+    },
+    {
+      "id" : "ORB@definition",
+      "source" : "Blood product order acknowledgement message",
+      "target" : null
+    },
+    {
+      "id" : "ORD",
+      "source" : "Dietary order acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ORD@definition",
+      "source" : "Dietary order acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ORF",
+      "source" : "Query for results of observation",
+      "target" : ""
+    },
+    {
+      "id" : "ORF@definition",
+      "source" : "Query for results of observation",
+      "target" : null
+    },
+    {
+      "id" : "ORG",
+      "source" : "General clinical order acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ORG@definition",
+      "source" : "General clinical order acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ORI",
+      "source" : "Imaging order acknowledgement message",
+      "target" : ""
+    },
+    {
+      "id" : "ORI@definition",
+      "source" : "Imaging order acknowledgement message",
+      "target" : null
+    },
+    {
+      "id" : "ORL",
+      "source" : "Laboratory acknowledgment message (unsolicited)",
+      "target" : ""
+    },
+    {
+      "id" : "ORL@definition",
+      "source" : "Laboratory acknowledgment message (unsolicited)",
+      "target" : null
+    },
+    {
+      "id" : "ORM",
+      "source" : "Pharmacy/treatment order message",
+      "target" : ""
+    },
+    {
+      "id" : "ORM@definition",
+      "source" : "Pharmacy/treatment order message",
+      "target" : null
+    },
+    {
+      "id" : "ORN",
+      "source" : "Non-stock requisition - General order acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ORN@definition",
+      "source" : "Non-stock requisition - General order acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ORP",
+      "source" : "Pharmacy/treatment order acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ORP@definition",
+      "source" : "Pharmacy/treatment order acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ORR",
+      "source" : "General order response message response to any ORM",
+      "target" : ""
+    },
+    {
+      "id" : "ORR@definition",
+      "source" : "General order response message response to any ORM",
+      "target" : null
+    },
+    {
+      "id" : "ORS",
+      "source" : "Stock requisition - Order acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "ORS@definition",
+      "source" : "Stock requisition - Order acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "ORU",
+      "source" : "Unsolicited transmission of an observation message",
+      "target" : ""
+    },
+    {
+      "id" : "ORU@definition",
+      "source" : "Unsolicited transmission of an observation message",
+      "target" : null
+    },
+    {
+      "id" : "ORX",
+      "source" : "General Order Message with Document Payload Acknowledgement",
+      "target" : ""
+    },
+    {
+      "id" : "ORX@definition",
+      "source" : "General Order Message with Document Payload Acknowledgement",
+      "target" : null
+    },
+    {
+      "id" : "OSM",
+      "source" : "Specimen Shipment Message",
+      "target" : ""
+    },
+    {
+      "id" : "OSM@definition",
+      "source" : "Specimen Shipment Message",
+      "target" : null
+    },
+    {
+      "id" : "OSQ",
+      "source" : "Query response for order status",
+      "target" : ""
+    },
+    {
+      "id" : "OSQ@definition",
+      "source" : "Query response for order status",
+      "target" : null
+    },
+    {
+      "id" : "OSR",
+      "source" : "Query response for order status",
+      "target" : ""
+    },
+    {
+      "id" : "OSR@definition",
+      "source" : "Query response for order status",
+      "target" : null
+    },
+    {
+      "id" : "OSU",
+      "source" : "Order status update",
+      "target" : ""
+    },
+    {
+      "id" : "OSU@definition",
+      "source" : "Order status update",
+      "target" : null
+    },
+    {
+      "id" : "OUL",
+      "source" : "Unsolicited laboratory observation message",
+      "target" : ""
+    },
+    {
+      "id" : "OUL@definition",
+      "source" : "Unsolicited laboratory observation message",
+      "target" : null
+    },
+    {
+      "id" : "PEX",
+      "source" : "Product experience message",
+      "target" : ""
+    },
+    {
+      "id" : "PEX@definition",
+      "source" : "Product experience message",
+      "target" : null
+    },
+    {
+      "id" : "PGL",
+      "source" : "Patient goal message",
+      "target" : ""
+    },
+    {
+      "id" : "PGL@definition",
+      "source" : "Patient goal message",
+      "target" : null
+    },
+    {
+      "id" : "PIN",
+      "source" : "Patient insurance information",
+      "target" : ""
+    },
+    {
+      "id" : "PIN@definition",
+      "source" : "Patient insurance information",
+      "target" : null
+    },
+    {
+      "id" : "PMU",
+      "source" : "Add personnel record",
+      "target" : ""
+    },
+    {
+      "id" : "PMU@definition",
+      "source" : "Add personnel record",
+      "target" : null
+    },
+    {
+      "id" : "PPG",
+      "source" : "Patient pathway message (goal-oriented)",
+      "target" : ""
+    },
+    {
+      "id" : "PPG@definition",
+      "source" : "Patient pathway message (goal-oriented)",
+      "target" : null
+    },
+    {
+      "id" : "PPP",
+      "source" : "Patient pathway message (problem-oriented)",
+      "target" : ""
+    },
+    {
+      "id" : "PPP@definition",
+      "source" : "Patient pathway message (problem-oriented)",
+      "target" : null
+    },
+    {
+      "id" : "PPR",
+      "source" : "Patient problem message",
+      "target" : ""
+    },
+    {
+      "id" : "PPR@definition",
+      "source" : "Patient problem message",
+      "target" : null
+    },
+    {
+      "id" : "PPT",
+      "source" : "Patient pathway goal-oriented response",
+      "target" : ""
+    },
+    {
+      "id" : "PPT@definition",
+      "source" : "Patient pathway goal-oriented response",
+      "target" : null
+    },
+    {
+      "id" : "PPV",
+      "source" : "Patient goal response",
+      "target" : ""
+    },
+    {
+      "id" : "PPV@definition",
+      "source" : "Patient goal response",
+      "target" : null
+    },
+    {
+      "id" : "PRR",
+      "source" : "Patient problem response",
+      "target" : ""
+    },
+    {
+      "id" : "PRR@definition",
+      "source" : "Patient problem response",
+      "target" : null
+    },
+    {
+      "id" : "PTR",
+      "source" : "Patient pathway problem-oriented response",
+      "target" : ""
+    },
+    {
+      "id" : "PTR@definition",
+      "source" : "Patient pathway problem-oriented response",
+      "target" : null
+    },
+    {
+      "id" : "QBP",
+      "source" : "Query by parameter",
+      "target" : ""
+    },
+    {
+      "id" : "QBP@definition",
+      "source" : "Query by parameter",
+      "target" : null
+    },
+    {
+      "id" : "QCK",
+      "source" : "Query general acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "QCK@definition",
+      "source" : "Deferred query",
+      "target" : null
+    },
+    {
+      "id" : "QCN",
+      "source" : "Cancel query",
+      "target" : ""
+    },
+    {
+      "id" : "QCN@definition",
+      "source" : "Cancel query",
+      "target" : null
+    },
+    {
+      "id" : "QRY",
+      "source" : "Query, original mode",
+      "target" : ""
+    },
+    {
+      "id" : "QRY@definition",
+      "source" : "Query, original mode",
+      "target" : null
+    },
+    {
+      "id" : "QSB",
+      "source" : "Create subscription",
+      "target" : ""
+    },
+    {
+      "id" : "QSB@definition",
+      "source" : "Create subscription",
+      "target" : null
+    },
+    {
+      "id" : "QSX",
+      "source" : "Cancel subscription/acknowledge message",
+      "target" : ""
+    },
+    {
+      "id" : "QSX@definition",
+      "source" : "Cancel subscription/acknowledge message",
+      "target" : null
+    },
+    {
+      "id" : "QVR",
+      "source" : "Query for previous events",
+      "target" : ""
+    },
+    {
+      "id" : "QVR@definition",
+      "source" : "Query for previous events",
+      "target" : null
+    },
+    {
+      "id" : "RAR",
+      "source" : "Pharmacy/treatment administration information",
+      "target" : ""
+    },
+    {
+      "id" : "RAR@definition",
+      "source" : "Pharmacy/treatment administration information",
+      "target" : null
+    },
+    {
+      "id" : "RAS",
+      "source" : "Pharmacy/treatment administration message",
+      "target" : ""
+    },
+    {
+      "id" : "RAS@definition",
+      "source" : "Pharmacy/treatment administration message",
+      "target" : null
+    },
+    {
+      "id" : "RCI",
+      "source" : "Return clinical information",
+      "target" : ""
+    },
+    {
+      "id" : "RCI@definition",
+      "source" : "Return clinical information",
+      "target" : null
+    },
+    {
+      "id" : "RCL",
+      "source" : "Return clinical list",
+      "target" : ""
+    },
+    {
+      "id" : "RCL@definition",
+      "source" : "Return clinical list",
+      "target" : null
+    },
+    {
+      "id" : "RQQ",
+      "source" : "Event replay query",
+      "target" : ""
+    },
+    {
+      "id" : "RQQ@definition",
+      "source" : "Event replay query",
+      "target" : null
+    },
+    {
+      "id" : "RDE",
+      "source" : "Pharmacy/treatment encoded order message",
+      "target" : ""
+    },
+    {
+      "id" : "RDE@definition",
+      "source" : "Pharmacy/treatment encoded order message",
+      "target" : null
+    },
+    {
+      "id" : "RDR",
+      "source" : "Pharmacy/treatment dispense information",
+      "target" : ""
+    },
+    {
+      "id" : "RDR@definition",
+      "source" : "Pharmacy/treatment dispense information",
+      "target" : null
+    },
+    {
+      "id" : "RDS",
+      "source" : "Pharmacy/treatment dispense message",
+      "target" : ""
+    },
+    {
+      "id" : "RDS@definition",
+      "source" : "Pharmacy/treatment dispense message",
+      "target" : null
+    },
+    {
+      "id" : "RDY",
+      "source" : "Display based response",
+      "target" : ""
+    },
+    {
+      "id" : "RDY@definition",
+      "source" : "Display based response",
+      "target" : null
+    },
+    {
+      "id" : "REF",
+      "source" : "Patient referral",
+      "target" : ""
+    },
+    {
+      "id" : "REF@definition",
+      "source" : "Patient referral",
+      "target" : null
+    },
+    {
+      "id" : "RER",
+      "source" : "Pharmacy/treatment encoded order information",
+      "target" : ""
+    },
+    {
+      "id" : "RER@definition",
+      "source" : "Pharmacy/treatment encoded order information",
+      "target" : null
+    },
+    {
+      "id" : "RGR",
+      "source" : "Pharmacy/treatment dose information",
+      "target" : ""
+    },
+    {
+      "id" : "RGR@definition",
+      "source" : "Pharmacy/treatment dose information",
+      "target" : null
+    },
+    {
+      "id" : "RGV",
+      "source" : "Pharmacy/treatment give message",
+      "target" : ""
+    },
+    {
+      "id" : "RGV@definition",
+      "source" : "Pharmacy/treatment give message",
+      "target" : null
+    },
+    {
+      "id" : "ROR",
+      "source" : "Pharmacy/treatment order response",
+      "target" : ""
+    },
+    {
+      "id" : "ROR@definition",
+      "source" : "Pharmacy/treatment order response",
+      "target" : null
+    },
+    {
+      "id" : "SPQ",
+      "source" : "Stored procedure request",
+      "target" : ""
+    },
+    {
+      "id" : "SPQ@definition",
+      "source" : "Stored procedure request",
+      "target" : null
+    },
+    {
+      "id" : "RPA",
+      "source" : "Return patient authorization",
+      "target" : ""
+    },
+    {
+      "id" : "RPA@definition",
+      "source" : "Return patient authorization",
+      "target" : null
+    },
+    {
+      "id" : "RPI",
+      "source" : "Return patient information",
+      "target" : ""
+    },
+    {
+      "id" : "RPI@definition",
+      "source" : "Return patient information",
+      "target" : null
+    },
+    {
+      "id" : "RPL",
+      "source" : "Return patient display list",
+      "target" : ""
+    },
+    {
+      "id" : "RPL@definition",
+      "source" : "Return patient display list",
+      "target" : null
+    },
+    {
+      "id" : "RPR",
+      "source" : "Return patient list",
+      "target" : ""
+    },
+    {
+      "id" : "RPR@definition",
+      "source" : "Return patient list",
+      "target" : null
+    },
+    {
+      "id" : "RQA",
+      "source" : "Request patient authorization",
+      "target" : ""
+    },
+    {
+      "id" : "RQA@definition",
+      "source" : "Request patient authorization",
+      "target" : null
+    },
+    {
+      "id" : "RQC",
+      "source" : "Request clinical information",
+      "target" : ""
+    },
+    {
+      "id" : "RQC@definition",
+      "source" : "Request clinical information",
+      "target" : null
+    },
+    {
+      "id" : "RQI",
+      "source" : "Request patient information",
+      "target" : ""
+    },
+    {
+      "id" : "RQI@definition",
+      "source" : "Request patient information",
+      "target" : null
+    },
+    {
+      "id" : "RQP",
+      "source" : "Request patient demographics",
+      "target" : ""
+    },
+    {
+      "id" : "RQP@definition",
+      "source" : "Request patient demographics",
+      "target" : null
+    },
+    {
+      "id" : "RRA",
+      "source" : "Pharmacy/treatment administration acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "RRA@definition",
+      "source" : "Pharmacy/treatment administration acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "RRD",
+      "source" : "Pharmacy/treatment dispense acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "RRD@definition",
+      "source" : "Pharmacy/treatment dispense acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "RRE",
+      "source" : "Pharmacy/treatment encoded order acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "RRE@definition",
+      "source" : "Pharmacy/treatment encoded order acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "RRG",
+      "source" : "Pharmacy/treatment give acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "RRG@definition",
+      "source" : "Pharmacy/treatment give acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "VQQ",
+      "source" : "Virtual table query",
+      "target" : ""
+    },
+    {
+      "id" : "VQQ@definition",
+      "source" : "Virtual table query",
+      "target" : null
+    },
+    {
+      "id" : "RRI",
+      "source" : "Return referral information",
+      "target" : ""
+    },
+    {
+      "id" : "RRI@definition",
+      "source" : "Return referral information",
+      "target" : null
+    },
+    {
+      "id" : "RSP",
+      "source" : "Segment pattern response",
+      "target" : ""
+    },
+    {
+      "id" : "RSP@definition",
+      "source" : "Segment pattern response",
+      "target" : null
+    },
+    {
+      "id" : "RTB",
+      "source" : "Tabular response",
+      "target" : ""
+    },
+    {
+      "id" : "RTB@definition",
+      "source" : "Tabular response",
+      "target" : null
+    },
+    {
+      "id" : "SCN",
+      "source" : "Notification of Anti-Microbial Device Cycle Data",
+      "target" : ""
+    },
+    {
+      "id" : "SCN@definition",
+      "source" : "Notification of Anti-Microbial Device Cycle Data",
+      "target" : null
+    },
+    {
+      "id" : "SDN",
+      "source" : "Notification of Anti-Microbial Device Data",
+      "target" : ""
+    },
+    {
+      "id" : "SDN@definition",
+      "source" : "Notification of Anti-Microbial Device Data",
+      "target" : null
+    },
+    {
+      "id" : "SDR",
+      "source" : "Sterilization anti-microbial device data request",
+      "target" : ""
+    },
+    {
+      "id" : "SDR@definition",
+      "source" : "Sterilization anti-microbial device data request",
+      "target" : null
+    },
+    {
+      "id" : "SET",
+      "source" : "Specimen Event Tracking",
+      "target" : null
+    },
+    {
+      "id" : "SET@definition",
+      "source" : "This message type is used to report how the specimen moves through its lifecycle from collection, identification, transport, acceptance or rejection, processing to storage and disposition.",
+      "target" : null
+    },
+    {
+      "id" : "SIU",
+      "source" : "Schedule information unsolicited",
+      "target" : ""
+    },
+    {
+      "id" : "SIU@definition",
+      "source" : "Schedule information unsolicited",
+      "target" : null
+    },
+    {
+      "id" : "SLN",
+      "source" : "Notification of New Sterilization Lot",
+      "target" : ""
+    },
+    {
+      "id" : "SLN@definition",
+      "source" : "Notification of New Sterilization Lot",
+      "target" : null
+    },
+    {
+      "id" : "SLR",
+      "source" : "Sterilization lot request",
+      "target" : ""
+    },
+    {
+      "id" : "SLR@definition",
+      "source" : "Sterilization lot request",
+      "target" : null
+    },
+    {
+      "id" : "SMD",
+      "source" : "Sterilization anti-microbial device cycle data request",
+      "target" : ""
+    },
+    {
+      "id" : "SMD@definition",
+      "source" : "Sterilization anti-microbial device cycle data request",
+      "target" : null
+    },
+    {
+      "id" : "SQM",
+      "source" : "Schedule query message",
+      "target" : ""
+    },
+    {
+      "id" : "SQM@definition",
+      "source" : "Schedule query message",
+      "target" : null
+    },
+    {
+      "id" : "SQR",
+      "source" : "Schedule query response",
+      "target" : ""
+    },
+    {
+      "id" : "SQR@definition",
+      "source" : "Schedule query response",
+      "target" : null
+    },
+    {
+      "id" : "SRM",
+      "source" : "Schedule request message",
+      "target" : ""
+    },
+    {
+      "id" : "SRM@definition",
+      "source" : "Schedule request message",
+      "target" : null
+    },
+    {
+      "id" : "SRR",
+      "source" : "Scheduled request response",
+      "target" : ""
+    },
+    {
+      "id" : "SRR@definition",
+      "source" : "Scheduled request response",
+      "target" : null
+    },
+    {
+      "id" : "SSR",
+      "source" : "Specimen status request message",
+      "target" : ""
+    },
+    {
+      "id" : "SSR@definition",
+      "source" : "Specimen status request message",
+      "target" : null
+    },
+    {
+      "id" : "SSU",
+      "source" : "Specimen status update message",
+      "target" : ""
+    },
+    {
+      "id" : "SSU@definition",
+      "source" : "Specimen status update message",
+      "target" : null
+    },
+    {
+      "id" : "STC",
+      "source" : "Notification of Sterilization Configuration",
+      "target" : ""
+    },
+    {
+      "id" : "STC@definition",
+      "source" : "Notification of Sterilization Configuration",
+      "target" : null
+    },
+    {
+      "id" : "STI",
+      "source" : "Sterilization item request",
+      "target" : ""
+    },
+    {
+      "id" : "STI@definition",
+      "source" : "Sterilization item request",
+      "target" : null
+    },
+    {
+      "id" : "SUR",
+      "source" : "Summary product experience report",
+      "target" : ""
+    },
+    {
+      "id" : "SUR@definition",
+      "source" : "Summary product experience report",
+      "target" : null
+    },
+    {
+      "id" : "TBR",
+      "source" : "Tabular data response",
+      "target" : ""
+    },
+    {
+      "id" : "TBR@definition",
+      "source" : "Tabular data response",
+      "target" : null
+    },
+    {
+      "id" : "TCR",
+      "source" : "Automated equipment test code settings request message",
+      "target" : ""
+    },
+    {
+      "id" : "TCR@definition",
+      "source" : "Automated equipment test code settings request message",
+      "target" : null
+    },
+    {
+      "id" : "TCU",
+      "source" : "Automated equipment test code settings update message",
+      "target" : ""
+    },
+    {
+      "id" : "TCU@definition",
+      "source" : "Automated equipment test code settings update message",
+      "target" : null
+    },
+    {
+      "id" : "UDM",
+      "source" : "Unsolicited display update message",
+      "target" : ""
+    },
+    {
+      "id" : "UDM@definition",
+      "source" : "Unsolicited display update message",
+      "target" : null
+    },
+    {
+      "id" : "VXQ",
+      "source" : "Query for vaccination record",
+      "target" : ""
+    },
+    {
+      "id" : "VXQ@definition",
+      "source" : "Query for vaccination record",
+      "target" : null
+    },
+    {
+      "id" : "VXR",
+      "source" : "Vaccination record response",
+      "target" : ""
+    },
+    {
+      "id" : "VXR@definition",
+      "source" : "Vaccination record response",
+      "target" : null
+    },
+    {
+      "id" : "VXU",
+      "source" : "Unsolicited vaccination record update",
+      "target" : ""
+    },
+    {
+      "id" : "VXU@definition",
+      "source" : "Unsolicited vaccination record update",
+      "target" : null
+    },
+    {
+      "id" : "VXX",
+      "source" : "Response for vaccination query with multiple PID matches",
+      "target" : ""
+    },
+    {
+      "id" : "VXX@definition",
+      "source" : "Response for vaccination query with multiple PID matches",
+      "target" : null
+    },
+    {
+      "id" : "!!ACK@codesystem-concept-comments",
+      "source" : "2",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADR@codesystem-concept-comments",
+      "source" : "3 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADT@codesystem-concept-comments",
+      "source" : "3",
+      "target" : ""
+    },
+    {
+      "id" : "!!BAR@codesystem-concept-comments",
+      "source" : "6",
+      "target" : ""
+    },
+    {
+      "id" : "!!BPS@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!BRP@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!BRT@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!BTS@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCF@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCI@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCM@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCQ@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCU@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CQU@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CRM@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!CSU@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!DBC@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DBU@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEL@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEO@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DER@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DFT@codesystem-concept-comments",
+      "source" : "6",
+      "target" : ""
+    },
+    {
+      "id" : "!!DOC@codesystem-concept-comments",
+      "source" : "9 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!DPR@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DRC@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!DSR@codesystem-concept-comments",
+      "source" : "5 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAC@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAN@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAR@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!EHC@codesystem-concept-comments",
+      "source" : "16",
+      "target" : ""
+    },
+    {
+      "id" : "!!ESR@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!ESU@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!INR@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!INU@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!LSR@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!LSU@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!MDM@codesystem-concept-comments",
+      "source" : "9",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFD@codesystem-concept-comments",
+      "source" : "8 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFK@codesystem-concept-comments",
+      "source" : "8",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFN@codesystem-concept-comments",
+      "source" : "8",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFQ@codesystem-concept-comments",
+      "source" : "8 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFR@codesystem-concept-comments",
+      "source" : "8 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!NMD@codesystem-concept-comments",
+      "source" : "14",
+      "target" : ""
+    },
+    {
+      "id" : "!!NMQ@codesystem-concept-comments",
+      "source" : "14 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!NMR@codesystem-concept-comments",
+      "source" : "14 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMB@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMD@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMG@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMI@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OML@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMN@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMP@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMQ@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OMS@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPL@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPR@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPU@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORA@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORB@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORD@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORF@codesystem-concept-comments",
+      "source" : "7 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORG@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORI@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORL@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORM@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORN@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORP@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORR@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORS@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORU@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORX@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSM@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSQ@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSR@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSU@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!OUL@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!PEX@codesystem-concept-comments",
+      "source" : "7",
+      "target" : ""
+    },
+    {
+      "id" : "!!PGL@codesystem-concept-comments",
+      "source" : "12",
+      "target" : ""
+    },
+    {
+      "id" : "!!PIN@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!PMU@codesystem-concept-comments",
+      "source" : "15",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPG@codesystem-concept-comments",
+      "source" : "12",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPP@codesystem-concept-comments",
+      "source" : "12",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPR@codesystem-concept-comments",
+      "source" : "12",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPT@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPV@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRR@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PTR@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!QBP@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!QCK@codesystem-concept-comments",
+      "source" : "5 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!QCN@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!QRY@codesystem-concept-comments",
+      "source" : "3",
+      "target" : ""
+    },
+    {
+      "id" : "!!QSB@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!QSX@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!QVR@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!RAR@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!RAS@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCI@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCL@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RDE@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RDR@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RDS@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RDY@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!REF@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RER@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!RGR@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!RGV@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!ROR@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPA@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPI@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPL@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPR@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RQA@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RQC@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RQI@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RQP@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RRA@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RRD@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RRE@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RRG@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!RRI@codesystem-concept-comments",
+      "source" : "11",
+      "target" : ""
+    },
+    {
+      "id" : "!!RSP@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!RTB@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCN@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SDN@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SDR@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SIU@codesystem-concept-comments",
+      "source" : "10",
+      "target" : ""
+    },
+    {
+      "id" : "!!SLN@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SLR@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SMD@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SQM@codesystem-concept-comments",
+      "source" : "10 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!SQR@codesystem-concept-comments",
+      "source" : "10 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!SRM@codesystem-concept-comments",
+      "source" : "10",
+      "target" : ""
+    },
+    {
+      "id" : "!!SRR@codesystem-concept-comments",
+      "source" : "10",
+      "target" : ""
+    },
+    {
+      "id" : "!!SSR@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!SSU@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!STC@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!STI@codesystem-concept-comments",
+      "source" : "17",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUR@codesystem-concept-comments",
+      "source" : "7 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!TBR@codesystem-concept-comments",
+      "source" : "5 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!TCR@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!TCU@codesystem-concept-comments",
+      "source" : "13",
+      "target" : ""
+    },
+    {
+      "id" : "!!UDM@codesystem-concept-comments",
+      "source" : "5",
+      "target" : ""
+    },
+    {
+      "id" : "!!VXQ@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!VXR@codesystem-concept-comments",
+      "source" : "4 - Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!VXU@codesystem-concept-comments",
+      "source" : "4",
+      "target" : ""
+    },
+    {
+      "id" : "!!VXX@codesystem-concept-comments",
+      "source" : "4 -Deprecated",
+      "target" : ""
+    }]
+  }]
+}

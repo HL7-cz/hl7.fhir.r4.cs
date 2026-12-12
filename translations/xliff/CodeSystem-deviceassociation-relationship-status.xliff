@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-deviceassociation-relationship-status" original="Resource CodeSystem-deviceassociation-relationship-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="planned">
+        <source>Planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="planned@definition">
+        <source>The relationship is intended or scheduled but is not yet active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="active@definition">
+        <source>The relationship is currently active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="suspended">
+        <source>Suspended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="suspended@definition">
+        <source>The relationship is temporarily inactive and may resume.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="ended">
+        <source>Ended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="ended@definition">
+        <source>The relationship has concluded.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="removed">
+        <source>Removed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="removed@definition">
+        <source>The relationship ended because the device was removed from the subject, location, or context.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="abandoned">
+        <source>Abandoned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="abandoned@definition">
+        <source>The relationship has been left in place but is no longer intended to be active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-deviceassociation-relationship-status" resname="unknown@definition">
+        <source>The relationship status is not known.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

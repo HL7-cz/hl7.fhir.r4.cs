@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-consent-state-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "Pending",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "The consent is in development or awaiting use but is not yet intended to be acted upon.",
+      "target" : ""
+    },
+    {
+      "id" : "proposed",
+      "source" : "Proposed",
+      "target" : ""
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "The consent has been proposed but not yet agreed to by all parties. The negotiation stage.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The consent is to be followed and enforced.",
+      "target" : ""
+    },
+    {
+      "id" : "rejected",
+      "source" : "Rejected",
+      "target" : ""
+    },
+    {
+      "id" : "rejected@definition",
+      "source" : "The consent has been rejected by one or more of the parties.",
+      "target" : ""
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : ""
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The consent is terminated or replaced.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The consent was created wrongly (e.g. wrong patient) and should be ignored.",
+      "target" : ""
+    }]
+  }]
+}

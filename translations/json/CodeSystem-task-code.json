@@ -1,0 +1,103 @@
+{
+  "id" : "CodeSystem-task-code",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "approve",
+      "source" : "Activate/approve the focal resource",
+      "target" : ""
+    },
+    {
+      "id" : "approve@definition",
+      "source" : "Take what actions are needed to transition the focus resource from 'draft' to 'active' or 'in-progress', as appropriate for the resource type.  This may involve additing additional content, approval, validation, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "fulfill",
+      "source" : "Fulfill the focal request",
+      "target" : ""
+    },
+    {
+      "id" : "fulfill@definition",
+      "original" : "Act to perform the actions defined in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction.",
+      "source" : "Act to perform the actions described in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction.",
+      "target" : "!!"
+    },
+    {
+      "id" : "instantiate",
+      "source" : "Instantiate the focal definition",
+      "target" : null
+    },
+    {
+      "id" : "instantiate@definition",
+      "source" : "Act to perform the actions defined in the focus definition resource (ActivityDefinition, PlanDefinition, Questionnaire, etc.)  For PlanDefinition or ActivityDefinition, this might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  For Questionnaire, this would result in a QuestionnaireResponse - and possibly resources constructed using data extracted from the response.  The degree of fulfillment requested might be limited by Task.restriction.",
+      "target" : null
+    },
+    {
+      "id" : "abort",
+      "source" : "Mark the focal resource as no longer active",
+      "target" : ""
+    },
+    {
+      "id" : "abort@definition",
+      "source" : "Abort, cancel or withdraw the focal resource, as appropriate for the type of resource.",
+      "target" : ""
+    },
+    {
+      "id" : "replace",
+      "source" : "Replace the focal resource with the input resource",
+      "target" : ""
+    },
+    {
+      "id" : "replace@definition",
+      "source" : "Replace the focal resource with the specified input resource",
+      "target" : ""
+    },
+    {
+      "id" : "change",
+      "source" : "Change the focal resource",
+      "target" : ""
+    },
+    {
+      "id" : "change@definition",
+      "source" : "Update the focal resource of the owning system to reflect the content specified as the Task.focus",
+      "target" : ""
+    },
+    {
+      "id" : "suspend",
+      "source" : "Suspend the focal resource",
+      "target" : ""
+    },
+    {
+      "id" : "suspend@definition",
+      "source" : "Transition the focal resource from 'active' or 'in-progress' to 'suspended'",
+      "target" : ""
+    },
+    {
+      "id" : "resume",
+      "source" : "Re-activate the focal resource",
+      "target" : ""
+    },
+    {
+      "id" : "resume@definition",
+      "source" : "Transition the focal resource from 'suspended' to 'active' or 'in-progress' as appropriate for the resource type.",
+      "target" : ""
+    },
+    {
+      "id" : "data-request",
+      "source" : "Data request task",
+      "target" : null
+    },
+    {
+      "id" : "data-request@definition",
+      "source" : "A type of Task asking the Task.owner to deliver the data corresponding to the characteristics defined by the Task.inputs to the Task.requester",
+      "target" : null
+    },
+    {
+      "id" : "!!fulfill@definition",
+      "source" : "Act to perform the actions defined in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction.",
+      "target" : ""
+    }]
+  }]
+}

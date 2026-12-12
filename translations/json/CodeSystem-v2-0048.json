@@ -1,0 +1,387 @@
+{
+  "id" : "CodeSystem-v2-0048",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ADV",
+      "source" : "Advice/diagnosis",
+      "target" : ""
+    },
+    {
+      "id" : "ADV@definition",
+      "source" : "Advice/diagnosis",
+      "target" : null
+    },
+    {
+      "id" : "ANU",
+      "source" : "Nursing unit lookup (returns patients in beds, excluding empty beds)",
+      "target" : ""
+    },
+    {
+      "id" : "ANU@definition",
+      "source" : "Nursing unit lookup (returns patients in beds, excluding empty beds)",
+      "target" : null
+    },
+    {
+      "id" : "APN",
+      "source" : "Patient name lookup",
+      "target" : ""
+    },
+    {
+      "id" : "APN@definition",
+      "source" : "Patient name lookup",
+      "target" : null
+    },
+    {
+      "id" : "APP",
+      "source" : "Physician lookup",
+      "target" : ""
+    },
+    {
+      "id" : "APP@definition",
+      "source" : "Physician lookup",
+      "target" : null
+    },
+    {
+      "id" : "ARN",
+      "source" : "Nursing unit lookup (returns patients in beds, including empty beds)",
+      "target" : ""
+    },
+    {
+      "id" : "ARN@definition",
+      "source" : "Nursing unit lookup (returns patients in beds, including empty beds)",
+      "target" : null
+    },
+    {
+      "id" : "APM",
+      "source" : "Medical record number query, returns visits for a medical record number",
+      "target" : ""
+    },
+    {
+      "id" : "APM@definition",
+      "source" : "Medical record number query, returns visits for a medical record number",
+      "target" : null
+    },
+    {
+      "id" : "APA",
+      "source" : "Account number query, return matching visit",
+      "target" : ""
+    },
+    {
+      "id" : "APA@definition",
+      "source" : "Account number query, return matching visit",
+      "target" : null
+    },
+    {
+      "id" : "CAN",
+      "source" : "Cancel.  Used to cancel a query",
+      "target" : ""
+    },
+    {
+      "id" : "CAN@definition",
+      "source" : "Cancel.  Used to cancel a query",
+      "target" : null
+    },
+    {
+      "id" : "DEM",
+      "source" : "Demographics",
+      "target" : ""
+    },
+    {
+      "id" : "DEM@definition",
+      "source" : "Demographics",
+      "target" : null
+    },
+    {
+      "id" : "FIN",
+      "source" : "Financial",
+      "target" : ""
+    },
+    {
+      "id" : "FIN@definition",
+      "source" : "Financial",
+      "target" : null
+    },
+    {
+      "id" : "GID",
+      "source" : "Generate new identifier",
+      "target" : ""
+    },
+    {
+      "id" : "GID@definition",
+      "source" : "Generate new identifier",
+      "target" : null
+    },
+    {
+      "id" : "GOL",
+      "source" : "Goals",
+      "target" : ""
+    },
+    {
+      "id" : "GOL@definition",
+      "source" : "Goals",
+      "target" : null
+    },
+    {
+      "id" : "MRI",
+      "source" : "Most recent inpatient",
+      "target" : ""
+    },
+    {
+      "id" : "MRI@definition",
+      "source" : "Most recent inpatient",
+      "target" : null
+    },
+    {
+      "id" : "MRO",
+      "source" : "Most recent outpatient",
+      "target" : ""
+    },
+    {
+      "id" : "MRO@definition",
+      "source" : "Most recent outpatient",
+      "target" : null
+    },
+    {
+      "id" : "NCK",
+      "source" : "Network clock",
+      "target" : ""
+    },
+    {
+      "id" : "NCK@definition",
+      "source" : "Network clock",
+      "target" : null
+    },
+    {
+      "id" : "NSC",
+      "source" : "Network status change",
+      "target" : ""
+    },
+    {
+      "id" : "NSC@definition",
+      "source" : "Network status change",
+      "target" : null
+    },
+    {
+      "id" : "NST",
+      "source" : "Network statistic",
+      "target" : ""
+    },
+    {
+      "id" : "NST@definition",
+      "source" : "Network statistic",
+      "target" : null
+    },
+    {
+      "id" : "ORD",
+      "source" : "Order",
+      "target" : ""
+    },
+    {
+      "id" : "ORD@definition",
+      "source" : "Order",
+      "target" : null
+    },
+    {
+      "id" : "OTH",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "OTH@definition",
+      "source" : "Other",
+      "target" : null
+    },
+    {
+      "id" : "PRB",
+      "source" : "Problems",
+      "target" : ""
+    },
+    {
+      "id" : "PRB@definition",
+      "source" : "Problems",
+      "target" : null
+    },
+    {
+      "id" : "PRO",
+      "source" : "Procedure",
+      "target" : ""
+    },
+    {
+      "id" : "PRO@definition",
+      "source" : "Procedure",
+      "target" : null
+    },
+    {
+      "id" : "RES",
+      "source" : "Result",
+      "target" : ""
+    },
+    {
+      "id" : "RES@definition",
+      "source" : "Result",
+      "target" : null
+    },
+    {
+      "id" : "RAR",
+      "source" : "Pharmacy administration information",
+      "target" : ""
+    },
+    {
+      "id" : "RAR@definition",
+      "source" : "Pharmacy administration information",
+      "target" : null
+    },
+    {
+      "id" : "RER",
+      "source" : "Pharmacy encoded order information",
+      "target" : ""
+    },
+    {
+      "id" : "RER@definition",
+      "source" : "Pharmacy encoded order information",
+      "target" : null
+    },
+    {
+      "id" : "RDR",
+      "source" : "Pharmacy dispense information",
+      "target" : ""
+    },
+    {
+      "id" : "RDR@definition",
+      "source" : "Pharmacy dispense information",
+      "target" : null
+    },
+    {
+      "id" : "RGR",
+      "source" : "Pharmacy give information",
+      "target" : ""
+    },
+    {
+      "id" : "RGR@definition",
+      "source" : "Pharmacy give information",
+      "target" : null
+    },
+    {
+      "id" : "MFQ",
+      "source" : "Master file query",
+      "target" : ""
+    },
+    {
+      "id" : "MFQ@definition",
+      "source" : "Master file query",
+      "target" : null
+    },
+    {
+      "id" : "ROR",
+      "source" : "Pharmacy prescription information",
+      "target" : ""
+    },
+    {
+      "id" : "ROR@definition",
+      "source" : "Pharmacy prescription information",
+      "target" : null
+    },
+    {
+      "id" : "SAL",
+      "source" : "All schedule related information, including open slots, booked slots, blocked slots",
+      "target" : ""
+    },
+    {
+      "id" : "SAL@definition",
+      "source" : "All schedule related information, including open slots, booked slots, blocked slots",
+      "target" : null
+    },
+    {
+      "id" : "SBK",
+      "source" : "Booked slots on the identified schedule",
+      "target" : ""
+    },
+    {
+      "id" : "SBK@definition",
+      "source" : "Booked slots on the identified schedule",
+      "target" : null
+    },
+    {
+      "id" : "SBL",
+      "source" : "Blocked slots on the identified schedule",
+      "target" : ""
+    },
+    {
+      "id" : "SBL@definition",
+      "source" : "Blocked slots on the identified schedule",
+      "target" : null
+    },
+    {
+      "id" : "SOF",
+      "source" : "First open slot on the identified schedule after the start date/tiem",
+      "target" : ""
+    },
+    {
+      "id" : "SOF@definition",
+      "source" : "First open slot on the identified schedule after the start date/tiem",
+      "target" : null
+    },
+    {
+      "id" : "SOP",
+      "source" : "Open slots on the identified schedule between the begin and end of the start date/time range",
+      "target" : ""
+    },
+    {
+      "id" : "SOP@definition",
+      "source" : "Open slots on the identified schedule between the begin and end of the start date/time range",
+      "target" : null
+    },
+    {
+      "id" : "SSA",
+      "source" : "Time slots available for a single appointment",
+      "target" : ""
+    },
+    {
+      "id" : "SSA@definition",
+      "source" : "Time slots available for a single appointment",
+      "target" : null
+    },
+    {
+      "id" : "SSR",
+      "source" : "Time slots available for a recurring appointment",
+      "target" : ""
+    },
+    {
+      "id" : "SSR@definition",
+      "source" : "Time slots available for a recurring appointment",
+      "target" : null
+    },
+    {
+      "id" : "STA",
+      "source" : "Status",
+      "target" : ""
+    },
+    {
+      "id" : "STA@definition",
+      "source" : "Status",
+      "target" : null
+    },
+    {
+      "id" : "VXI",
+      "source" : "Vaccine Information",
+      "target" : ""
+    },
+    {
+      "id" : "VXI@definition",
+      "source" : "Vaccine Information",
+      "target" : null
+    },
+    {
+      "id" : "XID",
+      "source" : "Get cross-referenced identifiers",
+      "target" : ""
+    },
+    {
+      "id" : "XID@definition",
+      "source" : "Get cross-referenced identifiers",
+      "target" : null
+    }]
+  }]
+}

@@ -1,0 +1,2674 @@
+{
+  "id" : "CodeSystem-v3-CodeSystem",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ABCcodes",
+      "source" : "ABCcodes",
+      "target" : ""
+    },
+    {
+      "id" : "ABCcodes@definition",
+      "source" : "Five character alphabetic codes fit into current claims processing software or onto standard paper claim forms. ABC Codes give business parity to licensed CAM and nurse providers who file claims to insurance companies. .",
+      "target" : ""
+    },
+    {
+      "id" : "AcknowledgementCondition",
+      "source" : "AcknowledgementCondition",
+      "target" : ""
+    },
+    {
+      "id" : "AcknowledgementDetailCode",
+      "source" : "AcknowledgementDetailCode",
+      "target" : ""
+    },
+    {
+      "id" : "AcknowledgementDetailCode@definition",
+      "source" : "A site specific problem code",
+      "target" : ""
+    },
+    {
+      "id" : "AcknowledgementDetailType",
+      "source" : "Acknowledgement Detail Type",
+      "target" : ""
+    },
+    {
+      "id" : "AcknowledgementType",
+      "source" : "AcknowledgementType",
+      "target" : ""
+    },
+    {
+      "id" : "AcknowledgementType@definition",
+      "source" : "Acknowledgement code as described in HL7 message processing rules.",
+      "target" : ""
+    },
+    {
+      "id" : "ACR",
+      "source" : "American College of Radiology finding codes",
+      "target" : ""
+    },
+    {
+      "id" : "ACR@definition",
+      "source" : "Index for Radiological Diagnosis Revised, 3rd Edition 1986, American College of Radiology, Reston, VA.",
+      "target" : ""
+    },
+    {
+      "id" : "ActClass",
+      "source" : "ActClass",
+      "target" : ""
+    },
+    {
+      "id" : "ActCode",
+      "source" : "ActCode",
+      "target" : ""
+    },
+    {
+      "id" : "ActCode@definition",
+      "source" : "The table that provides the detailed or rich codes for the Act classes.",
+      "target" : ""
+    },
+    {
+      "id" : "ActExposureLevelCode",
+      "source" : "ActExposureLevelCode",
+      "target" : ""
+    },
+    {
+      "id" : "ActExposureLevelCode@definition",
+      "source" : "A qualitative measure of the degree of exposure to the causative agent. This includes concepts such as \"low\", \"medium\" and \"high\". This quantifies how the quantity that was available to be administered to the target differs from typical or background levels of the substance.",
+      "target" : ""
+    },
+    {
+      "id" : "ActInvoiceElementModifier",
+      "source" : "ActInvoiceElementModifier",
+      "target" : ""
+    },
+    {
+      "id" : "ActInvoiceElementModifier@definition",
+      "source" : "Processing consideration and clarification codes.",
+      "target" : ""
+    },
+    {
+      "id" : "ActMood",
+      "source" : "ActMood",
+      "target" : ""
+    },
+    {
+      "id" : "ActPriority",
+      "source" : "ActPriority",
+      "target" : ""
+    },
+    {
+      "id" : "ActReason",
+      "source" : "ActReason",
+      "target" : ""
+    },
+    {
+      "id" : "ActRelationshipCheckpoint",
+      "source" : "ActRelationshipCheckpoint",
+      "target" : ""
+    },
+    {
+      "id" : "ActRelationshipJoin",
+      "source" : "ActRelationshipJoin",
+      "target" : ""
+    },
+    {
+      "id" : "ActRelationshipSplit",
+      "source" : "ActRelationshipSplit",
+      "target" : ""
+    },
+    {
+      "id" : "ActRelationshipSubset",
+      "source" : "ActRelationshipSubset",
+      "target" : ""
+    },
+    {
+      "id" : "ActRelationshipSubset@definition",
+      "original" : "Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.\\r\\n\\r\\nUsed when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtered or calculated subset.",
+      "source" : "Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.\r\n\r\nUsed when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtered or calculated subset.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ActRelationshipType",
+      "source" : "ActRelationshipType",
+      "target" : ""
+    },
+    {
+      "id" : "ActRelationshipType@definition",
+      "source" : "The source is an excerpt from the target.",
+      "target" : ""
+    },
+    {
+      "id" : "ActSite",
+      "source" : "ActSite",
+      "target" : ""
+    },
+    {
+      "id" : "ActSite@definition",
+      "source" : "An anatomical location on an organism which can be the focus of an act.",
+      "target" : ""
+    },
+    {
+      "id" : "ActStatus",
+      "source" : "ActStatus",
+      "target" : ""
+    },
+    {
+      "id" : "ActStatus@definition",
+      "source" : "Contains the names (codes) for each of the states in the state-machine of the RIM Act class.",
+      "target" : ""
+    },
+    {
+      "id" : "ActUncertainty",
+      "source" : "ActUncertainty",
+      "target" : ""
+    },
+    {
+      "id" : "ActUSPrivacyLaw",
+      "source" : "Act US Privacy Law",
+      "target" : ""
+    },
+    {
+      "id" : "ActUSPrivacyLaw@definition",
+      "source" : "**Description:** A jurisdictional mandate in the US relating to privacy.",
+      "target" : ""
+    },
+    {
+      "id" : "ada-snodent",
+      "source" : "Systematized Nomenclature of Dentistry (SNODENT)",
+      "target" : ""
+    },
+    {
+      "id" : "ada-snodent@definition",
+      "original" : "Systematized Nomenclature of Dentistry (SNODENT) is owned, maintained and distributed by the American Dental Association (ADA). SNODENT is a vocabulary designed for use in the electronic environment - for electronic health and dental records. The intended purpose is to:\\r\\n\\r\\n *  Provide standardized terms for describing dental disease\\r\\n *  Capture clinical detail and patient characteristics\\r\\n *  Permit analysis of patient care services and outcomes\\r\\n *  To be interoperable with Electronic Health Records (EHR) and Electronic Dental Records (EDR)\\r\\n\\r\\nSNODENT licensing information can be found at: http://www.ada.org/8466.aspx\\r\\n\\r\\nURL for Official Source: http://www.ada.org/snodent.aspx",
+      "source" : "Systematized Nomenclature of Dentistry (SNODENT) is owned, maintained and distributed by the American Dental Association (ADA). SNODENT is a vocabulary designed for use in the electronic environment - for electronic health and dental records. The intended purpose is to:\r\n\r\n *  Provide standardized terms for describing dental disease\r\n *  Capture clinical detail and patient characteristics\r\n *  Permit analysis of patient care services and outcomes\r\n *  To be interoperable with Electronic Health Records (EHR) and Electronic Dental Records (EDR)\r\n\r\nSNODENT licensing information can be found at: http://www.ada.org/8466.aspx\r\n\r\nURL for Official Source: http://www.ada.org/snodent.aspx",
+      "target" : "!!"
+    },
+    {
+      "id" : "AddressPartType",
+      "source" : "AddressPartType",
+      "target" : ""
+    },
+    {
+      "id" : "AddressPartType@definition",
+      "source" : "Discussion: The hierarchical nature of these concepts shows composition. E.g. \"Street Name\" is part of \"Street Address Line\"",
+      "target" : ""
+    },
+    {
+      "id" : "AddressUse",
+      "source" : "AddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "AddressUse@definition",
+      "source" : "**Description:** Uses of Addresses. Lloyd to supply more complete description.",
+      "target" : ""
+    },
+    {
+      "id" : "AdministrativeGender",
+      "source" : "AdministrativeGender",
+      "target" : ""
+    },
+    {
+      "id" : "AdministrativeGender@definition",
+      "source" : "The gender of a person used for adminstrative purposes (as opposed to clinical gender)",
+      "target" : ""
+    },
+    {
+      "id" : "AHFS",
+      "source" : "AHFS Pharmacologic-Therapeutic Classification",
+      "target" : ""
+    },
+    {
+      "id" : "AHFS@definition",
+      "source" : "**Description:** The AHFS Pharmacologic-Therapeutic Classification has been in use in hospitals in the United States since its inception in 1959. An integral part of the American Hospital Formulary Service, the AHFS classification allows the grouping of drugs with similar pharmacologic, therapeutic, and/or chemical characteristics. Today, the AHFS classification is used by many people outside of hospitals.",
+      "target" : ""
+    },
+    {
+      "id" : "AmericanIndianAlaskaNativeLanguages",
+      "source" : "AmericanIndianAlaskaNativeLanguages",
+      "target" : ""
+    },
+    {
+      "id" : "AmericanIndianAlaskaNativeLanguages@definition",
+      "source" : "American Indian and Alaska Native languages currently being used in the United States.",
+      "target" : ""
+    },
+    {
+      "id" : "ART",
+      "source" : "WHO Adverse Reaction Terms",
+      "target" : ""
+    },
+    {
+      "id" : "ART@definition",
+      "source" : "WHO Collaborating Centre for International Drug Monitoring, Box 26, S-751 03, Uppsala, Sweden.",
+      "target" : ""
+    },
+    {
+      "id" : "AS4",
+      "source" : "ASTM E1238/ E1467 Universal",
+      "target" : ""
+    },
+    {
+      "id" : "AS4@definition",
+      "source" : "American Society for Testing & Materials and CPT4 (see Appendix X1 of Specification E1238 and Appendix X2 of Specification E1467).",
+      "target" : ""
+    },
+    {
+      "id" : "AS4E",
+      "source" : "AS4 Neurophysiology Codes",
+      "target" : ""
+    },
+    {
+      "id" : "AS4E@definition",
+      "source" : "ASTM's diagnostic codes and test result coding/grading systems for clinical neurophysiology. See ASTM Specification E1467, Appendix 2.",
+      "target" : ""
+    },
+    {
+      "id" : "atc",
+      "source" : "American Type Culture Collection",
+      "target" : ""
+    },
+    {
+      "id" : "atc@definition",
+      "source" : "Reference cultures (microorganisms, tissue cultures, etc.), related biological materials and associated data. American Type Culture Collection, 12301 Parklawn Dr, Rockville MD, 20852. (301) 881-2600. http://www.atcc.org",
+      "target" : ""
+    },
+    {
+      "id" : "BindingRealm",
+      "source" : "BindingRealm",
+      "target" : ""
+    },
+    {
+      "id" : "BindingRealm@definition",
+      "source" : "Coded concepts representing the Binding Realms used for Context Binding of terminology in HL7 models. Where concepts align with nations, the country codes from ISO 3166-1 2-character alpha are used for the codes. For those realms where they do not,. codes are created for the concepts. These codes are generally carried in InfrastructureRoot.realmcode, and are used in Context Binding statements.",
+      "target" : ""
+    },
+    {
+      "id" : "BodySite",
+      "source" : "HL7 table 0163 - Body site",
+      "target" : ""
+    },
+    {
+      "id" : "BodySite@definition",
+      "source" : "**Description:** HL7 version 2.x Body site used in chapter(s) 4; HL7 table 0163",
+      "target" : ""
+    },
+    {
+      "id" : "C4",
+      "source" : "CPT-4",
+      "target" : ""
+    },
+    {
+      "id" : "C4@definition",
+      "source" : "American Medical Association, P.O. Box 10946, Chicago IL 60610.",
+      "target" : ""
+    },
+    {
+      "id" : "C5",
+      "source" : "CPT-5",
+      "target" : ""
+    },
+    {
+      "id" : "C5@definition",
+      "source" : "American Medical Association, P.O. Box 10946, Chicago IL 60610.",
+      "target" : ""
+    },
+    {
+      "id" : "Calendar",
+      "source" : "Calendar",
+      "target" : ""
+    },
+    {
+      "id" : "CalendarCycle",
+      "source" : "CalendarCycle",
+      "target" : ""
+    },
+    {
+      "id" : "CalendarType",
+      "source" : "CalendarType",
+      "target" : ""
+    },
+    {
+      "id" : "CAMNCVS",
+      "source" : "CAMNCVS",
+      "target" : ""
+    },
+    {
+      "id" : "CAMNCVS@definition",
+      "source" : "CAM & Nursing Coding Vocabulary Set",
+      "target" : ""
+    },
+    {
+      "id" : "CAS",
+      "source" : "Chemical abstract codes",
+      "target" : ""
+    },
+    {
+      "id" : "CAS@definition",
+      "source" : "These include unique codes for each unique chemical, including all generic drugs. The codes do not distinguish among different dosing forms. When multiple equivalent CAS numbers exist, use the first one listed in USAN. USAN 1990 and the USP dictionary of drug names, William M. Heller, Ph.D., Executive Editor, United States Pharmacopeial Convention, Inc., 12601 Twinbrook Parkway, Rockville, MD 20852.",
+      "target" : ""
+    },
+    {
+      "id" : "CCI",
+      "source" : "Canadian Classification of Health Interventions",
+      "target" : ""
+    },
+    {
+      "id" : "CCI@definition",
+      "original" : "CCI - Canadian Classification of Health Interventions, developed to accompany ICD-10-CA, maintained by CIHI (Canadian Institute for Health Information).\\r\\n\\r\\nFor example: sections 3.AA-3.BZ Diagnostic Imaging Interventions on the Nervous System 3.AN.^ ^.^ ^ Diagnostic Imaging Interventions on the Brain 3.AN.40. ^ ^ Magnetic Resonance Imaging, Brain Incudes: That for meninges, ventricles, cerebellum, brain stem, cisterna \\\\[of brain\\\\], posterior fossa MRI, brain 3.AN.40.VA without contrast 3.AN.40.VC following intravenous injection of contrast 3.AN.40.VZ following percutaneous injection of contrast\\r\\n\\r\\nCIHI Toronto Attn: Director of Standards 90 Eglinton Avenue, Suite 300 Toronto, Ontario Canada M4P 2Y3\\r\\n\\r\\nPhone: (416) 481.2002 Fax: (416) 481-2950\\r\\n\\r\\nwww.cihi.ca",
+      "source" : "CCI - Canadian Classification of Health Interventions, developed to accompany ICD-10-CA, maintained by CIHI (Canadian Institute for Health Information).\r\n\r\nFor example: sections 3.AA-3.BZ Diagnostic Imaging Interventions on the Nervous System 3.AN.^ ^.^ ^ Diagnostic Imaging Interventions on the Brain 3.AN.40. ^ ^ Magnetic Resonance Imaging, Brain Incudes: That for meninges, ventricles, cerebellum, brain stem, cisterna \\[of brain\\], posterior fossa MRI, brain 3.AN.40.VA without contrast 3.AN.40.VC following intravenous injection of contrast 3.AN.40.VZ following percutaneous injection of contrast\r\n\r\nCIHI Toronto Attn: Director of Standards 90 Eglinton Avenue, Suite 300 Toronto, Ontario Canada M4P 2Y3\r\n\r\nPhone: (416) 481.2002 Fax: (416) 481-2950\r\n\r\nwww.cihi.ca",
+      "target" : "!!"
+    },
+    {
+      "id" : "CD2",
+      "source" : "CDT-2 Codes",
+      "target" : ""
+    },
+    {
+      "id" : "CD2@definition",
+      "source" : "American Dental Association's Current Dental Terminology (CDT-2) code. American Dental Association, 211 E. Chicago Avenue,. Chicago, Illinois 60611.",
+      "target" : ""
+    },
+    {
+      "id" : "CDCA",
+      "source" : "CDC Analyte Codes",
+      "target" : ""
+    },
+    {
+      "id" : "CDCA@definition",
+      "original" : "Public Health Practice Program Office, Centers for Disease Control and Prevention, 4770 Buford Highway, Atlanta, GA, 30421. Also available via FTP: ftp.cdc.gov/pub/laboratory \\\\_info/CLIA and Gopher: gopher.cdc.gov:70/11/laboratory\\\\_info/CLIA",
+      "source" : "Public Health Practice Program Office, Centers for Disease Control and Prevention, 4770 Buford Highway, Atlanta, GA, 30421. Also available via FTP: ftp.cdc.gov/pub/laboratory \\_info/CLIA and Gopher: gopher.cdc.gov:70/11/laboratory\\_info/CLIA",
+      "target" : "!!"
+    },
+    {
+      "id" : "CDCM",
+      "source" : "CDC Methods/Instruments Codes",
+      "target" : ""
+    },
+    {
+      "id" : "CDCM@definition",
+      "original" : "Public Health Practice Program Office, Centers for Disease Control and Prevention, 4770 Buford Highway, Atlanta, GA, 30421. Also available via FTP: ftp.cdc.gov/pub/laboratory \\\\_info/CLIA and Gopher: gopher.cdc.gov:70/11/laboratory\\\\_info/CLIA",
+      "source" : "Public Health Practice Program Office, Centers for Disease Control and Prevention, 4770 Buford Highway, Atlanta, GA, 30421. Also available via FTP: ftp.cdc.gov/pub/laboratory \\_info/CLIA and Gopher: gopher.cdc.gov:70/11/laboratory\\_info/CLIA",
+      "target" : "!!"
+    },
+    {
+      "id" : "CDS",
+      "source" : "CDC Surveillance",
+      "target" : ""
+    },
+    {
+      "id" : "CDS@definition",
+      "source" : "CDC Surveillance Codes. For data unique to specific public health surveillance requirements. Epidemiology Program Office, Centers for Disease Control and Prevention, 1600 Clifton Rd, Atlanta, GA, 30333. (404) 639-3661.",
+      "target" : ""
+    },
+    {
+      "id" : "CE",
+      "source" : "CEN ECG diagnostic codes",
+      "target" : ""
+    },
+    {
+      "id" : "CE@definition",
+      "source" : "CEN PT007. A quite comprehensive set of ECG diagnostic codes (abbreviations) and descriptions published as a pre-standard by CEN TC251. Available from CEN TC251 secretariat, c/o Georges DeMoor, State University Hospital Gent, De Pintelaan 185-5K3, 9000 Ge",
+      "target" : ""
+    },
+    {
+      "id" : "Charset",
+      "source" : "Charset",
+      "target" : ""
+    },
+    {
+      "id" : "Charset@definition",
+      "source" : "Internet Assigned Numbers Authority (IANA) Charset Types",
+      "target" : ""
+    },
+    {
+      "id" : "CLP",
+      "source" : "CLIP",
+      "target" : ""
+    },
+    {
+      "id" : "CLP@definition",
+      "source" : "Simon Leeming, Beth Israel Hospital, Boston MA. Codes for radiology reports.",
+      "target" : ""
+    },
+    {
+      "id" : "CodeSystem",
+      "source" : "CodeSystem",
+      "target" : ""
+    },
+    {
+      "id" : "CodeSystem@definition",
+      "source" : "Code systems used in HL7 standards.",
+      "target" : ""
+    },
+    {
+      "id" : "CodeSystemType",
+      "source" : "HL7 Code System Type",
+      "target" : ""
+    },
+    {
+      "id" : "CodingRationale",
+      "source" : "CodingRationale",
+      "target" : ""
+    },
+    {
+      "id" : "CodingRationale@definition",
+      "original" : "Identifies how to interpret the instance of the code, codeSystem value in a set of translations. Since HL7 (or a government body) may mandate that codes from certain code systems be sent in conformant messages, other synonyms that are sent in the translation set need to be distinguished among the originally captured source, the HL7 specified code, or some future role. When this code is NULL, it indicates that the translation is an undefined type. When valued, this property must contain one of the following values:\\r\\n\\r\\nSRC - Source (or original) code HL7 - HL7 Specified or Mandated SH - both HL7 mandated and the original code (precoordination)\\r\\n\\r\\nThere may be additional values added to this value set as we work through the use of codes in messages and determine other Use Cases requiring special interpretation of the translations.",
+      "source" : "Identifies how to interpret the instance of the code, codeSystem value in a set of translations. Since HL7 (or a government body) may mandate that codes from certain code systems be sent in conformant messages, other synonyms that are sent in the translation set need to be distinguished among the originally captured source, the HL7 specified code, or some future role. When this code is NULL, it indicates that the translation is an undefined type. When valued, this property must contain one of the following values:\r\n\r\nSRC - Source (or original) code HL7 - HL7 Specified or Mandated SH - both HL7 mandated and the original code (precoordination)\r\n\r\nThere may be additional values added to this value set as we work through the use of codes in messages and determine other Use Cases requiring special interpretation of the translations.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CommunicationFunctionType",
+      "source" : "CommunicationFunctionType",
+      "target" : ""
+    },
+    {
+      "id" : "CommunicationFunctionType@definition",
+      "source" : "Describes the type of communication function that the associated entity plays in the associated transmission.",
+      "target" : ""
+    },
+    {
+      "id" : "CompressionAlgorithm",
+      "source" : "CompressionAlgorithm",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptCodeRelationship",
+      "source" : "Possible Concept Code Relationships",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptGenerality",
+      "source" : "ConceptGenerality",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptGenerality@definition",
+      "source" : "Indicates whether the concept that is the target should be interpreted as itself, or whether it should be expanded to include its child concepts, or both when it is included in the source domain/valueset.",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptProperty",
+      "source" : "HL7 Value Set and Coded Concept Property Codes",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptStatus",
+      "source" : "HL7 Coded Concept Status",
+      "target" : ""
+    },
+    {
+      "id" : "Confidentiality",
+      "source" : "Confidentiality",
+      "target" : ""
+    },
+    {
+      "id" : "ContainerCap",
+      "source" : "ContainerCap",
+      "target" : ""
+    },
+    {
+      "id" : "ContainerCap@definition",
+      "source" : "The type of cap associated with a container",
+      "target" : ""
+    },
+    {
+      "id" : "ContainerSeparator",
+      "source" : "ContainerSeparator",
+      "target" : ""
+    },
+    {
+      "id" : "ContainerSeparator@definition",
+      "source" : "A material in a blood collection container that facilites the separation of of blood cells from serum or plasma",
+      "target" : ""
+    },
+    {
+      "id" : "ContentProcessingMode",
+      "source" : "ContentProcessingMode",
+      "target" : ""
+    },
+    {
+      "id" : "ContentProcessingMode@definition",
+      "source" : "**Description:**Identifies the order in which content should be processed.",
+      "target" : ""
+    },
+    {
+      "id" : "ContextConductionStyle",
+      "source" : "ContextConductionStyle",
+      "target" : ""
+    },
+    {
+      "id" : "ContextConductionStyle@definition",
+      "source" : "The styles of context conduction usable by relationships within a static model derived from tyhe HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "ContextControl",
+      "source" : "ContextControl",
+      "target" : ""
+    },
+    {
+      "id" : "ContextControl@definition",
+      "source" : "This table contains the control codes that are used to manage the propagation and scope of a particular ActRelationship or Participation within a set of Acts.",
+      "target" : ""
+    },
+    {
+      "id" : "CSAID",
+      "source" : "CAN/CSA-Z795-96 (R2001)",
+      "target" : ""
+    },
+    {
+      "id" : "CSAID@definition",
+      "original" : "CAN/CSA-Z795-96 (R2001) - This Standard provides a framework for consistent recording and classification of information on work-related injuries and diseases in Canada (injury coding).\\r\\n\\r\\nIt is constituted of Nature of injury, body part, side of body. For example: Cut or laceration of the Upper Arm, Left Injury = 03400; body part = 31100; side of body = L\\r\\n\\r\\nCode set is maintained by the Canadian Standards Association (CSA).\\r\\n\\r\\nThe Canadian Standards Association 5060 Spectrum Way Mississauga, Ontario Canada L4W 5N6\\r\\n\\r\\nPhone: (416) 747-4000 1-800-463-6727 Fax: (416) 747-2473",
+      "source" : "CAN/CSA-Z795-96 (R2001) - This Standard provides a framework for consistent recording and classification of information on work-related injuries and diseases in Canada (injury coding).\r\n\r\nIt is constituted of Nature of injury, body part, side of body. For example: Cut or laceration of the Upper Arm, Left Injury = 03400; body part = 31100; side of body = L\r\n\r\nCode set is maintained by the Canadian Standards Association (CSA).\r\n\r\nThe Canadian Standards Association 5060 Spectrum Way Mississauga, Ontario Canada L4W 5N6\r\n\r\nPhone: (416) 747-4000 1-800-463-6727 Fax: (416) 747-2473",
+      "target" : "!!"
+    },
+    {
+      "id" : "CST",
+      "source" : "COSTART",
+      "target" : ""
+    },
+    {
+      "id" : "CST@definition",
+      "source" : "International coding system for adverse drug reactions. In the USA, maintained by the FDA, Rockville, MD.",
+      "target" : ""
+    },
+    {
+      "id" : "Currency",
+      "source" : "Currency",
+      "target" : ""
+    },
+    {
+      "id" : "Currency@definition",
+      "source" : "The currency unit as defined in ISO 4217",
+      "target" : ""
+    },
+    {
+      "id" : "CVX",
+      "source" : "CDC Vaccine Codes",
+      "target" : ""
+    },
+    {
+      "id" : "CVX@definition",
+      "source" : "National Immunization Program, Centers for Disease Control and Prevention, 1660 Clifton Road, Atlanta, GA, 30333",
+      "target" : ""
+    },
+    {
+      "id" : "DataOperation",
+      "source" : "DataOperation",
+      "target" : ""
+    },
+    {
+      "id" : "DataType",
+      "source" : "DataType",
+      "target" : ""
+    },
+    {
+      "id" : "DCL",
+      "source" : "DICOM Class Label",
+      "target" : ""
+    },
+    {
+      "id" : "DCL@definition",
+      "source" : "From the Message Standards Classes table of the SNOMED-DICOM-Microglossary. College of American Pathologists, Skokie, IL, 60077-1034",
+      "target" : ""
+    },
+    {
+      "id" : "DCM",
+      "source" : "DICOM modality codes",
+      "target" : ""
+    },
+    {
+      "id" : "DCM@definition",
+      "source" : "Dean Bidgood, MD; Duke University Medical Center, Durham NC. Digital Imaging and Communications in Medicine (DICOM). From NEMA Publications PS-3.1 - PS 3.12: The ACR-NEMA DICOM Standard. National Electrical Manufacturers Association (NEMA). Rosslyn, VA,",
+      "target" : ""
+    },
+    {
+      "id" : "Dentition",
+      "source" : "Dentition",
+      "target" : ""
+    },
+    {
+      "id" : "DeviceAlertLevel",
+      "source" : "DeviceAlertLevel",
+      "target" : ""
+    },
+    {
+      "id" : "DeviceAlertLevel@definition",
+      "original" : "Domain values for the Device.Alert\\\\_levelCode",
+      "source" : "Domain values for the Device.Alert\\_levelCode",
+      "target" : "!!"
+    },
+    {
+      "id" : "DocumentCompletion",
+      "source" : "DocumentCompletion",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentCompletion@definition",
+      "source" : "Identifies the current completion state of a clinical document.",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentStorage",
+      "source" : "DocumentStorage",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentStorage@definition",
+      "source" : "Identifies the storage status of a document.",
+      "target" : ""
+    },
+    {
+      "id" : "DQL",
+      "source" : "DICOM Query Label",
+      "target" : ""
+    },
+    {
+      "id" : "DQL@definition",
+      "source" : "HL7 Image Management Special Interest Group, Health Level Seven, Ann Arbor, MI.",
+      "target" : ""
+    },
+    {
+      "id" : "E",
+      "source" : "EUCLIDES",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Available from Euclides Foundation International nv, Excelsiorlaan 4A, B-1930 Zaventem, Belgium; Phone: 32 2 720 90 60.",
+      "target" : ""
+    },
+    {
+      "id" : "E5",
+      "source" : "Euclides quantity codes",
+      "target" : ""
+    },
+    {
+      "id" : "E5@definition",
+      "source" : "Available from Euclides Foundation International nv (see above)",
+      "target" : ""
+    },
+    {
+      "id" : "E6",
+      "source" : "Euclides Lab method codes",
+      "target" : ""
+    },
+    {
+      "id" : "E6@definition",
+      "source" : "Available from Euclides Foundation International nv, Excelsiorlaan 4A, B-1930 Zaventem, Belgium; Phone: 32 2 720 90 60.",
+      "target" : ""
+    },
+    {
+      "id" : "E7",
+      "source" : "Euclides Lab equipment codes",
+      "target" : ""
+    },
+    {
+      "id" : "E7@definition",
+      "source" : "Available from Euclides Foundation International nv (see above)",
+      "target" : ""
+    },
+    {
+      "id" : "EditStatus",
+      "source" : "EditStatus",
+      "target" : ""
+    },
+    {
+      "id" : "EditStatus@definition",
+      "source" : "The status of an entry as it pertains to its review and incorporation into the HL7 domain specification database.",
+      "target" : ""
+    },
+    {
+      "id" : "EducationLevel",
+      "source" : "Education Level",
+      "target" : ""
+    },
+    {
+      "id" : "EducationLevel@definition",
+      "source" : "Years of education that a person has completed",
+      "target" : ""
+    },
+    {
+      "id" : "EmployeeJobClass",
+      "source" : "EmployeeJobClass",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterAccident",
+      "source" : "EncounterAccident",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterAcuity",
+      "source" : "Encounter Acuity",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterAcuity@definition",
+      "source" : "The level of resource intensiveness of patient care.",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterAdmissionSource",
+      "source" : "EncounterAdmissionSource",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterReferralSource",
+      "source" : "EncounterReferralSource",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterReferralSource@definition",
+      "source" : "This domain is defined in UB92 and applies to US realm only",
+      "target" : ""
+    },
+    {
+      "id" : "EncounterSpecialCourtesy",
+      "source" : "EncounterSpecialCourtesy",
+      "target" : ""
+    },
+    {
+      "id" : "EntityClass",
+      "source" : "EntityClass",
+      "target" : ""
+    },
+    {
+      "id" : "EntityClass@definition",
+      "source" : "Classifies the Entity class and all of its subclasses. The terminology is hierarchical. At the top is this HL7-defined domain of high-level categories (such as represented by the Entity subclasses). Each of these terms must be harmonized and is specializable. The value sets beneath are drawn from multiple, frequently external, domains that reflect much more fine-grained typing.",
+      "target" : ""
+    },
+    {
+      "id" : "EntityCode",
+      "source" : "EntityCode",
+      "target" : ""
+    },
+    {
+      "id" : "EntityDeterminer",
+      "source" : "EntityDeterminer",
+      "target" : ""
+    },
+    {
+      "id" : "EntityDeterminer@definition",
+      "source" : "EntityDeterminer in natural language grammar is the class of words that comprises articles, demonstrative pronouns, and quantifiers. In the RIM, determiner is a structural code in the Entity class to distinguish whether any given Entity object stands for some, any one, or a specific thing.",
+      "target" : ""
+    },
+    {
+      "id" : "EntityHandling",
+      "source" : "EntityHandling",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNamePartQualifier",
+      "source" : "EntityNamePartQualifier",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNamePartQualifierR2",
+      "source" : "EntityNamePartQualifierR2",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNamePartQualifierR2@definition",
+      "source" : "**Description:**The qualifier is a set of codes each of which specifies a certain subcategory of the name part in addition to the main name part type. For example, a given name may be flagged as a nickname, a family name may be a pseudonym or a name of public records.",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNamePartType",
+      "source" : "EntityNamePartType",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNamePartTypeR2",
+      "source" : "EntityNamePartTypeR2",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNamePartTypeR2@definition",
+      "source" : "**Description:**Indicates whether the name part is a given name, family name, prefix, suffix, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNameUse",
+      "source" : "EntityNameUse",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNameUseR2",
+      "source" : "EntityNameUseR2",
+      "target" : ""
+    },
+    {
+      "id" : "EntityNameUseR2@definition",
+      "source" : "**Description:**A set of codes advising a system or user which name in a set of names to select for a given purpose.",
+      "target" : ""
+    },
+    {
+      "id" : "EntityRisk",
+      "source" : "EntityRisk",
+      "target" : ""
+    },
+    {
+      "id" : "EntityRisk@definition",
+      "source" : "The vocabulary table for the Entity.riskCode attribute",
+      "target" : ""
+    },
+    {
+      "id" : "EntityStatus",
+      "source" : "EntityStatus",
+      "target" : ""
+    },
+    {
+      "id" : "EntityStatus@definition",
+      "source" : "The status of an instance of the RIM Entity class.",
+      "target" : ""
+    },
+    {
+      "id" : "ENZC",
+      "source" : "Enzyme Codes",
+      "target" : ""
+    },
+    {
+      "id" : "ENZC@definition",
+      "source" : "Enzyme Committee of the International Union of Biochemistry and Molecular Biology. Enzyme Nomenclature: Recommendations on the Nomenclature and Classification of Enzyme-Catalysed Reactions. London: Academic Press, 1992.",
+      "target" : ""
+    },
+    {
+      "id" : "EPSG_CA",
+      "source" : "European Petroleum Survey Group Geodetic Parameter Dataset Coordinate Axis",
+      "target" : ""
+    },
+    {
+      "id" : "EPSG_CA@definition",
+      "source" : "**Description:**The set of values found in the Coord Axis Code column of the Coordinate Axis table as maintained in the EPSG geodetic parameter dataset. These define the axis for coordinate systems for geographic coordinates.",
+      "target" : ""
+    },
+    {
+      "id" : "EPSG_CRS",
+      "source" : "European Petroleum Survey Group Geodetic Parameter Dataset Coordinate Reference System",
+      "target" : ""
+    },
+    {
+      "id" : "EPSG_CRS@definition",
+      "source" : "**Description:** The set of values found in the Coord Axis Code column of the Coordinate Axis table as maintained in the EPSG geodetic parameter dataset. These define the axis for coordinate systems for geographic coordinates.",
+      "target" : ""
+    },
+    {
+      "id" : "EPSG-GeodeticParameterDataset",
+      "source" : "EPSG Geodetic Parameter Dataset",
+      "target" : ""
+    },
+    {
+      "id" : "EPSG-GeodeticParameterDataset@definition",
+      "source" : "**Description:** The EPSG (European Petroleum Survey Group) dataset represents all Datums, coordinate references (projected and 2D geographic) and coordinate systems (including Cartesian coordinate systems) used in surveying worldwide. Each record includes a 4-8 digit unique identifier. The current version is available from http://www.epsg.org/. The database contains over 4000 records covering spatial data applications worldwide.",
+      "target" : ""
+    },
+    {
+      "id" : "EquipmentAlertLevel",
+      "source" : "EquipmentAlertLevel",
+      "target" : ""
+    },
+    {
+      "id" : "Ethnicity",
+      "source" : "Ethnicity",
+      "target" : ""
+    },
+    {
+      "id" : "Ethnicity@definition",
+      "source" : "In the United States, federal standards for classifying data on ethnicity determine the categories used by federal agencies and exert a strong influence on categorization by state and local agencies and private sector organizations. The federal standards do not conceptually define ethnicity, and they recognize the absence of an anthropological or scientific basis for ethnicity classification. Instead, the federal standards acknowledge that ethnicity is a social-political construct in which an individual's own identification with a particular ethnicity is preferred to observer identification. The standards specify two minimum ethnicity categories: Hispanic or Latino, and Not Hispanic or Latino. The standards define a Hispanic or Latino as a person of \"Mexican, Puerto Rican, Cuban, South or Central America, or other Spanish culture or origin, regardless of race.\" The standards stipulate that ethnicity data need not be limited to the two minimum categories, but any expansion must be collapsible to those categories. In addition, the standards stipulate that an individual can be Hispanic or Latino or can be Not Hispanic or Latino, but cannot be both.",
+      "target" : ""
+    },
+    {
+      "id" : "ExposureMode",
+      "source" : "ExposureMode",
+      "target" : ""
+    },
+    {
+      "id" : "ExposureMode@definition",
+      "source" : "Code for the mechanism by which the exposure agent was exchanged or potentially exchanged by the participants involved in the exposure.",
+      "target" : ""
+    },
+    {
+      "id" : "FDDC",
+      "source" : "First DataBank Drug Codes",
+      "target" : ""
+    },
+    {
+      "id" : "FDDC@definition",
+      "source" : "National Drug Data File. Proprietary product of First DataBank, Inc. (800) 633-3453, or http://www.firstdatabank.com.",
+      "target" : ""
+    },
+    {
+      "id" : "FDDX",
+      "source" : "First DataBank Diagnostic Codes",
+      "target" : ""
+    },
+    {
+      "id" : "FDDX@definition",
+      "source" : "Used for drug-diagnosis interaction checking. Proprietary product of First DataBank, Inc. As above for FDDC.",
+      "target" : ""
+    },
+    {
+      "id" : "FDK",
+      "source" : "FDA K10",
+      "target" : ""
+    },
+    {
+      "id" : "FDK@definition",
+      "source" : "Dept. of Health & Human Services, Food & Drug Administration, Rockville, MD 20857. (device & analyte process codes).",
+      "target" : ""
+    },
+    {
+      "id" : "GenderStatus",
+      "source" : "GenderStatus",
+      "target" : ""
+    },
+    {
+      "id" : "GTSAbbreviation",
+      "source" : "GTSAbbreviation",
+      "target" : ""
+    },
+    {
+      "id" : "HB",
+      "source" : "HIBCC",
+      "target" : ""
+    },
+    {
+      "id" : "HB@definition",
+      "source" : "Health Industry Business Communications Council, 5110 N. 40th St., Ste 120, Phoenix, AZ 85018.",
+      "target" : ""
+    },
+    {
+      "id" : "HC-AIC",
+      "source" : "Active Ingredient Code",
+      "target" : ""
+    },
+    {
+      "id" : "HC-AIC@definition",
+      "original" : "**Description:**\\r\\n\\r\\nA code assigned to any component that has medicinal properties, and supplies pharmacological activity or other direct effect in the diagnosis, cure, mitigation, treatment or prevention of disease, or to affect the structure or any function of the body of man or other animals. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "source" : "**Description:**\r\n\r\nA code assigned to any component that has medicinal properties, and supplies pharmacological activity or other direct effect in the diagnosis, cure, mitigation, treatment or prevention of disease, or to affect the structure or any function of the body of man or other animals. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\_e.html",
+      "target" : "!!"
+    },
+    {
+      "id" : "HC-AIGC",
+      "source" : "Active Ingredient Group Code",
+      "target" : ""
+    },
+    {
+      "id" : "HC-AIGC@definition",
+      "original" : "**Description:** Codes for particular grouping of active ingredients. This is the first 5 characters of active ingredient group number. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "source" : "**Description:** Codes for particular grouping of active ingredients. This is the first 5 characters of active ingredient group number. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\_e.html",
+      "target" : "!!"
+    },
+    {
+      "id" : "HC-AIGN",
+      "source" : "Active Ingredient Group Number",
+      "target" : ""
+    },
+    {
+      "id" : "HC-AIGN@definition",
+      "original" : "**Description:** Codes for particular collections of active ingredients combined at specific strengths. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "source" : "**Description:** Codes for particular collections of active ingredients combined at specific strengths. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\_e.html",
+      "target" : "!!"
+    },
+    {
+      "id" : "HC-DIN",
+      "source" : "Health Canada Drug Id Number",
+      "target" : ""
+    },
+    {
+      "id" : "HC-DIN@definition",
+      "original" : "**Description:** A Drug Identification Number (DIN) is a number assigned by Health Canada to a drug product prior to being marketed in Canada. It consists of eight digits (numbers) generated by a computer system in the Submission and Information Policy Division. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "source" : "**Description:** A Drug Identification Number (DIN) is a number assigned by Health Canada to a drug product prior to being marketed in Canada. It consists of eight digits (numbers) generated by a computer system in the Submission and Information Policy Division. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\_e.html",
+      "target" : "!!"
+    },
+    {
+      "id" : "HC-NPN",
+      "source" : "Health Canada Natural Product Number",
+      "target" : ""
+    },
+    {
+      "id" : "HC-NPN@definition",
+      "source" : "A unique identifier assigned to natural health products that have been issued a product licence by Health Canada. http://www.hc-sc.gc.ca/dhp-mps/prodnatur/applications/licen-prod/lnhpd-bdpsnh-eng.php",
+      "target" : ""
+    },
+    {
+      "id" : "HealthcareProviderTaxonomyHIPAA",
+      "source" : "HealthcareProviderTaxonomyHIPAA",
+      "target" : ""
+    },
+    {
+      "id" : "HealthcareServiceLocation",
+      "source" : "Healthcare Service Location",
+      "target" : ""
+    },
+    {
+      "id" : "HealthcareServiceLocation@definition",
+      "source" : "A comprehensive classification of locations and settings where healthcare services are provided. This value set is based on the National Healthcare Safety Network (NHSN) location code system that has been developed over a number of years through CDC's interaction with a variety of healthcare facilities and is intended to serve a variety of reporting needs where coding of healthcare service locations is required.",
+      "target" : ""
+    },
+    {
+      "id" : "HHC",
+      "source" : "Home Health Care",
+      "target" : ""
+    },
+    {
+      "id" : "HHC@definition",
+      "source" : "Home Health Care Classification System; Virginia Saba, EdD, RN; Georgetown University School of Nursing; Washington, DC.",
+      "target" : ""
+    },
+    {
+      "id" : "HI",
+      "source" : "Health Outcomes",
+      "target" : ""
+    },
+    {
+      "id" : "HI@definition",
+      "source" : "Health Outcomes Institute codes for outcome variables available (with responses) from Stratis Health (formerly Foundation for Health Care Evaluation and Health Outcomes Institute), 2901 Metro Drive, Suite 400, Bloomington, MN, 55425-1525; (612) 854-3306 (voice); (612) 853-8503 (fax); dziegen@winternet.com. See examples in the Implementation Guide.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7ApprovalStatus",
+      "source" : "HL7ApprovalStatus",
+      "target" : ""
+    },
+    {
+      "id" : "hl7ApprovalStatus@definition",
+      "source" : "**Description:** Codes for concepts describing the approval level of HL7 artifacts. This code system reflects the concepts expressed in HL7's Governance & Operations Manual (GOM) past and present.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7CMETAttribution",
+      "source" : "HL7CMETAttribution",
+      "target" : ""
+    },
+    {
+      "id" : "HL7CommitteeIDInRIM",
+      "source" : "HL7CommitteeIDInRIM",
+      "target" : ""
+    },
+    {
+      "id" : "HL7CommitteeIDInRIM@definition",
+      "source" : "Holds the codes used to identify the committees and SIGS of HL7 in RIM repository tables.",
+      "target" : ""
+    },
+    {
+      "id" : "HL7ConformanceInclusion",
+      "source" : "HL7ConformanceInclusion",
+      "target" : ""
+    },
+    {
+      "id" : "HL7ConformanceInclusion@definition",
+      "source" : "These concepts represent theconformance requirments defined for including or valuing an element of an HL7 message. The concepts apply equally to conformance profiles defined for Version 2.x messgaes as defined by the Conformance SIG, and to the conformance columns for Version 3 messages as specified in the HMD.",
+      "target" : ""
+    },
+    {
+      "id" : "HL7DefinedRoseProperty",
+      "source" : "HL7DefinedRoseProperty",
+      "target" : ""
+    },
+    {
+      "id" : "HL7DefinedRoseProperty@definition",
+      "source" : "The property Ids that HL7 has defined for customizing Rational Rose.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7ITSType",
+      "source" : "HL7ITSType",
+      "target" : ""
+    },
+    {
+      "id" : "hl7ITSType@definition",
+      "source" : "**Description:** Codes identifying types of HL7 Implementation Technology Specifications",
+      "target" : ""
+    },
+    {
+      "id" : "HL7ITSVersionCode",
+      "source" : "HL7 ITS Version Code",
+      "target" : ""
+    },
+    {
+      "id" : "HL7ITSVersionCode@definition",
+      "source" : "HL7 implementation technology specification versions. These codes will document the ITS type and version for message encoding. The code will appear in the instances based upon rules expressed in the ITS, and do not appear in the abstract message, either as it is presented to received from the ITS.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7PublishingDomain",
+      "source" : "HL7PublishingDomain",
+      "target" : ""
+    },
+    {
+      "id" : "hl7PublishingDomain@definition",
+      "source" : "**Description:** Codes for HL7 publishing 'domain's (specific content area)",
+      "target" : ""
+    },
+    {
+      "id" : "hl7PublishingSection",
+      "source" : "HL7PublishingSection",
+      "target" : ""
+    },
+    {
+      "id" : "hl7PublishingSection@definition",
+      "source" : "**Description:** Codes for HL7 publishing 'section's (major business categories)",
+      "target" : ""
+    },
+    {
+      "id" : "hl7PublishingSubSection",
+      "source" : "HL7PublishingSubSection",
+      "target" : ""
+    },
+    {
+      "id" : "hl7PublishingSubSection@definition",
+      "source" : "**Description:** Codes for HL7 publishing 'sub-section's (business sub-categories)",
+      "target" : ""
+    },
+    {
+      "id" : "HL7StandardVersionCode",
+      "source" : "HL7StandardVersionCode",
+      "target" : ""
+    },
+    {
+      "id" : "HL7StandardVersionCode@definition",
+      "source" : "This code system holds version codes for the Version 3 standards. Values are to be determined by HL7 and added with each new version of the HL7 Standard.",
+      "target" : ""
+    },
+    {
+      "id" : "HL7UpdateMode",
+      "source" : "HL7UpdateMode",
+      "target" : ""
+    },
+    {
+      "id" : "HL7UpdateMode@definition",
+      "source" : "The possible modes of updating that occur when an attribute is received by a system that already contains values for that attribute.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7V3Conformance",
+      "source" : "HL7V3Conformance",
+      "target" : ""
+    },
+    {
+      "id" : "hl7V3Conformance@definition",
+      "source" : "**Description:** Identifies allowed codes for HL7aTMs v3 conformance property.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7VoteResolution",
+      "source" : "HL7VoteResolution",
+      "target" : ""
+    },
+    {
+      "id" : "hl7VoteResolution@definition",
+      "source" : "**Description:** Based on concepts for resolutions from HL7 ballot spreadsheet according to HL7's Governance & Operations Manual (GOM).",
+      "target" : ""
+    },
+    {
+      "id" : "HPC",
+      "source" : "HCFA Procedure Codes (HCPCS)",
+      "target" : ""
+    },
+    {
+      "id" : "HPC@definition",
+      "source" : "Health Care Financing Administration (HCFA) Common Procedure Coding System (HCPCS) modifiers.",
+      "target" : ""
+    },
+    {
+      "id" : "HtmlLinkType",
+      "source" : "HtmlLinkType",
+      "target" : ""
+    },
+    {
+      "id" : "HtmlLinkType@definition",
+      "source" : "HtmlLinkType values are drawn from HTML 4.0 and describe the relationship between the current document and the anchor that is the target of the link",
+      "target" : ""
+    },
+    {
+      "id" : "I10",
+      "source" : "ICD-10",
+      "target" : ""
+    },
+    {
+      "id" : "I10@definition",
+      "source" : "World Health Publications, Albany, NY.",
+      "target" : ""
+    },
+    {
+      "id" : "I10P",
+      "source" : "ICD-10 Procedure Codes",
+      "target" : ""
+    },
+    {
+      "id" : "I10P@definition",
+      "source" : "Procedure Coding System (ICD-10-PCS). See http://www/hcfa.gov/stats/icd10.icd10.htm for more information.",
+      "target" : ""
+    },
+    {
+      "id" : "I9",
+      "source" : "ICD9",
+      "target" : ""
+    },
+    {
+      "id" : "I9@definition",
+      "source" : "World Health Publications, Albany, NY.",
+      "target" : ""
+    },
+    {
+      "id" : "I9C",
+      "source" : "ICD-9CM",
+      "target" : ""
+    },
+    {
+      "id" : "I9C@definition",
+      "source" : "Commission on Professional and Hospital Activities, 1968 Green Road, Ann Arbor, MI 48105 (includes all procedures and diagnostic tests).",
+      "target" : ""
+    },
+    {
+      "id" : "IBT",
+      "source" : "ISBT",
+      "target" : ""
+    },
+    {
+      "id" : "IBT@definition",
+      "source" : "International Society of Blood Transfusion. Blood Group Terminology 1990. VOX Sanquines 1990 58(2):152-169.",
+      "target" : ""
+    },
+    {
+      "id" : "IC2",
+      "source" : "ICHPPC-2",
+      "target" : ""
+    },
+    {
+      "id" : "IC2@definition",
+      "source" : "International Classification of Health Problems in Primary Care, Classification Committee of World Organization of National Colleges, Academies and Academic Associations of General Practitioners (WONCA), 3rd edition. An adaptation of ICD9 intended for use in General Medicine, Oxford University Press.",
+      "target" : ""
+    },
+    {
+      "id" : "ICD-10-CA",
+      "source" : "CanadianDiagnosisCodesICD-10-CA",
+      "target" : ""
+    },
+    {
+      "id" : "ICD-10-CA@definition",
+      "original" : "Canadian Coding Standards ICD-10 CA. These standards are a compilation of international rules of coding as established by the World Health Organization (International Classification of Diseases, 10th Revision, Volume 2) and the Diagnosis Typing Standard developed to denote case complexity for application in Canadian facilities.\\r\\n\\r\\nFor example:\\r\\n\\r\\n *  L40 Psoriasis\\r\\n *  L40.0 Psoriasis vulgaris\\r\\n    \\r\\n     *  Nummular psoriasis\\r\\n     *  Plaque psoriasis\\r\\n *  L40.1 Generalized pustular psoriasis\\r\\n    \\r\\n     *  Impetigo herpetiformis\\r\\n     *  Von ZumbuschaTMs disease\\r\\n *  L40.2 Acrodermatitis continua\\r\\n *  L40.3 Pustulosis palmaris et plantaris\\r\\n *  L40.4 Guttate psoriasis\\r\\n *  L40.5\\\\* Arthropathic psoriasis (M07.0-M07.3\\\\*)(M09.0\\\\*)\\r\\n *  L40.8 Other psoriasis\\r\\n    \\r\\n     *  Erythroderma psoraticum\\r\\n     *  Erythrodermic psoriasis\\r\\n     *  Flexural psoriasis\\r\\n *  L40.9 Psoriasis unspecified\\r\\n\\r\\nThey are maintained by CIHI (Canadian Institute for Health Information).\\r\\n\\r\\nCIHI Toronto\\r\\n\\r\\nAttn: Director of Standards\\r\\n\\r\\n90 Eglinton Avenue, Suite 300\\r\\n\\r\\nToronto, Ontario\\r\\n\\r\\nCanada\\r\\n\\r\\nM4P 2Y3\\r\\n\\r\\nPhone: (416) 481.2002\\r\\n\\r\\nFax: (416) 481-2950\\r\\n\\r\\nwww.cihi.ca",
+      "source" : "Canadian Coding Standards ICD-10 CA. These standards are a compilation of international rules of coding as established by the World Health Organization (International Classification of Diseases, 10th Revision, Volume 2) and the Diagnosis Typing Standard developed to denote case complexity for application in Canadian facilities.\r\n\r\nFor example:\r\n\r\n *  L40 Psoriasis\r\n *  L40.0 Psoriasis vulgaris\r\n    \r\n     *  Nummular psoriasis\r\n     *  Plaque psoriasis\r\n *  L40.1 Generalized pustular psoriasis\r\n    \r\n     *  Impetigo herpetiformis\r\n     *  Von ZumbuschaTMs disease\r\n *  L40.2 Acrodermatitis continua\r\n *  L40.3 Pustulosis palmaris et plantaris\r\n *  L40.4 Guttate psoriasis\r\n *  L40.5\\* Arthropathic psoriasis (M07.0-M07.3\\*)(M09.0\\*)\r\n *  L40.8 Other psoriasis\r\n    \r\n     *  Erythroderma psoraticum\r\n     *  Erythrodermic psoriasis\r\n     *  Flexural psoriasis\r\n *  L40.9 Psoriasis unspecified\r\n\r\nThey are maintained by CIHI (Canadian Institute for Health Information).\r\n\r\nCIHI Toronto\r\n\r\nAttn: Director of Standards\r\n\r\n90 Eglinton Avenue, Suite 300\r\n\r\nToronto, Ontario\r\n\r\nCanada\r\n\r\nM4P 2Y3\r\n\r\nPhone: (416) 481.2002\r\n\r\nFax: (416) 481-2950\r\n\r\nwww.cihi.ca",
+      "target" : "!!"
+    },
+    {
+      "id" : "ICDO",
+      "source" : "International Classification of Diseases for Oncology",
+      "target" : ""
+    },
+    {
+      "id" : "ICDO@definition",
+      "source" : "International Classification of Diseases for Oncology, 2nd Edition. World Health Organization: Geneva, Switzerland, 1990. Order from: College of American Pathologists, 325 Waukegan Road, Northfield, IL, 60093-2750. (847) 446-8800.",
+      "target" : ""
+    },
+    {
+      "id" : "ICS",
+      "source" : "ICCS",
+      "target" : ""
+    },
+    {
+      "id" : "ICS@definition",
+      "source" : "Commission on Professional and Hospital Activities, 1968 Green Road, Ann Arbor, MI 48105.",
+      "target" : ""
+    },
+    {
+      "id" : "ICSD",
+      "source" : "International Classification of Sleep Disorders",
+      "target" : ""
+    },
+    {
+      "id" : "ICSD@definition",
+      "source" : "International Classification of Sleep Disorders Diagnostic and Coding Manual, 1990, available from American Sleep Disorders Association, 604 Second Street SW, Rochester, MN 55902",
+      "target" : ""
+    },
+    {
+      "id" : "IdentifierReliability",
+      "source" : "IdentifierReliability",
+      "target" : ""
+    },
+    {
+      "id" : "IdentifierReliability@definition",
+      "source" : "Specifies the reliability with which the identifier is known. This attribute MAY be used to assist with identifier matching algorithms.",
+      "target" : ""
+    },
+    {
+      "id" : "IdentifierScope",
+      "source" : "IdentifierScope",
+      "target" : ""
+    },
+    {
+      "id" : "IdentifierScope@definition",
+      "source" : "**Description:** Codes to specify the scope in which the identifier applies to the object with which it is associated, and used in the datatype property II.",
+      "target" : ""
+    },
+    {
+      "id" : "IETF1766",
+      "source" : "IETF RFC 1766",
+      "target" : ""
+    },
+    {
+      "id" : "IETF1766@definition",
+      "source" : "Language identifiers as defined by IETF RFC 1766: Tags for the Identification of Languages, or its successor on the IETF Standards Track. The biblio ref for RFC 1766 is: IETF (Internet Engineering Task Force), RFC 1766: Tag",
+      "target" : ""
+    },
+    {
+      "id" : "IETF3066",
+      "source" : "Tags for the Identification of Languages",
+      "target" : ""
+    },
+    {
+      "id" : "IETF3066@definition",
+      "source" : "from OID registry",
+      "target" : ""
+    },
+    {
+      "id" : "IntegrityCheckAlgorithm",
+      "source" : "IntegrityCheckAlgorithm",
+      "target" : ""
+    },
+    {
+      "id" : "iso21000-6-2004E-RDD",
+      "source" : "ISO/IEC 21000-6:2004(E) Rights Data Dictionary",
+      "target" : ""
+    },
+    {
+      "id" : "iso21000-6-2004E-RDD@definition",
+      "original" : "ISO/IEC 21000-6:2004 describes a Rights Data Dictionary which comprises a set of clear, consistent, structured, integrated and uniquely identified terms to support the MPEG-21 Rights Expression Language (REL), ISO/IEC 21000-5. Annex A specifies the methodology for and structure of the RDD Dictionary, and specifies how further Terms may be defined under the governance of a Registration Authority, requirements for which are described in Annex C.\\r\\n\\r\\nTaken together, these specifications and the RDD Dictionary and Database make up the RDD System. Use of the RDD System will facilitate the accurate exchange and processing of information between interested parties involved in the administration of rights in, and use of, Digital Items, and in particular it is intended to support ISO/IEC 21000-5 (REL). Clause 6 describes how ISO/IEC 21000-6:2004 relates to ISO/IEC 21000-5.\\r\\n\\r\\nAs well as providing definitions of terms for use in ISO/IEC 21000-5, the RDD System is designed to support the mapping of terms from different namespaces. Such mapping will enable the transformation of metadata from the terminology of one namespace (or Authority) into that of another namespace. Mapping, to ensure minimum ambiguity or loss of semantic integrity, will be the responsibility of the Registration Authority. Provision of automated trm look-up is also a requirement.\\r\\n\\r\\nThe RDD Dictionary is a prescriptive dctionary, in the sense that it defines a single meaning for a trm represented by a particular RddAuthorized TermName, but it is also inclusive in that it can recognize the prescription of other Headwords and definitions by other Authorities and incorporates them through mappings. The RDD Dictionary also supports the circumstance that the same name may have different meanings under different Authorities. ISO/IEC 21000-6:2004describes audit provisions so that additions, amendments and deletions to Terms and their attributes can be tracked.\\r\\n\\r\\nISO/IEC 21000-6:2004 recognizes legal definitions as and only as Terms from other Authorities that can be mapped into the RDD Dictionary. Therefore Terms that are directly authorized by the RDD Registration Authority neither define nor prescribe intellectual property rights or other legal entities.",
+      "source" : "ISO/IEC 21000-6:2004 describes a Rights Data Dictionary which comprises a set of clear, consistent, structured, integrated and uniquely identified terms to support the MPEG-21 Rights Expression Language (REL), ISO/IEC 21000-5. Annex A specifies the methodology for and structure of the RDD Dictionary, and specifies how further Terms may be defined under the governance of a Registration Authority, requirements for which are described in Annex C.\r\n\r\nTaken together, these specifications and the RDD Dictionary and Database make up the RDD System. Use of the RDD System will facilitate the accurate exchange and processing of information between interested parties involved in the administration of rights in, and use of, Digital Items, and in particular it is intended to support ISO/IEC 21000-5 (REL). Clause 6 describes how ISO/IEC 21000-6:2004 relates to ISO/IEC 21000-5.\r\n\r\nAs well as providing definitions of terms for use in ISO/IEC 21000-5, the RDD System is designed to support the mapping of terms from different namespaces. Such mapping will enable the transformation of metadata from the terminology of one namespace (or Authority) into that of another namespace. Mapping, to ensure minimum ambiguity or loss of semantic integrity, will be the responsibility of the Registration Authority. Provision of automated trm look-up is also a requirement.\r\n\r\nThe RDD Dictionary is a prescriptive dctionary, in the sense that it defines a single meaning for a trm represented by a particular RddAuthorized TermName, but it is also inclusive in that it can recognize the prescription of other Headwords and definitions by other Authorities and incorporates them through mappings. The RDD Dictionary also supports the circumstance that the same name may have different meanings under different Authorities. ISO/IEC 21000-6:2004describes audit provisions so that additions, amendments and deletions to Terms and their attributes can be tracked.\r\n\r\nISO/IEC 21000-6:2004 recognizes legal definitions as and only as Terms from other Authorities that can be mapped into the RDD Dictionary. Therefore Terms that are directly authorized by the RDD Registration Authority neither define nor prescribe intellectual property rights or other legal entities.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ISO3166-1",
+      "source" : "ISO 3166 2 Character Country Codes",
+      "target" : ""
+    },
+    {
+      "id" : "ISO3166-1@definition",
+      "source" : "Two character country codes",
+      "target" : ""
+    },
+    {
+      "id" : "ISO3166-2",
+      "source" : "ISO 3166 3 Character Country Codes",
+      "target" : ""
+    },
+    {
+      "id" : "ISO3166-2@definition",
+      "source" : "Three character country codes",
+      "target" : ""
+    },
+    {
+      "id" : "ISO3166-3",
+      "source" : "ISO 3166 Numeric country Codes",
+      "target" : ""
+    },
+    {
+      "id" : "ISO3166-3@definition",
+      "source" : "Numeric country codes",
+      "target" : ""
+    },
+    {
+      "id" : "ISO4217",
+      "source" : "ISO4217",
+      "target" : ""
+    },
+    {
+      "id" : "ISO4217@definition",
+      "source" : "ISO 4217 currency code",
+      "target" : ""
+    },
+    {
+      "id" : "IUPC",
+      "source" : "IUPAC/IFCC Component Codes",
+      "target" : ""
+    },
+    {
+      "id" : "IUPC@definition",
+      "source" : "Codes used by IUPAC/IFF to identify the component (analyte) measured. Contact Henrik Olesen, as above for IUPP.",
+      "target" : ""
+    },
+    {
+      "id" : "IUPP",
+      "source" : "IUPAC/IFCC Property Codes",
+      "target" : ""
+    },
+    {
+      "id" : "IUPP@definition",
+      "source" : "International Union of Pure and Applied Chemistry/International Federation of Clinical Chemistry. The Silver Book: Compendium of terminology and nomenclature of properties in clinical laboratory sciences. Oxford: Blackwell Scientific Publishers, 1995. Henrik Olesen, M.D., D.M.Sc., Chairperson, Department of Clinical Chemistry, KK76.4.2, Rigshospitalet, University Hospital of Copenhagen, DK-2200, Copenhagen. http://inet.uni-c.dk/~qukb7642/",
+      "target" : ""
+    },
+    {
+      "id" : "JC8",
+      "source" : "Japanese Chemistry",
+      "target" : ""
+    },
+    {
+      "id" : "JC8@definition",
+      "source" : "Clinical examination classification code. Japan Association of Clinical Pathology. Version 8, 1990. A multiaxial code including a subject code (e.g., Rubella = 5f395, identification code (e.g., virus ab IGG), a specimen code (e.g., serum =023) and a method code (e.g., ELISA = 022)",
+      "target" : ""
+    },
+    {
+      "id" : "LanguageAbilityMode",
+      "source" : "LanguageAbilityMode",
+      "target" : ""
+    },
+    {
+      "id" : "LanguageAbilityProficiency",
+      "source" : "LanguageAbilityProficiency",
+      "target" : ""
+    },
+    {
+      "id" : "LivingArrangement",
+      "source" : "LivingArrangement",
+      "target" : ""
+    },
+    {
+      "id" : "LivingArrangement@definition",
+      "source" : "A code depicting the living arrangements of a person",
+      "target" : ""
+    },
+    {
+      "id" : "LN",
+      "source" : "Logical Observation Identifier Names and Codes (LOINC)",
+      "target" : ""
+    },
+    {
+      "id" : "LN@definition",
+      "source" : "Regenstrief Institute, c/o LOINC, 1050 Wishard Blvd., 5th floor, Indianapolis, IN 46202. 317/630-7433. Available from the Regenstrief Institute server at http://www.regenstrief.org/loinc/loinc.htm. Also available via HL7 file server: FTP/Gopher (www.mcis.duke.edu/standards/ termcode/loinclab and www.mcis.duke.edu/standards/termcode/loinclin) and World Wide Web (http:// www.mcis.duke.edu/ standards/termcode/loincl.htm). January 2000 version has identifiers, synonyms and cross-reference codes for reporting over 26,000 laboratory and related observations and 1,500 clinical measures.",
+      "target" : ""
+    },
+    {
+      "id" : "LocalMarkupIgnore",
+      "source" : "LocalMarkupIgnore",
+      "target" : ""
+    },
+    {
+      "id" : "LocalMarkupIgnore@definition",
+      "original" : "Tells a receiver to ignore just the local markup tags (local\\\\_markup, local\\\\_header, local\\\\_attr) when value=\"markup\", or to ignore the local markup tags and all contained content when value=\"all\"",
+      "source" : "Tells a receiver to ignore just the local markup tags (local\\_markup, local\\_header, local\\_attr) when value=\"markup\", or to ignore the local markup tags and all contained content when value=\"all\"",
+      "target" : "!!"
+    },
+    {
+      "id" : "LocalRemoteControlState",
+      "source" : "LocalRemoteControlState",
+      "target" : ""
+    },
+    {
+      "id" : "ManagedParticipationStatus",
+      "source" : "ManagedParticipationStatus",
+      "target" : ""
+    },
+    {
+      "id" : "ManagedParticipationStatus@definition",
+      "source" : "The status of an instance of the RIM Participation class.",
+      "target" : ""
+    },
+    {
+      "id" : "MapRelationship",
+      "source" : "MapRelationship",
+      "target" : ""
+    },
+    {
+      "id" : "MapRelationship@definition",
+      "source" : "The closeness or quality of the mapping between the HL7 concept (as represented by the HL7 concept identifier) and the source coding system. The values are patterned after the similar relationships used in the UMLS Metathesaurus. Because the HL7 coding sy",
+      "target" : ""
+    },
+    {
+      "id" : "MaritalStatus",
+      "source" : "MaritalStatus",
+      "target" : ""
+    },
+    {
+      "id" : "MaterialType",
+      "source" : "MaterialType",
+      "target" : ""
+    },
+    {
+      "id" : "MDC",
+      "source" : "ISO 11073-10101 Health informatics - Point-of-care",
+      "target" : ""
+    },
+    {
+      "id" : "MDC@definition",
+      "source" : "The nomenclature relates primarily to vital signs monitoring, but also includes semantics of other medical devices that are commonly used in acute care settings. There are multiple coding partitions each of which has a systematic name consisting of a set of base concepts and differentiating criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "MDDX",
+      "source" : "Medispan Diagnostic Codes",
+      "target" : ""
+    },
+    {
+      "id" : "MDDX@definition",
+      "source" : "Codes Used for drug-diagnosis interaction checking. Proprietary product. Hierarchical drug codes for identifying drugs down to manufacturer and pill size. MediSpan, Inc., 8425 Woodfield Crossing Boulevard, Indianapolis, IN 46240. Tel: (800) 428-4495. WWW: http://www.espan.com/medispan/pages/ medhome.html. As above for MGPI.",
+      "target" : ""
+    },
+    {
+      "id" : "MDFAttributeType",
+      "source" : "MDFAttributeType",
+      "target" : ""
+    },
+    {
+      "id" : "MdfHmdMetSourceType",
+      "source" : "MdfHmdMetSourceType",
+      "target" : ""
+    },
+    {
+      "id" : "MdfHmdMetSourceType@definition",
+      "source" : "Code to identify the source of a Message Element Type represented in the 'of MET' column of an HMD.",
+      "target" : ""
+    },
+    {
+      "id" : "MdfHmdRowType",
+      "source" : "MdfHmdRowType",
+      "target" : ""
+    },
+    {
+      "id" : "MdfHmdRowType@definition",
+      "source" : "The row type codes for the tabular representation of a Hierarchical Message Description.",
+      "target" : ""
+    },
+    {
+      "id" : "MdfRmimRowType",
+      "source" : "MdfRmimRowType",
+      "target" : ""
+    },
+    {
+      "id" : "MdfRmimRowType@definition",
+      "source" : "The row types for the tabular representation of an R-MIM.",
+      "target" : ""
+    },
+    {
+      "id" : "MDFSubjectAreaPrefix",
+      "source" : "MDFSubjectAreaPrefix",
+      "target" : ""
+    },
+    {
+      "id" : "MDFSubjectAreaPrefix@definition",
+      "source" : "The standard prefixes used in Rose for RIM subject areas that determine the role or function of each subject area.",
+      "target" : ""
+    },
+    {
+      "id" : "MEDC",
+      "source" : "Medical Economics Drug Codes",
+      "target" : ""
+    },
+    {
+      "id" : "MEDC@definition",
+      "source" : "Proprietary Codes for identifying drugs. Proprietary product of Medical Economics Data, Inc. (800) 223-0581.",
+      "target" : ""
+    },
+    {
+      "id" : "MEDCIN",
+      "source" : "MEDCIN",
+      "target" : ""
+    },
+    {
+      "id" : "MEDCIN@definition",
+      "original" : "MEDCIN contains more than 175,000 clinical data elements arranged in a hierarchy, with each item having weighted links to relevant diagnoses. The clinical data elements are organized into six basic termtypes designed to accommodate information relevant to a clinical encounter. The basic termtypes in MEDCIN's terminological hierarchy are as follows:\\r\\n\\r\\nSymptoms History Physical Examination Tests Diagnoses Therapy\\r\\n\\r\\nWithin this basic structure, MEDCIN terms are further organized in a ten level terminological hierarchy, supplemented by an optional, multi-hierarchical diagnostic index. For example, the symptom of \"difficulty breathing\" is placed in the terminological hierarchy as a subsidiary (or \"child\") finding of \"pulmonary symptoms\" although the presence (or absence) of difficulty breathing can related to conditions as diverse as myocardial infarction, bronchitis, pharyngeal foreign bodies, asthma, pulmonary embolism, etc. MEDCIN's diagnostic index provides more than 800 such links for difficulty breathing.",
+      "source" : "MEDCIN contains more than 175,000 clinical data elements arranged in a hierarchy, with each item having weighted links to relevant diagnoses. The clinical data elements are organized into six basic termtypes designed to accommodate information relevant to a clinical encounter. The basic termtypes in MEDCIN's terminological hierarchy are as follows:\r\n\r\nSymptoms History Physical Examination Tests Diagnoses Therapy\r\n\r\nWithin this basic structure, MEDCIN terms are further organized in a ten level terminological hierarchy, supplemented by an optional, multi-hierarchical diagnostic index. For example, the symptom of \"difficulty breathing\" is placed in the terminological hierarchy as a subsidiary (or \"child\") finding of \"pulmonary symptoms\" although the presence (or absence) of difficulty breathing can related to conditions as diverse as myocardial infarction, bronchitis, pharyngeal foreign bodies, asthma, pulmonary embolism, etc. MEDCIN's diagnostic index provides more than 800 such links for difficulty breathing.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MediaType",
+      "source" : "MediaType",
+      "target" : ""
+    },
+    {
+      "id" : "MediaType@definition",
+      "source" : "Internet Assigned Numbers Authority (IANA) Mime Media Types",
+      "target" : ""
+    },
+    {
+      "id" : "MEDR",
+      "source" : "Medical Dictionary for Drug Regulatory Affairs (MEDRA)",
+      "target" : ""
+    },
+    {
+      "id" : "MEDR@definition",
+      "source" : "Dr. Louise Wood, Medicines Control Agency, Market Towers, 1 Nine Elms Lane, London SW85NQ, UK Tel: (44)0 171-273-0000 WWW: http://www.open.gov.uk/mca/mcahome.htm",
+      "target" : ""
+    },
+    {
+      "id" : "MEDX",
+      "source" : "Medical Economics Diagnostic Codes",
+      "target" : ""
+    },
+    {
+      "id" : "MEDX@definition",
+      "source" : "Used for drug-diagnosis interaction checking. Proprietary product of Medical Economics Data, Inc. (800) 223-0581.",
+      "target" : ""
+    },
+    {
+      "id" : "MessageCondition",
+      "source" : "MessageCondition",
+      "target" : ""
+    },
+    {
+      "id" : "MessageWaitingPriority",
+      "source" : "Message Waiting Priority",
+      "target" : ""
+    },
+    {
+      "id" : "MessageWaitingPriority@definition",
+      "source" : "Indicates that the receiver has messages for the sender",
+      "target" : ""
+    },
+    {
+      "id" : "MGPI",
+      "source" : "Medispan GPI",
+      "target" : ""
+    },
+    {
+      "id" : "MGPI@definition",
+      "source" : "Medispan hierarchical drug codes for identifying drugs down to manufacturer and pill size. Proprietary product of MediSpan, Inc., 8425 Woodfield Crossing Boulevard, Indianapolis, IN 46240. Tel: (800) 428-4495.",
+      "target" : ""
+    },
+    {
+      "id" : "MIME",
+      "source" : "MIME",
+      "target" : ""
+    },
+    {
+      "id" : "MIME@definition",
+      "source" : "IETF MIME media types",
+      "target" : ""
+    },
+    {
+      "id" : "ModifyIndicator",
+      "source" : "ModifyIndicator",
+      "target" : ""
+    },
+    {
+      "id" : "MSH",
+      "source" : "MeSH",
+      "target" : ""
+    },
+    {
+      "id" : "MSH@definition",
+      "source" : "Medical Subject Headings (MeSH). Bethesda (MD): National Library of Medicine, 2004",
+      "target" : ""
+    },
+    {
+      "id" : "MULTUM",
+      "source" : "Multum Lexicon",
+      "target" : ""
+    },
+    {
+      "id" : "MULTUM@definition",
+      "original" : "Broadly, the fields and values in the Multum Lexicon and the VantageRx Database are intended to be available for use in any HL7 message that includes a reference to non-veterinary drug products or active ingredients that are either approved for sale by the FDA or readily available in the United States. The following inter-related definitions recently circulated by us to the HL7 Vocabulary Technical Committee explain the scope of what we mean by \"drug product\" and \"active ingredient.\" (A definition for \"drug ingredient\" is also provided here because the definition of \"active ingredient\" is reliant on this term.)\\r\\n\\r\\nDrug Product A drug product is a manufactured or extemporaneously-compounded physiologically-active material intended by the preparer to achieve therapeutic, diagnostic, or preventative effects via biochemical mechanisms when applied to an epithelial surface or placed in an internal body space of a targeted organism.\\r\\n\\r\\nDrug Ingredient A drug ingredient is a chemical compound or biologic agent that occurs in a drug product.\\r\\n\\r\\nActive Ingredient An active ingredient is a drug ingredient that mediates one or more of the intended therapeutic, diagnostic, or preventative effects of a drug product and is present in sufficient quantities to achieve such effects according to the allopathic tradition of healthcare practice.",
+      "source" : "Broadly, the fields and values in the Multum Lexicon and the VantageRx Database are intended to be available for use in any HL7 message that includes a reference to non-veterinary drug products or active ingredients that are either approved for sale by the FDA or readily available in the United States. The following inter-related definitions recently circulated by us to the HL7 Vocabulary Technical Committee explain the scope of what we mean by \"drug product\" and \"active ingredient.\" (A definition for \"drug ingredient\" is also provided here because the definition of \"active ingredient\" is reliant on this term.)\r\n\r\nDrug Product A drug product is a manufactured or extemporaneously-compounded physiologically-active material intended by the preparer to achieve therapeutic, diagnostic, or preventative effects via biochemical mechanisms when applied to an epithelial surface or placed in an internal body space of a targeted organism.\r\n\r\nDrug Ingredient A drug ingredient is a chemical compound or biologic agent that occurs in a drug product.\r\n\r\nActive Ingredient An active ingredient is a drug ingredient that mediates one or more of the intended therapeutic, diagnostic, or preventative effects of a drug product and is present in sufficient quantities to achieve such effects according to the allopathic tradition of healthcare practice.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MVX",
+      "source" : "CDC Vaccine Manufacturer Codes",
+      "target" : ""
+    },
+    {
+      "id" : "MVX@definition",
+      "source" : "National Immunization Program, Centers for Disease Control and Prevention, 1660 Clifton Road, Atlanta, GA, 30333",
+      "target" : ""
+    },
+    {
+      "id" : "NAACCR",
+      "source" : "NAACCR",
+      "target" : ""
+    },
+    {
+      "id" : "NAACCR@definition",
+      "source" : "NAACCR Cancer Registry",
+      "target" : ""
+    },
+    {
+      "id" : "NAICS",
+      "source" : "North American Industry Classification System",
+      "target" : ""
+    },
+    {
+      "id" : "NAICS@definition",
+      "source" : "North American Industry Classification System(NAICS) for the United States, a new economic classification system that replaces the 1987 Standard Industrial Classification (SIC) for statistical purposes. NAICS is a system for classifying establishments by type of economic activity. Its purposes are: (1) to facilitate the collection, tabulation, presentation, and analysis of data relating to establishments, and (2) to promote uniformity and comparability in the presentation of statistical data describing the economy. NAICS will be used by Federal statistical agencies that collect or publish data by industry.",
+      "target" : ""
+    },
+    {
+      "id" : "NDA",
+      "source" : "NANDA",
+      "target" : ""
+    },
+    {
+      "id" : "NDA@definition",
+      "source" : "North American Nursing Diagnosis Association, Philadelphia, PA.",
+      "target" : ""
+    },
+    {
+      "id" : "NDC",
+      "source" : "National drug codes",
+      "target" : ""
+    },
+    {
+      "id" : "NDC@definition",
+      "source" : "These provide unique codes for each distinct drug, dosing form, manufacturer, and packaging. (Available from the National Drug Code Directory, FDA, Rockville, MD, and other sources.)",
+      "target" : ""
+    },
+    {
+      "id" : "NIC",
+      "source" : "Nursing Intervention Classification",
+      "target" : ""
+    },
+    {
+      "id" : "NIC@definition",
+      "source" : "Iowa Intervention Project, College of Nursing, University of Iowa, Iowa City, Iowa",
+      "target" : ""
+    },
+    {
+      "id" : "NMMDS",
+      "source" : "Nursing Management Minimum Data Set",
+      "target" : ""
+    },
+    {
+      "id" : "NMMDS@definition",
+      "source" : "The NMMDS is the minimum set of items of information with uniform definitions and categories concerning the specific dimension of the context of patient care delivery. It represents the minimum data used to support the management and administration of patient/nursing care delivery across all types of settings. The NMMDS is composed of seventeen (17) data elements organized into three categories: environment, nurse resources, and financial resources. See Tables 1-3 for the elements and related definitions organized by each categories. The NMMDS most appropriately focuses at the first level of accountability for patient/client/family/community nursing care: this may be the delivery unit, service, or center of excellence level. The NMMDS supports numerous constructed variables as well as aggregation of data at the unit, institution, network, and system, etc levels. This minimum data set provides the structure for the collection of uniform information that influences quality of patient care, directly and indirectly.",
+      "target" : ""
+    },
+    {
+      "id" : "NOC",
+      "source" : "NOC",
+      "target" : ""
+    },
+    {
+      "id" : "NOC@definition",
+      "source" : "NOC - Nursing Outcome Codes",
+      "target" : ""
+    },
+    {
+      "id" : "NUBC-UB92",
+      "source" : "National Uniform Billing Council, UB 92",
+      "target" : ""
+    },
+    {
+      "id" : "NUBC-UB92@definition",
+      "source" : "The UB-92 data element specifications are developed and maintained by the NUBC. The data element specifications are for use in EDI billing and payment transactions and related business applications. There is a proprietary fee. Available from the National Uniform Billing Committee of the American Hospital Association, One North Franklin, Chicago, IL 60606. \"UB-92 National Uniform Billing Data Element Specifications as developed by the National Uniform Billing Committee as of August 13, 1999\". url: http://www.nubc.org",
+      "target" : ""
+    },
+    {
+      "id" : "NUCCProviderCodes",
+      "source" : "NUCC Health Care Provider Taxonomy",
+      "target" : ""
+    },
+    {
+      "id" : "NUCCProviderCodes@definition",
+      "source" : "The Provider Taxonomy Code List is published (released) twice a year on July 1st and January 1st. The July publication is effective for use on October 1st and the January publication is effective for use on April 1st. The time between the publication release and the effective date is considered an implementation period to allow providers, payers and vendors an opportunity to incorporate any changes into their systems. This listing includes Active codes approved for use effective April 1st, 2003, version 3.0; and codes that are New and approved for use effective October 1st, 2003, version 3.1.",
+      "target" : ""
+    },
+    {
+      "id" : "NullFlavor",
+      "source" : "NullFlavor",
+      "target" : ""
+    },
+    {
+      "id" : "ObservationCategory",
+      "source" : "ObservationCategory",
+      "target" : ""
+    },
+    {
+      "id" : "ObservationCategory@definition",
+      "original" : "High level observation categories for the general type of observation being made.\\r\\n\\r\\nURL: http://hl7-fhir.github.io/valueset-observation-category.html\\r\\n\\r\\nThis is an inline code system http://hl7.org/fhir/observation-category.",
+      "source" : "High level observation categories for the general type of observation being made.\r\n\r\nURL: http://hl7-fhir.github.io/valueset-observation-category.html\r\n\r\nThis is an inline code system http://hl7.org/fhir/observation-category.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ObservationInterpretation",
+      "source" : "ObservationInterpretation",
+      "target" : ""
+    },
+    {
+      "id" : "ObservationMethod",
+      "source" : "ObservationMethod",
+      "target" : ""
+    },
+    {
+      "id" : "ObservationValue",
+      "source" : "ObservationValue",
+      "target" : ""
+    },
+    {
+      "id" : "ObservationValue@definition",
+      "source" : "This domain is the root domain to which all HL7-recognized value sets for the Observation.value attribute will be linked when Observation.value has a coded data type.",
+      "target" : ""
+    },
+    {
+      "id" : "OHA",
+      "source" : "Omaha System",
+      "target" : ""
+    },
+    {
+      "id" : "OHA@definition",
+      "source" : "Omaha Visiting Nurse Association, Omaha, NB.",
+      "target" : ""
+    },
+    {
+      "id" : "OPINIONS",
+      "source" : "Online Product Identification Number Index of Nova Scotia",
+      "target" : ""
+    },
+    {
+      "id" : "OPINIONS@definition",
+      "source" : "**Description:** Codes to identify products and services that do not have DIN's and which need to be billed. http://www.atlanticpharmaceutical.ca/default.asp?mn=5.23",
+      "target" : ""
+    },
+    {
+      "id" : "OrderableDrugForm",
+      "source" : "OrderableDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "OrganizationNameType",
+      "source" : "OrganizationNameType",
+      "target" : ""
+    },
+    {
+      "id" : "ParameterizedDataType",
+      "source" : "ParameterizedDataType",
+      "target" : ""
+    },
+    {
+      "id" : "ParticipationFunction",
+      "source" : "ParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "ParticipationFunction@definition",
+      "source" : "This code is used to specify the exact function an actor had in a service in all necessary detail. This domain may include local extensions (CWE).",
+      "target" : ""
+    },
+    {
+      "id" : "ParticipationMode",
+      "source" : "ParticipationMode",
+      "target" : ""
+    },
+    {
+      "id" : "ParticipationMode@definition",
+      "source" : "Identifies the primary means by which an Entity participates in an Act.",
+      "target" : ""
+    },
+    {
+      "id" : "ParticipationSignature",
+      "source" : "ParticipationSignature",
+      "target" : ""
+    },
+    {
+      "id" : "ParticipationType",
+      "source" : "ParticipationType",
+      "target" : ""
+    },
+    {
+      "id" : "PatientImportance",
+      "source" : "PatientImportance",
+      "target" : ""
+    },
+    {
+      "id" : "PatientImportance@definition",
+      "source" : "Patient VIP code",
+      "target" : ""
+    },
+    {
+      "id" : "PaymentTerms",
+      "source" : "PaymentTerms",
+      "target" : ""
+    },
+    {
+      "id" : "PaymentTerms@definition",
+      "original" : "Describes payment terms for a financial transaction, used in an invoice.\\r\\n\\r\\nThis is typically expressed as a responsibility of the acceptor or payor of an invoice.",
+      "source" : "Describes payment terms for a financial transaction, used in an invoice.\r\n\r\nThis is typically expressed as a responsibility of the acceptor or payor of an invoice.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PeriodicIntervalOfTimeAbbreviation",
+      "source" : "PeriodicIntervalOfTimeAbbreviation",
+      "target" : ""
+    },
+    {
+      "id" : "PersonDisabilityType",
+      "source" : "PersonDisabilityType",
+      "target" : ""
+    },
+    {
+      "id" : "PersonDisabilityType@definition",
+      "source" : "A code identifying a person's disability.",
+      "target" : ""
+    },
+    {
+      "id" : "PH_Industry_CDC_Census2010",
+      "source" : "Industry CDC Census 2010",
+      "target" : ""
+    },
+    {
+      "id" : "PH_Industry_CDC_Census2010@definition",
+      "source" : "2010 Industry coding system used by CDC (NIOSH and NCHS) for coding industry text. Industry describes an economic/business sector comprised of businesses/ enterprises concerned with the output of a specified category of products or services.",
+      "target" : ""
+    },
+    {
+      "id" : "PH_Occupation_CDC_Census2010",
+      "source" : "Occupation CDC Census 2010",
+      "target" : ""
+    },
+    {
+      "id" : "PH_Occupation_CDC_Census2010@definition",
+      "source" : "2010 Occupation coding system used by CDC (NIOSH and NCHS) for coding occupation text. Occupation describes a set of activities or tasks that individuals are paid to perform or, if unpaid, define a person's contribution to a household/family business/community.",
+      "target" : ""
+    },
+    {
+      "id" : "PH_OccupationalDataForHealth_ODH",
+      "source" : "Occupational Data for Health (ODH)",
+      "target" : ""
+    },
+    {
+      "id" : "PH_OccupationalDataForHealth_ODH@definition",
+      "source" : "The concepts representing the values supporting Occupational Data for Health, including Job Supervisory Level or Pay Grade (ODH) code system consists of data elements that describe a person's work information, structured to facilitate individual, population, and public health use; not intended to support billing.).",
+      "target" : ""
+    },
+    {
+      "id" : "PNDS",
+      "source" : "Perioperative Nursing Data Set",
+      "target" : ""
+    },
+    {
+      "id" : "PNDS@definition",
+      "source" : "The PNDS provides standardized terms and codes for patient problems/nursing diagnoses, nursing interventions including actual or expected (goal) outcomes. The PNDS provides standardized terms and codes for nursing diagnoses (a subset of NANDA), nursing interventions and outcomes. The outcomes and interventions are in a relational database. The PNDS intervention and outcome statements are attached in an Access Database. The NANDA diagnoses in the PNDS have already been registered by HL7.",
+      "target" : ""
+    },
+    {
+      "id" : "POS",
+      "source" : "POS Codes",
+      "target" : ""
+    },
+    {
+      "id" : "POS@definition",
+      "source" : "HCFA Place of Service Codes for Professional Claims (see http://www.hcfa.gov/medicare/poscode.htm).",
+      "target" : ""
+    },
+    {
+      "id" : "PostalAddressUse",
+      "source" : "PostalAddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "ProbabilityDistributionType",
+      "source" : "ProbabilityDistributionType",
+      "target" : ""
+    },
+    {
+      "id" : "ProcedureMethod",
+      "source" : "ProcedureMethod",
+      "target" : ""
+    },
+    {
+      "id" : "ProcedureMethod@definition",
+      "source" : "Identifies the technique used to perform a procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "ProcessingID",
+      "source" : "ProcessingID",
+      "target" : ""
+    },
+    {
+      "id" : "ProcessingMode",
+      "source" : "ProcessingMode",
+      "target" : ""
+    },
+    {
+      "id" : "QueryParameterValue",
+      "source" : "QueryParameterValue",
+      "target" : ""
+    },
+    {
+      "id" : "QueryParameterValue@definition",
+      "source" : "The domain of coded values used as parameters within QueryByParameter queries.",
+      "target" : ""
+    },
+    {
+      "id" : "QueryPriority",
+      "source" : "QueryPriority",
+      "target" : ""
+    },
+    {
+      "id" : "QueryQuantityUnit",
+      "source" : "QueryQuantityUnit",
+      "target" : ""
+    },
+    {
+      "id" : "QueryQuantityUnit@definition",
+      "source" : "Values in this domain specify the units of a query quantity limited request.",
+      "target" : ""
+    },
+    {
+      "id" : "QueryRequestLimit",
+      "source" : "QueryRequestLimit",
+      "target" : ""
+    },
+    {
+      "id" : "QueryRequestLimit@definition",
+      "source" : "**Definition:** Defines the units associated with the magnitude of the maximum size limit of a query response that can be accepted by the requesting application.",
+      "target" : ""
+    },
+    {
+      "id" : "QueryResponse",
+      "source" : "QueryResponse",
+      "target" : ""
+    },
+    {
+      "id" : "QueryResponse@definition",
+      "source" : "Values in this domain allow a query response system to return a precise response status.",
+      "target" : ""
+    },
+    {
+      "id" : "QueryStatusCode",
+      "source" : "QueryStatusCode",
+      "target" : ""
+    },
+    {
+      "id" : "QueryStatusCode@definition",
+      "source" : "State attributes for Query event",
+      "target" : ""
+    },
+    {
+      "id" : "Race",
+      "source" : "Race",
+      "target" : ""
+    },
+    {
+      "id" : "Race@definition",
+      "source" : "In the United States, federal standards for classifying data on race determine the categories used by federal agencies and exert a strong influence on categorization by state and local agencies and private sector organizations. The federal standards do not conceptually define race, and they recognize the absence of an anthropological or scientific basis for racial classification. Instead, the federal standards acknowledge that race is a social-political construct in which an individual's own identification with one more race categories is preferred to observer identification. The standards use a variety of features to define five minimum race categories. Among these features are descent from \"the original peoples\" of a specified region or nation. The minimum race categories are American Indian or Alaska Native, Asian, Black or African American, Native Hawaiian or Other Pacific Islander, and White. The federal standards stipulate that race data need not be limited to the five minimum categories, but any expansion must be collapsible to those categories.",
+      "target" : ""
+    },
+    {
+      "id" : "RC",
+      "source" : "Read Classification",
+      "target" : ""
+    },
+    {
+      "id" : "RC@definition",
+      "source" : "The Read Clinical Classification of Medicine, Park View Surgery, 26 Leicester Rd., Loughborough LE11 2AG (includes drug procedure and other codes, as well as diagnostic codes).",
+      "target" : ""
+    },
+    {
+      "id" : "RCFB",
+      "source" : "The Read Codes Four Byte Set:",
+      "target" : ""
+    },
+    {
+      "id" : "RCFB@definition",
+      "original" : "The Read Codes Four Byte Set consists of 4 alphanumeric characters. This version contains approximately 40,000 codes arranged in a hierarchical structure.\\r\\n\\r\\nTop level hierarchy sections: Disorders Findings Surgical procedures Investigations Occupations Drugs",
+      "source" : "The Read Codes Four Byte Set consists of 4 alphanumeric characters. This version contains approximately 40,000 codes arranged in a hierarchical structure.\r\n\r\nTop level hierarchy sections: Disorders Findings Surgical procedures Investigations Occupations Drugs",
+      "target" : "!!"
+    },
+    {
+      "id" : "RCV2",
+      "source" : "The Read Codes Version 2",
+      "target" : ""
+    },
+    {
+      "id" : "RCV2@definition",
+      "original" : "The Read Codes Version 2 contains over 70,000 coded concepts arranged in a hierarchical structure.\\r\\n\\r\\nTop level hierarchy sections: Disorders Findings Surgical procedures Investigations Occupations Drugs",
+      "source" : "The Read Codes Version 2 contains over 70,000 coded concepts arranged in a hierarchical structure.\r\n\r\nTop level hierarchy sections: Disorders Findings Surgical procedures Investigations Occupations Drugs",
+      "target" : "!!"
+    },
+    {
+      "id" : "RelationalOperator",
+      "source" : "RelationalOperator",
+      "target" : ""
+    },
+    {
+      "id" : "RelationshipConjunction",
+      "source" : "RelationshipConjunction",
+      "target" : ""
+    },
+    {
+      "id" : "ReligiousAffiliation",
+      "source" : "Religious Affiliation",
+      "target" : ""
+    },
+    {
+      "id" : "ReligiousAffiliation@definition",
+      "source" : "Assigment of spiritual faith affiliation",
+      "target" : ""
+    },
+    {
+      "id" : "ResponseLevel",
+      "source" : "ResponseLevel",
+      "target" : ""
+    },
+    {
+      "id" : "ResponseLevel@definition",
+      "source" : "Specifies whether a response is expected from the addressee of this interaction and what level of detail that response should include",
+      "target" : ""
+    },
+    {
+      "id" : "ResponseModality",
+      "source" : "ResponseModality",
+      "target" : ""
+    },
+    {
+      "id" : "ResponseMode",
+      "source" : "ResponseMode",
+      "target" : ""
+    },
+    {
+      "id" : "ResponseMode@definition",
+      "source" : "Specifies the mode, immediate versus deferred or queued, by which a receiver should communicate its receiver responsibilities.",
+      "target" : ""
+    },
+    {
+      "id" : "RoleClass",
+      "source" : "RoleClass",
+      "target" : ""
+    },
+    {
+      "id" : "RoleCode",
+      "source" : "RoleCode",
+      "target" : ""
+    },
+    {
+      "id" : "RoleCode@definition",
+      "source" : "Specific classification codes for further qualifying RoleClass codes.",
+      "target" : ""
+    },
+    {
+      "id" : "RoleLinkStatus",
+      "source" : "RoleLink Status",
+      "target" : ""
+    },
+    {
+      "id" : "RoleLinkStatus@definition",
+      "source" : "**Description:** Codes representing possible states of a RoleLink, as defined by the RoleLink class state machine.",
+      "target" : ""
+    },
+    {
+      "id" : "RoleLinkType",
+      "source" : "RoleLinkType",
+      "target" : ""
+    },
+    {
+      "id" : "RoleStatus",
+      "source" : "RoleStatus",
+      "target" : ""
+    },
+    {
+      "id" : "RoleStatus@definition",
+      "source" : "The status of an instance of the RIM Role class.",
+      "target" : ""
+    },
+    {
+      "id" : "RouteOfAdministration",
+      "source" : "RouteOfAdministration",
+      "target" : ""
+    },
+    {
+      "id" : "SCDHEC-GISSpatialAccuracyTiers",
+      "source" : "SCDHEC GIS Spatial Accuracy Tiers",
+      "target" : ""
+    },
+    {
+      "id" : "SCDHEC-GISSpatialAccuracyTiers@definition",
+      "source" : "**Description:** The South Carolina Department of Health and Environmental Control GIS Spatial Data Accuracy Tiers have been derived from the National Standard for Spatial Data Accuracy as a means to categorize the accuracy of spatial data assignment utilizing a variety of tools for capturing coordinates including digitizers, geocoding software and global positioning system devices.",
+      "target" : ""
+    },
+    {
+      "id" : "SDM",
+      "source" : "SNOMED- DICOM Microglossary",
+      "target" : ""
+    },
+    {
+      "id" : "SDM@definition",
+      "source" : "College of American Pathologists, Skokie, IL, 60077-1034. (formerly designated as 99SDM).",
+      "target" : ""
+    },
+    {
+      "id" : "Sequencing",
+      "source" : "Sequencing",
+      "target" : ""
+    },
+    {
+      "id" : "SetOperator",
+      "source" : "SetOperator",
+      "target" : ""
+    },
+    {
+      "id" : "SNM",
+      "source" : "Systemized Nomenclature of Medicine (SNOMED)",
+      "target" : ""
+    },
+    {
+      "id" : "SNM@definition",
+      "source" : "Systemized Nomenclature of Medicine, 2nd Edition 1984 Vols 1, 2, College of American Pathologists, Skokie, IL.",
+      "target" : ""
+    },
+    {
+      "id" : "SNM3",
+      "source" : "SNOMED International",
+      "target" : ""
+    },
+    {
+      "id" : "SNM3@definition",
+      "source" : "SNOMED International, 1993 Vols 1-4, College of American Pathologists, Skokie, IL, 60077-1034..",
+      "target" : ""
+    },
+    {
+      "id" : "SNT",
+      "source" : "SNOMED topology codes (anatomic sites)",
+      "target" : ""
+    },
+    {
+      "id" : "SNT@definition",
+      "source" : "College of American Pathologists, 5202 Old Orchard Road, Skokie, IL 60077-1034.",
+      "target" : ""
+    },
+    {
+      "id" : "SpecialArrangement",
+      "source" : "SpecialArrangement",
+      "target" : ""
+    },
+    {
+      "id" : "SpecialArrangement@definition",
+      "source" : "A code indicating the type of special arrangements provided for a patient encounter (e.g., wheelchair, stretcher, interpreter, attendant, seeing eye dog). For encounters in intention moods, this information can be used to identify special arrangements that will need to be made for the incoming patient.",
+      "target" : ""
+    },
+    {
+      "id" : "SpecimenType",
+      "source" : "SpecimenType",
+      "target" : ""
+    },
+    {
+      "id" : "StyleType",
+      "source" : "StyleType",
+      "target" : ""
+    },
+    {
+      "id" : "StyleType@definition",
+      "source" : "The style code is used within the CDA/SPL narrative block to give the instance author some control over various aspects of style",
+      "target" : ""
+    },
+    {
+      "id" : "SubstanceAdminSubstitution",
+      "source" : "SubstanceAdminSubstitution",
+      "target" : ""
+    },
+    {
+      "id" : "SubstanceAdminSubstitution@definition",
+      "source" : "Identifies what sort of change is permitted or has occurred between the therapy that was ordered and the therapy that was/will be provided.",
+      "target" : ""
+    },
+    {
+      "id" : "SubstitutionCondition",
+      "source" : "SubstitutionCondition",
+      "target" : ""
+    },
+    {
+      "id" : "SubstitutionCondition@definition",
+      "source" : "Identifies what sort of change is permitted or has occurred between the item that was ordered/requested and the one that was/will be provided.",
+      "target" : ""
+    },
+    {
+      "id" : "TableCellHorizontalAlign",
+      "source" : "TableCellHorizontalAlign",
+      "target" : ""
+    },
+    {
+      "id" : "TableCellHorizontalAlign@definition",
+      "source" : "These values are defined within the XHTML 4.0 Table Model",
+      "target" : ""
+    },
+    {
+      "id" : "TableCellScope",
+      "source" : "TableCellScope",
+      "target" : ""
+    },
+    {
+      "id" : "TableCellScope@definition",
+      "source" : "These values are defined within the XHTML 4.0 Table Model",
+      "target" : ""
+    },
+    {
+      "id" : "TableCellVerticalAlign",
+      "source" : "TableCellVerticalAlign",
+      "target" : ""
+    },
+    {
+      "id" : "TableCellVerticalAlign@definition",
+      "source" : "These values are defined within the XHTML 4.0 Table Model",
+      "target" : ""
+    },
+    {
+      "id" : "TableFrame",
+      "source" : "TableFrame",
+      "target" : ""
+    },
+    {
+      "id" : "TableFrame@definition",
+      "source" : "These values are defined within the XHTML 4.0 Table Model",
+      "target" : ""
+    },
+    {
+      "id" : "TableRules",
+      "source" : "TableRules",
+      "target" : ""
+    },
+    {
+      "id" : "TableRules@definition",
+      "source" : "These values are defined within the XHTML 4.0 Table Model",
+      "target" : ""
+    },
+    {
+      "id" : "TargetAwareness",
+      "source" : "TargetAwareness",
+      "target" : ""
+    },
+    {
+      "id" : "TelecommunicationAddressUse",
+      "source" : "TelecommunicationAddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "TelecommunicationCapabilities",
+      "source" : "TelecommunicationCapabilities",
+      "target" : ""
+    },
+    {
+      "id" : "TelecommunicationCapabilities@definition",
+      "source" : "**Description:** Concepts that define the telecommunication capabilities of a particular device. Used to identify the expected capabilities to be found at a particular telecommunication address.",
+      "target" : ""
+    },
+    {
+      "id" : "TimingEvent",
+      "source" : "TimingEvent",
+      "target" : ""
+    },
+    {
+      "id" : "TransmissionRelationshipTypeCode",
+      "source" : "TransmissionRelationshipTypeCode",
+      "target" : ""
+    },
+    {
+      "id" : "TransmissionRelationshipTypeCode@definition",
+      "source" : "**Description:**A code specifying the meaning and purpose of every TransmissionRelationship instance. Each of its values implies specific constraints to what kinds of Transmission objects can be related and in which way.",
+      "target" : ""
+    },
+    {
+      "id" : "TribalEntityUS",
+      "source" : "TribalEntityUS",
+      "target" : ""
+    },
+    {
+      "id" : "TribalEntityUS@definition",
+      "source" : "INDIAN ENTITIES RECOGNIZED AND ELIGIBLE TO RECEIVE SERVICES FROM THE UNITED STATES BUREAU OF INDIAN AFFAIRS",
+      "target" : ""
+    },
+    {
+      "id" : "TriggerEventID",
+      "source" : "TriggerEventID",
+      "target" : ""
+    },
+    {
+      "id" : "TriggerEventID@definition",
+      "source" : "**Description:**Trigger Event ID as published in the standard.",
+      "target" : ""
+    },
+    {
+      "id" : "UC",
+      "source" : "UCDS",
+      "target" : ""
+    },
+    {
+      "id" : "UC@definition",
+      "source" : "Uniform Clinical Data Systems. Ms. Michael McMullan, Office of Peer Review Health Care Finance Administration, The Meadows East Bldg., 6325 Security Blvd., Baltimore, MD 21207; (301) 966 6851.",
+      "target" : ""
+    },
+    {
+      "id" : "UCUM",
+      "source" : "UCUM",
+      "target" : ""
+    },
+    {
+      "id" : "UCUM@definition",
+      "source" : "Unified Code for Units of Measure",
+      "target" : ""
+    },
+    {
+      "id" : "UMD",
+      "source" : "MDNS",
+      "target" : ""
+    },
+    {
+      "id" : "UMD@definition",
+      "source" : "Universal Medical Device Nomenclature System. ECRI, 5200 Butler Pike, Plymouth Meeting, PA 19462 USA. Phone: 215-825-6000, Fax: 215-834-1275.",
+      "target" : ""
+    },
+    {
+      "id" : "UML",
+      "source" : "Unified Medical Language",
+      "target" : ""
+    },
+    {
+      "id" : "UML@definition",
+      "source" : "National Library of Medicine, 8600 Rockville Pike, Bethesda, MD 20894.",
+      "target" : ""
+    },
+    {
+      "id" : "UnitsOfMeasure",
+      "source" : "UnitsOfMeasureCaseInsensitive",
+      "target" : ""
+    },
+    {
+      "id" : "UPC",
+      "source" : "Universal Product Code",
+      "target" : ""
+    },
+    {
+      "id" : "UPC@definition",
+      "source" : "The Uniform Code Council. 8163 Old Yankee Road, Suite J, Dayton, OH 45458; (513) 435 3070",
+      "target" : ""
+    },
+    {
+      "id" : "URLScheme",
+      "source" : "URLScheme",
+      "target" : ""
+    },
+    {
+      "id" : "URLScheme@definition",
+      "original" : "A Universal Resource Locator (URL) is a type of telecommunications address specified as Internet standard RFC 1738 \\\\[http://www.ietf.org/rfc/rfc1738.txt\\\\]. The URL specifies the protocol and the contact point defined by that protocol for the resource.",
+      "source" : "A Universal Resource Locator (URL) is a type of telecommunications address specified as Internet standard RFC 1738 \\[http://www.ietf.org/rfc/rfc1738.txt\\]. The URL specifies the protocol and the contact point defined by that protocol for the resource.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VaccineManufacturer",
+      "source" : "VaccineManufacturer",
+      "target" : ""
+    },
+    {
+      "id" : "VaccineManufacturer@definition",
+      "source" : "The manufacturer of a vaccine.",
+      "target" : ""
+    },
+    {
+      "id" : "VaccineType",
+      "source" : "VaccineType",
+      "target" : ""
+    },
+    {
+      "id" : "VaccineType@definition",
+      "source" : "The kind of vaccine.",
+      "target" : ""
+    },
+    {
+      "id" : "VocabularyDomainQualifier",
+      "source" : "VocabularyDomainQualifier",
+      "target" : ""
+    },
+    {
+      "id" : "VocabularyDomainQualifier@definition",
+      "source" : "Vocabulary domain qualifiers are concepts that are used in domain constraints to specify behavior of the new domain.",
+      "target" : ""
+    },
+    {
+      "id" : "W1-W2",
+      "source" : "WHO rec# drug codes",
+      "target" : ""
+    },
+    {
+      "id" : "W1-W2@definition",
+      "source" : "World Health organization record number code. A unique sequential number is assigned to each unique single component drug and to each multi-component drug. Eight digits are allotted to each such code, six to identify the active agent, and 2 to identify the salt, of single content drugs. Six digits are assigned to each unique combination of drugs in a dispensing unit. The six digit code is identified by W1, the 8 digit code by W2.",
+      "target" : ""
+    },
+    {
+      "id" : "W4",
+      "source" : "WHO rec# code with ASTM extension",
+      "target" : ""
+    },
+    {
+      "id" : "W4@definition",
+      "source" : "With ASTM extensions (see Implementation Guide), the WHO codes can be used to report serum (and other) levels, patient compliance with drug usage instructions, average daily doses and more (see Appendix X1 the Implementation Guide).",
+      "target" : ""
+    },
+    {
+      "id" : "WC",
+      "source" : "WHO ATC",
+      "target" : ""
+    },
+    {
+      "id" : "WC@definition",
+      "source" : "WHO's ATC codes provide a hierarchical classification of drugs by therapeutic class. They are linked to the record number codes listed above.",
+      "target" : ""
+    },
+    {
+      "id" : "WorkClassificationODH",
+      "source" : "Work Classification (Occupational Data for Health)",
+      "target" : ""
+    },
+    {
+      "id" : "WorkClassificationODH@definition",
+      "source" : "Code system of concepts representing a person's job type as defined by compensation and sector (e.g. paid vs. unpaid, self-employed vs. not self-employed, government vs. private, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "UnitsOfMeasureCaseSensitive",
+      "source" : "UnitsOfMeasureCaseSensitive",
+      "target" : ""
+    },
+    {
+      "id" : "!!ActRelationshipSubset@definition",
+      "source" : "Used to indicate that the target of the relationship will be a filtered subset of the total related set of targets.\\r\\n\\r\\nUsed when there is a need to limit the number of components to the first, the last, the next, the total, the average or some other filtered or calculated subset.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ada-snodent@definition",
+      "source" : "Systematized Nomenclature of Dentistry (SNODENT) is owned, maintained and distributed by the American Dental Association (ADA). SNODENT is a vocabulary designed for use in the electronic environment - for electronic health and dental records. The intended purpose is to:\\r\\n\\r\\n *  Provide standardized terms for describing dental disease\\r\\n *  Capture clinical detail and patient characteristics\\r\\n *  Permit analysis of patient care services and outcomes\\r\\n *  To be interoperable with Electronic Health Records (EHR) and Electronic Dental Records (EDR)\\r\\n\\r\\nSNODENT licensing information can be found at: http://www.ada.org/8466.aspx\\r\\n\\r\\nURL for Official Source: http://www.ada.org/snodent.aspx",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCI@definition",
+      "source" : "CCI - Canadian Classification of Health Interventions, developed to accompany ICD-10-CA, maintained by CIHI (Canadian Institute for Health Information).\\r\\n\\r\\nFor example: sections 3.AA-3.BZ Diagnostic Imaging Interventions on the Nervous System 3.AN.^ ^.^ ^ Diagnostic Imaging Interventions on the Brain 3.AN.40. ^ ^ Magnetic Resonance Imaging, Brain Incudes: That for meninges, ventricles, cerebellum, brain stem, cisterna \\\\[of brain\\\\], posterior fossa MRI, brain 3.AN.40.VA without contrast 3.AN.40.VC following intravenous injection of contrast 3.AN.40.VZ following percutaneous injection of contrast\\r\\n\\r\\nCIHI Toronto Attn: Director of Standards 90 Eglinton Avenue, Suite 300 Toronto, Ontario Canada M4P 2Y3\\r\\n\\r\\nPhone: (416) 481.2002 Fax: (416) 481-2950\\r\\n\\r\\nwww.cihi.ca",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDCA@definition",
+      "source" : "Public Health Practice Program Office, Centers for Disease Control and Prevention, 4770 Buford Highway, Atlanta, GA, 30421. Also available via FTP: ftp.cdc.gov/pub/laboratory \\\\_info/CLIA and Gopher: gopher.cdc.gov:70/11/laboratory\\\\_info/CLIA",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDCM@definition",
+      "source" : "Public Health Practice Program Office, Centers for Disease Control and Prevention, 4770 Buford Highway, Atlanta, GA, 30421. Also available via FTP: ftp.cdc.gov/pub/laboratory \\\\_info/CLIA and Gopher: gopher.cdc.gov:70/11/laboratory\\\\_info/CLIA",
+      "target" : ""
+    },
+    {
+      "id" : "!!CodingRationale@definition",
+      "source" : "Identifies how to interpret the instance of the code, codeSystem value in a set of translations. Since HL7 (or a government body) may mandate that codes from certain code systems be sent in conformant messages, other synonyms that are sent in the translation set need to be distinguished among the originally captured source, the HL7 specified code, or some future role. When this code is NULL, it indicates that the translation is an undefined type. When valued, this property must contain one of the following values:\\r\\n\\r\\nSRC - Source (or original) code HL7 - HL7 Specified or Mandated SH - both HL7 mandated and the original code (precoordination)\\r\\n\\r\\nThere may be additional values added to this value set as we work through the use of codes in messages and determine other Use Cases requiring special interpretation of the translations.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CSAID@definition",
+      "source" : "CAN/CSA-Z795-96 (R2001) - This Standard provides a framework for consistent recording and classification of information on work-related injuries and diseases in Canada (injury coding).\\r\\n\\r\\nIt is constituted of Nature of injury, body part, side of body. For example: Cut or laceration of the Upper Arm, Left Injury = 03400; body part = 31100; side of body = L\\r\\n\\r\\nCode set is maintained by the Canadian Standards Association (CSA).\\r\\n\\r\\nThe Canadian Standards Association 5060 Spectrum Way Mississauga, Ontario Canada L4W 5N6\\r\\n\\r\\nPhone: (416) 747-4000 1-800-463-6727 Fax: (416) 747-2473",
+      "target" : ""
+    },
+    {
+      "id" : "!!DeviceAlertLevel@definition",
+      "source" : "Domain values for the Device.Alert\\\\_levelCode",
+      "target" : ""
+    },
+    {
+      "id" : "!!HC-AIC@definition",
+      "source" : "**Description:**\\r\\n\\r\\nA code assigned to any component that has medicinal properties, and supplies pharmacological activity or other direct effect in the diagnosis, cure, mitigation, treatment or prevention of disease, or to affect the structure or any function of the body of man or other animals. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "target" : ""
+    },
+    {
+      "id" : "!!HC-AIGC@definition",
+      "source" : "**Description:** Codes for particular grouping of active ingredients. This is the first 5 characters of active ingredient group number. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "target" : ""
+    },
+    {
+      "id" : "!!HC-AIGN@definition",
+      "source" : "**Description:** Codes for particular collections of active ingredients combined at specific strengths. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "target" : ""
+    },
+    {
+      "id" : "!!HC-DIN@definition",
+      "source" : "**Description:** A Drug Identification Number (DIN) is a number assigned by Health Canada to a drug product prior to being marketed in Canada. It consists of eight digits (numbers) generated by a computer system in the Submission and Information Policy Division. http://www.hc-sc.gc.ca/dhp-mps/prodpharma/databasdon/index\\\\_e.html",
+      "target" : ""
+    },
+    {
+      "id" : "!!ICD-10-CA@definition",
+      "source" : "Canadian Coding Standards ICD-10 CA. These standards are a compilation of international rules of coding as established by the World Health Organization (International Classification of Diseases, 10th Revision, Volume 2) and the Diagnosis Typing Standard developed to denote case complexity for application in Canadian facilities.\\r\\n\\r\\nFor example:\\r\\n\\r\\n *  L40 Psoriasis\\r\\n *  L40.0 Psoriasis vulgaris\\r\\n    \\r\\n     *  Nummular psoriasis\\r\\n     *  Plaque psoriasis\\r\\n *  L40.1 Generalized pustular psoriasis\\r\\n    \\r\\n     *  Impetigo herpetiformis\\r\\n     *  Von ZumbuschaTMs disease\\r\\n *  L40.2 Acrodermatitis continua\\r\\n *  L40.3 Pustulosis palmaris et plantaris\\r\\n *  L40.4 Guttate psoriasis\\r\\n *  L40.5\\\\* Arthropathic psoriasis (M07.0-M07.3\\\\*)(M09.0\\\\*)\\r\\n *  L40.8 Other psoriasis\\r\\n    \\r\\n     *  Erythroderma psoraticum\\r\\n     *  Erythrodermic psoriasis\\r\\n     *  Flexural psoriasis\\r\\n *  L40.9 Psoriasis unspecified\\r\\n\\r\\nThey are maintained by CIHI (Canadian Institute for Health Information).\\r\\n\\r\\nCIHI Toronto\\r\\n\\r\\nAttn: Director of Standards\\r\\n\\r\\n90 Eglinton Avenue, Suite 300\\r\\n\\r\\nToronto, Ontario\\r\\n\\r\\nCanada\\r\\n\\r\\nM4P 2Y3\\r\\n\\r\\nPhone: (416) 481.2002\\r\\n\\r\\nFax: (416) 481-2950\\r\\n\\r\\nwww.cihi.ca",
+      "target" : ""
+    },
+    {
+      "id" : "!!iso21000-6-2004E-RDD@definition",
+      "source" : "ISO/IEC 21000-6:2004 describes a Rights Data Dictionary which comprises a set of clear, consistent, structured, integrated and uniquely identified terms to support the MPEG-21 Rights Expression Language (REL), ISO/IEC 21000-5. Annex A specifies the methodology for and structure of the RDD Dictionary, and specifies how further Terms may be defined under the governance of a Registration Authority, requirements for which are described in Annex C.\\r\\n\\r\\nTaken together, these specifications and the RDD Dictionary and Database make up the RDD System. Use of the RDD System will facilitate the accurate exchange and processing of information between interested parties involved in the administration of rights in, and use of, Digital Items, and in particular it is intended to support ISO/IEC 21000-5 (REL). Clause 6 describes how ISO/IEC 21000-6:2004 relates to ISO/IEC 21000-5.\\r\\n\\r\\nAs well as providing definitions of terms for use in ISO/IEC 21000-5, the RDD System is designed to support the mapping of terms from different namespaces. Such mapping will enable the transformation of metadata from the terminology of one namespace (or Authority) into that of another namespace. Mapping, to ensure minimum ambiguity or loss of semantic integrity, will be the responsibility of the Registration Authority. Provision of automated trm look-up is also a requirement.\\r\\n\\r\\nThe RDD Dictionary is a prescriptive dctionary, in the sense that it defines a single meaning for a trm represented by a particular RddAuthorized TermName, but it is also inclusive in that it can recognize the prescription of other Headwords and definitions by other Authorities and incorporates them through mappings. The RDD Dictionary also supports the circumstance that the same name may have different meanings under different Authorities. ISO/IEC 21000-6:2004describes audit provisions so that additions, amendments and deletions to Terms and their attributes can be tracked.\\r\\n\\r\\nISO/IEC 21000-6:2004 recognizes legal definitions as and only as Terms from other Authorities that can be mapped into the RDD Dictionary. Therefore Terms that are directly authorized by the RDD Registration Authority neither define nor prescribe intellectual property rights or other legal entities.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LocalMarkupIgnore@definition",
+      "source" : "Tells a receiver to ignore just the local markup tags (local\\\\_markup, local\\\\_header, local\\\\_attr) when value=\"markup\", or to ignore the local markup tags and all contained content when value=\"all\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!MEDCIN@definition",
+      "source" : "MEDCIN contains more than 175,000 clinical data elements arranged in a hierarchy, with each item having weighted links to relevant diagnoses. The clinical data elements are organized into six basic termtypes designed to accommodate information relevant to a clinical encounter. The basic termtypes in MEDCIN's terminological hierarchy are as follows:\\r\\n\\r\\nSymptoms History Physical Examination Tests Diagnoses Therapy\\r\\n\\r\\nWithin this basic structure, MEDCIN terms are further organized in a ten level terminological hierarchy, supplemented by an optional, multi-hierarchical diagnostic index. For example, the symptom of \"difficulty breathing\" is placed in the terminological hierarchy as a subsidiary (or \"child\") finding of \"pulmonary symptoms\" although the presence (or absence) of difficulty breathing can related to conditions as diverse as myocardial infarction, bronchitis, pharyngeal foreign bodies, asthma, pulmonary embolism, etc. MEDCIN's diagnostic index provides more than 800 such links for difficulty breathing.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MULTUM@definition",
+      "source" : "Broadly, the fields and values in the Multum Lexicon and the VantageRx Database are intended to be available for use in any HL7 message that includes a reference to non-veterinary drug products or active ingredients that are either approved for sale by the FDA or readily available in the United States. The following inter-related definitions recently circulated by us to the HL7 Vocabulary Technical Committee explain the scope of what we mean by \"drug product\" and \"active ingredient.\" (A definition for \"drug ingredient\" is also provided here because the definition of \"active ingredient\" is reliant on this term.)\\r\\n\\r\\nDrug Product A drug product is a manufactured or extemporaneously-compounded physiologically-active material intended by the preparer to achieve therapeutic, diagnostic, or preventative effects via biochemical mechanisms when applied to an epithelial surface or placed in an internal body space of a targeted organism.\\r\\n\\r\\nDrug Ingredient A drug ingredient is a chemical compound or biologic agent that occurs in a drug product.\\r\\n\\r\\nActive Ingredient An active ingredient is a drug ingredient that mediates one or more of the intended therapeutic, diagnostic, or preventative effects of a drug product and is present in sufficient quantities to achieve such effects according to the allopathic tradition of healthcare practice.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ObservationCategory@definition",
+      "source" : "High level observation categories for the general type of observation being made.\\r\\n\\r\\nURL: http://hl7-fhir.github.io/valueset-observation-category.html\\r\\n\\r\\nThis is an inline code system http://hl7.org/fhir/observation-category.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PaymentTerms@definition",
+      "source" : "Describes payment terms for a financial transaction, used in an invoice.\\r\\n\\r\\nThis is typically expressed as a responsibility of the acceptor or payor of an invoice.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCFB@definition",
+      "source" : "The Read Codes Four Byte Set consists of 4 alphanumeric characters. This version contains approximately 40,000 codes arranged in a hierarchical structure.\\r\\n\\r\\nTop level hierarchy sections: Disorders Findings Surgical procedures Investigations Occupations Drugs",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCV2@definition",
+      "source" : "The Read Codes Version 2 contains over 70,000 coded concepts arranged in a hierarchical structure.\\r\\n\\r\\nTop level hierarchy sections: Disorders Findings Surgical procedures Investigations Occupations Drugs",
+      "target" : ""
+    },
+    {
+      "id" : "!!URLScheme@definition",
+      "source" : "A Universal Resource Locator (URL) is a type of telecommunications address specified as Internet standard RFC 1738 \\\\[http://www.ietf.org/rfc/rfc1738.txt\\\\]. The URL specifies the protocol and the contact point defined by that protocol for the resource.",
+      "target" : ""
+    }]
+  }]
+}

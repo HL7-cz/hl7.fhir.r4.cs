@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-guide-parameter-code" original="Resource CodeSystem-guide-parameter-code" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="apply">
+        <source>Apply Metadata Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="apply@definition">
+        <source>If the value of this string 0..* parameter is one of the metadata fields then all conformance resources will have any specified [Resource].[field] overwritten with the ImplementationGuide.[field], where field is one of: version, date, status, publisher, contact, copyright, experimental, jurisdiction, useContext.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="path-resource">
+        <source>Resource Path</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="path-resource@definition">
+        <source>The value of this string 0..* parameter is a subfolder of the build context's location that is to be scanned to load resources. Scope is (if present) a particular resource type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="path-pages">
+        <source>Pages Path</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="path-pages@definition">
+        <source>The value of this string 0..1 parameter is a subfolder of the build context's location that contains files that are part of the html content processed by the builder.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="path-tx-cache">
+        <source>Terminology Cache Path</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="path-tx-cache@definition">
+        <source>The value of this string 0..1 parameter is a subfolder of the build context's location that is used as the terminology cache. If this is not present, the terminology cache is on the local system, not under version control.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="expansion-parameter">
+        <source>Expansion Profile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="expansion-parameter@definition">
+        <source>The value of this string 0..* parameter is a parameter (name=value) when expanding value sets for this implementation guide. This is particularly used to specify the versions of published terminologies such as SNOMED CT.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="rule-broken-links">
+        <source>Broken Links Rule</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="rule-broken-links@definition">
+        <source>The value of this string 0..1 parameter is either &quot;warning&quot; or &quot;error&quot; (default = &quot;error&quot;). If the value is &quot;warning&quot; then IG build tools allow the IG to be considered successfully build even when there is no internal broken links.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="generate-xml">
+        <source>Generate XML</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="generate-xml@definition">
+        <source>The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in XML format. If not present, the Publication Tool decides whether to generate XML.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="generate-json">
+        <source>Generate JSON</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="generate-json@definition">
+        <source>The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in JSON format. If not present, the Publication Tool decides whether to generate JSON.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="generate-turtle">
+        <source>Generate Turtle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="generate-turtle@definition">
+        <source>The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in Turtle format. If not present, the Publication Tool decides whether to generate Turtle.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="html-template">
+        <source>HTML Template</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guide-parameter-code" resname="html-template@definition">
+        <source>The value of this string singleton parameter is the name of the file to use as the builder template for each generated page (see templating).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

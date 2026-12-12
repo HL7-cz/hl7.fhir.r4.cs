@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-communication-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "alert",
+      "source" : "Alert",
+      "target" : ""
+    },
+    {
+      "id" : "alert@definition",
+      "source" : "The communication conveys an alert.",
+      "target" : ""
+    },
+    {
+      "id" : "notification",
+      "source" : "Notification",
+      "target" : ""
+    },
+    {
+      "id" : "notification@definition",
+      "source" : "The communication conveys a notification.",
+      "target" : ""
+    },
+    {
+      "id" : "reminder",
+      "source" : "Reminder",
+      "target" : ""
+    },
+    {
+      "id" : "reminder@definition",
+      "source" : "The communication conveys a reminder.",
+      "target" : ""
+    },
+    {
+      "id" : "instruction",
+      "source" : "Instruction",
+      "target" : ""
+    },
+    {
+      "id" : "instruction@definition",
+      "source" : "The communication conveys an instruction.",
+      "target" : ""
+    }]
+  }]
+}

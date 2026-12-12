@@ -1,0 +1,103 @@
+{
+  "id" : "CodeSystem-v3-RoleLinkStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "NORMAL",
+      "source" : "normal",
+      "target" : ""
+    },
+    {
+      "id" : "NORMAL@definition",
+      "original" : "Description: The 'typical' state. Excludes \"nullified\" which represents the termination state of a RoleLink instance that was created in error.",
+      "source" : "**Description:** The 'typical' state. Excludes \"nullified\" which represents the termination state of a RoleLink instance that was created in error.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACTIVE",
+      "source" : "active",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIVE@definition",
+      "original" : "Description: The state indicates the RoleLink is in progress.",
+      "source" : "**Description:** The state indicates the RoleLink is in progress.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CANCELLED",
+      "source" : "cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "CANCELLED@definition",
+      "original" : "Description: The terminal state resulting from abandoning the RoleLink prior to or after activation.",
+      "source" : "**Description:** The terminal state resulting from abandoning the RoleLink prior to or after activation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COMPLETED",
+      "source" : "completed",
+      "target" : ""
+    },
+    {
+      "id" : "COMPLETED@definition",
+      "original" : "Description: The terminal state representing the successful completion of the RoleLink.",
+      "source" : "**Description:** The terminal state representing the successful completion of the RoleLink.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PENDING",
+      "source" : "pending",
+      "target" : ""
+    },
+    {
+      "id" : "PENDING@definition",
+      "original" : "Description: The state indicates the RoleLink has not yet become active.",
+      "source" : "**Description:** The state indicates the RoleLink has not yet become active.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NULLIFIED",
+      "source" : "nullified",
+      "target" : ""
+    },
+    {
+      "id" : "NULLIFIED@definition",
+      "original" : "Description: The state representing the termination of a RoleLink instance that was created in error.",
+      "source" : "**Description:** The state representing the termination of a RoleLink instance that was created in error.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!NORMAL@definition",
+      "source" : "Description: The 'typical' state. Excludes \"nullified\" which represents the termination state of a RoleLink instance that was created in error.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTIVE@definition",
+      "source" : "Description: The state indicates the RoleLink is in progress.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CANCELLED@definition",
+      "source" : "Description: The terminal state resulting from abandoning the RoleLink prior to or after activation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COMPLETED@definition",
+      "source" : "Description: The terminal state representing the successful completion of the RoleLink.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PENDING@definition",
+      "source" : "Description: The state indicates the RoleLink has not yet become active.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NULLIFIED@definition",
+      "source" : "Description: The state representing the termination of a RoleLink instance that was created in error.",
+      "target" : ""
+    }]
+  }]
+}

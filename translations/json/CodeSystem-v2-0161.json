@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v2-0161",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "N",
+      "source" : "Substitutions are NOT authorized.  (This is the default - null.)",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Substitutions are NOT authorized.  (This is the default - null.)",
+      "target" : null
+    },
+    {
+      "id" : "G",
+      "source" : "Allow generic substitutions.",
+      "target" : ""
+    },
+    {
+      "id" : "G@definition",
+      "source" : "Allow generic substitutions.",
+      "target" : null
+    },
+    {
+      "id" : "T",
+      "source" : "Allow therapeutic substitutions",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Allow therapeutic substitutions",
+      "target" : null
+    }]
+  }]
+}

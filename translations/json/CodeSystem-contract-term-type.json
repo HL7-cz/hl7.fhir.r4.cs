@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-contract-term-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "statutory",
+      "source" : "Statutory",
+      "target" : ""
+    },
+    {
+      "id" : "statutory@definition",
+      "source" : "Based on specialized statutes that deal with particular subjects.",
+      "target" : ""
+    },
+    {
+      "id" : "subject-to",
+      "source" : "Subject To",
+      "target" : ""
+    },
+    {
+      "id" : "subject-to@definition",
+      "source" : "Execution of the term in the contract is conditional on the execution of other actions.",
+      "target" : ""
+    }]
+  }]
+}

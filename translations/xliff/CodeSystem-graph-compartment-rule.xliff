@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-graph-compartment-rule" original="Resource CodeSystem-graph-compartment-rule" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="identical">
+        <source>Identical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="identical@definition">
+        <source>The compartment must be identical (the same literal reference).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="matching">
+        <source>Matching</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="matching@definition">
+        <source>The compartment must be the same - the record must be about the same patient, but the reference may be different.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="different">
+        <source>Different</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="different@definition">
+        <source>The compartment must be different.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="custom">
+        <source>Custom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-graph-compartment-rule" resname="custom@definition">
+        <source>The compartment rule is defined in the accompanying FHIRPath expression.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

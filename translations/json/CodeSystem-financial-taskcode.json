@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-financial-taskcode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "cancel",
+      "source" : "Cancel",
+      "target" : ""
+    },
+    {
+      "id" : "cancel@definition",
+      "source" : "Cancel or reverse a resource, such as a claim or preauthorization, which is in-process or complete.",
+      "target" : ""
+    },
+    {
+      "id" : "poll",
+      "source" : "Poll",
+      "target" : ""
+    },
+    {
+      "id" : "poll@definition",
+      "source" : "Retrieve selected or all queued resources or messages.",
+      "target" : ""
+    },
+    {
+      "id" : "release",
+      "source" : "Release",
+      "target" : ""
+    },
+    {
+      "id" : "release@definition",
+      "source" : "Release any reserved funds or material obligations associated with a resource. For example, any unused but reserved funds or treatment allowance associated with a preauthorization once treatment is complete.",
+      "target" : ""
+    },
+    {
+      "id" : "reprocess",
+      "source" : "Reprocess",
+      "target" : ""
+    },
+    {
+      "id" : "reprocess@definition",
+      "source" : "Indication that the processing of a resource, such as a claim, for some or all of the required work is now being requested.",
+      "target" : ""
+    },
+    {
+      "id" : "status",
+      "source" : "Status check",
+      "target" : ""
+    },
+    {
+      "id" : "status@definition",
+      "source" : "Check on the processing status of a resource such as the adjudication of a claim.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ResponseMode" original="Resource CodeSystem-v3-ResponseMode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ResponseMode" resname="D">
+        <source>deferred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseMode" resname="D@definition">
+        <source>The receiver may respond in a non-immediate manner. Note: this will be the default value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseMode" resname="I">
+        <source>immediate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseMode" resname="I@definition">
+        <source>The receiver is required to assume that the sender is blocking and behave appropriately by sending an immediate response.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseMode" resname="Q">
+        <source>queue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseMode" resname="Q@definition">
+        <source>The receiver shall keep any application responses in a queue until such time as the queue is polled.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,187 @@
+{
+  "id" : "CodeSystem-v2-0485",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "S",
+      "source" : "Stat",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Stat",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "ASAP",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "ASAP",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Routine",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Routine",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Preop",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Preop",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Callback",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Callback",
+      "target" : null
+    },
+    {
+      "id" : "T",
+      "source" : "Timing critical",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Timing critical",
+      "target" : null
+    },
+    {
+      "id" : "TS<integer>",
+      "source" : "Timing critical within <integer> seconds.",
+      "target" : ""
+    },
+    {
+      "id" : "TS<integer>@definition",
+      "source" : "Timing critical within <integer> seconds.",
+      "target" : null
+    },
+    {
+      "id" : "TM<integer>",
+      "source" : "Timing critical within <integer> minutes.",
+      "target" : ""
+    },
+    {
+      "id" : "TM<integer>@definition",
+      "source" : "Timing critical within <integer> minutes.",
+      "target" : null
+    },
+    {
+      "id" : "TH<integer>",
+      "source" : "Timing critical within <integer> hours.",
+      "target" : ""
+    },
+    {
+      "id" : "TH<integer>@definition",
+      "source" : "Timing critical within <integer> hours.",
+      "target" : null
+    },
+    {
+      "id" : "TD<integer>",
+      "source" : "Timing critical within <integer> days.",
+      "target" : ""
+    },
+    {
+      "id" : "TD<integer>@definition",
+      "source" : "Timing critical within <integer> days.",
+      "target" : null
+    },
+    {
+      "id" : "TW<integer>",
+      "source" : "Timing critical within <integer> weeks.",
+      "target" : ""
+    },
+    {
+      "id" : "TW<integer>@definition",
+      "source" : "Timing critical within <integer> weeks.",
+      "target" : null
+    },
+    {
+      "id" : "TL<integer>",
+      "source" : "Timing critical within <integer> months.",
+      "target" : ""
+    },
+    {
+      "id" : "TL<integer>@definition",
+      "source" : "Timing critical within <integer> months.",
+      "target" : null
+    },
+    {
+      "id" : "PRN",
+      "source" : "As needed",
+      "target" : ""
+    },
+    {
+      "id" : "PRN@definition",
+      "source" : "As needed",
+      "target" : null
+    },
+    {
+      "id" : "!!A@codesystem-concept-comments",
+      "source" : "Fill after S orders",
+      "target" : ""
+    },
+    {
+      "id" : "!!R@codesystem-concept-comments",
+      "source" : "Default",
+      "target" : ""
+    },
+    {
+      "id" : "!!S@codesystem-concept-comments",
+      "source" : "With highest priority",
+      "target" : ""
+    },
+    {
+      "id" : "!!T@codesystem-concept-comments",
+      "source" : "A request implying that it is critical to come as close as possible to the requested time, e.g., for a trough anti-microbial level.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TD<integer>@codesystem-concept-comments",
+      "source" : "Timing critical within <integer> days.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TH<integer>@codesystem-concept-comments",
+      "source" : "Timing critical within <integer> hours.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TL<integer>@codesystem-concept-comments",
+      "source" : "Timing critical within <integer> months.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TM<integer>@codesystem-concept-comments",
+      "source" : "Timing critical within <integer> minutes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TS<integer>@codesystem-concept-comments",
+      "source" : "Timing critical within <integer> seconds.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TW<integer>@codesystem-concept-comments",
+      "source" : "Timing critical within <integer> weeks.",
+      "target" : ""
+    }]
+  }]
+}

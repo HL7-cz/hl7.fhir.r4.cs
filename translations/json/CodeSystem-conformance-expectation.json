@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-conformance-expectation",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SHALL",
+      "source" : "SHALL",
+      "target" : ""
+    },
+    {
+      "id" : "SHALL@definition",
+      "source" : "Support for the specified capability is required to be considered conformant.",
+      "target" : ""
+    },
+    {
+      "id" : "SHOULD",
+      "source" : "SHOULD",
+      "target" : ""
+    },
+    {
+      "id" : "SHOULD@definition",
+      "source" : "Support for the specified capability is strongly encouraged, and failure to support it should only occur after careful consideration.",
+      "target" : ""
+    },
+    {
+      "id" : "MAY",
+      "source" : "MAY",
+      "target" : ""
+    },
+    {
+      "id" : "MAY@definition",
+      "source" : "Support for the specified capability is not necessary to be considered conformant, and the requirement should be considered strictly optional.",
+      "target" : ""
+    },
+    {
+      "id" : "SHOULD-NOT",
+      "source" : "SHOULD-NOT",
+      "target" : ""
+    },
+    {
+      "id" : "SHOULD-NOT@definition",
+      "source" : "Support for the specified capability is strongly discouraged and should occur only after careful consideration.",
+      "target" : ""
+    }]
+  }]
+}

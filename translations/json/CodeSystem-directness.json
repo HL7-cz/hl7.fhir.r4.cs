@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-directness",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "low",
+      "source" : "Low quality match between observed and intended variable",
+      "target" : ""
+    },
+    {
+      "id" : "low@definition",
+      "source" : "Low matching quality between observed and intended variable, so very serious concern      for indirectness in evidence interpretation.",
+      "target" : ""
+    },
+    {
+      "id" : "moderate",
+      "source" : "Moderate quality match between observed and intended variable",
+      "target" : ""
+    },
+    {
+      "id" : "moderate@definition",
+      "source" : "Moderate matching quality between observed and intended variable, so serious concern      for indirectness in evidence interpretation.",
+      "target" : ""
+    },
+    {
+      "id" : "high",
+      "source" : "High quality match between observed and intended variable",
+      "target" : ""
+    },
+    {
+      "id" : "high@definition",
+      "source" : "High matching quality between observed and intended variable, so little concern      for indirectness in evidence interpretation.",
+      "target" : ""
+    },
+    {
+      "id" : "exact",
+      "source" : "Exact match between observed and intended variable",
+      "target" : ""
+    },
+    {
+      "id" : "exact@definition",
+      "source" : "Exact matching quality between observed and intended variable, so no concern for      indirectness in evidence interpretation.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-event-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "preparation",
+      "source" : "Preparation",
+      "target" : "příprava"
+    },
+    {
+      "id" : "preparation@definition",
+      "source" : "The core event has not started yet, but some staging activities have begun (e.g. surgical suite preparation).  Preparation stages may be tracked for billing purposes.",
+      "target" : "Vlastní událost ještě nezačala, ale již byly zahájeny přípravné činnosti (např. příprava operačního sálu). Přípravné fáze mohou být evidovány pro účely vyúčtování."
+    },
+    {
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : "probíhá"
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The event is currently occurring.",
+      "target" : "Událost právě probíhá."
+    },
+    {
+      "id" : "not-done",
+      "source" : "Not Done",
+      "target" : "neprovedeno"
+    },
+    {
+      "id" : "not-done@definition",
+      "source" : "The event was terminated prior to any activity beyond preparation.  I.e. The 'main' activity has not yet begun.  The boundary between preparatory and the 'main' activity is context-specific.",
+      "target" : "Událost byla ukončena před zahájením jakékoli činnosti přesahující rámec přípravy. Vlastní činnost tedy ještě nezačala. Hranice mezi přípravnou a vlastní činností závisí na konkrétním kontextu."
+    },
+    {
+      "id" : "on-hold",
+      "source" : "On Hold",
+      "target" : "přerušeno"
+    },
+    {
+      "id" : "on-hold@definition",
+      "source" : "The event has been temporarily stopped but is expected to resume in the future.",
+      "target" : "Událost byla dočasně přerušena, ale očekává se její pozdější obnovení."
+    },
+    {
+      "id" : "stopped",
+      "source" : "Stopped",
+      "target" : "předčasně ukončeno"
+    },
+    {
+      "id" : "stopped@definition",
+      "source" : "The event was terminated prior to the full completion of the intended activity but after at least some of the 'main' activity (beyond preparation) has occurred.",
+      "target" : "Událost byla ukončena před úplným dokončením zamýšlené činnosti, avšak až poté, co již proběhla alespoň část vlastní činnosti přesahující rámec přípravy."
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : "dokončeno"
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The event has now concluded.",
+      "target" : "Událost byla dokončena."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This electronic record should never have existed, though it is possible that real-world decisions were based on it.  (If real-world activity has occurred, the status should be \"stopped\" rather than \"entered-in-error\".).",
+      "target" : "Tento elektronický záznam neměl vůbec vzniknout, přesto je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. (Pokud již byly související úkony skutečně provedeny, má být použit stav „předčasně ukončeno“ místo „zadáno chybně“.)"
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : "neznámý"
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The authoring/source system does not know which of the status values currently applies for this event.  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply,  but the authoring/source system does not know which.",
+      "target" : "Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na tuto událost aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který."
+    }]
+  }]
+}

@@ -1,0 +1,232 @@
+{
+  "id" : "CodeSystem-v2-0294",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PREFSTART",
+      "source" : "The preferred start time for the appointment request, service or resource.   Any legal time specification in the format HHMM, using 24-hour clock notation",
+      "target" : null
+    },
+    {
+      "id" : "PREFSTART@definition",
+      "source" : "The preferred start time for the appointment request, service or resource.   Any legal time specification in the format HHMM, using 24-hour clock notation",
+      "target" : null
+    },
+    {
+      "id" : "Prefstart",
+      "source" : "An indicator that there is a preferred start time for the appointment request, service or resource.",
+      "target" : ""
+    },
+    {
+      "id" : "Prefstart@definition",
+      "source" : "An indicator that there is a preferred start time for the appointment request, service or resource.",
+      "target" : null
+    },
+    {
+      "id" : "PREFEND",
+      "source" : "The preferred end time for the appointment request, service or resource.  Any legal time specification in the format HHMM, using 24-hour clock notation",
+      "target" : null
+    },
+    {
+      "id" : "PREFEND@definition",
+      "source" : "The preferred end time for the appointment request, service or resource.  Any legal time specification in the format HHMM, using 24-hour clock notation",
+      "target" : null
+    },
+    {
+      "id" : "Prefend",
+      "source" : "An indicator that there is a preferred end time for the appointment request, service or resource.",
+      "target" : ""
+    },
+    {
+      "id" : "Prefend@definition",
+      "source" : "An indicator that there is a preferred end time for the appointment request, service or resource.",
+      "target" : null
+    },
+    {
+      "id" : "MON",
+      "source" : "An indicator that Monday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "MON@definition",
+      "source" : "An indicator that Monday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Mon",
+      "source" : "An indicator that Monday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Mon@definition",
+      "source" : "An indicator that Monday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "TUE",
+      "source" : "An indicator that Tuesday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "TUE@definition",
+      "source" : "An indicator that Tuesday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Tue",
+      "source" : "An indicator that Tuesday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Tue@definition",
+      "source" : "An indicator that Tuesday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "WED",
+      "source" : "An indicator that Wednesday is or is not preferred for the day on which the appointment will occur. OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "WED@definition",
+      "source" : "An indicator that Wednesday is or is not preferred for the day on which the appointment will occur. OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Wed",
+      "source" : "An indicator that Wednesday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Wed@definition",
+      "source" : "An indicator that Wednesday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "THU",
+      "source" : "An indicator that Thursday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "THU@definition",
+      "source" : "An indicator that Thursday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Thu",
+      "source" : "An indicator that Thursday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Thu@definition",
+      "source" : "An indicator that Thursday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "FRI",
+      "source" : "An indicator that Friday is or is not preferred for the day on which the appointment will occur.  OK =  Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "FRI@definition",
+      "source" : "An indicator that Friday is or is not preferred for the day on which the appointment will occur.  OK =  Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Fri",
+      "source" : "An indicator that Friday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Fri@definition",
+      "source" : "An indicator that Friday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "SAT",
+      "source" : "An indicator that Saturday is or is not preferred for the day on which the appointment will occur.  OK =  Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "SAT@definition",
+      "source" : "An indicator that Saturday is or is not preferred for the day on which the appointment will occur.  OK =  Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Sat",
+      "source" : "An indicator that Saturday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Sat@definition",
+      "source" : "An indicator that Saturday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "SUN",
+      "source" : "An indicator that Sunday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "SUN@definition",
+      "source" : "An indicator that Sunday is or is not preferred for the day on which the appointment will occur.  OK = Preferred appointment day NO = Day is not preferred",
+      "target" : null
+    },
+    {
+      "id" : "Sun",
+      "source" : "An indicator that Sunday is or is not preferred for the day on which the appointment will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "Sun@definition",
+      "source" : "An indicator that Sunday is or is not preferred for the day on which the appointment will occur.",
+      "target" : null
+    },
+    {
+      "id" : "!!Fri@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    },
+    {
+      "id" : "!!Mon@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    },
+    {
+      "id" : "!!Prefend@codesystem-concept-comments",
+      "source" : "In component 2, specify any valid time in the format HHMM, using 24-hour clock notation where HH = hour and MM = minutes",
+      "target" : ""
+    },
+    {
+      "id" : "!!Prefstart@codesystem-concept-comments",
+      "source" : "In component 2, specify any valid time in the format HHMM, using 24-hour clock notation where HH = hour and MM = minutes",
+      "target" : ""
+    },
+    {
+      "id" : "!!Sat@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    },
+    {
+      "id" : "!!Sun@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    },
+    {
+      "id" : "!!Thu@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    },
+    {
+      "id" : "!!Tue@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    },
+    {
+      "id" : "!!Wed@codesystem-concept-comments",
+      "source" : "In component 2, specify OK or NO.\\r\\nOK = Preferred appointment day NO = Day is not preferred",
+      "target" : ""
+    }]
+  }]
+}

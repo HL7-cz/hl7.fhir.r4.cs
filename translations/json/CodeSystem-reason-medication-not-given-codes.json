@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-reason-medication-not-given-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "a",
+      "source" : "None",
+      "target" : ""
+    },
+    {
+      "id" : "a@definition",
+      "source" : "No reason known.",
+      "target" : ""
+    },
+    {
+      "id" : "b",
+      "source" : "Away",
+      "target" : ""
+    },
+    {
+      "id" : "b@definition",
+      "source" : "The patient was not available when the dose was scheduled.",
+      "target" : ""
+    },
+    {
+      "id" : "c",
+      "source" : "Asleep",
+      "target" : ""
+    },
+    {
+      "id" : "c@definition",
+      "source" : "The patient was asleep when the dose was scheduled.",
+      "target" : ""
+    },
+    {
+      "id" : "d",
+      "source" : "Vomit",
+      "target" : ""
+    },
+    {
+      "id" : "d@definition",
+      "source" : "The patient was given the medication and immediately vomited it back.",
+      "target" : ""
+    }]
+  }]
+}

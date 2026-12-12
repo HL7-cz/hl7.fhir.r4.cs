@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-financial-taskcode" original="Resource CodeSystem-financial-taskcode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="cancel">
+        <source>Cancel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="cancel@definition">
+        <source>Cancel or reverse a resource, such as a claim or preauthorization, which is in-process or complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="poll">
+        <source>Poll</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="poll@definition">
+        <source>Retrieve selected or all queued resources or messages.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="release">
+        <source>Release</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="release@definition">
+        <source>Release any reserved funds or material obligations associated with a resource. For example, any unused but reserved funds or treatment allowance associated with a preauthorization once treatment is complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="reprocess">
+        <source>Reprocess</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="reprocess@definition">
+        <source>Indication that the processing of a resource, such as a claim, for some or all of the required work is now being requested.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="status">
+        <source>Status check</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskcode" resname="status@definition">
+        <source>Check on the processing status of a resource such as the adjudication of a claim.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

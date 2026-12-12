@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: NORMAL
+msgctxt "NORMAL"
+msgid "normal"
+msgstr ""
+
+#: NORMAL@definition
+msgctxt "NORMAL@definition"
+msgid "Description: The 'typical' state. Excludes \"nullified\" which represents the termination state of a RoleLink instance that was created in error."
+msgstr ""
+
+#: ACTIVE
+msgctxt "ACTIVE"
+msgid "active"
+msgstr ""
+
+#: ACTIVE@definition
+msgctxt "ACTIVE@definition"
+msgid "Description: The state indicates the RoleLink is in progress."
+msgstr ""
+
+#: CANCELLED
+msgctxt "CANCELLED"
+msgid "cancelled"
+msgstr ""
+
+#: CANCELLED@definition
+msgctxt "CANCELLED@definition"
+msgid "Description: The terminal state resulting from abandoning the RoleLink prior to or after activation."
+msgstr ""
+
+#: COMPLETED
+msgctxt "COMPLETED"
+msgid "completed"
+msgstr ""
+
+#: COMPLETED@definition
+msgctxt "COMPLETED@definition"
+msgid "Description: The terminal state representing the successful completion of the RoleLink."
+msgstr ""
+
+#: PENDING
+msgctxt "PENDING"
+msgid "pending"
+msgstr ""
+
+#: PENDING@definition
+msgctxt "PENDING@definition"
+msgid "Description: The state indicates the RoleLink has not yet become active."
+msgstr ""
+
+#: NULLIFIED
+msgctxt "NULLIFIED"
+msgid "nullified"
+msgstr ""
+
+#: NULLIFIED@definition
+msgctxt "NULLIFIED@definition"
+msgid "Description: The state representing the termination of a RoleLink instance that was created in error."
+msgstr ""

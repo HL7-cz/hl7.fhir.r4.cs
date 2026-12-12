@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-synthesis-type" original="Resource CodeSystem-synthesis-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-synthesis-type" resname="std-MA">
+        <source>summary data meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="std-MA@definition">
+        <source>A meta-analysis of the summary data of estimates from individual studies or data sets.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="IPD-MA">
+        <source>individual patient data meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="IPD-MA@definition">
+        <source>A meta-analysis of the individual participant data from individual studies or data sets.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="indirect-NMA">
+        <source>indirect network meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="indirect-NMA@definition">
+        <source>An indirect meta-analysis derived from 2 or more direct comparisons in a network meta-analysis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="combined-NMA">
+        <source>combined direct plus indirect network meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="combined-NMA@definition">
+        <source>An composite meta-analysis derived from direct comparisons and indirect comparisons in a network meta-analysis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="range">
+        <source>range of results</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="range@definition">
+        <source>A range of results across a body of evidence.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="classification">
+        <source>classifcation of results</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="classification@definition">
+        <source>An approach describing a body of evidence by categorically classifying individual studies (eg 3 studies showed beneft and 2 studied found no effect).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="NotApplicable">
+        <source>not applicable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="NotApplicable@definition">
+        <source>Not applicable because the evidence is not from a synthesis but from a single study. Used fo explicitly state that it's not a synthesis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="pooled">
+        <source>pooled rates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-synthesis-type" resname="pooled@definition">
+        <source>An unweighted average.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

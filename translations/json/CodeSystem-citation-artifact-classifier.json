@@ -1,0 +1,227 @@
+{
+  "id" : "CodeSystem-citation-artifact-classifier",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "audio",
+      "source" : "Audio file",
+      "target" : ""
+    },
+    {
+      "id" : "audio@definition",
+      "source" : "The article cited is an audio file.",
+      "target" : ""
+    },
+    {
+      "id" : "cds-artifact",
+      "source" : "Clinical Decision Support Artifact",
+      "target" : ""
+    },
+    {
+      "id" : "cds-artifact@definition",
+      "source" : "The artifact is used for decision support for healthcare decisions.",
+      "target" : ""
+    },
+    {
+      "id" : "common-share",
+      "source" : "Common Share",
+      "target" : ""
+    },
+    {
+      "id" : "common-share@definition",
+      "source" : "Citation Resource containing value added data that is openly shared",
+      "target" : ""
+    },
+    {
+      "id" : "dataset-unpublished",
+      "source" : "Dataset Unpublished",
+      "target" : ""
+    },
+    {
+      "id" : "dataset-unpublished@definition",
+      "source" : "An organized collection of data that is not stored permanently for communication.",
+      "target" : ""
+    },
+    {
+      "id" : "Electronic",
+      "source" : "Electronic",
+      "target" : ""
+    },
+    {
+      "id" : "Electronic@definition",
+      "source" : "the journal is published in electronic format only",
+      "target" : ""
+    },
+    {
+      "id" : "Electronic-eCollection",
+      "source" : "Electronic-eCollection",
+      "target" : ""
+    },
+    {
+      "id" : "Electronic-eCollection@definition",
+      "source" : "used for electronic-only journals that publish individual articles first and then later collect them into an \"issue\" date that is typically called an eCollection.",
+      "target" : ""
+    },
+    {
+      "id" : "Electronic-Print",
+      "source" : "Electronic-Print",
+      "target" : ""
+    },
+    {
+      "id" : "Electronic-Print@definition",
+      "source" : "the journal is published first in electronic format followed by print (this value is currently used for just one journal, Nucleic Acids Research)",
+      "target" : ""
+    },
+    {
+      "id" : "executable-app",
+      "source" : "Executable app",
+      "target" : ""
+    },
+    {
+      "id" : "executable-app@definition",
+      "source" : "Executable app",
+      "target" : ""
+    },
+    {
+      "id" : "fhir-resource",
+      "source" : "FHIR Resource",
+      "target" : ""
+    },
+    {
+      "id" : "fhir-resource@definition",
+      "source" : "The article cited is a FHIR resource.",
+      "target" : ""
+    },
+    {
+      "id" : "image",
+      "source" : "Image file",
+      "target" : ""
+    },
+    {
+      "id" : "image@definition",
+      "source" : "The article cited is an image file.",
+      "target" : ""
+    },
+    {
+      "id" : "interactive-form",
+      "source" : "Interactive Form",
+      "target" : ""
+    },
+    {
+      "id" : "interactive-form@definition",
+      "source" : "A user interface that supports data entry and data display.",
+      "target" : ""
+    },
+    {
+      "id" : "machine-code",
+      "source" : "Machine code",
+      "target" : ""
+    },
+    {
+      "id" : "machine-code@definition",
+      "source" : "The article cited is machine code.",
+      "target" : ""
+    },
+    {
+      "id" : "medline-base",
+      "source" : "Medline Base",
+      "target" : ""
+    },
+    {
+      "id" : "medline-base@definition",
+      "source" : "Citation Resource containing only data from Medline",
+      "target" : ""
+    },
+    {
+      "id" : "prediction-model",
+      "source" : "Prediction Model",
+      "target" : ""
+    },
+    {
+      "id" : "prediction-model@definition",
+      "source" : "A formula or expression used to calculate an outcome representing a predicted result.",
+      "target" : ""
+    },
+    {
+      "id" : "Print",
+      "source" : "Print",
+      "target" : ""
+    },
+    {
+      "id" : "Print@definition",
+      "source" : "the journal is published in print format only",
+      "target" : ""
+    },
+    {
+      "id" : "Print-Electronic",
+      "source" : "Print Electronic",
+      "target" : ""
+    },
+    {
+      "id" : "Print-Electronic@definition",
+      "source" : "the journal is published in both print and electronic format",
+      "target" : ""
+    },
+    {
+      "id" : "project-specific",
+      "source" : "Project Specific",
+      "target" : ""
+    },
+    {
+      "id" : "project-specific@definition",
+      "source" : "Citation Resource containing value added data specific to a project",
+      "target" : ""
+    },
+    {
+      "id" : "protocol",
+      "source" : "Protocol",
+      "target" : ""
+    },
+    {
+      "id" : "protocol@definition",
+      "source" : "The article cited is the protocol of an activity and not the results or findings.",
+      "target" : ""
+    },
+    {
+      "id" : "pseudocode",
+      "source" : "PseudoCode",
+      "target" : ""
+    },
+    {
+      "id" : "pseudocode@definition",
+      "source" : "A non-executable, human-readable representation of software code.",
+      "target" : ""
+    },
+    {
+      "id" : "standard-specification",
+      "source" : "Standard Specification",
+      "target" : ""
+    },
+    {
+      "id" : "standard-specification@definition",
+      "source" : "An explicit set of requirements for an item, material, component, system or service, often used to define a technical standard which is an established norm or requirement for a repeatable technical task.",
+      "target" : ""
+    },
+    {
+      "id" : "terminology",
+      "source" : "Terminology",
+      "target" : ""
+    },
+    {
+      "id" : "terminology@definition",
+      "source" : "A structured set of codes and display values, which may be subtyped as a code system, value set, taxonomy, or ontology.",
+      "target" : ""
+    },
+    {
+      "id" : "webpage",
+      "source" : "Webpage",
+      "target" : ""
+    },
+    {
+      "id" : "webpage@definition",
+      "source" : "Webpage",
+      "target" : ""
+    }]
+  }]
+}

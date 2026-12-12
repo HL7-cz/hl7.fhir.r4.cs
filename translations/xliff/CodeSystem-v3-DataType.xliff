@@ -1,0 +1,328 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-DataType" original="Resource CodeSystem-v3-DataType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ANY">
+        <source>ANY</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<INT>">
+        <source>Set Of Integer Numbers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<REAL>">
+        <source>Set Of Real Numbers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ANT<CD>">
+        <source>Annotated Concept Descriptor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ANT<PQ>">
+        <source>Annotated Physical Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ANT<ANY>">
+        <source>Annotated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="BAG<ANY>">
+        <source>Bag</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="BL">
+        <source>Boolean</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="CD">
+        <source>Concept Descriptor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="CR">
+        <source>Concept Role</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="HXIT<ANY>">
+        <source>Historical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="II">
+        <source>Instance Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="IVL<QTY>">
+        <source>Interval</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<ANY>">
+        <source>Sequence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="OID">
+        <source>Object Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="QTY">
+        <source>Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<ANY>">
+        <source>Set</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="URL">
+        <source>Universal Resource Locator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="UVN<ANY>">
+        <source>Uncertain Value Narrative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="UVP<ANY>">
+        <source>Uncertain Value Probabilistic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="BAG<CD>">
+        <source>Bag Of Concept Descriptors</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="BAG<PQ>">
+        <source>Bag Of Physical Quantities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ED">
+        <source>Encoded Data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="CE">
+        <source>Coded With Equivalents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="CS">
+        <source>Coded Simple Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="CV">
+        <source>Coded Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ST">
+        <source>Character String</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="HXIT<AD>">
+        <source>Historical Address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="UVP<IVL<PQ>>">
+        <source>Uncertain Probabilistic Interval Of Physical Quant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="IVL<INT>">
+        <source>Interval Of Integer Numbers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="IVL<PQ>">
+        <source>Interval Of Physical Quantities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="IVL<REAL>">
+        <source>Interval Of Real Numbers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="IVL<TS>">
+        <source>Interval Of Points In Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<TS>">
+        <source>Set Of Points In Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="AD">
+        <source>Postal And Residential Address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<BL>">
+        <source>Sequence Of Booleans</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<LIST<ANY>>">
+        <source>Sequence Of Sequences Of Data Values</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<ED>">
+        <source>Sequence Of Encoded Data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="BIN">
+        <source>Binary Data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<ST>">
+        <source>Sequence Of Character Strings</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<LIST<BL>>">
+        <source>Sequence Of Sequence Of Booleans</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<BIN>">
+        <source>Sequence Of Binary Data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PN">
+        <source>Person Name Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<ADXP>">
+        <source>Sequence Of Postal Address Parts</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="LIST<PNXP>">
+        <source>Sequence Of Person Name Parts</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PPD<PQ>">
+        <source>Parametric Probability Distribution Of Physical Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="INT">
+        <source>Integer Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="MO">
+        <source>Monetary Amount</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PPD<QTY>">
+        <source>Parametric Probability Distribution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PQ">
+        <source>Physical Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="REAL">
+        <source>Real Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="RTO">
+        <source>Ratio</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="TS">
+        <source>Point In Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PPD<REAL>">
+        <source>Parametric Probability Distribution Of Real Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<HXIT<AD>>">
+        <source>Set Of Historical Addresses</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<CD>">
+        <source>Set Of Concept Descriptors</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<IVL<PQ>>">
+        <source>Set Of Intervals Of Physical Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<LIST<ST>>">
+        <source>Set Of Sequences Of Character Strings</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<PQ>">
+        <source>Set Of Physical Quantities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<ST>">
+        <source>Set Of Character Strings</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<UVP<ANY>>">
+        <source>Set Of Uncertain Value Probabilistic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<UVP<CD>>">
+        <source>Set Of Uncertain Probabilistic Concept Descriptor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<UVP<IVL<PQ>>>">
+        <source>Set Of Uncertain Probabilistic Interval Of Physical Quantities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<CE>">
+        <source>Set Of Coded With Equivalents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<CS>">
+        <source>Set Of Coded Simple Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<CV>">
+        <source>Set Of Coded Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="HIST<AD>">
+        <source>History Of Address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="SET<AD>">
+        <source>Set Of Addresses</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="EIVL<TS>">
+        <source>Event Related Interval</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="GTS">
+        <source>General Timing Specification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PIVL<TS>">
+        <source>Periodic Interval Of Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="NPPD<ANY>">
+        <source>Non Parametric Probability Distribution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="NPPD<CD>">
+        <source>Non Parametric Probability Distribution Of Concept Descriptors</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="NPPD<IVL<PQ>>">
+        <source>Non Parametric Probability Distribution Of Intervals of Physical Quantities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ADXP">
+        <source>Address Part</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="ON">
+        <source>Organization Name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="PNXP">
+        <source>Person Name Part</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="TEL">
+        <source>Telecommunication Address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="UVN<CD>">
+        <source>Uncertain Narrative Concept Descriptor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataType" resname="UVP<CD>">
+        <source>Uncertain Probabilistic Concept Descriptor</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

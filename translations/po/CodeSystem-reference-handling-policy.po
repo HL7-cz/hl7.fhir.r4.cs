@@ -1,0 +1,51 @@
+
+# null
+#: literal
+msgid "Literal References"
+msgstr ""
+
+# null
+#: literal@definition
+msgid "The server supports and populates Literal references (i.e. using Reference.reference) where they are known (this code does not guarantee that all references are literal; see 'enforced')."
+msgstr ""
+
+# null
+#: logical
+msgid "Logical References"
+msgstr ""
+
+# null
+#: logical@definition
+msgid "The server allows logical references (i.e. using Reference.identifier)."
+msgstr ""
+
+# null
+#: resolves
+msgid "Resolves References"
+msgstr ""
+
+# null
+#: resolves@definition
+msgid "The server will attempt to resolve logical references to literal references - i.e. converting Reference.identifier to Reference.reference (if resolution fails, the server may still accept resources; see logical)."
+msgstr ""
+
+# null
+#: enforced
+msgid "Reference Integrity Enforced"
+msgstr ""
+
+# null
+#: enforced@definition
+msgid "The server enforces that references have integrity - e.g. it ensures that references can always be resolved. This is typically the case for clinical record systems, but often not the case for middleware/proxy systems."
+msgstr ""
+
+# null
+#: local
+msgid "Local References Only"
+msgstr ""
+
+# null
+#: local@definition
+msgid "The server does not support references that point to other servers."
+msgstr ""
+

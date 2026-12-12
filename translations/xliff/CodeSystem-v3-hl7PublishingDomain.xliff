@@ -1,0 +1,590 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-hl7PublishingDomain" original="Resource CodeSystem-v3-hl7PublishingDomain" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="AB">
+        <source>accounting &amp; billing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="AB@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports accounting and billing functions - and &quot;provides support for the creation and management of patient billing accounts and the post of financial transactions against patient billing accounts for the purpose of aggregating financial transactions that will be submitted as claims or invoices for reimbursemen&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="AI">
+        <source>trigger event control act infrastructure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="AI@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports trigger event control act infrastructure - and &quot;covers the alternate structures of the message Trigger Event Control Acts in the HL7 Composite Message.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="AL">
+        <source>artificial listing for test purposes - faux Domain for testing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="AL@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that was defined as an &quot;artificial listing&quot; domain to support publication testing.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="BB">
+        <source>blood tissue and organ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="BB@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports blood tissue and organ domain - and &quot;comprises the models, messages, and other artIfacts that are needed to support messaging related to the process of blood, tissue, and organ banking operations such as donations, eligibility, storage, dispense, administration/transfusion, explantation, and implantation. &quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CD">
+        <source>clinical document architecture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CD@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports the clinical document architecture.
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CG">
+        <source>clinical genomics</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CG@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports clinical genomics - and includes &quot; standards to enable the exchange of interrelated clinical and personalized genomic data between interested parties.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CI">
+        <source>transmission infrastructure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CI@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports transmission infrastructure - and &quot; is primarily concerned with the data content of exchanges between healthcare applications, the sequence or interrelationships in the flow of messages and the communication of significant application level exceptions or error conditions.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CO">
+        <source>coverage</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CO@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Coverage - and provides support for managing health care coverage in the reimbursement system(s).
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CP">
+        <source>common product model</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CP@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports the common product model - which &quot;is used to improve the alignment between the different representations of products used within the body of HL7 Version 3 models.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CR">
+        <source>claims and reimbursement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CR@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Claims and Reimbursement - and &quot;provides support for Generic, Pharmacy, Preferred Accommodation, Physician, Oral Health Vision Care and Hospital claims for eligibility, authorization, coverage extension, pre-determination, invoice adjudication, payment advice and Statement of Financial Activity (SOFA) Release 3 of this document adds claims messaging support for Physician, Oral Health Vision Care and Hospital claims.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CS">
+        <source>clinical statement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CS@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports a common clinical statement pattern - and &quot;is a 'pattern' designed to be used within multiple HL7 Version 3 domain models. This pattern is intended to facilitate the consistent design of communications that convey clinical information to meet specific use cases.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CT">
+        <source>common types</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="CT@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports common model types - and &quot;are a work product produced by a particular committee for expressing a common, useful and reusable concept.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="DD">
+        <source>dummy domain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="DD@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that was created to support testing and initial set-up functions.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="DI">
+        <source>diagnostic imaging</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="DI@definition">
+        <source>**Description:** This domain has been retired in favor of &quot;imaging integration&quot; (II).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="DS">
+        <source>decision support</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="DS@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that provides decision support.
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="EM">
+        <source>emergency medical services</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="EM@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Emergency Medical Services.
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="II">
+        <source>imaging integration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="II@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports imaging integration - and is &quot;comprises the models, implementation guides, sample documents and images that are needed to illustrate the transformation of DICOM structured reports to CDA Release 2 as well as the creation of CDA diagnostic imaging reports.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="IZ">
+        <source>immunization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="IZ@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports immunization - and &quot;describes communication of information about immunization: the administration of vaccines (and/or antisera) to individuals to prevent infectious disease.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="LB">
+        <source>laboratory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="LB@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports clinical laboratory functions - and is &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to laboratory tests or observations. &quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="ME">
+        <source>medication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="ME@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports medication - and &quot;deals with the description of a medicine for the purposes of messaging information about medicines&quot; and the applications of these descriptions.
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MI">
+        <source>masterfile infrastructure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MI@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports master file infrastructure - and is &quot;comprises the classes and attributes needed to support Master Files and Registries.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MM">
+        <source>materials management</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MM@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Materials Management - and is &quot;supports the simple scenario of a Materials Management application sending requests, notifications and queries to an auxiliary application. The intent is to establish a standard for the minimum functionality that is useful and comprehensive enough to explore the important concepts relative to inventory management.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MR">
+        <source>medical records</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MR@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports medical records - and is &quot;supports clinical document management, and document querying.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MT">
+        <source>shared messages</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="MT@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports shared messages - and &quot;are a work product produced for expressing common, useful and reusable message types.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="OB">
+        <source>observations</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="OB@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports observations - and is &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to resulting basic healthcare diagnostic services. &quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="OO">
+        <source>orders &amp; observations</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="OO@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports orders and observations - and will provide over-arching support information for the &quot;Orders&quot; (OR) and &quot;Observations&quot; (OB) domains.
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="OR">
+        <source>orders</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="OR@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports orders - and &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to ordering basic healthcare services.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PA">
+        <source>patient administration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PA@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Patient Administration - and &quot;defines person and patient demographics and visit information about patients&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PC">
+        <source>care provision</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PC@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Care Provision - and &quot;addresses the information that is needed for the ongoing care of individuals, populations, and other targets of care.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PH">
+        <source>public health</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PH@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports public health - and is &quot;the source of a number of Common Model Element Types (CMET) designed to meet the needs of public health data exchange.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PM">
+        <source>personnel management</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="PM@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Personnel Management - and &quot;spans a variety of clinical-administrative information functions associated with the organizations, individuals, animals and devices involved in the delivery and support of healthcare services.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="QI">
+        <source>query infrastructure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="QI@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports query infrastructure - and &quot;specifies the formation of information queries and the responses to these queries to meet the needs of healthcare applications using the HL7 version 3 messaging standard.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="QM">
+        <source>quality measures</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="QM@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Quality Measures - and &quot;is a standard for representing a health quality measure as an electronic document.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RG">
+        <source>registries</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RG@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Registries - and &quot;collects HL7 artifacts for administrative registries.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RI">
+        <source>informative public health</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RI@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Informative Public Health.
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RP">
+        <source>regulated products</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RP@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Regulated Products - and &quot;includes standards developed as part of the family of messages targeted for the exchange of information about regulated products and the exchange of the data needed to provide approval for such products.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RR">
+        <source>public health reporting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RR@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Public Health Reporting - and &quot;includes messages and documents that are specifically designed to support managment, reporting and investigation in the public health context.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RT">
+        <source>regulated studies</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RT@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Regulated Studies - and is &quot;includes standards developed as part of the family of messages targeted for the exchange of information about the conduct of regulated studies, and the exchange of the data collected during those studies.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RX">
+        <source>pharmacy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="RX@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports pharmacy - and is a &quot;model used to derive message patterns to describe and communicate processes related to medication.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="SC">
+        <source>scheduling</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="SC@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Scheduling - and &quot;offers a generic set of messages and behavior to implement any number of Scheduling scenarios.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="SP">
+        <source>specimen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="SP@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Specimen - and &quot;comprises the models and artifacts that are needed to support the creation of messaging related to specimen.&quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="TD">
+        <source>therapeutic devices</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="TD@definition">
+        <source>**Description:** Represents the HL7 content &quot;domain&quot; that supports Therapeutic Devices - and is &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to therapy delivery and observations made by a medical device. &quot;
+
+*UsageNote:* V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!AB@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports accounting and billing functions - and &quot;provides support for the creation and management of patient billing accounts and the post of financial transactions against patient billing accounts for the purpose of aggregating financial transactions that will be submitted as claims or invoices for reimbursemen&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!AI@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports trigger event control act infrastructure - and &quot;covers the alternate structures of the message Trigger Event Control Acts in the HL7 Composite Message.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!AL@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that was defined as an &quot;artificial listing&quot; domain to support publication testing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!BB@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports blood tissue and organ domain - and &quot;comprises the models, messages, and other artIfacts that are needed to support messaging related to the process of blood, tissue, and organ banking operations such as donations, eligibility, storage, dispense, administration/transfusion, explantation, and implantation. &quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CD@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports the clinical document architecture.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CG@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports clinical genomics - and includes &quot; standards to enable the exchange of interrelated clinical and personalized genomic data between interested parties.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CI@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports transmission infrastructure - and &quot; is primarily concerned with the data content of exchanges between healthcare applications, the sequence or interrelationships in the flow of messages and the communication of significant application level exceptions or error conditions.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CO@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Coverage - and provides support for managing health care coverage in the reimbursement system(s).\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CP@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports the common product model - which &quot;is used to improve the alignment between the different representations of products used within the body of HL7 Version 3 models.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CR@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Claims and Reimbursement - and &quot;provides support for Generic, Pharmacy, Preferred Accommodation, Physician, Oral Health Vision Care and Hospital claims for eligibility, authorization, coverage extension, pre-determination, invoice adjudication, payment advice and Statement of Financial Activity (SOFA) Release 3 of this document adds claims messaging support for Physician, Oral Health Vision Care and Hospital claims.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CS@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports a common clinical statement pattern - and &quot;is a 'pattern' designed to be used within multiple HL7 Version 3 domain models. This pattern is intended to facilitate the consistent design of communications that convey clinical information to meet specific use cases.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!CT@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports common model types - and &quot;are a work product produced by a particular committee for expressing a common, useful and reusable concept.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!DD@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that was created to support testing and initial set-up functions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!DI@definition">
+        <source>Description: This domain has been retired in favor of &quot;imaging integration&quot; (II).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!DS@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that provides decision support.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!EM@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Emergency Medical Services.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!II@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports imaging integration - and is &quot;comprises the models, implementation guides, sample documents and images that are needed to illustrate the transformation of DICOM structured reports to CDA Release 2 as well as the creation of CDA diagnostic imaging reports.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!IZ@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports immunization - and &quot;describes communication of information about immunization: the administration of vaccines (and/or antisera) to individuals to prevent infectious disease.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!LB@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports clinical laboratory functions - and is &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to laboratory tests or observations. &quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!ME@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports medication - and  &quot;deals with the description of a medicine for the purposes of messaging information about medicines&quot; and the applications of these descriptions.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!MI@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports master file infrastructure - and is &quot;comprises the classes and attributes needed to support Master Files and Registries.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!MM@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Materials Management - and is &quot;supports the simple scenario of a Materials Management application sending requests, notifications and queries to an auxiliary application. The intent is to establish a standard for the minimum functionality that is useful and comprehensive enough to explore the important concepts relative to inventory management.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!MR@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports medical records - and is &quot;supports clinical document management, and document querying.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!MT@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports shared messages - and &quot;are a work product produced for expressing common, useful and reusable message types.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!OB@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports observations - and is &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to resulting basic healthcare diagnostic services. &quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!OO@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports orders and observations - and will provide over-arching support information for the &quot;Orders&quot; (OR) and &quot;Observations&quot; (OB) domains.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!OR@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports orders - and &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to ordering basic healthcare services.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!PA@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Patient Administration - and &quot;defines person and patient demographics and visit information about patients&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!PC@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Care Provision - and &quot;addresses the information that is needed for the ongoing care of individuals, populations, and other targets of care.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!PH@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports public health - and is &quot;the source of a number of Common Model Element Types (CMET) designed to meet the needs of public health data exchange.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!PM@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Personnel Management - and &quot;spans a variety of clinical-administrative information functions associated with the organizations, individuals, animals and devices involved in the delivery and support of healthcare services.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!QI@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports query infrastructure - and &quot;specifies the formation of information queries and the responses to these queries to meet the needs of healthcare applications using the HL7 version 3 messaging standard.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!QM@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Quality Measures - and &quot;is a standard for representing a health quality measure as an electronic document.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!RG@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Registries - and &quot;collects HL7 artifacts for administrative  registries.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!RI@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Informative Public Health.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!RP@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Regulated Products - and &quot;includes standards developed as part of the family of messages targeted for the exchange of information about regulated products and the exchange of the data needed to provide approval for such products.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!RR@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Public Health Reporting - and &quot;includes messages and documents that are specifically designed to support managment, reporting and investigation in the public health context.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!RT@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Regulated Studies - and is &quot;includes standards developed as part of the family of messages targeted for the exchange of information about the conduct of regulated studies, and the exchange of the data collected during those studies.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!RX@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports pharmacy - and is a &quot;model used to derive message patterns to describe and communicate processes related to medication.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!SC@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Scheduling - and &quot;offers a generic set of messages and behavior to implement any number of Scheduling scenarios.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!SP@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Specimen - and &quot;comprises the models and artifacts that are needed to support the creation of messaging related to specimen.&quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7PublishingDomain" resname="!!TD@definition">
+        <source>Description: Represents the HL7 content &quot;domain&quot; that supports Therapeutic Devices - and is &quot;comprises the models, messages, and other artifacts that are needed to support messaging related to therapy delivery and observations made by a medical device. &quot;\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of &quot;domains&quot;, which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-consent-performer",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "consenter",
+      "source" : "Consenter",
+      "target" : ""
+    },
+    {
+      "id" : "consenter@definition",
+      "source" : "An entity or an entity's delegatee who is the grantee in an agreement such as a consent for services, advanced directive, or a privacy consent directive in accordance with jurisdictional, organizational, or patient policy.",
+      "target" : ""
+    },
+    {
+      "id" : "grantee",
+      "source" : "Grantee",
+      "target" : ""
+    },
+    {
+      "id" : "grantee@definition",
+      "source" : "An entity which accepts certain rights or authority from a grantor.",
+      "target" : ""
+    },
+    {
+      "id" : "grantor",
+      "source" : "Grantor",
+      "target" : ""
+    },
+    {
+      "id" : "grantor@definition",
+      "source" : "An entity which agrees to confer certain rights or authority to a grantee.",
+      "target" : ""
+    },
+    {
+      "id" : "delegatee",
+      "source" : "Delegatee",
+      "target" : ""
+    },
+    {
+      "id" : "delegatee@definition",
+      "source" : "A party to whom some right or authority is granted by a delegator.",
+      "target" : ""
+    },
+    {
+      "id" : "delegator",
+      "source" : "Delegator",
+      "target" : ""
+    },
+    {
+      "id" : "delegator@definition",
+      "source" : "A party that grants all or some portion its right or authority to another party.",
+      "target" : ""
+    }]
+  }]
+}

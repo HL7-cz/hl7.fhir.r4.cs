@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medical-management-type" original="Resource CodeSystem-medical-management-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medical-management-type" resname="concurrent-review">
+        <source>Concurrent Review</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medical-management-type" resname="concurrent-review@definition">
+        <source>Review of medical necessity while the patient is actively receiving treatment.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medical-management-type" resname="prior-auth">
+        <source>Prior Authorization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medical-management-type" resname="prior-auth@definition">
+        <source>Review of medical necessity prior to receiving treatment.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medical-management-type" resname="step-therapy">
+        <source>Step Therapy (Fail First)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medical-management-type" resname="step-therapy@definition">
+        <source>Requirement that lower cost or preferred treatments be tried, or perhaps contra-indicated, before alternatives are utilized. This policy is sometimes referred to as 'fail first'.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

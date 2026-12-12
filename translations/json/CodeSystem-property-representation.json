@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-property-representation",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "xmlAttr",
+      "source" : "XML Attribute",
+      "target" : ""
+    },
+    {
+      "id" : "xmlAttr@definition",
+      "source" : "In XML, this property is represented as an attribute not an element.",
+      "target" : ""
+    },
+    {
+      "id" : "xmlText",
+      "source" : "XML Text",
+      "target" : ""
+    },
+    {
+      "id" : "xmlText@definition",
+      "source" : "This element is represented using the XML text attribute (primitives only).",
+      "target" : ""
+    },
+    {
+      "id" : "typeAttr",
+      "source" : "Type Attribute",
+      "target" : ""
+    },
+    {
+      "id" : "typeAttr@definition",
+      "source" : "The type of this element is indicated using xsi:type.",
+      "target" : ""
+    },
+    {
+      "id" : "cdaText",
+      "source" : "CDA Text Format",
+      "target" : ""
+    },
+    {
+      "id" : "cdaText@definition",
+      "source" : "Use CDA narrative instead of XHTML.",
+      "target" : ""
+    },
+    {
+      "id" : "xhtml",
+      "source" : "XHTML",
+      "target" : ""
+    },
+    {
+      "id" : "xhtml@definition",
+      "source" : "The property is represented using XHTML.",
+      "target" : ""
+    }]
+  }]
+}

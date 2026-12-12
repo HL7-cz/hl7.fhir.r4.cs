@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0916",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "F",
+      "source" : "Patient was fasting prior to the procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Patient was fasting prior to the procedure.",
+      "target" : null
+    },
+    {
+      "id" : "NF",
+      "source" : "The patient indicated they did not fast prior to the procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "NF@definition",
+      "source" : "The patient indicated they did not fast prior to the procedure.",
+      "target" : null
+    },
+    {
+      "id" : "NG",
+      "source" : "Not Given - Patient was not asked at the time of the procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "NG@definition",
+      "source" : "Not Given - Patient was not asked at the time of the procedure.",
+      "target" : null
+    },
+    {
+      "id" : "FNA",
+      "source" : "Fasting not asked of the patient at time of procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "FNA@definition",
+      "source" : "Fasting not asked of the patient at time of procedure.",
+      "target" : null
+    }]
+  }]
+}

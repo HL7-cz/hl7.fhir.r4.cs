@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-coverage-class",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "group",
+      "source" : "Group",
+      "target" : ""
+    },
+    {
+      "id" : "group@definition",
+      "source" : "An employee group",
+      "target" : ""
+    },
+    {
+      "id" : "subgroup",
+      "source" : "SubGroup",
+      "target" : ""
+    },
+    {
+      "id" : "subgroup@definition",
+      "source" : "A sub-group of an employee group",
+      "target" : ""
+    },
+    {
+      "id" : "plan",
+      "source" : "Plan",
+      "target" : ""
+    },
+    {
+      "id" : "plan@definition",
+      "source" : "A specific suite of benefits.",
+      "target" : ""
+    },
+    {
+      "id" : "subplan",
+      "source" : "SubPlan",
+      "target" : ""
+    },
+    {
+      "id" : "subplan@definition",
+      "source" : "A subset of a specific suite of benefits.",
+      "target" : ""
+    },
+    {
+      "id" : "class",
+      "source" : "Class",
+      "target" : ""
+    },
+    {
+      "id" : "class@definition",
+      "source" : "A class of benefits.",
+      "target" : ""
+    },
+    {
+      "id" : "subclass",
+      "source" : "SubClass",
+      "target" : ""
+    },
+    {
+      "id" : "subclass@definition",
+      "source" : "A subset of a class of benefits.",
+      "target" : ""
+    },
+    {
+      "id" : "sequence",
+      "source" : "Sequence",
+      "target" : ""
+    },
+    {
+      "id" : "sequence@definition",
+      "source" : "A sequence number associated with a short-term continuance of the coverage.",
+      "target" : ""
+    },
+    {
+      "id" : "rxbin",
+      "source" : "RX BIN",
+      "target" : ""
+    },
+    {
+      "id" : "rxbin@definition",
+      "source" : "Pharmacy benefit manager's Business Identification Number.",
+      "target" : ""
+    },
+    {
+      "id" : "rxpcn",
+      "source" : "RX PCN",
+      "target" : ""
+    },
+    {
+      "id" : "rxpcn@definition",
+      "source" : "A Pharmacy Benefit Manager specified Processor Control Number.",
+      "target" : ""
+    },
+    {
+      "id" : "rxid",
+      "source" : "RX Id",
+      "target" : ""
+    },
+    {
+      "id" : "rxid@definition",
+      "source" : "A Pharmacy Benefit Manager specified Member ID.",
+      "target" : ""
+    },
+    {
+      "id" : "rxgroup",
+      "source" : "RX Group",
+      "target" : ""
+    },
+    {
+      "id" : "rxgroup@definition",
+      "source" : "A Pharmacy Benefit Manager specified Group number.",
+      "target" : ""
+    }]
+  }]
+}

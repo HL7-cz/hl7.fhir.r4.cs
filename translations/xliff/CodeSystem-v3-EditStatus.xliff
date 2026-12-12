@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EditStatus" original="Resource CodeSystem-v3-EditStatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="A">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="A@definition">
+        <source>The item has been reviewed and approved and is now valid for use in HL7 standards and messages.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="I">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="I@definition">
+        <source>A previously active item has been retired from use. The item may exist as previously stored data in a database, but no current or new HL7 standards or messges should use this item. The code for an inactive item will not be reused by HL7.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="O">
+        <source>Obsolete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="O@definition">
+        <source>A previously active item that is scheduled to be retired from use, but for practical reasons can not be immediately inactivated. It is still legal to use an obsolete item in HL7 standards or messages, but those creating new messages should make every effort to use an active concept instead.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="P">
+        <source>Proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="P@definition">
+        <source>The item has been suggested for incorporation but has not been officially approved. The item is not yet legal for use in HL7 standards and messages.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="R">
+        <source>Rejected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EditStatus" resname="R@definition">
+        <source>The item has been reviewed and rejected. The item is not legal for use in HL7 standards and messages.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

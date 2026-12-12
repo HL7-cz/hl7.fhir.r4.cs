@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: C
+msgctxt "C"
+msgid "conduction-indicator-based"
+msgstr ""
+
+#: C@definition
+msgctxt "C@definition"
+msgid "Definition: Context conduction is defined using the contextConductionCode and contextConductionInd attributes on ActRelationship and Participation.\r\n\n                        \n                           UsageNotes: This approach is deprecated as of March, 2010."
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "inferred"
+msgstr ""
+
+#: I@definition
+msgctxt "I@definition"
+msgid "Definition: Context conduction is not explicitly defined.  The recipient of an instance must infer conduction based on the semantics of the model and what is deemed \"reasonable\".\r\n\n                        \n                           UsageNotes: Because this approach can lead to variation in instance interpretation, its use is discouraged."
+msgstr ""
+
+#: V
+msgctxt "V"
+msgid "vocabulary-based"
+msgstr ""
+
+#: V@definition
+msgctxt "V@definition"
+msgid "Definition: Context conduction is defined using the ActRelationship.blockedContextActRelationshipType and blockedContextParticipationType attributes and the \"conductible\" property on the ActRelationshipType and ParticipationType code systems."
+msgstr ""

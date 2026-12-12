@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-document-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "producer",
+      "source" : "Producer",
+      "target" : ""
+    },
+    {
+      "id" : "producer@definition",
+      "source" : "The application produces documents of the specified type.",
+      "target" : ""
+    },
+    {
+      "id" : "consumer",
+      "source" : "Consumer",
+      "target" : ""
+    },
+    {
+      "id" : "consumer@definition",
+      "source" : "The application consumes documents of the specified type.",
+      "target" : ""
+    }]
+  }]
+}

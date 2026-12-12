@@ -1,0 +1,262 @@
+{
+  "id" : "CodeSystem-v2-0376",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "C37",
+      "source" : "Body temperature",
+      "target" : ""
+    },
+    {
+      "id" : "C37@definition",
+      "source" : "Body temperature",
+      "target" : null
+    },
+    {
+      "id" : "AMB",
+      "source" : "Ambient temperature",
+      "target" : ""
+    },
+    {
+      "id" : "AMB@definition",
+      "source" : "Ambient temperature",
+      "target" : null
+    },
+    {
+      "id" : "CAMB",
+      "source" : "Critical ambient temperature",
+      "target" : ""
+    },
+    {
+      "id" : "CAMB@definition",
+      "source" : "Critical ambient temperature",
+      "target" : null
+    },
+    {
+      "id" : "REF",
+      "source" : "Refrigerated temperature",
+      "target" : ""
+    },
+    {
+      "id" : "REF@definition",
+      "source" : "Refrigerated temperature",
+      "target" : null
+    },
+    {
+      "id" : "CREF",
+      "source" : "Critical refrigerated temperature",
+      "target" : ""
+    },
+    {
+      "id" : "CREF@definition",
+      "source" : "Critical refrigerated temperature",
+      "target" : null
+    },
+    {
+      "id" : "FRZ",
+      "source" : "Frozen temperature",
+      "target" : ""
+    },
+    {
+      "id" : "FRZ@definition",
+      "source" : "Frozen temperature",
+      "target" : null
+    },
+    {
+      "id" : "CFRZ",
+      "source" : "Critical frozen temperature",
+      "target" : ""
+    },
+    {
+      "id" : "CFRZ@definition",
+      "source" : "Critical frozen temperature",
+      "target" : null
+    },
+    {
+      "id" : "DFRZ",
+      "source" : "Deep frozen",
+      "target" : ""
+    },
+    {
+      "id" : "DFRZ@definition",
+      "source" : "Deep frozen",
+      "target" : null
+    },
+    {
+      "id" : "UFRZ",
+      "source" : "Ultra frozen",
+      "target" : ""
+    },
+    {
+      "id" : "UFRZ@definition",
+      "source" : "Ultra frozen",
+      "target" : null
+    },
+    {
+      "id" : "NTR",
+      "source" : "Liquid nitrogen",
+      "target" : ""
+    },
+    {
+      "id" : "NTR@definition",
+      "source" : "Liquid nitrogen",
+      "target" : null
+    },
+    {
+      "id" : "PRTL",
+      "source" : "Protect from light",
+      "target" : ""
+    },
+    {
+      "id" : "PRTL@definition",
+      "source" : "Protect from light",
+      "target" : null
+    },
+    {
+      "id" : "CATM",
+      "source" : "Protect from air",
+      "target" : ""
+    },
+    {
+      "id" : "CATM@definition",
+      "source" : "Protect from air",
+      "target" : null
+    },
+    {
+      "id" : "DRY",
+      "source" : "Dry",
+      "target" : ""
+    },
+    {
+      "id" : "DRY@definition",
+      "source" : "Dry",
+      "target" : null
+    },
+    {
+      "id" : "PSO",
+      "source" : "No shock",
+      "target" : ""
+    },
+    {
+      "id" : "PSO@definition",
+      "source" : "No shock",
+      "target" : null
+    },
+    {
+      "id" : "PSA",
+      "source" : "Do not shake",
+      "target" : ""
+    },
+    {
+      "id" : "PSA@definition",
+      "source" : "Do not shake",
+      "target" : null
+    },
+    {
+      "id" : "UPR",
+      "source" : "Upright",
+      "target" : ""
+    },
+    {
+      "id" : "UPR@definition",
+      "source" : "Upright",
+      "target" : null
+    },
+    {
+      "id" : "MTLF",
+      "source" : "Metal Free",
+      "target" : ""
+    },
+    {
+      "id" : "MTLF@definition",
+      "source" : "Metal Free",
+      "target" : null
+    },
+    {
+      "id" : "!!AMB@codesystem-concept-comments",
+      "source" : "Keep at ambient (room) temperature, approximately 22 ( 2 degrees C. Accidental refrigeration or freezing is of little consequence",
+      "target" : ""
+    },
+    {
+      "id" : "!!C37@codesystem-concept-comments",
+      "source" : "Critical to keep at body temperature: 36 - 38( C.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CAMB@codesystem-concept-comments",
+      "source" : "Critical ambient - must not be refrigerated or frozen.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CATM@codesystem-concept-comments",
+      "source" : "Critical. Do not expose to atmosphere. Do not uncap.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CFRZ@codesystem-concept-comments",
+      "source" : "Critical frozen - must not be allowed to thaw until immediately prior to testing",
+      "target" : ""
+    },
+    {
+      "id" : "!!CREF@codesystem-concept-comments",
+      "source" : "Critical refrigerated -  must not be allowed to freeze or warm until immediately prior to testing",
+      "target" : ""
+    },
+    {
+      "id" : "!!DFRZ@codesystem-concept-comments",
+      "source" : "Deep frozen: -16 to -20( C.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DRY@codesystem-concept-comments",
+      "source" : "Keep in a dry environment.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FRZ@codesystem-concept-comments",
+      "source" : "Keep at frozen temperature: -4( C. Accidental thawing is of little consequence",
+      "target" : ""
+    },
+    {
+      "id" : "!!MTLF@codesystem-concept-comments",
+      "source" : "Container is free of heavy metals including lead.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NTR@codesystem-concept-comments",
+      "source" : "Keep in liquid nitrogen.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRTL@codesystem-concept-comments",
+      "source" : "Protect from light (e.g., wrap in aluminum foil).",
+      "target" : ""
+    },
+    {
+      "id" : "!!PSA@codesystem-concept-comments",
+      "source" : "Do not shake.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PSO@codesystem-concept-comments",
+      "source" : "Protect from shock.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REF@codesystem-concept-comments",
+      "source" : "Keep at refrigerated temperature: 4-8( C. Accidental warming or freezing is of little consequence",
+      "target" : ""
+    },
+    {
+      "id" : "!!UFRZ@codesystem-concept-comments",
+      "source" : "Ultra cold frozen: ~ -75 to -85( C. (ultra cold freezer is typically at temperature of dry ice).",
+      "target" : ""
+    },
+    {
+      "id" : "!!UPR@codesystem-concept-comments",
+      "source" : "Keep upright. Do not turn upside down.",
+      "target" : ""
+    }]
+  }]
+}

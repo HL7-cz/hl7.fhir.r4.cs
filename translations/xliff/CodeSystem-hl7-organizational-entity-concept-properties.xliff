@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-hl7-organizational-entity-concept-properties" original="Resource CodeSystem-hl7-organizational-entity-concept-properties" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-hl7-organizational-entity-concept-properties" resname="type">
+        <source>Organizational Entity Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-hl7-organizational-entity-concept-properties" resname="type@definition">
+        <source>A string property for the type of an HL7 organisational entity. Values are 'Work Group', 'Management Group', 'Council', 'Governance Group', 'Affiliate', 'Affiliate Work Group', 'Affiliate Governance Group', 'Product Director', 'Executive'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-hl7-organizational-entity-concept-properties" resname="status">
+        <source>Organizational Entity Status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-hl7-organizational-entity-concept-properties" resname="status@definition">
+        <source>A string property for the status of an organizational entity. Values are 'active' and 'inactive'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-hl7-organizational-entity-concept-properties" resname="affiliate">
+        <source>HL7 Affiliate concept property</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-hl7-organizational-entity-concept-properties" resname="affiliate@definition">
+        <source>A code property for the HL7 Affiliate an organization entity may be associated with.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

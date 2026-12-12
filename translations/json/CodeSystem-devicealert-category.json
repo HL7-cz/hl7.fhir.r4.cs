@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-devicealert-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "environment",
+      "source" : "Environment",
+      "target" : ""
+    },
+    {
+      "id" : "environment@definition",
+      "source" : "Related to environmental conditions",
+      "target" : ""
+    },
+    {
+      "id" : "respiratory",
+      "source" : "Respiratory",
+      "target" : ""
+    },
+    {
+      "id" : "respiratory@definition",
+      "source" : "Related to subject's respiratory function",
+      "target" : ""
+    },
+    {
+      "id" : "maintenance",
+      "source" : "Maintenance",
+      "target" : ""
+    },
+    {
+      "id" : "maintenance@definition",
+      "source" : "Related to maintenance of the subject (e.g., a device)",
+      "target" : ""
+    }]
+  }]
+}

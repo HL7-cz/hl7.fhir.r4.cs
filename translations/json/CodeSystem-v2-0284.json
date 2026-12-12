@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0284",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "I",
+      "source" : "Inpatient",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Inpatient",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "Outpatient",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Outpatient",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Ambulatory",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Ambulatory",
+      "target" : null
+    },
+    {
+      "id" : "E",
+      "source" : "Emergency",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Emergency",
+      "target" : null
+    }]
+  }]
+}

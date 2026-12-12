@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-sex-parameter-for-clinical-use",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "female-typical",
+      "source" : "Apply female-typical setting or reference range",
+      "target" : ""
+    },
+    {
+      "id" : "female-typical@definition",
+      "source" : "Available data indicates that diagnostics, analytics, and treatments should consider best practices associated with female reference populations.",
+      "target" : ""
+    },
+    {
+      "id" : "male-typical",
+      "source" : "Apply male-typical setting or reference range",
+      "target" : ""
+    },
+    {
+      "id" : "male-typical@definition",
+      "source" : "Available data indicates that diagnostics, analytics, and treatments should consider best practices associated with male reference populations.",
+      "target" : ""
+    },
+    {
+      "id" : "specified",
+      "source" : "Apply specified setting or reference range",
+      "target" : ""
+    },
+    {
+      "id" : "specified@definition",
+      "source" : "Available data indicates that diagnostics, analytics, and treatment best practices may be undefined or not aligned with sex-derived reference populations. Additional information may be available in the form of comments and/or observations. The terms \"Other\" or \"Complex\" may be considered synonyms of \"Specified\".",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,179 @@
+{
+  "id" : "CodeSystem-research-subject-state",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "candidate",
+      "source" : "Candidate",
+      "target" : ""
+    },
+    {
+      "id" : "candidate@definition",
+      "source" : "A subject (ResearchSubject) potentially eligible for participation in a study (ResearchStudy) who has not completed an evaluation to determine whether they are eligible or ineligible for consideration.",
+      "target" : ""
+    },
+    {
+      "id" : "in-prescreening",
+      "source" : "In-Prescreening",
+      "target" : ""
+    },
+    {
+      "id" : "in-prescreening@definition",
+      "source" : "A subject (ResearchSubject) potentially eligible for participation in a study (ResearchStudy) who has not completed an evaluation to determine whether they are eligible or ineligible for consideration.",
+      "target" : ""
+    },
+    {
+      "id" : "in-screening",
+      "source" : "In-Screening",
+      "target" : ""
+    },
+    {
+      "id" : "in-screening@definition",
+      "source" : "A subject (ResearchSubject) undergoing a full evaluation to determine if they are eligible or ineligible for inclusion in a study (ResearchStudy).",
+      "target" : ""
+    },
+    {
+      "id" : "eligible",
+      "source" : "Eligible",
+      "target" : ""
+    },
+    {
+      "id" : "eligible@definition",
+      "source" : "A subject (ResearchSubject) who has passed a full evaluation against the protocol specified eligibility criteria to determine if they are eligible or ineligible for inclusion in a study (ResearchStudy).",
+      "target" : ""
+    },
+    {
+      "id" : "ineligible",
+      "source" : "Ineligible",
+      "target" : ""
+    },
+    {
+      "id" : "ineligible@definition",
+      "source" : "A subject (ResearchSubject) who has failed an evaluation against the protocol specified eligibility criteria to determine if they are eligible or ineligible for inclusion in a study (ResearchStudy).",
+      "target" : ""
+    },
+    {
+      "id" : "on-study",
+      "source" : "On-Study",
+      "target" : ""
+    },
+    {
+      "id" : "on-study@definition",
+      "original" : "A subject (ResearchSubject) who is enrolled in a study (ResearchStudy).\\nIn a retrospective study context: the start of the period during which a subject's data is included, observed, or considered as part of the study analysis.",
+      "source" : "A subject (ResearchSubject) who is enrolled in a study (ResearchStudy).\nIn a retrospective study context: the start of the period during which a subject's data is included, observed, or considered as part of the study analysis.",
+      "target" : "!!"
+    },
+    {
+      "id" : "on-study-intervention",
+      "source" : "On-Study-Intervention",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-intervention@definition",
+      "source" : "A subject (ResearchSubject) who is in an intervention phase of a study (ResearchStudy).",
+      "target" : ""
+    },
+    {
+      "id" : "in-follow-up",
+      "source" : "In-Follow-Up",
+      "target" : ""
+    },
+    {
+      "id" : "in-follow-up@definition",
+      "source" : "A subject (ResearchSubject) who has completed planned study (ResearchStudy) procedures and tests and is being monitored based on a protocol-prescribed schedule.",
+      "target" : ""
+    },
+    {
+      "id" : "off-study",
+      "source" : "Off-Study",
+      "target" : ""
+    },
+    {
+      "id" : "off-study@definition",
+      "original" : "A subject (ResearchSubject) who is no longer participating in a study (ResearchStudy).\\nIn a retrospective study context: the end of the period during which a subject's data is included, observed, or considered as part of the study analysis.",
+      "source" : "A subject (ResearchSubject) who is no longer participating in a study (ResearchStudy).\nIn a retrospective study context: the end of the period during which a subject's data is included, observed, or considered as part of the study analysis.",
+      "target" : "!!"
+    },
+    {
+      "id" : "follow-up",
+      "source" : "Follow-up",
+      "target" : ""
+    },
+    {
+      "id" : "follow-up@definition",
+      "source" : "A person is no longer receiving study intervention and/or being evaluated with tests and procedures according to the protocol, but they are being monitored on a protocol-prescribed schedule.",
+      "target" : ""
+    },
+    {
+      "id" : "not-registered",
+      "source" : "Not Registered",
+      "target" : ""
+    },
+    {
+      "id" : "not-registered@definition",
+      "source" : "A person for whom registration was not completed.",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-observation",
+      "source" : "On-study-observation",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-observation@definition",
+      "source" : "The subject is being evaluated via tests and assessments according to the study calendar, but is not receiving any intervention. Note that this state is study-dependent and might not exist in all studies. A synonym for this is 'short-term follow-up'.",
+      "target" : ""
+    },
+    {
+      "id" : "pending-on-study",
+      "source" : "Pending on-study",
+      "target" : ""
+    },
+    {
+      "id" : "pending-on-study@definition",
+      "source" : "A person is pre-registered for a study.",
+      "target" : ""
+    },
+    {
+      "id" : "potential-candidate",
+      "source" : "Potential Candidate",
+      "target" : ""
+    },
+    {
+      "id" : "potential-candidate@definition",
+      "source" : "A person that is potentially eligible for participation in the study.",
+      "target" : ""
+    },
+    {
+      "id" : "screening",
+      "source" : "Screening",
+      "target" : ""
+    },
+    {
+      "id" : "screening@definition",
+      "source" : "A person who is being evaluated for eligibility for a study.",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn",
+      "source" : "Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn@definition",
+      "source" : "The person has withdrawn their participation in the study before registration.",
+      "target" : ""
+    },
+    {
+      "id" : "!!on-study@definition",
+      "source" : "A subject (ResearchSubject) who is enrolled in a study (ResearchStudy).\\nIn a retrospective study context: the start of the period during which a subject's data is included, observed, or considered as part of the study analysis.",
+      "target" : ""
+    },
+    {
+      "id" : "!!off-study@definition",
+      "source" : "A subject (ResearchSubject) who is no longer participating in a study (ResearchStudy).\\nIn a retrospective study context: the end of the period during which a subject's data is included, observed, or considered as part of the study analysis.",
+      "target" : ""
+    }]
+  }]
+}

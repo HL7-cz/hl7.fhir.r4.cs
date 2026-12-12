@@ -1,0 +1,120 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0907" original="Resource CodeSystem-v2-0907" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0907" resname="B">
+        <source>Business - Since the service class can represent knowledge structures that may be considered a trade or business secret, there is sometimes (though rarely) the need to flag those items as of business level confidentiality.  However, no patient related inf</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="B@definition">
+        <source>Business – Since the service class can represent knowledge structures that may be considered a trade or business secret, there is sometimes (though rarely) the need to flag those items as of business level confidentiality.  However, no patient related information may ever be of this confidentiality level.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="D">
+        <source>Clinician - Only clinicians may see this item, billing and administration persons can not access this item without special permission.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="D@definition">
+        <source>Clinician - Only clinicians may see this item, billing and administration persons can not access this item without special permission.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="I">
+        <source>Individual - Access only to individual persons who are mentioned explicitly as actors of this service and whose actor type warrants that access (cf. to actor typed code).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="I@definition">
+        <source>Individual - Access only to individual persons who are mentioned explicitly as actors of this service and whose actor type warrants that access (cf. to actor typed code).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="L">
+        <source>Low - No patient record item can be of low confidentiality.  However, some service objects are not patient related and therefore may have low confidentiality.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="L@definition">
+        <source>Low - No patient record item can be of low confidentiality.  However, some service objects are not patient related and therefore may have low confidentiality.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="N">
+        <source>Normal - Normal confidentiality rules (according to good health care practice) apply, that is, only authorized individuals with a legitimate medical or business need may access this item.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="N@definition">
+        <source>Normal - Normal confidentiality rules (according to good health care practice) apply, that is, only authorized individuals with a legitimate medical or business need may access this item.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="R">
+        <source>Restricted - Restricted access, e.g. only to providers having a current care relationship to the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="R@definition">
+        <source>Restricted - Restricted access, e.g. only to providers having a current care relationship to the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="V">
+        <source>Very restricted - Very restricted access as declared by the Privacy Officer of the record holder.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="V@definition">
+        <source>Very restricted - Very restricted access as declared by the Privacy Officer of the record holder.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="ETH">
+        <source>Substance abuse related - Alcohol/drug-abuse related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="ETH@definition">
+        <source>Substance abuse related - Alcohol/drug-abuse related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="HIV">
+        <source>HIV Related - HIV and AIDS related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="HIV@definition">
+        <source>HIV Related - HIV and AIDS related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="PSY">
+        <source>Psychiatry related - Psychiatry related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="PSY@definition">
+        <source>Psychiatry related - Psychiatry related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="SDV">
+        <source>Sexual and domestic violence related - Sexual assault / domestic violence related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="SDV@definition">
+        <source>Sexual and domestic violence related - Sexual assault / domestic violence related item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="C">
+        <source>Celebrity - Celebrities are people of public interest (VIP) including employees, whose information require special protection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="C@definition">
+        <source>Celebrity - Celebrities are people of public interest (VIP) including employees, whose information require special protection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="S">
+        <source>Sensitive - Information for which the patient seeks heightened confidentiality.  Sensitive information is not to be shared with family members.  Information reported by the patient about family members is sensitive by default.  Flag can be set or cleared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="S@definition">
+        <source>Sensitive – Information for which the patient seeks heightened confidentiality.  Sensitive information is not to be shared with family members.  Information reported by the patient about family members is sensitive by default.  Flag can be set or cleared on patient's request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="T">
+        <source>Taboo - Information not to be disclosed or discussed with patient except through physician assigned to patient in this case.  This is usually a temporary constraint only; example use is a new fatal diagnosis or finding, such as malignancy or HIV.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0907" resname="T@definition">
+        <source>Taboo - Information not to be disclosed or discussed with patient except through physician assigned to patient in this case.  This is usually a temporary constraint only; example use is a new fatal diagnosis or finding, such as malignancy or HIV.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ActRelationshipCheckpoint" original="Resource CodeSystem-v3-ActRelationshipCheckpoint" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="B">
+        <source>beginning</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="B@definition">
+        <source>Condition is tested every time before execution of the service (WHILE condition DO service).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="E">
+        <source>end</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="E@definition">
+        <source>Condition is tested at the end of a repeated service execution. The service is repeated only if the condition is true (DO service WHILE condition).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="S">
+        <source>entry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="S@definition">
+        <source>Condition is tested once before the service is executed (IF condition THEN service).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="T">
+        <source>through</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="T@definition">
+        <source>Condition must be true throughout the execution and the service is interrupted (asynchronously) as soon as the condition turns false (asynchronous WHILE loop). The service must be interruptible.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="X">
+        <source>exit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="X@definition">
+        <source>Condition is a loop checkpoint, i.e. it is a step of an activity plan and, if negative causes the containing loop to exit.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="!!E@definition">
+        <source>Condition is tested at the end of a repeated service execution.  The service is repeated only if the condition is true (DO service WHILE condition).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipCheckpoint" resname="!!T@definition">
+        <source>Condition must be true throughout the execution and the service is interrupted (asynchronously) as soon as the condition turns false (asynchronous WHILE loop).  The service must be interruptible.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

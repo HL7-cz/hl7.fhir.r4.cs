@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-invoice-priceComponentType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "base",
+      "source" : "base price",
+      "target" : ""
+    },
+    {
+      "id" : "base@definition",
+      "source" : "the amount is the base price used for calculating the total price before applying surcharges, discount or taxes.",
+      "target" : ""
+    },
+    {
+      "id" : "surcharge",
+      "source" : "surcharge",
+      "target" : ""
+    },
+    {
+      "id" : "surcharge@definition",
+      "source" : "the amount is a surcharge applied on the base price.",
+      "target" : ""
+    },
+    {
+      "id" : "deduction",
+      "source" : "deduction",
+      "target" : ""
+    },
+    {
+      "id" : "deduction@definition",
+      "source" : "the amount is a deduction applied on the base price.",
+      "target" : ""
+    },
+    {
+      "id" : "discount",
+      "source" : "discount",
+      "target" : ""
+    },
+    {
+      "id" : "discount@definition",
+      "source" : "the amount is a discount applied on the base price.",
+      "target" : ""
+    },
+    {
+      "id" : "tax",
+      "source" : "tax",
+      "target" : ""
+    },
+    {
+      "id" : "tax@definition",
+      "source" : "the amount is the tax component of the total price.",
+      "target" : ""
+    },
+    {
+      "id" : "informational",
+      "source" : "informational",
+      "target" : ""
+    },
+    {
+      "id" : "informational@definition",
+      "source" : "the amount is of informational character, it has not been applied in the calculation of the total price.",
+      "target" : ""
+    }]
+  }]
+}

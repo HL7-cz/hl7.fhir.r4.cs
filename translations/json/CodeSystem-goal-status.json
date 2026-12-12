@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-goal-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "proposed",
+      "source" : "Proposed",
+      "target" : ""
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "A goal is proposed for this patient.",
+      "target" : ""
+    },
+    {
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : ""
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "A goal is planned for this patient.",
+      "target" : ""
+    },
+    {
+      "id" : "accepted",
+      "source" : "Accepted",
+      "target" : ""
+    },
+    {
+      "id" : "accepted@definition",
+      "source" : "A proposed goal was accepted or acknowledged.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The goal is being sought actively.",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold",
+      "source" : "On Hold",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold@definition",
+      "source" : "The goal remains a long term objective but is no longer being actively pursued for a temporary period of time.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The goal is no longer being sought.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The goal has been abandoned.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The goal was entered in error and voided.",
+      "target" : ""
+    },
+    {
+      "id" : "rejected",
+      "source" : "Rejected",
+      "target" : ""
+    },
+    {
+      "id" : "rejected@definition",
+      "source" : "A proposed goal was rejected.",
+      "target" : ""
+    }]
+  }]
+}

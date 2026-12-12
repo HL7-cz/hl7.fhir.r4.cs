@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-ParticipationSignature",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "I",
+      "source" : "intended",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "The particpant intends to provide a signature.",
+      "target" : ""
+    },
+    {
+      "id" : "S",
+      "source" : "signed",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Signature has been affixed, either written on file, or electronic (incl. digital) signature in Participation.signatureText.",
+      "target" : ""
+    },
+    {
+      "id" : "X",
+      "source" : "required",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "A signature for the service is required of this actor.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medication-admin-location" original="Resource CodeSystem-medication-admin-location" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medication-admin-location" resname="inpatient">
+        <source>Inpatient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-location" resname="inpatient@definition">
+        <source>Includes administrations in an inpatient or acute care setting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-location" resname="outpatient">
+        <source>Outpatient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-location" resname="outpatient@definition">
+        <source>Includes administrations in an outpatient setting (for example, Emergency Department, Outpatient Clinic, Outpatient Surgery, Doctor's office)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-location" resname="community">
+        <source>Community</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-location" resname="community@definition">
+        <source>Includes administrations by the patient in their home (this would include long term care or nursing homes, hospices, etc.)</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

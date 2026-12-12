@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-PaymentTerms",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "COD",
+      "source" : "Cash on Delivery",
+      "target" : ""
+    },
+    {
+      "id" : "COD@definition",
+      "source" : "Payment in full for products and/or services is required as soon as the service is performed or goods delivered.",
+      "target" : ""
+    },
+    {
+      "id" : "N30",
+      "source" : "Net 30 days",
+      "target" : ""
+    },
+    {
+      "id" : "N30@definition",
+      "source" : "Payment in full for products and/or services is required 30 days from the time the service is performed or goods delivered.",
+      "target" : ""
+    },
+    {
+      "id" : "N60",
+      "source" : "Net 60 days",
+      "target" : ""
+    },
+    {
+      "id" : "N60@definition",
+      "source" : "Payment in full for products and/or services is required 60 days from the time the service is performed or goods delivered.",
+      "target" : ""
+    },
+    {
+      "id" : "N90",
+      "source" : "Net 90 days",
+      "target" : ""
+    },
+    {
+      "id" : "N90@definition",
+      "source" : "Payment in full for products and/or services is required 90 days from the time the service is performed or goods delivered.",
+      "target" : ""
+    }]
+  }]
+}

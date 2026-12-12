@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: initial-population
+msgctxt "initial-population"
+msgid "Initial Population"
+msgstr ""
+
+#: initial-population@definition
+msgctxt "initial-population@definition"
+msgid "The initial population refers to all patients or events to be evaluated by a quality measure involving patients who share a common set of specified characterstics. All patients or events counted (for example, as numerator, as denominator) are drawn from the initial population."
+msgstr ""
+
+#: numerator
+msgctxt "numerator"
+msgid "Numerator"
+msgstr ""
+
+#: numerator@definition
+msgctxt "numerator@definition"
+msgid "The upper portion of a fraction used to calculate a rate, proportion, or ratio. Also called the measure focus, it is the target process, condition, event, or outcome. Numerator criteria are the processes or outcomes expected for each patient, or event defined in the denominator. A numerator statement describes the clinical action that satisfies the conditions of the measure."
+msgstr ""
+
+#: numerator-exclusion
+msgctxt "numerator-exclusion"
+msgid "Numerator Exclusion"
+msgstr ""
+
+#: numerator-exclusion@definition
+msgctxt "numerator-exclusion@definition"
+msgid "Numerator exclusion criteria define patients or events to be removed from the numerator. Numerator exclusions are used in proportion and ratio measures to help narrow the numerator (for inverted measures)."
+msgstr ""
+
+#: denominator
+msgctxt "denominator"
+msgid "Denominator"
+msgstr ""
+
+#: denominator@definition
+msgctxt "denominator@definition"
+msgid "The lower portion of a fraction used to calculate a rate, proportion, or ratio. The denominator can be the same as the initial population, or a subset of the initial population to further constrain the population for the purpose of the measure."
+msgstr ""
+
+#: denominator-exclusion
+msgctxt "denominator-exclusion"
+msgid "Denominator Exclusion"
+msgstr ""
+
+#: denominator-exclusion@definition
+msgctxt "denominator-exclusion@definition"
+msgid "Denominator exclusion criteria define patients or events that should be removed from the denominator before determining if numerator criteria are met. Denominator exclusions are used in proportion and ratio measures to help narrow the denominator. For example, patients with bilateral lower extremity amputations would be listed as a denominator exclusion for a measure requiring foot exams."
+msgstr ""
+
+#: denominator-exception
+msgctxt "denominator-exception"
+msgid "Denominator Exception"
+msgstr ""
+
+#: denominator-exception@definition
+msgctxt "denominator-exception@definition"
+msgid "Denominator exceptions are conditions that should remove a patient or event from the denominator of a measure only if the numerator criteria are not met. Denominator exception allows for adjustment of the calculated score for those providers with higher risk populations. Denominator exception criteria are only used in proportion measures."
+msgstr ""
+
+#: measure-population
+msgctxt "measure-population"
+msgid "Measure Population"
+msgstr ""
+
+#: measure-population@definition
+msgctxt "measure-population@definition"
+msgid "Measure population criteria define the patients or events for which the individual observation for the measure should be taken. Measure populations are used for continuous variable measures rather than numerator and denominator criteria."
+msgstr ""
+
+#: measure-population-exclusion
+msgctxt "measure-population-exclusion"
+msgid "Measure Population Exclusion"
+msgstr ""
+
+#: measure-population-exclusion@definition
+msgctxt "measure-population-exclusion@definition"
+msgid "Measure population criteria define the patients or events that should be removed from the measure population before determining the outcome of one or more continuous variables defined for the measure observation. Measure population exclusion criteria are used within continuous variable measures to help narrow the measure population."
+msgstr ""
+
+#: measure-observation
+msgctxt "measure-observation"
+msgid "Measure Observation"
+msgstr ""
+
+#: measure-observation@definition
+msgctxt "measure-observation@definition"
+msgid "Defines the individual observation to be performed for each patient or event in the measure population. Measure observations for each case in the population are aggregated to determine the overall measure score for the population."
+msgstr ""

@@ -1,0 +1,76 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-device-status-reason" original="Resource CodeSystem-device-status-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-device-status-reason" resname="online">
+        <source>Online</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="online@definition">
+        <source>The device is online.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="paused">
+        <source>Paused</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="paused@definition">
+        <source>The device is paused.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="standby">
+        <source>Standby</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="standby@definition">
+        <source>The device is ready but not actively operating.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="offline">
+        <source>Offline</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="offline@definition">
+        <source>The device is offline.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="not-ready">
+        <source>Not Ready</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="not-ready@definition">
+        <source>The device is not ready.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="transduc-discon">
+        <source>Transducer Disconnected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="transduc-discon@definition">
+        <source>The device transducer is disconnected.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="hw-discon">
+        <source>Hardware Disconnected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="hw-discon@definition">
+        <source>The device hardware is disconnected.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="off">
+        <source>Off</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="off@definition">
+        <source>The device is off.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status-reason" resname="!!online@definition">
+        <source>The device is off.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

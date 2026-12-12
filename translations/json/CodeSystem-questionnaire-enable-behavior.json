@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-questionnaire-enable-behavior",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "all",
+      "source" : "All",
+      "target" : ""
+    },
+    {
+      "id" : "all@definition",
+      "source" : "Enable the question when all the enableWhen criteria are satisfied.",
+      "target" : ""
+    },
+    {
+      "id" : "any",
+      "source" : "Any",
+      "target" : ""
+    },
+    {
+      "id" : "any@definition",
+      "source" : "Enable the question when any of the enableWhen criteria are satisfied.",
+      "target" : ""
+    }]
+  }]
+}

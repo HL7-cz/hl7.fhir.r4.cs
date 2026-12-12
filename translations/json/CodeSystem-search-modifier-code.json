@@ -1,0 +1,173 @@
+{
+  "id" : "CodeSystem-search-modifier-code",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "missing",
+      "source" : "Missing",
+      "target" : ""
+    },
+    {
+      "id" : "missing@definition",
+      "source" : "The search parameter returns resources that have a value or not.",
+      "target" : ""
+    },
+    {
+      "id" : "exact",
+      "source" : "Exact",
+      "target" : ""
+    },
+    {
+      "id" : "exact@definition",
+      "source" : "The search parameter returns resources that have a value that exactly matches the supplied parameter (the whole string, including casing and accents).",
+      "target" : ""
+    },
+    {
+      "id" : "contains",
+      "source" : "Contains",
+      "target" : ""
+    },
+    {
+      "id" : "contains@definition",
+      "source" : "The search parameter returns resources that include the supplied parameter value anywhere within the field being searched.",
+      "target" : ""
+    },
+    {
+      "id" : "not",
+      "source" : "Not",
+      "target" : ""
+    },
+    {
+      "id" : "not@definition",
+      "source" : "The search parameter returns resources that do not contain a match.",
+      "target" : ""
+    },
+    {
+      "id" : "text",
+      "source" : "Text",
+      "target" : ""
+    },
+    {
+      "id" : "text@definition",
+      "original" : "The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, or Identifier.type.text.",
+      "source" : "The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, Identifier.type.text, or Reference.display.",
+      "target" : "!!"
+    },
+    {
+      "id" : "in",
+      "source" : "In",
+      "target" : ""
+    },
+    {
+      "id" : "in@definition",
+      "source" : "The search parameter is a URI (relative or absolute) that identifies a value set, and the search parameter tests whether the coding is in the specified value set.",
+      "target" : ""
+    },
+    {
+      "id" : "not-in",
+      "source" : "Not In",
+      "target" : ""
+    },
+    {
+      "id" : "not-in@definition",
+      "source" : "The search parameter is a URI (relative or absolute) that identifies a value set, and the search parameter tests whether the coding is not in the specified value set.",
+      "target" : ""
+    },
+    {
+      "id" : "below",
+      "source" : "Below",
+      "target" : ""
+    },
+    {
+      "id" : "below@definition",
+      "source" : "The search parameter tests whether the value in a resource is subsumed by the specified value (is-a, or hierarchical relationships).",
+      "target" : ""
+    },
+    {
+      "id" : "above",
+      "source" : "Above",
+      "target" : ""
+    },
+    {
+      "id" : "above@definition",
+      "source" : "The search parameter tests whether the value in a resource subsumes the specified value (is-a, or hierarchical relationships).",
+      "target" : ""
+    },
+    {
+      "id" : "type",
+      "source" : "Type",
+      "target" : ""
+    },
+    {
+      "id" : "type@definition",
+      "source" : "The search parameter only applies to the Resource Type specified as a modifier (e.g. the modifier is not actually :type, but :Patient etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "identifier",
+      "source" : "Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "identifier@definition",
+      "source" : "The search parameter applies to the identifier on the resource, not the reference.",
+      "target" : ""
+    },
+    {
+      "id" : "of-type",
+      "source" : "Of Type",
+      "target" : null
+    },
+    {
+      "id" : "of-type@definition",
+      "source" : "The search parameter has the format system|code|value, where the system and code refer to an Identifier.type.coding.system and .code, and match if any of the type codes match. All 3 parts must be present.",
+      "target" : null
+    },
+    {
+      "id" : "code-text",
+      "source" : "Code Text",
+      "target" : null
+    },
+    {
+      "id" : "code-text@definition",
+      "source" : "Tests whether the textual display value in a resource (e.g., CodeableConcept.text, Coding.display, or Reference.display) matches the supplied parameter value.",
+      "target" : null
+    },
+    {
+      "id" : "text-advanced",
+      "source" : "Text Advanced",
+      "target" : null
+    },
+    {
+      "id" : "text-advanced@definition",
+      "source" : "Tests whether the value in a resource matches the supplied parameter value using advanced text handling that searches text associated with the code/value - e.g., CodeableConcept.text, Coding.display, or Identifier.type.text.",
+      "target" : null
+    },
+    {
+      "id" : "iterate",
+      "source" : "Iterate",
+      "target" : null
+    },
+    {
+      "id" : "iterate@definition",
+      "source" : "The search parameter indicates an inclusion directive (_include, _revinclude) that is applied to an included resource instead of the matching resource.",
+      "target" : null
+    },
+    {
+      "id" : "!!text@definition",
+      "source" : "The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, or Identifier.type.text.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ofType",
+      "source" : "Of Type",
+      "target" : ""
+    },
+    {
+      "id" : "!!ofType@definition",
+      "source" : "The search parameter has the format system|code|value, where the system and code refer to an Identifier.type.coding.system and .code, and match if any of the type codes match. All 3 parts must be present.",
+      "target" : ""
+    }]
+  }]
+}

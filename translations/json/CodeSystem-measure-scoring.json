@@ -1,0 +1,91 @@
+{
+  "id" : "CodeSystem-measure-scoring",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "attestation",
+      "source" : "Attestation",
+      "target" : null
+    },
+    {
+      "id" : "attestation@definition",
+      "source" : "The measure is an attestation, meaning that the reporter of the measure is attesting the measure score. This is typically used for true/false attestations, but can be used for other types of measure scores as well. The key distinction is that the measure is not computably represented (i.e. as a calculation or aggregation performed on some data in the reporting system), but rather is a simple attestation made by the measure reporter.",
+      "target" : null
+    },
+    {
+      "id" : "proportion",
+      "source" : "Proportion",
+      "target" : ""
+    },
+    {
+      "id" : "proportion@definition",
+      "original" : "The measure score is defined using a proportion.",
+      "source" : "The measure is a proportion scoring measure, defined as the result of a fraction (number of events in the numerator divided by the number of events in the denominator). Proportion measures typically define an initial population, then denominator and numerator inclusion and exclusion criteria.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ratio",
+      "source" : "Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "ratio@definition",
+      "original" : "The measure score is defined using a ratio.",
+      "source" : "The measure is a ratio scoring measure, defined as the result of a ratio calculation. This is similar to a proportion scoring, with the exception that the numerator and denominator may be drawn from different initial populations. Ratio measures typically define initial population(s) and then numerator and denominator inclusion and exclusion criteria.",
+      "target" : "!!"
+    },
+    {
+      "id" : "continuous-variable",
+      "source" : "Continuous Variable",
+      "target" : ""
+    },
+    {
+      "id" : "continuous-variable@definition",
+      "original" : "The score is defined by a calculation of some quantity.",
+      "source" : "The measure is a continuous variable scoring measure, defined by a measure observation calculation performed for each member of the population. Continuous variable measures typically define an initial population, then measure population inclusion and exclusion criteria, as well as a measure observation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "cohort",
+      "source" : "Cohort",
+      "target" : ""
+    },
+    {
+      "id" : "cohort@definition",
+      "original" : "The measure is a cohort definition.",
+      "source" : "The measure is a cohort definition, meaning the measure is simply the definition of a population, and the score is a count of the members of that population. Cohort measures typically define only an initial population to determine membership.",
+      "target" : "!!"
+    },
+    {
+      "id" : "composite",
+      "source" : "Composite",
+      "target" : null
+    },
+    {
+      "id" : "composite@definition",
+      "source" : "The measure score combines multiple component measures into a single measure score. Composite measures are typically defined by referencing other measures, and use the Composite Scoring code system to define possible composite scoring methods.",
+      "target" : null
+    },
+    {
+      "id" : "!!proportion@definition",
+      "source" : "The measure score is defined using a proportion.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ratio@definition",
+      "source" : "The measure score is defined using a ratio.",
+      "target" : ""
+    },
+    {
+      "id" : "!!continuous-variable@definition",
+      "source" : "The score is defined by a calculation of some quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "!!cohort@definition",
+      "source" : "The measure is a cohort definition.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-specimen-contained-preference",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "preferred",
+      "source" : "Preferred",
+      "target" : ""
+    },
+    {
+      "id" : "preferred@definition",
+      "source" : "This type of contained specimen is preferred to collect this kind of specimen.",
+      "target" : ""
+    },
+    {
+      "id" : "alternate",
+      "source" : "Alternate",
+      "target" : ""
+    },
+    {
+      "id" : "alternate@definition",
+      "source" : "This type of conditioned specimen is an alternate.",
+      "target" : ""
+    }]
+  }]
+}

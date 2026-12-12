@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-CompressionAlgorithm" original="Resource CodeSystem-v3-CompressionAlgorithm" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="BZ">
+        <source>bzip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="BZ@definition">
+        <source>bzip-2 compression format. See \[http://www.bzip.org/\] for more information.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="DF">
+        <source>deflate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="DF@definition">
+        <source>The deflate compressed data format as specified in RFC 1951 \[http://www.ietf.org/rfc/rfc1951.txt\].</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="GZ">
+        <source>gzip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="GZ@definition">
+        <source>A compressed data format that is compatible with the widely used GZIP utility as specified in RFC 1952 \[http://www.ietf.org/rfc/rfc1952.txt\] (uses the deflate algorithm).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="Z">
+        <source>compress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="Z@definition">
+        <source>Original UNIX compress algorithm and file format using the LZC algorithm (a variant of LZW). Patent encumbered and less efficient than deflate.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="Z7">
+        <source>Z7</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="Z7@definition">
+        <source>7z compression file format. See \[http://www.7-zip.org/7z.html\] for more information.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="ZL">
+        <source>zlib</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="ZL@definition">
+        <source>A compressed data format that also uses the deflate algorithm. Specified as RFC 1950 \[http://www.ietf.org/rfc/rfc1952.txt\]</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="!!BZ@definition">
+        <source>bzip-2 compression format. See [http://www.bzip.org/] for more information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="!!DF@definition">
+        <source>The deflate compressed data format as specified in RFC 1951 [http://www.ietf.org/rfc/rfc1951.txt].</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="!!GZ@definition">
+        <source>A compressed data format that is compatible with the widely used GZIP utility as specified in RFC 1952 [http://www.ietf.org/rfc/rfc1952.txt] (uses the deflate algorithm).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="!!Z@definition">
+        <source>Original UNIX compress algorithm and file format using the LZC algorithm (a variant of LZW).  Patent encumbered and less efficient than deflate.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="!!Z7@definition">
+        <source>7z compression file format. See [http://www.7-zip.org/7z.html] for more information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CompressionAlgorithm" resname="!!ZL@definition">
+        <source>A compressed data format that also uses the deflate algorithm.  Specified as RFC 1950 [http://www.ietf.org/rfc/rfc1952.txt]</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

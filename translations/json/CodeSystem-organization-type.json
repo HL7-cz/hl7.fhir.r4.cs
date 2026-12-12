@@ -1,0 +1,187 @@
+{
+  "id" : "CodeSystem-organization-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "prov",
+      "source" : "Healthcare Provider",
+      "target" : ""
+    },
+    {
+      "id" : "prov@definition",
+      "source" : "An organization that provides healthcare services.",
+      "target" : ""
+    },
+    {
+      "id" : "dept",
+      "source" : "Hospital Department",
+      "target" : ""
+    },
+    {
+      "id" : "dept@definition",
+      "source" : "A department or ward within a hospital (Generally is not applicable to top level organizations)",
+      "target" : ""
+    },
+    {
+      "id" : "team",
+      "source" : "Organizational team",
+      "target" : ""
+    },
+    {
+      "id" : "team@definition",
+      "source" : "An organizational team is usually a grouping of practitioners that perform a specific function within an organization (which could be a top level organization, or a department).",
+      "target" : ""
+    },
+    {
+      "id" : "govt",
+      "source" : "Government",
+      "target" : ""
+    },
+    {
+      "id" : "govt@definition",
+      "source" : "A political body, often used when including organization records for government bodies such as a Federal Government, State or Local Government.",
+      "target" : ""
+    },
+    {
+      "id" : "ins",
+      "source" : "Insurance Company",
+      "target" : ""
+    },
+    {
+      "id" : "ins@definition",
+      "source" : "A company that provides insurance to its subscribers that may include healthcare related policies.",
+      "target" : ""
+    },
+    {
+      "id" : "pay",
+      "source" : "Payer",
+      "target" : ""
+    },
+    {
+      "id" : "pay@definition",
+      "source" : "A company, charity, or governmental organization, which processes claims and/or issues payments to providers on behalf of patients or groups of patients.",
+      "target" : ""
+    },
+    {
+      "id" : "edu",
+      "source" : "Educational Institute",
+      "target" : ""
+    },
+    {
+      "id" : "edu@definition",
+      "source" : "An educational institution that provides education or research facilities.",
+      "target" : ""
+    },
+    {
+      "id" : "reli",
+      "source" : "Religious Institution",
+      "target" : ""
+    },
+    {
+      "id" : "reli@definition",
+      "source" : "An organization that is identified as a part of a religious institution.",
+      "target" : ""
+    },
+    {
+      "id" : "crs",
+      "source" : "Clinical Research Sponsor",
+      "target" : ""
+    },
+    {
+      "id" : "crs@definition",
+      "source" : "An organization that is identified as a Pharmaceutical/Clinical Research Sponsor.",
+      "target" : ""
+    },
+    {
+      "id" : "cg",
+      "source" : "Community Group",
+      "target" : ""
+    },
+    {
+      "id" : "cg@definition",
+      "source" : "An un-incorporated community group.",
+      "target" : ""
+    },
+    {
+      "id" : "bus",
+      "source" : "Non-Healthcare Business or Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "bus@definition",
+      "source" : "An organization that is a registered business or corporation but not identified by other types.",
+      "target" : ""
+    },
+    {
+      "id" : "ntwk",
+      "source" : "Network",
+      "target" : null
+    },
+    {
+      "id" : "ntwk@definition",
+      "source" : "A healthcare provider insurance network",
+      "target" : null
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Other type of organization not already specified.",
+      "target" : ""
+    },
+    {
+      "id" : "laboratory",
+      "source" : "Laboratory",
+      "target" : null
+    },
+    {
+      "id" : "laboratory@definition",
+      "source" : "An organization that conducts medical tests.",
+      "target" : null
+    },
+    {
+      "id" : "imaging",
+      "source" : "Imaging Center",
+      "target" : null
+    },
+    {
+      "id" : "imaging@definition",
+      "source" : "An organization specialized in providing diagnostic imaging services.",
+      "target" : null
+    },
+    {
+      "id" : "pharmacy",
+      "source" : "Pharmacy",
+      "target" : null
+    },
+    {
+      "id" : "pharmacy@definition",
+      "source" : "An organization focused on dispensing medications and offering pharmaceutical care.",
+      "target" : null
+    },
+    {
+      "id" : "health-information-network",
+      "source" : "Health Information Network",
+      "target" : null
+    },
+    {
+      "id" : "health-information-network@definition",
+      "source" : "An organization focused on enabling the exchange and integration of health information among healthcare entities.",
+      "target" : null
+    },
+    {
+      "id" : "health-data-aggregator",
+      "source" : "Health Data Aggregator",
+      "target" : null
+    },
+    {
+      "id" : "health-data-aggregator@definition",
+      "source" : "An organization focused on compiling health-related data from various sources.",
+      "target" : null
+    }]
+  }]
+}

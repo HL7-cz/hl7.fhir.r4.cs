@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-HL7ContextConductionStyle" original="Resource CodeSystem-v3-HL7ContextConductionStyle" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="C">
+        <source>conduction-indicator-based</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="C@definition">
+        <source>*Definition:* Context conduction is defined using the contextConductionCode and contextConductionInd attributes on ActRelationship and Participation.
+
+*UsageNotes:* This approach is deprecated as of March, 2010.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="I">
+        <source>inferred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="I@definition">
+        <source>*Definition:* Context conduction is not explicitly defined. The recipient of an instance must infer conduction based on the semantics of the model and what is deemed &quot;reasonable&quot;.
+
+*UsageNotes:* Because this approach can lead to variation in instance interpretation, its use is discouraged.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="V">
+        <source>vocabulary-based</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="V@definition">
+        <source>*Definition:* Context conduction is defined using the ActRelationship.blockedContextActRelationshipType and blockedContextParticipationType attributes and the &quot;conductible&quot; property on the ActRelationshipType and ParticipationType code systems.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="!!C@definition">
+        <source>Definition: Context conduction is defined using the contextConductionCode and contextConductionInd attributes on ActRelationship and Participation.\r\n\n                        \n                           UsageNotes: This approach is deprecated as of March, 2010.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="!!I@definition">
+        <source>Definition: Context conduction is not explicitly defined.  The recipient of an instance must infer conduction based on the semantics of the model and what is deemed &quot;reasonable&quot;.\r\n\n                        \n                           UsageNotes: Because this approach can lead to variation in instance interpretation, its use is discouraged.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ContextConductionStyle" resname="!!V@definition">
+        <source>Definition: Context conduction is defined using the ActRelationship.blockedContextActRelationshipType and blockedContextParticipationType attributes and the &quot;conductible&quot; property on the ActRelationshipType and ParticipationType code systems.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

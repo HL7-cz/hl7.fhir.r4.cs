@@ -1,0 +1,386 @@
+{
+  "id" : "CodeSystem-questionnaire-item-control",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "group",
+      "source" : "Display-related controls (abstract)",
+      "target" : null
+    },
+    {
+      "id" : "group@definition",
+      "source" : "UI controls relevant to organizing groups of questions",
+      "target" : ""
+    },
+    {
+      "id" : "list",
+      "source" : "List",
+      "target" : ""
+    },
+    {
+      "id" : "list@definition",
+      "source" : "Questions within the group should be listed sequentially",
+      "target" : ""
+    },
+    {
+      "id" : "table",
+      "source" : "Vertical Answer Table",
+      "target" : ""
+    },
+    {
+      "id" : "table@definition",
+      "original" : "Questions within the group are rows in the table with possible answers as columns.  Used for 'choice' questions.",
+      "source" : "Questions within the group are rows in the table with possible answers as columns.  Used for 'choice' questions.  The questions within a group marked with this controlType SHALL provide an enumerated list of options and SHOULD refer to the same set of options, same value set or same expression.  In the case of a 'sparse' table where some options aren't available for some questions, the order of the answers in the table is not defined and some rendering tools may refuse to display the group as a table.",
+      "target" : "!!"
+    },
+    {
+      "id" : "htable",
+      "source" : "Horizontal Answer Table",
+      "target" : ""
+    },
+    {
+      "id" : "htable@definition",
+      "original" : "Questions within the group are columns in the table with possible answers as rows.  Used for 'choice' questions.",
+      "source" : "Questions within the group are columns in the table with possible answers as rows.  Used for 'choice' questions.  The questions within a group marked with this controlType SHALL provide an enumerated list of options and SHOULD refer to the same set of options, same value set or same expression.  In the case of a 'sparse' table where some options aren't available for some questions, the order of the answers in the table is not defined and some rendering tools may refuse to display the group as a table.",
+      "target" : "!!"
+    },
+    {
+      "id" : "gtable",
+      "source" : "Group Table",
+      "target" : ""
+    },
+    {
+      "id" : "gtable@definition",
+      "source" : "Questions within the group are columns in the table with each group repetition as a row.  Used for single-answer questions.",
+      "target" : ""
+    },
+    {
+      "id" : "grid",
+      "source" : "Group Grid",
+      "target" : null
+    },
+    {
+      "id" : "grid@definition",
+      "source" : "Child items of type='group' within the 'grid' group are rows, and questions beneath the 'row' groups are organized as columns in the grid. The grid might be fully populated, but could be sparse. Questions may support different data types and/or different answer choices.",
+      "target" : null
+    },
+    {
+      "id" : "header",
+      "source" : "Header",
+      "target" : ""
+    },
+    {
+      "id" : "header@definition",
+      "original" : "The group is to be continuously visible at the top of the questionnaire",
+      "source" : "The group is to be continuously visible at the top of the questionnaire.  Header must be a top-level item and must not be marked as repeating, but need not be the first item in the Questionnaire.  There can be at most one group of type 'header' in a Questionnaire.",
+      "target" : "!!"
+    },
+    {
+      "id" : "footer",
+      "source" : "Footer",
+      "target" : ""
+    },
+    {
+      "id" : "footer@definition",
+      "original" : "The group is to be continuously visible at the bottom of the questionnaire",
+      "source" : "The group is to be continuously visible at the bottom of the questionnaire.  Footer must be a top-level item and must not be marked as repeating, but need not be the last item in a Questionnaire.  There can be at most one group of type 'footer' in a Questionnaire.",
+      "target" : "!!"
+    },
+    {
+      "id" : "page",
+      "source" : "Page",
+      "target" : null
+    },
+    {
+      "id" : "page@definition",
+      "source" : "Indicates that the content within the group should appear as a logical \"page\" when rendering the form, such that all enabled items within the page are displayed at once, but items in subsequent groups are not displayed until the user indicates a desire to move to the 'next' group.  (Header and footer groups for a questionnaire will be rendered on all pages.) This designation may also influence pagination when printing questionnaires.\n\nIf a group item has this itemControl value, then all sibling items **SHALL** also be of type group and also have an itemControl value of 'page', 'header', or 'footer'.  Form fillers **SHOULD** raise an error if a Questionnaire fails to adhere to this requirement.  Page items SHOULD be a top-level item and generally should not nest (i.e. pages should not be descendants of a page group).",
+      "target" : null
+    },
+    {
+      "id" : "tab-container",
+      "source" : "Tab Container",
+      "target" : null
+    },
+    {
+      "id" : "tab-container@definition",
+      "source" : "Indicates that the group represents a collection of tabs. All child items SHALL be of type 'group' and SHALL NOT declare any item controls themselves. Each child group represents one tab within the tab container, where the item.text is the label for the tab.",
+      "target" : null
+    },
+    {
+      "id" : "display",
+      "source" : "Question rendering-related controls (abstract)",
+      "target" : null
+    },
+    {
+      "id" : "display@definition",
+      "source" : "UI controls relevant to rendering questionnaire display items",
+      "target" : null
+    },
+    {
+      "id" : "inline",
+      "source" : "In-line",
+      "target" : ""
+    },
+    {
+      "id" : "inline@definition",
+      "original" : "Text is displayed as a paragraph in a sequential position between sibling items (default behavior)",
+      "source" : "Display item is rendered as a paragraph in a sequential position between sibling items (default behavior)",
+      "target" : "!!"
+    },
+    {
+      "id" : "prompt",
+      "source" : "Prompt",
+      "target" : ""
+    },
+    {
+      "id" : "prompt@definition",
+      "original" : "Text is displayed immediately below or within the answer-entry area of the containing question item (typically as a guide for what to enter)",
+      "source" : "Text is displayed immediately below or within the answer-entry area of the containing question item (typically as a guide for what to enter).  **Deprecation Note** - Use the [[[http://hl7.org/fhir/StructureDefinition/entryFormat]]] extension instead.",
+      "target" : "!!"
+    },
+    {
+      "id" : "unit",
+      "source" : "Unit",
+      "target" : ""
+    },
+    {
+      "id" : "unit@definition",
+      "original" : "Text is displayed adjacent (horizontally or vertically) to the answer space for the parent question, typically to indicate a unit of measure",
+      "source" : "Display item is rendered adjacent (horizontally or vertically) to the answer space for the parent question, typically to indicate a unit of measure.  In most circumstances, the display for the unit can be taken from the [questionnaire-unit extension](StructureDefinition-questionnaire-unit.html) and this display type will not be needed.  However, if there's a reason why the 'display' for the unit Coding is not the desired label to render when displaying the form, this display item can be used instead.",
+      "target" : "!!"
+    },
+    {
+      "id" : "lower",
+      "source" : "Lower-bound",
+      "target" : ""
+    },
+    {
+      "id" : "lower@definition",
+      "original" : "Text is displayed to the left of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'lower' bound.  E.g. 'Strongly disagree'",
+      "source" : "Display item is rendered to the left of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'lower' bound.  E.g. 'Strongly disagree'",
+      "target" : "!!"
+    },
+    {
+      "id" : "upper",
+      "source" : "Upper-bound",
+      "target" : ""
+    },
+    {
+      "id" : "upper@definition",
+      "original" : "Text is displayed to the right of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'upper' bound.  E.g. 'Strongly agree'",
+      "source" : "Display item is rendered to the right of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'upper' bound.  E.g. 'Strongly agree'",
+      "target" : "!!"
+    },
+    {
+      "id" : "flyover",
+      "source" : "Fly-over",
+      "target" : ""
+    },
+    {
+      "id" : "flyover@definition",
+      "original" : "Text is temporarily visible over top of an item if the mouse is positioned over top of the text for the containing item",
+      "source" : "Display item is temporarily visible over top of an item if the mouse is positioned over top of the text for the containing item",
+      "target" : "!!"
+    },
+    {
+      "id" : "help",
+      "source" : "Help-Button",
+      "target" : ""
+    },
+    {
+      "id" : "help@definition",
+      "original" : "Text is displayed in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'help' for a question, group or the questionnaire as a whole (depending what the text is nested within)",
+      "source" : "Display item is rendered in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'help' for a question, group or the questionnaire as a whole (depending what the display item is nested within)",
+      "target" : "!!"
+    },
+    {
+      "id" : "legal",
+      "source" : "legal-Button",
+      "target" : null
+    },
+    {
+      "id" : "legal@definition",
+      "source" : "Display item is rendered in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'legal' info for a question, group or the questionnaire as a whole (depending what the display item is nested within)",
+      "target" : null
+    },
+    {
+      "id" : "question",
+      "source" : "Question data-capture-related controls (abstract)",
+      "target" : null
+    },
+    {
+      "id" : "question@definition",
+      "source" : "UI controls relevant to capturing question data",
+      "target" : ""
+    },
+    {
+      "id" : "autocomplete",
+      "source" : "Auto-complete",
+      "target" : ""
+    },
+    {
+      "id" : "autocomplete@definition",
+      "source" : "A control which provides a list of potential matches based on text entered into a control.  Used for large choice sets where text-matching is an appropriate discovery mechanism.",
+      "target" : ""
+    },
+    {
+      "id" : "drop-down",
+      "source" : "Drop down",
+      "target" : ""
+    },
+    {
+      "id" : "drop-down@definition",
+      "original" : "A control where an item (or multiple items) can be selected from a list that is only displayed when the user is editing the field.",
+      "source" : "A control where an item (or multiple items) can be selected from a list that is only displayed when the user is editing the field.  This control is best used for small-to-medium sized lists of options that can reasonably be scanned and selected in a drop-down control.  If the list of options is managed by ValueSet, the designer should be confident that the set of codes will both be fully available and appropriately sized.  For larger lists, the autocomplete control is more appropriate.",
+      "target" : "!!"
+    },
+    {
+      "id" : "check-box",
+      "source" : "Check-box",
+      "target" : ""
+    },
+    {
+      "id" : "check-box@definition",
+      "original" : "A control where choices are listed with a box beside them.  The box can be toggled to select or de-select a given choice.  Multiple selections may be possible.",
+      "source" : "A control where choices are listed with a box beside them.  The box can be toggled to select or de-select a given choice.  Multiple selections may be possible.  Commonly useful for repeating items of type constrained by answerOption, answerValueset or answerExpression, however can also be used for boolean (if the checkbox is a 3-state control that allows 'unanswered' as a possibility).",
+      "target" : "!!"
+    },
+    {
+      "id" : "lookup",
+      "source" : "Lookup",
+      "target" : ""
+    },
+    {
+      "id" : "lookup@definition",
+      "source" : "A control where editing an item spawns a separate dialog box or screen permitting a user to navigate, filter or otherwise discover an appropriate match.  Useful for large choice sets where text matching is not an appropriate discovery mechanism.  Such screens must generally be tuned for the specific choice list structure.",
+      "target" : ""
+    },
+    {
+      "id" : "radio-button",
+      "source" : "Radio Button",
+      "target" : ""
+    },
+    {
+      "id" : "radio-button@definition",
+      "original" : "A control where choices are listed with a button beside them.  The button can be toggled to select or de-select a given choice.  Selecting one item deselects all others.",
+      "source" : "A control where choices are listed with a button beside them.  The button can be toggled to select or de-select a given choice.  Selecting one item deselects all others.  Used for non-repeating items with 'closed' answerOption, answerValueset or answerExpression constraints.  Can also be used for boolean so long as there is a button for 'unanswered' or it's possible to deselect all items.",
+      "target" : "!!"
+    },
+    {
+      "id" : "slider",
+      "source" : "Slider",
+      "target" : ""
+    },
+    {
+      "id" : "slider@definition",
+      "source" : "A control where an axis is displayed between the high and low values and the control can be visually manipulated to select a value anywhere on the axis.",
+      "target" : ""
+    },
+    {
+      "id" : "spinner",
+      "source" : "Spinner",
+      "target" : ""
+    },
+    {
+      "id" : "spinner@definition",
+      "source" : "A control where a list of numeric or other ordered values can be scrolled through via arrows.",
+      "target" : ""
+    },
+    {
+      "id" : "text-box",
+      "source" : "Text Box",
+      "target" : ""
+    },
+    {
+      "id" : "text-box@definition",
+      "source" : "A control where a user can type in their answer freely.",
+      "target" : ""
+    },
+    {
+      "id" : "!!table@definition",
+      "source" : "Questions within the group are rows in the table with possible answers as columns.  Used for 'choice' questions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!htable@definition",
+      "source" : "Questions within the group are columns in the table with possible answers as rows.  Used for 'choice' questions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!atable",
+      "source" : "Answer Table",
+      "target" : ""
+    },
+    {
+      "id" : "!!atable@definition",
+      "source" : "This table has one row - for the question.  Permitted answers are columns.  Used for choice questions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!header@definition",
+      "source" : "The group is to be continuously visible at the top of the questionnaire",
+      "target" : ""
+    },
+    {
+      "id" : "!!footer@definition",
+      "source" : "The group is to be continuously visible at the bottom of the questionnaire",
+      "target" : ""
+    },
+    {
+      "id" : "!!text@definition",
+      "source" : "UI controls relevant to rendering questionnaire text items",
+      "target" : ""
+    },
+    {
+      "id" : "!!inline@definition",
+      "source" : "Text is displayed as a paragraph in a sequential position between sibling items (default behavior)",
+      "target" : ""
+    },
+    {
+      "id" : "!!prompt@definition",
+      "source" : "Text is displayed immediately below or within the answer-entry area of the containing question item (typically as a guide for what to enter)",
+      "target" : ""
+    },
+    {
+      "id" : "!!unit@definition",
+      "source" : "Text is displayed adjacent (horizontally or vertically) to the answer space for the parent question, typically to indicate a unit of measure",
+      "target" : ""
+    },
+    {
+      "id" : "!!lower@definition",
+      "source" : "Text is displayed to the left of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'lower' bound.  E.g. 'Strongly disagree'",
+      "target" : ""
+    },
+    {
+      "id" : "!!upper@definition",
+      "source" : "Text is displayed to the right of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'upper' bound.  E.g. 'Strongly agree'",
+      "target" : ""
+    },
+    {
+      "id" : "!!flyover@definition",
+      "source" : "Text is temporarily visible over top of an item if the mouse is positioned over top of the text for the containing item",
+      "target" : ""
+    },
+    {
+      "id" : "!!help@definition",
+      "source" : "Text is displayed in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'help' for a question, group or the questionnaire as a whole (depending what the text is nested within)",
+      "target" : ""
+    },
+    {
+      "id" : "!!drop-down@definition",
+      "source" : "A control where an item (or multiple items) can be selected from a list that is only displayed when the user is editing the field.",
+      "target" : ""
+    },
+    {
+      "id" : "!!check-box@definition",
+      "source" : "A control where choices are listed with a box beside them.  The box can be toggled to select or de-select a given choice.  Multiple selections may be possible.",
+      "target" : ""
+    },
+    {
+      "id" : "!!radio-button@definition",
+      "source" : "A control where choices are listed with a button beside them.  The button can be toggled to select or de-select a given choice.  Selecting one item deselects all others.",
+      "target" : ""
+    }]
+  }]
+}

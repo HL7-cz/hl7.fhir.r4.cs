@@ -1,0 +1,224 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-iso-21089-lifecycle" original="Resource CodeSystem-iso-21089-lifecycle" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="access">
+        <source>Access/View Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="access@definition">
+        <source>Occurs when an agent causes the system to obtain and open a record entry for inspection or review.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="hold">
+        <source>Add Legal Hold Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="hold@definition">
+        <source>Occurs when an agent causes the system to tag or otherwise indicate special access management and suspension of record entry deletion/destruction, if deemed relevant to a lawsuit or which are reasonably anticipated to be relevant or to fulfill organizational policy under the legal doctrine of “duty to preserve”.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="amend">
+        <source>Amend (Update) Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="amend@definition">
+        <source>Occurs when an agent makes any change to record entry content currently residing in storage considered permanent (persistent).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="archive">
+        <source>Archive Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="archive@definition">
+        <source>Occurs when an agent causes the system to create and move archive artifacts containing record entry content, typically to long-term offline storage.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="attest">
+        <source>Attest Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="attest@definition">
+        <source>Occurs when an agent causes the system to capture the agent’s digital signature (or equivalent indication) during formal validation of record entry content.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="decrypt">
+        <source>Decrypt Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="decrypt@definition">
+        <source>Occurs when an agent causes the system to decode record entry content from a cipher.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="deidentify">
+        <source>De-Identify (Anononymize) Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="deidentify@definition">
+        <source>Occurs when an agent causes the system to scrub record entry content to reduce the association between a set of identifying data and the data subject in a way that might or might not be reversible.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="deprecate">
+        <source>Deprecate Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="deprecate@definition">
+        <source>Occurs when an agent causes the system to tag record entry(ies) as obsolete, erroneous or untrustworthy, to warn against its future use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="destroy">
+        <source>Destroy/Delete Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="destroy@definition">
+        <source>Occurs when an agent causes the system to permanently erase record entry content from the system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="disclose">
+        <source>Disclose Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="disclose@definition">
+        <source>Occurs when an agent causes the system to release, transfer, provision access to, or otherwise divulge record entry content.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="encrypt">
+        <source>Encrypt Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="encrypt@definition">
+        <source>Occurs when an agent causes the system to encode record entry content in a cipher.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="extract">
+        <source>Extract Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="extract@definition">
+        <source>Occurs when an agent causes the system to selectively pull out a subset of record entry content, based on explicit criteria.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="link">
+        <source>Link Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="link@definition">
+        <source>Occurs when an agent causes the system to connect related record entries.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="merge">
+        <source>Merge Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="merge@definition">
+        <source>Occurs when an agent causes the system to combine or join content from two or more record entries, resulting in a single logical record entry.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="originate">
+        <source>Originate/Retain Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="originate@definition">
+        <source>Occurs when an agent causes the system to: a) initiate capture of potential record content, and b) incorporate that content into the storage considered a permanent part of the health record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="pseudonymize">
+        <source>Pseudonymize Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="pseudonymize@definition">
+        <source>Occurs when an agent causes the system to remove record entry content to reduce the association between a set of identifying data and the data subject in a way that may be reversible.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="reactivate">
+        <source>Re-activate Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="reactivate@definition">
+        <source>Occurs when an agent causes the system to recreate or restore full status to record entries previously deleted or deprecated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="receive">
+        <source>Receive/Retain Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="receive@definition">
+        <source>Occurs when an agent causes the system to a) initiate capture of data content from elsewhere, and b) incorporate that content into the storage considered a permanent part of the health record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="reidentify">
+        <source>Re-identify Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="reidentify@definition">
+        <source>Occurs when an agent causes the system to restore information to data that allows identification of information source and/or information subject.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="unhold">
+        <source>Remove Legal Hold Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="unhold@definition">
+        <source>Occurs when an agent causes the system to remove a tag or other cues for special access management had required to fulfill organizational policy under the legal doctrine of “duty to preserve”.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="report">
+        <source>Report (Output) Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="report@definition">
+        <source>Occurs when an agent causes the system to produce and deliver record entry content in a particular form and manner.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="restore">
+        <source>Restore Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="restore@definition">
+        <source>Occurs when an agent causes the system to recreate record entries and their content from a previous created archive artefact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="transform">
+        <source>Transform/Translate Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="transform@definition">
+        <source>Occurs when an agent causes the system to change the form, language or code system used to represent record entry content.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="transmit">
+        <source>Transmit Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="transmit@definition">
+        <source>Occurs when an agent causes the system to send record entry content from one (EHR/PHR/other) system to another.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="unlink">
+        <source>Unlink Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="unlink@definition">
+        <source>Occurs when an agent causes the system to disconnect two or more record entries previously connected, rendering them separate (disconnected) again.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="unmerge">
+        <source>Unmerge Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="unmerge@definition">
+        <source>Occurs when an agent causes the system to reverse a previous record entry merge operation, rendering them separate again.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="verify">
+        <source>Verify Record Lifecycle Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso-21089-lifecycle" resname="verify@definition">
+        <source>Occurs when an agent causes the system to confirm compliance of data or data objects with regulations, requirements, specifications, or other imposed conditions based on organizational policy.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

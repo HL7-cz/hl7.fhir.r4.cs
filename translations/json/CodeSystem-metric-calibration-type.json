@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-metric-calibration-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "unspecified",
+      "source" : "Unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "unspecified@definition",
+      "source" : "Metric calibration method has not been identified.",
+      "target" : ""
+    },
+    {
+      "id" : "offset",
+      "source" : "Offset",
+      "target" : ""
+    },
+    {
+      "id" : "offset@definition",
+      "source" : "Offset metric calibration method.",
+      "target" : ""
+    },
+    {
+      "id" : "gain",
+      "source" : "Gain",
+      "target" : ""
+    },
+    {
+      "id" : "gain@definition",
+      "source" : "Gain metric calibration method.",
+      "target" : ""
+    },
+    {
+      "id" : "two-point",
+      "source" : "Two Point",
+      "target" : ""
+    },
+    {
+      "id" : "two-point@definition",
+      "source" : "Two-point metric calibration method.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,42 @@
+{
+  "id" : "CodeSystem-v2-0926",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SUC",
+      "source" : "Successful",
+      "target" : ""
+    },
+    {
+      "id" : "SUC@definition",
+      "source" : "Successful",
+      "target" : null
+    },
+    {
+      "id" : "NDR",
+      "source" : "Not Drawn",
+      "target" : ""
+    },
+    {
+      "id" : "NDR@definition",
+      "source" : "Not Drawn",
+      "target" : null
+    },
+    {
+      "id" : "UL5",
+      "source" : "Unsuccessful Less than 50 ml drawn",
+      "target" : ""
+    },
+    {
+      "id" : "UL5@definition",
+      "source" : "Unsuccessful Less than 50 ml drawn",
+      "target" : null
+    },
+    {
+      "id" : "!!SUC@codesystem-concept-comments",
+      "source" : "Successful means a complete component was drawn",
+      "target" : ""
+    }]
+  }]
+}

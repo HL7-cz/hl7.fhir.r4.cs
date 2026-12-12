@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: phone
+msgctxt "phone"
+msgid "Phone"
+msgstr "telefon"
+
+#: phone@definition
+msgctxt "phone@definition"
+msgid "The value is a telephone number used for voice calls. Use of full international numbers starting with + is recommended to enable automatic dialing support but not required."
+msgstr "Hodnotou je telefonní číslo používané pro hlasové hovory. Pro podporu automatického vytáčení se doporučuje uvádět úplné číslo v mezinárodním formátu začínající znakem +, není to však povinné."
+
+#: fax
+msgctxt "fax"
+msgid "Fax"
+msgstr "fax"
+
+#: fax@definition
+msgctxt "fax@definition"
+msgid "The value is a fax machine. Use of full international numbers starting with + is recommended to enable automatic dialing support but not required."
+msgstr "Hodnotou je kontakt na faxové zařízení. Pro podporu automatického vytáčení se doporučuje uvádět úplné číslo v mezinárodním formátu začínající znakem +, není to však povinné."
+
+#: email
+msgctxt "email"
+msgid "Email"
+msgstr "e-mail"
+
+#: email@definition
+msgctxt "email@definition"
+msgid "The value is an email address."
+msgstr "Hodnotou je e-mailová adresa."
+
+#: pager
+msgctxt "pager"
+msgid "Pager"
+msgstr "pager"
+
+#: pager@definition
+msgctxt "pager@definition"
+msgid "The value is a pager number. These may be local pager numbers that are only usable on a particular pager system."
+msgstr "Hodnotou je číslo pageru. Může jít o místní číslo použitelné pouze v konkrétním systému pagerů."
+
+#: url
+msgctxt "url"
+msgid "URL"
+msgstr "URL"
+
+#: url@definition
+msgctxt "url@definition"
+msgid "A contact that is not a phone, fax, pager or email address and is expressed as a URL.  This is intended for various institutional or personal contacts including web sites, blogs, Skype, Twitter, Facebook, etc. Do not use for email addresses."
+msgstr "Kontakt vyjádřený pomocí URL, který není telefonním ani faxovým číslem, číslem pageru nebo e-mailovou adresou. Je určen pro různé kontakty na organizace či osoby, například webové stránky, blogy, Skype, Twitter nebo Facebook. Nepoužívá se pro e-mailové adresy."
+
+#: sms
+msgctxt "sms"
+msgid "SMS"
+msgstr "SMS"
+
+#: sms@definition
+msgctxt "sms@definition"
+msgid "A contact that can be used for sending an sms message (e.g. mobile phones, some landlines)."
+msgstr "Kontakt, který lze použít k odeslání zprávy SMS, například mobilní telefon nebo některé pevné linky."
+
+#: other
+msgctxt "other"
+msgid "Other"
+msgstr "jiný"
+
+#: other@definition
+msgctxt "other@definition"
+msgid "A contact that is not a phone, fax, page or email address and is not expressible as a URL.  E.g. Internal mail address.  This SHOULD NOT be used for contacts that are expressible as a URL (e.g. Skype, Twitter, Facebook, etc.)  Extensions may be used to distinguish \"other\" contact types."
+msgstr "Kontakt, který není telefonním ani faxovým číslem, číslem pageru nebo e-mailovou adresou a nelze jej vyjádřit pomocí URL, například adresa pro interní poštu. Nemá se používat pro kontakty vyjádřitelné pomocí URL, například Skype, Twitter nebo Facebook. K rozlišení jiných typů kontaktu lze použít rozšíření."

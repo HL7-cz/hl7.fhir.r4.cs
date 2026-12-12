@@ -1,0 +1,62 @@
+{
+  "id" : "CodeSystem-v2-0387",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "OK",
+      "source" : "Command completed successfully",
+      "target" : ""
+    },
+    {
+      "id" : "OK@definition",
+      "source" : "Command completed successfully",
+      "target" : null
+    },
+    {
+      "id" : "TI",
+      "source" : "Command cannot be completed within requested completion time",
+      "target" : ""
+    },
+    {
+      "id" : "TI@definition",
+      "source" : "Command cannot be completed within requested completion time",
+      "target" : null
+    },
+    {
+      "id" : "ER",
+      "source" : "Command cannot be completed because of error condition",
+      "target" : ""
+    },
+    {
+      "id" : "ER@definition",
+      "source" : "Command cannot be completed because of error condition",
+      "target" : null
+    },
+    {
+      "id" : "ST",
+      "source" : "Command cannot be completed because of the status of the requested equipment",
+      "target" : ""
+    },
+    {
+      "id" : "ST@definition",
+      "source" : "Command cannot be completed because of the status of the requested equipment",
+      "target" : null
+    },
+    {
+      "id" : "UN",
+      "source" : "Command cannot be completed for unknown reasons",
+      "target" : ""
+    },
+    {
+      "id" : "UN@definition",
+      "source" : "Command cannot be completed for unknown reasons",
+      "target" : null
+    },
+    {
+      "id" : "!!ER@codesystem-concept-comments",
+      "source" : "See response parameters.",
+      "target" : ""
+    }]
+  }]
+}

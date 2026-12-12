@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-metric-availability",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "intr",
+      "source" : "Intermittent",
+      "target" : ""
+    },
+    {
+      "id" : "intr@definition",
+      "source" : "Stopping or ceasing for a time; alternately ceasing and beginning again.",
+      "target" : ""
+    },
+    {
+      "id" : "cont",
+      "source" : "Continuous",
+      "target" : ""
+    },
+    {
+      "id" : "cont@definition",
+      "source" : "Without break, cessation, or interruption; without intervening time.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The availability of the means of derivation of the metric is unknown.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-ex-paymenttype" original="Resource CodeSystem-ex-paymenttype" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-ex-paymenttype" resname="complete">
+        <source>Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-ex-paymenttype" resname="complete@definition">
+        <source>Complete (final) payment of the benefit under the Claim less any adjustments.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-ex-paymenttype" resname="partial">
+        <source>Partial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-ex-paymenttype" resname="partial@definition">
+        <source>Partial payment of the benefit under the Claim less any adjustments.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-contributor-summary-source",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "publisher-data",
+      "source" : "Publisher provided",
+      "target" : ""
+    },
+    {
+      "id" : "publisher-data@definition",
+      "source" : "Data copied by machine from publisher data.",
+      "target" : ""
+    },
+    {
+      "id" : "article-copy",
+      "source" : "Copied from article",
+      "target" : ""
+    },
+    {
+      "id" : "article-copy@definition",
+      "source" : "Data copied by human from article text.",
+      "target" : ""
+    },
+    {
+      "id" : "citation-manager",
+      "source" : "Reported by citation manager",
+      "target" : ""
+    },
+    {
+      "id" : "citation-manager@definition",
+      "source" : "Data copied by machine from citation manager data.",
+      "target" : ""
+    },
+    {
+      "id" : "custom",
+      "source" : "custom format",
+      "target" : ""
+    },
+    {
+      "id" : "custom@definition",
+      "source" : "Custom format (may be described in text note).",
+      "target" : ""
+    }]
+  }]
+}

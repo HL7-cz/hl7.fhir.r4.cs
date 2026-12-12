@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-concept-property-type" original="Resource CodeSystem-concept-property-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-concept-property-type" resname="code">
+        <source>code (internal reference)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="code@definition">
+        <source>The property value is a code that identifies a concept defined in the code system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="Coding">
+        <source>Coding (external reference)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="Coding@definition">
+        <source>The property  value is a code defined in an external code system. This may be used for translations, but is not the intent.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="string">
+        <source>string</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="string@definition">
+        <source>The property value is a string.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="integer">
+        <source>integer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="integer@definition">
+        <source>The property value is a string (often used to assign ranking values to concepts for supporting score assessments).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="boolean">
+        <source>boolean</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="boolean@definition">
+        <source>The property value is a boolean true | false.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="dateTime">
+        <source>dateTime</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="dateTime@definition">
+        <source>The property is a date or a date + time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="decimal">
+        <source>decimal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-property-type" resname="decimal@definition">
+        <source>The property value is a decimal number.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

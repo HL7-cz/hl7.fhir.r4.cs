@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medication-statement-status" original="Resource CodeSystem-medication-statement-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="active@definition">
+        <source>The medication is still being taken.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="completed@definition">
+        <source>The medication is no longer being taken.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="entered-in-error@definition">
+        <source>Some of the actions that are implied by the medication statement may have occurred.  For example, the patient may have taken some of the medication.  Clinical decision support systems should take this status into account.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="intended">
+        <source>Intended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="intended@definition">
+        <source>The medication may be taken at some time in the future.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="stopped">
+        <source>Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="stopped@definition">
+        <source>Actions implied by the statement have been permanently halted, before all of them occurred. This should not be used if the statement was entered in error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="on-hold@definition">
+        <source>Actions implied by the statement have been temporarily halted, but are expected to continue later. May also be called 'suspended'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="unknown@definition">
+        <source>The state of the medication use is not currently known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="not-taken">
+        <source>Not Taken</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-statement-status" resname="not-taken@definition">
+        <source>The medication was not consumed by the patient</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-measure-scoring" original="Resource CodeSystem-measure-scoring" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-measure-scoring" resname="attestation">
+        <source>Attestation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="attestation@definition">
+        <source>The measure is an attestation, meaning that the reporter of the measure is attesting the measure score. This is typically used for true/false attestations, but can be used for other types of measure scores as well. The key distinction is that the measure is not computably represented (i.e. as a calculation or aggregation performed on some data in the reporting system), but rather is a simple attestation made by the measure reporter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="proportion">
+        <source>Proportion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="proportion@definition">
+        <source>The measure is a proportion scoring measure, defined as the result of a fraction (number of events in the numerator divided by the number of events in the denominator). Proportion measures typically define an initial population, then denominator and numerator inclusion and exclusion criteria.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="ratio">
+        <source>Ratio</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="ratio@definition">
+        <source>The measure is a ratio scoring measure, defined as the result of a ratio calculation. This is similar to a proportion scoring, with the exception that the numerator and denominator may be drawn from different initial populations. Ratio measures typically define initial population(s) and then numerator and denominator inclusion and exclusion criteria.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="continuous-variable">
+        <source>Continuous Variable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="continuous-variable@definition">
+        <source>The measure is a continuous variable scoring measure, defined by a measure observation calculation performed for each member of the population. Continuous variable measures typically define an initial population, then measure population inclusion and exclusion criteria, as well as a measure observation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="cohort">
+        <source>Cohort</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="cohort@definition">
+        <source>The measure is a cohort definition, meaning the measure is simply the definition of a population, and the score is a count of the members of that population. Cohort measures typically define only an initial population to determine membership.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="composite">
+        <source>Composite</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="composite@definition">
+        <source>The measure score combines multiple component measures into a single measure score. Composite measures are typically defined by referencing other measures, and use the Composite Scoring code system to define possible composite scoring methods.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="!!proportion@definition">
+        <source>The measure score is defined using a proportion.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="!!ratio@definition">
+        <source>The measure score is defined using a ratio.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="!!continuous-variable@definition">
+        <source>The score is defined by a calculation of some quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-scoring" resname="!!cohort@definition">
+        <source>The measure is a cohort definition.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

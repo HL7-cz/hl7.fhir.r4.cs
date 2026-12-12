@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-reading-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "braille",
+      "source" : "Braille",
+      "target" : ""
+    },
+    {
+      "id" : "braille@definition",
+      "source" : "A tactile writing system used by individuals who are visually impaired.",
+      "target" : ""
+    },
+    {
+      "id" : "large-print",
+      "source" : "Large Print",
+      "target" : ""
+    },
+    {
+      "id" : "large-print@definition",
+      "source" : "Printed materials formatted with enlarged text to assist individuals with low vision.",
+      "target" : ""
+    },
+    {
+      "id" : "digital-spoken",
+      "source" : "Digital Documents that Can Be Spoken Out Loud",
+      "target" : ""
+    },
+    {
+      "id" : "digital-spoken@definition",
+      "source" : "Digital documents formatted to be compatible with text-to-speech technology.",
+      "target" : ""
+    }]
+  }]
+}

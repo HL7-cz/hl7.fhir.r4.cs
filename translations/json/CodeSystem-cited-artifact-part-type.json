@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-cited-artifact-part-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "chapters",
+      "source" : "chapters",
+      "target" : ""
+    },
+    {
+      "id" : "chapters@definition",
+      "source" : "Denotes specific chapter or chapters of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "pages",
+      "source" : "pages",
+      "target" : ""
+    },
+    {
+      "id" : "pages@definition",
+      "source" : "Denotes specific page or pages of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "sections",
+      "source" : "sections",
+      "target" : ""
+    },
+    {
+      "id" : "sections@definition",
+      "source" : "Denotes specific section or sections of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "paragraphs",
+      "source" : "paragraphs",
+      "target" : ""
+    },
+    {
+      "id" : "paragraphs@definition",
+      "source" : "Denotes specific paragraph or paragraphs of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "lines",
+      "source" : "lines",
+      "target" : ""
+    },
+    {
+      "id" : "lines@definition",
+      "source" : "Denotes specific line or lines of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "tables",
+      "source" : "tables",
+      "target" : ""
+    },
+    {
+      "id" : "tables@definition",
+      "source" : "Denotes specific table or tables of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "figures",
+      "source" : "figures",
+      "target" : ""
+    },
+    {
+      "id" : "figures@definition",
+      "source" : "Denotes specific figure or figures of an article or artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "supplement",
+      "source" : "Supplement or Appendix",
+      "target" : ""
+    },
+    {
+      "id" : "supplement@definition",
+      "source" : "Used to denote a supplementary file, appendix, or additional part that is not a subpart of the primary article.",
+      "target" : ""
+    },
+    {
+      "id" : "supplement-subpart",
+      "source" : "Supplement or Appendix Subpart",
+      "target" : ""
+    },
+    {
+      "id" : "supplement-subpart@definition",
+      "source" : "Used to denote a subpart within a supplementary file or appendix.",
+      "target" : ""
+    },
+    {
+      "id" : "article-set",
+      "source" : "Part of an article set",
+      "target" : ""
+    },
+    {
+      "id" : "article-set@definition",
+      "source" : "Used to distinguish an individual article within an article set where the article set is a base citation.",
+      "target" : ""
+    }]
+  }]
+}

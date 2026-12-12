@@ -1,0 +1,79 @@
+{
+  "id" : "CodeSystem-v3-AcknowledgementType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AA",
+      "source" : "Application Acknowledgement Accept",
+      "target" : ""
+    },
+    {
+      "id" : "AA@definition",
+      "source" : "Receiving application successfully processed message.",
+      "target" : ""
+    },
+    {
+      "id" : "AE",
+      "source" : "Application Acknowledgement Error",
+      "target" : ""
+    },
+    {
+      "id" : "AE@definition",
+      "original" : "Receiving application found error in processing message.  Sending error response with additional error detail information.",
+      "source" : "Receiving application found error in processing message. Sending error response with additional error detail information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AR",
+      "source" : "Application Acknowledgement Reject",
+      "target" : ""
+    },
+    {
+      "id" : "AR@definition",
+      "original" : "Receiving application failed to process message for reason unrelated to content or format.  Original message sender must decide on whether to automatically send message again.",
+      "source" : "Receiving application failed to process message for reason unrelated to content or format. Original message sender must decide on whether to automatically send message again.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CA",
+      "source" : "Accept Acknowledgement Commit Accept",
+      "target" : ""
+    },
+    {
+      "id" : "CA@definition",
+      "source" : "Receiving message handling service accepts responsibility for passing message onto receiving application.",
+      "target" : ""
+    },
+    {
+      "id" : "CE",
+      "source" : "Accept Acknowledgement Commit Error",
+      "target" : ""
+    },
+    {
+      "id" : "CE@definition",
+      "source" : "Receiving message handling service cannot accept message for any other reason (e.g. message sequence number, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "CR",
+      "source" : "Accept Acknowledgement Commit Reject",
+      "target" : ""
+    },
+    {
+      "id" : "CR@definition",
+      "source" : "Receiving message handling service rejects message if interaction identifier, version or processing mode is incompatible with known receiving application role information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AE@definition",
+      "source" : "Receiving application found error in processing message.  Sending error response with additional error detail information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AR@definition",
+      "source" : "Receiving application failed to process message for reason unrelated to content or format.  Original message sender must decide on whether to automatically send message again.",
+      "target" : ""
+    }]
+  }]
+}

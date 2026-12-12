@@ -1,0 +1,59 @@
+{
+  "id" : "CodeSystem-questionnaire-display-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "instructions",
+      "source" : "Instructions",
+      "target" : ""
+    },
+    {
+      "id" : "instructions@definition",
+      "original" : "The text provides guidance on how to populate or use a portion of the questionnaire (or the questionnaire as a whole).",
+      "source" : "The display text provides guidance on how to populate or use a portion of the questionnaire (or the questionnaire as a whole).",
+      "target" : "!!"
+    },
+    {
+      "id" : "security",
+      "source" : "Security",
+      "target" : ""
+    },
+    {
+      "id" : "security@definition",
+      "original" : "The text provides guidance on how the information should be or will be handled from a security/confidentiality/access control perspective when completed",
+      "source" : "The display text provides guidance on how the information should be or will be handled from a security/confidentiality/access control perspective when completed",
+      "target" : "!!"
+    },
+    {
+      "id" : "legal",
+      "source" : "legal",
+      "target" : null
+    },
+    {
+      "id" : "legal@definition",
+      "source" : "The display text indicates copyright, trademark, patent, regulations regarding completion, retention or use, or other legal text related to the item",
+      "target" : null
+    },
+    {
+      "id" : "!!instructions@definition",
+      "source" : "The text provides guidance on how to populate or use a portion of the questionnaire (or the questionnaire as a whole).",
+      "target" : ""
+    },
+    {
+      "id" : "!!security@definition",
+      "source" : "The text provides guidance on how the information should be or will be handled from a security/confidentiality/access control perspective when completed",
+      "target" : ""
+    },
+    {
+      "id" : "!!help",
+      "source" : "Help",
+      "target" : ""
+    },
+    {
+      "id" : "!!help@definition",
+      "source" : "The text provides additional guidance on populating the containing item.  Help text isn't necessarily expected to be rendered as part of the form, but may instead be made available through fly-over, pop-up button, link to a \"help\" page, etc.",
+      "target" : ""
+    }]
+  }]
+}

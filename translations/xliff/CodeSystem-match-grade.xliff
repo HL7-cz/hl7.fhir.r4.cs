@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-match-grade" original="Resource CodeSystem-match-grade" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-match-grade" resname="certain">
+        <source>Certain Match</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="certain@definition">
+        <source>This record meets the matching criteria to be automatically considered as a full match.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="probable">
+        <source>Probable Match</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="probable@definition">
+        <source>This record is a close match, but not a certain match. Additional review (e.g. by a human) may be required before using this as a match.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="possible">
+        <source>Possible Match</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="possible@definition">
+        <source>This record may be a matching one. Additional review (e.g. by a human) SHOULD be performed before using this as a match.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="certainly-not">
+        <source>Certainly Not a Match</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-match-grade" resname="certainly-not@definition">
+        <source>This record is known not to be a match. Note that usually non-matching records are not returned, but in some cases records previously or likely considered as a match may specifically be negated by the matching engine.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1048 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: AC
+msgctxt "AC"
+msgid "Accreditation/Certification Identifier"
+msgstr ""
+
+#: ACSN
+msgctxt "ACSN"
+msgid "Accession ID"
+msgstr ""
+
+#: ACSN@codesystem-concept-comments
+msgctxt "ACSN@codesystem-concept-comments"
+msgid "Accession Identifier"
+msgstr ""
+
+#: AM
+msgctxt "AM"
+msgid "American Express"
+msgstr ""
+
+#: AM@codesystem-concept-comments
+msgctxt "AM@codesystem-concept-comments"
+msgid "Deprecated and replaced by BC in v 2.5."
+msgstr ""
+
+#: AMA
+msgctxt "AMA"
+msgid "American Medical Association Number"
+msgstr ""
+
+#: AMA@codesystem-concept-comments
+msgctxt "AMA@codesystem-concept-comments"
+msgid "A physician identifier assigned by the AMA."
+msgstr ""
+
+#: AN
+msgctxt "AN"
+msgid "Account number"
+msgstr ""
+
+#: AN@codesystem-concept-comments
+msgctxt "AN@codesystem-concept-comments"
+msgid "An identifier that is unique to an account."
+msgstr ""
+
+#: ANC
+msgctxt "ANC"
+msgid "Account number Creditor"
+msgstr ""
+
+#: ANC@codesystem-concept-comments
+msgctxt "ANC@codesystem-concept-comments"
+msgid "Class: Financial\r\nA more precise definition of an account number: sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.\r\nKreditorenkontonummer"
+msgstr ""
+
+#: AND
+msgctxt "AND"
+msgid "Account number debitor"
+msgstr ""
+
+#: AND@codesystem-concept-comments
+msgctxt "AND@codesystem-concept-comments"
+msgid "Class: Financial\r\nA more precise definition of an account number: sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.\r\nDebitorenkontonummer"
+msgstr ""
+
+#: ANON
+msgctxt "ANON"
+msgid "Anonymous identifier"
+msgstr ""
+
+#: ANON@codesystem-concept-comments
+msgctxt "ANON@codesystem-concept-comments"
+msgid "An identifier for a living subject whose real identity is protected or suppressed\r\nJustification: For public health reporting purposes, anonymous identifiers are occasionally used for protecting patient identity in reporting certain results. For instance, a state health department may choose to use a scheme for generating an anonymous identifier for reporting a patient that has had a positive human immunodeficiency virus antibody test. Anonymous identifiers can be used in PID 3 by replacing the medical record number or other non-anonymous identifier. The assigning authority for an anonymous identifier would be the state/local health department."
+msgstr ""
+
+#: ANT
+msgctxt "ANT"
+msgid "Temporary Account Number"
+msgstr ""
+
+#: ANT@codesystem-concept-comments
+msgctxt "ANT@codesystem-concept-comments"
+msgid "Class: Financial\r\nTemporary version of an Account Number.\r\nUse Case: An ancillary system that does not normally assign account numbers is the first time to register a patient. This ancillary system will generate a temporary account number that will only be used until an official account number is assigned."
+msgstr ""
+
+#: APRN
+msgctxt "APRN"
+msgid "Advanced Practice Registered Nurse number"
+msgstr ""
+
+#: APRN@codesystem-concept-comments
+msgctxt "APRN@codesystem-concept-comments"
+msgid "An identifier that is unique to an advanced practice registered nurse within the jurisdiction of a certifying board"
+msgstr ""
+
+#: ASID
+msgctxt "ASID"
+msgid "Ancestor Specimen ID"
+msgstr ""
+
+#: ASID@codesystem-concept-comments
+msgctxt "ASID@codesystem-concept-comments"
+msgid "A unique identifier for the ancestor specimen. All child, grandchild, etc. specimens of the ancestor specimen share the same Ancestor Specimen ID."
+msgstr ""
+
+#: BA
+msgctxt "BA"
+msgid "Bank Account Number"
+msgstr ""
+
+#: BA@codesystem-concept-comments
+msgctxt "BA@codesystem-concept-comments"
+msgid "Class: Financial"
+msgstr ""
+
+#: BC
+msgctxt "BC"
+msgid "Bank Card Number"
+msgstr ""
+
+#: BC@codesystem-concept-comments
+msgctxt "BC@codesystem-concept-comments"
+msgid "Class: Financial\r\nAn identifier that is unique to a person's bank card. Replaces AM, DI, DS, MS, and VS beginning in v 2.5."
+msgstr ""
+
+#: BCFN
+msgctxt "BCFN"
+msgid "Birth Certificate File Number"
+msgstr ""
+
+#: BCT
+msgctxt "BCT"
+msgid "Birth Certificate"
+msgstr ""
+
+#: BCT@codesystem-concept-comments
+msgctxt "BCT@codesystem-concept-comments"
+msgid "A number associated with a document identifying the event of a person's birth."
+msgstr ""
+
+#: BR
+msgctxt "BR"
+msgid "Birth registry number"
+msgstr ""
+
+#: BR@codesystem-concept-comments
+msgctxt "BR@codesystem-concept-comments"
+msgid "An identifier unique within the Assigning Authority that is the official legal record of a person's birth."
+msgstr ""
+
+#: BRN
+msgctxt "BRN"
+msgid "Breed Registry Number"
+msgstr ""
+
+#: BSNR
+msgctxt "BSNR"
+msgid "Primary physician office number"
+msgstr ""
+
+#: BSNR@codesystem-concept-comments
+msgctxt "BSNR@codesystem-concept-comments"
+msgid "Betriebsstättennummer - for use in the German realm."
+msgstr ""
+
+#: CC
+msgctxt "CC"
+msgid "Cost Center number"
+msgstr ""
+
+#: CC@codesystem-concept-comments
+msgctxt "CC@codesystem-concept-comments"
+msgid "Class: Financial\r\nUse Case: needed especially for transmitting information about invoices."
+msgstr ""
+
+#: CONM
+msgctxt "CONM"
+msgid "Change of Name Document"
+msgstr ""
+
+#: CONM@codesystem-concept-comments
+msgctxt "CONM@codesystem-concept-comments"
+msgid "A number associated with a document identifying a person's legal change of name."
+msgstr ""
+
+#: CY
+msgctxt "CY"
+msgid "County number"
+msgstr ""
+
+#: CZ
+msgctxt "CZ"
+msgid "Citizenship Card"
+msgstr ""
+
+#: CZ@codesystem-concept-comments
+msgctxt "CZ@codesystem-concept-comments"
+msgid "A number assigned by a person's country of residence to identify a person's citizenship."
+msgstr ""
+
+#: DC
+msgctxt "DC"
+msgid "Death Certificate ID"
+msgstr ""
+
+#: DCFN
+msgctxt "DCFN"
+msgid "Death Certificate File Number"
+msgstr ""
+
+#: DDS
+msgctxt "DDS"
+msgid "Dentist license number"
+msgstr ""
+
+#: DDS@codesystem-concept-comments
+msgctxt "DDS@codesystem-concept-comments"
+msgid "An identifier that is unique to a dentist within the jurisdiction of the licensing board"
+msgstr ""
+
+#: DEA
+msgctxt "DEA"
+msgid "Drug Enforcement Administration registration number"
+msgstr ""
+
+#: DEA@codesystem-concept-comments
+msgctxt "DEA@codesystem-concept-comments"
+msgid "An identifier for an individual or organization relative to controlled substance regulation and transactions.\r\nUse case: This is a registration number that identifies an individual or organization relative to controlled substance regulation and transactions. \r\nA DEA number has a very precise and widely accepted meaning within the United States. Surprisingly, the US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital’s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Identifier Type is necessary in addition to DEA as an Assigning Authority."
+msgstr ""
+
+#: DFN
+msgctxt "DFN"
+msgid "Drug Furnishing or prescriptive authority Number"
+msgstr ""
+
+#: DFN@codesystem-concept-comments
+msgctxt "DFN@codesystem-concept-comments"
+msgid "An identifier issued to a health care provider authorizing the person to write drug orders\r\nUse Case: A nurse practitioner has authorization to furnish or prescribe pharmaceutical substances; this identifier is in component 1."
+msgstr ""
+
+#: DI
+msgctxt "DI"
+msgid "Diner's Club card"
+msgstr ""
+
+#: DI@codesystem-concept-comments
+msgctxt "DI@codesystem-concept-comments"
+msgid "Deprecated and replaced by BC in v 2.5."
+msgstr ""
+
+#: DL
+msgctxt "DL"
+msgid "Driver's license number"
+msgstr ""
+
+#: DN
+msgctxt "DN"
+msgid "Doctor number"
+msgstr ""
+
+#: DO
+msgctxt "DO"
+msgid "Osteopathic License number"
+msgstr ""
+
+#: DO@codesystem-concept-comments
+msgctxt "DO@codesystem-concept-comments"
+msgid "An identifier that is unique to an osteopath within the jurisdiction of a licensing board."
+msgstr ""
+
+#: DP
+msgctxt "DP"
+msgid "Diplomatic Passport"
+msgstr ""
+
+#: DP@codesystem-concept-comments
+msgctxt "DP@codesystem-concept-comments"
+msgid "A number assigned to a diplomatic passport."
+msgstr ""
+
+#: DPM
+msgctxt "DPM"
+msgid "Podiatrist license number"
+msgstr ""
+
+#: DPM@codesystem-concept-comments
+msgctxt "DPM@codesystem-concept-comments"
+msgid "An identifier that is unique to a podiatrist within the jurisdiction of the licensing board."
+msgstr ""
+
+#: DR
+msgctxt "DR"
+msgid "Donor Registration Number"
+msgstr ""
+
+#: DS
+msgctxt "DS"
+msgid "Discover Card"
+msgstr ""
+
+#: DS@codesystem-concept-comments
+msgctxt "DS@codesystem-concept-comments"
+msgid "Deprecated and replaced by BC in v 2.5."
+msgstr ""
+
+#: EI
+msgctxt "EI"
+msgid "Employee number"
+msgstr ""
+
+#: EI@codesystem-concept-comments
+msgctxt "EI@codesystem-concept-comments"
+msgid "A number that uniquely identifies an employee to an employer."
+msgstr ""
+
+#: EN
+msgctxt "EN"
+msgid "Employer number"
+msgstr ""
+
+#: ESN
+msgctxt "ESN"
+msgid "Staff Enterprise Number"
+msgstr ""
+
+#: ESN@codesystem-concept-comments
+msgctxt "ESN@codesystem-concept-comments"
+msgid "An identifier that is unique to a staff member within an enterprise (as identified by the Assigning Authority)."
+msgstr ""
+
+#: FDR
+msgctxt "FDR"
+msgid "Fetal Death Report ID"
+msgstr ""
+
+#: FDRFN
+msgctxt "FDRFN"
+msgid "Fetal Death Report File Number"
+msgstr ""
+
+#: FI
+msgctxt "FI"
+msgid "Facility ID"
+msgstr ""
+
+#: FILL
+msgctxt "FILL"
+msgid "Filler Identifier"
+msgstr ""
+
+#: GI
+msgctxt "GI"
+msgid "Guarantor internal identifier"
+msgstr ""
+
+#: GI@codesystem-concept-comments
+msgctxt "GI@codesystem-concept-comments"
+msgid "Class: Financial"
+msgstr ""
+
+#: GL
+msgctxt "GL"
+msgid "General ledger number"
+msgstr ""
+
+#: GL@codesystem-concept-comments
+msgctxt "GL@codesystem-concept-comments"
+msgid "Class: Financial"
+msgstr ""
+
+#: GN
+msgctxt "GN"
+msgid "Guarantor external  identifier"
+msgstr ""
+
+#: GN@codesystem-concept-comments
+msgctxt "GN@codesystem-concept-comments"
+msgid "Class: Financial"
+msgstr ""
+
+#: HC
+msgctxt "HC"
+msgid "Health Card Number"
+msgstr ""
+
+#: IND
+msgctxt "IND"
+msgid "Indigenous/Aboriginal"
+msgstr ""
+
+#: IND@codesystem-concept-comments
+msgctxt "IND@codesystem-concept-comments"
+msgid "A number assigned to a member of an indigenous or aboriginal group outside of Canada."
+msgstr ""
+
+#: JHN
+msgctxt "JHN"
+msgid "Jurisdictional health number (Canada)"
+msgstr ""
+
+#: JHN@codesystem-concept-comments
+msgctxt "JHN@codesystem-concept-comments"
+msgid "Class: Insurance\r\n2 uses: a) UK jurisdictional CHI number; b) Canadian provincial health card number:"
+msgstr ""
+
+#: LACSN
+msgctxt "LACSN"
+msgid "Laboratory Accession ID"
+msgstr ""
+
+#: LACSN@codesystem-concept-comments
+msgctxt "LACSN@codesystem-concept-comments"
+msgid "A laboratory accession id is used in the laboratory domain. The concept of accession is used in other domains such as radiology, so the LACSN is used to distinguish a lab accession id from an radiology accession id"
+msgstr ""
+
+#: LANR
+msgctxt "LANR"
+msgid "Lifelong physician number"
+msgstr ""
+
+#: LANR@codesystem-concept-comments
+msgctxt "LANR@codesystem-concept-comments"
+msgid "Lebenslange Arztnummer - for use in German realm."
+msgstr ""
+
+#: LI
+msgctxt "LI"
+msgid "Labor and industries number"
+msgstr ""
+
+#: LN
+msgctxt "LN"
+msgid "License number"
+msgstr ""
+
+#: LR
+msgctxt "LR"
+msgid "Local Registry ID"
+msgstr ""
+
+#: MA
+msgctxt "MA"
+msgid "Patient Medicaid number"
+msgstr ""
+
+#: MA@codesystem-concept-comments
+msgctxt "MA@codesystem-concept-comments"
+msgid "Class: Insurance"
+msgstr ""
+
+#: MB
+msgctxt "MB"
+msgid "Member Number"
+msgstr ""
+
+#: MB@codesystem-concept-comments
+msgctxt "MB@codesystem-concept-comments"
+msgid "An identifier for the insured of an insurance policy (this insured always has a subscriber), usually assigned by the insurance carrier.\r\nUse Case: Person is covered by an insurance policy. This person may or may not be the subscriber of the policy."
+msgstr ""
+
+#: MC
+msgctxt "MC"
+msgid "Patient's Medicare number"
+msgstr ""
+
+#: MC@codesystem-concept-comments
+msgctxt "MC@codesystem-concept-comments"
+msgid "Class: Insurance"
+msgstr ""
+
+#: MCD
+msgctxt "MCD"
+msgid "Practitioner Medicaid number"
+msgstr ""
+
+#: MCD@codesystem-concept-comments
+msgctxt "MCD@codesystem-concept-comments"
+msgid "Class: Insurance"
+msgstr ""
+
+#: MCN
+msgctxt "MCN"
+msgid "Microchip Number"
+msgstr ""
+
+#: MCR
+msgctxt "MCR"
+msgid "Practitioner Medicare number"
+msgstr ""
+
+#: MCR@codesystem-concept-comments
+msgctxt "MCR@codesystem-concept-comments"
+msgid "Class: Insurance"
+msgstr ""
+
+#: MCT
+msgctxt "MCT"
+msgid "Marriage Certificate"
+msgstr ""
+
+#: MCT@codesystem-concept-comments
+msgctxt "MCT@codesystem-concept-comments"
+msgid "A number associated with a document identifying the event of a person's marriage."
+msgstr ""
+
+#: MD
+msgctxt "MD"
+msgid "Medical License number"
+msgstr ""
+
+#: MD@codesystem-concept-comments
+msgctxt "MD@codesystem-concept-comments"
+msgid "An identifier that is unique to a medical doctor within the jurisdiction of a licensing board.\r\nUse Case: These license numbers are sometimes used as identifiers. In some states, the same authority issues all three identifiers, e.g., medical, osteopathic, and physician assistant licenses all issued by one state medical board. For this case, the CX data type requires distinct identifier types to accurately interpret component 1. Additionally, the distinction among these license types is critical in most health care settings (this is not to convey full licensing information, which requires a segment to support all related attributes)."
+msgstr ""
+
+#: MI
+msgctxt "MI"
+msgid "Military ID number"
+msgstr ""
+
+#: MI@codesystem-concept-comments
+msgctxt "MI@codesystem-concept-comments"
+msgid "A number assigned to an individual who has had military duty, but is not currently on active duty. The number is assigned by the DOD or Veterans' Affairs (VA)."
+msgstr ""
+
+#: MR
+msgctxt "MR"
+msgid "Medical record number"
+msgstr ""
+
+#: MR@codesystem-concept-comments
+msgctxt "MR@codesystem-concept-comments"
+msgid "An identifier that is unique to a patient within a set of medical records, not necessarily unique within an application."
+msgstr ""
+
+#: MRT
+msgctxt "MRT"
+msgid "Temporary Medical Record Number"
+msgstr ""
+
+#: MRT@codesystem-concept-comments
+msgctxt "MRT@codesystem-concept-comments"
+msgid "Temporary version of a Medical Record Number\r\nUse Case: An ancillary system that does not normally assign medical record numbers is the first time to register a patient. This ancillary system will generate a temporary medical record number that will only be used until an official medical record number is assigned."
+msgstr ""
+
+#: MS
+msgctxt "MS"
+msgid "MasterCard"
+msgstr ""
+
+#: MS@codesystem-concept-comments
+msgctxt "MS@codesystem-concept-comments"
+msgid "Deprecated and replaced by BC in v 2.5."
+msgstr ""
+
+#: NBSNR
+msgctxt "NBSNR"
+msgid "Secondary physician office number"
+msgstr ""
+
+#: NBSNR@codesystem-concept-comments
+msgctxt "NBSNR@codesystem-concept-comments"
+msgid "Nebenbetriebsstättennummer - for use in the German realm."
+msgstr ""
+
+#: NCT
+msgctxt "NCT"
+msgid "Naturalization Certificate"
+msgstr ""
+
+#: NCT@codesystem-concept-comments
+msgctxt "NCT@codesystem-concept-comments"
+msgid "A number associated with a document identifying a person's retention of citizenship in a particular country."
+msgstr ""
+
+#: NE
+msgctxt "NE"
+msgid "National employer identifier"
+msgstr ""
+
+#: NE@codesystem-concept-comments
+msgctxt "NE@codesystem-concept-comments"
+msgid "In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."
+msgstr ""
+
+#: NH
+msgctxt "NH"
+msgid "National Health Plan Identifier"
+msgstr ""
+
+#: NH@codesystem-concept-comments
+msgctxt "NH@codesystem-concept-comments"
+msgid "Class: Insurance\r\nUsed for the UK NHS national identifier.\r\nIn the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."
+msgstr ""
+
+#: NI
+msgctxt "NI"
+msgid "National unique individual identifier"
+msgstr ""
+
+#: NI@codesystem-concept-comments
+msgctxt "NI@codesystem-concept-comments"
+msgid "Class: Insurance\r\nIn the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."
+msgstr ""
+
+#: NII
+msgctxt "NII"
+msgid "National Insurance Organization Identifier"
+msgstr ""
+
+#: NII@codesystem-concept-comments
+msgctxt "NII@codesystem-concept-comments"
+msgid "Class: Insurance\r\nIn Germany a national identifier for an insurance company. It is printed on the insurance card (health card). It is not to be confused with the health card number itself.\r\nKrankenkassen-ID der KV-Karte"
+msgstr ""
+
+#: NIIP
+msgctxt "NIIP"
+msgid "National Insurance Payor Identifier (Payor)"
+msgstr ""
+
+#: NIIP@codesystem-concept-comments
+msgctxt "NIIP@codesystem-concept-comments"
+msgid "Class: Insurance\r\nIn Germany the insurance identifier addressed as the payor.\r\nKrankenkassen-ID des Rechnungsempfängers\r\nUse case: a subdivision issues the card with their identifier, but the main division is going to pay the invoices."
+msgstr ""
+
+#: NNxxx
+msgctxt "NNxxx"
+msgid "National Person Identifier where the xxx is the ISO table 3166 3-character (alphabetic) country code"
+msgstr ""
+
+#: NP
+msgctxt "NP"
+msgid "Nurse practitioner number"
+msgstr ""
+
+#: NP@codesystem-concept-comments
+msgctxt "NP@codesystem-concept-comments"
+msgid "An identifier that is unique to a nurse practitioner within the jurisdiction of a certifying board."
+msgstr ""
+
+#: NPI
+msgctxt "NPI"
+msgid "National provider identifier"
+msgstr ""
+
+#: NPI@codesystem-concept-comments
+msgctxt "NPI@codesystem-concept-comments"
+msgid "Class: Insurance\r\nIn the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions."
+msgstr ""
+
+#: OBI
+msgctxt "OBI"
+msgid "Observation Instance Identifier"
+msgstr ""
+
+#: OD
+msgctxt "OD"
+msgid "Optometrist license number"
+msgstr ""
+
+#: OD@codesystem-concept-comments
+msgctxt "OD@codesystem-concept-comments"
+msgid "A number that is unique to an individual optometrist within the jurisdiction of the licensing board."
+msgstr ""
+
+#: PA
+msgctxt "PA"
+msgid "Physician Assistant number"
+msgstr ""
+
+#: PA@codesystem-concept-comments
+msgctxt "PA@codesystem-concept-comments"
+msgid "An identifier that is unique to a physician assistant within the jurisdiction of a licensing board"
+msgstr ""
+
+#: PC
+msgctxt "PC"
+msgid "Parole Card"
+msgstr ""
+
+#: PC@codesystem-concept-comments
+msgctxt "PC@codesystem-concept-comments"
+msgid "A number identifying a person on parole."
+msgstr ""
+
+#: PCN
+msgctxt "PCN"
+msgid "Penitentiary/correctional institution Number"
+msgstr ""
+
+#: PCN@codesystem-concept-comments
+msgctxt "PCN@codesystem-concept-comments"
+msgid "A number assigned to individual who is incarcerated."
+msgstr ""
+
+#: PE
+msgctxt "PE"
+msgid "Living Subject Enterprise Number"
+msgstr ""
+
+#: PE@codesystem-concept-comments
+msgctxt "PE@codesystem-concept-comments"
+msgid "An identifier that is unique to a living subject within an enterprise (as identified by the Assigning Authority)."
+msgstr ""
+
+#: PEN
+msgctxt "PEN"
+msgid "Pension Number"
+msgstr ""
+
+#: PHC
+msgctxt "PHC"
+msgid "Public Health Case Identifier"
+msgstr ""
+
+#: PHE
+msgctxt "PHE"
+msgid "Public Health Event Identifier"
+msgstr ""
+
+#: PHO
+msgctxt "PHO"
+msgid "Public Health Official ID"
+msgstr ""
+
+#: PI
+msgctxt "PI"
+msgid "Patient internal identifier"
+msgstr ""
+
+#: PI@codesystem-concept-comments
+msgctxt "PI@codesystem-concept-comments"
+msgid "A number that is unique to a patient within an Assigning Authority."
+msgstr ""
+
+#: PLAC
+msgctxt "PLAC"
+msgid "Placer Identifier"
+msgstr ""
+
+#: PN
+msgctxt "PN"
+msgid "Person number"
+msgstr ""
+
+#: PN@codesystem-concept-comments
+msgctxt "PN@codesystem-concept-comments"
+msgid "A number that is unique to a living subject within an Assigning Authority."
+msgstr ""
+
+#: PNT
+msgctxt "PNT"
+msgid "Temporary Living Subject Number"
+msgstr ""
+
+#: PNT@codesystem-concept-comments
+msgctxt "PNT@codesystem-concept-comments"
+msgid "Temporary version of a Lining Subject Number."
+msgstr ""
+
+#: PPIN
+msgctxt "PPIN"
+msgid "Medicare/CMS Performing Provider Identification Number"
+msgstr ""
+
+#: PPIN@codesystem-concept-comments
+msgctxt "PPIN@codesystem-concept-comments"
+msgid "Class:  Insurance"
+msgstr ""
+
+#: PPN
+msgctxt "PPN"
+msgid "Passport number"
+msgstr ""
+
+#: PPN@codesystem-concept-comments
+msgctxt "PPN@codesystem-concept-comments"
+msgid "A unique number assigned to the document affirming that a person is a citizen of the country. In the US this number is issued only by the State Department."
+msgstr ""
+
+#: PRC
+msgctxt "PRC"
+msgid "Permanent Resident Card Number"
+msgstr ""
+
+#: PRN
+msgctxt "PRN"
+msgid "Provider number"
+msgstr ""
+
+#: PRN@codesystem-concept-comments
+msgctxt "PRN@codesystem-concept-comments"
+msgid "A number that is unique to an individual provider, a provider group or an organization within an Assigning Authority.\r\nUse case: This allows PRN to represent either an individual (a nurse) or a group/organization (orthopedic surgery team)."
+msgstr ""
+
+#: PT
+msgctxt "PT"
+msgid "Patient external identifier"
+msgstr ""
+
+#: QA
+msgctxt "QA"
+msgid "QA number"
+msgstr ""
+
+#: RI
+msgctxt "RI"
+msgid "Resource identifier"
+msgstr ""
+
+#: RI@codesystem-concept-comments
+msgctxt "RI@codesystem-concept-comments"
+msgid "A generalized resource identifier.\r\nUse Case: An identifier type is needed to accommodate what are commonly known as resources. The resources can include human (e.g. a respiratory therapist), non-human (e.g., a companion animal), inanimate object (e.g., an exam room), organization (e.g., diabetic education class) or any other physical or logical entity."
+msgstr ""
+
+#: RN
+msgctxt "RN"
+msgid "Registered Nurse Number"
+msgstr ""
+
+#: RN@codesystem-concept-comments
+msgctxt "RN@codesystem-concept-comments"
+msgid "An identifier that is unique to a registered nurse within the jurisdiction of the licensing board."
+msgstr ""
+
+#: RPH
+msgctxt "RPH"
+msgid "Pharmacist license number"
+msgstr ""
+
+#: RPH@codesystem-concept-comments
+msgctxt "RPH@codesystem-concept-comments"
+msgid "An identifier that is unique to a pharmacist within the jurisdiction of the licensing board."
+msgstr ""
+
+#: RR
+msgctxt "RR"
+msgid "Railroad Retirement number"
+msgstr ""
+
+#: RR@codesystem-concept-comments
+msgctxt "RR@codesystem-concept-comments"
+msgid "An identifier for an individual enrolled with the Railroad Retirement Administration.  Analogous to, but distinct from, a Social Security Number"
+msgstr ""
+
+#: RRI
+msgctxt "RRI"
+msgid "Regional registry ID"
+msgstr ""
+
+#: RRP
+msgctxt "RRP"
+msgid "Railroad Retirement Provider"
+msgstr ""
+
+#: RRP@codesystem-concept-comments
+msgctxt "RRP@codesystem-concept-comments"
+msgid "Class:  Insurance"
+msgstr ""
+
+#: SB
+msgctxt "SB"
+msgid "Social Beneficiary Identifier"
+msgstr ""
+
+#: SID
+msgctxt "SID"
+msgid "Specimen ID"
+msgstr ""
+
+#: SID@codesystem-concept-comments
+msgctxt "SID@codesystem-concept-comments"
+msgid "Identifier for a specimen. Used when it is not known if the specimen ID is a unique specimen ID (USID) or an ancestor ID (ASID)."
+msgstr ""
+
+#: SL
+msgctxt "SL"
+msgid "State license"
+msgstr ""
+
+#: SN
+msgctxt "SN"
+msgid "Subscriber Number"
+msgstr ""
+
+#: SN@codesystem-concept-comments
+msgctxt "SN@codesystem-concept-comments"
+msgid "Class: Insurance\r\nAn identifier for a subscriber of an insurance policy which is unique for, and usually assigned by, the insurance carrier.\r\nUse Case: A person is the subscriber of an insurance policy. The person’s family may be plan members, but are not the subscriber."
+msgstr ""
+
+#: SNBSN
+msgctxt "SNBSN"
+msgid "State assigned NDBS card Identifier"
+msgstr ""
+
+#: SNO
+msgctxt "SNO"
+msgid "Serial Number"
+msgstr ""
+
+#: SP
+msgctxt "SP"
+msgid "Study Permit"
+msgstr ""
+
+#: SP@codesystem-concept-comments
+msgctxt "SP@codesystem-concept-comments"
+msgid "A number associated with a permit identifying a person who is a resident of a jurisdiction for the purpose of education."
+msgstr ""
+
+#: SR
+msgctxt "SR"
+msgid "State registry ID"
+msgstr ""
+
+#: SS
+msgctxt "SS"
+msgid "Social Security number"
+msgstr ""
+
+#: STN
+msgctxt "STN"
+msgid "Shipment Tracking Number"
+msgstr ""
+
+#: TAX
+msgctxt "TAX"
+msgid "Tax ID number"
+msgstr ""
+
+#: TN
+msgctxt "TN"
+msgid "Treaty Number/ (Canada)"
+msgstr ""
+
+#: TN@codesystem-concept-comments
+msgctxt "TN@codesystem-concept-comments"
+msgid "A number assigned to a member of an indigenous group in Canada.\r\nUse Case: First Nation."
+msgstr ""
+
+#: TPR
+msgctxt "TPR"
+msgid "Temporary Permanent Resident (Canada)"
+msgstr ""
+
+#: TPR@codesystem-concept-comments
+msgctxt "TPR@codesystem-concept-comments"
+msgid "A number associated with a document identifying a person's temporary permanent resident status."
+msgstr ""
+
+#: TRL
+msgctxt "TRL"
+msgid "Training License Number"
+msgstr ""
+
+#: U
+msgctxt "U"
+msgid "Unspecified identifier"
+msgstr ""
+
+#: UDI
+msgctxt "UDI"
+msgid "Universal Device Identifier"
+msgstr ""
+
+#: UPIN
+msgctxt "UPIN"
+msgid "Medicare/CMS (formerly HCFA)'s Universal Physician Identification numbers"
+msgstr ""
+
+#: UPIN@codesystem-concept-comments
+msgctxt "UPIN@codesystem-concept-comments"
+msgid "Class: Insurance\r\nAn identifier for a provider within the CMS/Medicare program.  A globally unique identifier for the provider in the Medicare program."
+msgstr ""
+
+#: USID
+msgctxt "USID"
+msgid "Unique Specimen ID"
+msgstr ""
+
+#: USID@codesystem-concept-comments
+msgctxt "USID@codesystem-concept-comments"
+msgid "A unique identifier for a specimen."
+msgstr ""
+
+#: VN
+msgctxt "VN"
+msgid "Visit number"
+msgstr ""
+
+#: VP
+msgctxt "VP"
+msgid "Visitor Permit"
+msgstr ""
+
+#: VP@codesystem-concept-comments
+msgctxt "VP@codesystem-concept-comments"
+msgid "A number associated with a document identifying a person as a visitor of a jurisdiction or country."
+msgstr ""
+
+#: VS
+msgctxt "VS"
+msgid "VISA"
+msgstr ""
+
+#: VS@codesystem-concept-comments
+msgctxt "VS@codesystem-concept-comments"
+msgid "Deprecated and replaced by BC in v 2.5."
+msgstr ""
+
+#: WC
+msgctxt "WC"
+msgid "WIC identifier"
+msgstr ""
+
+#: WCN
+msgctxt "WCN"
+msgid "Workers' Comp Number"
+msgstr ""
+
+#: WP
+msgctxt "WP"
+msgid "Work Permit"
+msgstr ""
+
+#: WP@codesystem-concept-comments
+msgctxt "WP@codesystem-concept-comments"
+msgid "A number associated with a permit for a person who is granted permission to work in a country for a specified time period."
+msgstr ""
+
+#: XV
+msgctxt "XV"
+msgid "Health Plan Identifier"
+msgstr ""
+
+#: XX
+msgctxt "XX"
+msgid "Organization identifier"
+msgstr ""

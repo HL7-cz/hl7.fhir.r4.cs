@@ -1,0 +1,242 @@
+{
+  "id" : "CodeSystem-v2-0301",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CAP",
+      "source" : "College of American Pathologist Accreditation Number",
+      "target" : ""
+    },
+    {
+      "id" : "CAP@definition",
+      "source" : "Allows for the ability to designate organization identifier as a \"CAP\" assigned number (for labs)",
+      "target" : null
+    },
+    {
+      "id" : "CLIA",
+      "source" : "Clinical Laboratory Improvement Amendments",
+      "target" : ""
+    },
+    {
+      "id" : "CLIA@definition",
+      "source" : "Clinical Laboratory Improvement Amendments. Allows for the ability to designate organization identifier as a \"CLIA\" assigned number (for labs)",
+      "target" : null
+    },
+    {
+      "id" : "CLIP",
+      "source" : "Clinical laboratory Improvement Program",
+      "target" : ""
+    },
+    {
+      "id" : "CLIP@definition",
+      "source" : "Clinical laboratory Improvement Program. Allows for the ability to designate organization identifier as a \"CLIP\" assigned number (for labs).Â  Used by US Department of Defense.",
+      "target" : null
+    },
+    {
+      "id" : "DNS",
+      "source" : "Domain Name System",
+      "target" : ""
+    },
+    {
+      "id" : "DNS@definition",
+      "source" : "An Internet host name, in accordance with RFC 1035; or an IP address. Either in ASCII or as integers, with periods between components (\"dotted\" notation).",
+      "target" : null
+    },
+    {
+      "id" : "EUI64",
+      "source" : "IEEE 64-bit Extended Unique Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "EUI64@definition",
+      "source" : "IEEE 64-bit Extended Unique Identifier is comprised of a  24-bit company identifier and a 40-bit instance identifier.  The value shall be formatted as 16 ASCII HEX digits, for example, “AABBCC1122334455”.  The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique.  The 40-bit extensions are assigned by manufacturers.  This identifier is often used in equipment interfaces (e.g., “MAC” address format for IPv4 & IPv6).  [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.html for a detailed explanation of the format.]",
+      "target" : null
+    },
+    {
+      "id" : "GUID",
+      "source" : "globally unique identifier",
+      "target" : ""
+    },
+    {
+      "id" : "GUID@definition",
+      "source" : "Same as UUID.",
+      "target" : null
+    },
+    {
+      "id" : "HCD",
+      "source" : "CEN Healthcare Coding Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "HCD@definition",
+      "source" : "The CEN Healthcare Coding Scheme Designator",
+      "target" : null
+    },
+    {
+      "id" : "HL7",
+      "source" : "HL7 registration schemes",
+      "target" : ""
+    },
+    {
+      "id" : "HL7@definition",
+      "source" : "HL7 registration schemes",
+      "target" : null
+    },
+    {
+      "id" : "ISO",
+      "source" : "ISO Object Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "ISO@definition",
+      "source" : "An International Standards Organization Object Identifier (OID), in accordance with ISO/IEC 8824.  Formatted as decimal digits separated by periods; recommended limit of 64 characters",
+      "target" : null
+    },
+    {
+      "id" : "L",
+      "source" : "Local",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "These are reserved for locally defined coding schemes.",
+      "target" : null
+    },
+    {
+      "id" : "L,M,N",
+      "source" : "Local",
+      "target" : ""
+    },
+    {
+      "id" : "L,M,N@definition",
+      "source" : "These are reserved for locally defined coding schemes.",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "Local",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "These are reserved for locally defined coding schemes.",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Local",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "These are reserved for locally defined coding schemes.",
+      "target" : null
+    },
+    {
+      "id" : "NPI",
+      "source" : "US National Provider Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NPI@definition",
+      "source" : "Allows for the ability to designate organization identifier as a \"NPI\" assigned number (lab, any medical provider, can be a person or an organization)",
+      "target" : null
+    },
+    {
+      "id" : "Random",
+      "source" : "Random",
+      "target" : ""
+    },
+    {
+      "id" : "Random@definition",
+      "source" : "Usually a base64 encoded string of random bits.<p>Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers",
+      "target" : null
+    },
+    {
+      "id" : "URI",
+      "source" : "Uniform Resource Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "URI@definition",
+      "source" : "Uniform Resource Identifier",
+      "target" : null
+    },
+    {
+      "id" : "UUID",
+      "source" : "Universal Unique Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "UUID@definition",
+      "source" : "The DCE Universal Unique Identifier, in accordance with RFC 4122. Recommended format is 32 hexadecimal digits separated by hyphens, in the digit grouping 8-4-4-4-12",
+      "target" : null
+    },
+    {
+      "id" : "x400",
+      "source" : "X.400 MHS identifier",
+      "target" : ""
+    },
+    {
+      "id" : "x400@definition",
+      "source" : "An X.400 MHS identifier. Recommended format is in accordance with RFC 1649",
+      "target" : null
+    },
+    {
+      "id" : "x500",
+      "source" : "X500 directory Name",
+      "target" : ""
+    },
+    {
+      "id" : "x500@definition",
+      "source" : "An X.500 directory name",
+      "target" : null
+    },
+    {
+      "id" : "!!EUI64@codesystem-concept-comments",
+      "source" : "OUI-24 values are administered by the IEEE Registration Authority.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GUID@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v2.7; use UUID instead",
+      "target" : ""
+    },
+    {
+      "id" : "!!HCD@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v2.7; does not identify Assigning Authorities",
+      "target" : ""
+    },
+    {
+      "id" : "!!HL7@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v2.7; HL7 assigns ISO OIDs for Assigning Authorities",
+      "target" : ""
+    },
+    {
+      "id" : "!!L@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v 2.8",
+      "target" : ""
+    },
+    {
+      "id" : "!!L,M,N@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v 2.8",
+      "target" : ""
+    },
+    {
+      "id" : "!!M@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v 2.8",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v 2.8",
+      "target" : ""
+    },
+    {
+      "id" : "!!Random@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ActRelationshipSplit" original="Resource CodeSystem-v3-ActRelationshipSplit" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="E1">
+        <source>exclusive try once</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="E1@definition">
+        <source>The pre-condition associated with the branch is evaluated once and if true the branch may be entered. All other exclusive branches compete with each other and only one will be selected. This implements a COND, IF and CASE conditionals, or &quot;XOR-split.&quot; The order in which the branches are considered may be specified in the priorityNumber attribute.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="EW">
+        <source>exclusive wait</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="EW@definition">
+        <source>A branch is selected as soon as the pre-condition associated with the branch evaluates to true. If the condition is false, the branch may be entered later, when the condition turns true. All other exclusive branches compete with each other and only one will be selected. Each waiting branch executes in parallel with the default join code wait (see below). The order in which the branches are considered may be specified in the Service\_relationship.priority\_nmb.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="I1">
+        <source>inclusive try once</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="I1@definition">
+        <source>A branch is executed if its associated preconditions permit. If associated preconditions do not permit, the branch is dropped. Inclusive branches are not suppressed and do not suppress other branches.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="IW">
+        <source>inclusive wait</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="IW@definition">
+        <source>A branch is executed as soon as its associated conditions permit. If the condition is false, the branch may be entered later, when the condition turns true. Inclusive branches are not suppressed and do not suppress other branches. Each waiting branch executes in parallel with the default join code wait (see below).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="!!EW@definition">
+        <source>A branch is selected as soon as the pre-condition associated with the branch evaluates to true.  If the condition is false, the branch may be entered later, when the condition turns true.  All other exclusive branches compete with each other and only one will be selected.  Each waiting branch executes in parallel with the default join code wait  (see below). The order in which the branches are considered may be specified in the Service_relationship.priority_nmb.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="!!I1@definition">
+        <source>A branch is executed if its associated preconditions permit. If associated preconditions do not permit, the branch is dropped.  Inclusive branches are not suppressed and do not suppress other branches.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSplit" resname="!!IW@definition">
+        <source>A branch is executed as soon as its associated conditions permit.  If the condition is false, the branch may be entered later, when the condition turns true.  Inclusive branches are not suppressed and do not suppress other branches.  Each waiting branch executes in parallel with the default join code wait  (see below).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

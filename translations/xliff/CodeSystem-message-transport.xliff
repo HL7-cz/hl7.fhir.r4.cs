@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-message-transport" original="Resource CodeSystem-message-transport" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-message-transport" resname="http">
+        <source>HTTP</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-transport" resname="http@definition">
+        <source>The application sends or receives messages using HTTP POST (may be over http: or https:).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-transport" resname="ftp">
+        <source>FTP</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-transport" resname="ftp@definition">
+        <source>The application sends or receives messages using File Transfer Protocol.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-transport" resname="mllp">
+        <source>MLLP</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-transport" resname="mllp@definition">
+        <source>The application sends or receives messages using HL7's Minimal Lower Level Protocol.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

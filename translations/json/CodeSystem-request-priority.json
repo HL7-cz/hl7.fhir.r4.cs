@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-request-priority",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "routine",
+      "source" : "Routine",
+      "target" : ""
+    },
+    {
+      "id" : "routine@definition",
+      "source" : "The request has normal priority.",
+      "target" : ""
+    },
+    {
+      "id" : "urgent",
+      "source" : "Urgent",
+      "target" : ""
+    },
+    {
+      "id" : "urgent@definition",
+      "source" : "The request should be actioned promptly - higher priority than routine.",
+      "target" : ""
+    },
+    {
+      "id" : "asap",
+      "source" : "ASAP",
+      "target" : ""
+    },
+    {
+      "id" : "asap@definition",
+      "source" : "The request should be actioned as soon as possible - higher priority than urgent.",
+      "target" : ""
+    },
+    {
+      "id" : "stat",
+      "source" : "STAT",
+      "target" : ""
+    },
+    {
+      "id" : "stat@definition",
+      "source" : "The request should be actioned immediately - highest possible priority.  E.g. an emergency.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-udi-entry-type" original="Resource CodeSystem-udi-entry-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="barcode">
+        <source>Barcode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="barcode@definition">
+        <source>a barcodescanner captured the data from the device label.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="rfid">
+        <source>RFID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="rfid@definition">
+        <source>An RFID chip reader captured the data from the device label.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="manual">
+        <source>Manual</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="manual@definition">
+        <source>The data was read from the label by a person and manually entered. (e.g.  via a keyboard).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="card">
+        <source>Card</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="card@definition">
+        <source>The data originated from a patient's implant card and was read by an operator.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="self-reported">
+        <source>Self Reported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="self-reported@definition">
+        <source>The data originated from a patient source and was not directly scanned or read from a label or card.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-udi-entry-type" resname="unknown@definition">
+        <source>The method of data capture has not been determined.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

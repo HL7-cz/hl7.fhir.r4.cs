@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-devicealert-presence",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "on",
+      "source" : "On",
+      "target" : ""
+    },
+    {
+      "id" : "on@definition",
+      "source" : "The signal is annunciated due to the presence of the alert condition",
+      "target" : ""
+    },
+    {
+      "id" : "latched",
+      "source" : "Latched",
+      "target" : ""
+    },
+    {
+      "id" : "latched@definition",
+      "source" : "The signal is annunciated after the alert condition is no longer present, until it is stopped by deliberate operator action",
+      "target" : ""
+    },
+    {
+      "id" : "off",
+      "source" : "Off",
+      "target" : ""
+    },
+    {
+      "id" : "off@definition",
+      "source" : "The signal is not being annunciated and the alert condition is no longer present",
+      "target" : ""
+    },
+    {
+      "id" : "ack",
+      "source" : "Acknowledged",
+      "target" : ""
+    },
+    {
+      "id" : "ack@definition",
+      "source" : "The signal is no longer annunciated having been stopped by deliberate operator action although the alert condition is still present",
+      "target" : ""
+    }]
+  }]
+}

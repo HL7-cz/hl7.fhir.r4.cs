@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-Sequencing",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Ascending",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Ascending sequence order.",
+      "target" : ""
+    },
+    {
+      "id" : "D",
+      "source" : "Descending",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Descending sequence order.",
+      "target" : ""
+    },
+    {
+      "id" : "N",
+      "source" : "None",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No enforced sequence order.",
+      "target" : ""
+    }]
+  }]
+}

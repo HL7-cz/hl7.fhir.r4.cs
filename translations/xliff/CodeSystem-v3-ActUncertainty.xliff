@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ActUncertainty" original="Resource CodeSystem-v3-ActUncertainty" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ActUncertainty" resname="N">
+        <source>stated with no assertion of uncertainty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActUncertainty" resname="N@definition">
+        <source>Specifies that the act statement is made without explicit tagging of uncertainty. This is the normal statement, meaning that it is not free of errors and uncertainty may still exist.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActUncertainty" resname="U">
+        <source>stated with uncertainty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActUncertainty" resname="U@definition">
+        <source>Specifies that the originator of the Act statement does not have full confidence in the applicability (i.e., in event mood: factual truth) of the statement.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

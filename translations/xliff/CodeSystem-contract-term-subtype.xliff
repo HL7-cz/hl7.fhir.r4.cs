@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-contract-term-subtype" original="Resource CodeSystem-contract-term-subtype" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-contract-term-subtype" resname="condition">
+        <source>Condition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-term-subtype" resname="condition@definition">
+        <source>Terms that go to the very root of a contract.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-term-subtype" resname="warranty">
+        <source>Warranty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-term-subtype" resname="warranty@definition">
+        <source>Less imperative than a condition, so the contract will survive a breach</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-term-subtype" resname="innominate">
+        <source>Innominate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-term-subtype" resname="innominate@definition">
+        <source>Breach of which might or might not go to the root of the contract depending upon the nature of the breach</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

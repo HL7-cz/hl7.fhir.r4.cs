@@ -1,0 +1,178 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: read
+msgctxt "read"
+msgid "read"
+msgstr ""
+
+#: read@definition
+msgctxt "read@definition"
+msgid "Read the current state of the resource."
+msgstr ""
+
+#: vread
+msgctxt "vread"
+msgid "vread"
+msgstr ""
+
+#: vread@definition
+msgctxt "vread@definition"
+msgid "Read the state of a specific version of the resource."
+msgstr ""
+
+#: update
+msgctxt "update"
+msgid "update"
+msgstr ""
+
+#: update@definition
+msgctxt "update@definition"
+msgid "Update an existing resource by its id (or create it if it is new)."
+msgstr ""
+
+#: patch
+msgctxt "patch"
+msgid "patch"
+msgstr ""
+
+#: patch@definition
+msgctxt "patch@definition"
+msgid "Update an existing resource by posting a set of changes to it."
+msgstr ""
+
+#: delete
+msgctxt "delete"
+msgid "delete"
+msgstr ""
+
+#: delete@definition
+msgctxt "delete@definition"
+msgid "Delete a resource."
+msgstr ""
+
+#: history
+msgctxt "history"
+msgid "history"
+msgstr ""
+
+#: history@definition
+msgctxt "history@definition"
+msgid "Retrieve the change history for a particular resource, type of resource, or the entire system."
+msgstr ""
+
+#: history-instance
+msgctxt "history-instance"
+msgid "history-instance"
+msgstr ""
+
+#: history-instance@definition
+msgctxt "history-instance@definition"
+msgid "Retrieve the change history for a particular resource."
+msgstr ""
+
+#: history-type
+msgctxt "history-type"
+msgid "history-type"
+msgstr ""
+
+#: history-type@definition
+msgctxt "history-type@definition"
+msgid "Retrieve the change history for all resources of a particular type."
+msgstr ""
+
+#: history-system
+msgctxt "history-system"
+msgid "history-system"
+msgstr ""
+
+#: history-system@definition
+msgctxt "history-system@definition"
+msgid "Retrieve the change history for all resources on a system."
+msgstr ""
+
+#: create
+msgctxt "create"
+msgid "create"
+msgstr ""
+
+#: create@definition
+msgctxt "create@definition"
+msgid "Create a new resource with a server assigned id."
+msgstr ""
+
+#: search
+msgctxt "search"
+msgid "search"
+msgstr ""
+
+#: search@definition
+msgctxt "search@definition"
+msgid "Search a resource type or all resources based on some filter criteria."
+msgstr ""
+
+#: search-type
+msgctxt "search-type"
+msgid "search-type"
+msgstr ""
+
+#: search-type@definition
+msgctxt "search-type@definition"
+msgid "Search all resources of the specified type based on some filter criteria."
+msgstr ""
+
+#: search-system
+msgctxt "search-system"
+msgid "search-system"
+msgstr ""
+
+#: search-system@definition
+msgctxt "search-system@definition"
+msgid "Search all resources based on some filter criteria."
+msgstr ""
+
+#: capabilities
+msgctxt "capabilities"
+msgid "capabilities"
+msgstr ""
+
+#: capabilities@definition
+msgctxt "capabilities@definition"
+msgid "Get a Capability Statement for the system."
+msgstr ""
+
+#: transaction
+msgctxt "transaction"
+msgid "transaction"
+msgstr ""
+
+#: transaction@definition
+msgctxt "transaction@definition"
+msgid "Update, create or delete a set of resources as a single transaction."
+msgstr ""
+
+#: batch
+msgctxt "batch"
+msgid "batch"
+msgstr ""
+
+#: batch@definition
+msgctxt "batch@definition"
+msgid "perform a set of a separate interactions in a single http operation"
+msgstr ""
+
+#: operation
+msgctxt "operation"
+msgid "operation"
+msgstr ""
+
+#: operation@definition
+msgctxt "operation@definition"
+msgid "Perform an operation as defined by an OperationDefinition."
+msgstr ""

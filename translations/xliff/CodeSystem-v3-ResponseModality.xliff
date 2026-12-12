@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ResponseModality" original="Resource CodeSystem-v3-ResponseModality" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ResponseModality" resname="B">
+        <source>Batch</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseModality" resname="B@definition">
+        <source>Query response to be sent as an HL7 Batch.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseModality" resname="R">
+        <source>Real Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseModality" resname="R@definition">
+        <source>Query response to occur in real time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseModality" resname="T">
+        <source>Bolus</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseModality" resname="T@definition">
+        <source>Query response to sent as a series of responses at the same time without the use of batch formatting.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

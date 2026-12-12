@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: AA
+msgctxt "AA"
+msgid "Application Acknowledgement Accept"
+msgstr ""
+
+#: AA@definition
+msgctxt "AA@definition"
+msgid "Receiving application successfully processed message."
+msgstr ""
+
+#: AE
+msgctxt "AE"
+msgid "Application Acknowledgement Error"
+msgstr ""
+
+#: AE@definition
+msgctxt "AE@definition"
+msgid "Receiving application found error in processing message.  Sending error response with additional error detail information."
+msgstr ""
+
+#: AR
+msgctxt "AR"
+msgid "Application Acknowledgement Reject"
+msgstr ""
+
+#: AR@definition
+msgctxt "AR@definition"
+msgid "Receiving application failed to process message for reason unrelated to content or format.  Original message sender must decide on whether to automatically send message again."
+msgstr ""
+
+#: CA
+msgctxt "CA"
+msgid "Accept Acknowledgement Commit Accept"
+msgstr ""
+
+#: CA@definition
+msgctxt "CA@definition"
+msgid "Receiving message handling service accepts responsibility for passing message onto receiving application."
+msgstr ""
+
+#: CE
+msgctxt "CE"
+msgid "Accept Acknowledgement Commit Error"
+msgstr ""
+
+#: CE@definition
+msgctxt "CE@definition"
+msgid "Receiving message handling service cannot accept message for any other reason (e.g. message sequence number, etc.)."
+msgstr ""
+
+#: CR
+msgctxt "CR"
+msgid "Accept Acknowledgement Commit Reject"
+msgstr ""
+
+#: CR@definition
+msgctxt "CR@definition"
+msgid "Receiving message handling service rejects message if interaction identifier, version or processing mode is incompatible with known receiving application role information."
+msgstr ""

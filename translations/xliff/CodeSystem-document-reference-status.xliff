@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-document-reference-status" original="Resource CodeSystem-document-reference-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-document-reference-status" resname="current">
+        <source>Current</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-document-reference-status" resname="current@definition">
+        <source>This is the current reference for this document.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-document-reference-status" resname="superseded">
+        <source>Superseded</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-document-reference-status" resname="superseded@definition">
+        <source>This reference has been superseded by another reference.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-document-reference-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-document-reference-status" resname="entered-in-error@definition">
+        <source>This reference was created in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,193 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: A
+msgctxt "A"
+msgid "Ante (before)"
+msgstr ""
+
+#: BID
+msgctxt "BID"
+msgid "twice a day at institution-specified times"
+msgstr ""
+
+#: BID@codesystem-concept-comments
+msgctxt "BID@codesystem-concept-comments"
+msgid "(e.g., 9AM-4PM)"
+msgstr ""
+
+#: C
+msgctxt "C"
+msgid "service is provided continuously between start time and stop time"
+msgstr ""
+
+#: D
+msgctxt "D"
+msgid "Cibus Diurnus (lunch)"
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "Inter"
+msgstr ""
+
+#: I@codesystem-concept-comments
+msgctxt "I@codesystem-concept-comments"
+msgid "(e.g., between this meal and the next, between dinner and sleep"
+msgstr ""
+
+#: M
+msgctxt "M"
+msgid "Cibus Matutinus (breakfast)"
+msgstr ""
+
+#: Meal Related Timings
+msgctxt "Meal Related Timings"
+msgid "<timing>C (\"cum\")<meal>"
+msgstr ""
+
+#: Once
+msgctxt "Once"
+msgid "one time only."
+msgstr ""
+
+#: Once@codesystem-concept-comments
+msgctxt "Once@codesystem-concept-comments"
+msgid "This is also the default when this component is null."
+msgstr ""
+
+#: P
+msgctxt "P"
+msgid "Post (after)"
+msgstr ""
+
+#: PRN
+msgctxt "PRN"
+msgid "given as needed"
+msgstr ""
+
+#: PRNxxx
+msgctxt "PRNxxx"
+msgid "where xxx is some frequency code"
+msgstr ""
+
+#: PRNxxx@codesystem-concept-comments
+msgctxt "PRNxxx@codesystem-concept-comments"
+msgid "(e.g., PRNQ6H); given as needed over the frequency period."
+msgstr ""
+
+#: Q<integer>D
+msgctxt "Q<integer>D"
+msgid "every <integer> days"
+msgstr ""
+
+#: Q<integer>H
+msgctxt "Q<integer>H"
+msgid "every <integer> hours"
+msgstr ""
+
+#: Q<integer>J<day#>
+msgctxt "Q<integer>J<day#>"
+msgid "repeats on a particular day of the week,"
+msgstr ""
+
+#: Q<integer>J<day#>@codesystem-concept-comments
+msgctxt "Q<integer>J<day#>@codesystem-concept-comments"
+msgid "From the French jour (day). If <integer> is missing, the repeat rate is assumed to be 1. Day numbers are counted from 1=Monday to 7=Sunday. So Q2J2 means every second Tuesday; Q1J6 means every Saturday."
+msgstr ""
+
+#: Q<integer>L
+msgctxt "Q<integer>L"
+msgid "every <integer> months (Lunar cycle)"
+msgstr ""
+
+#: Q<integer>M
+msgctxt "Q<integer>M"
+msgid "every <integer> minutes"
+msgstr ""
+
+#: Q<integer>S
+msgctxt "Q<integer>S"
+msgid "every <integer> seconds"
+msgstr ""
+
+#: Q<integer>W
+msgctxt "Q<integer>W"
+msgid "every <integer> weeks"
+msgstr ""
+
+#: QAM
+msgctxt "QAM"
+msgid "in the morning at institution-specified time"
+msgstr ""
+
+#: QHS
+msgctxt "QHS"
+msgid "every day before the hour of sleep"
+msgstr ""
+
+#: QID
+msgctxt "QID"
+msgid "four times a day at institution-specified times"
+msgstr ""
+
+#: QID@codesystem-concept-comments
+msgctxt "QID@codesystem-concept-comments"
+msgid "(e.g., 9AM-11AM-4PM-9PM)"
+msgstr ""
+
+#: QOD
+msgctxt "QOD"
+msgid "every other day"
+msgstr ""
+
+#: QOD@codesystem-concept-comments
+msgctxt "QOD@codesystem-concept-comments"
+msgid "(same as Q2D)"
+msgstr ""
+
+#: QPM
+msgctxt "QPM"
+msgid "in the evening at institution-specified time"
+msgstr ""
+
+#: QSHIFT
+msgctxt "QSHIFT"
+msgid "during each of three eight-hour shifts at institution-specified times"
+msgstr ""
+
+#: TID
+msgctxt "TID"
+msgid "three times a day at institution-specified times"
+msgstr ""
+
+#: TID@codesystem-concept-comments
+msgctxt "TID@codesystem-concept-comments"
+msgid "(e.g., 9AM-4PM-9PM)"
+msgstr ""
+
+#: U <spec>
+msgctxt "U <spec>"
+msgid "for future use, where <spec> is an interval specification as defined by the UNIX cron specification."
+msgstr ""
+
+#: V
+msgctxt "V"
+msgid "Cibus Vespertinus (dinner)"
+msgstr ""
+
+#: xID
+msgctxt "xID"
+msgid "\"X\" times per day at institution-specified times, where X is a numeral 5 or greater."
+msgstr ""
+
+#: xID@codesystem-concept-comments
+msgctxt "xID@codesystem-concept-comments"
+msgid "(e.g., 5ID=five times per day; 8ID=8 times per day)"
+msgstr ""

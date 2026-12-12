@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-insuranceplan-plan-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "platinum",
+      "source" : "Platinum-QHP",
+      "target" : ""
+    },
+    {
+      "id" : "platinum@definition",
+      "source" : "Plan with highest monthly premium and lowest costs when you need care. A Qualified Health Plan with the highest monthly premiums and smallest out-of-pocket costs for the member in comparison to other metal-category plans.",
+      "target" : ""
+    },
+    {
+      "id" : "gold",
+      "source" : "Gold-QHP",
+      "target" : ""
+    },
+    {
+      "id" : "gold@definition",
+      "source" : "Plan with high monthly premium and low costs when you need care. A Qualified Health Plan with the higher monthly premiums and smaller out-of-pocket costs for the member in comparison to other metal-category plans.",
+      "target" : ""
+    },
+    {
+      "id" : "silver",
+      "source" : "Silver-QHP",
+      "target" : ""
+    },
+    {
+      "id" : "silver@definition",
+      "source" : "Plan with moderate monthly premium and moderate costs when you need care. A Qualified Health Plan with the lower monthly premiums and larger out-of-pocket costs for the member in comparison to other metal-category plans.",
+      "target" : ""
+    },
+    {
+      "id" : "bronze",
+      "source" : "Bronze-QHP",
+      "target" : ""
+    },
+    {
+      "id" : "bronze@definition",
+      "source" : "Plan with lowest monthly premium and highest costs when you need care. A Qualified Health Plan with the lowest monthly premiums and largest out-of-pocket costs for the member in comparison to other metal-category plans.",
+      "target" : ""
+    },
+    {
+      "id" : "catastrophic",
+      "source" : "Catastrophic-QHP",
+      "target" : ""
+    },
+    {
+      "id" : "catastrophic@definition",
+      "source" : "A plan with low monthly premiums and very high deductibles and are available only to those under 30 or with certain special exemptions.",
+      "target" : ""
+    },
+    {
+      "id" : "lowdeductible",
+      "source" : "Low Deductible",
+      "target" : ""
+    },
+    {
+      "id" : "lowdeductible@definition",
+      "source" : "A plan that requires the insured to pay out of pocket a smaller proportion of incurred health care costs than a traditional insurance plan.",
+      "target" : ""
+    },
+    {
+      "id" : "highdeductible",
+      "source" : "High Deductible",
+      "target" : ""
+    },
+    {
+      "id" : "highdeductible@definition",
+      "source" : "A plan that requires the insured to pay out of pocket a larger proportion of incurred health care costs than a traditional insurance plan.",
+      "target" : ""
+    },
+    {
+      "id" : "catastrophicplan",
+      "source" : "Catastrophic Plan",
+      "target" : ""
+    },
+    {
+      "id" : "catastrophicplan@definition",
+      "source" : "A plan that requires the insured to pay out of pocket a much larger proportion of incurred health care costs than a traditional insurance plan.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-composition-status" original="Resource CodeSystem-composition-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-composition-status" resname="preliminary">
+        <source>Preliminary</source>
+        <target>předběžný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="preliminary@definition">
+        <source>This is a preliminary composition or document (also known as initial or interim). The content may be incomplete or unverified.</source>
+        <target>Předběžná kompozice nebo dokument (též počáteční či průběžný). Obsah může být neúplný nebo neověřený.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="final">
+        <source>Final</source>
+        <target>konečný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="final@definition">
+        <source>This version of the composition is complete and verified by an appropriate person and no further work is planned. Any subsequent updates would be on a new version of the composition.</source>
+        <target>Tato verze kompozice je úplná a ověřená příslušnou osobou. Další úpravy této verze se nepředpokládají. Jakékoli následné změny budou součástí nové verze kompozice.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="amended">
+        <source>Amended</source>
+        <target>upravený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="amended@definition">
+        <source>The composition content or the referenced resources have been modified (edited or added to) subsequent to being released as &quot;final&quot; and the composition is complete and verified by an authorized person.</source>
+        <target>Obsah kompozice nebo odkazované zdroje byly po vydání ve stavu „konečný“ upraveny či doplněny. Kompozice je úplná a ověřená oprávněnou osobou.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-status" resname="entered-in-error@definition">
+        <source>The composition or document was originally created/issued in error, and this is an amendment that marks that the entire series should not be considered as valid.</source>
+        <target>Kompozice nebo dokument byly původně vytvořeny či vydány omylem. Tato změna označuje celou řadu jejich verzí za neplatnou.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-ActInvoiceElementModifier",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "EFORM",
+      "source" : "Electronic Form To Follow",
+      "target" : ""
+    },
+    {
+      "id" : "EFORM@definition",
+      "source" : "Electronic form with supporting information to follow.",
+      "target" : ""
+    },
+    {
+      "id" : "FAX",
+      "source" : "Fax To Follow",
+      "target" : ""
+    },
+    {
+      "id" : "FAX@definition",
+      "source" : "Fax with supporting information to follow.",
+      "target" : ""
+    },
+    {
+      "id" : "LINV",
+      "source" : "Last Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "LINV@definition",
+      "source" : "Represents the last invoice from the perspective of the provider.",
+      "target" : ""
+    },
+    {
+      "id" : "PAPER",
+      "source" : "Paper Documentation To Follow",
+      "target" : ""
+    },
+    {
+      "id" : "PAPER@definition",
+      "source" : "Paper documentation (or other physical format) with supporting information to follow.",
+      "target" : ""
+    }]
+  }]
+}

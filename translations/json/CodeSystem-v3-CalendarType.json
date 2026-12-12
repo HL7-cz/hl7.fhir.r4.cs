@@ -1,0 +1,23 @@
+{
+  "id" : "CodeSystem-v3-CalendarType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "GREG",
+      "source" : "Gregorian",
+      "target" : ""
+    },
+    {
+      "id" : "GREG@definition",
+      "original" : "The Gregorian calendar is in effect in the most countries of Christian influence since approximately 1582.  This calendar superceded the Julian calendar.",
+      "source" : "The Gregorian calendar is in effect in the most countries of Christian influence since approximately 1582. This calendar superceded the Julian calendar.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!GREG@definition",
+      "source" : "The Gregorian calendar is in effect in the most countries of Christian influence since approximately 1582.  This calendar superceded the Julian calendar.",
+      "target" : ""
+    }]
+  }]
+}

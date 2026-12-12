@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-verificationresult-validation-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "successful",
+      "source" : "Successful",
+      "target" : ""
+    },
+    {
+      "id" : "failed",
+      "source" : "Failed",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The validations status has not been determined yet",
+      "target" : ""
+    }]
+  }]
+}

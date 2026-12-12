@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-restful-security-service" original="Resource CodeSystem-restful-security-service" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-restful-security-service" resname="OAuth">
+        <source>OAuth</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="OAuth@definition">
+        <source>OAuth (unspecified version see oauth.net).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="SMART-on-FHIR">
+        <source>SMART-on-FHIR</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="SMART-on-FHIR@definition">
+        <source>OAuth2 using SMART-on-FHIR profile (see http://docs.smarthealthit.org/).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="NTLM">
+        <source>NTLM</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="NTLM@definition">
+        <source>Microsoft NTLM Authentication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="Basic">
+        <source>Basic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="Basic@definition">
+        <source>Basic authentication defined in HTTP specification.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="Kerberos">
+        <source>Kerberos</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="Kerberos@definition">
+        <source>see http://www.ietf.org/rfc/rfc4120.txt.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="Certificates">
+        <source>Certificates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-security-service" resname="Certificates@definition">
+        <source>SSL where client must have a certificate registered with the server.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

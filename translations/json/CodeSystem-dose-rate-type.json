@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-dose-rate-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "calculated",
+      "source" : "Calculated",
+      "target" : ""
+    },
+    {
+      "id" : "calculated@definition",
+      "source" : "The dose specified is calculated by the prescriber or the system.",
+      "target" : ""
+    },
+    {
+      "id" : "ordered",
+      "source" : "Ordered",
+      "target" : ""
+    },
+    {
+      "id" : "ordered@definition",
+      "source" : "The dose specified is as ordered by the prescriber.",
+      "target" : ""
+    }]
+  }]
+}

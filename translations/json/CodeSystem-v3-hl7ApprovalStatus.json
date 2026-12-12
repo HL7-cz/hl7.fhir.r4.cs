@@ -1,0 +1,327 @@
+{
+  "id" : "CodeSystem-v3-hl7ApprovalStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "affd",
+      "source" : "affiliate ballot - DSTU",
+      "target" : ""
+    },
+    {
+      "id" : "affd@definition",
+      "original" : "Description: Content that is being presented to an international affiliate for consideration as a realm-specific draft standard for trial use.",
+      "source" : "**Description:** Content that is being presented to an international affiliate for consideration as a realm-specific draft standard for trial use.",
+      "target" : "!!"
+    },
+    {
+      "id" : "affi",
+      "source" : "affiliate ballot - informative",
+      "target" : ""
+    },
+    {
+      "id" : "affi@definition",
+      "original" : "Description: Content that is being presented to an international affiliate for consideration as a realm-specific informative standard.",
+      "source" : "**Description:** Content that is being presented to an international affiliate for consideration as a realm-specific informative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "affn",
+      "source" : "affiliate ballot - normative",
+      "target" : ""
+    },
+    {
+      "id" : "affn@definition",
+      "original" : "Description: Content that is being presented to an international affiliate for consideration as a realm-specific normative standard.",
+      "source" : "**Description:** Content that is being presented to an international affiliate for consideration as a realm-specific normative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "appad",
+      "source" : "approved affiliate DSTU",
+      "target" : ""
+    },
+    {
+      "id" : "appad@definition",
+      "original" : "Description: Content that has passed ballot as a realm-specific draft standard for trial use.",
+      "source" : "**Description:** Content that has passed ballot as a realm-specific draft standard for trial use.",
+      "target" : "!!"
+    },
+    {
+      "id" : "appai",
+      "source" : "approved affiliate informative",
+      "target" : ""
+    },
+    {
+      "id" : "appai@definition",
+      "original" : "Description: Content that has passed ballot as a realm-specific informative standard.",
+      "source" : "**Description:** Content that has passed ballot as a realm-specific informative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "appan",
+      "source" : "approved affiliate normative",
+      "target" : ""
+    },
+    {
+      "id" : "appan@definition",
+      "original" : "Description: Content that has passed ballot as a realm-specific normative standard",
+      "source" : "**Description:** Content that has passed ballot as a realm-specific normative standard",
+      "target" : "!!"
+    },
+    {
+      "id" : "appd",
+      "source" : "approved DSTU",
+      "target" : ""
+    },
+    {
+      "id" : "appd@definition",
+      "original" : "Description: Content that has passed ballot as a draft standard for trial use.",
+      "source" : "**Description:** Content that has passed ballot as a draft standard for trial use.",
+      "target" : "!!"
+    },
+    {
+      "id" : "appi",
+      "source" : "approved informative",
+      "target" : ""
+    },
+    {
+      "id" : "appi@definition",
+      "original" : "Description: Content that has passed ballot as a normative standard.",
+      "source" : "**Description:** Content that has passed ballot as a normative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "appn",
+      "source" : "approved normative",
+      "target" : ""
+    },
+    {
+      "id" : "appn@definition",
+      "original" : "Description: Content that has passed ballot as a normative standard.",
+      "source" : "**Description:** Content that has passed ballot as a normative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "comi",
+      "source" : "committee ballot - informative",
+      "target" : ""
+    },
+    {
+      "id" : "comi@definition",
+      "original" : "Description: Content prepared by a committee and submitted for internal consideration as an informative standard.\\r\\n\\n                        \\n                           \\n                              Deprecation Comment\\n                            No longer supported as ballot statuses within the HL7 Governance and Operations Manual.  Use normative or informative variants instead.",
+      "source" : "**Description:** Content prepared by a committee and submitted for internal consideration as an informative standard.\r\n\r\n***Deprecation Comment*** No longer supported as ballot statuses within the HL7 Governance and Operations Manual. Use normative or informative variants instead.",
+      "target" : "!!"
+    },
+    {
+      "id" : "comn",
+      "source" : "committee ballot - normative",
+      "target" : ""
+    },
+    {
+      "id" : "comn@definition",
+      "original" : "Description: Content prepared by a committee and submitted for internal consideration as an informative standard.\\r\\n\\n                        \\n                           \\n                              Deprecation Comment\\n                            No longer supported as ballot statuses within the HL7 Governance and Operations Manual.  Use normative or informative variants instead.",
+      "source" : "**Description:** Content prepared by a committee and submitted for internal consideration as an informative standard.\r\n\r\n***Deprecation Comment*** No longer supported as ballot statuses within the HL7 Governance and Operations Manual. Use normative or informative variants instead.",
+      "target" : "!!"
+    },
+    {
+      "id" : "draft",
+      "source" : "draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "original" : "Description: Content that is under development and is not intended to be used.",
+      "source" : "**Description:** Content that is under development and is not intended to be used.",
+      "target" : "!!"
+    },
+    {
+      "id" : "loc",
+      "source" : "localized adaptation",
+      "target" : ""
+    },
+    {
+      "id" : "loc@definition",
+      "original" : "Description: Content that represents an adaption of a implementable balloted material to represent the needs or capabilities of a particular installation.",
+      "source" : "**Description:** Content that represents an adaption of a implementable balloted material to represent the needs or capabilities of a particular installation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "memd",
+      "source" : "membership ballot - DSTU",
+      "target" : ""
+    },
+    {
+      "id" : "memd@definition",
+      "original" : "Description: Content prepared by a committee and submitted for membership consideration as a draft standard for trial use.",
+      "source" : "**Description:** Content prepared by a committee and submitted for membership consideration as a draft standard for trial use.",
+      "target" : "!!"
+    },
+    {
+      "id" : "memi",
+      "source" : "membership ballot - informative",
+      "target" : ""
+    },
+    {
+      "id" : "memi@definition",
+      "original" : "Description: Content prepared by a committee and submitted for membership consideration as an informative standard.",
+      "source" : "**Description:** Content prepared by a committee and submitted for membership consideration as an informative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "memn",
+      "source" : "membership ballot - normative",
+      "target" : ""
+    },
+    {
+      "id" : "memn@definition",
+      "original" : "Description: Content prepared by a committee and submitted for membership consideration as a normative standard.",
+      "source" : "**Description:** Content prepared by a committee and submitted for membership consideration as a normative standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ns",
+      "source" : "non-standard - available for use",
+      "target" : ""
+    },
+    {
+      "id" : "ns@definition",
+      "original" : "Description: Content developed independently by an organization or individual that is declared to be 'usable' but for which there is no present intention to submit through the standards submission and review process.",
+      "source" : "**Description:** Content developed independently by an organization or individual that is declared to be 'usable' but for which there is no present intention to submit through the standards submission and review process.",
+      "target" : "!!"
+    },
+    {
+      "id" : "prop",
+      "source" : "proposal",
+      "target" : ""
+    },
+    {
+      "id" : "prop@definition",
+      "original" : "Description: Content submitted to a committee for consideration for future inclusion in the standard.",
+      "source" : "**Description:** Content submitted to a committee for consideration for future inclusion in the standard.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ref",
+      "source" : "reference",
+      "target" : ""
+    },
+    {
+      "id" : "ref@definition",
+      "original" : "Description: Content intended to support other content that is subject to approval, but which is not itself subject to formal approval.",
+      "source" : "**Description:** Content intended to support other content that is subject to approval, but which is not itself subject to formal approval.",
+      "target" : "!!"
+    },
+    {
+      "id" : "wd",
+      "source" : "withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "wd@definition",
+      "original" : "Description: Content that represents an item that was at one point a normative or informative standard, but was subsequently withdrawn.",
+      "source" : "**Description:** Content that represents an item that was at one point a normative or informative standard, but was subsequently withdrawn.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!affd@definition",
+      "source" : "Description: Content that is being presented to an international affiliate for consideration as a realm-specific draft standard for trial use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!affi@definition",
+      "source" : "Description: Content that is being presented to an international affiliate for consideration as a realm-specific informative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!affn@definition",
+      "source" : "Description: Content that is being presented to an international affiliate for consideration as a realm-specific normative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!appad@definition",
+      "source" : "Description: Content that has passed ballot as a realm-specific draft standard for trial use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!appai@definition",
+      "source" : "Description: Content that has passed ballot as a realm-specific informative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!appan@definition",
+      "source" : "Description: Content that has passed ballot as a realm-specific normative standard",
+      "target" : ""
+    },
+    {
+      "id" : "!!appd@definition",
+      "source" : "Description: Content that has passed ballot as a draft standard for trial use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!appi@definition",
+      "source" : "Description: Content that has passed ballot as a normative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!appn@definition",
+      "source" : "Description: Content that has passed ballot as a normative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!comi@definition",
+      "source" : "Description: Content prepared by a committee and submitted for internal consideration as an informative standard.\\r\\n\\n                        \\n                           \\n                              Deprecation Comment\\n                            No longer supported as ballot statuses within the HL7 Governance and Operations Manual.  Use normative or informative variants instead.",
+      "target" : ""
+    },
+    {
+      "id" : "!!comn@definition",
+      "source" : "Description: Content prepared by a committee and submitted for internal consideration as an informative standard.\\r\\n\\n                        \\n                           \\n                              Deprecation Comment\\n                            No longer supported as ballot statuses within the HL7 Governance and Operations Manual.  Use normative or informative variants instead.",
+      "target" : ""
+    },
+    {
+      "id" : "!!draft@definition",
+      "source" : "Description: Content that is under development and is not intended to be used.",
+      "target" : ""
+    },
+    {
+      "id" : "!!loc@definition",
+      "source" : "Description: Content that represents an adaption of a implementable balloted material to represent the needs or capabilities of a particular installation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!memd@definition",
+      "source" : "Description: Content prepared by a committee and submitted for membership consideration as a draft standard for trial use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!memi@definition",
+      "source" : "Description: Content prepared by a committee and submitted for membership consideration as an informative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!memn@definition",
+      "source" : "Description: Content prepared by a committee and submitted for membership consideration as a normative standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ns@definition",
+      "source" : "Description: Content developed independently by an organization or individual that is declared to be 'usable' but for which there is no present intention to submit through the standards submission and review process.",
+      "target" : ""
+    },
+    {
+      "id" : "!!prop@definition",
+      "source" : "Description: Content submitted to a committee for consideration for future inclusion in the standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ref@definition",
+      "source" : "Description: Content intended to support other content that is subject to approval, but which is not itself subject to formal approval.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wd@definition",
+      "source" : "Description: Content that represents an item that was at one point a normative or informative standard, but was subsequently withdrawn.",
+      "target" : ""
+    }]
+  }]
+}

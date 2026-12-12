@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0949",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CO",
+      "source" : "Cost",
+      "target" : ""
+    },
+    {
+      "id" : "CO@definition",
+      "source" : "Order changed based on cost",
+      "target" : ""
+    },
+    {
+      "id" : "ST",
+      "source" : "Specimen Type",
+      "target" : ""
+    },
+    {
+      "id" : "ST@definition",
+      "source" : "Incorrect specimen type submitted for the requested test",
+      "target" : ""
+    },
+    {
+      "id" : "SV",
+      "source" : "Specimen Volume",
+      "target" : ""
+    },
+    {
+      "id" : "SV@definition",
+      "source" : "Provided specimen volume inadequate for testing",
+      "target" : ""
+    },
+    {
+      "id" : "UN",
+      "source" : "Unavailable test",
+      "target" : ""
+    },
+    {
+      "id" : "UN@definition",
+      "source" : "Requested test not available",
+      "target" : ""
+    }]
+  }]
+}

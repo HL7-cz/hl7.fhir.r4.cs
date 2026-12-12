@@ -1,0 +1,178 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: create
+msgctxt "create"
+msgid "create"
+msgstr ""
+
+#: create@definition
+msgctxt "create@definition"
+msgid "create(type : string) - type is passed through to the application on the standard API, and must be known by it."
+msgstr ""
+
+#: copy
+msgctxt "copy"
+msgid "copy"
+msgstr ""
+
+#: copy@definition
+msgctxt "copy@definition"
+msgid "copy(source)."
+msgstr ""
+
+#: truncate
+msgctxt "truncate"
+msgid "truncate"
+msgstr ""
+
+#: truncate@definition
+msgctxt "truncate@definition"
+msgid "truncate(source, length) - source must be stringy type."
+msgstr ""
+
+#: escape
+msgctxt "escape"
+msgid "escape"
+msgstr ""
+
+#: escape@definition
+msgctxt "escape@definition"
+msgid "escape(source, fmt1, fmt2) - change source from one kind of escaping to another (plain, java, xml, json). note that this is for when the string itself is escaped."
+msgstr ""
+
+#: cast
+msgctxt "cast"
+msgid "cast"
+msgstr ""
+
+#: cast@definition
+msgctxt "cast@definition"
+msgid "cast(source, type?) - case source from one type to another. target type can be left as implicit if there is one and only one target type known."
+msgstr ""
+
+#: append
+msgctxt "append"
+msgid "append"
+msgstr ""
+
+#: append@definition
+msgctxt "append@definition"
+msgid "append(source...) - source is element or string."
+msgstr ""
+
+#: translate
+msgctxt "translate"
+msgid "translate"
+msgstr ""
+
+#: translate@definition
+msgctxt "translate@definition"
+msgid "translate(source, uri_of_map) - use the translate operation."
+msgstr ""
+
+#: reference
+msgctxt "reference"
+msgid "reference"
+msgstr ""
+
+#: reference@definition
+msgctxt "reference@definition"
+msgid "reference(source : object) - return a string that references the provided tree properly."
+msgstr ""
+
+#: dateOp
+msgctxt "dateOp"
+msgid "dateOp"
+msgstr ""
+
+#: dateOp@definition
+msgctxt "dateOp@definition"
+msgid "Perform a date operation. *Parameters to be documented*."
+msgstr ""
+
+#: uuid
+msgctxt "uuid"
+msgid "uuid"
+msgstr ""
+
+#: uuid@definition
+msgctxt "uuid@definition"
+msgid "Generate a random UUID (in lowercase). No Parameters."
+msgstr ""
+
+#: pointer
+msgctxt "pointer"
+msgid "pointer"
+msgstr ""
+
+#: pointer@definition
+msgctxt "pointer@definition"
+msgid "Return the appropriate string to put in a reference that refers to the resource provided as a parameter."
+msgstr ""
+
+#: evaluate
+msgctxt "evaluate"
+msgid "evaluate"
+msgstr ""
+
+#: evaluate@definition
+msgctxt "evaluate@definition"
+msgid "Execute the supplied FHIRPath expression and use the value returned by that."
+msgstr ""
+
+#: cc
+msgctxt "cc"
+msgid "cc"
+msgstr ""
+
+#: cc@definition
+msgctxt "cc@definition"
+msgid "Create a CodeableConcept. Parameters = (text) or (system. Code[, display])."
+msgstr ""
+
+#: c
+msgctxt "c"
+msgid "c"
+msgstr ""
+
+#: c@definition
+msgctxt "c@definition"
+msgid "Create a Coding. Parameters = (system. Code[, display])."
+msgstr ""
+
+#: qty
+msgctxt "qty"
+msgid "qty"
+msgstr ""
+
+#: qty@definition
+msgctxt "qty@definition"
+msgid "Create a quantity. Parameters = (text) or (value, unit, [system, code]) where text is the natural representation e.g. [comparator]value[space]unit."
+msgstr ""
+
+#: id
+msgctxt "id"
+msgid "id"
+msgstr ""
+
+#: id@definition
+msgctxt "id@definition"
+msgid "Create an identifier. Parameters = (system, value[, type]) where type is a code from the identifier type value set."
+msgstr ""
+
+#: cp
+msgctxt "cp"
+msgid "cp"
+msgstr ""
+
+#: cp@definition
+msgctxt "cp@definition"
+msgid "Create a contact details. Parameters = (value) or (system, value). If no system is provided, the system should be inferred from the content of the value."
+msgstr ""

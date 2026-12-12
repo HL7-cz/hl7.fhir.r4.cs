@@ -1,0 +1,104 @@
+{
+  "id" : "CodeSystem-study-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "RCT",
+      "source" : "randomized trial",
+      "target" : ""
+    },
+    {
+      "id" : "RCT@definition",
+      "source" : "randomized controlled trial.",
+      "target" : ""
+    },
+    {
+      "id" : "CCT",
+      "source" : "controlled trial (non-randomized)",
+      "target" : ""
+    },
+    {
+      "id" : "CCT@definition",
+      "source" : "controlled (but not randomized) trial.",
+      "target" : ""
+    },
+    {
+      "id" : "cohort",
+      "source" : "comparative cohort study",
+      "target" : ""
+    },
+    {
+      "id" : "cohort@definition",
+      "source" : "observational study comparing cohorts.",
+      "target" : ""
+    },
+    {
+      "id" : "case-control",
+      "source" : "case-control study",
+      "target" : ""
+    },
+    {
+      "id" : "case-control@definition",
+      "source" : "case-control study.",
+      "target" : ""
+    },
+    {
+      "id" : "series",
+      "original" : "uncontrolled cohort or case series",
+      "source" : "uncontrolled case series",
+      "target" : "!!"
+    },
+    {
+      "id" : "series@definition",
+      "original" : "uncontrolled cohort or case series.",
+      "source" : "uncontrolled case series.",
+      "target" : "!!"
+    },
+    {
+      "id" : "case-report",
+      "source" : "case report",
+      "target" : ""
+    },
+    {
+      "id" : "case-report@definition",
+      "source" : "a single case report.",
+      "target" : ""
+    },
+    {
+      "id" : "RCTandCohort",
+      "source" : "mixed RCT and cohort",
+      "target" : null
+    },
+    {
+      "id" : "RCTandCohort@definition",
+      "source" : "a combination of 1 or more RCTs and cohorts.",
+      "target" : null
+    },
+    {
+      "id" : "cross-section",
+      "source" : "cross sectional study",
+      "target" : null
+    },
+    {
+      "id" : "cross-section@definition",
+      "source" : "uncontrolled cohort.",
+      "target" : null
+    },
+    {
+      "id" : "!!series@definition",
+      "source" : "uncontrolled cohort or case series.",
+      "target" : ""
+    },
+    {
+      "id" : "!!mixed",
+      "source" : "mixed methods",
+      "target" : ""
+    },
+    {
+      "id" : "!!mixed@definition",
+      "source" : "a combination of 1 or more types of studies.",
+      "target" : ""
+    }]
+  }]
+}

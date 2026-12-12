@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0642" original="Resource CodeSystem-v2-0642" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0642" resname="D">
+        <source>DOP/DOQ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="D@definition">
+        <source>DOP/DOQ</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="M">
+        <source>MIN/MAX</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="M@definition">
+        <source>MIN/MAX</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="O">
+        <source>Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="O@definition">
+        <source>Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="!!D@codesystem-concept-comments">
+        <source>Corresponds to the theory that calculates the appropriate order point and recommends the quantity to order based on system parameters and historical trends.  DOP stands for Dynamic Order Point, and DOQ stands for Dynamic Order Quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="!!M@codesystem-concept-comments">
+        <source>Corresponds to theory - the quantity recommended is the Order Quantity, less the On Hand Quantity, and less the On Order Quantity.  The Order Amount is the desired Maximum On Hand Quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0642" resname="!!O@codesystem-concept-comments">
+        <source>The quantity recommended is the Order Quantity, less the On Order Quantity.  The Order Amount is the amount to order when the On Hand reaches the Order Point.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

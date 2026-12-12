@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-resource-aggregation-mode" original="Resource CodeSystem-resource-aggregation-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-resource-aggregation-mode" resname="contained">
+        <source>Contained</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-aggregation-mode" resname="contained@definition">
+        <source>The reference is a local reference to a contained resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-aggregation-mode" resname="referenced">
+        <source>Referenced</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-aggregation-mode" resname="referenced@definition">
+        <source>The reference to a resource that has to be resolved externally to the resource that includes the reference.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-aggregation-mode" resname="bundled">
+        <source>Bundled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-aggregation-mode" resname="bundled@definition">
+        <source>The resource the reference points to will be found in the same bundle as the resource that includes the reference.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

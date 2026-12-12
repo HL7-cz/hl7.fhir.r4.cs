@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-adjudication",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "submitted",
+      "source" : "Submitted Amount",
+      "target" : ""
+    },
+    {
+      "id" : "submitted@definition",
+      "source" : "The total submitted amount for the claim or group or line item.",
+      "target" : ""
+    },
+    {
+      "id" : "copay",
+      "source" : "CoPay",
+      "target" : ""
+    },
+    {
+      "id" : "copay@definition",
+      "source" : "Patient Co-Payment",
+      "target" : ""
+    },
+    {
+      "id" : "eligible",
+      "source" : "Eligible Amount",
+      "target" : ""
+    },
+    {
+      "id" : "eligible@definition",
+      "source" : "Amount of the change which is considered for adjudication.",
+      "target" : ""
+    },
+    {
+      "id" : "deductible",
+      "source" : "Deductible",
+      "target" : ""
+    },
+    {
+      "id" : "deductible@definition",
+      "source" : "Amount deducted from the eligible amount prior to adjudication.",
+      "target" : ""
+    },
+    {
+      "id" : "unallocdeduct",
+      "source" : "Unallocated Deductible",
+      "target" : ""
+    },
+    {
+      "id" : "unallocdeduct@definition",
+      "source" : "The amount of deductible which could not allocated to other line items.",
+      "target" : ""
+    },
+    {
+      "id" : "eligpercent",
+      "source" : "Eligible %",
+      "target" : ""
+    },
+    {
+      "id" : "eligpercent@definition",
+      "source" : "Eligible Percentage.",
+      "target" : ""
+    },
+    {
+      "id" : "tax",
+      "source" : "Tax",
+      "target" : ""
+    },
+    {
+      "id" : "tax@definition",
+      "source" : "The amount of tax.",
+      "target" : ""
+    },
+    {
+      "id" : "benefit",
+      "source" : "Benefit Amount",
+      "target" : ""
+    },
+    {
+      "id" : "benefit@definition",
+      "source" : "Amount payable under the coverage",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-observation-status" original="Resource CodeSystem-observation-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-observation-status" resname="registered">
+        <source>Registered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="registered@definition">
+        <source>The existence of the observation is registered, but there is no result yet available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="preliminary">
+        <source>Preliminary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="preliminary@definition">
+        <source>This is an initial or interim observation: data may be incomplete or unverified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="final">
+        <source>Final</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="final@definition">
+        <source>The observation is complete and there are no further actions needed. Additional information such &quot;released&quot;, &quot;signed&quot;, etc would be represented using [Provenance](provenance.html) which provides not only the act but also the actors and dates and other related data. These act states would be associated with an observation status of `preliminary` until they are all completed and then a status of `final` would be applied.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="amended">
+        <source>Amended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="amended@definition">
+        <source>Subsequent to being Final, the observation has been modified subsequent.  This includes updates/new information and corrections.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="corrected">
+        <source>Corrected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="corrected@definition">
+        <source>Subsequent to being Final, the observation has been modified to correct an error in the test result.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="cancelled@definition">
+        <source>The observation is unavailable because the measurement was not started or not completed (also sometimes called &quot;aborted&quot;).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="entered-in-error@definition">
+        <source>The observation has been withdrawn following previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be &quot;cancelled&quot; rather than &quot;entered-in-error&quot;.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

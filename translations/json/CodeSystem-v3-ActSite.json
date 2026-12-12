@@ -1,0 +1,567 @@
+{
+  "id" : "CodeSystem-v3-ActSite",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_HumanActSite",
+      "source" : "HumanActSite",
+      "target" : ""
+    },
+    {
+      "id" : "_HumanActSite@definition",
+      "source" : "An anatomical location on a human which can be the focus of an act.",
+      "target" : ""
+    },
+    {
+      "id" : "_HumanSubstanceAdministrationSite",
+      "source" : "HumanSubstanceAdministrationSite",
+      "target" : ""
+    },
+    {
+      "id" : "_HumanSubstanceAdministrationSite@definition",
+      "source" : "The set of body locations to or through which a drug product may be administered.",
+      "target" : ""
+    },
+    {
+      "id" : "BE",
+      "source" : "bilateral ears",
+      "target" : ""
+    },
+    {
+      "id" : "BN",
+      "source" : "bilateral nares",
+      "target" : ""
+    },
+    {
+      "id" : "BU",
+      "source" : "buttock",
+      "target" : ""
+    },
+    {
+      "id" : "LA",
+      "source" : "left arm",
+      "target" : ""
+    },
+    {
+      "id" : "LAC",
+      "source" : "left anterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "LACF",
+      "source" : "left antecubital fossa",
+      "target" : ""
+    },
+    {
+      "id" : "LD",
+      "source" : "left deltoid",
+      "target" : ""
+    },
+    {
+      "id" : "LE",
+      "source" : "left ear",
+      "target" : ""
+    },
+    {
+      "id" : "LEJ",
+      "source" : "left external jugular",
+      "target" : ""
+    },
+    {
+      "id" : "LF",
+      "source" : "left foot",
+      "target" : ""
+    },
+    {
+      "id" : "LG",
+      "source" : "left gluteus medius",
+      "target" : ""
+    },
+    {
+      "id" : "LH",
+      "source" : "left hand",
+      "target" : ""
+    },
+    {
+      "id" : "LIJ",
+      "source" : "left internal jugular",
+      "target" : ""
+    },
+    {
+      "id" : "LLAQ",
+      "source" : "left lower abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "LLFA",
+      "source" : "left lower forearm",
+      "target" : ""
+    },
+    {
+      "id" : "LMFA",
+      "source" : "left mid forearm",
+      "target" : ""
+    },
+    {
+      "id" : "LN",
+      "source" : "left naris",
+      "target" : ""
+    },
+    {
+      "id" : "LPC",
+      "source" : "left posterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "LSC",
+      "source" : "left subclavian",
+      "target" : ""
+    },
+    {
+      "id" : "LT",
+      "source" : "left thigh",
+      "target" : ""
+    },
+    {
+      "id" : "LUA",
+      "source" : "left upper arm",
+      "target" : ""
+    },
+    {
+      "id" : "LUAQ",
+      "source" : "left upper abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "LUFA",
+      "source" : "left upper forearm",
+      "target" : ""
+    },
+    {
+      "id" : "LVG",
+      "source" : "left ventragluteal",
+      "target" : ""
+    },
+    {
+      "id" : "LVL",
+      "source" : "left vastus lateralis",
+      "target" : ""
+    },
+    {
+      "id" : "OD",
+      "source" : "right eye",
+      "target" : ""
+    },
+    {
+      "id" : "OS",
+      "source" : "left eye",
+      "target" : ""
+    },
+    {
+      "id" : "OU",
+      "source" : "bilateral eyes",
+      "target" : ""
+    },
+    {
+      "id" : "PA",
+      "source" : "perianal",
+      "target" : ""
+    },
+    {
+      "id" : "PERIN",
+      "source" : "perineal",
+      "target" : ""
+    },
+    {
+      "id" : "RA",
+      "source" : "right arm",
+      "target" : ""
+    },
+    {
+      "id" : "RAC",
+      "source" : "right anterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "RACF",
+      "source" : "right antecubital fossa",
+      "target" : ""
+    },
+    {
+      "id" : "RD",
+      "source" : "right deltoid",
+      "target" : ""
+    },
+    {
+      "id" : "RE",
+      "source" : "right ear",
+      "target" : ""
+    },
+    {
+      "id" : "REJ",
+      "source" : "right external jugular",
+      "target" : ""
+    },
+    {
+      "id" : "RF",
+      "source" : "right foot",
+      "target" : ""
+    },
+    {
+      "id" : "RG",
+      "source" : "right gluteus medius",
+      "target" : ""
+    },
+    {
+      "id" : "RH",
+      "source" : "right hand",
+      "target" : ""
+    },
+    {
+      "id" : "RIJ",
+      "source" : "right internal jugular",
+      "target" : ""
+    },
+    {
+      "id" : "RLAQ",
+      "source" : "right lower abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "RLFA",
+      "source" : "right lower forearm",
+      "target" : ""
+    },
+    {
+      "id" : "RMFA",
+      "source" : "right mid forearm",
+      "target" : ""
+    },
+    {
+      "id" : "RN",
+      "source" : "right naris",
+      "target" : ""
+    },
+    {
+      "id" : "RPC",
+      "source" : "right posterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "RSC",
+      "source" : "right subclavian",
+      "target" : ""
+    },
+    {
+      "id" : "RT",
+      "source" : "right thigh",
+      "target" : ""
+    },
+    {
+      "id" : "RUA",
+      "source" : "right upper arm",
+      "target" : ""
+    },
+    {
+      "id" : "RUAQ",
+      "source" : "right upper abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "RUFA",
+      "source" : "right upper forearm",
+      "target" : ""
+    },
+    {
+      "id" : "RVG",
+      "source" : "right ventragluteal",
+      "target" : ""
+    },
+    {
+      "id" : "RVL",
+      "source" : "right vastus lateralis",
+      "target" : ""
+    },
+    {
+      "id" : "_InjuryActSite",
+      "source" : "InjuryActSite",
+      "target" : null
+    },
+    {
+      "id" : "_InjuryActSite@definition",
+      "source" : "An anatomical location on a human of an injury or disease which is the focus of an act.",
+      "target" : null
+    },
+    {
+      "id" : "_AnimalActSite",
+      "source" : "AnimalActSite",
+      "target" : null
+    },
+    {
+      "id" : "_AnimalActSite@definition",
+      "source" : "An anatomical location on a non-human animal which can be the focus of an act.",
+      "target" : null
+    },
+    {
+      "id" : "!!BE@definition",
+      "source" : "bilateral ears",
+      "target" : ""
+    },
+    {
+      "id" : "!!BN@definition",
+      "source" : "bilateral nares",
+      "target" : ""
+    },
+    {
+      "id" : "!!BU@definition",
+      "source" : "buttock",
+      "target" : ""
+    },
+    {
+      "id" : "!!LA@definition",
+      "source" : "left arm",
+      "target" : ""
+    },
+    {
+      "id" : "!!LAC@definition",
+      "source" : "left anterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "!!LACF@definition",
+      "source" : "left antecubital fossa",
+      "target" : ""
+    },
+    {
+      "id" : "!!LD@definition",
+      "source" : "left deltoid",
+      "target" : ""
+    },
+    {
+      "id" : "!!LE@definition",
+      "source" : "left ear",
+      "target" : ""
+    },
+    {
+      "id" : "!!LEJ@definition",
+      "source" : "left external jugular",
+      "target" : ""
+    },
+    {
+      "id" : "!!LF@definition",
+      "source" : "left foot",
+      "target" : ""
+    },
+    {
+      "id" : "!!LG@definition",
+      "source" : "left gluteus medius",
+      "target" : ""
+    },
+    {
+      "id" : "!!LH@definition",
+      "source" : "left hand",
+      "target" : ""
+    },
+    {
+      "id" : "!!LIJ@definition",
+      "source" : "left internal jugular",
+      "target" : ""
+    },
+    {
+      "id" : "!!LLAQ@definition",
+      "source" : "left lower abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "!!LLFA@definition",
+      "source" : "left lower forearm",
+      "target" : ""
+    },
+    {
+      "id" : "!!LMFA@definition",
+      "source" : "left mid forearm",
+      "target" : ""
+    },
+    {
+      "id" : "!!LN@definition",
+      "source" : "left naris",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPC@definition",
+      "source" : "left posterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "!!LSC@definition",
+      "source" : "left subclavian",
+      "target" : ""
+    },
+    {
+      "id" : "!!LT@definition",
+      "source" : "left thigh",
+      "target" : ""
+    },
+    {
+      "id" : "!!LUA@definition",
+      "source" : "left upper arm",
+      "target" : ""
+    },
+    {
+      "id" : "!!LUAQ@definition",
+      "source" : "left upper abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "!!LUFA@definition",
+      "source" : "left upper forearm",
+      "target" : ""
+    },
+    {
+      "id" : "!!LVG@definition",
+      "source" : "left ventragluteal",
+      "target" : ""
+    },
+    {
+      "id" : "!!LVL@definition",
+      "source" : "left vastus lateralis",
+      "target" : ""
+    },
+    {
+      "id" : "!!OD@definition",
+      "source" : "right eye",
+      "target" : ""
+    },
+    {
+      "id" : "!!OS@definition",
+      "source" : "left eye",
+      "target" : ""
+    },
+    {
+      "id" : "!!OU@definition",
+      "source" : "bilateral eyes",
+      "target" : ""
+    },
+    {
+      "id" : "!!PA@definition",
+      "source" : "perianal",
+      "target" : ""
+    },
+    {
+      "id" : "!!PERIN@definition",
+      "source" : "perineal",
+      "target" : ""
+    },
+    {
+      "id" : "!!RA@definition",
+      "source" : "right arm",
+      "target" : ""
+    },
+    {
+      "id" : "!!RAC@definition",
+      "source" : "right anterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "!!RACF@definition",
+      "source" : "right antecubital fossa",
+      "target" : ""
+    },
+    {
+      "id" : "!!RD@definition",
+      "source" : "right deltoid",
+      "target" : ""
+    },
+    {
+      "id" : "!!RE@definition",
+      "source" : "right ear",
+      "target" : ""
+    },
+    {
+      "id" : "!!REJ@definition",
+      "source" : "right external jugular",
+      "target" : ""
+    },
+    {
+      "id" : "!!RF@definition",
+      "source" : "right foot",
+      "target" : ""
+    },
+    {
+      "id" : "!!RG@definition",
+      "source" : "right gluteus medius",
+      "target" : ""
+    },
+    {
+      "id" : "!!RH@definition",
+      "source" : "right hand",
+      "target" : ""
+    },
+    {
+      "id" : "!!RIJ@definition",
+      "source" : "right internal jugular",
+      "target" : ""
+    },
+    {
+      "id" : "!!RLAQ@definition",
+      "source" : "right lower abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "!!RLFA@definition",
+      "source" : "right lower forearm",
+      "target" : ""
+    },
+    {
+      "id" : "!!RMFA@definition",
+      "source" : "right mid forearm",
+      "target" : ""
+    },
+    {
+      "id" : "!!RN@definition",
+      "source" : "right naris",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPC@definition",
+      "source" : "right posterior chest",
+      "target" : ""
+    },
+    {
+      "id" : "!!RSC@definition",
+      "source" : "right subclavian",
+      "target" : ""
+    },
+    {
+      "id" : "!!RT@definition",
+      "source" : "right thigh",
+      "target" : ""
+    },
+    {
+      "id" : "!!RUA@definition",
+      "source" : "right upper arm",
+      "target" : ""
+    },
+    {
+      "id" : "!!RUAQ@definition",
+      "source" : "right upper abd quadrant",
+      "target" : ""
+    },
+    {
+      "id" : "!!RUFA@definition",
+      "source" : "right upper forearm",
+      "target" : ""
+    },
+    {
+      "id" : "!!RVG@definition",
+      "source" : "right ventragluteal",
+      "target" : ""
+    },
+    {
+      "id" : "!!RVL@definition",
+      "source" : "right vastus lateralis",
+      "target" : ""
+    }]
+  }]
+}

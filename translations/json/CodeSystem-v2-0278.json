@@ -1,0 +1,222 @@
+{
+  "id" : "CodeSystem-v2-0278",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BLOCKED",
+      "source" : "Blocked",
+      "target" : null
+    },
+    {
+      "id" : "BLOCKED@definition",
+      "source" : "The indicated time slot(s) is(are) blocked.",
+      "target" : null
+    },
+    {
+      "id" : "BOOKED",
+      "source" : "Booked",
+      "target" : null
+    },
+    {
+      "id" : "BOOKED@definition",
+      "source" : "The indicated appointment is booked",
+      "target" : null
+    },
+    {
+      "id" : "CANCELLED",
+      "source" : "Cancelled",
+      "target" : null
+    },
+    {
+      "id" : "CANCELLED@definition",
+      "source" : "The indicated appointment was stopped from occurring (cancelled prior to starting)",
+      "target" : null
+    },
+    {
+      "id" : "COMPLETE",
+      "source" : "Complete",
+      "target" : null
+    },
+    {
+      "id" : "COMPLETE@definition",
+      "source" : "The indicated appointment has completed normally (was not discontinued, canceled, or deleted)",
+      "target" : null
+    },
+    {
+      "id" : "DELETED",
+      "source" : "Deleted",
+      "target" : null
+    },
+    {
+      "id" : "DELETED@definition",
+      "source" : "The indicated appointment was deleted from the filler application",
+      "target" : null
+    },
+    {
+      "id" : "OVERBOOK",
+      "source" : "Overbook",
+      "target" : null
+    },
+    {
+      "id" : "OVERBOOK@definition",
+      "source" : "The appointment has been confirmed; however it is confirmed in an overbooked state",
+      "target" : null
+    },
+    {
+      "id" : "PENDING",
+      "source" : "Pending",
+      "target" : null
+    },
+    {
+      "id" : "PENDING@definition",
+      "source" : "Appointment has not yet been confirmed",
+      "target" : null
+    },
+    {
+      "id" : "STARTED",
+      "source" : "Started",
+      "target" : null
+    },
+    {
+      "id" : "STARTED@definition",
+      "source" : "The indicated appointment has begun and is currently in progress",
+      "target" : null
+    },
+    {
+      "id" : "WAITLIST",
+      "source" : "Waitlist",
+      "target" : null
+    },
+    {
+      "id" : "WAITLIST@definition",
+      "source" : "Appointment has been placed on a waiting list for a paricular slot, or set of slots",
+      "target" : null
+    },
+    {
+      "id" : "Pending",
+      "source" : "Pending",
+      "target" : ""
+    },
+    {
+      "id" : "Pending@definition",
+      "source" : "Appointment has not yet been confirmed",
+      "target" : null
+    },
+    {
+      "id" : "Waitlist",
+      "source" : "Waitlist",
+      "target" : ""
+    },
+    {
+      "id" : "Waitlist@definition",
+      "source" : "Appointment has been placed on a waiting list for a particular slot, or set of slots",
+      "target" : null
+    },
+    {
+      "id" : "Booked",
+      "source" : "Booked",
+      "target" : ""
+    },
+    {
+      "id" : "Booked@definition",
+      "source" : "The indicated appointment is booked",
+      "target" : null
+    },
+    {
+      "id" : "Started",
+      "source" : "Started",
+      "target" : ""
+    },
+    {
+      "id" : "Started@definition",
+      "source" : "The indicated appointment has begun and is currently in progress",
+      "target" : null
+    },
+    {
+      "id" : "Complete",
+      "source" : "Complete",
+      "target" : ""
+    },
+    {
+      "id" : "Complete@definition",
+      "source" : "The indicated appointment has completed normally (was not discontinued, canceled, or deleted)",
+      "target" : null
+    },
+    {
+      "id" : "Cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "Cancelled@definition",
+      "source" : "The indicated appointment was stopped from occurring (canceled prior to starting)",
+      "target" : null
+    },
+    {
+      "id" : "DC",
+      "source" : "Discontinued",
+      "target" : ""
+    },
+    {
+      "id" : "DC@definition",
+      "source" : "The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)",
+      "target" : null
+    },
+    {
+      "id" : "Discontinued",
+      "source" : "Discontinued",
+      "target" : ""
+    },
+    {
+      "id" : "Discontinued@definition",
+      "source" : "The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)",
+      "target" : null
+    },
+    {
+      "id" : "Deleted",
+      "source" : "Deleted",
+      "target" : ""
+    },
+    {
+      "id" : "Deleted@definition",
+      "source" : "The indicated appointment was deleted from the filler application",
+      "target" : null
+    },
+    {
+      "id" : "Blocked",
+      "source" : "Blocked",
+      "target" : ""
+    },
+    {
+      "id" : "Blocked@definition",
+      "source" : "The indicated time slot(s) is(are) blocked",
+      "target" : null
+    },
+    {
+      "id" : "Overbook",
+      "source" : "Overbook",
+      "target" : ""
+    },
+    {
+      "id" : "Overbook@definition",
+      "source" : "The appointment has been confirmed; however it is confirmed in an overbooked state",
+      "target" : null
+    },
+    {
+      "id" : "Noshow",
+      "source" : "Noshow",
+      "target" : ""
+    },
+    {
+      "id" : "Noshow@definition",
+      "source" : "The patient did not show up for the appointment",
+      "target" : null
+    },
+    {
+      "id" : "!!Blocked@codesystem-concept-comments",
+      "source" : "Not used in the AIS, AIG, AIL, AIP segments.",
+      "target" : ""
+    }]
+  }]
+}

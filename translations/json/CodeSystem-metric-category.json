@@ -1,0 +1,65 @@
+{
+  "id" : "CodeSystem-metric-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "measurement",
+      "source" : "Measurement",
+      "target" : ""
+    },
+    {
+      "id" : "measurement@definition",
+      "original" : "DeviceObservations generated for this DeviceMetric are measured.",
+      "source" : "Observations generated for this DeviceMetric are measured.",
+      "target" : "!!"
+    },
+    {
+      "id" : "setting",
+      "source" : "Setting",
+      "target" : ""
+    },
+    {
+      "id" : "setting@definition",
+      "original" : "DeviceObservations generated for this DeviceMetric is a setting that will influence the behavior of the Device.",
+      "source" : "Observations generated for this DeviceMetric is a setting that will influence the behavior of the Device.",
+      "target" : "!!"
+    },
+    {
+      "id" : "calculation",
+      "source" : "Calculation",
+      "target" : ""
+    },
+    {
+      "id" : "calculation@definition",
+      "original" : "DeviceObservations generated for this DeviceMetric are calculated.",
+      "source" : "Observations generated for this DeviceMetric are calculated.",
+      "target" : "!!"
+    },
+    {
+      "id" : "unspecified",
+      "source" : "Unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "unspecified@definition",
+      "source" : "The category of this DeviceMetric is unspecified.",
+      "target" : ""
+    },
+    {
+      "id" : "!!measurement@definition",
+      "source" : "DeviceObservations generated for this DeviceMetric are measured.",
+      "target" : ""
+    },
+    {
+      "id" : "!!setting@definition",
+      "source" : "DeviceObservations generated for this DeviceMetric is a setting that will influence the behavior of the Device.",
+      "target" : ""
+    },
+    {
+      "id" : "!!calculation@definition",
+      "source" : "DeviceObservations generated for this DeviceMetric are calculated.",
+      "target" : ""
+    }]
+  }]
+}

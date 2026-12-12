@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-search-param-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "number",
+      "source" : "Number",
+      "target" : ""
+    },
+    {
+      "id" : "number@definition",
+      "source" : "Search parameter SHALL be a number (a whole number, or a decimal).",
+      "target" : ""
+    },
+    {
+      "id" : "date",
+      "source" : "Date/DateTime",
+      "target" : ""
+    },
+    {
+      "id" : "date@definition",
+      "source" : "Search parameter is on a date/time. The date format is the standard XML format, though other formats may be supported.",
+      "target" : ""
+    },
+    {
+      "id" : "string",
+      "source" : "String",
+      "target" : ""
+    },
+    {
+      "id" : "string@definition",
+      "source" : "Search parameter is a simple string, like a name part. Search is case-insensitive and accent-insensitive. May match just the start of a string. String parameters may contain spaces.",
+      "target" : ""
+    },
+    {
+      "id" : "token",
+      "source" : "Token",
+      "target" : ""
+    },
+    {
+      "id" : "token@definition",
+      "source" : "Search parameter on a coded element or identifier. May be used to search through the text, display, code and code/codesystem (for codes) and label, system and key (for identifier). Its value is either a string or a pair of namespace and value, separated by a \"|\", depending on the modifier used.",
+      "target" : ""
+    },
+    {
+      "id" : "reference",
+      "source" : "Reference",
+      "target" : ""
+    },
+    {
+      "id" : "reference@definition",
+      "source" : "A reference to another resource (Reference or canonical).",
+      "target" : ""
+    },
+    {
+      "id" : "composite",
+      "source" : "Composite",
+      "target" : ""
+    },
+    {
+      "id" : "composite@definition",
+      "source" : "A composite search parameter that combines a search on two values together.",
+      "target" : ""
+    },
+    {
+      "id" : "quantity",
+      "source" : "Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "quantity@definition",
+      "source" : "A search parameter that searches on a quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "uri",
+      "source" : "URI",
+      "target" : ""
+    },
+    {
+      "id" : "uri@definition",
+      "source" : "A search parameter that searches on a URI (RFC 3986).",
+      "target" : ""
+    },
+    {
+      "id" : "special",
+      "source" : "Special",
+      "target" : ""
+    },
+    {
+      "id" : "special@definition",
+      "source" : "Special logic applies to this parameter per the description of the search parameter.",
+      "target" : ""
+    }]
+  }]
+}

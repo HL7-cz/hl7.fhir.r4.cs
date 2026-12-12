@@ -1,0 +1,82 @@
+{
+  "id" : "CodeSystem-v2-0513",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "RA",
+      "original" : "Returned unused/no longer needed",
+      "source" : "Returned unused and unlinked",
+      "target" : "!!"
+    },
+    {
+      "id" : "RA@definition",
+      "source" : "Blood product was returned unused, because it is no longer needed.",
+      "target" : null
+    },
+    {
+      "id" : "RL",
+      "original" : "Returned unused/keep linked to patient for possible use later",
+      "source" : "Returned unused but linked",
+      "target" : "!!"
+    },
+    {
+      "id" : "RL@definition",
+      "source" : "Blood product was returned unused, because it is not currently needed, but should remain linked to the patient for future use.",
+      "target" : null
+    },
+    {
+      "id" : "WA",
+      "original" : "Wasted (product no longer viable)",
+      "source" : "Wasted",
+      "target" : "!!"
+    },
+    {
+      "id" : "WA@definition",
+      "source" : "The blood product is no longer viable.",
+      "target" : null
+    },
+    {
+      "id" : "TI",
+      "source" : "Transfusion Interrupted",
+      "target" : null
+    },
+    {
+      "id" : "TI@definition",
+      "source" : "Transfusion of the blood product was interrupted and considered ended; a reason for interruption is usually also reported.",
+      "target" : null
+    },
+    {
+      "id" : "TR",
+      "original" : "Transfused with adverse reaction",
+      "source" : "Transfusion Ended with Reactions",
+      "target" : "!!"
+    },
+    {
+      "id" : "TR@definition",
+      "source" : "The blood product has been transfused and it caused an adverse reaction.",
+      "target" : null
+    },
+    {
+      "id" : "TS",
+      "source" : "Transfusion Started",
+      "target" : null
+    },
+    {
+      "id" : "TS@definition",
+      "source" : "Transfusion of the blood product has been started and is in progress",
+      "target" : null
+    },
+    {
+      "id" : "TX",
+      "original" : "Transfused",
+      "source" : "Transfusion Ended",
+      "target" : "!!"
+    },
+    {
+      "id" : "TX@definition",
+      "source" : "The blood product has been transfused with a normal end to the transfusion.",
+      "target" : null
+    }]
+  }]
+}

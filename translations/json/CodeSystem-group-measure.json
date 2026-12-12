@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-group-measure",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "mean",
+      "source" : "Mean",
+      "target" : ""
+    },
+    {
+      "id" : "mean@definition",
+      "source" : "Aggregated using Mean of participant values.",
+      "target" : ""
+    },
+    {
+      "id" : "median",
+      "source" : "Median",
+      "target" : ""
+    },
+    {
+      "id" : "median@definition",
+      "source" : "Aggregated using Median of participant values.",
+      "target" : ""
+    },
+    {
+      "id" : "mean-of-mean",
+      "source" : "Mean of Study Means",
+      "target" : ""
+    },
+    {
+      "id" : "mean-of-mean@definition",
+      "source" : "Aggregated using Mean of study mean values.",
+      "target" : ""
+    },
+    {
+      "id" : "mean-of-median",
+      "source" : "Mean of Study Medins",
+      "target" : ""
+    },
+    {
+      "id" : "mean-of-median@definition",
+      "source" : "Aggregated using Mean of study median values.",
+      "target" : ""
+    },
+    {
+      "id" : "median-of-mean",
+      "source" : "Median of Study Means",
+      "target" : ""
+    },
+    {
+      "id" : "median-of-mean@definition",
+      "source" : "Aggregated using Median of study mean values.",
+      "target" : ""
+    },
+    {
+      "id" : "median-of-median",
+      "source" : "Median of Study Medians",
+      "target" : ""
+    },
+    {
+      "id" : "median-of-median@definition",
+      "source" : "Aggregated using Median of study median values.",
+      "target" : ""
+    }]
+  }]
+}

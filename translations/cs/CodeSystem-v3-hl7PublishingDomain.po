@@ -1,0 +1,428 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: AB
+msgctxt "AB"
+msgid "accounting & billing"
+msgstr ""
+
+#: AB@definition
+msgctxt "AB@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports accounting and billing functions - and \"provides support for the creation and management of patient billing accounts and the post of financial transactions against patient billing accounts for the purpose of aggregating financial transactions that will be submitted as claims or invoices for reimbursemen\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: AI
+msgctxt "AI"
+msgid "trigger event control act infrastructure"
+msgstr ""
+
+#: AI@definition
+msgctxt "AI@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports trigger event control act infrastructure - and \"covers the alternate structures of the message Trigger Event Control Acts in the HL7 Composite Message.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: AL
+msgctxt "AL"
+msgid "artificial listing for test purposes - faux Domain for testing"
+msgstr ""
+
+#: AL@definition
+msgctxt "AL@definition"
+msgid "Description: Represents the HL7 content \"domain\" that was defined as an \"artificial listing\" domain to support publication testing."
+msgstr ""
+
+#: BB
+msgctxt "BB"
+msgid "blood tissue and organ"
+msgstr ""
+
+#: BB@definition
+msgctxt "BB@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports blood tissue and organ domain - and \"comprises the models, messages, and other artIfacts that are needed to support messaging related to the process of blood, tissue, and organ banking operations such as donations, eligibility, storage, dispense, administration/transfusion, explantation, and implantation. \"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CD
+msgctxt "CD"
+msgid "clinical document architecture"
+msgstr ""
+
+#: CD@definition
+msgctxt "CD@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports the clinical document architecture.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CG
+msgctxt "CG"
+msgid "clinical genomics"
+msgstr ""
+
+#: CG@definition
+msgctxt "CG@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports clinical genomics - and includes \" standards to enable the exchange of interrelated clinical and personalized genomic data between interested parties.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CI
+msgctxt "CI"
+msgid "transmission infrastructure"
+msgstr ""
+
+#: CI@definition
+msgctxt "CI@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports transmission infrastructure - and \" is primarily concerned with the data content of exchanges between healthcare applications, the sequence or interrelationships in the flow of messages and the communication of significant application level exceptions or error conditions.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CO
+msgctxt "CO"
+msgid "coverage"
+msgstr ""
+
+#: CO@definition
+msgctxt "CO@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Coverage - and provides support for managing health care coverage in the reimbursement system(s).\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CP
+msgctxt "CP"
+msgid "common product model"
+msgstr ""
+
+#: CP@definition
+msgctxt "CP@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports the common product model - which \"is used to improve the alignment between the different representations of products used within the body of HL7 Version 3 models.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CR
+msgctxt "CR"
+msgid "claims and reimbursement"
+msgstr ""
+
+#: CR@definition
+msgctxt "CR@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Claims and Reimbursement - and \"provides support for Generic, Pharmacy, Preferred Accommodation, Physician, Oral Health Vision Care and Hospital claims for eligibility, authorization, coverage extension, pre-determination, invoice adjudication, payment advice and Statement of Financial Activity (SOFA) Release 3 of this document adds claims messaging support for Physician, Oral Health Vision Care and Hospital claims.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CS
+msgctxt "CS"
+msgid "clinical statement"
+msgstr ""
+
+#: CS@definition
+msgctxt "CS@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports a common clinical statement pattern - and \"is a 'pattern' designed to be used within multiple HL7 Version 3 domain models. This pattern is intended to facilitate the consistent design of communications that convey clinical information to meet specific use cases.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: CT
+msgctxt "CT"
+msgid "common types"
+msgstr ""
+
+#: CT@definition
+msgctxt "CT@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports common model types - and \"are a work product produced by a particular committee for expressing a common, useful and reusable concept.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: DD
+msgctxt "DD"
+msgid "dummy domain"
+msgstr ""
+
+#: DD@definition
+msgctxt "DD@definition"
+msgid "Description: Represents the HL7 content \"domain\" that was created to support testing and initial set-up functions."
+msgstr ""
+
+#: DI
+msgctxt "DI"
+msgid "diagnostic imaging"
+msgstr ""
+
+#: DI@definition
+msgctxt "DI@definition"
+msgid "Description: This domain has been retired in favor of \"imaging integration\" (II)."
+msgstr ""
+
+#: DS
+msgctxt "DS"
+msgid "decision support"
+msgstr ""
+
+#: DS@definition
+msgctxt "DS@definition"
+msgid "Description: Represents the HL7 content \"domain\" that provides decision support.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: EM
+msgctxt "EM"
+msgid "emergency medical services"
+msgstr ""
+
+#: EM@definition
+msgctxt "EM@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Emergency Medical Services.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: II
+msgctxt "II"
+msgid "imaging integration"
+msgstr ""
+
+#: II@definition
+msgctxt "II@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports imaging integration - and is \"comprises the models, implementation guides, sample documents and images that are needed to illustrate the transformation of DICOM structured reports to CDA Release 2 as well as the creation of CDA diagnostic imaging reports.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: IZ
+msgctxt "IZ"
+msgid "immunization"
+msgstr ""
+
+#: IZ@definition
+msgctxt "IZ@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports immunization - and \"describes communication of information about immunization: the administration of vaccines (and/or antisera) to individuals to prevent infectious disease.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: LB
+msgctxt "LB"
+msgid "laboratory"
+msgstr ""
+
+#: LB@definition
+msgctxt "LB@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports clinical laboratory functions - and is \"comprises the models, messages, and other artifacts that are needed to support messaging related to laboratory tests or observations. \"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: ME
+msgctxt "ME"
+msgid "medication"
+msgstr ""
+
+#: ME@definition
+msgctxt "ME@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports medication - and  \"deals with the description of a medicine for the purposes of messaging information about medicines\" and the applications of these descriptions.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: MI
+msgctxt "MI"
+msgid "masterfile infrastructure"
+msgstr ""
+
+#: MI@definition
+msgctxt "MI@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports master file infrastructure - and is \"comprises the classes and attributes needed to support Master Files and Registries.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: MM
+msgctxt "MM"
+msgid "materials management"
+msgstr ""
+
+#: MM@definition
+msgctxt "MM@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Materials Management - and is \"supports the simple scenario of a Materials Management application sending requests, notifications and queries to an auxiliary application. The intent is to establish a standard for the minimum functionality that is useful and comprehensive enough to explore the important concepts relative to inventory management.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: MR
+msgctxt "MR"
+msgid "medical records"
+msgstr ""
+
+#: MR@definition
+msgctxt "MR@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports medical records - and is \"supports clinical document management, and document querying.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: MT
+msgctxt "MT"
+msgid "shared messages"
+msgstr ""
+
+#: MT@definition
+msgctxt "MT@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports shared messages - and \"are a work product produced for expressing common, useful and reusable message types.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: OB
+msgctxt "OB"
+msgid "observations"
+msgstr ""
+
+#: OB@definition
+msgctxt "OB@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports observations - and is \"comprises the models, messages, and other artifacts that are needed to support messaging related to resulting basic healthcare diagnostic services. \"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: OO
+msgctxt "OO"
+msgid "orders & observations"
+msgstr ""
+
+#: OO@definition
+msgctxt "OO@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports orders and observations - and will provide over-arching support information for the \"Orders\" (OR) and \"Observations\" (OB) domains.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: OR
+msgctxt "OR"
+msgid "orders"
+msgstr ""
+
+#: OR@definition
+msgctxt "OR@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports orders - and \"comprises the models, messages, and other artifacts that are needed to support messaging related to ordering basic healthcare services.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: PA
+msgctxt "PA"
+msgid "patient administration"
+msgstr ""
+
+#: PA@definition
+msgctxt "PA@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Patient Administration - and \"defines person and patient demographics and visit information about patients\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: PC
+msgctxt "PC"
+msgid "care provision"
+msgstr ""
+
+#: PC@definition
+msgctxt "PC@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Care Provision - and \"addresses the information that is needed for the ongoing care of individuals, populations, and other targets of care.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: PH
+msgctxt "PH"
+msgid "public health"
+msgstr ""
+
+#: PH@definition
+msgctxt "PH@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports public health - and is \"the source of a number of Common Model Element Types (CMET) designed to meet the needs of public health data exchange.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: PM
+msgctxt "PM"
+msgid "personnel management"
+msgstr ""
+
+#: PM@definition
+msgctxt "PM@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Personnel Management - and \"spans a variety of clinical-administrative information functions associated with the organizations, individuals, animals and devices involved in the delivery and support of healthcare services.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: QI
+msgctxt "QI"
+msgid "query infrastructure"
+msgstr ""
+
+#: QI@definition
+msgctxt "QI@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports query infrastructure - and \"specifies the formation of information queries and the responses to these queries to meet the needs of healthcare applications using the HL7 version 3 messaging standard.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: QM
+msgctxt "QM"
+msgid "quality measures"
+msgstr ""
+
+#: QM@definition
+msgctxt "QM@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Quality Measures - and \"is a standard for representing a health quality measure as an electronic document.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: RG
+msgctxt "RG"
+msgid "registries"
+msgstr ""
+
+#: RG@definition
+msgctxt "RG@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Registries - and \"collects HL7 artifacts for administrative  registries.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: RI
+msgctxt "RI"
+msgid "informative public health"
+msgstr ""
+
+#: RI@definition
+msgctxt "RI@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Informative Public Health.\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: RP
+msgctxt "RP"
+msgid "regulated products"
+msgstr ""
+
+#: RP@definition
+msgctxt "RP@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Regulated Products - and \"includes standards developed as part of the family of messages targeted for the exchange of information about regulated products and the exchange of the data needed to provide approval for such products.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: RR
+msgctxt "RR"
+msgid "public health reporting"
+msgstr ""
+
+#: RR@definition
+msgctxt "RR@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Public Health Reporting - and \"includes messages and documents that are specifically designed to support managment, reporting and investigation in the public health context.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: RT
+msgctxt "RT"
+msgid "regulated studies"
+msgstr ""
+
+#: RT@definition
+msgctxt "RT@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Regulated Studies - and is \"includes standards developed as part of the family of messages targeted for the exchange of information about the conduct of regulated studies, and the exchange of the data collected during those studies.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: RX
+msgctxt "RX"
+msgid "pharmacy"
+msgstr ""
+
+#: RX@definition
+msgctxt "RX@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports pharmacy - and is a \"model used to derive message patterns to describe and communicate processes related to medication.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: SC
+msgctxt "SC"
+msgid "scheduling"
+msgstr ""
+
+#: SC@definition
+msgctxt "SC@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Scheduling - and \"offers a generic set of messages and behavior to implement any number of Scheduling scenarios.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: SP
+msgctxt "SP"
+msgid "specimen"
+msgstr ""
+
+#: SP@definition
+msgctxt "SP@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Specimen - and \"comprises the models and artifacts that are needed to support the creation of messaging related to specimen.\"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""
+
+#: TD
+msgctxt "TD"
+msgid "therapeutic devices"
+msgstr ""
+
+#: TD@definition
+msgctxt "TD@definition"
+msgid "Description: Represents the HL7 content \"domain\" that supports Therapeutic Devices - and is \"comprises the models, messages, and other artifacts that are needed to support messaging related to therapy delivery and observations made by a medical device. \"\r\n\n                        \n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications."
+msgstr ""

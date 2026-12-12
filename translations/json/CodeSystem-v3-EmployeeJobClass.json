@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-EmployeeJobClass",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "FT",
+      "source" : "full-time",
+      "target" : ""
+    },
+    {
+      "id" : "FT@definition",
+      "source" : "Employment in which the employee is expected to work at least a standard work week (defined by the US Bureau of Labor Statistics as 35-44 hours per week)",
+      "target" : ""
+    },
+    {
+      "id" : "PT",
+      "source" : "part-time",
+      "target" : ""
+    },
+    {
+      "id" : "PT@definition",
+      "source" : "Employment in which the employee is expected to work less than a standard work week (defined by the US Bureau of Labor Statistics as 35-44 hours per week)",
+      "target" : ""
+    },
+    {
+      "id" : "_EmployeeOccupationCode",
+      "source" : "EmployeeOccupationCode",
+      "target" : null
+    },
+    {
+      "id" : "_EmployeeOccupationCode@definition",
+      "source" : "Industry and/or jurisdictional classification system for kind-of-work performed by an employee.\r\n\r\nOccupation codes are intended primarily as work descriptions that are suitable for a multitude of public uses e.g., job matching, employment counseling, occupational and career guidance, and labor market information services.",
+      "target" : null
+    }]
+  }]
+}

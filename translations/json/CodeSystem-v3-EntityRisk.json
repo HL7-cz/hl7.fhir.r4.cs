@@ -1,0 +1,159 @@
+{
+  "id" : "CodeSystem-v3-EntityRisk",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AGG",
+      "source" : "aggressive",
+      "target" : ""
+    },
+    {
+      "id" : "AGG@definition",
+      "source" : "A danger that can be associated with certain living subjects, including humans.",
+      "target" : ""
+    },
+    {
+      "id" : "BIO",
+      "source" : "Biological",
+      "target" : ""
+    },
+    {
+      "id" : "BIO@definition",
+      "original" : "The dangers associated with normal biological materials. I.e. potential risk of unknown infections.  Routine biological materials from living subjects.",
+      "source" : "The dangers associated with normal biological materials. I.e. potential risk of unknown infections. Routine biological materials from living subjects.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COR",
+      "source" : "Corrosive",
+      "target" : ""
+    },
+    {
+      "id" : "COR@definition",
+      "source" : "Material is corrosive and may cause severe injury to skin, mucous membranes and eyes. Avoid any unprotected contact.",
+      "target" : ""
+    },
+    {
+      "id" : "ESC",
+      "source" : "Escape Risk",
+      "target" : ""
+    },
+    {
+      "id" : "ESC@definition",
+      "source" : "The entity is at risk for escaping from containment or control.",
+      "target" : ""
+    },
+    {
+      "id" : "IFL",
+      "source" : "inflammable",
+      "target" : ""
+    },
+    {
+      "id" : "IFL@definition",
+      "original" : "Material is highly inflammable and in certain mixtures (with air) may lead to explosions.  Keep away from fire, sparks and excessive heat.",
+      "source" : "Material is highly inflammable and in certain mixtures (with air) may lead to explosions. Keep away from fire, sparks and excessive heat.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXP",
+      "source" : "explosive",
+      "target" : ""
+    },
+    {
+      "id" : "EXP@definition",
+      "original" : "Material is an explosive mixture.  Keep away from fire, sparks, and heat.",
+      "source" : "Material is an explosive mixture. Keep away from fire, sparks, and heat.",
+      "target" : "!!"
+    },
+    {
+      "id" : "INF",
+      "source" : "infectious",
+      "target" : ""
+    },
+    {
+      "id" : "INF@definition",
+      "original" : "Material known to be infectious with human pathogenic microorganisms.  Those who handle this material must take precautions for their protection.",
+      "source" : "Material known to be infectious with human pathogenic microorganisms. Those who handle this material must take precautions for their protection.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BHZ",
+      "source" : "biohazard",
+      "target" : ""
+    },
+    {
+      "id" : "BHZ@definition",
+      "original" : "Material contains microorganisms that is an environmental hazard.  Must be handled with special care.",
+      "source" : "Material contains microorganisms that is an environmental hazard. Must be handled with special care.",
+      "target" : "!!"
+    },
+    {
+      "id" : "INJ",
+      "source" : "injury hazard",
+      "target" : ""
+    },
+    {
+      "id" : "INJ@definition",
+      "original" : "Material is solid and sharp (e.g., cannulas).  Dispose in hard container.",
+      "source" : "Material is solid and sharp (e.g., cannulas). Dispose in hard container.",
+      "target" : "!!"
+    },
+    {
+      "id" : "POI",
+      "source" : "poison",
+      "target" : ""
+    },
+    {
+      "id" : "POI@definition",
+      "original" : "Material is poisonous to humans and/or animals.  Special care must be taken to avoid incorporation, even of small amounts.",
+      "source" : "Material is poisonous to humans and/or animals. Special care must be taken to avoid incorporation, even of small amounts.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RAD",
+      "source" : "radioactive",
+      "target" : ""
+    },
+    {
+      "id" : "RAD@definition",
+      "source" : "Material is a source for ionizing radiation and must be handled with special care to avoid injury of those who handle it and to avoid environmental hazards.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BIO@definition",
+      "source" : "The dangers associated with normal biological materials. I.e. potential risk of unknown infections.  Routine biological materials from living subjects.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IFL@definition",
+      "source" : "Material is highly inflammable and in certain mixtures (with air) may lead to explosions.  Keep away from fire, sparks and excessive heat.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXP@definition",
+      "source" : "Material is an explosive mixture.  Keep away from fire, sparks, and heat.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INF@definition",
+      "source" : "Material known to be infectious with human pathogenic microorganisms.  Those who handle this material must take precautions for their protection.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BHZ@definition",
+      "source" : "Material contains microorganisms that is an environmental hazard.  Must be handled with special care.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INJ@definition",
+      "source" : "Material is solid and sharp (e.g., cannulas).  Dispose in hard container.",
+      "target" : ""
+    },
+    {
+      "id" : "!!POI@definition",
+      "source" : "Material is poisonous to humans and/or animals.  Special care must be taken to avoid incorporation, even of small amounts.",
+      "target" : ""
+    }]
+  }]
+}

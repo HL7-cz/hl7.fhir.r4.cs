@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-reason-medication-not-given-codes" original="Resource CodeSystem-reason-medication-not-given-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="a">
+        <source>None</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="a@definition">
+        <source>No reason known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="b">
+        <source>Away</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="b@definition">
+        <source>The patient was not available when the dose was scheduled.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="c">
+        <source>Asleep</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="c@definition">
+        <source>The patient was asleep when the dose was scheduled.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="d">
+        <source>Vomit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reason-medication-not-given-codes" resname="d@definition">
+        <source>The patient was given the medication and immediately vomited it back.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

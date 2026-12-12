@@ -1,0 +1,804 @@
+
+# null
+#: PART
+msgid "Participation"
+msgstr ""
+
+# null
+#: PART@definition
+msgid "Indicates that the target of the participation is involved in some manner in the act, but does not qualify how."
+msgstr ""
+
+# null
+#: _ParticipationAncillary
+msgid "ParticipationAncillary"
+msgstr ""
+
+# null
+#: _ParticipationAncillary@definition
+msgid "Participations related, but not primary to an act. The Referring, Admitting, and Discharging practitioners must be the same person as those authoring the ControlAct event for their respective trigger events."
+msgstr ""
+
+# null
+#: ADM
+msgid "admitter"
+msgstr ""
+
+# null
+#: ADM@definition
+msgid "The practitioner who is responsible for admitting a patient to a patient encounter."
+msgstr ""
+
+# null
+#: ATND
+msgid "attender"
+msgstr ""
+
+# null
+#: ATND@definition
+msgid "The practitioner that has responsibility for overseeing a patient's care during a patient encounter."
+msgstr ""
+
+# null
+#: CALLBCK
+msgid "callback contact"
+msgstr ""
+
+# null
+#: CALLBCK@definition
+msgid "A person or organization who should be contacted for follow-up questions about the act in place of the author."
+msgstr ""
+
+# null
+#: CON
+msgid "consultant"
+msgstr ""
+
+# null
+#: CON@definition
+msgid "An advisor participating in the service by performing evaluations and making recommendations."
+msgstr ""
+
+# null
+#: DIS
+msgid "discharger"
+msgstr ""
+
+# null
+#: DIS@definition
+msgid "The practitioner who is responsible for the discharge of a patient from a patient encounter."
+msgstr ""
+
+# null
+#: ESC
+msgid "escort"
+msgstr ""
+
+# null (!!when last translated was: Only with Transportation services.  A person who escorts the patient.)
+#: ESC@definition
+msgid "Only with Transportation services. A person who escorts the patient."
+msgstr "!!"
+
+# null
+#: REF
+msgid "referrer"
+msgstr ""
+
+# null (!!when last translated was: A person having referred the subject of the service to the performer (referring physician).  Typically, a referring physician will receive a report.)
+#: REF@definition
+msgid "A person having referred the subject of the service to the performer (referring physician). Typically, a referring physician will receive a report."
+msgstr "!!"
+
+# null
+#: _ParticipationInformationGenerator
+msgid "ParticipationInformationGenerator"
+msgstr ""
+
+# null
+#: _ParticipationInformationGenerator@definition
+msgid "Parties that may or should contribute or have contributed information to the Act. Such information includes information leading to the decision to perform the Act and how to perform the Act (e.g., consultant), information that the Act itself seeks to reveal (e.g., informant of clinical history), or information about what Act was performed (e.g., informant witness)."
+msgstr ""
+
+# null
+#: AUT
+msgid "author (originator)"
+msgstr ""
+
+# null (!!when last translated was: Definition: A party that originates the Act and therefore has responsibility for the information given in the Act and ownership of this Act.\r\n\n                        \n                           Example: the report writer, the person writing the act definition, the guideline author, the placer of an order, the EKG cart (device) creating a report etc. Every Act should have an author. Authorship is regardless of mood always actual authorship. \r\n\n                        Examples of such policies might include:\r\n\n                        \n                           \n                              The author and anyone they explicitly delegate may update the report;\r\n\n                           \n                           \n                              All administrators within the same clinic may cancel and reschedule appointments created by other administrators within that clinic;\r\n\n                           \n                        \n                        A party that is neither an author nor a party who is extended authorship maintenance rights by policy, may only amend, reverse, override, replace, or follow up in other ways on this Act, whereby the Act remains intact and is linked to another Act authored by that other party.)
+#: AUT@definition
+msgid "**Definition:** A party that originates the Act and therefore has responsibility for the information given in the Act and ownership of this Act.
+
+**Example:** the report writer, the person writing the act definition, the guideline author, the placer of an order, the EKG cart (device) creating a report etc. Every Act should have an author. Authorship is regardless of mood always actual authorship.
+
+Examples of such policies might include:
+
+ *  The author and anyone they explicitly delegate may update the report;
+ *  All administrators within the same clinic may cancel and reschedule appointments created by other administrators within that clinic;
+
+A party that is neither an author nor a party who is extended authorship maintenance rights by policy, may only amend, reverse, override, replace, or follow up in other ways on this Act, whereby the Act remains intact and is linked to another Act authored by that other party."
+msgstr "!!"
+
+# null
+#: INF
+msgid "informant"
+msgstr ""
+
+# null (!!when last translated was: A source of reported information (e.g., a next of kin who answers questions about the patient's history).  For history questions, the patient is logically an informant, yet the informant of history questions is implicitly the subject.)
+#: INF@definition
+msgid "A source of reported information (e.g., a next of kin who answers questions about the patient's history). For history questions, the patient is logically an informant, yet the informant of history questions is implicitly the subject."
+msgstr "!!"
+
+# null
+#: TRANS
+msgid "Transcriber"
+msgstr ""
+
+# null
+#: TRANS@definition
+msgid "An entity entering the data into the originating system. The data entry entity is collected optionally for internal quality control purposes. This includes the transcriptionist for dictated text transcribed into electronic form."
+msgstr ""
+
+# null
+#: ENT
+msgid "data entry person"
+msgstr ""
+
+# null (!!when last translated was: A person entering the data into the originating system.  The data entry person is collected optionally for internal quality control purposes.  This includes the transcriptionist for dictated text.)
+#: ENT@definition
+msgid "A person entering the data into the originating system. The data entry person is collected optionally for internal quality control purposes. This includes the transcriptionist for dictated text."
+msgstr "!!"
+
+# null
+#: WIT
+msgid "witness"
+msgstr ""
+
+# null (!!when last translated was: Only with service events.  A person witnessing the action happening without doing anything.  A witness is not necessarily aware, much less approves of anything stated in the service event.  Example for a witness is students watching an operation or an advanced directive witness.)
+#: WIT@definition
+msgid "Only with service events. A person witnessing the action happening without doing anything. A witness is not necessarily aware, much less approves of anything stated in the service event. Example for a witness is students watching an operation or an advanced directive witness."
+msgstr "!!"
+
+# null
+#: NOTARY
+msgid "notary"
+msgstr ""
+
+# null
+#: NOTARY@definition
+msgid "The entity (person or organization) who legally attests that the information present in the Act is a true replica of an original."
+msgstr ""
+
+# null
+#: CST
+msgid "custodian"
+msgstr ""
+
+# null
+#: CST@definition
+msgid "An entity (person, organization or device) that is in charge of maintaining the information of this act (e.g., who maintains the report or the master service catalog item, etc.)."
+msgstr ""
+
+# null
+#: DIR
+msgid "direct target"
+msgstr ""
+
+# null (!!when last translated was: Target participant  that is substantially present in the act  and which is directly involved in the action (includes consumed material, devices, etc.).)
+#: DIR@definition
+msgid "Target participant that is substantially present in the act and which is directly involved in the action (includes consumed material, devices, etc.)."
+msgstr "!!"
+
+# null
+#: ALY
+msgid "analyte"
+msgstr ""
+
+# null (!!when last translated was: The target of an Observation action. Links an observation to a Role whose player is the substance or most specific component entity (material, micro-organism, etc.) being measured within the subject.\r\n\n                        \n                           Examples: A "plasma porcelain substance concentration" has analyte a Role with player substance Entity "porcelain".\r\n\n                        \n                           UsageNotes: The Role that this participation connects to may be any Role whose player is that substance measured. Very often, the scoper may indicate the system in which the component is being measured. E.g., for "plasma porcelain" the scoper could be "Plasma".)
+#: ALY@definition
+msgid "The target of an Observation action. Links an observation to a Role whose player is the substance or most specific component entity (material, micro-organism, etc.) being measured within the subject.
+
+*Examples:* A \"plasma porcelain substance concentration\" has analyte a Role with player substance Entity \"porcelain\".
+
+*UsageNotes:* The Role that this participation connects to may be any Role whose player is that substance measured. Very often, the scoper may indicate the system in which the component is being measured. E.g., for \"plasma porcelain\" the scoper could be \"Plasma\"."
+msgstr "!!"
+
+# null
+#: BBY
+msgid "baby"
+msgstr ""
+
+# null
+#: BBY@definition
+msgid "In an obstetric service, the baby."
+msgstr ""
+
+# null
+#: CAT
+msgid "catalyst"
+msgstr ""
+
+# null
+#: CAT@definition
+msgid "The catalyst of a chemical reaction, such as an enzyme or a platinum surface. In biochemical reactions, connects the enzyme with the molecular interaction"
+msgstr ""
+
+# null
+#: CSM
+msgid "consumable"
+msgstr ""
+
+# null
+#: CSM@definition
+msgid "Participant material that is taken up, diminished, altered, or disappears in the act."
+msgstr ""
+
+# null
+#: TPA
+msgid "therapeutic agent"
+msgstr ""
+
+# null (!!when last translated was: Something incorporated in the subject of a therapy service to achieve a physiologic effect (e.g., heal, relieve, provoke a condition, etc.) on the subject.  In an administration service the therapeutic agent is a consumable, in a preparation or dispense service, it is a product.  Thus, consumable or product must be specified in accordance with the kind of service.)
+#: TPA@definition
+msgid "Something incorporated in the subject of a therapy service to achieve a physiologic effect (e.g., heal, relieve, provoke a condition, etc.) on the subject. In an administration service the therapeutic agent is a consumable, in a preparation or dispense service, it is a product. Thus, consumable or product must be specified in accordance with the kind of service."
+msgstr "!!"
+
+# null
+#: DEV
+msgid "device"
+msgstr ""
+
+# null (!!when last translated was: Participant used in performing the act without being substantially affected by the act (i.e. durable or inert with respect to that particular service).\r\n\n                        \n                           Examples: monitoring equipment, tools, but also access/drainage lines, prostheses, pace maker, etc.)
+#: DEV@definition
+msgid "Participant used in performing the act without being substantially affected by the act (i.e. durable or inert with respect to that particular service).
+
+*Examples:* monitoring equipment, tools, but also access/drainage lines, prostheses, pace maker, etc."
+msgstr "!!"
+
+# null
+#: NRD
+msgid "non-reuseable device"
+msgstr ""
+
+# null (!!when last translated was: A device that changes ownership due to the service, e.g., a pacemaker, a prosthesis, an insulin injection equipment (pen), etc.  Such material may need to be restocked after he service.)
+#: NRD@definition
+msgid "A device that changes ownership due to the service, e.g., a pacemaker, a prosthesis, an insulin injection equipment (pen), etc. Such material may need to be restocked after he service."
+msgstr "!!"
+
+# null
+#: RDV
+msgid "reusable device"
+msgstr ""
+
+# null (!!when last translated was: A device that does not change ownership due to the service, i.e., a surgical instrument or tool or an endoscope.  The distinction between reuseable and non-reuseable must be made in order to know whether material must be re-stocked.)
+#: RDV@definition
+msgid "A device that does not change ownership due to the service, i.e., a surgical instrument or tool or an endoscope. The distinction between reuseable and non-reuseable must be made in order to know whether material must be re-stocked."
+msgstr "!!"
+
+# null
+#: DON
+msgid "donor"
+msgstr ""
+
+# null (!!when last translated was: In some organ transplantation services and rarely in transfusion services a donor will be a target participant in the service.  However, in most cases transplantation is decomposed in three services: explantation, transport, and implantation.  The identity of the donor (recipient) is often irrelevant for the explantation (implantation) service.)
+#: DON@definition
+msgid "In some organ transplantation services and rarely in transfusion services a donor will be a target participant in the service. However, in most cases transplantation is decomposed in three services: explantation, transport, and implantation. The identity of the donor (recipient) is often irrelevant for the explantation (implantation) service."
+msgstr "!!"
+
+# null
+#: EXPAGNT
+msgid "ExposureAgent"
+msgstr ""
+
+# null (!!when last translated was: Description: The entity playing the associated role is the physical (including energy), chemical or biological substance that is participating in the exposure.  For example in communicable diseases, the associated playing entity is the disease causing pathogen.)
+#: EXPAGNT@definition
+msgid "**Description:** The entity playing the associated role is the physical (including energy), chemical or biological substance that is participating in the exposure. For example in communicable diseases, the associated playing entity is the disease causing pathogen."
+msgstr "!!"
+
+# null
+#: EXPART
+msgid "ExposureParticipation"
+msgstr ""
+
+# null (!!when last translated was: Description:Direct participation in an exposure act where it is unknown that the participant is the source or subject of the exposure.  If the participant is known to be the contact of an exposure then the SBJ participation type should be used.  If the participant is known to be the source then the EXSRC participation type should be used.)
+#: EXPART@definition
+msgid "**Description:**Direct participation in an exposure act where it is unknown that the participant is the source or subject of the exposure. If the participant is known to be the contact of an exposure then the SBJ participation type should be used. If the participant is known to be the source then the EXSRC participation type should be used."
+msgstr "!!"
+
+# null
+#: EXPTRGT
+msgid "ExposureTarget"
+msgstr ""
+
+# null (!!when last translated was: Description: The entity playing the associated role is the target (contact) of exposure.)
+#: EXPTRGT@definition
+msgid "**Description:** The entity playing the associated role is the target (contact) of exposure."
+msgstr "!!"
+
+# null
+#: EXSRC
+msgid "ExposureSource"
+msgstr ""
+
+# null (!!when last translated was: Description:The entity playing the associated role is the source of exposure.)
+#: EXSRC@definition
+msgid "**Description:**The entity playing the associated role is the source of exposure."
+msgstr "!!"
+
+# null
+#: PRD
+msgid "product"
+msgstr ""
+
+# null
+#: PRD@definition
+msgid "Participant material that is brought forth (produced) in the act (e.g., specimen in a specimen collection, access or drainage in a placement service, medication package in a dispense service). It does not matter whether the material produced had existence prior to the service, or whether it is created in the service (e.g., in supply services the product is taken from a stock)."
+msgstr ""
+
+# null
+#: SBJ
+msgid "subject"
+msgstr ""
+
+# null (!!when last translated was: The principle target on which the action happens.\r\n\n                        \n                           Examples: The patient in physical examination, a specimen in a lab observation. May also be a patient's family member (teaching) or a device or room (cleaning, disinfecting, housekeeping). \r\n\n                        \n                           UsageNotes: Not all direct targets are subjects. Consumables and devices used as tools for an act are not subjects. However, a device may be a subject of a maintenance action.)
+#: SBJ@definition
+msgid "The principle target on which the action happens.
+
+*Examples:* The patient in physical examination, a specimen in a lab observation. May also be a patient's family member (teaching) or a device or room (cleaning, disinfecting, housekeeping).
+
+*UsageNotes:* Not all direct targets are subjects. Consumables and devices used as tools for an act are not subjects. However, a device may be a subject of a maintenance action."
+msgstr "!!"
+
+# null
+#: SPC
+msgid "specimen"
+msgstr ""
+
+# null
+#: SPC@definition
+msgid "The subject of non-clinical (e.g. laboratory) observation services is a specimen."
+msgstr ""
+
+# null
+#: IND
+msgid "indirect target"
+msgstr ""
+
+# null
+#: IND@definition
+msgid "Target that is not substantially present in the act and which is not directly affected by the act, but which will be a focus of the record or documentation of the act."
+msgstr ""
+
+# null
+#: BEN
+msgid "beneficiary"
+msgstr ""
+
+# null (!!when last translated was: Target on behalf of whom the service happens, but that is not necessarily present in the service.  Can occur together with direct target to indicate that a target is both, as in the case where the patient is the indirect beneficiary of a service rendered to a family member, e.g. counseling or given home care instructions.  This concept includes a participant, such as a covered party, who derives benefits from a service act covered by a coverage act.\r\n\n                        Note that the semantic role of the intended recipient who benefits from the happening denoted by the verb in the clause.  Thus, a patient who has no coverage under a policy or program may be a beneficiary of a health service while not being the beneficiary of coverage for that service.)
+#: BEN@definition
+msgid "Target on behalf of whom the service happens, but that is not necessarily present in the service. Can occur together with direct target to indicate that a target is both, as in the case where the patient is the indirect beneficiary of a service rendered to a family member, e.g. counseling or given home care instructions. This concept includes a participant, such as a covered party, who derives benefits from a service act covered by a coverage act.
+
+Note that the semantic role of the intended recipient who benefits from the happening denoted by the verb in the clause. Thus, a patient who has no coverage under a policy or program may be a beneficiary of a health service while not being the beneficiary of coverage for that service."
+msgstr "!!"
+
+# null
+#: CAGNT
+msgid "causative agent"
+msgstr ""
+
+# null (!!when last translated was: Definition: A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential, in whole or in part, for the occurrence of a condition.\r\n\n                        Constraint:  The use of this participation is limited to observations.)
+#: CAGNT@definition
+msgid "Definition: A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential, in whole or in part, for the occurrence of a condition.
+
+Constraint: The use of this participation is limited to observations."
+msgstr "!!"
+
+# null
+#: COV
+msgid "coverage target"
+msgstr ""
+
+# null
+#: COV@definition
+msgid "The target participation for an individual in a health care coverage act in which the target role is either the policy holder of the coverage, or a covered party under the coverage."
+msgstr ""
+
+# null
+#: GUAR
+msgid "guarantor party"
+msgstr ""
+
+# null (!!when last translated was: The target person or organization contractually recognized by the issuer as a participant who has assumed fiscal responsibility for another personaTMs financial obligations by guaranteeing to pay for amounts owed to a particular account\r\n\n                        \n                           Example:The subscriber of the patientaTMs health insurance policy signs a contract with the provider to be fiscally responsible for the patient billing account balance amount owed.)
+#: GUAR@definition
+msgid "The target person or organization contractually recognized by the issuer as a participant who has assumed fiscal responsibility for another personaTMs financial obligations by guaranteeing to pay for amounts owed to a particular account
+
+*Example:*The subscriber of the patientaTMs health insurance policy signs a contract with the provider to be fiscally responsible for the patient billing account balance amount owed."
+msgstr "!!"
+
+# null
+#: HLD
+msgid "holder"
+msgstr ""
+
+# null
+#: HLD@definition
+msgid "Participant who posses an instrument such as a financial contract (insurance policy) usually based on some agreement with the author."
+msgstr ""
+
+# null
+#: RCT
+msgid "record target"
+msgstr ""
+
+# null (!!when last translated was: The record target indicates whose medical record holds the documentation of this act.  This is especially important when the subject of a service is not the patient himself.)
+#: RCT@definition
+msgid "The record target indicates whose medical record holds the documentation of this act. This is especially important when the subject of a service is not the patient himself."
+msgstr "!!"
+
+# null
+#: RCV
+msgid "receiver"
+msgstr ""
+
+# null
+#: RCV@definition
+msgid "The person (or organization) who receives the product of an Act."
+msgstr ""
+
+# null
+#: IRCP
+msgid "information recipient"
+msgstr ""
+
+# null
+#: IRCP@definition
+msgid "A party, who may or should receive or who has recieved the Act or subsequent or derivative information of that Act. Information recipient is inert, i.e., independent of mood.\" Rationale: this is a generalization of a too diverse family that the definition can't be any more specific, and the concept is abstract so one of the specializations should be used."
+msgstr ""
+
+# null
+#: NOT
+msgid "ugent notification contact"
+msgstr ""
+
+# null
+#: NOT@definition
+msgid "An information recipient to notify for urgent matters about this Act. (e.g., in a laboratory order, critical results are being called by phone right away, this is the contact to call; or for an inpatient encounter, a next of kin to notify when the patient becomes critically ill)."
+msgstr ""
+
+# null
+#: PRCP
+msgid "primary information recipient"
+msgstr ""
+
+# null
+#: PRCP@definition
+msgid "Information recipient to whom an act statement is primarily directed. E.g., a primary care provider receiving a discharge letter from a hospitalist, a health department receiving information on a suspected case of infectious disease. Multiple of these participations may exist on the same act without requiring that recipients be ranked as primary vs. secondary."
+msgstr ""
+
+# null
+#: REFB
+msgid "Referred By"
+msgstr ""
+
+# null (!!when last translated was: A participant (e.g. provider) who has referred the subject of an act (e.g. patient).\r\n\n                        Typically, a referred by participant will provide a report (e.g. referral).)
+#: REFB@definition
+msgid "A participant (e.g. provider) who has referred the subject of an act (e.g. patient).
+
+Typically, a referred by participant will provide a report (e.g. referral)."
+msgstr "!!"
+
+# null
+#: REFT
+msgid "Referred to"
+msgstr ""
+
+# null
+#: REFT@definition
+msgid "The person who receives the patient"
+msgstr ""
+
+# null
+#: TRC
+msgid "tracker"
+msgstr ""
+
+# null
+#: TRC@definition
+msgid "A secondary information recipient, who receives copies (e.g., a primary care provider receiving copies of results as ordered by specialist)."
+msgstr ""
+
+# null
+#: LOC
+msgid "location"
+msgstr ""
+
+# null (!!when last translated was: The facility where the service is done.  May be a static building (or room therein) or a moving location (e.g., ambulance, helicopter, aircraft, train, truck, ship, etc.))
+#: LOC@definition
+msgid "The facility where the service is done. May be a static building (or room therein) or a moving location (e.g., ambulance, helicopter, aircraft, train, truck, ship, etc.)"
+msgstr "!!"
+
+# null
+#: DST
+msgid "destination"
+msgstr ""
+
+# null (!!when last translated was: The destination for services.  May be a static building (or room therein) or a movable facility (e.g., ship).)
+#: DST@definition
+msgid "The destination for services. May be a static building (or room therein) or a movable facility (e.g., ship)."
+msgstr "!!"
+
+# null
+#: ELOC
+msgid "entry location"
+msgstr ""
+
+# null
+#: ELOC@definition
+msgid "A location where data about an Act was entered."
+msgstr ""
+
+# null
+#: ORG
+msgid "origin"
+msgstr ""
+
+# null (!!when last translated was: The location of origin for services.  May be a static building (or room therein) or a movable facility (e.g., ship).)
+#: ORG@definition
+msgid "The location of origin for services. May be a static building (or room therein) or a movable facility (e.g., ship)."
+msgstr "!!"
+
+# null
+#: RML
+msgid "remote"
+msgstr ""
+
+# null (!!when last translated was: Some services take place at multiple concurrent locations (e.g., telemedicine, telephone consultation).  The location where the principal performing actor is located is taken as the primary location (LOC) while the other location(s) are considered "remote.")
+#: RML@definition
+msgid "Some services take place at multiple concurrent locations (e.g., telemedicine, telephone consultation). The location where the principal performing actor is located is taken as the primary location (LOC) while the other location(s) are considered \"remote.\""
+msgstr "!!"
+
+# null
+#: VIA
+msgid "via"
+msgstr ""
+
+# null
+#: VIA@definition
+msgid "For services, an intermediate location that specifies a path between origin an destination."
+msgstr ""
+
+# null
+#: PRF
+msgid "performer"
+msgstr ""
+
+# null (!!when last translated was: Definition: A person, non-person living subject, organization or device that who actually and principally carries out the action. Device should only be assigned as a performer in circumstances where the device is performing independent of human intervention.  Need not be the principal responsible actor.\r\n\n                        \n                           Exampe: A surgery resident operating under supervision of attending surgeon, a search and rescue dog locating survivors, an electronic laboratory analyzer or the laboratory discipline requested to perform a laboratory test. The performer may also be the patient in self-care, e.g. fingerstick blood sugar. The traditional order filler is a performer. This information should accompany every service event.\r\n\n                        \n                           Note: that existing HL7 designs assign an organization as the playing entity of the Role that is the performer.  These designs should be revised in subsequent releases to make this the scooping entity for the role involved.)
+#: PRF@definition
+msgid "**Definition:** A person, non-person living subject, organization or device that who actually and principally carries out the action. Device should only be assigned as a performer in circumstances where the device is performing independent of human intervention. Need not be the principal responsible actor.
+
+**Exampe:** A surgery resident operating under supervision of attending surgeon, a search and rescue dog locating survivors, an electronic laboratory analyzer or the laboratory discipline requested to perform a laboratory test. The performer may also be the patient in self-care, e.g. fingerstick blood sugar. The traditional order filler is a performer. This information should accompany every service event.
+
+**Note:** that existing HL7 designs assign an organization as the playing entity of the Role that is the performer. These designs should be revised in subsequent releases to make this the scooping entity for the role involved."
+msgstr "!!"
+
+# null
+#: DIST
+msgid "distributor"
+msgstr ""
+
+# null
+#: DIST@definition
+msgid "Distributes material used in or generated during the act."
+msgstr ""
+
+# null
+#: PPRF
+msgid "primary performer"
+msgstr ""
+
+# null
+#: PPRF@definition
+msgid "The principal or primary performer of the act."
+msgstr ""
+
+# null
+#: SPRF
+msgid "secondary performer"
+msgstr ""
+
+# null (!!when last translated was: A person assisting in an act through his substantial presence and involvement   This includes: assistants, technicians, associates, or whatever the job titles may be.)
+#: SPRF@definition
+msgid "A person assisting in an act through his substantial presence and involvement This includes: assistants, technicians, associates, or whatever the job titles may be."
+msgstr "!!"
+
+# null
+#: RESP
+msgid "responsible party"
+msgstr ""
+
+# null (!!when last translated was: The person or organization that has primary responsibility for the act.  The responsible party is not necessarily present in an action, but is accountable for the action through the power to delegate, and the duty to review actions with the performing actor after the fact.  This responsibility may be ethical, legal, contractual, fiscal, or fiduciary in nature.\r\n\n                        \n                           Example: A person who is the head of a biochemical laboratory; a sponsor for a policy or government program.)
+#: RESP@definition
+msgid "The person or organization that has primary responsibility for the act. The responsible party is not necessarily present in an action, but is accountable for the action through the power to delegate, and the duty to review actions with the performing actor after the fact. This responsibility may be ethical, legal, contractual, fiscal, or fiduciary in nature.
+
+*Example:* A person who is the head of a biochemical laboratory; a sponsor for a policy or government program."
+msgstr "!!"
+
+# null
+#: VRF
+msgid "verifier"
+msgstr ""
+
+# null
+#: VRF@definition
+msgid "A person who verifies the correctness and appropriateness of the service (plan, order, event, etc.) and hence takes on accountability."
+msgstr ""
+
+# null
+#: AUTHEN
+msgid "authenticator"
+msgstr ""
+
+# null
+#: AUTHEN@definition
+msgid "A verifier who attests to the accuracy of an act, but who does not have privileges to legally authenticate the act. An example would be a resident physician who sees a patient and dictates a note, then later signs it. Their signature constitutes an authentication."
+msgstr ""
+
+# null
+#: LA
+msgid "legal authenticator"
+msgstr ""
+
+# null
+#: LA@definition
+msgid "A verifier who legally authenticates the accuracy of an act. An example would be a staff physician who sees a patient and dictates a note, then later signs it. Their signature constitutes a legal authentication."
+msgstr ""
+
+# null
+#: !!ESC@definition
+msgid "Only with Transportation services.  A person who escorts the patient."
+msgstr ""
+
+# null
+#: !!REF@definition
+msgid "A person having referred the subject of the service to the performer (referring physician).  Typically, a referring physician will receive a report."
+msgstr ""
+
+# null
+#: !!AUT@definition
+msgid "Definition: A party that originates the Act and therefore has responsibility for the information given in the Act and ownership of this Act.\r\n\n                        \n                           Example: the report writer, the person writing the act definition, the guideline author, the placer of an order, the EKG cart (device) creating a report etc. Every Act should have an author. Authorship is regardless of mood always actual authorship. \r\n\n                        Examples of such policies might include:\r\n\n                        \n                           \n                              The author and anyone they explicitly delegate may update the report;\r\n\n                           \n                           \n                              All administrators within the same clinic may cancel and reschedule appointments created by other administrators within that clinic;\r\n\n                           \n                        \n                        A party that is neither an author nor a party who is extended authorship maintenance rights by policy, may only amend, reverse, override, replace, or follow up in other ways on this Act, whereby the Act remains intact and is linked to another Act authored by that other party."
+msgstr ""
+
+# null
+#: !!INF@definition
+msgid "A source of reported information (e.g., a next of kin who answers questions about the patient's history).  For history questions, the patient is logically an informant, yet the informant of history questions is implicitly the subject."
+msgstr ""
+
+# null
+#: !!ENT@definition
+msgid "A person entering the data into the originating system.  The data entry person is collected optionally for internal quality control purposes.  This includes the transcriptionist for dictated text."
+msgstr ""
+
+# null
+#: !!WIT@definition
+msgid "Only with service events.  A person witnessing the action happening without doing anything.  A witness is not necessarily aware, much less approves of anything stated in the service event.  Example for a witness is students watching an operation or an advanced directive witness."
+msgstr ""
+
+# null
+#: !!DIR@definition
+msgid "Target participant  that is substantially present in the act  and which is directly involved in the action (includes consumed material, devices, etc.)."
+msgstr ""
+
+# null
+#: !!ALY@definition
+msgid "The target of an Observation action. Links an observation to a Role whose player is the substance or most specific component entity (material, micro-organism, etc.) being measured within the subject.\r\n\n                        \n                           Examples: A \"plasma porcelain substance concentration\" has analyte a Role with player substance Entity \"porcelain\".\r\n\n                        \n                           UsageNotes: The Role that this participation connects to may be any Role whose player is that substance measured. Very often, the scoper may indicate the system in which the component is being measured. E.g., for \"plasma porcelain\" the scoper could be \"Plasma\"."
+msgstr ""
+
+# null
+#: !!TPA@definition
+msgid "Something incorporated in the subject of a therapy service to achieve a physiologic effect (e.g., heal, relieve, provoke a condition, etc.) on the subject.  In an administration service the therapeutic agent is a consumable, in a preparation or dispense service, it is a product.  Thus, consumable or product must be specified in accordance with the kind of service."
+msgstr ""
+
+# null
+#: !!DEV@definition
+msgid "Participant used in performing the act without being substantially affected by the act (i.e. durable or inert with respect to that particular service).\r\n\n                        \n                           Examples: monitoring equipment, tools, but also access/drainage lines, prostheses, pace maker, etc."
+msgstr ""
+
+# null
+#: !!NRD@definition
+msgid "A device that changes ownership due to the service, e.g., a pacemaker, a prosthesis, an insulin injection equipment (pen), etc.  Such material may need to be restocked after he service."
+msgstr ""
+
+# null
+#: !!RDV@definition
+msgid "A device that does not change ownership due to the service, i.e., a surgical instrument or tool or an endoscope.  The distinction between reuseable and non-reuseable must be made in order to know whether material must be re-stocked."
+msgstr ""
+
+# null
+#: !!DON@definition
+msgid "In some organ transplantation services and rarely in transfusion services a donor will be a target participant in the service.  However, in most cases transplantation is decomposed in three services: explantation, transport, and implantation.  The identity of the donor (recipient) is often irrelevant for the explantation (implantation) service."
+msgstr ""
+
+# null
+#: !!EXPAGNT@definition
+msgid "Description: The entity playing the associated role is the physical (including energy), chemical or biological substance that is participating in the exposure.  For example in communicable diseases, the associated playing entity is the disease causing pathogen."
+msgstr ""
+
+# null
+#: !!EXPART@definition
+msgid "Description:Direct participation in an exposure act where it is unknown that the participant is the source or subject of the exposure.  If the participant is known to be the contact of an exposure then the SBJ participation type should be used.  If the participant is known to be the source then the EXSRC participation type should be used."
+msgstr ""
+
+# null
+#: !!EXPTRGT@definition
+msgid "Description: The entity playing the associated role is the target (contact) of exposure."
+msgstr ""
+
+# null
+#: !!EXSRC@definition
+msgid "Description:The entity playing the associated role is the source of exposure."
+msgstr ""
+
+# null
+#: !!SBJ@definition
+msgid "The principle target on which the action happens.\r\n\n                        \n                           Examples: The patient in physical examination, a specimen in a lab observation. May also be a patient's family member (teaching) or a device or room (cleaning, disinfecting, housekeeping). \r\n\n                        \n                           UsageNotes: Not all direct targets are subjects. Consumables and devices used as tools for an act are not subjects. However, a device may be a subject of a maintenance action."
+msgstr ""
+
+# null
+#: !!BEN@definition
+msgid "Target on behalf of whom the service happens, but that is not necessarily present in the service.  Can occur together with direct target to indicate that a target is both, as in the case where the patient is the indirect beneficiary of a service rendered to a family member, e.g. counseling or given home care instructions.  This concept includes a participant, such as a covered party, who derives benefits from a service act covered by a coverage act.\r\n\n                        Note that the semantic role of the intended recipient who benefits from the happening denoted by the verb in the clause.  Thus, a patient who has no coverage under a policy or program may be a beneficiary of a health service while not being the beneficiary of coverage for that service."
+msgstr ""
+
+# null
+#: !!CAGNT@definition
+msgid "Definition: A factor, such as a microorganism, chemical substance, or form of radiation, whose presence, excessive presence, or (in deficiency diseases) relative absence is essential, in whole or in part, for the occurrence of a condition.\r\n\n                        Constraint:  The use of this participation is limited to observations."
+msgstr ""
+
+# null
+#: !!GUAR@definition
+msgid "The target person or organization contractually recognized by the issuer as a participant who has assumed fiscal responsibility for another personaTMs financial obligations by guaranteeing to pay for amounts owed to a particular account\r\n\n                        \n                           Example:The subscriber of the patientaTMs health insurance policy signs a contract with the provider to be fiscally responsible for the patient billing account balance amount owed."
+msgstr ""
+
+# null
+#: !!RCT@definition
+msgid "The record target indicates whose medical record holds the documentation of this act.  This is especially important when the subject of a service is not the patient himself."
+msgstr ""
+
+# null
+#: !!REFB@definition
+msgid "A participant (e.g. provider) who has referred the subject of an act (e.g. patient).\r\n\n                        Typically, a referred by participant will provide a report (e.g. referral)."
+msgstr ""
+
+# null
+#: !!LOC@definition
+msgid "The facility where the service is done.  May be a static building (or room therein) or a moving location (e.g., ambulance, helicopter, aircraft, train, truck, ship, etc.)"
+msgstr ""
+
+# null
+#: !!DST@definition
+msgid "The destination for services.  May be a static building (or room therein) or a movable facility (e.g., ship)."
+msgstr ""
+
+# null
+#: !!ORG@definition
+msgid "The location of origin for services.  May be a static building (or room therein) or a movable facility (e.g., ship)."
+msgstr ""
+
+# null
+#: !!RML@definition
+msgid "Some services take place at multiple concurrent locations (e.g., telemedicine, telephone consultation).  The location where the principal performing actor is located is taken as the primary location (LOC) while the other location(s) are considered \"remote.\""
+msgstr ""
+
+# null
+#: !!PRF@definition
+msgid "Definition: A person, non-person living subject, organization or device that who actually and principally carries out the action. Device should only be assigned as a performer in circumstances where the device is performing independent of human intervention.  Need not be the principal responsible actor.\r\n\n                        \n                           Exampe: A surgery resident operating under supervision of attending surgeon, a search and rescue dog locating survivors, an electronic laboratory analyzer or the laboratory discipline requested to perform a laboratory test. The performer may also be the patient in self-care, e.g. fingerstick blood sugar. The traditional order filler is a performer. This information should accompany every service event.\r\n\n                        \n                           Note: that existing HL7 designs assign an organization as the playing entity of the Role that is the performer.  These designs should be revised in subsequent releases to make this the scooping entity for the role involved."
+msgstr ""
+
+# null
+#: !!SPRF@definition
+msgid "A person assisting in an act through his substantial presence and involvement   This includes: assistants, technicians, associates, or whatever the job titles may be."
+msgstr ""
+
+# null
+#: !!RESP@definition
+msgid "The person or organization that has primary responsibility for the act.  The responsible party is not necessarily present in an action, but is accountable for the action through the power to delegate, and the duty to review actions with the performing actor after the fact.  This responsibility may be ethical, legal, contractual, fiscal, or fiduciary in nature.\r\n\n                        \n                           Example: A person who is the head of a biochemical laboratory; a sponsor for a policy or government program."
+msgstr ""
+

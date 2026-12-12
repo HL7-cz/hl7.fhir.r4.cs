@@ -1,0 +1,252 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-resource-status" original="Resource CodeSystem-resource-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-resource-status" resname="error">
+        <source>error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="error@definition">
+        <source>The resource was created in error, and should not be treated as valid (note: in many cases, for various data integrity related reasons, the information cannot be removed from the record)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="proposed">
+        <source>proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="proposed@definition">
+        <source>The resource describes an action or plan that is proposed, and not yet approved by the participants</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="planned">
+        <source>planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="planned@definition">
+        <source>The resource describes a course of action that is planned and agreed/approved, but at the time of recording was still future</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="draft">
+        <source>draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="draft@definition">
+        <source>The information in the resource is still being prepared and edited</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="requested">
+        <source>requested</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="requested@definition">
+        <source>A fulfiller has been asked to perform this action, but it has not yet occurred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="received">
+        <source>received</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="received@definition">
+        <source>The fulfiller has received the request, but not yet agreed to carry out the action</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="declined">
+        <source>declined</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="declined@definition">
+        <source>The fulfiller chose not to perform the action</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="accepted">
+        <source>accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="accepted@definition">
+        <source>The fulfiller has decided to perform the action, and plans are in train to do this in the future</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="arrived">
+        <source>arrived</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="arrived@definition">
+        <source>The pre-conditions for the action are all fulfilled, and it is imminent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="active">
+        <source>active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="active@definition">
+        <source>The resource describes information that is currently valid or a process that is presently occuring</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="suspended">
+        <source>suspended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="suspended@definition">
+        <source>The process described/requested in this resource has been halted for some reason</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="failed">
+        <source>failed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="failed@definition">
+        <source>The process described/requested in the resource could not be completed, and no further action is planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="replaced">
+        <source>replaced</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="replaced@definition">
+        <source>The information in this resource has been replaced by information in another resource</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="complete">
+        <source>complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="complete@definition">
+        <source>The process described/requested in the resource has been completed, and no further action is planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="inactive">
+        <source>inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="inactive@definition">
+        <source>The resource describes information that is no longer valid or a process that is stopped occurring</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="abandoned">
+        <source>abandoned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="abandoned@definition">
+        <source>The process described/requested in the resource did not complete - usually due to some workflow error, and no further action is planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="unknown">
+        <source>unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="unknown@definition">
+        <source>Authoring system does not know the status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="unconfirmed">
+        <source>unconfirmed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="unconfirmed@definition">
+        <source>The information in this resource is not yet approved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="confirmed">
+        <source>confirmed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="confirmed@definition">
+        <source>The information in this resource is approved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="resolved">
+        <source>resolved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="resolved@definition">
+        <source>The issue identified by this resource is no longer of concern</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="refuted">
+        <source>refuted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="refuted@definition">
+        <source>This information has been ruled out by testing and evaluation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="differential">
+        <source>differential</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="differential@definition">
+        <source>Potentially true?</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="partial">
+        <source>partial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="partial@definition">
+        <source>This information is still being assembled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="busy-unavailable">
+        <source>busy-unavailable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="busy-unavailable@definition">
+        <source>not available at this time/location</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="free">
+        <source>free</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="free@definition">
+        <source>Free for scheduling</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="on-target">
+        <source>on-target</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="on-target@definition">
+        <source>Ready to act</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="ahead-of-target">
+        <source>ahead-of-target</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="ahead-of-target@definition">
+        <source>Ahead of the planned timelines</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="behind-target">
+        <source>behind-target</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="not-ready">
+        <source>not-ready</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="not-ready@definition">
+        <source>Behind the planned timelines</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="transduc-discon">
+        <source>transduc-discon</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="transduc-discon@definition">
+        <source>The device transducer is disconnected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="hw-discon">
+        <source>hw-discon</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-status" resname="hw-discon@definition">
+        <source>The hardware is disconnected</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

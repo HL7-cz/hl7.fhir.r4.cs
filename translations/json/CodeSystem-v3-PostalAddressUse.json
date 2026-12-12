@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-v3-PostalAddressUse",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_AddressUse",
+      "source" : "AddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "BAD",
+      "source" : "bad address",
+      "target" : ""
+    },
+    {
+      "id" : "BAD@definition",
+      "source" : "A flag indicating that the address is bad, in fact, useless.",
+      "target" : ""
+    },
+    {
+      "id" : "H",
+      "source" : "home address",
+      "target" : ""
+    },
+    {
+      "id" : "H@definition",
+      "source" : "A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.",
+      "target" : ""
+    },
+    {
+      "id" : "HP",
+      "source" : "primary home",
+      "target" : ""
+    },
+    {
+      "id" : "HP@definition",
+      "source" : "The primary home, to reach a person after business hours.",
+      "target" : ""
+    },
+    {
+      "id" : "HV",
+      "source" : "vacation home",
+      "target" : ""
+    },
+    {
+      "id" : "HV@definition",
+      "source" : "A vacation home, to reach a person while on vacation.",
+      "target" : ""
+    },
+    {
+      "id" : "TMP",
+      "source" : "temporary address",
+      "target" : ""
+    },
+    {
+      "id" : "TMP@definition",
+      "source" : "A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.",
+      "target" : ""
+    },
+    {
+      "id" : "WP",
+      "source" : "work place",
+      "target" : ""
+    },
+    {
+      "id" : "WP@definition",
+      "source" : "An office address. First choice for business related contacts during business hours.",
+      "target" : ""
+    },
+    {
+      "id" : "DIR",
+      "source" : "Direct",
+      "target" : ""
+    },
+    {
+      "id" : "DIR@definition",
+      "source" : "Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.",
+      "target" : ""
+    },
+    {
+      "id" : "PUB",
+      "source" : "Public",
+      "target" : ""
+    },
+    {
+      "id" : "PUB@definition",
+      "source" : "Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.",
+      "target" : ""
+    },
+    {
+      "id" : "BIR",
+      "source" : "birthplace",
+      "target" : ""
+    },
+    {
+      "id" : "PHYS",
+      "source" : "physical visit address",
+      "target" : ""
+    },
+    {
+      "id" : "PHYS@definition",
+      "source" : "Used primarily to visit an address.",
+      "target" : ""
+    },
+    {
+      "id" : "PST",
+      "source" : "postal address",
+      "target" : ""
+    },
+    {
+      "id" : "PST@definition",
+      "source" : "Used to send mail.",
+      "target" : ""
+    }]
+  }]
+}

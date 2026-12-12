@@ -1,0 +1,82 @@
+{
+  "id" : "CodeSystem-dicom-audit-lifecycle",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "1",
+      "source" : "Origination / Creation",
+      "target" : ""
+    },
+    {
+      "id" : "2",
+      "source" : "Import / Copy",
+      "target" : ""
+    },
+    {
+      "id" : "3",
+      "source" : "Amendment",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "Verification",
+      "target" : ""
+    },
+    {
+      "id" : "5",
+      "source" : "Translation",
+      "target" : ""
+    },
+    {
+      "id" : "6",
+      "source" : "Access / Use",
+      "target" : ""
+    },
+    {
+      "id" : "7",
+      "source" : "De-identification",
+      "target" : ""
+    },
+    {
+      "id" : "8",
+      "source" : "Aggregation / summarization / derivation",
+      "target" : ""
+    },
+    {
+      "id" : "9",
+      "source" : "Report",
+      "target" : ""
+    },
+    {
+      "id" : "10",
+      "source" : "Export",
+      "target" : ""
+    },
+    {
+      "id" : "11",
+      "source" : "Disclosure",
+      "target" : ""
+    },
+    {
+      "id" : "12",
+      "source" : "Receipt of disclosure",
+      "target" : ""
+    },
+    {
+      "id" : "13",
+      "source" : "Archiving",
+      "target" : ""
+    },
+    {
+      "id" : "14",
+      "source" : "Logical deletion",
+      "target" : ""
+    },
+    {
+      "id" : "15",
+      "source" : "Permanent erasure / Physical destruction",
+      "target" : ""
+    }]
+  }]
+}

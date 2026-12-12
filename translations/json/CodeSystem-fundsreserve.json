@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-fundsreserve",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "patient",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "patient@definition",
+      "source" : "The payor is requested to reserve funds for the provision of the named services by any provider for settlement of future claims related to this request.",
+      "target" : ""
+    },
+    {
+      "id" : "provider",
+      "source" : "Provider",
+      "target" : ""
+    },
+    {
+      "id" : "provider@definition",
+      "source" : "The payor is requested to reserve funds solely for the named provider for settlement of future claims related to this request.",
+      "target" : ""
+    },
+    {
+      "id" : "none",
+      "source" : "None",
+      "target" : ""
+    },
+    {
+      "id" : "none@definition",
+      "source" : "The payor is not being requested to reserve any funds for the settlement of future claims.",
+      "target" : ""
+    }]
+  }]
+}

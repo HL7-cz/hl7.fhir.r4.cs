@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-provenance-entity-role" original="Resource CodeSystem-provenance-entity-role" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="derivation">
+        <source>Derivation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="derivation@definition">
+        <source>A transformation of an entity into another, an update of an entity resulting in a new one, or the construction of a new entity based on a pre-existing entity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="revision">
+        <source>Revision</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="revision@definition">
+        <source>A derivation for which the resulting entity is a revised version of some original.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="quotation">
+        <source>Quotation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="quotation@definition">
+        <source>The repeat of (some or all of) an entity, such as text or image, by someone who might or might not be its original author.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="source">
+        <source>Source</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="source@definition">
+        <source>A primary source for a topic refers to something produced by some agent with direct experience and knowledge about the topic, at the time of the topic's study, without benefit from hindsight.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="removal">
+        <source>Removal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-entity-role" resname="removal@definition">
+        <source>A derivation for which the entity is removed from accessibility usually through the use of the Delete operation.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

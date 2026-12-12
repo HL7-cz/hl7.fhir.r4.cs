@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-network-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "1",
+      "source" : "Machine Name",
+      "target" : ""
+    },
+    {
+      "id" : "1@definition",
+      "source" : "The machine name, including DNS name.",
+      "target" : ""
+    },
+    {
+      "id" : "2",
+      "source" : "IP Address",
+      "target" : ""
+    },
+    {
+      "id" : "2@definition",
+      "source" : "The assigned Internet Protocol (IP) address.",
+      "target" : ""
+    },
+    {
+      "id" : "3",
+      "source" : "Telephone Number",
+      "target" : ""
+    },
+    {
+      "id" : "3@definition",
+      "source" : "The assigned telephone number.",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "Email address",
+      "target" : ""
+    },
+    {
+      "id" : "4@definition",
+      "source" : "The assigned email address.",
+      "target" : ""
+    },
+    {
+      "id" : "5",
+      "source" : "URI",
+      "target" : ""
+    },
+    {
+      "id" : "5@definition",
+      "source" : "URI (User directory, HTTP-PUT, ftp, etc.).",
+      "target" : ""
+    }]
+  }]
+}

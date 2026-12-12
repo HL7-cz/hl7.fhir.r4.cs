@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-code-search-support",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "explicit",
+      "source" : "Explicit Codes",
+      "target" : ""
+    },
+    {
+      "id" : "explicit@definition",
+      "source" : "The search for code on ValueSet only includes codes explicitly detailed on includes or expansions.",
+      "target" : ""
+    },
+    {
+      "id" : "all",
+      "source" : "Implicit Codes",
+      "target" : ""
+    },
+    {
+      "id" : "all@definition",
+      "source" : "The search for code on ValueSet only includes all codes based on the expansion of the value set.",
+      "target" : ""
+    }]
+  }]
+}

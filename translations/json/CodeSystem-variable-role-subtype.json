@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-variable-role-subtype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "population",
+      "source" : "population",
+      "target" : ""
+    },
+    {
+      "id" : "population@definition",
+      "source" : "variable represents a population.",
+      "target" : ""
+    },
+    {
+      "id" : "subpopulation",
+      "source" : "subpopulation",
+      "target" : ""
+    },
+    {
+      "id" : "subpopulation@definition",
+      "source" : "variable represents a subpopulation.",
+      "target" : ""
+    },
+    {
+      "id" : "exposure",
+      "source" : "exposure",
+      "target" : ""
+    },
+    {
+      "id" : "exposure@definition",
+      "source" : "variable represents an exposure.",
+      "target" : ""
+    },
+    {
+      "id" : "referenceExposure",
+      "source" : "reference exposure",
+      "target" : ""
+    },
+    {
+      "id" : "referenceExposure@definition",
+      "source" : "variable represents a reference exposure.",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariable",
+      "source" : "measured variable",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariable@definition",
+      "source" : "variable represents a measured variable.",
+      "target" : ""
+    },
+    {
+      "id" : "confounder",
+      "source" : "confounder",
+      "target" : ""
+    },
+    {
+      "id" : "confounder@definition",
+      "source" : "variable represents a confounder.",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariableA",
+      "source" : "measured variable A",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariableA@definition",
+      "source" : "variable represents a first of two measured variables to be used in a measured variable that is a mathematical operation of two measured variables.",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariableB",
+      "source" : "measured variable B",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariableB@definition",
+      "source" : "variable represents a second of two measured variables to be used in a measured variable that is a mathematical operation of two measured variables.",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariableAB",
+      "source" : "measured variable A to B",
+      "target" : ""
+    },
+    {
+      "id" : "measuredVariableAB@definition",
+      "source" : "variable represents a result of a mathematical operation of two measured variables.",
+      "target" : ""
+    }]
+  }]
+}

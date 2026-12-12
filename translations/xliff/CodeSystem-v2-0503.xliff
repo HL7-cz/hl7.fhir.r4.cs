@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0503" original="Resource CodeSystem-v2-0503" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0503" resname="S">
+        <source>Sequential</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0503" resname="S@definition">
+        <source>Sequential</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0503" resname="C">
+        <source>Cyclical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0503" resname="C@definition">
+        <source>Cyclical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0503" resname="R">
+        <source>Reserved for future use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0503" resname="R@definition">
+        <source>Reserved for future use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0503" resname="!!C@codesystem-concept-comments">
+        <source>Used for indicating a repeating cycle of service requests; for example, individual intravenous solutions used in a cyclical sequence (a.k.a. &quot;Alternating IVs&quot;). This value would be compatible with linking separate service requests or with having all cyclical service request components in a single service request. Likewise, the value would be compatible with either Parent-Child messages or a single service request message to communicate the service requests' sequencing</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

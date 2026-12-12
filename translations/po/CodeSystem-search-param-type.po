@@ -1,0 +1,91 @@
+
+# null
+#: number
+msgid "Number"
+msgstr ""
+
+# null
+#: number@definition
+msgid "Search parameter SHALL be a number (a whole number, or a decimal)."
+msgstr ""
+
+# null
+#: date
+msgid "Date/DateTime"
+msgstr ""
+
+# null
+#: date@definition
+msgid "Search parameter is on a date/time. The date format is the standard XML format, though other formats may be supported."
+msgstr ""
+
+# null
+#: string
+msgid "String"
+msgstr ""
+
+# null
+#: string@definition
+msgid "Search parameter is a simple string, like a name part. Search is case-insensitive and accent-insensitive. May match just the start of a string. String parameters may contain spaces."
+msgstr ""
+
+# null
+#: token
+msgid "Token"
+msgstr ""
+
+# null
+#: token@definition
+msgid "Search parameter on a coded element or identifier. May be used to search through the text, display, code and code/codesystem (for codes) and label, system and key (for identifier). Its value is either a string or a pair of namespace and value, separated by a \"|\", depending on the modifier used."
+msgstr ""
+
+# null
+#: reference
+msgid "Reference"
+msgstr ""
+
+# null
+#: reference@definition
+msgid "A reference to another resource (Reference or canonical)."
+msgstr ""
+
+# null
+#: composite
+msgid "Composite"
+msgstr ""
+
+# null
+#: composite@definition
+msgid "A composite search parameter that combines a search on two values together."
+msgstr ""
+
+# null
+#: quantity
+msgid "Quantity"
+msgstr ""
+
+# null
+#: quantity@definition
+msgid "A search parameter that searches on a quantity."
+msgstr ""
+
+# null
+#: uri
+msgid "URI"
+msgstr ""
+
+# null
+#: uri@definition
+msgid "A search parameter that searches on a URI (RFC 3986)."
+msgstr ""
+
+# null
+#: special
+msgid "Special"
+msgstr ""
+
+# null
+#: special@definition
+msgid "Special logic applies to this parameter per the description of the search parameter."
+msgstr ""
+

@@ -1,0 +1,347 @@
+{
+  "id" : "CodeSystem-event-resource-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ChargeItem",
+      "source" : "ChargeItem",
+      "target" : ""
+    },
+    {
+      "id" : "ChargeItem@definition",
+      "source" : "Item containing charge code(s) associated with the provision of healthcare provider products.",
+      "target" : ""
+    },
+    {
+      "id" : "ClaimResponse",
+      "source" : "ClaimResponse",
+      "target" : ""
+    },
+    {
+      "id" : "ClaimResponse@definition",
+      "source" : "Remittance resource.",
+      "target" : ""
+    },
+    {
+      "id" : "ClinicalImpression",
+      "source" : "ClinicalImpression",
+      "target" : ""
+    },
+    {
+      "id" : "ClinicalImpression@definition",
+      "source" : "A clinical assessment performed when planning treatments and management strategies for a patient.",
+      "target" : ""
+    },
+    {
+      "id" : "Communication",
+      "source" : "Communication",
+      "target" : ""
+    },
+    {
+      "id" : "Communication@definition",
+      "source" : "A record of information transmitted from a sender to a receiver.",
+      "target" : ""
+    },
+    {
+      "id" : "Composition",
+      "source" : "Composition",
+      "target" : ""
+    },
+    {
+      "id" : "Composition@definition",
+      "source" : "A set of resources composed into a single coherent clinical statement with clinical attestation.",
+      "target" : ""
+    },
+    {
+      "id" : "Condition",
+      "source" : "Condition",
+      "target" : ""
+    },
+    {
+      "id" : "Condition@definition",
+      "source" : "Detailed information about conditions, problems or diagnoses.",
+      "target" : ""
+    },
+    {
+      "id" : "Consent",
+      "source" : "Consent",
+      "target" : ""
+    },
+    {
+      "id" : "Consent@definition",
+      "source" : "A healthcare consumer's policy choices to permits or denies recipients or roles to perform actions for specific purposes and periods of time.",
+      "target" : ""
+    },
+    {
+      "id" : "Coverage",
+      "source" : "Coverage",
+      "target" : ""
+    },
+    {
+      "id" : "Coverage@definition",
+      "source" : "Insurance or medical plan or a payment agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "DeviceUseStatement",
+      "source" : "DeviceUseStatement",
+      "target" : ""
+    },
+    {
+      "id" : "DeviceUseStatement@definition",
+      "source" : "Record of use of a device.",
+      "target" : ""
+    },
+    {
+      "id" : "DiagnosticReport",
+      "source" : "DiagnosticReport",
+      "target" : ""
+    },
+    {
+      "id" : "DiagnosticReport@definition",
+      "source" : "A Diagnostic report - a combination of request information, atomic results, images, interpretation, as well as formatted reports.",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentManifest",
+      "source" : "DocumentManifest",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentManifest@definition",
+      "source" : "A list that defines a set of documents.",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentReference",
+      "source" : "DocumentReference",
+      "target" : ""
+    },
+    {
+      "id" : "DocumentReference@definition",
+      "source" : "A reference to a document.",
+      "target" : ""
+    },
+    {
+      "id" : "Encounter",
+      "source" : "Encounter",
+      "target" : ""
+    },
+    {
+      "id" : "Encounter@definition",
+      "source" : "An interaction during which services are provided to the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "EnrollmentResponse",
+      "source" : "EnrollmentResponse",
+      "target" : ""
+    },
+    {
+      "id" : "EnrollmentResponse@definition",
+      "source" : "EnrollmentResponse resource.",
+      "target" : ""
+    },
+    {
+      "id" : "EpisodeOfCare",
+      "source" : "EpisodeOfCare",
+      "target" : ""
+    },
+    {
+      "id" : "EpisodeOfCare@definition",
+      "source" : "An association of a Patient with an Organization and  Healthcare Provider(s) for a period of time that the Organization assumes some level of responsibility.",
+      "target" : ""
+    },
+    {
+      "id" : "ExplanationOfBenefit",
+      "source" : "ExplanationOfBenefit",
+      "target" : ""
+    },
+    {
+      "id" : "ExplanationOfBenefit@definition",
+      "source" : "Explanation of Benefit resource.",
+      "target" : ""
+    },
+    {
+      "id" : "FamilyMemberHistory",
+      "source" : "FamilyMemberHistory",
+      "target" : ""
+    },
+    {
+      "id" : "FamilyMemberHistory@definition",
+      "source" : "Information about patient's relatives, relevant for patient.",
+      "target" : ""
+    },
+    {
+      "id" : "GuidanceResponse",
+      "source" : "GuidanceResponse",
+      "target" : ""
+    },
+    {
+      "id" : "GuidanceResponse@definition",
+      "source" : "The formal response to a guidance request.",
+      "target" : ""
+    },
+    {
+      "id" : "ImagingStudy",
+      "source" : "ImagingStudy",
+      "target" : ""
+    },
+    {
+      "id" : "ImagingStudy@definition",
+      "source" : "A set of images produced in single study (one or more series of references images).",
+      "target" : ""
+    },
+    {
+      "id" : "Immunization",
+      "source" : "Immunization",
+      "target" : ""
+    },
+    {
+      "id" : "Immunization@definition",
+      "source" : "Immunization event information.",
+      "target" : ""
+    },
+    {
+      "id" : "MeasureReport",
+      "source" : "MeasureReport",
+      "target" : ""
+    },
+    {
+      "id" : "MeasureReport@definition",
+      "source" : "Results of a measure evaluation.",
+      "target" : ""
+    },
+    {
+      "id" : "Media",
+      "source" : "Media",
+      "target" : ""
+    },
+    {
+      "id" : "Media@definition",
+      "source" : "A photo, video, or audio recording acquired or used in healthcare. The actual content may be inline or provided by direct reference.",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationAdministration",
+      "source" : "MedicationAdministration",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationAdministration@definition",
+      "source" : "Administration of medication to a patient.",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationDispense",
+      "source" : "MedicationDispense",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationDispense@definition",
+      "source" : "Dispensing a medication to a named patient.",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationStatement",
+      "source" : "MedicationStatement",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationStatement@definition",
+      "source" : "Record of medication being taken by a patient.",
+      "target" : ""
+    },
+    {
+      "id" : "Observation",
+      "source" : "Observation",
+      "target" : ""
+    },
+    {
+      "id" : "Observation@definition",
+      "source" : "Measurements and simple assertions.",
+      "target" : ""
+    },
+    {
+      "id" : "PaymentNotice",
+      "source" : "PaymentNotice",
+      "target" : ""
+    },
+    {
+      "id" : "PaymentNotice@definition",
+      "source" : "PaymentNotice request.",
+      "target" : ""
+    },
+    {
+      "id" : "PaymentReconciliation",
+      "source" : "PaymentReconciliation",
+      "target" : ""
+    },
+    {
+      "id" : "PaymentReconciliation@definition",
+      "source" : "PaymentReconciliation resource.",
+      "target" : ""
+    },
+    {
+      "id" : "Procedure",
+      "source" : "Procedure",
+      "target" : ""
+    },
+    {
+      "id" : "Procedure@definition",
+      "source" : "An action that is being or was performed on a patient.",
+      "target" : ""
+    },
+    {
+      "id" : "ProcessResponse",
+      "source" : "ProcessResponse",
+      "target" : ""
+    },
+    {
+      "id" : "ProcessResponse@definition",
+      "source" : "ProcessResponse resource.",
+      "target" : ""
+    },
+    {
+      "id" : "QuestionnaireResponse",
+      "source" : "QuestionnaireResponse",
+      "target" : ""
+    },
+    {
+      "id" : "QuestionnaireResponse@definition",
+      "source" : "A structured set of questions and their answers.",
+      "target" : ""
+    },
+    {
+      "id" : "RiskAssessment",
+      "source" : "RiskAssessment",
+      "target" : ""
+    },
+    {
+      "id" : "RiskAssessment@definition",
+      "source" : "Potential outcomes for a subject with likelihood.",
+      "target" : ""
+    },
+    {
+      "id" : "SupplyDelivery",
+      "source" : "SupplyDelivery",
+      "target" : ""
+    },
+    {
+      "id" : "SupplyDelivery@definition",
+      "source" : "Delivery of bulk Supplies.",
+      "target" : ""
+    },
+    {
+      "id" : "Task",
+      "source" : "Task",
+      "target" : ""
+    },
+    {
+      "id" : "Task@definition",
+      "source" : "A task to be performed.",
+      "target" : ""
+    }]
+  }]
+}

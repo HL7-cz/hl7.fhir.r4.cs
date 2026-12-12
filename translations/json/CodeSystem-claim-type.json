@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-claim-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "institutional",
+      "source" : "Institutional",
+      "target" : ""
+    },
+    {
+      "id" : "institutional@definition",
+      "source" : "Hospital, clinic and typically inpatient claims.",
+      "target" : ""
+    },
+    {
+      "id" : "oral",
+      "source" : "Oral",
+      "target" : ""
+    },
+    {
+      "id" : "oral@definition",
+      "source" : "Dental, Denture and Hygiene claims.",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacy",
+      "source" : "Pharmacy",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacy@definition",
+      "source" : "Pharmacy claims for goods and services.",
+      "target" : ""
+    },
+    {
+      "id" : "professional",
+      "source" : "Professional",
+      "target" : ""
+    },
+    {
+      "id" : "professional@definition",
+      "source" : "Typically, outpatient claims from Physician, Psychological, Chiropractor, Physiotherapy, Speech Pathology, rehabilitative, consulting.",
+      "target" : ""
+    },
+    {
+      "id" : "vision",
+      "source" : "Vision",
+      "target" : ""
+    },
+    {
+      "id" : "vision@definition",
+      "source" : "Vision claims for professional services and products such as glasses and contact lenses.",
+      "target" : ""
+    }]
+  }]
+}

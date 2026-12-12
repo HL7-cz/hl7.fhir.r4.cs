@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0392",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "DB",
+      "source" : "Match on Date of Birth",
+      "target" : ""
+    },
+    {
+      "id" : "DB@definition",
+      "source" : "Match on Date of Birth",
+      "target" : null
+    },
+    {
+      "id" : "NA",
+      "source" : "Match on Name (Alpha Match)",
+      "target" : ""
+    },
+    {
+      "id" : "NA@definition",
+      "source" : "Match on Name (Alpha Match)",
+      "target" : null
+    },
+    {
+      "id" : "NP",
+      "source" : "Match on Name (Phonetic Match)",
+      "target" : ""
+    },
+    {
+      "id" : "NP@definition",
+      "source" : "Match on Name (Phonetic Match)",
+      "target" : null
+    },
+    {
+      "id" : "SS",
+      "source" : "Match on Social Security Number",
+      "target" : ""
+    },
+    {
+      "id" : "SS@definition",
+      "source" : "Match on Social Security Number",
+      "target" : null
+    }]
+  }]
+}

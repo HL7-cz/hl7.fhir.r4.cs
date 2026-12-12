@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-contract-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "privacy",
+      "source" : "Privacy",
+      "target" : ""
+    },
+    {
+      "id" : "privacy@definition",
+      "source" : "Privacy policy.",
+      "target" : ""
+    },
+    {
+      "id" : "disclosure",
+      "source" : "Disclosure",
+      "target" : ""
+    },
+    {
+      "id" : "disclosure@definition",
+      "source" : "Information disclosure policy.",
+      "target" : ""
+    },
+    {
+      "id" : "healthinsurance",
+      "source" : "Health Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "healthinsurance@definition",
+      "source" : "Health Insurance policy.",
+      "target" : ""
+    },
+    {
+      "id" : "supply",
+      "source" : "Supply Contract",
+      "target" : ""
+    },
+    {
+      "id" : "supply@definition",
+      "source" : "Contract to supply goods or services.",
+      "target" : ""
+    },
+    {
+      "id" : "consent",
+      "source" : "Consent",
+      "target" : ""
+    },
+    {
+      "id" : "consent@definition",
+      "source" : "Consent Directive.",
+      "target" : ""
+    }]
+  }]
+}

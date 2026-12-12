@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-encounter-special-arrangements" original="Resource CodeSystem-encounter-special-arrangements" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="wheel">
+        <source>Wheelchair</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="wheel@definition">
+        <source>The patient requires a wheelchair to be made available for the encounter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="add-bed">
+        <source>Additional bedding</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="add-bed@definition">
+        <source>An additional bed made available for a person accompanying the patient, for example a parent accompanying a child.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="int">
+        <source>Interpreter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="int@definition">
+        <source>The patient is not fluent in the local language and requires an interpreter to be available. Refer to the Patient.Language property for the type of interpreter required.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="att">
+        <source>Attendant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="att@definition">
+        <source>A person who accompanies a patient to provide assistive services necessary for the patient's care during the encounter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="dog">
+        <source>Guide dog</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-special-arrangements" resname="dog@definition">
+        <source>The patient has a guide dog and the location used for the encounter should be able to support the presence of the service animal.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-subscription-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "requested",
+      "source" : "Requested",
+      "target" : ""
+    },
+    {
+      "id" : "requested@definition",
+      "source" : "The client has requested the subscription, and the server has not yet set it up.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The subscription is active.",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "The server has an error executing the notification.",
+      "target" : ""
+    },
+    {
+      "id" : "off",
+      "source" : "Off",
+      "target" : ""
+    },
+    {
+      "id" : "off@definition",
+      "source" : "Too many errors have occurred or the subscription has expired.",
+      "target" : ""
+    }]
+  }]
+}

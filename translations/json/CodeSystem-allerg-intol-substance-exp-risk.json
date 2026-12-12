@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-allerg-intol-substance-exp-risk",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "known-reaction-risk",
+      "source" : "Known Reaction Risk",
+      "target" : ""
+    },
+    {
+      "id" : "known-reaction-risk@definition",
+      "source" : "Known risk of allergy or intolerance reaction upon exposure to the specified substance.",
+      "target" : ""
+    },
+    {
+      "id" : "no-known-reaction-risk",
+      "source" : "No Known Reaction Risk",
+      "target" : ""
+    },
+    {
+      "id" : "no-known-reaction-risk@definition",
+      "source" : "No known risk of allergy or intolerance reaction upon exposure to the specified substance.",
+      "target" : ""
+    }]
+  }]
+}

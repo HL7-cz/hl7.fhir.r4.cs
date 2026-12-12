@@ -1,0 +1,352 @@
+{
+  "id" : "CodeSystem-v2-0200",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "O",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Other",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Assigned",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Assigned",
+      "target" : null
+    },
+    {
+      "id" : "B",
+      "source" : "Birth name",
+      "target" : ""
+    },
+    {
+      "id" : "B@definition",
+      "source" : "Birth name",
+      "target" : null
+    },
+    {
+      "id" : "BAD",
+      "source" : "Bad Name",
+      "target" : ""
+    },
+    {
+      "id" : "BAD@definition",
+      "source" : "Bad Name",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Adopted Name",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Adopted Name",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "Customary Name",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Customary Name",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Fathers Name",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Fathers Name",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Licensing Name",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Licensing Name",
+      "target" : null
+    },
+    {
+      "id" : "K",
+      "source" : "Business name",
+      "target" : ""
+    },
+    {
+      "id" : "K@definition",
+      "source" : "Business name",
+      "target" : null
+    },
+    {
+      "id" : "L",
+      "source" : "Official Registry Name",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "Official Registry Name",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "Maiden Name",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Maiden Name",
+      "target" : null
+    },
+    {
+      "id" : "MSK",
+      "source" : "Masked",
+      "target" : ""
+    },
+    {
+      "id" : "MSK@definition",
+      "source" : "Masked",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Nickname",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Nickname",
+      "target" : null
+    },
+    {
+      "id" : "NAV",
+      "source" : "Temporarily Unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "NAV@definition",
+      "source" : "Temporarily Unavailable",
+      "target" : null
+    },
+    {
+      "id" : "NB",
+      "source" : "Newborn Name",
+      "target" : ""
+    },
+    {
+      "id" : "NB@definition",
+      "source" : "Newborn Name",
+      "target" : null
+    },
+    {
+      "id" : "NOUSE",
+      "source" : "No Longer To Be Used",
+      "target" : ""
+    },
+    {
+      "id" : "NOUSE@definition",
+      "source" : "No Longer To Be Used",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Name of Partner/Spouse",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Name of Partner/Spouse",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Registered Name",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Registered Name",
+      "target" : null
+    },
+    {
+      "id" : "REL",
+      "source" : "Religious",
+      "target" : ""
+    },
+    {
+      "id" : "REL@definition",
+      "source" : "Religious",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "Pseudonym",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Pseudonym",
+      "target" : null
+    },
+    {
+      "id" : "T",
+      "source" : "Indigenous/Tribal",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Indigenous/Tribal",
+      "target" : null
+    },
+    {
+      "id" : "TEMP",
+      "source" : "Temporary Name",
+      "target" : ""
+    },
+    {
+      "id" : "TEMP@definition",
+      "source" : "Temporary Name",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Unknown",
+      "target" : null
+    },
+    {
+      "id" : "...",
+      "source" : "No suggested values defined",
+      "target" : ""
+    },
+    {
+      "id" : "...@definition",
+      "source" : "No suggested values defined",
+      "target" : null
+    },
+    {
+      "id" : "!!A@codesystem-concept-comments",
+      "source" : "A name assigned to a person. Reasons some organizations assign alternate names may include not knowing the person's name, or to maintain anonymity. Some, but not necessarily all, of the name types that people call \"alias\" may fit into this category.",
+      "target" : ""
+    },
+    {
+      "id" : "!!B@codesystem-concept-comments",
+      "source" : "A name that a person had shortly after being born. Usually for family names but may be used to mark given names at birth that may have changed later.\\r\\nThis is not for temporary names assigned at birth while a newborn is not yet named",
+      "target" : ""
+    },
+    {
+      "id" : "!!BAD@codesystem-concept-comments",
+      "source" : "A name that was wrongly used in the past and is now maintained only for the purposes of searching",
+      "target" : ""
+    },
+    {
+      "id" : "!!C@codesystem-concept-comments",
+      "source" : "A name acquired by adoption",
+      "target" : ""
+    },
+    {
+      "id" : "!!D@codesystem-concept-comments",
+      "source" : "Known as/conventional/the one you use.  May also be known asa preferred name.",
+      "target" : ""
+    },
+    {
+      "id" : "!!F@codesystem-concept-comments",
+      "source" : "Fathers Name ( Patronymic Name)",
+      "target" : ""
+    },
+    {
+      "id" : "!!K@codesystem-concept-comments",
+      "source" : "A name used in a Professional or Business context. Also includes writer’s pseudonym, artist’s name, stage name, street name, etc.\\r\\n\\r\\nAn example of use is where a person with multiple proper names (i.e. married) uses one of the particular names in a professional",
+      "target" : ""
+    },
+    {
+      "id" : "!!L@codesystem-concept-comments",
+      "source" : "The formal name as registered in an official (government) registry, but which name might not be commonly used. May correspond to legal name\\r\\nFor many people, customary name is also their official name",
+      "target" : ""
+    },
+    {
+      "id" : "!!M@codesystem-concept-comments",
+      "source" : "A name you had just before you got married",
+      "target" : ""
+    },
+    {
+      "id" : "!!MSK@codesystem-concept-comments",
+      "source" : "There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.\\r\\n\\r\\nNote: using this null flavor does provide information that may be a breach of confidentiality, even though no detail data is provided. Its primary purpose is for those circumstances where it is necessary to inform the receiver that the information does exist without providing any detail.",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@codesystem-concept-comments",
+      "source" : "Nickname /\"Call me\" Name/Street Name",
+      "target" : ""
+    },
+    {
+      "id" : "!!NAV@codesystem-concept-comments",
+      "source" : "Information is not available at this time but it is expected that it will be available later.\\r\\nIncludes John or Jane Doe situations",
+      "target" : ""
+    },
+    {
+      "id" : "!!NB@codesystem-concept-comments",
+      "source" : "A name assigned on a temporary basis at birth. i.e. \"Baby of Smith\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!NOUSE@codesystem-concept-comments",
+      "source" : "Name not to be used anymore for personal reasons",
+      "target" : ""
+    },
+    {
+      "id" : "!!P@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v2.7.",
+      "target" : ""
+    },
+    {
+      "id" : "!!R@codesystem-concept-comments",
+      "source" : "(animals only)\\r\\nRetained for backwards compatibility only as of v2.7. Use \"L\" instead - has same meaning",
+      "target" : ""
+    },
+    {
+      "id" : "!!REL@codesystem-concept-comments",
+      "source" : "e.g. Sister Mary Francis, Brother John",
+      "target" : ""
+    },
+    {
+      "id" : "!!S@codesystem-concept-comments",
+      "source" : "Coded Pseudo-Name to ensure anonymity",
+      "target" : ""
+    },
+    {
+      "id" : "!!T@codesystem-concept-comments",
+      "source" : "Indigenous/Tribal/Community Name  e.g. Chief Red Cloud",
+      "target" : ""
+    },
+    {
+      "id" : "!!TEMP@codesystem-concept-comments",
+      "source" : "A temporary name. Note that a name valid time can provide more detailed information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!U@codesystem-concept-comments",
+      "source" : "Unknown",
+      "target" : ""
+    }]
+  }]
+}

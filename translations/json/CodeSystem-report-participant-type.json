@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-report-participant-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "test-engine",
+      "source" : "Test Engine",
+      "target" : ""
+    },
+    {
+      "id" : "test-engine@definition",
+      "source" : "The test execution engine.",
+      "target" : ""
+    },
+    {
+      "id" : "client",
+      "source" : "Client",
+      "target" : ""
+    },
+    {
+      "id" : "client@definition",
+      "source" : "A FHIR Client.",
+      "target" : ""
+    },
+    {
+      "id" : "server",
+      "source" : "Server",
+      "target" : ""
+    },
+    {
+      "id" : "server@definition",
+      "source" : "A FHIR Server.",
+      "target" : ""
+    }]
+  }]
+}

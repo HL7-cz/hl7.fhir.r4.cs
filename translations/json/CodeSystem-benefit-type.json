@@ -1,0 +1,127 @@
+{
+  "id" : "CodeSystem-benefit-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "benefit",
+      "source" : "Benefit",
+      "target" : ""
+    },
+    {
+      "id" : "benefit@definition",
+      "source" : "Maximum benefit allowable.",
+      "target" : ""
+    },
+    {
+      "id" : "deductible",
+      "source" : "Deductible",
+      "target" : ""
+    },
+    {
+      "id" : "deductible@definition",
+      "source" : "Cost to be incurred before benefits are applied",
+      "target" : ""
+    },
+    {
+      "id" : "visit",
+      "source" : "Visit",
+      "target" : ""
+    },
+    {
+      "id" : "visit@definition",
+      "source" : "Service visit",
+      "target" : ""
+    },
+    {
+      "id" : "room",
+      "source" : "Room",
+      "target" : ""
+    },
+    {
+      "id" : "room@definition",
+      "source" : "Type of room",
+      "target" : ""
+    },
+    {
+      "id" : "copay",
+      "source" : "Copayment per service",
+      "target" : ""
+    },
+    {
+      "id" : "copay@definition",
+      "source" : "Copayment per service",
+      "target" : ""
+    },
+    {
+      "id" : "copay-percent",
+      "source" : "Copayment Percent per service",
+      "target" : ""
+    },
+    {
+      "id" : "copay-percent@definition",
+      "source" : "Copayment percentage per service",
+      "target" : ""
+    },
+    {
+      "id" : "copay-maximum",
+      "source" : "Copayment maximum per service",
+      "target" : ""
+    },
+    {
+      "id" : "copay-maximum@definition",
+      "source" : "Copayment maximum per service",
+      "target" : ""
+    },
+    {
+      "id" : "vision-exam",
+      "source" : "Vision Exam",
+      "target" : ""
+    },
+    {
+      "id" : "vision-exam@definition",
+      "source" : "Vision Exam",
+      "target" : ""
+    },
+    {
+      "id" : "vision-glasses",
+      "source" : "Vision Glasses",
+      "target" : ""
+    },
+    {
+      "id" : "vision-glasses@definition",
+      "source" : "Frames and lenses",
+      "target" : ""
+    },
+    {
+      "id" : "vision-contacts",
+      "source" : "Vision Contacts Coverage",
+      "target" : ""
+    },
+    {
+      "id" : "vision-contacts@definition",
+      "source" : "Contact Lenses",
+      "target" : ""
+    },
+    {
+      "id" : "medical-primarycare",
+      "source" : "Medical Primary Health Coverage",
+      "target" : ""
+    },
+    {
+      "id" : "medical-primarycare@definition",
+      "source" : "Medical Primary Health Coverage",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacy-dispense",
+      "source" : "Pharmacy Dispense Coverage",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacy-dispense@definition",
+      "source" : "Pharmacy Dispense Coverage",
+      "target" : ""
+    }]
+  }]
+}

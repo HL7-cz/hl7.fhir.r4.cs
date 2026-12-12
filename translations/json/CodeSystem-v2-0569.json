@@ -1,0 +1,42 @@
+{
+  "id" : "CodeSystem-v2-0569",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "EOB",
+      "source" : "Print on EOB",
+      "target" : ""
+    },
+    {
+      "id" : "EOB@definition",
+      "source" : "Print on EOB",
+      "target" : null
+    },
+    {
+      "id" : "PAT",
+      "source" : "Inform Patient",
+      "target" : ""
+    },
+    {
+      "id" : "PAT@definition",
+      "source" : "Inform Patient",
+      "target" : null
+    },
+    {
+      "id" : "PRO",
+      "source" : "Inform Provider",
+      "target" : ""
+    },
+    {
+      "id" : "PRO@definition",
+      "source" : "Inform Provider",
+      "target" : null
+    },
+    {
+      "id" : "!!EOB@codesystem-concept-comments",
+      "source" : "Instructs party to print this adjustment on the EOB (Explanation of Benefits) handed to the patient",
+      "target" : ""
+    }]
+  }]
+}

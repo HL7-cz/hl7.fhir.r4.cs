@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-action-required-behavior" original="Resource CodeSystem-action-required-behavior" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-action-required-behavior" resname="must">
+        <source>Must</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-required-behavior" resname="must@definition">
+        <source>An action with this behavior must be included in the actions processed by the end user; the end user SHALL NOT choose not to include this action.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-required-behavior" resname="could">
+        <source>Could</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-required-behavior" resname="could@definition">
+        <source>An action with this behavior may be included in the set of actions processed by the end user.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-required-behavior" resname="must-unless-documented">
+        <source>Must Unless Documented</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-required-behavior" resname="must-unless-documented@definition">
+        <source>An action with this behavior must be included in the set of actions processed by the end user, unless the end user provides documentation as to why the action was not included.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,43 @@
+{
+  "id" : "CodeSystem-examplescenario-actor-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "person",
+      "source" : "Person",
+      "target" : ""
+    },
+    {
+      "id" : "person@definition",
+      "original" : "A person.",
+      "source" : "A human actor",
+      "target" : "!!"
+    },
+    {
+      "id" : "system",
+      "source" : "System",
+      "target" : null
+    },
+    {
+      "id" : "system@definition",
+      "source" : "A software application or other system",
+      "target" : null
+    },
+    {
+      "id" : "!!person@definition",
+      "source" : "A person.",
+      "target" : ""
+    },
+    {
+      "id" : "!!entity",
+      "source" : "System",
+      "target" : ""
+    },
+    {
+      "id" : "!!entity@definition",
+      "source" : "A system.",
+      "target" : ""
+    }]
+  }]
+}

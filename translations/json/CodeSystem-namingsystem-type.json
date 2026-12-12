@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-namingsystem-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "codesystem",
+      "source" : "Code System",
+      "target" : ""
+    },
+    {
+      "id" : "codesystem@definition",
+      "source" : "The naming system is used to define concepts and symbols to represent those concepts; e.g. UCUM, LOINC, NDC code, local lab codes, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "identifier",
+      "source" : "Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "identifier@definition",
+      "source" : "The naming system is used to manage identifiers (e.g. license numbers, order numbers, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "root",
+      "source" : "Root",
+      "target" : ""
+    },
+    {
+      "id" : "root@definition",
+      "source" : "The naming system is used as the root for other identifiers and naming systems.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: fhirpath
+msgctxt "fhirpath"
+msgid "FHIRPath"
+msgstr ""
+
+#: fhirpath@definition
+msgctxt "fhirpath@definition"
+msgid "The context is all elements that match the FHIRPath query found in the expression."
+msgstr ""
+
+#: element
+msgctxt "element"
+msgid "Element ID"
+msgstr ""
+
+#: element@definition
+msgctxt "element@definition"
+msgid "The context is any element that has an ElementDefinition.id that matches that found in the expression. This includes ElementDefinition Ids that have slicing identifiers. The full path for the element is [url]#[elementid]. If there is no #, the Element id is one defined in the base specification."
+msgstr ""
+
+#: extension
+msgctxt "extension"
+msgid "Extension URL"
+msgstr ""
+
+#: extension@definition
+msgctxt "extension@definition"
+msgid "The context is a particular extension from a particular StructureDefinition, and the expression is just a uri that identifies the extension."
+msgstr ""

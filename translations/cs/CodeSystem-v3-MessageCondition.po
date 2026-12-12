@@ -1,0 +1,138 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: 0
+msgctxt "0"
+msgid "Message accepted"
+msgstr ""
+
+#: 0@definition
+msgctxt "0@definition"
+msgid "Success. Optional, as in version 2.x the AA conveys success. Used for systems that must always return a status code."
+msgstr ""
+
+#: 100
+msgctxt "100"
+msgid "Sequence error"
+msgstr ""
+
+#: 100@definition
+msgctxt "100@definition"
+msgid "The message elements were not in the proper order, or required elements are missing."
+msgstr ""
+
+#: 101
+msgctxt "101"
+msgid "Missing required element."
+msgstr ""
+
+#: 101@definition
+msgctxt "101@definition"
+msgid "A required message element is missing."
+msgstr ""
+
+#: 102
+msgctxt "102"
+msgid "Data type error"
+msgstr ""
+
+#: 102@definition
+msgctxt "102@definition"
+msgid "An element is represented by a data type that is not compatible with that which is allowable."
+msgstr ""
+
+#: 103
+msgctxt "103"
+msgid "Table value not found"
+msgstr ""
+
+#: 103@definition
+msgctxt "103@definition"
+msgid "The value received for a common HL7 or user defined table was not found to match allowable table values."
+msgstr ""
+
+#: 200
+msgctxt "200"
+msgid "Unsupported message type"
+msgstr ""
+
+#: 200@definition
+msgctxt "200@definition"
+msgid "The message type is not supported."
+msgstr ""
+
+#: 201
+msgctxt "201"
+msgid "Unsupported interaction"
+msgstr ""
+
+#: 201@definition
+msgctxt "201@definition"
+msgid "The identified interaction is not supported."
+msgstr ""
+
+#: 202
+msgctxt "202"
+msgid "Unsupported ProcessingID"
+msgstr ""
+
+#: 202@definition
+msgctxt "202@definition"
+msgid "The ProcessingID is not supported."
+msgstr ""
+
+#: 203
+msgctxt "203"
+msgid "Unsupported VersionID"
+msgstr ""
+
+#: 203@definition
+msgctxt "203@definition"
+msgid "The VersionID is not supported."
+msgstr ""
+
+#: 204
+msgctxt "204"
+msgid "Unknown key identifier"
+msgstr ""
+
+#: 204@definition
+msgctxt "204@definition"
+msgid "The identifier for a patient, order, etc. was not found. Occurs for transactions other than additions."
+msgstr ""
+
+#: 205
+msgctxt "205"
+msgid "Duplicate key identifier"
+msgstr ""
+
+#: 205@definition
+msgctxt "205@definition"
+msgid "The identifier for a patient, order, etc. already exists. Occurs in response to addition transactions (e.g. new Admit, new Order, etc.)."
+msgstr ""
+
+#: 206
+msgctxt "206"
+msgid "Application record locked"
+msgstr ""
+
+#: 206@definition
+msgctxt "206@definition"
+msgid "The transaction could not be performed at the application storage level, e.g. database locked."
+msgstr ""
+
+#: 207
+msgctxt "207"
+msgid "Application internal error"
+msgstr ""
+
+#: 207@definition
+msgctxt "207@definition"
+msgid "A catchall for internal errors not explicitly covered by other error codes."
+msgstr ""

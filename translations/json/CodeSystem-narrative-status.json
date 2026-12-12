@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-narrative-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "generated",
+      "source" : "Generated",
+      "target" : ""
+    },
+    {
+      "id" : "generated@definition",
+      "source" : "The contents of the narrative are entirely generated from the core elements in the content.",
+      "target" : ""
+    },
+    {
+      "id" : "extensions",
+      "source" : "Extensions",
+      "target" : ""
+    },
+    {
+      "id" : "extensions@definition",
+      "source" : "The contents of the narrative are entirely generated from the core elements in the content and some of the content is generated from extensions. The narrative SHALL reflect the impact of all modifier extensions.",
+      "target" : ""
+    },
+    {
+      "id" : "additional",
+      "source" : "Additional",
+      "target" : ""
+    },
+    {
+      "id" : "additional@definition",
+      "source" : "The contents of the narrative may contain additional information not found in the structured data. Note that there is no computable way to determine what the extra information is, other than by human inspection.",
+      "target" : ""
+    },
+    {
+      "id" : "empty",
+      "source" : "Empty",
+      "target" : ""
+    },
+    {
+      "id" : "empty@definition",
+      "source" : "The contents of the narrative are some equivalent of \"No human-readable text provided in this case\".",
+      "target" : ""
+    }]
+  }]
+}

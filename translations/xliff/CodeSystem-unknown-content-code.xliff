@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-unknown-content-code" original="Resource CodeSystem-unknown-content-code" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="no">
+        <source>Neither Elements or Extensions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="no@definition">
+        <source>The application does not accept either unknown elements or extensions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="extensions">
+        <source>Unknown Extensions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="extensions@definition">
+        <source>The application accepts unknown extensions, but not unknown elements.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="elements">
+        <source>Unknown Elements</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="elements@definition">
+        <source>The application accepts unknown elements, but not unknown extensions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="both">
+        <source>Unknown Elements and Extensions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-unknown-content-code" resname="both@definition">
+        <source>The application accepts unknown elements and extensions.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,157 @@
+{
+  "id" : "CodeSystem-cdshooks-card-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "coverage-info",
+      "source" : "Coverage Information",
+      "target" : ""
+    },
+    {
+      "id" : "coverage-info@definition",
+      "source" : "Information related to the patient's coverage, including whether a service is covered, requires prior authorization, is approved without seeking prior authorization, and/or requires additional documentation or data collection",
+      "target" : ""
+    },
+    {
+      "id" : "unsolicited-determ",
+      "source" : "Unsolicited Determination",
+      "target" : ""
+    },
+    {
+      "id" : "unsolicited-determ@definition",
+      "source" : "An unsolicited approval of the service as having prior authorization requirements met without a formal submission of a prior authorization request",
+      "target" : ""
+    },
+    {
+      "id" : "claim",
+      "source" : "Claim",
+      "target" : ""
+    },
+    {
+      "id" : "claim@definition",
+      "source" : "Information about what steps need to be taken to submit a claim for the service",
+      "target" : ""
+    },
+    {
+      "id" : "insurance",
+      "source" : "Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "insurance@definition",
+      "source" : "Allows a provider to update the patient's coverage information with additional details from the payer (e.g. expiry date, coverage extensions)",
+      "target" : ""
+    },
+    {
+      "id" : "limits",
+      "source" : "Limits",
+      "target" : ""
+    },
+    {
+      "id" : "limits@definition",
+      "source" : "Messages warning about the patient approaching or exceeding their limits for a particular type of coverage or expiry date for coverage in general",
+      "target" : ""
+    },
+    {
+      "id" : "network",
+      "source" : "Network",
+      "target" : ""
+    },
+    {
+      "id" : "network@definition",
+      "source" : "Providing information about in-network providers that could deliver the order (or in-network alternatives for an order directed out-of-network)",
+      "target" : ""
+    },
+    {
+      "id" : "appropriate-use",
+      "source" : "Appropriate Use",
+      "target" : ""
+    },
+    {
+      "id" : "appropriate-use@definition",
+      "source" : "Guidance on whether appropriate-use documentation is needed",
+      "target" : ""
+    },
+    {
+      "id" : "cost",
+      "source" : "Cost",
+      "target" : ""
+    },
+    {
+      "id" : "cost@definition",
+      "source" : "What is the anticipated cost to the patient based on their coverage",
+      "target" : ""
+    },
+    {
+      "id" : "therapy-alternatives-opt",
+      "source" : "Optional Therapy Alternatives",
+      "target" : ""
+    },
+    {
+      "id" : "therapy-alternatives-opt@definition",
+      "source" : "Are there alternative therapies that have better coverage and/or are lower-cost for the patient",
+      "target" : ""
+    },
+    {
+      "id" : "therapy-alternatives-req",
+      "source" : "Required Therapy Alternatives",
+      "target" : ""
+    },
+    {
+      "id" : "therapy-alternatives-req@definition",
+      "source" : "Are there alternative therapies that must be tried first prior to coverage being available for the proposed therapy",
+      "target" : ""
+    },
+    {
+      "id" : "clinical-reminder",
+      "source" : "Clinical Reminder",
+      "target" : ""
+    },
+    {
+      "id" : "clinical-reminder@definition",
+      "source" : "Reminders that a patient is due for certain screening or other therapy (based on payer recorded date of last intervention)",
+      "target" : ""
+    },
+    {
+      "id" : "duplicate-therapy",
+      "source" : "Duplicate Therapy",
+      "target" : ""
+    },
+    {
+      "id" : "duplicate-therapy@definition",
+      "source" : "Notice that the proposed intervention has already recently occurred with a different provider when that information isn't already available in the provider system",
+      "target" : ""
+    },
+    {
+      "id" : "contraindication",
+      "source" : "Contraindication",
+      "target" : ""
+    },
+    {
+      "id" : "contraindication@definition",
+      "source" : "Notice that the proposed intervention may be contraindicated based on information the payer has in their record that the provider doesn't have in theirs",
+      "target" : ""
+    },
+    {
+      "id" : "guideline",
+      "source" : "Guideline",
+      "target" : ""
+    },
+    {
+      "id" : "guideline@definition",
+      "source" : "Indication that there is a guideline available for the proposed therapy (with an option to view)",
+      "target" : ""
+    },
+    {
+      "id" : "off-guideline",
+      "source" : "Off Guideline",
+      "target" : ""
+    },
+    {
+      "id" : "off-guideline@definition",
+      "source" : "Notice that the proposed therapy may be contrary to best-practice guidelines, typically with an option to view the relevant guideline",
+      "target" : ""
+    }]
+  }]
+}

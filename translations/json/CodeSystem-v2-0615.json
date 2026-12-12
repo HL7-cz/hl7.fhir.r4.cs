@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v2-0615",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "KERB",
+      "source" : "Kerberos Service Ticket",
+      "target" : ""
+    },
+    {
+      "id" : "KERB@definition",
+      "source" : "Kerberos Service Ticket",
+      "target" : null
+    },
+    {
+      "id" : "SAML",
+      "source" : "Authenticated User Identity Assertion",
+      "target" : ""
+    },
+    {
+      "id" : "SAML@definition",
+      "source" : "Authenticated User Identity Assertion",
+      "target" : null
+    },
+    {
+      "id" : "!!KERB@codesystem-concept-comments",
+      "source" : "Structure defined by RFC 1510",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAML@codesystem-concept-comments",
+      "source" : "XML structure defined by the OASIS Security Assertion Markup Language (SAML) specification",
+      "target" : ""
+    }]
+  }]
+}

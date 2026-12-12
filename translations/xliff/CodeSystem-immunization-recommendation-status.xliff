@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-immunization-recommendation-status" original="Resource CodeSystem-immunization-recommendation-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="due">
+        <source>Due</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="due@definition">
+        <source>The patient is due (or will be due) for their next vaccination. Details on when the administration should be given can be conveyed by  proposed dates in the recommendation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="overdue">
+        <source>Overdue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="overdue@definition">
+        <source>The patient is considered overdue for their next vaccination.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="immune">
+        <source>Immune</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="immune@definition">
+        <source>The patient is immune to the target disease and further immunization against the disease is not likely to provide benefit.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="contraindicated">
+        <source>Contraindicated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="contraindicated@definition">
+        <source>The patient is contraindicated for futher doses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="seriescomplete">
+        <source>Series Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="seriescomplete@definition">
+        <source>The patient is fully protected and no further doses are recommended.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="agedout">
+        <source>Aged Out</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="agedout@definition">
+        <source>The patient has aged out of further doses in the recommended series.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="complete">
+        <source>Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="complete@definition">
+        <source>The patient is fully protected and no further doses are recommended.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-recommendation-status" resname="!!due@definition">
+        <source>The patient is due for their next vaccination.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

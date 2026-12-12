@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-discriminator-type" original="Resource CodeSystem-discriminator-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-discriminator-type" resname="value">
+        <source>Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="value@definition">
+        <source>The slices have different values in the nominated element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="exists">
+        <source>Exists</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="exists@definition">
+        <source>The slices are differentiated by the presence or absence of the nominated element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="pattern">
+        <source>Pattern</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="pattern@definition">
+        <source>The slices have different values in the nominated element, as determined by testing them against the applicable ElementDefinition.pattern[x].</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="type">
+        <source>Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="type@definition">
+        <source>The slices are differentiated by type of the nominated element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="profile">
+        <source>Profile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-discriminator-type" resname="profile@definition">
+        <source>The slices are differentiated by conformance of the nominated element to a specified profile. Note that if the path specifies .resolve() then the profile is the target profile on the reference. In this case, validation by the possible profiles is required to differentiate the slices.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

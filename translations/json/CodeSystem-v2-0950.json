@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-v2-0950",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "EOE",
+      "source" : "Expiration on event",
+      "target" : ""
+    },
+    {
+      "id" : "EOE@definition",
+      "source" : "The order status auto-expires when a specified event occurs",
+      "target" : ""
+    },
+    {
+      "id" : "EOT",
+      "source" : "Expiration on time",
+      "target" : ""
+    },
+    {
+      "id" : "EOT@definition",
+      "source" : "The order status is timed and will auto-expire once the prescribed  time interval has passed",
+      "target" : ""
+    }]
+  }]
+}

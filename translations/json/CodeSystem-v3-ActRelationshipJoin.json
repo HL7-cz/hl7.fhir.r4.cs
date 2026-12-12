@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-ActRelationshipJoin",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "D",
+      "source" : "detached",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Detach this branch from the other branches so it will not be resynchronized with the other branches.",
+      "target" : ""
+    },
+    {
+      "id" : "K",
+      "source" : "kill",
+      "target" : ""
+    },
+    {
+      "id" : "K@definition",
+      "source" : "When all other concurrent branches are terminated, interrupt and discontinue this branch.",
+      "target" : ""
+    },
+    {
+      "id" : "W",
+      "source" : "wait",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "Wait for this branch to terminate.",
+      "target" : ""
+    },
+    {
+      "id" : "X",
+      "source" : "exclusive wait",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Wait for any one of the branches in the set of exclusive wait branches to terminate, then discontinue all the other exclusive wait branches.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-search-comparator",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "eq",
+      "source" : "Equals",
+      "target" : ""
+    },
+    {
+      "id" : "eq@definition",
+      "source" : "the value for the parameter in the resource is equal to the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "ne",
+      "source" : "Not Equals",
+      "target" : ""
+    },
+    {
+      "id" : "ne@definition",
+      "source" : "the value for the parameter in the resource is not equal to the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "gt",
+      "source" : "Greater Than",
+      "target" : ""
+    },
+    {
+      "id" : "gt@definition",
+      "source" : "the value for the parameter in the resource is greater than the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "lt",
+      "source" : "Less Than",
+      "target" : ""
+    },
+    {
+      "id" : "lt@definition",
+      "source" : "the value for the parameter in the resource is less than the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "ge",
+      "source" : "Greater or Equals",
+      "target" : ""
+    },
+    {
+      "id" : "ge@definition",
+      "source" : "the value for the parameter in the resource is greater or equal to the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "le",
+      "source" : "Less of Equal",
+      "target" : ""
+    },
+    {
+      "id" : "le@definition",
+      "source" : "the value for the parameter in the resource is less or equal to the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "sa",
+      "source" : "Starts After",
+      "target" : ""
+    },
+    {
+      "id" : "sa@definition",
+      "source" : "the value for the parameter in the resource starts after the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "eb",
+      "source" : "Ends Before",
+      "target" : ""
+    },
+    {
+      "id" : "eb@definition",
+      "source" : "the value for the parameter in the resource ends before the provided value.",
+      "target" : ""
+    },
+    {
+      "id" : "ap",
+      "source" : "Approximately",
+      "target" : ""
+    },
+    {
+      "id" : "ap@definition",
+      "source" : "the value for the parameter in the resource is approximately the same to the provided value.",
+      "target" : ""
+    }]
+  }]
+}

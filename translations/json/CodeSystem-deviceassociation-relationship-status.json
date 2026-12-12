@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-deviceassociation-relationship-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : ""
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "The relationship is intended or scheduled but is not yet active.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The relationship is currently active.",
+      "target" : ""
+    },
+    {
+      "id" : "suspended",
+      "source" : "Suspended",
+      "target" : ""
+    },
+    {
+      "id" : "suspended@definition",
+      "source" : "The relationship is temporarily inactive and may resume.",
+      "target" : ""
+    },
+    {
+      "id" : "ended",
+      "source" : "Ended",
+      "target" : ""
+    },
+    {
+      "id" : "ended@definition",
+      "source" : "The relationship has concluded.",
+      "target" : ""
+    },
+    {
+      "id" : "removed",
+      "source" : "Removed",
+      "target" : ""
+    },
+    {
+      "id" : "removed@definition",
+      "source" : "The relationship ended because the device was removed from the subject, location, or context.",
+      "target" : ""
+    },
+    {
+      "id" : "abandoned",
+      "source" : "Abandoned",
+      "target" : ""
+    },
+    {
+      "id" : "abandoned@definition",
+      "source" : "The relationship has been left in place but is no longer intended to be active.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The relationship status is not known.",
+      "target" : ""
+    }]
+  }]
+}

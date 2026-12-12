@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-subscription-error",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "dns-resolution-error",
+      "source" : "DNS resolution error",
+      "target" : ""
+    },
+    {
+      "id" : "dns-resolution-error@definition",
+      "source" : "DNS resolution error for client rest-hook endpoint.",
+      "target" : ""
+    },
+    {
+      "id" : "no-response",
+      "source" : "No response",
+      "target" : ""
+    },
+    {
+      "id" : "no-response@definition",
+      "source" : "No response for client rest-hook endpoint.",
+      "target" : ""
+    },
+    {
+      "id" : "error-response",
+      "source" : "Error response",
+      "target" : ""
+    },
+    {
+      "id" : "error-response@definition",
+      "source" : "Error response from client rest-hook endpoint. Recommended practice: convey the actual HTTP error in an adjacent Coding or in text",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medicationrequest-intent" original="Resource CodeSystem-medicationrequest-intent" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="proposal">
+        <source>Proposal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="proposal@definition">
+        <source>The request is a suggestion made by someone/something that doesn't have an intention to ensure it occurs and without providing an authorization to act</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="plan">
+        <source>Plan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="plan@definition">
+        <source>The request represents an intention to ensure something occurs without providing an authorization for others to act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="order">
+        <source>Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="order@definition">
+        <source>The request represents a request/demand and authorization for action</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="original-order">
+        <source>Original Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="original-order@definition">
+        <source>The request represents the original authorization for the medication request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="reflex-order">
+        <source>Reflex Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="reflex-order@definition">
+        <source>The request represents an automatically generated supplemental authorization for action based on a parent authorization together with initial results of the action taken against that parent authorization..</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="filler-order">
+        <source>Filler Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="filler-order@definition">
+        <source>The request represents the view of an authorization instantiated by a fulfilling system representing the details of the fulfiller's intention to act upon a submitted order.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="instance-order">
+        <source>Instance Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="instance-order@definition">
+        <source>The request represents an instance for the particular order, for example a medication administration record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="option">
+        <source>Option</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-intent" resname="option@definition">
+        <source>The request represents a component or option for a RequestGroup that establishes timing, conditionality and/or  other constraints among a set of requests.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

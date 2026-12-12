@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-hl7V3Conformance" original="Resource CodeSystem-v3-hl7V3Conformance" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="I">
+        <source>ignored</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="I@definition">
+        <source>**Description:** Implementers receiving this property must not raise an error if the data is received, but will not perform any useful function with the data. This conformance level is not used in profiles or other artifacts that are specific to the &quot;sender&quot; or &quot;initiator&quot; of a communication.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="NP">
+        <source>not permitted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="NP@definition">
+        <source>**Description:** All implementers are prohibited from transmitting this content, and may raise an error if they receive it.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="R">
+        <source>required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="R@definition">
+        <source>**Description:** All implementers must support this property. I.e. they must be able to transmit, or to receive and usefully handle the concept.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="RC">
+        <source>required for consumer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="RC@definition">
+        <source>**Description:** The element is considered &quot;required&quot; (i.e. must be supported) from the perspective of systems that consume instances, but is &quot;undetermined&quot; for systems that generate instances. Used only as part of specifications that define both initiator and consumer expectations.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="RI">
+        <source>required for initiator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="RI@definition">
+        <source>**Description:** The element is considered &quot;required&quot; (i.e. must be supported) from the perspective of systems that generate instances, but is &quot;undetermined&quot; for systems that consume instances. Used only as part of specifications that define both initiator and consumer expectations.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="U">
+        <source>undetermined</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="U@definition">
+        <source>**Description:** The conformance expectations for this element have not yet been determined.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="!!I@definition">
+        <source>Description: Implementers receiving this property must not raise an error if the data is received, but will not perform any useful function with the data.  This conformance level is not used in profiles or other artifacts that are specific to the &quot;sender&quot; or &quot;initiator&quot; of a communication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="!!NP@definition">
+        <source>Description: All implementers are prohibited from transmitting this content, and may raise an error if they receive it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="!!R@definition">
+        <source>Description: All implementers must support this property.  I.e. they must be able to transmit, or to receive and usefully handle the concept.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="!!RC@definition">
+        <source>Description: The element is considered &quot;required&quot; (i.e. must be supported) from the perspective of systems that consume  instances, but is &quot;undetermined&quot; for systems that generate instances.  Used only as part of specifications that define both initiator and consumer expectations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="!!RI@definition">
+        <source>Description: The element is considered &quot;required&quot; (i.e. must be supported) from the perspective of systems that generate instances, but is &quot;undetermined&quot; for systems that consume instances.  Used only as part of specifications that define both initiator and consumer expectations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7V3Conformance" resname="!!U@definition">
+        <source>Description: The conformance expectations for this element have not yet been determined.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

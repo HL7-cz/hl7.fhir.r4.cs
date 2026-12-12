@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0516",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "W",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "Transaction successful, but there may be issues",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Information",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Transaction was successful but includes information",
+      "target" : null
+    },
+    {
+      "id" : "E",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Transaction was unsuccessful",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Fatal Error",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Message not processed due to application or network failure condition",
+      "target" : null
+    },
+    {
+      "id" : "!!E@codesystem-concept-comments",
+      "source" : "Transaction was unsuccessful",
+      "target" : ""
+    },
+    {
+      "id" : "!!F@codesystem-concept-comments",
+      "source" : "Message not processed due to application or network failure condition",
+      "target" : ""
+    },
+    {
+      "id" : "!!I@codesystem-concept-comments",
+      "source" : "Transaction was successful but includes information e.g., inform patient",
+      "target" : ""
+    },
+    {
+      "id" : "!!W@codesystem-concept-comments",
+      "source" : "Transaction successful, but there may issues",
+      "target" : ""
+    }]
+  }]
+}

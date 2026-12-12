@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-claim-careteamrole",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "primary",
+      "source" : "Primary provider",
+      "target" : ""
+    },
+    {
+      "id" : "primary@definition",
+      "source" : "The primary care provider.",
+      "target" : ""
+    },
+    {
+      "id" : "assist",
+      "source" : "Assisting Provider",
+      "target" : ""
+    },
+    {
+      "id" : "assist@definition",
+      "source" : "Assisting care provider.",
+      "target" : ""
+    },
+    {
+      "id" : "supervisor",
+      "source" : "Supervising Provider",
+      "target" : ""
+    },
+    {
+      "id" : "supervisor@definition",
+      "source" : "Supervising care provider.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Other role on the care team.",
+      "target" : ""
+    }]
+  }]
+}

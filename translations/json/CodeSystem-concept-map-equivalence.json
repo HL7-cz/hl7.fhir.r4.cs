@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-concept-map-equivalence",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "relatedto",
+      "source" : "Related To",
+      "target" : ""
+    },
+    {
+      "id" : "relatedto@definition",
+      "source" : "The concepts are related to each other, and have at least some overlap in meaning, but the exact relationship is not known.",
+      "target" : ""
+    },
+    {
+      "id" : "equivalent",
+      "source" : "Equivalent",
+      "target" : ""
+    },
+    {
+      "id" : "equivalent@definition",
+      "source" : "The definitions of the concepts mean the same thing (including when structural implications of meaning are considered) (i.e. extensionally identical).",
+      "target" : ""
+    },
+    {
+      "id" : "equal",
+      "source" : "Equal",
+      "target" : ""
+    },
+    {
+      "id" : "equal@definition",
+      "source" : "The definitions of the concepts are exactly the same (i.e. only grammatical differences) and structural implications of meaning are identical or irrelevant (i.e. intentionally identical).",
+      "target" : ""
+    },
+    {
+      "id" : "wider",
+      "source" : "Wider",
+      "target" : ""
+    },
+    {
+      "id" : "wider@definition",
+      "source" : "The target mapping is wider in meaning than the source concept.",
+      "target" : ""
+    },
+    {
+      "id" : "subsumes",
+      "source" : "Subsumes",
+      "target" : ""
+    },
+    {
+      "id" : "subsumes@definition",
+      "source" : "The target mapping subsumes the meaning of the source concept (e.g. the source is-a target).",
+      "target" : ""
+    },
+    {
+      "id" : "narrower",
+      "source" : "Narrower",
+      "target" : ""
+    },
+    {
+      "id" : "narrower@definition",
+      "source" : "The target mapping is narrower in meaning than the source concept. The sense in which the mapping is narrower SHALL be described in the comments in this case, and applications should be careful when attempting to use these mappings operationally.",
+      "target" : ""
+    },
+    {
+      "id" : "specializes",
+      "source" : "Specializes",
+      "target" : ""
+    },
+    {
+      "id" : "specializes@definition",
+      "source" : "The target mapping specializes the meaning of the source concept (e.g. the target is-a source).",
+      "target" : ""
+    },
+    {
+      "id" : "inexact",
+      "source" : "Inexact",
+      "target" : ""
+    },
+    {
+      "id" : "inexact@definition",
+      "source" : "The target mapping overlaps with the source concept, but both source and target cover additional meaning, or the definitions are imprecise and it is uncertain whether they have the same boundaries to their meaning. The sense in which the mapping is inexact SHALL be described in the comments in this case, and applications should be careful when attempting to use these mappings operationally.",
+      "target" : ""
+    },
+    {
+      "id" : "unmatched",
+      "source" : "Unmatched",
+      "target" : ""
+    },
+    {
+      "id" : "unmatched@definition",
+      "source" : "There is no match for this concept in the target code system.",
+      "target" : ""
+    },
+    {
+      "id" : "disjoint",
+      "source" : "Disjoint",
+      "target" : ""
+    },
+    {
+      "id" : "disjoint@definition",
+      "source" : "This is an explicit assertion that there is no mapping between the source and target concept.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,42 @@
+{
+  "id" : "CodeSystem-v2-0904",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BCV",
+      "source" : "Bank Card Validation Number",
+      "target" : ""
+    },
+    {
+      "id" : "BCV@definition",
+      "source" : "Bank Card Validation Number",
+      "target" : null
+    },
+    {
+      "id" : "CCS",
+      "source" : "Credit Card Security code",
+      "target" : ""
+    },
+    {
+      "id" : "CCS@definition",
+      "source" : "Credit Card Security code",
+      "target" : null
+    },
+    {
+      "id" : "VID",
+      "source" : "Version ID",
+      "target" : ""
+    },
+    {
+      "id" : "VID@definition",
+      "source" : "Version ID",
+      "target" : null
+    },
+    {
+      "id" : "!!BCV@codesystem-concept-comments",
+      "source" : "A non-embossed number included on bank cards and used to validate authenticity of the card and the person presenting the card",
+      "target" : ""
+    }]
+  }]
+}

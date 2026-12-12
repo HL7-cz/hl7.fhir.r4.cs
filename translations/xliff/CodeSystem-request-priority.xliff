@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-request-priority" original="Resource CodeSystem-request-priority" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-request-priority" resname="routine">
+        <source>Routine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="routine@definition">
+        <source>The request has normal priority.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="urgent">
+        <source>Urgent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="urgent@definition">
+        <source>The request should be actioned promptly - higher priority than routine.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="asap">
+        <source>ASAP</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="asap@definition">
+        <source>The request should be actioned as soon as possible - higher priority than urgent.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="stat">
+        <source>STAT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-priority" resname="stat@definition">
+        <source>The request should be actioned immediately - highest possible priority.  E.g. an emergency.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

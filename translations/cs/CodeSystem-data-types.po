@@ -1,0 +1,633 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: Address
+msgctxt "Address"
+msgid "Address"
+msgstr ""
+
+#: Address@definition
+msgctxt "Address@definition"
+msgid "An address expressed using postal conventions (as opposed to GPS or other location definition formats).  This data type may be used to convey addresses for use in delivering mail as well as for visiting locations which might not be valid for mail delivery.  There are a variety of postal address formats defined around the world."
+msgstr ""
+
+#: Age
+msgctxt "Age"
+msgid "Age"
+msgstr ""
+
+#: Age@definition
+msgctxt "Age@definition"
+msgid "A duration of time during which an organism (or a process) has existed."
+msgstr ""
+
+#: Annotation
+msgctxt "Annotation"
+msgid "Annotation"
+msgstr ""
+
+#: Annotation@definition
+msgctxt "Annotation@definition"
+msgid "A  text note which also  contains information about who made the statement and when."
+msgstr ""
+
+#: Attachment
+msgctxt "Attachment"
+msgid "Attachment"
+msgstr ""
+
+#: Attachment@definition
+msgctxt "Attachment@definition"
+msgid "For referring to data content defined in other formats."
+msgstr ""
+
+#: BackboneElement
+msgctxt "BackboneElement"
+msgid "BackboneElement"
+msgstr ""
+
+#: BackboneElement@definition
+msgctxt "BackboneElement@definition"
+msgid "Base definition for all elements that are defined inside a resource - but not those in a data type."
+msgstr ""
+
+#: CodeableConcept
+msgctxt "CodeableConcept"
+msgid "CodeableConcept"
+msgstr ""
+
+#: CodeableConcept@definition
+msgctxt "CodeableConcept@definition"
+msgid "A concept that may be defined by a formal reference to a terminology or ontology or may be provided by text."
+msgstr ""
+
+#: Coding
+msgctxt "Coding"
+msgid "Coding"
+msgstr ""
+
+#: Coding@definition
+msgctxt "Coding@definition"
+msgid "A reference to a code defined by a terminology system."
+msgstr ""
+
+#: ContactDetail
+msgctxt "ContactDetail"
+msgid "ContactDetail"
+msgstr ""
+
+#: ContactDetail@definition
+msgctxt "ContactDetail@definition"
+msgid "Specifies contact information for a person or organization."
+msgstr ""
+
+#: ContactPoint
+msgctxt "ContactPoint"
+msgid "ContactPoint"
+msgstr ""
+
+#: ContactPoint@definition
+msgctxt "ContactPoint@definition"
+msgid "Details for all kinds of technology mediated contact points for a person or organization, including telephone, email, etc."
+msgstr ""
+
+#: Contributor
+msgctxt "Contributor"
+msgid "Contributor"
+msgstr ""
+
+#: Contributor@definition
+msgctxt "Contributor@definition"
+msgid "A contributor to the content of a knowledge asset, including authors, editors, reviewers, and endorsers."
+msgstr ""
+
+#: Count
+msgctxt "Count"
+msgid "Count"
+msgstr ""
+
+#: Count@definition
+msgctxt "Count@definition"
+msgid "A measured amount (or an amount that can potentially be measured). Note that measured amounts include amounts that are not precisely quantified, including amounts involving arbitrary units and floating currencies."
+msgstr ""
+
+#: DataRequirement
+msgctxt "DataRequirement"
+msgid "DataRequirement"
+msgstr ""
+
+#: DataRequirement@definition
+msgctxt "DataRequirement@definition"
+msgid "Describes a required data item for evaluation in terms of the type of data, and optional code or date-based filters of the data."
+msgstr ""
+
+#: Distance
+msgctxt "Distance"
+msgid "Distance"
+msgstr ""
+
+#: Distance@definition
+msgctxt "Distance@definition"
+msgid "A length - a value with a unit that is a physical distance."
+msgstr ""
+
+#: Dosage
+msgctxt "Dosage"
+msgid "Dosage"
+msgstr ""
+
+#: Dosage@definition
+msgctxt "Dosage@definition"
+msgid "Indicates how the medication is/was taken or should be taken by the patient."
+msgstr ""
+
+#: Duration
+msgctxt "Duration"
+msgid "Duration"
+msgstr ""
+
+#: Duration@definition
+msgctxt "Duration@definition"
+msgid "A length of time."
+msgstr ""
+
+#: Element
+msgctxt "Element"
+msgid "Element"
+msgstr ""
+
+#: Element@definition
+msgctxt "Element@definition"
+msgid "Base definition for all elements in a resource."
+msgstr ""
+
+#: ElementDefinition
+msgctxt "ElementDefinition"
+msgid "ElementDefinition"
+msgstr ""
+
+#: ElementDefinition@definition
+msgctxt "ElementDefinition@definition"
+msgid "Captures constraints on each element within the resource, profile, or extension."
+msgstr ""
+
+#: Expression
+msgctxt "Expression"
+msgid "Expression"
+msgstr ""
+
+#: Expression@definition
+msgctxt "Expression@definition"
+msgid "A expression that is evaluated in a specified context and returns a value. The context of use of the expression must specify the context in which the expression is evaluated, and how the result of the expression is used."
+msgstr ""
+
+#: Extension
+msgctxt "Extension"
+msgid "Extension"
+msgstr ""
+
+#: Extension@definition
+msgctxt "Extension@definition"
+msgid "Optional Extension Element - found in all resources."
+msgstr ""
+
+#: HumanName
+msgctxt "HumanName"
+msgid "HumanName"
+msgstr ""
+
+#: HumanName@definition
+msgctxt "HumanName@definition"
+msgid "A human's name with the ability to identify parts and usage."
+msgstr ""
+
+#: Identifier
+msgctxt "Identifier"
+msgid "Identifier"
+msgstr ""
+
+#: Identifier@definition
+msgctxt "Identifier@definition"
+msgid "An identifier - identifies some entity uniquely and unambiguously. Typically this is used for business identifiers."
+msgstr ""
+
+#: MarketingStatus
+msgctxt "MarketingStatus"
+msgid "MarketingStatus"
+msgstr ""
+
+#: MarketingStatus@definition
+msgctxt "MarketingStatus@definition"
+msgid "The marketing status describes the date when a medicinal product is actually put on the market or the date as of which it is no longer available."
+msgstr ""
+
+#: Meta
+msgctxt "Meta"
+msgid "Meta"
+msgstr ""
+
+#: Meta@definition
+msgctxt "Meta@definition"
+msgid "The metadata about a resource. This is content in the resource that is maintained by the infrastructure. Changes to the content might not always be associated with version changes to the resource."
+msgstr ""
+
+#: Money
+msgctxt "Money"
+msgid "Money"
+msgstr ""
+
+#: Money@definition
+msgctxt "Money@definition"
+msgid "An amount of economic utility in some recognized currency."
+msgstr ""
+
+#: MoneyQuantity
+msgctxt "MoneyQuantity"
+msgid "MoneyQuantity"
+msgstr ""
+
+#: Narrative
+msgctxt "Narrative"
+msgid "Narrative"
+msgstr ""
+
+#: Narrative@definition
+msgctxt "Narrative@definition"
+msgid "A human-readable summary of the resource conveying the essential clinical and business information for the resource."
+msgstr ""
+
+#: ParameterDefinition
+msgctxt "ParameterDefinition"
+msgid "ParameterDefinition"
+msgstr ""
+
+#: ParameterDefinition@definition
+msgctxt "ParameterDefinition@definition"
+msgid "The parameters to the module. This collection specifies both the input and output parameters. Input parameters are provided by the caller as part of the $evaluate operation. Output parameters are included in the GuidanceResponse."
+msgstr ""
+
+#: Period
+msgctxt "Period"
+msgid "Period"
+msgstr ""
+
+#: Period@definition
+msgctxt "Period@definition"
+msgid "A time period defined by a start and end date and optionally time."
+msgstr ""
+
+#: Population
+msgctxt "Population"
+msgid "Population"
+msgstr ""
+
+#: Population@definition
+msgctxt "Population@definition"
+msgid "A populatioof people with some set of grouping criteria."
+msgstr ""
+
+#: ProdCharacteristic
+msgctxt "ProdCharacteristic"
+msgid "ProdCharacteristic"
+msgstr ""
+
+#: ProdCharacteristic@definition
+msgctxt "ProdCharacteristic@definition"
+msgid "The marketing status describes the date when a medicinal product is actually put on the market or the date as of which it is no longer available."
+msgstr ""
+
+#: ProductShelfLife
+msgctxt "ProductShelfLife"
+msgid "ProductShelfLife"
+msgstr ""
+
+#: ProductShelfLife@definition
+msgctxt "ProductShelfLife@definition"
+msgid "The shelf-life and storage information for a medicinal product item or container can be described using this class."
+msgstr ""
+
+#: Quantity
+msgctxt "Quantity"
+msgid "Quantity"
+msgstr ""
+
+#: Quantity@definition
+msgctxt "Quantity@definition"
+msgid "A measured amount (or an amount that can potentially be measured). Note that measured amounts include amounts that are not precisely quantified, including amounts involving arbitrary units and floating currencies."
+msgstr ""
+
+#: Range
+msgctxt "Range"
+msgid "Range"
+msgstr ""
+
+#: Range@definition
+msgctxt "Range@definition"
+msgid "A set of ordered Quantities defined by a low and high limit."
+msgstr ""
+
+#: Ratio
+msgctxt "Ratio"
+msgid "Ratio"
+msgstr ""
+
+#: Ratio@definition
+msgctxt "Ratio@definition"
+msgid "A relationship of two Quantity values - expressed as a numerator and a denominator."
+msgstr ""
+
+#: Reference
+msgctxt "Reference"
+msgid "Reference"
+msgstr ""
+
+#: Reference@definition
+msgctxt "Reference@definition"
+msgid "A reference from one resource to another."
+msgstr ""
+
+#: RelatedArtifact
+msgctxt "RelatedArtifact"
+msgid "RelatedArtifact"
+msgstr ""
+
+#: RelatedArtifact@definition
+msgctxt "RelatedArtifact@definition"
+msgid "Related artifacts such as additional documentation, justification, or bibliographic references."
+msgstr ""
+
+#: SampledData
+msgctxt "SampledData"
+msgid "SampledData"
+msgstr ""
+
+#: SampledData@definition
+msgctxt "SampledData@definition"
+msgid "A series of measurements taken by a device, with upper and lower limits. There may be more than one dimension in the data."
+msgstr ""
+
+#: Signature
+msgctxt "Signature"
+msgid "Signature"
+msgstr ""
+
+#: Signature@definition
+msgctxt "Signature@definition"
+msgid "A signature along with supporting context. The signature may be a digital signature that is cryptographic in nature, or some other signature acceptable to the domain. This other signature may be as simple as a graphical image representing a hand-written signature, or a signature ceremony Different signature approaches have different utilities."
+msgstr ""
+
+#: SimpleQuantity
+msgctxt "SimpleQuantity"
+msgid "SimpleQuantity"
+msgstr ""
+
+#: SubstanceAmount
+msgctxt "SubstanceAmount"
+msgid "SubstanceAmount"
+msgstr ""
+
+#: SubstanceAmount@definition
+msgctxt "SubstanceAmount@definition"
+msgid "Chemical substances are a single substance type whose primary defining element is the molecular structure. Chemical substances shall be defined on the basis of their complete covalent molecular structure; the presence of a salt (counter-ion) and/or solvates (water, alcohols) is also captured. Purity, grade, physical form or particle size are not taken into account in the definition of a chemical substance or in the assignment of a Substance ID."
+msgstr ""
+
+#: Timing
+msgctxt "Timing"
+msgid "Timing"
+msgstr ""
+
+#: Timing@definition
+msgctxt "Timing@definition"
+msgid "Specifies an event that may occur multiple times. Timing schedules are used to record when things are planned, expected or requested to occur. The most common usage is in dosage instructions for medications. They are also used when planning care of various kinds, and may be used for reporting the schedule to which past regular activities were carried out."
+msgstr ""
+
+#: TriggerDefinition
+msgctxt "TriggerDefinition"
+msgid "TriggerDefinition"
+msgstr ""
+
+#: TriggerDefinition@definition
+msgctxt "TriggerDefinition@definition"
+msgid "A description of a triggering event. Triggering events can be named events, data events, or periodic, as determined by the type element."
+msgstr ""
+
+#: UsageContext
+msgctxt "UsageContext"
+msgid "UsageContext"
+msgstr ""
+
+#: UsageContext@definition
+msgctxt "UsageContext@definition"
+msgid "Specifies clinical/business/etc. metadata that can be used to retrieve, index and/or categorize an artifact. This metadata can either be specific to the applicable population (e.g., age category, DRG) or the specific context of care (e.g., venue, care setting, provider of care)."
+msgstr ""
+
+#: base64Binary
+msgctxt "base64Binary"
+msgid "base64Binary"
+msgstr ""
+
+#: base64Binary@definition
+msgctxt "base64Binary@definition"
+msgid "A stream of bytes"
+msgstr ""
+
+#: boolean
+msgctxt "boolean"
+msgid "boolean"
+msgstr ""
+
+#: boolean@definition
+msgctxt "boolean@definition"
+msgid "Value of \"true\" or \"false\""
+msgstr ""
+
+#: canonical
+msgctxt "canonical"
+msgid "canonical"
+msgstr ""
+
+#: canonical@definition
+msgctxt "canonical@definition"
+msgid "A URI that is a reference to a canonical URL on a FHIR resource"
+msgstr ""
+
+#: code
+msgctxt "code"
+msgid "code"
+msgstr ""
+
+#: code@definition
+msgctxt "code@definition"
+msgid "A string which has at least one character and no leading or trailing whitespace and where there is no whitespace other than single spaces in the contents"
+msgstr ""
+
+#: date
+msgctxt "date"
+msgid "date"
+msgstr ""
+
+#: date@definition
+msgctxt "date@definition"
+msgid "A date or partial date (e.g. just year or year + month). There is no time zone. The format is a union of the schema types gYear, gYearMonth and date.  Dates SHALL be valid dates."
+msgstr ""
+
+#: dateTime
+msgctxt "dateTime"
+msgid "dateTime"
+msgstr ""
+
+#: dateTime@definition
+msgctxt "dateTime@definition"
+msgid "A date, date-time or partial date (e.g. just year or year + month).  If hours and minutes are specified, a time zone SHALL be populated. The format is a union of the schema types gYear, gYearMonth, date and dateTime. Seconds must be provided due to schema type constraints but may be zero-filled and may be ignored.                 Dates SHALL be valid dates."
+msgstr ""
+
+#: decimal
+msgctxt "decimal"
+msgid "decimal"
+msgstr ""
+
+#: decimal@definition
+msgctxt "decimal@definition"
+msgid "A rational number with implicit precision"
+msgstr ""
+
+#: id
+msgctxt "id"
+msgid "id"
+msgstr ""
+
+#: id@definition
+msgctxt "id@definition"
+msgid "Any combination of letters, numerals, \"-\" and \".\", with a length limit of 64 characters.  (This might be an integer, an unprefixed OID, UUID or any other identifier pattern that meets these constraints.)  Ids are case-insensitive."
+msgstr ""
+
+#: instant
+msgctxt "instant"
+msgid "instant"
+msgstr ""
+
+#: instant@definition
+msgctxt "instant@definition"
+msgid "An instant in time - known at least to the second"
+msgstr ""
+
+#: integer
+msgctxt "integer"
+msgid "integer"
+msgstr ""
+
+#: integer@definition
+msgctxt "integer@definition"
+msgid "A whole number"
+msgstr ""
+
+#: markdown
+msgctxt "markdown"
+msgid "markdown"
+msgstr ""
+
+#: markdown@definition
+msgctxt "markdown@definition"
+msgid "A string that may contain Github Flavored Markdown syntax for optional processing by a mark down presentation engine"
+msgstr ""
+
+#: oid
+msgctxt "oid"
+msgid "oid"
+msgstr ""
+
+#: oid@definition
+msgctxt "oid@definition"
+msgid "An OID represented as a URI"
+msgstr ""
+
+#: positiveInt
+msgctxt "positiveInt"
+msgid "positiveInt"
+msgstr ""
+
+#: positiveInt@definition
+msgctxt "positiveInt@definition"
+msgid "An integer with a value that is positive (e.g. >0)"
+msgstr ""
+
+#: string
+msgctxt "string"
+msgid "string"
+msgstr ""
+
+#: string@definition
+msgctxt "string@definition"
+msgid "A sequence of Unicode characters"
+msgstr ""
+
+#: time
+msgctxt "time"
+msgid "time"
+msgstr ""
+
+#: time@definition
+msgctxt "time@definition"
+msgid "A time during the day, with no date specified"
+msgstr ""
+
+#: unsignedInt
+msgctxt "unsignedInt"
+msgid "unsignedInt"
+msgstr ""
+
+#: unsignedInt@definition
+msgctxt "unsignedInt@definition"
+msgid "An integer with a value that is not negative (e.g. >= 0)"
+msgstr ""
+
+#: uri
+msgctxt "uri"
+msgid "uri"
+msgstr ""
+
+#: uri@definition
+msgctxt "uri@definition"
+msgid "String of characters used to identify a name or a resource"
+msgstr ""
+
+#: url
+msgctxt "url"
+msgid "url"
+msgstr ""
+
+#: url@definition
+msgctxt "url@definition"
+msgid "A URI that is a literal reference"
+msgstr ""
+
+#: uuid
+msgctxt "uuid"
+msgid "uuid"
+msgstr ""
+
+#: uuid@definition
+msgctxt "uuid@definition"
+msgid "A UUID, represented as a URI"
+msgstr ""
+
+#: xhtml
+msgctxt "xhtml"
+msgid "XHTML"
+msgstr ""
+
+#: xhtml@definition
+msgctxt "xhtml@definition"
+msgid "XHTML format, as defined by W3C, but restricted usage (mainly, no active content)"
+msgstr ""
+
+#: xhtml@codesystem-concept-comments
+msgctxt "xhtml@codesystem-concept-comments"
+msgid "Special case: xhtml can only be used in the narrative Data Type"
+msgstr ""

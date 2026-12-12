@@ -1,0 +1,737 @@
+{
+  "id" : "CodeSystem-v3-hl7Realm",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BindingRealms",
+      "source" : "binding realms",
+      "target" : ""
+    },
+    {
+      "id" : "BindingRealms@definition",
+      "original" : "Description: Concepts that can be used as Binding Realms when creating Binding Statements.  These codes are permitted to appear in the InfrastructureRoot.realmCode attribute.",
+      "source" : "**Description:** Concepts that can be used as Binding Realms when creating Binding Statements. These codes are permitted to appear in the InfrastructureRoot.realmCode attribute.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NamespaceRealms",
+      "source" : "namespace realms",
+      "target" : ""
+    },
+    {
+      "id" : "NamespaceRealms@definition",
+      "original" : "Description: Codes that can be used in the \"realm\" portion of HL7 v3 artifact identifiers.",
+      "source" : "**Description:** Codes that can be used in the \"realm\" portion of HL7 v3 artifact identifiers.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SpecialRealms",
+      "source" : "Special Realms",
+      "target" : null
+    },
+    {
+      "id" : "SpecialRealms@definition",
+      "source" : "**Description:** Realm code for use of Special Realms",
+      "target" : null
+    },
+    {
+      "id" : "AR",
+      "source" : "Argentina",
+      "target" : ""
+    },
+    {
+      "id" : "AR@definition",
+      "original" : "Description: Realm code for use of Argentina",
+      "source" : "**Description:** Realm code for use of Argentina",
+      "target" : "!!"
+    },
+    {
+      "id" : "AT",
+      "source" : "Austria",
+      "target" : ""
+    },
+    {
+      "id" : "AT@definition",
+      "original" : "Description: Realm code for use of Austria",
+      "source" : "**Description:** Realm code for use of Austria",
+      "target" : "!!"
+    },
+    {
+      "id" : "AU",
+      "source" : "Australia",
+      "target" : ""
+    },
+    {
+      "id" : "AU@definition",
+      "original" : "Description: Realm code for use of Australia",
+      "source" : "**Description:** Realm code for use of Australia",
+      "target" : "!!"
+    },
+    {
+      "id" : "BR",
+      "source" : "Brazil",
+      "target" : ""
+    },
+    {
+      "id" : "BR@definition",
+      "original" : "Description: Realm code for use of Brazil",
+      "source" : "**Description:** Realm code for use of Brazil",
+      "target" : "!!"
+    },
+    {
+      "id" : "CA",
+      "source" : "Canada",
+      "target" : ""
+    },
+    {
+      "id" : "CA@definition",
+      "original" : "Description: Realm code for use of Canada",
+      "source" : "**Description:** Realm code for use of Canada",
+      "target" : "!!"
+    },
+    {
+      "id" : "CH",
+      "source" : "Switzerland",
+      "target" : ""
+    },
+    {
+      "id" : "CH@definition",
+      "original" : "Description: Realm code for use of Switzerland",
+      "source" : "**Description:** Realm code for use of Switzerland",
+      "target" : "!!"
+    },
+    {
+      "id" : "CL",
+      "source" : "Chile",
+      "target" : ""
+    },
+    {
+      "id" : "CL@definition",
+      "original" : "Description: Realm code for use of Chile",
+      "source" : "**Description:** Realm code for use of Chile",
+      "target" : "!!"
+    },
+    {
+      "id" : "CN",
+      "source" : "China",
+      "target" : ""
+    },
+    {
+      "id" : "CN@definition",
+      "original" : "Description: Realm code for use of China",
+      "source" : "**Description:** Realm code for use of China",
+      "target" : "!!"
+    },
+    {
+      "id" : "CO",
+      "source" : "Columbia",
+      "target" : ""
+    },
+    {
+      "id" : "CO@definition",
+      "original" : "Description: Realm code for use of Localized Version",
+      "source" : "**Description:** Realm code for use of Localized Version",
+      "target" : "!!"
+    },
+    {
+      "id" : "CZ",
+      "source" : "Czech Republic",
+      "target" : ""
+    },
+    {
+      "id" : "CZ@definition",
+      "original" : "Description: Realm code for use of Czech Republic",
+      "source" : "**Description:** Realm code for use of Czech Republic",
+      "target" : "!!"
+    },
+    {
+      "id" : "DE",
+      "source" : "Germany",
+      "target" : ""
+    },
+    {
+      "id" : "DE@definition",
+      "original" : "Description: Realm code for use of Germany",
+      "source" : "**Description:** Realm code for use of Germany",
+      "target" : "!!"
+    },
+    {
+      "id" : "DK",
+      "source" : "Denmark",
+      "target" : ""
+    },
+    {
+      "id" : "DK@definition",
+      "original" : "Description: Realm code for use of Denmark",
+      "source" : "**Description:** Realm code for use of Denmark",
+      "target" : "!!"
+    },
+    {
+      "id" : "ES",
+      "source" : "Spain",
+      "target" : ""
+    },
+    {
+      "id" : "ES@definition",
+      "original" : "Description: Realm code for use of Spain",
+      "source" : "**Description:** Realm code for use of Spain",
+      "target" : "!!"
+    },
+    {
+      "id" : "FI",
+      "source" : "Finland",
+      "target" : ""
+    },
+    {
+      "id" : "FI@definition",
+      "original" : "Description: Realm code for use of Finland",
+      "source" : "**Description:** Realm code for use of Finland",
+      "target" : "!!"
+    },
+    {
+      "id" : "FR",
+      "source" : "France",
+      "target" : ""
+    },
+    {
+      "id" : "FR@definition",
+      "original" : "Description: Realm code for use of France",
+      "source" : "**Description:** Realm code for use of France",
+      "target" : "!!"
+    },
+    {
+      "id" : "GR",
+      "source" : "Greece",
+      "target" : ""
+    },
+    {
+      "id" : "GR@definition",
+      "original" : "Description: Realm code for use of Greece",
+      "source" : "**Description:** Realm code for use of Greece",
+      "target" : "!!"
+    },
+    {
+      "id" : "HR",
+      "source" : "Croatia",
+      "target" : ""
+    },
+    {
+      "id" : "HR@definition",
+      "original" : "Description: Realm code for use of Croatia",
+      "source" : "**Description:** Realm code for use of Croatia",
+      "target" : "!!"
+    },
+    {
+      "id" : "IE",
+      "source" : "Ireland",
+      "target" : ""
+    },
+    {
+      "id" : "IE@definition",
+      "original" : "Description: Realm code for use of Ireland",
+      "source" : "**Description:** Realm code for use of Ireland",
+      "target" : "!!"
+    },
+    {
+      "id" : "IN",
+      "source" : "India",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "original" : "Description: Realm code for use of India",
+      "source" : "**Description:** Realm code for use of India",
+      "target" : "!!"
+    },
+    {
+      "id" : "IT",
+      "source" : "Italy",
+      "target" : ""
+    },
+    {
+      "id" : "IT@definition",
+      "original" : "Description: Realm code for use of Italy",
+      "source" : "**Description:** Realm code for use of Italy",
+      "target" : "!!"
+    },
+    {
+      "id" : "JP",
+      "source" : "Japan",
+      "target" : ""
+    },
+    {
+      "id" : "JP@definition",
+      "original" : "Description: Realm code for use of Japan",
+      "source" : "**Description:** Realm code for use of Japan",
+      "target" : "!!"
+    },
+    {
+      "id" : "KR",
+      "source" : "Korea",
+      "target" : ""
+    },
+    {
+      "id" : "KR@definition",
+      "original" : "Description: Realm code for use of Korea",
+      "source" : "**Description:** Realm code for use of Korea",
+      "target" : "!!"
+    },
+    {
+      "id" : "LT",
+      "source" : "Lithuania",
+      "target" : ""
+    },
+    {
+      "id" : "LT@definition",
+      "original" : "Description: Realm code for use of Lithuania",
+      "source" : "**Description:** Realm code for use of Lithuania",
+      "target" : "!!"
+    },
+    {
+      "id" : "MX",
+      "source" : "Mexico",
+      "target" : ""
+    },
+    {
+      "id" : "MX@definition",
+      "original" : "Description: Realm code for use of Mexico",
+      "source" : "**Description:** Realm code for use of Mexico",
+      "target" : "!!"
+    },
+    {
+      "id" : "NL",
+      "source" : "The Netherlands",
+      "target" : ""
+    },
+    {
+      "id" : "NL@definition",
+      "original" : "Description: Realm code for use of The Netherlands",
+      "source" : "**Description:** Realm code for use of The Netherlands",
+      "target" : "!!"
+    },
+    {
+      "id" : "NZ",
+      "source" : "New Zealand",
+      "target" : ""
+    },
+    {
+      "id" : "NZ@definition",
+      "original" : "Description: Realm code for use of New Zealand",
+      "source" : "**Description:** Realm code for use of New Zealand",
+      "target" : "!!"
+    },
+    {
+      "id" : "RO",
+      "source" : "Romania",
+      "target" : ""
+    },
+    {
+      "id" : "RO@definition",
+      "original" : "Description: Realm code for use of Romania",
+      "source" : "**Description:** Realm code for use of Romania",
+      "target" : "!!"
+    },
+    {
+      "id" : "RU",
+      "source" : "Russian Federation",
+      "target" : ""
+    },
+    {
+      "id" : "RU@definition",
+      "original" : "Description: Realm code for use of Russian Federation",
+      "source" : "**Description:** Realm code for use of Russian Federation",
+      "target" : "!!"
+    },
+    {
+      "id" : "SE",
+      "source" : "Sweden",
+      "target" : ""
+    },
+    {
+      "id" : "SE@definition",
+      "original" : "Description: Realm code for use of Sweden",
+      "source" : "**Description:** Realm code for use of Sweden",
+      "target" : "!!"
+    },
+    {
+      "id" : "SG",
+      "source" : "Singapore",
+      "target" : ""
+    },
+    {
+      "id" : "SG@definition",
+      "original" : "Description: Realm code for use of Localized Version",
+      "source" : "**Description:** Realm code for use of Localized Version",
+      "target" : "!!"
+    },
+    {
+      "id" : "SOA",
+      "source" : "Southern Africa",
+      "target" : ""
+    },
+    {
+      "id" : "SOA@definition",
+      "original" : "Description: Realm code for use of Southern Africa",
+      "source" : "**Description:** Realm code for use of Southern Africa",
+      "target" : "!!"
+    },
+    {
+      "id" : "TR",
+      "source" : "Turkey",
+      "target" : ""
+    },
+    {
+      "id" : "TR@definition",
+      "original" : "Description: Realm code for use of Turkey",
+      "source" : "**Description:** Realm code for use of Turkey",
+      "target" : "!!"
+    },
+    {
+      "id" : "TW",
+      "source" : "Taiwan",
+      "target" : ""
+    },
+    {
+      "id" : "TW@definition",
+      "original" : "Description: Realm code for use of Taiwan",
+      "source" : "**Description:** Realm code for use of Taiwan",
+      "target" : "!!"
+    },
+    {
+      "id" : "UK",
+      "source" : "United Kingdom",
+      "target" : ""
+    },
+    {
+      "id" : "UK@definition",
+      "original" : "Description: Realm code for use of United Kingdom",
+      "source" : "**Description:** Realm code for use of United Kingdom",
+      "target" : "!!"
+    },
+    {
+      "id" : "US",
+      "source" : "United States of America",
+      "target" : ""
+    },
+    {
+      "id" : "US@definition",
+      "original" : "Description: Realm code for use of United States of America",
+      "source" : "**Description:** Realm code for use of United States of America",
+      "target" : "!!"
+    },
+    {
+      "id" : "UV",
+      "source" : "Universal",
+      "target" : ""
+    },
+    {
+      "id" : "UV@definition",
+      "original" : "Description: Realm code for use of Universal realm or context, used in every instance",
+      "source" : "**Description:** Realm code for use of Universal realm or context, used in every instance",
+      "target" : "!!"
+    },
+    {
+      "id" : "UY",
+      "source" : "Uruguay",
+      "target" : ""
+    },
+    {
+      "id" : "UY@definition",
+      "original" : "Description: Realm code for use of Uruguay",
+      "source" : "**Description:** Realm code for use of Uruguay",
+      "target" : "!!"
+    },
+    {
+      "id" : "AffiliateRealms",
+      "source" : "Affiliate Realms",
+      "target" : ""
+    },
+    {
+      "id" : "AffiliateRealms@definition",
+      "original" : "Description: Realm codes for official HL7 organizational bodies.  This includes both the HL7 International organization as well as all recognized international affiliates (past and present).  These groups have the ability to bind vocabulary and develop artifacts.  As well, they have the ability to have \"ownership\" over other binding realms and namespace realms via the owningAffiliate property of those other realm codes.",
+      "source" : "**Description:** Realm codes for official HL7 organizational bodies. This includes both the HL7 International organization as well as all recognized international affiliates (past and present). These groups have the ability to bind vocabulary and develop artifacts. As well, they have the ability to have \"ownership\" over other binding realms and namespace realms via the owningAffiliate property of those other realm codes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "C1",
+      "source" : "Unclassified Realm",
+      "target" : ""
+    },
+    {
+      "id" : "C1@definition",
+      "original" : "Description: Realm code for use of Unclassified Realm",
+      "source" : "**Description:** Realm code for use of Unclassified Realm",
+      "target" : "!!"
+    },
+    {
+      "id" : "GB",
+      "source" : "Great Britain",
+      "target" : ""
+    },
+    {
+      "id" : "GB@definition",
+      "original" : "Description: Realm code for use of Great Britain",
+      "source" : "**Description:** Realm code for use of Great Britain",
+      "target" : "!!"
+    },
+    {
+      "id" : "R1",
+      "source" : "Representative Realm",
+      "target" : ""
+    },
+    {
+      "id" : "R1@definition",
+      "original" : "Description: Realm code for use of Representative Realm",
+      "source" : "**Description:** Realm code for use of Representative Realm",
+      "target" : "!!"
+    },
+    {
+      "id" : "X1",
+      "source" : "Example Realm",
+      "target" : ""
+    },
+    {
+      "id" : "X1@definition",
+      "original" : "Description: Realm code for use of Example Realm",
+      "source" : "**Description:** Realm code for use of Example Realm",
+      "target" : "!!"
+    },
+    {
+      "id" : "ZZ",
+      "source" : "Localized Version",
+      "target" : ""
+    },
+    {
+      "id" : "ZZ@definition",
+      "original" : "Description: An artifact created for local use only.  This realm namespace has no owning affiliate.  Its use is uncontrolled, i.e. anyone can create artifacts using this realm namespace.  Because of this, there is a significant likelihood of artifact identifier collisions.  Implementers are encouraged to register their artifacts under an affiliate owned and controlled namespace to avoid such collision problems where possible.",
+      "source" : "**Description:** An artifact created for local use only. This realm namespace has no owning affiliate. Its use is uncontrolled, i.e. anyone can create artifacts using this realm namespace. Because of this, there is a significant likelihood of artifact identifier collisions. Implementers are encouraged to register their artifacts under an affiliate owned and controlled namespace to avoid such collision problems where possible.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!BindingRealms@definition",
+      "source" : "Description: Concepts that can be used as Binding Realms when creating Binding Statements.  These codes are permitted to appear in the InfrastructureRoot.realmCode attribute.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AffiliateRealms@definition",
+      "source" : "Description: Realm codes for official HL7 organizational bodies.  This includes both the HL7 International organization as well as all recognized international affiliates (past and present).  These groups have the ability to bind vocabulary and develop artifacts.  As well, they have the ability to have \"ownership\" over other binding realms and namespace realms via the owningAffiliate property of those other realm codes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AR@definition",
+      "source" : "Description: Realm code for use of Argentina",
+      "target" : ""
+    },
+    {
+      "id" : "!!AT@definition",
+      "source" : "Description: Realm code for use of Austria",
+      "target" : ""
+    },
+    {
+      "id" : "!!AU@definition",
+      "source" : "Description: Realm code for use of Australia",
+      "target" : ""
+    },
+    {
+      "id" : "!!BR@definition",
+      "source" : "Description: Realm code for use of Brazil",
+      "target" : ""
+    },
+    {
+      "id" : "!!CA@definition",
+      "source" : "Description: Realm code for use of Canada",
+      "target" : ""
+    },
+    {
+      "id" : "!!CH@definition",
+      "source" : "Description: Realm code for use of Switzerland",
+      "target" : ""
+    },
+    {
+      "id" : "!!CL@definition",
+      "source" : "Description: Realm code for use of Chile",
+      "target" : ""
+    },
+    {
+      "id" : "!!CN@definition",
+      "source" : "Description: Realm code for use of China",
+      "target" : ""
+    },
+    {
+      "id" : "!!CO@definition",
+      "source" : "Description: Realm code for use of Localized Version",
+      "target" : ""
+    },
+    {
+      "id" : "!!CZ@definition",
+      "source" : "Description: Realm code for use of Czech Republic",
+      "target" : ""
+    },
+    {
+      "id" : "!!DE@definition",
+      "source" : "Description: Realm code for use of Germany",
+      "target" : ""
+    },
+    {
+      "id" : "!!DK@definition",
+      "source" : "Description: Realm code for use of Denmark",
+      "target" : ""
+    },
+    {
+      "id" : "!!ES@definition",
+      "source" : "Description: Realm code for use of Spain",
+      "target" : ""
+    },
+    {
+      "id" : "!!FI@definition",
+      "source" : "Description: Realm code for use of Finland",
+      "target" : ""
+    },
+    {
+      "id" : "!!FR@definition",
+      "source" : "Description: Realm code for use of France",
+      "target" : ""
+    },
+    {
+      "id" : "!!GR@definition",
+      "source" : "Description: Realm code for use of Greece",
+      "target" : ""
+    },
+    {
+      "id" : "!!HR@definition",
+      "source" : "Description: Realm code for use of Croatia",
+      "target" : ""
+    },
+    {
+      "id" : "!!IE@definition",
+      "source" : "Description: Realm code for use of Ireland",
+      "target" : ""
+    },
+    {
+      "id" : "!!IN@definition",
+      "source" : "Description: Realm code for use of India",
+      "target" : ""
+    },
+    {
+      "id" : "!!IT@definition",
+      "source" : "Description: Realm code for use of Italy",
+      "target" : ""
+    },
+    {
+      "id" : "!!JP@definition",
+      "source" : "Description: Realm code for use of Japan",
+      "target" : ""
+    },
+    {
+      "id" : "!!KR@definition",
+      "source" : "Description: Realm code for use of Korea",
+      "target" : ""
+    },
+    {
+      "id" : "!!LT@definition",
+      "source" : "Description: Realm code for use of Lithuania",
+      "target" : ""
+    },
+    {
+      "id" : "!!MX@definition",
+      "source" : "Description: Realm code for use of Mexico",
+      "target" : ""
+    },
+    {
+      "id" : "!!NL@definition",
+      "source" : "Description: Realm code for use of The Netherlands",
+      "target" : ""
+    },
+    {
+      "id" : "!!NZ@definition",
+      "source" : "Description: Realm code for use of New Zealand",
+      "target" : ""
+    },
+    {
+      "id" : "!!RO@definition",
+      "source" : "Description: Realm code for use of Romania",
+      "target" : ""
+    },
+    {
+      "id" : "!!RU@definition",
+      "source" : "Description: Realm code for use of Russian Federation",
+      "target" : ""
+    },
+    {
+      "id" : "!!SE@definition",
+      "source" : "Description: Realm code for use of Sweden",
+      "target" : ""
+    },
+    {
+      "id" : "!!SG@definition",
+      "source" : "Description: Realm code for use of Localized Version",
+      "target" : ""
+    },
+    {
+      "id" : "!!SOA@definition",
+      "source" : "Description: Realm code for use of Southern Africa",
+      "target" : ""
+    },
+    {
+      "id" : "!!TR@definition",
+      "source" : "Description: Realm code for use of Turkey",
+      "target" : ""
+    },
+    {
+      "id" : "!!TW@definition",
+      "source" : "Description: Realm code for use of Taiwan",
+      "target" : ""
+    },
+    {
+      "id" : "!!UK@definition",
+      "source" : "Description: Realm code for use of United Kingdom",
+      "target" : ""
+    },
+    {
+      "id" : "!!US@definition",
+      "source" : "Description: Realm code for use of United States of America",
+      "target" : ""
+    },
+    {
+      "id" : "!!UV@definition",
+      "source" : "Description: Realm code for use of Universal realm or context, used in every instance",
+      "target" : ""
+    },
+    {
+      "id" : "!!UY@definition",
+      "source" : "Description: Realm code for use of Uruguay",
+      "target" : ""
+    },
+    {
+      "id" : "!!C1@definition",
+      "source" : "Description: Realm code for use of Unclassified Realm",
+      "target" : ""
+    },
+    {
+      "id" : "!!GB@definition",
+      "source" : "Description: Realm code for use of Great Britain",
+      "target" : ""
+    },
+    {
+      "id" : "!!R1@definition",
+      "source" : "Description: Realm code for use of Representative Realm",
+      "target" : ""
+    },
+    {
+      "id" : "!!X1@definition",
+      "source" : "Description: Realm code for use of Example Realm",
+      "target" : ""
+    },
+    {
+      "id" : "!!NamespaceRealms@definition",
+      "source" : "Description: Codes that can be used in the \"realm\" portion of HL7 v3 artifact identifiers.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ZZ@definition",
+      "source" : "Description: An artifact created for local use only.  This realm namespace has no owning affiliate.  Its use is uncontrolled, i.e. anyone can create artifacts using this realm namespace.  Because of this, there is a significant likelihood of artifact identifier collisions.  Implementers are encouraged to register their artifacts under an affiliate owned and controlled namespace to avoid such collision problems where possible.",
+      "target" : ""
+    }]
+  }]
+}

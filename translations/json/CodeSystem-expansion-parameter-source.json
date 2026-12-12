@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-expansion-parameter-source",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "input",
+      "source" : "Client Input",
+      "target" : ""
+    },
+    {
+      "id" : "input@definition",
+      "source" : "The parameter was supplied by the client in the $expand request.",
+      "target" : ""
+    },
+    {
+      "id" : "server",
+      "source" : "Server Engine",
+      "target" : ""
+    },
+    {
+      "id" : "server@definition",
+      "source" : "The parameter was added by the expansion engine on the server.",
+      "target" : ""
+    },
+    {
+      "id" : "codesystem",
+      "source" : "Code System",
+      "target" : ""
+    },
+    {
+      "id" : "codesystem@definition",
+      "source" : "The parameter was added from one the code systems used in the $expand operation.",
+      "target" : ""
+    }]
+  }]
+}

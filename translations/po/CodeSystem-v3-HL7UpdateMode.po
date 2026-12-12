@@ -1,0 +1,206 @@
+
+# null
+#: A
+msgid "Add"
+msgstr ""
+
+# null (!!when last translated was: Description:The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.))
+#: A@definition
+msgid "**Description:**The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)"
+msgstr "!!"
+
+# null
+#: AR
+msgid "Add or Replace"
+msgstr ""
+
+# null (!!when last translated was: Description:The item was (or is to be) either added or replaced.)
+#: AR@definition
+msgid "**Description:**The item was (or is to be) either added or replaced."
+msgstr "!!"
+
+# null
+#: D
+msgid "Remove"
+msgstr ""
+
+# null (!!when last translated was: Description:The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items.)
+#: D@definition
+msgid "**Description:**The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items."
+msgstr "!!"
+
+# null
+#: K
+msgid "Key"
+msgstr ""
+
+# null (!!when last translated was: Description:This item is part of the identifying information for this object.)
+#: K@definition
+msgid "**Description:**This item is part of the identifying information for this object."
+msgstr "!!"
+
+# null
+#: N
+msgid "No Change"
+msgstr ""
+
+# null (!!when last translated was: Description:There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed.)
+#: N@definition
+msgid "**Description:**There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed."
+msgstr "!!"
+
+# null
+#: R
+msgid "Replace"
+msgstr ""
+
+# null (!!when last translated was: Description:The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.))
+#: R@definition
+msgid "**Description:**The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)"
+msgstr "!!"
+
+# null
+#: REF
+msgid "Reference"
+msgstr ""
+
+# null (!!when last translated was: Description:This item provides enough information to allow a processing system to locate the full applicable record by identifying the object.)
+#: REF@definition
+msgid "**Description:**This item provides enough information to allow a processing system to locate the full applicable record by identifying the object."
+msgstr "!!"
+
+# null
+#: U
+msgid "Unknown"
+msgstr ""
+
+# null (!!when last translated was: Description:Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property.)
+#: U@definition
+msgid "**Description:**Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property."
+msgstr "!!"
+
+# null
+#: _SetUpdateMode
+msgid "SetUpdateMode"
+msgstr ""
+
+# null
+#: _SetUpdateMode@definition
+msgid "These concepts apply when the element and/or message is updating a set of items."
+msgstr ""
+
+# null
+#: ESA
+msgid "Set Add"
+msgstr ""
+
+# null
+#: ESA@definition
+msgid "Add the message element to the collection of items on the receiving system that correspond to the message element."
+msgstr ""
+
+# null
+#: ESAC
+msgid "Set Add or Change"
+msgstr ""
+
+# null
+#: ESAC@definition
+msgid "Change the item on the receiving system that corresponds to this message element; if a matching element does not exist, add a new one created with the values in the message."
+msgstr ""
+
+# null
+#: ESC
+msgid "Set Change"
+msgstr ""
+
+# null
+#: ESC@definition
+msgid "Change the item on the receiving system that corresponds to this message element; do not process if a matching element does not exist."
+msgstr ""
+
+# null
+#: ESD
+msgid "Set Delete"
+msgstr ""
+
+# null
+#: ESD@definition
+msgid "Delete the item on the receiving system that corresponds to this message element."
+msgstr ""
+
+# null
+#: AU
+msgid "Add or Update"
+msgstr ""
+
+# null (!!when last translated was: Description: AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection.)
+#: AU@definition
+msgid "**Description:** AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection."
+msgstr "!!"
+
+# null
+#: I
+msgid "Ignore"
+msgstr ""
+
+# null
+#: I@definition
+msgid "Ignore this role, it is not relevant to the update."
+msgstr ""
+
+# null
+#: V
+msgid "Verify"
+msgstr ""
+
+# null
+#: V@definition
+msgid "Verify - this message element must match a value already in the receiving systems database in order to process the message."
+msgstr ""
+
+# null
+#: !!A@definition
+msgid "Description:The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)"
+msgstr ""
+
+# null
+#: !!AR@definition
+msgid "Description:The item was (or is to be) either added or replaced."
+msgstr ""
+
+# null
+#: !!D@definition
+msgid "Description:The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items."
+msgstr ""
+
+# null
+#: !!K@definition
+msgid "Description:This item is part of the identifying information for this object."
+msgstr ""
+
+# null
+#: !!N@definition
+msgid "Description:There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed."
+msgstr ""
+
+# null
+#: !!R@definition
+msgid "Description:The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)"
+msgstr ""
+
+# null
+#: !!REF@definition
+msgid "Description:This item provides enough information to allow a processing system to locate the full applicable record by identifying the object."
+msgstr ""
+
+# null
+#: !!U@definition
+msgid "Description:Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property."
+msgstr ""
+
+# null
+#: !!AU@definition
+msgid "Description: AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection."
+msgstr ""
+

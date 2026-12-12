@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-fm-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The instance is currently in-force.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The instance is withdrawn, rescinded or reversed.",
+      "target" : ""
+    },
+    {
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "A new instance the contents of which is not complete.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The instance was entered in error.",
+      "target" : ""
+    }]
+  }]
+}

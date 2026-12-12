@@ -1,0 +1,172 @@
+{
+  "id" : "CodeSystem-v2-0489",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BIO",
+      "source" : "Biological",
+      "target" : ""
+    },
+    {
+      "id" : "BIO@definition",
+      "source" : "Biological",
+      "target" : null
+    },
+    {
+      "id" : "COR",
+      "source" : "Corrosive",
+      "target" : ""
+    },
+    {
+      "id" : "COR@definition",
+      "source" : "Corrosive",
+      "target" : null
+    },
+    {
+      "id" : "ESC",
+      "source" : "Escape Risk",
+      "target" : ""
+    },
+    {
+      "id" : "ESC@definition",
+      "source" : "Escape Risk",
+      "target" : null
+    },
+    {
+      "id" : "AGG",
+      "source" : "Aggressive",
+      "target" : ""
+    },
+    {
+      "id" : "AGG@definition",
+      "source" : "Aggressive",
+      "target" : null
+    },
+    {
+      "id" : "IFL",
+      "source" : "MaterialDangerInflammable",
+      "target" : ""
+    },
+    {
+      "id" : "IFL@definition",
+      "source" : "MaterialDangerInflammable",
+      "target" : null
+    },
+    {
+      "id" : "EXP",
+      "source" : "Explosive",
+      "target" : ""
+    },
+    {
+      "id" : "EXP@definition",
+      "source" : "Explosive",
+      "target" : null
+    },
+    {
+      "id" : "INF",
+      "source" : "MaterialDangerInfectious",
+      "target" : ""
+    },
+    {
+      "id" : "INF@definition",
+      "source" : "MaterialDangerInfectious",
+      "target" : null
+    },
+    {
+      "id" : "BHZ",
+      "source" : "Biohazard",
+      "target" : ""
+    },
+    {
+      "id" : "BHZ@definition",
+      "source" : "Biohazard",
+      "target" : null
+    },
+    {
+      "id" : "INJ",
+      "source" : "Injury Hazard",
+      "target" : ""
+    },
+    {
+      "id" : "INJ@definition",
+      "source" : "Injury Hazard",
+      "target" : null
+    },
+    {
+      "id" : "POI",
+      "source" : "Poison",
+      "target" : ""
+    },
+    {
+      "id" : "POI@definition",
+      "source" : "Poison",
+      "target" : null
+    },
+    {
+      "id" : "RAD",
+      "source" : "Radioactive",
+      "target" : ""
+    },
+    {
+      "id" : "RAD@definition",
+      "source" : "Radioactive",
+      "target" : null
+    },
+    {
+      "id" : "!!AGG@codesystem-concept-comments",
+      "source" : "A danger that can be associated with certain living subjects, including humans.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BHZ@codesystem-concept-comments",
+      "source" : "Material contains microorganisms that are an environmental hazard.  Must be handled with special care.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BIO@codesystem-concept-comments",
+      "source" : "The dangers associated with normal biological materials. I.e. potential risk of unknown infections.  Routine biological materials from living subjects.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COR@codesystem-concept-comments",
+      "source" : "Material is corrosive and may cause severe injury to skin, mucous membranes and eyes. Avoid any unprotected contact.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ESC@codesystem-concept-comments",
+      "source" : "The entity is at risk for escaping from containment or control.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXP@codesystem-concept-comments",
+      "source" : "Material is an explosive mixture.  Keep away from fire, sparks, and heat.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IFL@codesystem-concept-comments",
+      "source" : "Material is highly inflammable and in certain mixtures (with air) may lead to explosions.  Keep away from fire, sparks and excessive heat.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INF@codesystem-concept-comments",
+      "source" : "Material known to be infectious with human pathogenic microorganisms.  Those who handle this material must take precautions for their protection.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INJ@codesystem-concept-comments",
+      "source" : "Material is solid and sharp (e.g., cannulas.)  Dispose in hard container.",
+      "target" : ""
+    },
+    {
+      "id" : "!!POI@codesystem-concept-comments",
+      "source" : "Material is poisonous to humans and/or animals.  Special care must be taken to avoid incorporation, even of small amounts.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RAD@codesystem-concept-comments",
+      "source" : "Material is a source for ionizing radiation and must be handled with special care to avoid injury of those who handle it and to avoid environmental hazards.",
+      "target" : ""
+    }]
+  }]
+}

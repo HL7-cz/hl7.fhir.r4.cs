@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-MdfHmdRowType" original="Resource CodeSystem-v3-MdfHmdRowType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="assoc">
+        <source>Association Row</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="assoc@definition">
+        <source>Identifies an association leading from the &quot;class&quot; (or association) that is most directly above this row</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="attr">
+        <source>Attribute Row</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="attr@definition">
+        <source>Identifies an attribute of the &quot;class&quot; (or association) that is most directly above this row.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="class">
+        <source>HMD root class</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="class@definition">
+        <source>Identifies &quot;class&quot; in the HMD. There is only one class entry in a Hierarchical Message Definition. This is the root class for the message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="hmd">
+        <source>HMD identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="hmd@definition">
+        <source>Always the first row of the table, identifies the particular Hierarchical Message Definition in the nomenclature of the HL7 Repository.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="item">
+        <source>Collection Item Row</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="item@definition">
+        <source>Identifies a message element that represents one of whatever is repeated in a collection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="stc">
+        <source>Subtype constraint</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MdfHmdRowType" resname="stc@definition">
+        <source>This row corresponds to a subcomponent of the row above; it would not normally be included in an HMD, but it is included in order to be able to state a constraint on the subtype. This is explained in 10.2.2.4.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

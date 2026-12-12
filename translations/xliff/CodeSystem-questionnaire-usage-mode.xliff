@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-questionnaire-usage-mode" original="Resource CodeSystem-questionnaire-usage-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="capture-display">
+        <source>Capture &amp; Display</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="capture-display@definition">
+        <source>Render the item regardless of usage mode.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="capture">
+        <source>Capture Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="capture@definition">
+        <source>Render the item only when capturing data.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="display">
+        <source>Display Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="display@definition">
+        <source>Render the item only when displaying a completed form.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="display-non-empty">
+        <source>Display when Answered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="display-non-empty@definition">
+        <source>Render the item only when displaying a completed form and the item has been answered (or has child items that have been answered).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="capture-display-non-empty">
+        <source>Capture or, if answered, Display</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-usage-mode" resname="capture-display-non-empty@definition">
+        <source>Render the item when capturing data or when displaying a completed form and the item has been answered (or has child items that have been answered).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

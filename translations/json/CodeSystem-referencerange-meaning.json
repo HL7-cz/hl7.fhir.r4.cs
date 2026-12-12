@@ -1,0 +1,137 @@
+{
+  "id" : "CodeSystem-referencerange-meaning",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "type",
+      "source" : "Type",
+      "target" : ""
+    },
+    {
+      "id" : "type@definition",
+      "source" : "General types of reference range.",
+      "target" : ""
+    },
+    {
+      "id" : "normal",
+      "source" : "Normal Range",
+      "target" : ""
+    },
+    {
+      "id" : "normal@definition",
+      "source" : "Values expected for a normal member of the relevant control population being measured. Typically each results producer such as a laboratory has specific normal ranges and they are usually defined as within two standard deviations from the mean and account for 95.45% of this population.",
+      "target" : ""
+    },
+    {
+      "id" : "recommended",
+      "source" : "Recommended Range",
+      "target" : ""
+    },
+    {
+      "id" : "recommended@definition",
+      "source" : "The range that is recommended by a relevant professional body.",
+      "target" : ""
+    },
+    {
+      "id" : "treatment",
+      "source" : "Treatment Range",
+      "target" : ""
+    },
+    {
+      "id" : "treatment@definition",
+      "source" : "The range at which treatment would/should be considered.",
+      "target" : ""
+    },
+    {
+      "id" : "therapeutic",
+      "source" : "Therapeutic Desired Level",
+      "target" : ""
+    },
+    {
+      "id" : "therapeutic@definition",
+      "source" : "The optimal range for best therapeutic outcomes.",
+      "target" : ""
+    },
+    {
+      "id" : "pre",
+      "source" : "Pre Therapeutic Desired Level",
+      "target" : ""
+    },
+    {
+      "id" : "pre@definition",
+      "source" : "The optimal range for best therapeutic outcomes for a specimen taken immediately before administration.",
+      "target" : ""
+    },
+    {
+      "id" : "post",
+      "source" : "Post Therapeutic Desired Level",
+      "target" : ""
+    },
+    {
+      "id" : "post@definition",
+      "source" : "The optimal range for best therapeutic outcomes for a specimen taken immediately after administration.",
+      "target" : ""
+    },
+    {
+      "id" : "endocrine",
+      "source" : "Endocrine",
+      "target" : ""
+    },
+    {
+      "id" : "endocrine@definition",
+      "source" : "Endocrine related states that change the expected value.",
+      "target" : ""
+    },
+    {
+      "id" : "pre-puberty",
+      "source" : "Pre-Puberty",
+      "target" : ""
+    },
+    {
+      "id" : "pre-puberty@definition",
+      "source" : "An expected range in an individual prior to puberty.",
+      "target" : ""
+    },
+    {
+      "id" : "follicular",
+      "source" : "Follicular Stage",
+      "target" : ""
+    },
+    {
+      "id" : "follicular@definition",
+      "source" : "An expected range in an individual during the follicular stage of the cycle.",
+      "target" : ""
+    },
+    {
+      "id" : "midcycle",
+      "source" : "MidCycle",
+      "target" : ""
+    },
+    {
+      "id" : "midcycle@definition",
+      "source" : "An expected range in an individual during the midcycle stage of the cycle.",
+      "target" : ""
+    },
+    {
+      "id" : "luteal",
+      "source" : "Luteal",
+      "target" : ""
+    },
+    {
+      "id" : "luteal@definition",
+      "source" : "An expected range in an individual during the luteal stage of the cycle.",
+      "target" : ""
+    },
+    {
+      "id" : "postmenopausal",
+      "source" : "Post-Menopause",
+      "target" : ""
+    },
+    {
+      "id" : "postmenopausal@definition",
+      "source" : "An expected range in an individual post-menopause.",
+      "target" : ""
+    }]
+  }]
+}

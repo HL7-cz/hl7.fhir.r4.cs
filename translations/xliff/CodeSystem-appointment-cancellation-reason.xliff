@@ -1,0 +1,136 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-appointment-cancellation-reason" original="Resource CodeSystem-appointment-cancellation-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat">
+        <source>Patient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-crs">
+        <source>Patient: Canceled via automated reminder system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-cpp">
+        <source>Patient: Canceled via Patient Portal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-dec">
+        <source>Patient: Deceased</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-fb">
+        <source>Patient: Feeling Better</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-lt">
+        <source>Patient: Lack of Transportation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-mt">
+        <source>Patient: No longer covered by insurance or other payers</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-mv">
+        <source>Patient: Moved Residence</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-preg">
+        <source>Patient: Pregnant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-swl">
+        <source>Patient: Scheduled from Wait List</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="pat-ucp">
+        <source>Patient: Unhappy/Changed Provider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov">
+        <source>Provider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-pers">
+        <source>Provider: Personal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-dch">
+        <source>Provider: Discharged</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-edu">
+        <source>Provider: Edu/Meeting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-hosp">
+        <source>Provider: Hospitalized</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-labs">
+        <source>Provider: Labs Out of Acceptable Range</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-mri">
+        <source>Provider: MRI Screening Form Marked Do Not Proceed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="prov-onc">
+        <source>Provider: Oncology Treatment Plan Changes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="maint">
+        <source>Equipment Maintenance/Repair</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="meds-inc">
+        <source>Prep/Med Incomplete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-cms">
+        <source>Other: CMS Therapy Cap Service Not Authorized</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-err">
+        <source>Other: Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-fin">
+        <source>Other: Financial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-iv">
+        <source>Other: Improper IV Access/Infiltrate IV</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-int">
+        <source>Other: No Interpreter Available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-mu">
+        <source>Other: Prep/Med/Results Unavailable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-room">
+        <source>Other: Room/Resource Maintenance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-oerr">
+        <source>Other: Schedule Order Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-swie">
+        <source>Other: Silent Walk In Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-appointment-cancellation-reason" resname="oth-weath">
+        <source>Other: Weather</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

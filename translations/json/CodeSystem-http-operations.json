@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-http-operations",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "delete",
+      "source" : "DELETE",
+      "target" : ""
+    },
+    {
+      "id" : "delete@definition",
+      "source" : "HTTP DELETE operation.",
+      "target" : ""
+    },
+    {
+      "id" : "get",
+      "source" : "GET",
+      "target" : ""
+    },
+    {
+      "id" : "get@definition",
+      "source" : "HTTP GET operation.",
+      "target" : ""
+    },
+    {
+      "id" : "options",
+      "source" : "OPTIONS",
+      "target" : ""
+    },
+    {
+      "id" : "options@definition",
+      "source" : "HTTP OPTIONS operation.",
+      "target" : ""
+    },
+    {
+      "id" : "patch",
+      "source" : "PATCH",
+      "target" : ""
+    },
+    {
+      "id" : "patch@definition",
+      "source" : "HTTP PATCH operation.",
+      "target" : ""
+    },
+    {
+      "id" : "post",
+      "source" : "POST",
+      "target" : ""
+    },
+    {
+      "id" : "post@definition",
+      "source" : "HTTP POST operation.",
+      "target" : ""
+    },
+    {
+      "id" : "put",
+      "source" : "PUT",
+      "target" : ""
+    },
+    {
+      "id" : "put@definition",
+      "source" : "HTTP PUT operation.",
+      "target" : ""
+    },
+    {
+      "id" : "head",
+      "source" : "HEAD",
+      "target" : ""
+    },
+    {
+      "id" : "head@definition",
+      "source" : "HTTP HEAD operation.",
+      "target" : ""
+    }]
+  }]
+}

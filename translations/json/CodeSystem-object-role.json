@@ -1,0 +1,267 @@
+{
+  "id" : "CodeSystem-object-role",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "1",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "1@definition",
+      "source" : "This object is the patient that is the subject of care related to this event.  It is identifiable by patient ID or equivalent.  The patient may be either human or animal.",
+      "target" : ""
+    },
+    {
+      "id" : "2",
+      "source" : "Location",
+      "target" : ""
+    },
+    {
+      "id" : "2@definition",
+      "source" : "This is a location identified as related to the event.  This is usually the location where the event took place.  Note that for shipping, the usual events are arrival at a location or departure from a location.",
+      "target" : ""
+    },
+    {
+      "id" : "3",
+      "source" : "Report",
+      "target" : ""
+    },
+    {
+      "id" : "3@definition",
+      "source" : "This object is any kind of persistent document created as a result of the event.  This could be a paper report, film, electronic report, DICOM Study, etc.  Issues related to medical records life cycle management are conveyed elsewhere.",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "Domain Resource",
+      "target" : ""
+    },
+    {
+      "id" : "4@definition",
+      "source" : "A logical object related to a health record event.  This is any healthcare  specific resource (object) not restricted to FHIR defined Resources.",
+      "target" : ""
+    },
+    {
+      "id" : "5",
+      "source" : "Master file",
+      "target" : ""
+    },
+    {
+      "id" : "5@definition",
+      "source" : "This is any configurable file used to control creation of documents.  Examples include the objects maintained by the HL7 Master File transactions, Value Sets, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "6",
+      "source" : "User",
+      "target" : ""
+    },
+    {
+      "id" : "6@definition",
+      "source" : "A human participant not otherwise identified by some other category.",
+      "target" : ""
+    },
+    {
+      "id" : "7",
+      "source" : "List",
+      "target" : ""
+    },
+    {
+      "id" : "7@definition",
+      "source" : "(deprecated).",
+      "target" : ""
+    },
+    {
+      "id" : "8",
+      "source" : "Doctor",
+      "target" : ""
+    },
+    {
+      "id" : "8@definition",
+      "source" : "Typically, a licensed person who is providing or performing care related to the event, generally a physician.   The key distinction between doctor and practitioner is with regards to their role, not the licensing.  The doctor is the human who actually performed the work.  The practitioner is the human or organization that is responsible for the work.",
+      "target" : ""
+    },
+    {
+      "id" : "9",
+      "source" : "Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "9@definition",
+      "source" : "A person or system that is being notified as part of the event.  This is relevant in situations where automated systems provide notifications to other parties when an event took place.",
+      "target" : ""
+    },
+    {
+      "id" : "10",
+      "source" : "Guarantor",
+      "target" : ""
+    },
+    {
+      "id" : "10@definition",
+      "source" : "Insurance company, or any other organization who accepts responsibility for paying for the healthcare event.",
+      "target" : ""
+    },
+    {
+      "id" : "11",
+      "source" : "Security User Entity",
+      "target" : ""
+    },
+    {
+      "id" : "11@definition",
+      "source" : "A person or active system object involved in the event with a security role.",
+      "target" : ""
+    },
+    {
+      "id" : "12",
+      "source" : "Security User Group",
+      "target" : ""
+    },
+    {
+      "id" : "12@definition",
+      "source" : "A person or system object involved in the event with the authority to modify security roles of other objects.",
+      "target" : ""
+    },
+    {
+      "id" : "13",
+      "source" : "Security Resource",
+      "target" : ""
+    },
+    {
+      "id" : "13@definition",
+      "source" : "A passive object, such as a role table, that is relevant to the event.",
+      "target" : ""
+    },
+    {
+      "id" : "14",
+      "source" : "Security Granularity Definition",
+      "target" : ""
+    },
+    {
+      "id" : "14@definition",
+      "source" : "(deprecated)  Relevant to certain RBAC security methodologies.",
+      "target" : ""
+    },
+    {
+      "id" : "15",
+      "source" : "Practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "15@definition",
+      "source" : "Any person or organization responsible for providing care.  This encompasses all forms of care, licensed or otherwise, and all sorts of teams and care groups. Note the distinction between practitioner and the doctor that actually provided the care to the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "16",
+      "source" : "Data Destination",
+      "target" : ""
+    },
+    {
+      "id" : "16@definition",
+      "source" : "The source or destination for data transfer, when it does not match some other role.",
+      "target" : ""
+    },
+    {
+      "id" : "17",
+      "source" : "Data Repository",
+      "target" : ""
+    },
+    {
+      "id" : "17@definition",
+      "source" : "A source or destination for data transfer that acts as an archive, database, or similar role.",
+      "target" : ""
+    },
+    {
+      "id" : "18",
+      "source" : "Schedule",
+      "target" : ""
+    },
+    {
+      "id" : "18@definition",
+      "source" : "An object that holds schedule information.  This could be an appointment book, availability information, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "19",
+      "source" : "Customer",
+      "target" : ""
+    },
+    {
+      "id" : "19@definition",
+      "source" : "An organization or person that is the recipient of services.  This could be an organization that is buying services for a patient, or a person that is buying services for an animal.",
+      "target" : ""
+    },
+    {
+      "id" : "20",
+      "source" : "Job",
+      "target" : ""
+    },
+    {
+      "id" : "20@definition",
+      "source" : "An order, task, work item, procedure step, or other description of work to be performed; e.g. a particular instance of an MPPS.",
+      "target" : ""
+    },
+    {
+      "id" : "21",
+      "source" : "Job Stream",
+      "target" : ""
+    },
+    {
+      "id" : "21@definition",
+      "source" : "A list of jobs or a system that provides lists of jobs; e.g. an MWL SCP.",
+      "target" : ""
+    },
+    {
+      "id" : "22",
+      "source" : "Table",
+      "target" : ""
+    },
+    {
+      "id" : "22@definition",
+      "source" : "(Deprecated).",
+      "target" : ""
+    },
+    {
+      "id" : "23",
+      "source" : "Routing Criteria",
+      "target" : ""
+    },
+    {
+      "id" : "23@definition",
+      "source" : "An object that specifies or controls the routing or delivery of items.  For example, a distribution list is the routing criteria for mail.  The items delivered may be documents, jobs, or other objects.",
+      "target" : ""
+    },
+    {
+      "id" : "24",
+      "source" : "Query",
+      "target" : ""
+    },
+    {
+      "id" : "24@definition",
+      "source" : "The contents of a query.  This is used to capture the contents of any kind of query.  For security surveillance purposes knowing the queries being made is very important.",
+      "target" : ""
+    },
+    {
+      "id" : "25",
+      "source" : "Data Source",
+      "target" : null
+    },
+    {
+      "id" : "25@definition",
+      "source" : "The source or origin of data, when there is no other matching role available",
+      "target" : null
+    },
+    {
+      "id" : "26",
+      "source" : "Processing Element",
+      "target" : null
+    },
+    {
+      "id" : "26@definition",
+      "source" : "A data processing element that creates, analyzes, modifies, or manipulates data as part of this event.",
+      "target" : null
+    }]
+  }]
+}

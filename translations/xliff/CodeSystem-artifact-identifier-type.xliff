@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-artifact-identifier-type" original="Resource CodeSystem-artifact-identifier-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="version-independent">
+        <source>Version Independent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="version-independent@definition">
+        <source>The version independent globally unique identifier (guid) for the artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="version-specific">
+        <source>Version Specific</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="version-specific@definition">
+        <source>The version specific globally unique identifier (guid) for the artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="short-name">
+        <source>Short Name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="short-name@definition">
+        <source>The short name identifier for the artifact (e.g. CMS104v8).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="endorser">
+        <source>Endorser</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="endorser@definition">
+        <source>The version-independent endorser identifier for the artifact (e.g. 0002).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="publisher">
+        <source>Publisher</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-identifier-type" resname="publisher@definition">
+        <source>The version-independent publisher identifier for the artifact (e.g. 104).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

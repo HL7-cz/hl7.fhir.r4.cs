@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-accepting-patients",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "nopt",
+      "source" : "Not Accepting",
+      "target" : ""
+    },
+    {
+      "id" : "nopt@definition",
+      "source" : "Not accepting patients",
+      "target" : ""
+    },
+    {
+      "id" : "newpt",
+      "source" : "Accepting new and existing patients",
+      "target" : ""
+    },
+    {
+      "id" : "newpt@definition",
+      "source" : "Accepting new and existing patients",
+      "target" : ""
+    },
+    {
+      "id" : "existptonly",
+      "source" : "Accepting existing patients only",
+      "target" : ""
+    },
+    {
+      "id" : "existptonly@definition",
+      "source" : "Accepting existing patients only",
+      "target" : ""
+    },
+    {
+      "id" : "existptfam",
+      "source" : "Accepting existing patients and their families only",
+      "target" : ""
+    },
+    {
+      "id" : "existptfam@definition",
+      "source" : "Accepting existing patients and members of their families only",
+      "target" : ""
+    }]
+  }]
+}

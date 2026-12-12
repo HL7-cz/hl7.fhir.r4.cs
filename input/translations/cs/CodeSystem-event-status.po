@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: preparation
+msgctxt "preparation"
+msgid "Preparation"
+msgstr "příprava"
+
+#: preparation@definition
+msgctxt "preparation@definition"
+msgid "The core event has not started yet, but some staging activities have begun (e.g. surgical suite preparation).  Preparation stages may be tracked for billing purposes."
+msgstr "Vlastní událost ještě nezačala, ale již byly zahájeny přípravné činnosti (např. příprava operačního sálu). Přípravné fáze mohou být evidovány pro účely vyúčtování."
+
+#: in-progress
+msgctxt "in-progress"
+msgid "In Progress"
+msgstr "probíhá"
+
+#: in-progress@definition
+msgctxt "in-progress@definition"
+msgid "The event is currently occurring."
+msgstr "Událost právě probíhá."
+
+#: not-done
+msgctxt "not-done"
+msgid "Not Done"
+msgstr "neprovedeno"
+
+#: not-done@definition
+msgctxt "not-done@definition"
+msgid "The event was terminated prior to any activity beyond preparation.  I.e. The 'main' activity has not yet begun.  The boundary between preparatory and the 'main' activity is context-specific."
+msgstr "Událost byla ukončena před zahájením jakékoli činnosti přesahující rámec přípravy. Vlastní činnost tedy ještě nezačala. Hranice mezi přípravnou a vlastní činností závisí na konkrétním kontextu."
+
+#: on-hold
+msgctxt "on-hold"
+msgid "On Hold"
+msgstr "přerušeno"
+
+#: on-hold@definition
+msgctxt "on-hold@definition"
+msgid "The event has been temporarily stopped but is expected to resume in the future."
+msgstr "Událost byla dočasně přerušena, ale očekává se její pozdější obnovení."
+
+#: stopped
+msgctxt "stopped"
+msgid "Stopped"
+msgstr "předčasně ukončeno"
+
+#: stopped@definition
+msgctxt "stopped@definition"
+msgid "The event was terminated prior to the full completion of the intended activity but after at least some of the 'main' activity (beyond preparation) has occurred."
+msgstr "Událost byla ukončena před úplným dokončením zamýšlené činnosti, avšak až poté, co již proběhla alespoň část vlastní činnosti přesahující rámec přípravy."
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr "dokončeno"
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "The event has now concluded."
+msgstr "Událost byla dokončena."
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr "zadáno chybně"
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "This electronic record should never have existed, though it is possible that real-world decisions were based on it.  (If real-world activity has occurred, the status should be \"stopped\" rather than \"entered-in-error\".)."
+msgstr "Tento elektronický záznam neměl vůbec vzniknout, přesto je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. (Pokud již byly související úkony skutečně provedeny, má být použit stav „předčasně ukončeno“ místo „zadáno chybně“.)"
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr "neznámý"
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The authoring/source system does not know which of the status values currently applies for this event.  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply,  but the authoring/source system does not know which."
+msgstr "Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na tuto událost aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který."

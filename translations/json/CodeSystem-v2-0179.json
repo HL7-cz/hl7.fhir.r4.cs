@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0179",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "NE",
+      "source" : "Never.  No application-level response needed",
+      "target" : ""
+    },
+    {
+      "id" : "NE@definition",
+      "source" : "Never.  No application-level response needed",
+      "target" : null
+    },
+    {
+      "id" : "ER",
+      "source" : "Error/Reject conditions only.  Only MFA segments denoting errors must be returned via the application-level acknowledgment for this message",
+      "target" : ""
+    },
+    {
+      "id" : "ER@definition",
+      "source" : "Error/Reject conditions only.  Only MFA segments denoting errors must be returned via the application-level acknowledgment for this message",
+      "target" : null
+    },
+    {
+      "id" : "AL",
+      "source" : "Always.  All MFA segments (whether denoting errors or not) must be returned via the application-level acknowledgment message",
+      "target" : ""
+    },
+    {
+      "id" : "AL@definition",
+      "source" : "Always.  All MFA segments (whether denoting errors or not) must be returned via the application-level acknowledgment message",
+      "target" : null
+    },
+    {
+      "id" : "SU",
+      "source" : "Success.  Only MFA segments denoting success must be returned via the application-level acknowledgment for this message",
+      "target" : ""
+    },
+    {
+      "id" : "SU@definition",
+      "source" : "Success.  Only MFA segments denoting success must be returned via the application-level acknowledgment for this message",
+      "target" : null
+    }]
+  }]
+}

@@ -1,0 +1,82 @@
+{
+  "id" : "CodeSystem-v3-VocabularyDomainQualifier",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_Extensibility",
+      "source" : "Extensibility",
+      "target" : ""
+    },
+    {
+      "id" : "_Extensibility@definition",
+      "source" : "The extensibility of coding determines whether or not extensions are allowed in the domain of a coded attribute.",
+      "target" : ""
+    },
+    {
+      "id" : "CNE",
+      "source" : "Coded No Extensions",
+      "target" : ""
+    },
+    {
+      "id" : "CNE@definition",
+      "source" : "The coded attribute allows only concepts from the defined value set. No extensions are allowed.",
+      "target" : ""
+    },
+    {
+      "id" : "CWE",
+      "source" : "Coded With Extensions",
+      "target" : ""
+    },
+    {
+      "id" : "CWE@definition",
+      "source" : "The coded attribute allows local codes or user entered text to be sent when the concept that the user would like to express is not a member of the defined value set. If the concept that the user wants to express is represented by a code in the standard value set, the standard code must be sent. The local code can be sent in addition to the standard code if desired. Only if the concept that the user wants to express is NOT represented by a standard code, can a solitary local code be sent.",
+      "target" : ""
+    },
+    {
+      "id" : "_RealmOfUse",
+      "source" : "RealmOfUse",
+      "target" : ""
+    },
+    {
+      "id" : "_RealmOfUse@definition",
+      "source" : "The jurisdiction or realm within which the domain will be used. A realm might be a country, a group of countries, a region of the world, or an organization.",
+      "target" : ""
+    },
+    {
+      "id" : "Canada",
+      "source" : "Canada",
+      "target" : ""
+    },
+    {
+      "id" : "NorthAmerica",
+      "source" : "North America",
+      "target" : ""
+    },
+    {
+      "id" : "USA",
+      "source" : "United States",
+      "target" : ""
+    },
+    {
+      "id" : "UV",
+      "source" : "Universal",
+      "target" : ""
+    },
+    {
+      "id" : "UV@definition",
+      "source" : "The root or universal HL7 jurisdiction or realm from which all subsequent specializations are derived.",
+      "target" : ""
+    },
+    {
+      "id" : "U",
+      "source" : "Universal",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "The root or universal HL7 jurisdiction or realm from which all subsequent specializations are derived.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0518" original="Resource CodeSystem-v2-0518" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0518" resname="EXTN">
+        <source>Extension Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="EXTN@definition">
+        <source>Extension Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="INLV">
+        <source>Interval Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="INLV@definition">
+        <source>Interval Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="EQV">
+        <source>Equivalence Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="EQV@definition">
+        <source>Equivalence Override</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="!!EQV@codesystem-concept-comments">
+        <source>Identifies an override where a service is being performed against an order that the system does not recognize as equivalent to the ordered service.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="!!EXTN@codesystem-concept-comments">
+        <source>Identifies an override where a service is being performed for longer than the ordered period of time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0518" resname="!!INLV@codesystem-concept-comments">
+        <source>Identifies an override where a repetition of service is being performed sooner than the ordered frequency.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

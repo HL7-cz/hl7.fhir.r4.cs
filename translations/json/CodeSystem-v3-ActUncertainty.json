@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-v3-ActUncertainty",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "N",
+      "source" : "stated with no assertion of uncertainty",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Specifies that the act statement is made without explicit tagging of uncertainty. This is the normal statement, meaning that it is not free of errors and uncertainty may still exist.",
+      "target" : ""
+    },
+    {
+      "id" : "U",
+      "source" : "stated with uncertainty",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Specifies that the originator of the Act statement does not have full confidence in the applicability (i.e., in event mood: factual truth) of the statement.",
+      "target" : ""
+    }]
+  }]
+}

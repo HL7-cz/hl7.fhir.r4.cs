@@ -1,0 +1,187 @@
+{
+  "id" : "CodeSystem-restful-interaction",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "read",
+      "source" : "read",
+      "target" : ""
+    },
+    {
+      "id" : "read@definition",
+      "source" : "Read the current state of the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "vread",
+      "source" : "vread",
+      "target" : ""
+    },
+    {
+      "id" : "vread@definition",
+      "source" : "Read the state of a specific version of the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "update",
+      "source" : "update",
+      "target" : ""
+    },
+    {
+      "id" : "update@definition",
+      "source" : "Update an existing resource by its id (or create it if it is new).",
+      "target" : ""
+    },
+    {
+      "id" : "patch",
+      "source" : "patch",
+      "target" : ""
+    },
+    {
+      "id" : "patch@definition",
+      "source" : "Update an existing resource by posting a set of changes to it.",
+      "target" : ""
+    },
+    {
+      "id" : "delete",
+      "source" : "delete",
+      "target" : ""
+    },
+    {
+      "id" : "delete@definition",
+      "source" : "Delete a resource.",
+      "target" : ""
+    },
+    {
+      "id" : "history",
+      "source" : "history",
+      "target" : ""
+    },
+    {
+      "id" : "history@definition",
+      "source" : "Retrieve the change history for a particular resource, type of resource, or the entire system.",
+      "target" : ""
+    },
+    {
+      "id" : "history-instance",
+      "source" : "history-instance",
+      "target" : ""
+    },
+    {
+      "id" : "history-instance@definition",
+      "source" : "Retrieve the change history for a particular resource.",
+      "target" : ""
+    },
+    {
+      "id" : "history-type",
+      "source" : "history-type",
+      "target" : ""
+    },
+    {
+      "id" : "history-type@definition",
+      "source" : "Retrieve the change history for all resources of a particular type.",
+      "target" : ""
+    },
+    {
+      "id" : "history-system",
+      "source" : "history-system",
+      "target" : ""
+    },
+    {
+      "id" : "history-system@definition",
+      "source" : "Retrieve the change history for all resources on a system.",
+      "target" : ""
+    },
+    {
+      "id" : "create",
+      "source" : "create",
+      "target" : ""
+    },
+    {
+      "id" : "create@definition",
+      "source" : "Create a new resource with a server assigned id.",
+      "target" : ""
+    },
+    {
+      "id" : "search",
+      "source" : "search",
+      "target" : ""
+    },
+    {
+      "id" : "search@definition",
+      "source" : "Search a resource type or all resources based on some filter criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "search-type",
+      "source" : "search-type",
+      "target" : ""
+    },
+    {
+      "id" : "search-type@definition",
+      "source" : "Search all resources of the specified type based on some filter criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "search-system",
+      "source" : "search-system",
+      "target" : ""
+    },
+    {
+      "id" : "search-system@definition",
+      "source" : "Search all resources based on some filter criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "search-compartment",
+      "source" : "search-compartment",
+      "target" : null
+    },
+    {
+      "id" : "search-compartment@definition",
+      "source" : "Search resources in a compartment based on some filter criteria.",
+      "target" : null
+    },
+    {
+      "id" : "capabilities",
+      "source" : "capabilities",
+      "target" : ""
+    },
+    {
+      "id" : "capabilities@definition",
+      "source" : "Get a Capability Statement for the system.",
+      "target" : ""
+    },
+    {
+      "id" : "transaction",
+      "source" : "transaction",
+      "target" : ""
+    },
+    {
+      "id" : "transaction@definition",
+      "source" : "Update, create or delete a set of resources as a single transaction.",
+      "target" : ""
+    },
+    {
+      "id" : "batch",
+      "source" : "batch",
+      "target" : ""
+    },
+    {
+      "id" : "batch@definition",
+      "source" : "perform a set of a separate interactions in a single http operation",
+      "target" : ""
+    },
+    {
+      "id" : "operation",
+      "source" : "operation",
+      "target" : ""
+    },
+    {
+      "id" : "operation@definition",
+      "source" : "Perform an operation as defined by an OperationDefinition.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-research-element-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "population",
+      "source" : "Population",
+      "target" : ""
+    },
+    {
+      "id" : "population@definition",
+      "source" : "The element defines the population that forms the basis for research.",
+      "target" : ""
+    },
+    {
+      "id" : "exposure",
+      "source" : "Exposure",
+      "target" : ""
+    },
+    {
+      "id" : "exposure@definition",
+      "source" : "The element defines an exposure within the population that is being researched.",
+      "target" : ""
+    },
+    {
+      "id" : "outcome",
+      "source" : "Outcome",
+      "target" : ""
+    },
+    {
+      "id" : "outcome@definition",
+      "source" : "The element defines an outcome within the population that is being researched.",
+      "target" : ""
+    }]
+  }]
+}

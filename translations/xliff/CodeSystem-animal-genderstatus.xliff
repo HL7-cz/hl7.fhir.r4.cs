@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-animal-genderstatus" original="Resource CodeSystem-animal-genderstatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-animal-genderstatus" resname="neutered">
+        <source>Neutered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-animal-genderstatus" resname="neutered@definition">
+        <source>The animal has been sterilized, castrated or otherwise made infertile.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-animal-genderstatus" resname="intact">
+        <source>Intact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-animal-genderstatus" resname="intact@definition">
+        <source>The animal's reproductive organs are intact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-animal-genderstatus" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-animal-genderstatus" resname="unknown@definition">
+        <source>Unable to determine whether the animal has been neutered.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

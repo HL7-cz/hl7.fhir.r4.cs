@@ -1,0 +1,147 @@
+{
+  "id" : "CodeSystem-claim-informationcategory",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "info",
+      "source" : "Information",
+      "target" : ""
+    },
+    {
+      "id" : "info@definition",
+      "source" : "Codes conveying additional situation and condition information.",
+      "target" : ""
+    },
+    {
+      "id" : "discharge",
+      "source" : "Discharge",
+      "target" : ""
+    },
+    {
+      "id" : "discharge@definition",
+      "source" : "Discharge status and discharge to locations.",
+      "target" : ""
+    },
+    {
+      "id" : "onset",
+      "source" : "Onset",
+      "target" : ""
+    },
+    {
+      "id" : "onset@definition",
+      "source" : "Period, start or end dates of aspects of the Condition.",
+      "target" : ""
+    },
+    {
+      "id" : "related",
+      "source" : "Related Services",
+      "target" : ""
+    },
+    {
+      "id" : "related@definition",
+      "source" : "Nature and date of the related event e.g. Last exam, service, X-ray etc.",
+      "target" : ""
+    },
+    {
+      "id" : "exception",
+      "source" : "Exception",
+      "target" : ""
+    },
+    {
+      "id" : "exception@definition",
+      "source" : "Insurance policy exceptions.",
+      "target" : ""
+    },
+    {
+      "id" : "material",
+      "source" : "Materials Forwarded",
+      "target" : ""
+    },
+    {
+      "id" : "material@definition",
+      "source" : "Materials being forwarded, e.g. Models, molds, images, documents.",
+      "target" : ""
+    },
+    {
+      "id" : "attachment",
+      "source" : "Attachment",
+      "target" : ""
+    },
+    {
+      "id" : "attachment@definition",
+      "source" : "Materials attached such as images, documents and resources.",
+      "target" : ""
+    },
+    {
+      "id" : "missingtooth",
+      "source" : "Missing Tooth",
+      "target" : ""
+    },
+    {
+      "id" : "missingtooth@definition",
+      "source" : "Teeth which are missing for any reason, for example: prior extraction, never developed.",
+      "target" : ""
+    },
+    {
+      "id" : "prosthesis",
+      "source" : "Prosthesis",
+      "target" : ""
+    },
+    {
+      "id" : "prosthesis@definition",
+      "source" : "The type of prosthesis and date of supply if a previously supplied prosthesis.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Other information identified by the type.system.",
+      "target" : ""
+    },
+    {
+      "id" : "hospitalized",
+      "source" : "Hospitalized",
+      "target" : ""
+    },
+    {
+      "id" : "hospitalized@definition",
+      "source" : "An indication that the patient was hospitalized, the period if known otherwise a Yes/No (boolean).",
+      "target" : ""
+    },
+    {
+      "id" : "employmentimpacted",
+      "source" : "EmploymentImpacted",
+      "target" : ""
+    },
+    {
+      "id" : "employmentimpacted@definition",
+      "source" : "An indication that the patient was unable to work, the period if known otherwise a Yes/No (boolean).",
+      "target" : ""
+    },
+    {
+      "id" : "externalcause",
+      "source" : "External Caause",
+      "target" : ""
+    },
+    {
+      "id" : "externalcause@definition",
+      "source" : "The external cause of an illness or injury.",
+      "target" : ""
+    },
+    {
+      "id" : "patientreasonforvisit",
+      "source" : "Patient Reason for Visit",
+      "target" : ""
+    },
+    {
+      "id" : "patientreasonforvisit@definition",
+      "source" : "The reason for the patient visit.",
+      "target" : ""
+    }]
+  }]
+}

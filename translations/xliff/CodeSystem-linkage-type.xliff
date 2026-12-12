@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-linkage-type" original="Resource CodeSystem-linkage-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-linkage-type" resname="source">
+        <source>Source of Truth</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-linkage-type" resname="source@definition">
+        <source>The resource represents the &quot;source of truth&quot; (from the perspective of this Linkage resource) for the underlying event/condition/etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-linkage-type" resname="alternate">
+        <source>Alternate Record</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-linkage-type" resname="alternate@definition">
+        <source>The resource represents an alternative view of the underlying event/condition/etc.  The resource may still be actively maintained, even though it is not considered to be the source of truth.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-linkage-type" resname="historical">
+        <source>Historical/Obsolete Record</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-linkage-type" resname="historical@definition">
+        <source>The resource represents an obsolete record of the underlying event/condition/etc.  It is not expected to be actively maintained.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

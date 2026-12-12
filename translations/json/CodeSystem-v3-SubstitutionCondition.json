@@ -1,0 +1,63 @@
+{
+  "id" : "CodeSystem-v3-SubstitutionCondition",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_Conditional",
+      "source" : "Conditional",
+      "target" : ""
+    },
+    {
+      "id" : "_Conditional@definition",
+      "original" : "Some conditions may be attached to an allowable substitution.  An allowable substitution is based on a match to any other attributes that may be specified.",
+      "source" : "Some conditions may be attached to an allowable substitution. An allowable substitution is based on a match to any other attributes that may be specified.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CONFIRM",
+      "source" : "Confirm first",
+      "target" : ""
+    },
+    {
+      "id" : "CONFIRM@definition",
+      "source" : "Confirmation with Contact Person prior to making any substitutions has or will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "NOTIFY",
+      "source" : "Notify first",
+      "target" : ""
+    },
+    {
+      "id" : "NOTIFY@definition",
+      "source" : "Notification to the Contact Person, prior to substitution and through normal institutional procedures, has or will be made.",
+      "target" : ""
+    },
+    {
+      "id" : "NOSUB",
+      "source" : "No substitution",
+      "target" : ""
+    },
+    {
+      "id" : "NOSUB@definition",
+      "source" : "Substitution is not permitted.",
+      "target" : ""
+    },
+    {
+      "id" : "UNCOND",
+      "source" : "Unconditional",
+      "target" : ""
+    },
+    {
+      "id" : "UNCOND@definition",
+      "source" : "No conditions are required.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_Conditional@definition",
+      "source" : "Some conditions may be attached to an allowable substitution.  An allowable substitution is based on a match to any other attributes that may be specified.",
+      "target" : ""
+    }]
+  }]
+}

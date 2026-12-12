@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-ProcessingID",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "D",
+      "source" : "Debugging",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Identifies debugging type of processing.",
+      "target" : ""
+    },
+    {
+      "id" : "P",
+      "source" : "Production",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Identifies production type of processing.",
+      "target" : ""
+    },
+    {
+      "id" : "T",
+      "source" : "Training",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Identifies training type of processing.",
+      "target" : ""
+    }]
+  }]
+}

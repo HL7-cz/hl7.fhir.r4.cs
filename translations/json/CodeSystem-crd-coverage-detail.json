@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-crd-coverage-detail",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_limitation",
+      "source" : "Limitation details",
+      "target" : ""
+    },
+    {
+      "id" : "_limitation@definition",
+      "source" : "Identifies detail codes that define limitations of coverage.  (Category should be 'cat-limitation')",
+      "target" : ""
+    },
+    {
+      "id" : "allowed-quantity",
+      "source" : "Maximum quantity",
+      "target" : ""
+    },
+    {
+      "id" : "allowed-quantity@definition",
+      "source" : "Indicates limitations on the number of services/products allowed (possibly per time period).  Value should be a Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "allowed-period",
+      "source" : "Maximum allowed period",
+      "target" : ""
+    },
+    {
+      "id" : "allowed-period@definition",
+      "source" : "Indicates the maximum period of time that can be covered in a single order.  Value should be a Period",
+      "target" : ""
+    },
+    {
+      "id" : "_decisional",
+      "source" : "Decisional details",
+      "target" : ""
+    },
+    {
+      "id" : "_decisional@definition",
+      "source" : "Identifies detail codes that may impact patient and clinician decision making  (Category should be 'cat-decisional')",
+      "target" : ""
+    },
+    {
+      "id" : "in-network-copay",
+      "source" : "Copay for in-network",
+      "target" : ""
+    },
+    {
+      "id" : "in-network-copay@definition",
+      "source" : "Indicates a percentage co-pay to expect if delivered in-network.  Value should be a Quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "out-network-copay",
+      "source" : "Copay for out-of-network",
+      "target" : ""
+    },
+    {
+      "id" : "out-network-copay@definition",
+      "source" : "Indicates a percentage co-pay to expect if delivered out-of-network.  Value should be a Quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-review",
+      "source" : "Concurrent review",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-review@definition",
+      "source" : "Additional payer-defined documentation will be required prior to claim payment.  Value should be a boolean.",
+      "target" : ""
+    },
+    {
+      "id" : "appropriate-use-needed",
+      "source" : "Appropriate use",
+      "target" : ""
+    },
+    {
+      "id" : "appropriate-use-needed@definition",
+      "source" : "Payer-defined appropriate use process must be invoked to determine coverage.  Value should be a boolean.",
+      "target" : ""
+    },
+    {
+      "id" : "_other",
+      "source" : "Other details",
+      "target" : ""
+    },
+    {
+      "id" : "_other@definition",
+      "source" : "Identifies detail codes that are generally not relevant to clinicians/patients  (Category should be 'cat-other')",
+      "target" : ""
+    },
+    {
+      "id" : "policy-link",
+      "source" : "Policy Link",
+      "target" : ""
+    },
+    {
+      "id" : "policy-link@definition",
+      "source" : "A URL pointing to the specific portion of a payer policy, coverage agreement or similar authoritative document that provides a portion of the basis for the decision documented in the coverage-information.  Value should be a url.",
+      "target" : ""
+    },
+    {
+      "id" : "instructions",
+      "source" : "Instructions",
+      "target" : ""
+    },
+    {
+      "id" : "instructions@definition",
+      "source" : "Information to display to the user that gives guidance about what steps to take in achieving the recommended actions identified by this coverage-information (e.g. special instructions about requesting authorization, details about information needed, details about data retention, etc.).  Value should be a string.  (Category may vary.)",
+      "target" : ""
+    }]
+  }]
+}

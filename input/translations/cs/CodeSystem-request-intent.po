@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: proposal
+msgctxt "proposal"
+msgid "Proposal"
+msgstr "návrh"
+
+#: proposal@definition
+msgctxt "proposal@definition"
+msgid "The request is a suggestion made by someone/something that does not have an intention to ensure it occurs and without providing an authorization to act."
+msgstr "Požadavek je návrhem osoby nebo systému, který nezamýšlí zajistit jeho uskutečnění a neuděluje oprávnění k provedení činnosti."
+
+#: plan
+msgctxt "plan"
+msgid "Plan"
+msgstr "plán"
+
+#: plan@definition
+msgctxt "plan@definition"
+msgid "The request represents an intention to ensure something occurs without providing an authorization for others to act."
+msgstr "Požadavek vyjadřuje záměr zajistit uskutečnění určité činnosti, ale neuděluje ostatním oprávnění k jejímu provedení."
+
+#: directive
+msgctxt "directive"
+msgid "Directive"
+msgstr "závazný pokyn"
+
+#: directive@definition
+msgctxt "directive@definition"
+msgid "The request represents a legally binding instruction authored by a Patient or RelatedPerson."
+msgstr "Požadavek představuje právně závazný pokyn, jehož autorem je pacient nebo osoba se vztahem k pacientovi."
+
+#: order
+msgctxt "order"
+msgid "Order"
+msgstr "požadavek"
+
+#: order@definition
+msgctxt "order@definition"
+msgid "The request represents a request/demand and authorization for action by a Practitioner."
+msgstr "Požadavek vyjadřuje požadovanou činnost a současně oprávnění k jejímu provedení zdravotnickým pracovníkem."
+
+#: original-order
+msgctxt "original-order"
+msgid "Original Order"
+msgstr "původní požadavek"
+
+#: original-order@definition
+msgctxt "original-order@definition"
+msgid "The request represents an original authorization for action."
+msgstr "Požadavek představuje původní oprávnění k provedení činnosti."
+
+#: reflex-order
+msgctxt "reflex-order"
+msgid "Reflex Order"
+msgstr "reflexní požadavek"
+
+#: reflex-order@definition
+msgctxt "reflex-order@definition"
+msgid "The request represents an automatically generated supplemental authorization for action based on a parent authorization together with initial results of the action taken against that parent authorization."
+msgstr "Požadavek představuje automaticky vytvořené doplňující oprávnění k provedení činnosti na základě nadřazeného oprávnění a počátečních výsledků činnosti provedené podle tohoto nadřazeného oprávnění."
+
+#: filler-order
+msgctxt "filler-order"
+msgid "Filler Order"
+msgstr "požadavek na straně realizátora"
+
+#: filler-order@definition
+msgctxt "filler-order@definition"
+msgid "The request represents the view of an authorization instantiated by a fulfilling system representing the details of the fulfiller's intention to act upon a submitted order."
+msgstr "Požadavek představuje oprávnění zachycené v systému realizátora a upřesňuje, jak realizátor zamýšlí splnit předaný požadavek."
+
+#: instance-order
+msgctxt "instance-order"
+msgid "Instance Order"
+msgstr "požadavek na jednorázové provedení"
+
+#: instance-order@definition
+msgctxt "instance-order@definition"
+msgid "An order created in fulfillment of a broader order that represents the authorization for a single activity occurrence.  E.g. The administration of a single dose of a drug."
+msgstr "Požadavek vytvořený v rámci plnění širšího požadavku, který opravňuje k jednomu konkrétnímu provedení činnosti, například k podání jedné dávky léčivého přípravku."
+
+#: option
+msgctxt "option"
+msgid "Option"
+msgstr "volba"
+
+#: option@definition
+msgctxt "option@definition"
+msgid "The request represents a component or option for a RequestGroup that establishes timing, conditionality and/or other constraints among a set of requests.  Refer to [[[RequestGroup]]] for additional information on how this status is used."
+msgstr "Požadavek představuje součást nebo volbu v rámci zdroje RequestGroup, který stanovuje časové vztahy, podmínky nebo jiná omezení mezi požadavky. Další informace o použití této hodnoty jsou uvedeny v [[[RequestGroup]]]."

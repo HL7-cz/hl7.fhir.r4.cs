@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-device-action",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "implanted",
+      "source" : "Implanted",
+      "target" : ""
+    },
+    {
+      "id" : "implanted@definition",
+      "source" : "The device was implanted in the patient during the procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "explanted",
+      "source" : "Explanted",
+      "target" : ""
+    },
+    {
+      "id" : "explanted@definition",
+      "source" : "The device was explanted from the patient during the procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "manipulated",
+      "source" : "Manipulated",
+      "target" : ""
+    },
+    {
+      "id" : "manipulated@definition",
+      "source" : "The device remains in the patient, but its location, settings, or functionality was changed.",
+      "target" : ""
+    }]
+  }]
+}

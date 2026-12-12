@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-goal-relationship-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "predecessor",
+      "source" : "Predecessor",
+      "target" : ""
+    },
+    {
+      "id" : "predecessor@definition",
+      "source" : "Indicates that the target goal is one which must be met before striving for the current goal.",
+      "target" : ""
+    },
+    {
+      "id" : "successor",
+      "source" : "Successor",
+      "target" : ""
+    },
+    {
+      "id" : "successor@definition",
+      "source" : "Indicates that the target goal is a desired objective once the current goal is met.",
+      "target" : ""
+    },
+    {
+      "id" : "replacement",
+      "source" : "Replacement",
+      "target" : ""
+    },
+    {
+      "id" : "replacement@definition",
+      "source" : "Indicates that this goal has been replaced by the target goal.",
+      "target" : ""
+    },
+    {
+      "id" : "milestone",
+      "source" : "Milestone",
+      "target" : ""
+    },
+    {
+      "id" : "milestone@definition",
+      "source" : "Indicates that the target goal is considered to be a \"piece\" of attaining this goal.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Indicates that the relationship is not covered by one of the pre-defined codes.  (An extension may convey more information about the meaning of the relationship.).",
+      "target" : ""
+    }]
+  }]
+}

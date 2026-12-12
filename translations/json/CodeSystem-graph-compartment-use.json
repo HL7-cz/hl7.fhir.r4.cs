@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-graph-compartment-use",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "condition",
+      "source" : "Condition",
+      "target" : ""
+    },
+    {
+      "id" : "condition@definition",
+      "source" : "This compartment rule is a condition for whether the rule applies.",
+      "target" : ""
+    },
+    {
+      "id" : "requirement",
+      "source" : "Requirement",
+      "target" : ""
+    },
+    {
+      "id" : "requirement@definition",
+      "source" : "This compartment rule is enforced on any relationships that meet the conditions.",
+      "target" : ""
+    }]
+  }]
+}

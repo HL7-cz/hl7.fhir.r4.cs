@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: preparation
+msgctxt "preparation"
+msgid "Preparation"
+msgstr ""
+
+#: preparation@definition
+msgctxt "preparation@definition"
+msgid "The core event has not started yet, but some staging activities have begun (e.g. initial compounding or packaging of medication). Preparation stages may be tracked for billing purposes."
+msgstr ""
+
+#: in-progress
+msgctxt "in-progress"
+msgid "In Progress"
+msgstr ""
+
+#: in-progress@definition
+msgctxt "in-progress@definition"
+msgid "The dispensed product is ready for pickup."
+msgstr ""
+
+#: cancelled
+msgctxt "cancelled"
+msgid "Cancelled"
+msgstr ""
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The dispensed product was not and will never be picked up by the patient."
+msgstr ""
+
+#: on-hold
+msgctxt "on-hold"
+msgid "On Hold"
+msgstr ""
+
+#: on-hold@definition
+msgctxt "on-hold@definition"
+msgid "The dispense process is paused while waiting for an external event to reactivate the dispense.  For example, new stock has arrived or the prescriber has called."
+msgstr ""
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr ""
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "The dispensed product has been picked up."
+msgstr ""
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr ""
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "The dispense was entered in error and therefore nullified."
+msgstr ""
+
+#: stopped
+msgctxt "stopped"
+msgid "Stopped"
+msgstr ""
+
+#: stopped@definition
+msgctxt "stopped@definition"
+msgid "Actions implied by the dispense have been permanently halted, before all of them occurred."
+msgstr ""
+
+#: declined
+msgctxt "declined"
+msgid "Declined"
+msgstr ""
+
+#: declined@definition
+msgctxt "declined@definition"
+msgid "The dispense was declined and not performed."
+msgstr ""
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr ""
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The authoring system does not know which of the status values applies for this medication dispense.  Note: this concept is not to be used for other - one of the listed statuses is presumed to apply, it's just now known which one."
+msgstr ""

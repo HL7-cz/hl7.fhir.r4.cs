@@ -1,0 +1,556 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-hl7Realm" original="Resource CodeSystem-v3-hl7Realm" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="BindingRealms">
+        <source>binding realms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="BindingRealms@definition">
+        <source>**Description:** Concepts that can be used as Binding Realms when creating Binding Statements. These codes are permitted to appear in the InfrastructureRoot.realmCode attribute.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="NamespaceRealms">
+        <source>namespace realms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="NamespaceRealms@definition">
+        <source>**Description:** Codes that can be used in the &quot;realm&quot; portion of HL7 v3 artifact identifiers.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SpecialRealms">
+        <source>Special Realms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SpecialRealms@definition">
+        <source>**Description:** Realm code for use of Special Realms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AR">
+        <source>Argentina</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AR@definition">
+        <source>**Description:** Realm code for use of Argentina</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AT">
+        <source>Austria</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AT@definition">
+        <source>**Description:** Realm code for use of Austria</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AU">
+        <source>Australia</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AU@definition">
+        <source>**Description:** Realm code for use of Australia</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="BR">
+        <source>Brazil</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="BR@definition">
+        <source>**Description:** Realm code for use of Brazil</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CA">
+        <source>Canada</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CA@definition">
+        <source>**Description:** Realm code for use of Canada</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CH">
+        <source>Switzerland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CH@definition">
+        <source>**Description:** Realm code for use of Switzerland</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CL">
+        <source>Chile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CL@definition">
+        <source>**Description:** Realm code for use of Chile</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CN">
+        <source>China</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CN@definition">
+        <source>**Description:** Realm code for use of China</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CO">
+        <source>Columbia</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CO@definition">
+        <source>**Description:** Realm code for use of Localized Version</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CZ">
+        <source>Czech Republic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="CZ@definition">
+        <source>**Description:** Realm code for use of Czech Republic</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="DE">
+        <source>Germany</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="DE@definition">
+        <source>**Description:** Realm code for use of Germany</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="DK">
+        <source>Denmark</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="DK@definition">
+        <source>**Description:** Realm code for use of Denmark</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="ES">
+        <source>Spain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="ES@definition">
+        <source>**Description:** Realm code for use of Spain</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="FI">
+        <source>Finland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="FI@definition">
+        <source>**Description:** Realm code for use of Finland</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="FR">
+        <source>France</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="FR@definition">
+        <source>**Description:** Realm code for use of France</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="GR">
+        <source>Greece</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="GR@definition">
+        <source>**Description:** Realm code for use of Greece</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="HR">
+        <source>Croatia</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="HR@definition">
+        <source>**Description:** Realm code for use of Croatia</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="IE">
+        <source>Ireland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="IE@definition">
+        <source>**Description:** Realm code for use of Ireland</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="IN">
+        <source>India</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="IN@definition">
+        <source>**Description:** Realm code for use of India</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="IT">
+        <source>Italy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="IT@definition">
+        <source>**Description:** Realm code for use of Italy</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="JP">
+        <source>Japan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="JP@definition">
+        <source>**Description:** Realm code for use of Japan</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="KR">
+        <source>Korea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="KR@definition">
+        <source>**Description:** Realm code for use of Korea</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="LT">
+        <source>Lithuania</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="LT@definition">
+        <source>**Description:** Realm code for use of Lithuania</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="MX">
+        <source>Mexico</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="MX@definition">
+        <source>**Description:** Realm code for use of Mexico</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="NL">
+        <source>The Netherlands</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="NL@definition">
+        <source>**Description:** Realm code for use of The Netherlands</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="NZ">
+        <source>New Zealand</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="NZ@definition">
+        <source>**Description:** Realm code for use of New Zealand</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="RO">
+        <source>Romania</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="RO@definition">
+        <source>**Description:** Realm code for use of Romania</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="RU">
+        <source>Russian Federation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="RU@definition">
+        <source>**Description:** Realm code for use of Russian Federation</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SE">
+        <source>Sweden</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SE@definition">
+        <source>**Description:** Realm code for use of Sweden</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SG">
+        <source>Singapore</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SG@definition">
+        <source>**Description:** Realm code for use of Localized Version</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SOA">
+        <source>Southern Africa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="SOA@definition">
+        <source>**Description:** Realm code for use of Southern Africa</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="TR">
+        <source>Turkey</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="TR@definition">
+        <source>**Description:** Realm code for use of Turkey</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="TW">
+        <source>Taiwan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="TW@definition">
+        <source>**Description:** Realm code for use of Taiwan</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="UK">
+        <source>United Kingdom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="UK@definition">
+        <source>**Description:** Realm code for use of United Kingdom</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="US">
+        <source>United States of America</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="US@definition">
+        <source>**Description:** Realm code for use of United States of America</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="UV">
+        <source>Universal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="UV@definition">
+        <source>**Description:** Realm code for use of Universal realm or context, used in every instance</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="UY">
+        <source>Uruguay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="UY@definition">
+        <source>**Description:** Realm code for use of Uruguay</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AffiliateRealms">
+        <source>Affiliate Realms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="AffiliateRealms@definition">
+        <source>**Description:** Realm codes for official HL7 organizational bodies. This includes both the HL7 International organization as well as all recognized international affiliates (past and present). These groups have the ability to bind vocabulary and develop artifacts. As well, they have the ability to have &quot;ownership&quot; over other binding realms and namespace realms via the owningAffiliate property of those other realm codes.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="C1">
+        <source>Unclassified Realm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="C1@definition">
+        <source>**Description:** Realm code for use of Unclassified Realm</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="GB">
+        <source>Great Britain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="GB@definition">
+        <source>**Description:** Realm code for use of Great Britain</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="R1">
+        <source>Representative Realm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="R1@definition">
+        <source>**Description:** Realm code for use of Representative Realm</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="X1">
+        <source>Example Realm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="X1@definition">
+        <source>**Description:** Realm code for use of Example Realm</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="ZZ">
+        <source>Localized Version</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="ZZ@definition">
+        <source>**Description:** An artifact created for local use only. This realm namespace has no owning affiliate. Its use is uncontrolled, i.e. anyone can create artifacts using this realm namespace. Because of this, there is a significant likelihood of artifact identifier collisions. Implementers are encouraged to register their artifacts under an affiliate owned and controlled namespace to avoid such collision problems where possible.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!BindingRealms@definition">
+        <source>Description: Concepts that can be used as Binding Realms when creating Binding Statements.  These codes are permitted to appear in the InfrastructureRoot.realmCode attribute.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!AffiliateRealms@definition">
+        <source>Description: Realm codes for official HL7 organizational bodies.  This includes both the HL7 International organization as well as all recognized international affiliates (past and present).  These groups have the ability to bind vocabulary and develop artifacts.  As well, they have the ability to have &quot;ownership&quot; over other binding realms and namespace realms via the owningAffiliate property of those other realm codes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!AR@definition">
+        <source>Description: Realm code for use of Argentina</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!AT@definition">
+        <source>Description: Realm code for use of Austria</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!AU@definition">
+        <source>Description: Realm code for use of Australia</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!BR@definition">
+        <source>Description: Realm code for use of Brazil</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!CA@definition">
+        <source>Description: Realm code for use of Canada</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!CH@definition">
+        <source>Description: Realm code for use of Switzerland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!CL@definition">
+        <source>Description: Realm code for use of Chile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!CN@definition">
+        <source>Description: Realm code for use of China</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!CO@definition">
+        <source>Description: Realm code for use of Localized Version</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!CZ@definition">
+        <source>Description: Realm code for use of Czech Republic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!DE@definition">
+        <source>Description: Realm code for use of Germany</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!DK@definition">
+        <source>Description: Realm code for use of Denmark</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!ES@definition">
+        <source>Description: Realm code for use of Spain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!FI@definition">
+        <source>Description: Realm code for use of Finland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!FR@definition">
+        <source>Description: Realm code for use of France</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!GR@definition">
+        <source>Description: Realm code for use of Greece</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!HR@definition">
+        <source>Description: Realm code for use of Croatia</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!IE@definition">
+        <source>Description: Realm code for use of Ireland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!IN@definition">
+        <source>Description: Realm code for use of India</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!IT@definition">
+        <source>Description: Realm code for use of Italy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!JP@definition">
+        <source>Description: Realm code for use of Japan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!KR@definition">
+        <source>Description: Realm code for use of Korea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!LT@definition">
+        <source>Description: Realm code for use of Lithuania</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!MX@definition">
+        <source>Description: Realm code for use of Mexico</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!NL@definition">
+        <source>Description: Realm code for use of The Netherlands</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!NZ@definition">
+        <source>Description: Realm code for use of New Zealand</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!RO@definition">
+        <source>Description: Realm code for use of Romania</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!RU@definition">
+        <source>Description: Realm code for use of Russian Federation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!SE@definition">
+        <source>Description: Realm code for use of Sweden</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!SG@definition">
+        <source>Description: Realm code for use of Localized Version</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!SOA@definition">
+        <source>Description: Realm code for use of Southern Africa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!TR@definition">
+        <source>Description: Realm code for use of Turkey</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!TW@definition">
+        <source>Description: Realm code for use of Taiwan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!UK@definition">
+        <source>Description: Realm code for use of United Kingdom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!US@definition">
+        <source>Description: Realm code for use of United States of America</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!UV@definition">
+        <source>Description: Realm code for use of Universal realm or context, used in every instance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!UY@definition">
+        <source>Description: Realm code for use of Uruguay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!C1@definition">
+        <source>Description: Realm code for use of Unclassified Realm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!GB@definition">
+        <source>Description: Realm code for use of Great Britain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!R1@definition">
+        <source>Description: Realm code for use of Representative Realm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!X1@definition">
+        <source>Description: Realm code for use of Example Realm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!NamespaceRealms@definition">
+        <source>Description: Codes that can be used in the &quot;realm&quot; portion of HL7 v3 artifact identifiers.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7Realm" resname="!!ZZ@definition">
+        <source>Description: An artifact created for local use only.  This realm namespace has no owning affiliate.  Its use is uncontrolled, i.e. anyone can create artifacts using this realm namespace.  Because of this, there is a significant likelihood of artifact identifier collisions.  Implementers are encouraged to register their artifacts under an affiliate owned and controlled namespace to avoid such collision problems where possible.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

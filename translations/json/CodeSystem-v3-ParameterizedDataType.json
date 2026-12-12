@@ -1,0 +1,72 @@
+{
+  "id" : "CodeSystem-v3-ParameterizedDataType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BAG<T>",
+      "source" : "Bag",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<T>",
+      "source" : "Sequence",
+      "target" : ""
+    },
+    {
+      "id" : "SET<T>",
+      "source" : "Set",
+      "target" : ""
+    },
+    {
+      "id" : "EIVL<T>",
+      "source" : "Event Related Interval",
+      "target" : ""
+    },
+    {
+      "id" : "IVL<T>",
+      "source" : "Interval",
+      "target" : ""
+    },
+    {
+      "id" : "PIVL<T>",
+      "source" : "Periodic Interval",
+      "target" : ""
+    },
+    {
+      "id" : "T",
+      "source" : "Type",
+      "target" : ""
+    },
+    {
+      "id" : "ANT<T>",
+      "source" : "Annotated",
+      "target" : ""
+    },
+    {
+      "id" : "HXIT<T>",
+      "source" : "Historical",
+      "target" : ""
+    },
+    {
+      "id" : "NPPD<T>",
+      "source" : "Non Parametric Probability Distribution",
+      "target" : ""
+    },
+    {
+      "id" : "PPD<T>",
+      "source" : "Parametric Probability Distribution",
+      "target" : ""
+    },
+    {
+      "id" : "UVN<T>",
+      "source" : "Uncertain Value Narrative",
+      "target" : ""
+    },
+    {
+      "id" : "UVP<T>",
+      "source" : "Uncertain Value Probabilistic",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-episode-of-care-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : ""
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "This episode of care is planned to start at the date specified in the period.start. During this status, an organization may perform assessments to determine if the patient is eligible to receive services, or be organizing to make resources available to provide care services.",
+      "target" : ""
+    },
+    {
+      "id" : "waitlist",
+      "source" : "Waitlist",
+      "target" : ""
+    },
+    {
+      "id" : "waitlist@definition",
+      "source" : "This episode has been placed on a waitlist, pending the episode being made active (or cancelled).",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "This episode of care is current.",
+      "target" : ""
+    },
+    {
+      "id" : "onhold",
+      "source" : "On Hold",
+      "target" : ""
+    },
+    {
+      "id" : "onhold@definition",
+      "source" : "This episode of care is on hold; the organization has limited responsibility for the patient (such as while on respite).",
+      "target" : ""
+    },
+    {
+      "id" : "finished",
+      "source" : "Finished",
+      "target" : ""
+    },
+    {
+      "id" : "finished@definition",
+      "source" : "This episode of care is finished and the organization is not expecting to be providing further care to the patient. Can also be known as \"closed\", \"completed\" or other similar terms.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The episode of care was cancelled, or withdrawn from service, often selected during the planned stage as the patient may have gone elsewhere, or the circumstances have changed and the organization is unable to provide the care. It indicates that services terminated outside the planned/expected workflow.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This instance should not have been part of this patient's medical record.",
+      "target" : ""
+    }]
+  }]
+}

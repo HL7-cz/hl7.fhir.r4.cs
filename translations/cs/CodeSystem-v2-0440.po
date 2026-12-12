@@ -1,0 +1,963 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: AD
+msgctxt "AD"
+msgid "Address"
+msgstr ""
+
+#: AD@codesystem-concept-comments
+msgctxt "AD@codesystem-concept-comments"
+msgid "Replaced by XAD as of v 2.3"
+msgstr ""
+
+#: AUI
+msgctxt "AUI"
+msgid "Authorization information"
+msgstr ""
+
+#: AUI@codesystem-concept-comments
+msgctxt "AUI@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 6.5.6.14 IN1-14, as of v 2.5."
+msgstr ""
+
+#: CCD
+msgctxt "CCD"
+msgid "Charge code and date"
+msgstr ""
+
+#: CCD@codesystem-concept-comments
+msgctxt "CCD@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 4.5.2.1 BLG-1, as of v 2.5."
+msgstr ""
+
+#: CCP
+msgctxt "CCP"
+msgid "Channel calibration parameters"
+msgstr ""
+
+#: CCP@codesystem-concept-comments
+msgctxt "CCP@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 7.14.1.5 OBX-5.3 where OBX-5Observation value (*) is data type CD as of v 2.5."
+msgstr ""
+
+#: CD
+msgctxt "CD"
+msgid "Channel definition"
+msgstr ""
+
+#: CD@codesystem-concept-comments
+msgctxt "CD@codesystem-concept-comments"
+msgid "For waveform data only;."
+msgstr ""
+
+#: CE
+msgctxt "CE"
+msgid "Coded element"
+msgstr ""
+
+#: CE@codesystem-concept-comments
+msgctxt "CE@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: CF
+msgctxt "CF"
+msgid "Coded element with formatted values"
+msgstr ""
+
+#: CF@codesystem-concept-comments
+msgctxt "CF@codesystem-concept-comments"
+msgid "65536"
+msgstr ""
+
+#: CK
+msgctxt "CK"
+msgid "Composite ID with check digit"
+msgstr ""
+
+#: CK@codesystem-concept-comments
+msgctxt "CK@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: CM
+msgctxt "CM"
+msgid "Composite"
+msgstr ""
+
+#: CM@codesystem-concept-comments
+msgctxt "CM@codesystem-concept-comments"
+msgid "WITHDRAWN Replaced by numerous new unambiguous data types in v 2.5"
+msgstr ""
+
+#: CN
+msgctxt "CN"
+msgid "Composite ID number and name"
+msgstr ""
+
+#: CN@codesystem-concept-comments
+msgctxt "CN@codesystem-concept-comments"
+msgid "WITHDRAWN. Replaced by XCN as of v 2.3"
+msgstr ""
+
+#: CNE
+msgctxt "CNE"
+msgid "Coded with no exceptions"
+msgstr ""
+
+#: CNE@codesystem-concept-comments
+msgctxt "CNE@codesystem-concept-comments"
+msgid "705"
+msgstr ""
+
+#: CNN
+msgctxt "CNN"
+msgid "Composite ID number and name simplified"
+msgstr ""
+
+#: CNN@codesystem-concept-comments
+msgctxt "CNN@codesystem-concept-comments"
+msgid "Restores the original data type CN as was initially implementable in the CM used in sections 4.5.3.32 and 7.4.1.32-(OBR-32), 4.5.3.33 and 7.4.1.33 - (OBR-33) 4.5.3.34 and 7.4.1.34 - (OBR-34) 4.5.3.35 and 7.4.1.35 - (OBR-35). Components 7 and 8, however, have been promoted to data type IS to be consistent with current practice without violating backward compatibility."
+msgstr ""
+
+#: CNS
+msgctxt "CNS"
+msgid "Composite ID number and name simplified"
+msgstr ""
+
+#: CP
+msgctxt "CP"
+msgid "Composite price"
+msgstr ""
+
+#: CP@codesystem-concept-comments
+msgctxt "CP@codesystem-concept-comments"
+msgid "."
+msgstr ""
+
+#: CQ
+msgctxt "CQ"
+msgid "Composite quantity with units"
+msgstr ""
+
+#: CQ@codesystem-concept-comments
+msgctxt "CQ@codesystem-concept-comments"
+msgid "CQ cannot be legally expressed when embedded within another data type. Its use is constrained to a segment field."
+msgstr ""
+
+#: CSU
+msgctxt "CSU"
+msgid "Channel sensitivity and units"
+msgstr ""
+
+#: CSU@codesystem-concept-comments
+msgctxt "CSU@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 7.14.1.5 OBX-5.3 where OBX-5Observation value (*) is data type CD as of v 2.5."
+msgstr ""
+
+#: CWE
+msgctxt "CWE"
+msgid "Coded with exceptions"
+msgstr ""
+
+#: CWE@codesystem-concept-comments
+msgctxt "CWE@codesystem-concept-comments"
+msgid "705"
+msgstr ""
+
+#: CX
+msgctxt "CX"
+msgid "Extended composite ID with check digit"
+msgstr ""
+
+#: CX@codesystem-concept-comments
+msgctxt "CX@codesystem-concept-comments"
+msgid "1913"
+msgstr ""
+
+#: DDI
+msgctxt "DDI"
+msgid "Daily deductible information"
+msgstr ""
+
+#: DDI@codesystem-concept-comments
+msgctxt "DDI@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.7.30  IN2-30, as of v 2.5."
+msgstr ""
+
+#: DIN
+msgctxt "DIN"
+msgid "Date and institution name"
+msgstr ""
+
+#: DIN@codesystem-concept-comments
+msgctxt "DIN@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 15.4.6.12 STF-12 and 15.4.6.14 STF-13, as of v 2.5."
+msgstr ""
+
+#: DLD
+msgctxt "DLD"
+msgid "Discharge to location and date"
+msgstr ""
+
+#: DLD@codesystem-concept-comments
+msgctxt "DLD@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 8.8.4.9 - OM2-9, as of v 2.5"
+msgstr ""
+
+#: DLN
+msgctxt "DLN"
+msgid "Driver's license number"
+msgstr ""
+
+#: DLN@codesystem-concept-comments
+msgctxt "DLN@codesystem-concept-comments"
+msgid "66"
+msgstr ""
+
+#: DLT
+msgctxt "DLT"
+msgid "Delta"
+msgstr ""
+
+#: DLT@codesystem-concept-comments
+msgctxt "DLT@codesystem-concept-comments"
+msgid "45"
+msgstr ""
+
+#: DR
+msgctxt "DR"
+msgid "Date/time range"
+msgstr ""
+
+#: DR@codesystem-concept-comments
+msgctxt "DR@codesystem-concept-comments"
+msgid "53"
+msgstr ""
+
+#: DT
+msgctxt "DT"
+msgid "Date"
+msgstr ""
+
+#: DT@codesystem-concept-comments
+msgctxt "DT@codesystem-concept-comments"
+msgid "8"
+msgstr ""
+
+#: DTM
+msgctxt "DTM"
+msgid "Date/time"
+msgstr ""
+
+#: DTM@codesystem-concept-comments
+msgctxt "DTM@codesystem-concept-comments"
+msgid "24"
+msgstr ""
+
+#: DTN
+msgctxt "DTN"
+msgid "Day type and number"
+msgstr ""
+
+#: DTN@codesystem-concept-comments
+msgctxt "DTN@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.8.11  IN3-11, as of v 2.5."
+msgstr ""
+
+#: ED
+msgctxt "ED"
+msgid "Encapsulated data"
+msgstr ""
+
+#: ED@codesystem-concept-comments
+msgctxt "ED@codesystem-concept-comments"
+msgid "Supports ASCII MIME-encoding of binary data."
+msgstr ""
+
+#: EI
+msgctxt "EI"
+msgid "Entity identifier"
+msgstr ""
+
+#: EI@codesystem-concept-comments
+msgctxt "EI@codesystem-concept-comments"
+msgid "427"
+msgstr ""
+
+#: EIP
+msgctxt "EIP"
+msgid "Entity identifier pair"
+msgstr ""
+
+#: EIP@codesystem-concept-comments
+msgctxt "EIP@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 4.5.1.8 - ORC-8, 4.5.3.29 - OBR-29, 7.3.1.29 - OBR-29, as of v 2.5."
+msgstr ""
+
+#: ELD
+msgctxt "ELD"
+msgid "Error location and description"
+msgstr ""
+
+#: ELD@codesystem-concept-comments
+msgctxt "ELD@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: ERL
+msgctxt "ERL"
+msgid "Error location"
+msgstr ""
+
+#: ERL@codesystem-concept-comments
+msgctxt "ERL@codesystem-concept-comments"
+msgid "18"
+msgstr ""
+
+#: FC
+msgctxt "FC"
+msgid "Financial class"
+msgstr ""
+
+#: FC@codesystem-concept-comments
+msgctxt "FC@codesystem-concept-comments"
+msgid "47"
+msgstr ""
+
+#: FN
+msgctxt "FN"
+msgid "Family name"
+msgstr ""
+
+#: FN@codesystem-concept-comments
+msgctxt "FN@codesystem-concept-comments"
+msgid "Appears ONLY in the PPN, XCN, and XPN."
+msgstr ""
+
+#: FT
+msgctxt "FT"
+msgid "Formatted text"
+msgstr ""
+
+#: FT@codesystem-concept-comments
+msgctxt "FT@codesystem-concept-comments"
+msgid "65536"
+msgstr ""
+
+#: GTS
+msgctxt "GTS"
+msgid "General timing specification"
+msgstr ""
+
+#: GTS@codesystem-concept-comments
+msgctxt "GTS@codesystem-concept-comments"
+msgid "199"
+msgstr ""
+
+#: HD
+msgctxt "HD"
+msgid "Hierarchic designator"
+msgstr ""
+
+#: HD@codesystem-concept-comments
+msgctxt "HD@codesystem-concept-comments"
+msgid "227"
+msgstr ""
+
+#: ICD
+msgctxt "ICD"
+msgid "Insurance certification definition"
+msgstr ""
+
+#: ICD@codesystem-concept-comments
+msgctxt "ICD@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.8.20  IN3-20, as of v 2.5."
+msgstr ""
+
+#: ID
+msgctxt "ID"
+msgid "Coded values for HL7 tables"
+msgstr ""
+
+#: ID@codesystem-concept-comments
+msgctxt "ID@codesystem-concept-comments"
+msgid "Variable"
+msgstr ""
+
+#: IS
+msgctxt "IS"
+msgid "Coded value for user-defined tables"
+msgstr ""
+
+#: IS@codesystem-concept-comments
+msgctxt "IS@codesystem-concept-comments"
+msgid "20"
+msgstr ""
+
+#: JCC
+msgctxt "JCC"
+msgid "Job code/class"
+msgstr ""
+
+#: JCC@codesystem-concept-comments
+msgctxt "JCC@codesystem-concept-comments"
+msgid "292"
+msgstr ""
+
+#: LA1
+msgctxt "LA1"
+msgid "Location with address variation 1"
+msgstr ""
+
+#: LA1@codesystem-concept-comments
+msgctxt "LA1@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 4.14.1.8 RXO-8 and 4.14.4.8 RXE-8 as of v 2.5. Retained for backward compatibility only as of v 2.5"
+msgstr ""
+
+#: LA2
+msgctxt "LA2"
+msgid "Location with address variation 2"
+msgstr ""
+
+#: LA2@codesystem-concept-comments
+msgctxt "LA2@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 4.14.5.13 RXD-13, 4.14.6.11 RXG-11 and 4.14.7.11 RXA-11 as of v 2.5. Retained for backward compatibility only as of v 2.5,"
+msgstr ""
+
+#: MA
+msgctxt "MA"
+msgid "Multiplexed array"
+msgstr ""
+
+#: MA@codesystem-concept-comments
+msgctxt "MA@codesystem-concept-comments"
+msgid "For waveform data only"
+msgstr ""
+
+#: MO
+msgctxt "MO"
+msgid "Money"
+msgstr ""
+
+#: MO@codesystem-concept-comments
+msgctxt "MO@codesystem-concept-comments"
+msgid "20"
+msgstr ""
+
+#: MOC
+msgctxt "MOC"
+msgid "Money and charge code"
+msgstr ""
+
+#: MOC@codesystem-concept-comments
+msgctxt "MOC@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 4.5.3.23 OBR-23 and 7.4.1.23- OBR-23 as of v 2.5."
+msgstr ""
+
+#: MOP
+msgctxt "MOP"
+msgid "Money or percentage"
+msgstr ""
+
+#: MOP@codesystem-concept-comments
+msgctxt "MOP@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.8.5  IN3-5, as of v 2.5. This data type is restricted to this field."
+msgstr ""
+
+#: MSG
+msgctxt "MSG"
+msgid "Message type"
+msgstr ""
+
+#: MSG@codesystem-concept-comments
+msgctxt "MSG@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 2.16.9.9 MSH-9 as of v 2.5."
+msgstr ""
+
+#: NA
+msgctxt "NA"
+msgid "Numeric array"
+msgstr ""
+
+#: NA@codesystem-concept-comments
+msgctxt "NA@codesystem-concept-comments"
+msgid "For waveform data only"
+msgstr ""
+
+#: NDL
+msgctxt "NDL"
+msgid "Name with date and location"
+msgstr ""
+
+#: NDL@codesystem-concept-comments
+msgctxt "NDL@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 4.5.3.32 and 7.4.1.32-( OBR-32) , 4.5.3.33 and 7.4.1.33  - ( OBR-33) 4.5.3.34 and 7.4.1.34 - ( OBR-34) 4.5.3.35 and 7.4.1.35 - ( OBR-35) as of v 2.5."
+msgstr ""
+
+#: NM
+msgctxt "NM"
+msgid "Numeric"
+msgstr ""
+
+#: NM@codesystem-concept-comments
+msgctxt "NM@codesystem-concept-comments"
+msgid "16"
+msgstr ""
+
+#: NR
+msgctxt "NR"
+msgid "Numeric range"
+msgstr ""
+
+#: NR@codesystem-concept-comments
+msgctxt "NR@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 8.8.4.6.1- OM2-6.1, 8.8.4.6.3- OM2-6.3and 8.8.4.6.4- OM2-6.4, as of v 2.5."
+msgstr ""
+
+#: OCD
+msgctxt "OCD"
+msgid "Occurrence code and date"
+msgstr ""
+
+#: OCD@codesystem-concept-comments
+msgctxt "OCD@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 6.5.10.10 UB1-16 and 6.5.11.7 UB2-7, as of v 2.5."
+msgstr ""
+
+#: OSD
+msgctxt "OSD"
+msgid "Order sequence definition"
+msgstr ""
+
+#: OSD@codesystem-concept-comments
+msgctxt "OSD@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: OSP
+msgctxt "OSP"
+msgid "Occurrence span code and date"
+msgstr ""
+
+#: OSP@codesystem-concept-comments
+msgctxt "OSP@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.11.8 UB2-8, as of v 2.5."
+msgstr ""
+
+#: PIP
+msgctxt "PIP"
+msgid "Practitioner institutional privileges"
+msgstr ""
+
+#: PIP@codesystem-concept-comments
+msgctxt "PIP@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 15.4.5.7 PRA-7 as of v 2.5."
+msgstr ""
+
+#: PL
+msgctxt "PL"
+msgid "Person location"
+msgstr ""
+
+#: PL@codesystem-concept-comments
+msgctxt "PL@codesystem-concept-comments"
+msgid "1230"
+msgstr ""
+
+#: PLN
+msgctxt "PLN"
+msgid "Practitioner license or other ID number"
+msgstr ""
+
+#: PLN@codesystem-concept-comments
+msgctxt "PLN@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 15.4.5.6 PRA-6, 11.6.3.7 PRD-7 and 11.6.4.7 CTD-7 as of v 2.5."
+msgstr ""
+
+#: PN
+msgctxt "PN"
+msgid "Person name"
+msgstr ""
+
+#: PN@codesystem-concept-comments
+msgctxt "PN@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: PPN
+msgctxt "PPN"
+msgid "Performing person time stamp"
+msgstr ""
+
+#: PPN@codesystem-concept-comments
+msgctxt "PPN@codesystem-concept-comments"
+msgid "equivalent of an XCN joined with a TS"
+msgstr ""
+
+#: PRL
+msgctxt "PRL"
+msgid "Parent result link"
+msgstr ""
+
+#: PRL@codesystem-concept-comments
+msgctxt "PRL@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 4.5.3.26 - OBR-26 and 7.4.1.26 - OBR-26 as of v 2.5."
+msgstr ""
+
+#: PT
+msgctxt "PT"
+msgid "Processing type"
+msgstr ""
+
+#: PT@codesystem-concept-comments
+msgctxt "PT@codesystem-concept-comments"
+msgid "3"
+msgstr ""
+
+#: PTA
+msgctxt "PTA"
+msgid "Policy type and amount"
+msgstr ""
+
+#: PTA@codesystem-concept-comments
+msgctxt "PTA@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.7.29  IN2-29, as of v 2.5."
+msgstr ""
+
+#: QIP
+msgctxt "QIP"
+msgid "Query input parameter list"
+msgstr ""
+
+#: QIP@codesystem-concept-comments
+msgctxt "QIP@codesystem-concept-comments"
+msgid "212"
+msgstr ""
+
+#: QSC
+msgctxt "QSC"
+msgid "Query selection criteria"
+msgstr ""
+
+#: QSC@codesystem-concept-comments
+msgctxt "QSC@codesystem-concept-comments"
+msgid "219"
+msgstr ""
+
+#: RCD
+msgctxt "RCD"
+msgid "Row column definition"
+msgstr ""
+
+#: RCD@codesystem-concept-comments
+msgctxt "RCD@codesystem-concept-comments"
+msgid "19"
+msgstr ""
+
+#: RFR
+msgctxt "RFR"
+msgid "Reference range"
+msgstr ""
+
+#: RFR@codesystem-concept-comments
+msgctxt "RFR@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 8.8.4.6 - OM2-6, 8.8.4.7 - OM2-7 and8.8.4.8 - OM2-8 as of v 2.5."
+msgstr ""
+
+#: RI
+msgctxt "RI"
+msgid "Repeat interval"
+msgstr ""
+
+#: RI@codesystem-concept-comments
+msgctxt "RI@codesystem-concept-comments"
+msgid "206"
+msgstr ""
+
+#: RMC
+msgctxt "RMC"
+msgid "Room coverage"
+msgstr ""
+
+#: RMC@codesystem-concept-comments
+msgctxt "RMC@codesystem-concept-comments"
+msgid "Replaces the CM data type used in section 6.5.7.28  IN2-28, as of v 2.5."
+msgstr ""
+
+#: RP
+msgctxt "RP"
+msgid "Reference pointer"
+msgstr ""
+
+#: RP@codesystem-concept-comments
+msgctxt "RP@codesystem-concept-comments"
+msgid "273"
+msgstr ""
+
+#: RPT
+msgctxt "RPT"
+msgid "Repeat pattern"
+msgstr ""
+
+#: RPT@codesystem-concept-comments
+msgctxt "RPT@codesystem-concept-comments"
+msgid "984"
+msgstr ""
+
+#: SAD
+msgctxt "SAD"
+msgid "Street Address"
+msgstr ""
+
+#: SAD@codesystem-concept-comments
+msgctxt "SAD@codesystem-concept-comments"
+msgid "Appears ONLY in the XAD data type."
+msgstr ""
+
+#: SCV
+msgctxt "SCV"
+msgid "Scheduling class value pair"
+msgstr ""
+
+#: SCV@codesystem-concept-comments
+msgctxt "SCV@codesystem-concept-comments"
+msgid "For scheduling data only. See Chapter 10"
+msgstr ""
+
+#: SI
+msgctxt "SI"
+msgid "Sequence ID"
+msgstr ""
+
+#: SI@codesystem-concept-comments
+msgctxt "SI@codesystem-concept-comments"
+msgid "4"
+msgstr ""
+
+#: SN
+msgctxt "SN"
+msgid "Structured numeric"
+msgstr ""
+
+#: SN@codesystem-concept-comments
+msgctxt "SN@codesystem-concept-comments"
+msgid "36"
+msgstr ""
+
+#: SNM
+msgctxt "SNM"
+msgid "String of telephone number digits"
+msgstr ""
+
+#: SNM@codesystem-concept-comments
+msgctxt "SNM@codesystem-concept-comments"
+msgid "Definition: a string whose characters are limited to \"+\" and the decimal digits 0 through 9.  As a string, leading zeros are always considered significant.  Maximum length: Not specified for the type. May be specified in the context of use."
+msgstr ""
+
+#: SPD
+msgctxt "SPD"
+msgid "Specialty description"
+msgstr ""
+
+#: SPD@codesystem-concept-comments
+msgctxt "SPD@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 15.4.5.5 PRA-5 as of v 2.5."
+msgstr ""
+
+#: SPS
+msgctxt "SPS"
+msgid "Specimen source"
+msgstr ""
+
+#: SPS@codesystem-concept-comments
+msgctxt "SPS@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: SRT
+msgctxt "SRT"
+msgid "Sort order"
+msgstr ""
+
+#: SRT@codesystem-concept-comments
+msgctxt "SRT@codesystem-concept-comments"
+msgid "15"
+msgstr ""
+
+#: ST
+msgctxt "ST"
+msgid "String data"
+msgstr ""
+
+#: ST@codesystem-concept-comments
+msgctxt "ST@codesystem-concept-comments"
+msgid "199"
+msgstr ""
+
+#: TM
+msgctxt "TM"
+msgid "Time"
+msgstr ""
+
+#: TM@codesystem-concept-comments
+msgctxt "TM@codesystem-concept-comments"
+msgid "16"
+msgstr ""
+
+#: TN
+msgctxt "TN"
+msgid "Telephone number"
+msgstr ""
+
+#: TN@codesystem-concept-comments
+msgctxt "TN@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: TQ
+msgctxt "TQ"
+msgid "Timing/quantity"
+msgstr ""
+
+#: TQ@codesystem-concept-comments
+msgctxt "TQ@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: TS
+msgctxt "TS"
+msgid "Time stamp"
+msgstr ""
+
+#: TS@codesystem-concept-comments
+msgctxt "TS@codesystem-concept-comments"
+msgid "WITHDRAWN"
+msgstr ""
+
+#: TX
+msgctxt "TX"
+msgid "Text data"
+msgstr ""
+
+#: TX@codesystem-concept-comments
+msgctxt "TX@codesystem-concept-comments"
+msgid "65536"
+msgstr ""
+
+#: UVC
+msgctxt "UVC"
+msgid "UB value code and amount"
+msgstr ""
+
+#: UVC@codesystem-concept-comments
+msgctxt "UVC@codesystem-concept-comments"
+msgid "Replaces the CM data type used in sections 6.5.10.10 UB1-10 and 6.5.11.6 UB2-6, as of v 2.5."
+msgstr ""
+
+#: VH
+msgctxt "VH"
+msgid "Visiting hours"
+msgstr ""
+
+#: VH@codesystem-concept-comments
+msgctxt "VH@codesystem-concept-comments"
+msgid "41"
+msgstr ""
+
+#: VID
+msgctxt "VID"
+msgid "Version identifier"
+msgstr ""
+
+#: VID@codesystem-concept-comments
+msgctxt "VID@codesystem-concept-comments"
+msgid "973"
+msgstr ""
+
+#: VR
+msgctxt "VR"
+msgid "Value range"
+msgstr ""
+
+#: VR@codesystem-concept-comments
+msgctxt "VR@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 5.10.5.3.11 QRD-11 as of v 2.5."
+msgstr ""
+
+#: WVI
+msgctxt "WVI"
+msgid "Channel Identifier"
+msgstr ""
+
+#: WVI@codesystem-concept-comments
+msgctxt "WVI@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 7.14.1.3.1 OBX-5.1 where OBX-5 Observation value (*) is data type CD as of v 2.5."
+msgstr ""
+
+#: WVS
+msgctxt "WVS"
+msgid "Waveform source"
+msgstr ""
+
+#: WVS@codesystem-concept-comments
+msgctxt "WVS@codesystem-concept-comments"
+msgid "Replaces the CM data type used in 7.14.1.4 OBX-5.2 where OBX-5 Observation value (*) is data type CD as of v 2.5."
+msgstr ""
+
+#: XAD
+msgctxt "XAD"
+msgid "Extended address"
+msgstr ""
+
+#: XAD@codesystem-concept-comments
+msgctxt "XAD@codesystem-concept-comments"
+msgid "Replaces AD as of v 2.3"
+msgstr ""
+
+#: XCN
+msgctxt "XCN"
+msgid "Extended composite ID number and name for persons"
+msgstr ""
+
+#: XCN@codesystem-concept-comments
+msgctxt "XCN@codesystem-concept-comments"
+msgid "Replaces CN as of v 2.3"
+msgstr ""
+
+#: XON
+msgctxt "XON"
+msgid "Extended composite name and ID number for organizations"
+msgstr ""
+
+#: XON@codesystem-concept-comments
+msgctxt "XON@codesystem-concept-comments"
+msgid "567"
+msgstr ""
+
+#: XPN
+msgctxt "XPN"
+msgid "Extended person name"
+msgstr ""
+
+#: XPN@codesystem-concept-comments
+msgctxt "XPN@codesystem-concept-comments"
+msgid "Replaces PN as of v 2.3."
+msgstr ""
+
+#: XTN
+msgctxt "XTN"
+msgid "Extended telecommunications number"
+msgstr ""
+
+#: XTN@codesystem-concept-comments
+msgctxt "XTN@codesystem-concept-comments"
+msgid "Replaces TN as of v 2.3"
+msgstr ""

@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: 0
+msgctxt "0"
+msgid "Message accepted"
+msgstr ""
+
+#: 0@codesystem-concept-comments
+msgctxt "0@codesystem-concept-comments"
+msgid "Success. Optional, as the AA conveys success. Used for systems that must always return a status code."
+msgstr ""
+
+#: 100
+msgctxt "100"
+msgid "Segment sequence error"
+msgstr ""
+
+#: 100@codesystem-concept-comments
+msgctxt "100@codesystem-concept-comments"
+msgid "Error: The message segments were not in the proper order, or required segments are missing."
+msgstr ""
+
+#: 101
+msgctxt "101"
+msgid "Required field missing"
+msgstr ""
+
+#: 101@codesystem-concept-comments
+msgctxt "101@codesystem-concept-comments"
+msgid "Error: A required field is missing from a segment"
+msgstr ""
+
+#: 102
+msgctxt "102"
+msgid "Data type error"
+msgstr ""
+
+#: 102@codesystem-concept-comments
+msgctxt "102@codesystem-concept-comments"
+msgid "Error: The field contained data of the wrong data type, e.g., an NM field contained \"FOO\"."
+msgstr ""
+
+#: 103
+msgctxt "103"
+msgid "Table value not found"
+msgstr ""
+
+#: 103@codesystem-concept-comments
+msgctxt "103@codesystem-concept-comments"
+msgid "Error: A field of data type ID or IS was compared against the corresponding table, and no match was found."
+msgstr ""
+
+#: 104
+msgctxt "104"
+msgid "Value too long"
+msgstr ""
+
+#: 104@codesystem-concept-comments
+msgctxt "104@codesystem-concept-comments"
+msgid "Error: a value exceeded the normative length, or the length that the application is able to safely handle."
+msgstr ""
+
+#: 198
+msgctxt "198"
+msgid "Non-Conformant Cardinality"
+msgstr ""
+
+#: 199
+msgctxt "199"
+msgid "Other HL7 Error"
+msgstr ""
+
+#: 200
+msgctxt "200"
+msgid "Unsupported message type"
+msgstr ""
+
+#: 200@codesystem-concept-comments
+msgctxt "200@codesystem-concept-comments"
+msgid "Rejection: The Message Type is not supported."
+msgstr ""
+
+#: 201
+msgctxt "201"
+msgid "Unsupported event code"
+msgstr ""
+
+#: 201@codesystem-concept-comments
+msgctxt "201@codesystem-concept-comments"
+msgid "Rejection: The Event Code is not supported."
+msgstr ""
+
+#: 202
+msgctxt "202"
+msgid "Unsupported processing id"
+msgstr ""
+
+#: 202@codesystem-concept-comments
+msgctxt "202@codesystem-concept-comments"
+msgid "Rejection: The Processing ID is not supported."
+msgstr ""
+
+#: 203
+msgctxt "203"
+msgid "Unsupported version id"
+msgstr ""
+
+#: 203@codesystem-concept-comments
+msgctxt "203@codesystem-concept-comments"
+msgid "Rejection:  The Version ID is not supported."
+msgstr ""
+
+#: 204
+msgctxt "204"
+msgid "Unknown key identifier"
+msgstr ""
+
+#: 204@codesystem-concept-comments
+msgctxt "204@codesystem-concept-comments"
+msgid "Rejection: The ID of the patient, order, etc., was not found. Used for transactions other than additions, e.g., transfer of a non-existent patient."
+msgstr ""
+
+#: 205
+msgctxt "205"
+msgid "Duplicate key identifier"
+msgstr ""
+
+#: 205@codesystem-concept-comments
+msgctxt "205@codesystem-concept-comments"
+msgid "Rejection: The ID of the patient, order, etc., already exists. Used in response to addition transactions (Admit, New Order, etc.)."
+msgstr ""
+
+#: 206
+msgctxt "206"
+msgid "Application record locked"
+msgstr ""
+
+#: 206@codesystem-concept-comments
+msgctxt "206@codesystem-concept-comments"
+msgid "Rejection: The transaction could not be performed at the application storage level, e.g., database locked."
+msgstr ""
+
+#: 207
+msgctxt "207"
+msgid "Application error"
+msgstr ""
+
+#: 207@codesystem-concept-comments
+msgctxt "207@codesystem-concept-comments"
+msgid "Rejection: A catchall for internal errors not explicitly covered by other codes."
+msgstr ""

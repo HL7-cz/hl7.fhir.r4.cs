@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medicationrequest-category" original="Resource CodeSystem-medicationrequest-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="inpatient">
+        <source>Inpatient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="inpatient@definition">
+        <source>Includes requests for medications to be administered or consumed in an inpatient or acute care setting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="outpatient">
+        <source>Outpatient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="outpatient@definition">
+        <source>Includes requests for medications to be administered or consumed in an outpatient setting (for example, Emergency Department, Outpatient Clinic, Outpatient Surgery, Doctor's office)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="community">
+        <source>Community</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="community@definition">
+        <source>Includes requests for medications to be administered or consumed by the patient in their home (this would include long term care or nursing homes, hospices, etc.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="discharge">
+        <source>Discharge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-category" resname="discharge@definition">
+        <source>Includes requests for medications created when the patient is being released from a facility</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

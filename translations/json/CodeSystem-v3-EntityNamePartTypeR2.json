@@ -1,0 +1,71 @@
+{
+  "id" : "CodeSystem-v3-EntityNamePartTypeR2",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "DEL",
+      "source" : "delimiter",
+      "target" : ""
+    },
+    {
+      "id" : "DEL@definition",
+      "original" : "Description:A delimiter has no meaning other than being literally printed in this name representation. A delimiter has no implicit leading and trailing white space.",
+      "source" : "**Description:**A delimiter has no meaning other than being literally printed in this name representation. A delimiter has no implicit leading and trailing white space.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FAM",
+      "source" : "family",
+      "target" : ""
+    },
+    {
+      "id" : "FAM@definition",
+      "original" : "Description:Family name, this is the name that links to the genealogy. In some cultures (e.g. Eritrea) the family name of a son is the first name of his father.",
+      "source" : "**Description:**Family name, this is the name that links to the genealogy. In some cultures (e.g. Eritrea) the family name of a son is the first name of his father.",
+      "target" : "!!"
+    },
+    {
+      "id" : "GIV",
+      "source" : "given",
+      "target" : ""
+    },
+    {
+      "id" : "GIV@definition",
+      "original" : "Description:Given name. Note: don't call it \"first name\" since the given names do not always come first.",
+      "source" : "**Description:**Given name. Note: don't call it \"first name\" since the given names do not always come first.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TITLE",
+      "source" : "title",
+      "target" : ""
+    },
+    {
+      "id" : "TITLE@definition",
+      "original" : "Description:Part of the name that is acquired as a title due to academic, legal, employment or nobility status etc.\\r\\n\\n                        \\n                           Note:Title name parts include name parts that come after the name such as qualifications, even if they are not always considered to be titles.",
+      "source" : "**Description:**Part of the name that is acquired as a title due to academic, legal, employment or nobility status etc.\r\n\r\n**Note:**Title name parts include name parts that come after the name such as qualifications, even if they are not always considered to be titles.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!DEL@definition",
+      "source" : "Description:A delimiter has no meaning other than being literally printed in this name representation. A delimiter has no implicit leading and trailing white space.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FAM@definition",
+      "source" : "Description:Family name, this is the name that links to the genealogy. In some cultures (e.g. Eritrea) the family name of a son is the first name of his father.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GIV@definition",
+      "source" : "Description:Given name. Note: don't call it \"first name\" since the given names do not always come first.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TITLE@definition",
+      "source" : "Description:Part of the name that is acquired as a title due to academic, legal, employment or nobility status etc.\\r\\n\\n                        \\n                           Note:Title name parts include name parts that come after the name such as qualifications, even if they are not always considered to be titles.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "CodeSystem-v3-IntegrityCheckAlgorithm",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SHA-1",
+      "source" : "secure hash algorithm - 1",
+      "target" : ""
+    },
+    {
+      "id" : "SHA-1@definition",
+      "original" : "This algorithm is defined in FIPS PUB 180-1: Secure Hash Standard.  As of April 17, 1995.",
+      "source" : "This algorithm is defined in FIPS PUB 180-1: Secure Hash Standard. As of April 17, 1995.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SHA-256",
+      "source" : "secure hash algorithm - 256",
+      "target" : ""
+    },
+    {
+      "id" : "SHA-256@definition",
+      "source" : "This algorithm is defined in FIPS PUB 180-2: Secure Hash Standard.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SHA-1@definition",
+      "source" : "This algorithm is defined in FIPS PUB 180-1: Secure Hash Standard.  As of April 17, 1995.",
+      "target" : ""
+    }]
+  }]
+}

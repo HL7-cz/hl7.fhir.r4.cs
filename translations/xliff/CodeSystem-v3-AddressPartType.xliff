@@ -1,0 +1,292 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-AddressPartType" original="Resource CodeSystem-v3-AddressPartType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="ADL">
+        <source>additional locator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="ADL@definition">
+        <source>This can be a unit designator, such as apartment number, suite number, or floor. There may be several unit designators in an address (e.g., &quot;3rd floor, Appt. 342&quot;). This can also be a designator pointing away from the location, rather than specifying a smaller location within some larger one (e.g., Dutch &quot;t.o.&quot; means &quot;opposite to&quot; for house boats located across the street facing houses).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="AL">
+        <source>address line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="AL@definition">
+        <source>**Description:** An address line is for either an additional locator, a delivery address or a street address.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DAL">
+        <source>delivery address line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DAL@definition">
+        <source>A delivery address line is frequently used instead of breaking out delivery mode, delivery installation, etc. An address generally has only a delivery address line or a street address line, but not both.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="SAL">
+        <source>street address line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="SAL@definition">
+        <source>**Description:** A street address line is frequently used instead of breaking out build number, street name, street type, etc. An address generally has only a delivery address line or a street address line, but not both.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="BNN">
+        <source>building number numeric</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="BNN@definition">
+        <source>The numeric portion of a building number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="BNR">
+        <source>building number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="BNR@definition">
+        <source>The number of a building, house or lot alongside the street. Also known as &quot;primary street number&quot;. This does not number the street but rather the building.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="BNS">
+        <source>building number suffix</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="BNS@definition">
+        <source>Any alphabetic character, fraction or other text that may appear after the numeric portion of a building number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CAR">
+        <source>care of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CAR@definition">
+        <source>The name of the party who will take receipt at the specified address, and will take on responsibility for ensuring delivery to the target recipient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CEN">
+        <source>census tract</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CEN@definition">
+        <source>A geographic sub-unit delineated for demographic purposes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CNT">
+        <source>country</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CNT@definition">
+        <source>Country</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CPA">
+        <source>county or parish</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CPA@definition">
+        <source>A sub-unit of a state or province. (49 of the United States of America use the term &quot;county;&quot; Louisiana uses the term &quot;parish&quot;.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CTY">
+        <source>municipality</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="CTY@definition">
+        <source>The name of the city, town, village, or other community or delivery center</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DEL">
+        <source>delimiter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DEL@definition">
+        <source>Delimiters are printed without framing white space. If no value component is provided, the delimiter appears as a line break.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DINST">
+        <source>delivery installation type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DINST@definition">
+        <source>Indicates the type of delivery installation (the facility to which the mail will be delivered prior to final shipping via the delivery mode.) Example: post office, letter carrier depot, community mail center, station, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DINSTA">
+        <source>delivery installation area</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DINSTA@definition">
+        <source>The location of the delivery installation, usually a town or city, and is only required if the area is different from the municipality. Area to which mail delivery service is provided from any postal facility or service such as an individual letter carrier, rural route, or postal route.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DINSTQ">
+        <source>delivery installation qualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DINSTQ@definition">
+        <source>A number, letter or name identifying a delivery installation. E.g., for Station A, the delivery installation qualifier would be 'A'.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DIR">
+        <source>direction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DIR@definition">
+        <source>Direction (e.g., N, S, W, E)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DMOD">
+        <source>delivery mode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DMOD@definition">
+        <source>Indicates the type of service offered, method of delivery. For example: post office box, rural route, general delivery, etc.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DMODID">
+        <source>delivery mode identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DMODID@definition">
+        <source>Represents the routing information such as a letter carrier route number. It is the identifying number of the designator (the box number or rural route number).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DPID">
+        <source>delivery point identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="DPID@definition">
+        <source>A value that uniquely identifies the postal address.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="INT">
+        <source>intersection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="INT@definition">
+        <source>**Description:**An intersection denotes that the actual address is located AT or CLOSE TO the intersection OF two or more streets.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="POB">
+        <source>post box</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="POB@definition">
+        <source>A numbered box located in a post station.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="PRE">
+        <source>precinct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="PRE@definition">
+        <source>A subsection of a municipality</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STA">
+        <source>state or province</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STA@definition">
+        <source>A sub-unit of a country with limited sovereignty in a federally organized country.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STB">
+        <source>street name base</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STB@definition">
+        <source>The base name of a roadway or artery recognized by a municipality (excluding street type and direction)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STR">
+        <source>street name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STTYP">
+        <source>street type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="STTYP@definition">
+        <source>The designation given to the street. (e.g. Street, Avenue, Crescent, etc.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="UNID">
+        <source>unit identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="UNID@definition">
+        <source>The number or name of a specific unit contained within a building or complex, as assigned by that building or complex.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="UNIT">
+        <source>unit designator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="UNIT@definition">
+        <source>Indicates the type of specific unit contained within a building or complex. E.g. Appartment, Floor</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="ZIP">
+        <source>postal code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="ZIP@definition">
+        <source>A postal code designating a region defined by the postal service.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!AL@definition">
+        <source>Description: An address line is for either an additional locator, a delivery address or a street address.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!DAL@definition">
+        <source>A delivery address line is frequently used instead of breaking out delivery mode, delivery installation, etc.  An address generally has only a delivery address line or a street address line, but not both.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!SAL@definition">
+        <source>Description: A street address line is frequently used instead of breaking out build number, street name, street type, etc. An address generally has only a delivery address line or a street address line, but not both.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!BNR@definition">
+        <source>The number of a building, house or lot alongside the street.  Also known as &quot;primary street number&quot;.  This does not number the street but rather the building.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!DEL@definition">
+        <source>Delimiters are printed without framing white space.  If no value component is provided, the delimiter appears as a line break.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!DINSTQ@definition">
+        <source>A number, letter or name identifying a delivery installation.  E.g., for Station A, the delivery installation qualifier would be 'A'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!DMOD@definition">
+        <source>Indicates the type of service offered, method of delivery.  For example: post office box, rural route, general delivery, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!DMODID@definition">
+        <source>Represents the routing information such as a letter carrier route number.  It is the identifying number of the designator (the box number or rural route number).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!INT@definition">
+        <source>Description:An intersection denotes that the actual address is located AT or CLOSE TO the intersection OF two or more streets.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!STR@definition">
+        <source>street name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!STTYP@definition">
+        <source>The designation given to the street.  (e.g. Street, Avenue, Crescent, etc.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressPartType" resname="!!UNIT@definition">
+        <source>Indicates the type of specific unit contained within a building or complex.  E.g. Appartment, Floor</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,148 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _ParticipationSubset
+msgctxt "_ParticipationSubset"
+msgid "ParticipationSubset"
+msgstr ""
+
+#: _ParticipationSubset@definition
+msgctxt "_ParticipationSubset@definition"
+msgid "Used to indicate that the participation is a filtered subset of the total participations of the same type owned by the Act. \r\n\n                        Used when there is a need to limit the participations to the first, the last, the next or some other filtered subset."
+msgstr ""
+
+#: FUTURE
+msgctxt "FUTURE"
+msgid "expected future"
+msgstr ""
+
+#: FUTURE@definition
+msgctxt "FUTURE@definition"
+msgid "An occurrence that is scheduled to occur in the future. An Act whose effective time is greater than 'now', where 'now' is the time the instance is authored."
+msgstr ""
+
+#: FUTSUM
+msgctxt "FUTSUM"
+msgid "future summary"
+msgstr ""
+
+#: FUTSUM@definition
+msgctxt "FUTSUM@definition"
+msgid "Represents a 'summary' of all acts that are scheduled to occur in the future (whose effective time is greater than 'now' where is the time the instance is authored.). The effectiveTime represents the outer boundary of all occurrences, repeatNumber represents the total number of repetitions, etc."
+msgstr ""
+
+#: LAST
+msgctxt "LAST"
+msgid "expected last"
+msgstr ""
+
+#: LAST@definition
+msgctxt "LAST@definition"
+msgid "Restricted to the latest known occurrence that is scheduled to occur. The Act with the highest known effective time."
+msgstr ""
+
+#: NEXT
+msgctxt "NEXT"
+msgid "expected next"
+msgstr ""
+
+#: NEXT@definition
+msgctxt "NEXT@definition"
+msgid "Restricted to the nearest recent known occurrence scheduled to occur in the future. The Act with the lowest effective time, still greater than 'now'. ('now' is the time the instance is authored.)"
+msgstr ""
+
+#: PAST
+msgctxt "PAST"
+msgid "previous"
+msgstr ""
+
+#: PAST@definition
+msgctxt "PAST@definition"
+msgid "An occurrence that occurred or was scheduled to occur in the past. An Act whose effective time is less than 'now'. ('now' is the time the instance is authored.)"
+msgstr ""
+
+#: FIRST
+msgctxt "FIRST"
+msgid "first known"
+msgstr ""
+
+#: FIRST@definition
+msgctxt "FIRST@definition"
+msgid "Restricted to the earliest known occurrence that occurred or was scheduled to occur in the past. The Act with the lowest effective time. ('now' is the time the instance is authored.)"
+msgstr ""
+
+#: PREVSUM
+msgctxt "PREVSUM"
+msgid "previous summary"
+msgstr ""
+
+#: PREVSUM@definition
+msgctxt "PREVSUM@definition"
+msgid "Represents a 'summary' of all acts that previously occurred or were scheduled to occur. The effectiveTime represents the outer boundary of all occurrences, repeatNumber represents the total number of repetitions, etc. ('now' is the time the instance is authored.)"
+msgstr ""
+
+#: RECENT
+msgctxt "RECENT"
+msgid "most recent"
+msgstr ""
+
+#: RECENT@definition
+msgctxt "RECENT@definition"
+msgid "Restricted to the most recent known occurrence that occurred or was scheduled to occur in the past. The Act with the most recent effective time, still less than 'now'. ('now' is the time the instance is authored.)"
+msgstr ""
+
+#: SUM
+msgctxt "SUM"
+msgid "summary"
+msgstr ""
+
+#: SUM@definition
+msgctxt "SUM@definition"
+msgid "Represents a 'summary' of all acts that have occurred or were scheduled to occur and which are scheduled to occur in the future. The effectiveTime represents the outer boundary of all occurrences, repeatNumber represents the total number of repetitions, etc."
+msgstr ""
+
+#: ActRelationshipExpectedSubset
+msgctxt "ActRelationshipExpectedSubset"
+msgid "ActRelationshipExpectedSubset"
+msgstr ""
+
+#: ActRelationshipExpectedSubset@definition
+msgctxt "ActRelationshipExpectedSubset@definition"
+msgid "ActRelationshipExpectedSubset"
+msgstr ""
+
+#: ActRelationshipPastSubset
+msgctxt "ActRelationshipPastSubset"
+msgid "ActRelationshipPastSubset"
+msgstr ""
+
+#: ActRelationshipPastSubset@definition
+msgctxt "ActRelationshipPastSubset@definition"
+msgid "ActRelationshipPastSubset"
+msgstr ""
+
+#: MAX
+msgctxt "MAX"
+msgid "maximum"
+msgstr ""
+
+#: MAX@definition
+msgctxt "MAX@definition"
+msgid "The occurrence whose value attribute is greater than all other occurrences at the time the instance is created."
+msgstr ""
+
+#: MIN
+msgctxt "MIN"
+msgid "minimum"
+msgstr ""
+
+#: MIN@definition
+msgctxt "MIN@definition"
+msgid "The occurrence whose value attribute is less than all other occurrences at the time the instance is created."
+msgstr ""

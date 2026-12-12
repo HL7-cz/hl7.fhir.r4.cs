@@ -1,0 +1,157 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-substanceAdminSubstitution" original="Resource CodeSystem-v3-substanceAdminSubstitution" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="_ActSubstanceAdminSubstitutionCode">
+        <source>ActSubstanceAdminSubstitutionCode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="_ActSubstanceAdminSubstitutionCode@definition">
+        <source>Substitution occurred or is permitted with another product that may potentially have different ingredients, but having the same biological and therapeutic effects.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="E">
+        <source>equivalent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="E@definition">
+        <source>Substitution occurred or is permitted with another bioequivalent and therapeutically equivalent product.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="EC">
+        <source>equivalent composition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="EC@definition">
+        <source>Substitution occurred or is permitted with another product that is a:
+
+ *  pharmaceutical alternative containing the same active ingredient but is formulated with different salt, ester
+ *  pharmaceutical equivalent that has the same active ingredient, strength, dosage form and route of administration
+
+*Examples:* 
+
+ *  *Pharmaceutical alternative:* Erythromycin Ethylsuccinate for Erythromycin Stearate
+ *  *Pharmaceutical equivalent:* Lisonpril for Zestril</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="BC">
+        <source>brand composition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="BC@definition">
+        <source>Substitution occurred or is permitted between equivalent Brands but not Generics
+
+*Examples:* 
+
+ *  Zestril for Prinivil
+ *  Coumadin for Jantoven</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="G">
+        <source>generic composition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="G@definition">
+        <source>Substitution occurred or is permitted between equivalent Generics but not Brands
+
+*Examples:* 
+
+ *  Lisnopril (Lupin Corp) for Lisnopril (Wockhardt Corp)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="TE">
+        <source>therapeutic alternative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="TE@definition">
+        <source>Substitution occurred or is permitted with another product having the same therapeutic objective and safety profile.
+
+*Examples:* 
+
+ *  ranitidine for Tagamet</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="TB">
+        <source>therapeutic brand</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="TB@definition">
+        <source>Substitution occurred or is permitted between therapeutically equivalent Brands but not Generics
+
+&gt;
+
+*Examples:* 
+
+ *  Zantac for Tagamet</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="TG">
+        <source>therapeutic generic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="TG@definition">
+        <source>Substitution occurred or is permitted between therapeutically equivalent Generics but not Brands
+
+&gt;
+
+*Examples:* 
+
+ *  Ranitidine for cimetidine</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="F">
+        <source>formulary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="F@definition">
+        <source>This substitution was performed or is permitted based on formulary guidelines.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="N">
+        <source>none</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="N@definition">
+        <source>No substitution occurred or is permitted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!_ActSubstanceAdminSubstitutionCode@definition">
+        <source>Description: Substitution occurred or is permitted with another product that may potentially have different ingredients, but having the same biological and therapeutic effects.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!E@definition">
+        <source>Description: Substitution occurred or is permitted with another bioequivalent and therapeutically equivalent product.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!EC@definition">
+        <source>Description: \n                        \r\n\n                        Substitution occurred or is permitted with another product that is a:\r\n\n                        \n                           pharmaceutical alternative containing the same active ingredient but is formulated with different salt, ester\n                           pharmaceutical equivalent that has the same active ingredient, strength, dosage form and route of administration\n                        \n                        \n                           Examples: \n                        \r\n\n                        \n                           \n                              Pharmaceutical alternative: Erythromycin Ethylsuccinate for Erythromycin Stearate\n                           \n                              Pharmaceutical equivalent: Lisonpril for Zestril</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!BC@definition">
+        <source>Description: \n                        \r\n\n                        Substitution occurred or is permitted between equivalent Brands but not Generics\r\n\n                        \n                           Examples: \n                        \r\n\n                        \n                           Zestril  for Prinivil\n                           Coumadin for Jantoven</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!G@definition">
+        <source>Description: Substitution occurred or is permitted between equivalent Generics but not Brands\r\n\n                        \n                           Examples: \n                        \r\n\n                        \n                           Lisnopril (Lupin Corp) for Lisnopril (Wockhardt Corp)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!TE@definition">
+        <source>Description: Substitution occurred or is permitted with another product having the same therapeutic objective and safety profile.\r\n\n                        \n                           Examples: \n                        \r\n\n                        \n                           ranitidine for Tagamet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!TB@definition">
+        <source>Description: Substitution occurred or is permitted between therapeutically equivalent Brands but not Generics\r\n&gt;\n                           Examples: \n                        \r\n\n                        \n                           Zantac for Tagamet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!TG@definition">
+        <source>Description: Substitution occurred or is permitted between therapeutically equivalent Generics but not Brands\r\n&gt;\n                           Examples: \n                        \r\n\n                        \n                           Ranitidine  for cimetidine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-substanceAdminSubstitution" resname="!!F@definition">
+        <source>Description: This substitution was performed or is permitted based on formulary guidelines.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,122 @@
+{
+  "id" : "CodeSystem-state-change-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "unable-to-participate",
+      "source" : "Unable to Participate",
+      "target" : ""
+    },
+    {
+      "id" : "unable-to-participate@definition",
+      "source" : "The subject (ResearchSubject) is not able to take part in the ResearchStudy. Examples: subject has moved away; subject cannot drive and therefore unable to participate, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "unwilling-to-participate",
+      "source" : "Unwilling to Participate",
+      "target" : ""
+    },
+    {
+      "id" : "unwilling-to-participate@definition",
+      "source" : "The subject (ResearchSubject) is refusing to take part in the ResearchStudy. Note: Subject refusal is a synonymous term and is used in some studies.",
+      "target" : ""
+    },
+    {
+      "id" : "screening-failure",
+      "source" : "Screening Failure",
+      "target" : ""
+    },
+    {
+      "id" : "screening-failure@definition",
+      "source" : "The failure of the potential subject (ResearchSubject) of meeting one or more criteria required for participation in a trial.",
+      "target" : ""
+    },
+    {
+      "id" : "intervention-complete",
+      "source" : "Intervention Complete",
+      "target" : ""
+    },
+    {
+      "id" : "intervention-complete@definition",
+      "source" : "The subject (ResearchSubject) has finished the planned protocol-specified treatment phase.",
+      "target" : ""
+    },
+    {
+      "id" : "follow-up-complete",
+      "source" : "Follow-up Complete",
+      "target" : ""
+    },
+    {
+      "id" : "follow-up-complete@definition",
+      "source" : "The subject (ResearchSubject) has finished the planned protocol-specified follow-up phase.",
+      "target" : ""
+    },
+    {
+      "id" : "adverse-event",
+      "source" : "Adverse Event",
+      "target" : ""
+    },
+    {
+      "id" : "adverse-event@definition",
+      "source" : "The subject (ResearchSubject) has experienced any unfavorable or unintended disease, sign, or symptom that is temporally associated with the use of a medical treatment or procedure and that may or may not be considered related to the medical treatment or procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "consent-withdrawn",
+      "source" : "Consent Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "consent-withdrawn@definition",
+      "source" : "The subject (ResearchSubject) has revoked permission to participate in the study or one or more components of the study.",
+      "target" : ""
+    },
+    {
+      "id" : "non-compliance",
+      "source" : "Non-compliance",
+      "target" : ""
+    },
+    {
+      "id" : "non-compliance@definition",
+      "source" : "The subject (ResearchSubject) has failed to follow medical advice, take medication as directed, or adhere to a prescribed course of treatment.",
+      "target" : ""
+    },
+    {
+      "id" : "informedConsentSigned",
+      "source" : "Informed consent signed",
+      "target" : ""
+    },
+    {
+      "id" : "informedConsentSigned@definition",
+      "source" : "The subject (ResearchSubject) has signed informed consent.",
+      "target" : ""
+    },
+    {
+      "id" : "informedConsentSigned@900000000000013009",
+      "source" : "Informed Consent",
+      "target" : ""
+    },
+    {
+      "id" : "intOrObsComplete",
+      "source" : "intervention or observation complete",
+      "target" : ""
+    },
+    {
+      "id" : "intOrObsComplete@definition",
+      "source" : "intervention or observation complete.",
+      "target" : ""
+    },
+    {
+      "id" : "death",
+      "source" : "Death",
+      "target" : ""
+    },
+    {
+      "id" : "death@definition",
+      "source" : "The subject (ResearchSubject) has died.",
+      "target" : ""
+    }]
+  }]
+}

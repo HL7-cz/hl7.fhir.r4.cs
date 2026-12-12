@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-MDFSubjectAreaPrefix" original="Resource CodeSystem-v3-MDFSubjectAreaPrefix" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="COI">
+        <source>Class of Interest</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="COI@definition">
+        <source>Holds classes that are of interest to the committee identified by the rest of the Subject Area Name.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="DIM">
+        <source>Domain model</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="DIM@definition">
+        <source>Holds a sub-set of the RIM that is the domain information model for the committee identified by the rest of the Subject Area name.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="RIM">
+        <source>RIM content</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="RIM@definition">
+        <source>Is one of a set of subject areas that hold the classes defined in the Reference Information Model (RIM).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="STW">
+        <source>Stewardship</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFSubjectAreaPrefix" resname="STW@definition">
+        <source>Holds classes whose steward is the committee identified by the remaining portions of the Subject Area Name.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

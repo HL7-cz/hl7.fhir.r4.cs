@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: approve
+msgctxt "approve"
+msgid "Activate/approve the focal resource"
+msgstr ""
+
+#: approve@definition
+msgctxt "approve@definition"
+msgid "Take what actions are needed to transition the focus resource from 'draft' to 'active' or 'in-progress', as appropriate for the resource type.  This may involve additing additional content, approval, validation, etc."
+msgstr ""
+
+#: fulfill
+msgctxt "fulfill"
+msgid "Fulfill the focal request"
+msgstr ""
+
+#: fulfill@definition
+msgctxt "fulfill@definition"
+msgid "Act to perform the actions defined in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction."
+msgstr ""
+
+#: abort
+msgctxt "abort"
+msgid "Mark the focal resource as no longer active"
+msgstr ""
+
+#: abort@definition
+msgctxt "abort@definition"
+msgid "Abort, cancel or withdraw the focal resource, as appropriate for the type of resource."
+msgstr ""
+
+#: replace
+msgctxt "replace"
+msgid "Replace the focal resource with the input resource"
+msgstr ""
+
+#: replace@definition
+msgctxt "replace@definition"
+msgid "Replace the focal resource with the specified input resource"
+msgstr ""
+
+#: change
+msgctxt "change"
+msgid "Change the focal resource"
+msgstr ""
+
+#: change@definition
+msgctxt "change@definition"
+msgid "Update the focal resource of the owning system to reflect the content specified as the Task.focus"
+msgstr ""
+
+#: suspend
+msgctxt "suspend"
+msgid "Suspend the focal resource"
+msgstr ""
+
+#: suspend@definition
+msgctxt "suspend@definition"
+msgid "Transition the focal resource from 'active' or 'in-progress' to 'suspended'"
+msgstr ""
+
+#: resume
+msgctxt "resume"
+msgid "Re-activate the focal resource"
+msgstr ""
+
+#: resume@definition
+msgctxt "resume@definition"
+msgid "Transition the focal resource from 'suspended' to 'active' or 'in-progress' as appropriate for the resource type."
+msgstr ""

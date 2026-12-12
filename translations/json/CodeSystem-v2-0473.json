@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0473",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "G",
+      "source" : "This observation/service is on the formulary, and has guidelines",
+      "target" : ""
+    },
+    {
+      "id" : "G@definition",
+      "source" : "This observation/service is on the formulary, and has guidelines",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "This observation/service is not on the formulary",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "This observation/service is not on the formulary",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "This observation/service is on the formulary, but is restricted",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "This observation/service is on the formulary, but is restricted",
+      "target" : null
+    },
+    {
+      "id" : "Y",
+      "source" : "This observation/service is on the formulary",
+      "target" : ""
+    },
+    {
+      "id" : "Y@definition",
+      "source" : "This observation/service is on the formulary",
+      "target" : null
+    }]
+  }]
+}

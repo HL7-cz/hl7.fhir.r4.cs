@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: A
+msgctxt "A"
+msgid "Atomic service/test/observation (test code or treatment code)"
+msgstr ""
+
+#: A@codesystem-concept-comments
+msgctxt "A@codesystem-concept-comments"
+msgid "can be associated with one or more OM4 (specimen) segments\r\na single direct observation and would usually be associated with an OM2 and/or OM3 segments"
+msgstr ""
+
+#: C
+msgctxt "C"
+msgid "Single observation calculated via a rule or formula from other independent observations (e.g., Alveolar-arterial ratio, cardiac output)"
+msgstr ""
+
+#: C@codesystem-concept-comments
+msgctxt "C@codesystem-concept-comments"
+msgid "can be associated with one or more OM4 (specimen) segments\r\na derived quantity and would usually be associated with an OM6 segment"
+msgstr ""
+
+#: F
+msgctxt "F"
+msgid "Functional procedure that may consist of one or more interrelated measures (e.g., glucose tolerance test, creatinine clearance), usually done at different times and/or on different specimens"
+msgstr ""
+
+#: F@codesystem-concept-comments
+msgctxt "F@codesystem-concept-comments"
+msgid "can be associated with one or more OM4 (specimen) segments\r\nSee comment for value S"
+msgstr ""
+
+#: P
+msgctxt "P"
+msgid "Profile or battery consisting of many independent atomic observations (e.g., SMA12, electrolytes), usually done at one instrument on one specimen"
+msgstr ""
+
+#: P@codesystem-concept-comments
+msgctxt "P@codesystem-concept-comments"
+msgid "can be associated with one or more OM4 (specimen) segments\r\nSee comment for value S"
+msgstr ""
+
+#: S
+msgctxt "S"
+msgid "Superset-a set of batteries or procedures ordered under a single code unit but processed as separate batteries (e.g., routines = CBC, UA, electrolytes)<p>This set indicates that the code being described is used to order multiple service/test/observation b"
+msgstr ""
+
+#: S@codesystem-concept-comments
+msgctxt "S@codesystem-concept-comments"
+msgid "can be associated with one or more OM4 (specimen) segments\r\nCodes P, F, and S identify sets (batteries) and should be associated with an OM5 segment that defines the list of elements.  The definitions for the contained elements would have to be sent in other independent OMx segments, one for each contained element.  In the ASTM context, most text reports – such as discharge summaries, admission H&Ps, and chest X-ray reports – are considered as sets, in which each section of the report (e.g., description, impression, and recommendation of an X-ray report) is considered a separate observation"
+msgstr ""

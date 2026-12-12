@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-action-relationship-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "before-start",
+      "source" : "Before Start",
+      "target" : ""
+    },
+    {
+      "id" : "before-start@definition",
+      "source" : "The action must be performed before the start of the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "before",
+      "source" : "Before",
+      "target" : ""
+    },
+    {
+      "id" : "before@definition",
+      "source" : "The action must be performed before the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "before-end",
+      "source" : "Before End",
+      "target" : ""
+    },
+    {
+      "id" : "before-end@definition",
+      "source" : "The action must be performed before the end of the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-with-start",
+      "source" : "Concurrent With Start",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-with-start@definition",
+      "source" : "The action must be performed concurrent with the start of the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent",
+      "source" : "Concurrent",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent@definition",
+      "source" : "The action must be performed concurrent with the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-with-end",
+      "source" : "Concurrent With End",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-with-end@definition",
+      "source" : "The action must be performed concurrent with the end of the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "after-start",
+      "source" : "After Start",
+      "target" : ""
+    },
+    {
+      "id" : "after-start@definition",
+      "source" : "The action must be performed after the start of the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "after",
+      "source" : "After",
+      "target" : ""
+    },
+    {
+      "id" : "after@definition",
+      "source" : "The action must be performed after the related action.",
+      "target" : ""
+    },
+    {
+      "id" : "after-end",
+      "source" : "After End",
+      "target" : ""
+    },
+    {
+      "id" : "after-end@definition",
+      "source" : "The action must be performed after the end of the related action.",
+      "target" : ""
+    }]
+  }]
+}

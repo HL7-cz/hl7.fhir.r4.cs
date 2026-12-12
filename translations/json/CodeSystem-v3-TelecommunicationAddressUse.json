@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-TelecommunicationAddressUse",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AS",
+      "source" : "answering service",
+      "target" : ""
+    },
+    {
+      "id" : "AS@definition",
+      "source" : "An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.",
+      "target" : ""
+    },
+    {
+      "id" : "EC",
+      "source" : "emergency contact",
+      "target" : ""
+    },
+    {
+      "id" : "EC@definition",
+      "source" : "A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.",
+      "target" : ""
+    },
+    {
+      "id" : "MC",
+      "source" : "mobile contact",
+      "target" : ""
+    },
+    {
+      "id" : "MC@definition",
+      "source" : "A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.",
+      "target" : ""
+    },
+    {
+      "id" : "PG",
+      "source" : "pager",
+      "target" : ""
+    },
+    {
+      "id" : "PG@definition",
+      "source" : "A paging device suitable to solicit a callback or to leave a very short message.",
+      "target" : ""
+    }]
+  }]
+}

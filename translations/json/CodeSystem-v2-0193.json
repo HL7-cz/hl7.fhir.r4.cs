@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v2-0193",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AT",
+      "source" : "Amount",
+      "target" : ""
+    },
+    {
+      "id" : "AT@definition",
+      "source" : "Amount",
+      "target" : null
+    },
+    {
+      "id" : "LM",
+      "source" : "Limit",
+      "target" : ""
+    },
+    {
+      "id" : "LM@definition",
+      "source" : "Limit",
+      "target" : null
+    },
+    {
+      "id" : "PC",
+      "source" : "Percentage",
+      "target" : ""
+    },
+    {
+      "id" : "PC@definition",
+      "source" : "Percentage",
+      "target" : null
+    },
+    {
+      "id" : "UL",
+      "source" : "Unlimited",
+      "target" : ""
+    },
+    {
+      "id" : "UL@definition",
+      "source" : "Unlimited",
+      "target" : null
+    },
+    {
+      "id" : "!!AT@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v 2.5",
+      "target" : ""
+    },
+    {
+      "id" : "!!PC@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility only as of v 2.5",
+      "target" : ""
+    }]
+  }]
+}

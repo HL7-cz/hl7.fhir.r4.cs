@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: relatedto
+msgctxt "relatedto"
+msgid "Related To"
+msgstr ""
+
+#: relatedto@definition
+msgctxt "relatedto@definition"
+msgid "The concepts are related to each other, and have at least some overlap in meaning, but the exact relationship is not known."
+msgstr ""
+
+#: equivalent
+msgctxt "equivalent"
+msgid "Equivalent"
+msgstr ""
+
+#: equivalent@definition
+msgctxt "equivalent@definition"
+msgid "The definitions of the concepts mean the same thing (including when structural implications of meaning are considered) (i.e. extensionally identical)."
+msgstr ""
+
+#: equal
+msgctxt "equal"
+msgid "Equal"
+msgstr ""
+
+#: equal@definition
+msgctxt "equal@definition"
+msgid "The definitions of the concepts are exactly the same (i.e. only grammatical differences) and structural implications of meaning are identical or irrelevant (i.e. intentionally identical)."
+msgstr ""
+
+#: wider
+msgctxt "wider"
+msgid "Wider"
+msgstr ""
+
+#: wider@definition
+msgctxt "wider@definition"
+msgid "The target mapping is wider in meaning than the source concept."
+msgstr ""
+
+#: subsumes
+msgctxt "subsumes"
+msgid "Subsumes"
+msgstr ""
+
+#: subsumes@definition
+msgctxt "subsumes@definition"
+msgid "The target mapping subsumes the meaning of the source concept (e.g. the source is-a target)."
+msgstr ""
+
+#: narrower
+msgctxt "narrower"
+msgid "Narrower"
+msgstr ""
+
+#: narrower@definition
+msgctxt "narrower@definition"
+msgid "The target mapping is narrower in meaning than the source concept. The sense in which the mapping is narrower SHALL be described in the comments in this case, and applications should be careful when attempting to use these mappings operationally."
+msgstr ""
+
+#: specializes
+msgctxt "specializes"
+msgid "Specializes"
+msgstr ""
+
+#: specializes@definition
+msgctxt "specializes@definition"
+msgid "The target mapping specializes the meaning of the source concept (e.g. the target is-a source)."
+msgstr ""
+
+#: inexact
+msgctxt "inexact"
+msgid "Inexact"
+msgstr ""
+
+#: inexact@definition
+msgctxt "inexact@definition"
+msgid "The target mapping overlaps with the source concept, but both source and target cover additional meaning, or the definitions are imprecise and it is uncertain whether they have the same boundaries to their meaning. The sense in which the mapping is inexact SHALL be described in the comments in this case, and applications should be careful when attempting to use these mappings operationally."
+msgstr ""
+
+#: unmatched
+msgctxt "unmatched"
+msgid "Unmatched"
+msgstr ""
+
+#: unmatched@definition
+msgctxt "unmatched@definition"
+msgid "There is no match for this concept in the target code system."
+msgstr ""
+
+#: disjoint
+msgctxt "disjoint"
+msgid "Disjoint"
+msgstr ""
+
+#: disjoint@definition
+msgctxt "disjoint@definition"
+msgid "This is an explicit assertion that there is no mapping between the source and target concept."
+msgstr ""

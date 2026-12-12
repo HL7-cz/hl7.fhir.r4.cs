@@ -1,0 +1,267 @@
+{
+  "id" : "CodeSystem-v3-styleType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_FontStyle",
+      "source" : "Font Style",
+      "target" : ""
+    },
+    {
+      "id" : "_FontStyle@definition",
+      "source" : "Defines font rendering characteristics",
+      "target" : ""
+    },
+    {
+      "id" : "bold",
+      "source" : "Bold Font",
+      "target" : ""
+    },
+    {
+      "id" : "bold@definition",
+      "source" : "Render with a bold font",
+      "target" : ""
+    },
+    {
+      "id" : "emphasis",
+      "source" : "Emphasised Font",
+      "target" : ""
+    },
+    {
+      "id" : "emphasis@definition",
+      "source" : "Render with with some type of emphasis",
+      "target" : ""
+    },
+    {
+      "id" : "italics",
+      "source" : "Italics Font",
+      "target" : ""
+    },
+    {
+      "id" : "italics@definition",
+      "source" : "Render italicized",
+      "target" : ""
+    },
+    {
+      "id" : "underline",
+      "source" : "Underline Font",
+      "target" : ""
+    },
+    {
+      "id" : "underline@definition",
+      "source" : "Render with an underline font",
+      "target" : ""
+    },
+    {
+      "id" : "_ListStyle",
+      "source" : "List Style",
+      "target" : ""
+    },
+    {
+      "id" : "_ListStyle@definition",
+      "source" : "Defines list rendering characteristics",
+      "target" : ""
+    },
+    {
+      "id" : "_OrderedListStyle",
+      "source" : "Ordered List Style",
+      "target" : ""
+    },
+    {
+      "id" : "_OrderedListStyle@definition",
+      "source" : "Defines rendering characteristics for ordered lists",
+      "target" : ""
+    },
+    {
+      "id" : "Arabic",
+      "source" : "Arabic",
+      "target" : ""
+    },
+    {
+      "id" : "Arabic@definition",
+      "source" : "List is ordered using Arabic numerals: 1, 2, 3",
+      "target" : ""
+    },
+    {
+      "id" : "BigAlpha",
+      "source" : "Big Alpha",
+      "target" : ""
+    },
+    {
+      "id" : "BigAlpha@definition",
+      "source" : "List is ordered using big alpha characters: A, B, C",
+      "target" : ""
+    },
+    {
+      "id" : "BIG.ALPHA",
+      "source" : "Big Alpha",
+      "target" : null
+    },
+    {
+      "id" : "BIG.ALPHA@definition",
+      "source" : "List is ordered using big alpha characters: A, B, C",
+      "target" : null
+    },
+    {
+      "id" : "BigRoman",
+      "source" : "Big Roman",
+      "target" : ""
+    },
+    {
+      "id" : "BigRoman@definition",
+      "source" : "List is ordered using big Roman numerals: I, II, III",
+      "target" : ""
+    },
+    {
+      "id" : "BIG.ROMAN",
+      "source" : "Big Roman",
+      "target" : null
+    },
+    {
+      "id" : "BIG.ROMAN@definition",
+      "source" : "List is ordered using big Roman numerals: I, II, III",
+      "target" : null
+    },
+    {
+      "id" : "LittleAlpha",
+      "source" : "Little Alpha",
+      "target" : ""
+    },
+    {
+      "id" : "LittleAlpha@definition",
+      "source" : "List is order using little alpha characters: a, b, c",
+      "target" : ""
+    },
+    {
+      "id" : "LITTLE.ALPHA",
+      "source" : "Little Alpha",
+      "target" : null
+    },
+    {
+      "id" : "LITTLE.ALPHA@definition",
+      "source" : "List is order using little alpha characters: a, b, c",
+      "target" : null
+    },
+    {
+      "id" : "LittleRoman",
+      "source" : "Little Roman",
+      "target" : ""
+    },
+    {
+      "id" : "LittleRoman@definition",
+      "source" : "List is ordered using little Roman numerals: i, ii, iii",
+      "target" : ""
+    },
+    {
+      "id" : "LITTLE.ROMAN",
+      "source" : "Little Roman",
+      "target" : null
+    },
+    {
+      "id" : "LITTLE.ROMAN@definition",
+      "source" : "List is ordered using little Roman numerals: i, ii, iii",
+      "target" : null
+    },
+    {
+      "id" : "_UnorderedListStyle",
+      "source" : "Unordered List Style",
+      "target" : ""
+    },
+    {
+      "id" : "_UnorderedListStyle@definition",
+      "source" : "Defines rendering characteristics for unordered lists",
+      "target" : ""
+    },
+    {
+      "id" : "Circle",
+      "source" : "Circle",
+      "target" : ""
+    },
+    {
+      "id" : "Circle@definition",
+      "source" : "List bullets are hollow discs",
+      "target" : ""
+    },
+    {
+      "id" : "Disc",
+      "source" : "Disc",
+      "target" : ""
+    },
+    {
+      "id" : "Disc@definition",
+      "source" : "List bullets are simple solid discs",
+      "target" : ""
+    },
+    {
+      "id" : "Square",
+      "source" : "Square",
+      "target" : ""
+    },
+    {
+      "id" : "Square@definition",
+      "source" : "List bullets are solid squares",
+      "target" : ""
+    },
+    {
+      "id" : "_TableRuleStyle",
+      "source" : "Table Rule Style",
+      "target" : ""
+    },
+    {
+      "id" : "_TableRuleStyle@definition",
+      "source" : "Defines table cell rendering characteristics",
+      "target" : ""
+    },
+    {
+      "id" : "Botrule",
+      "source" : "Bottom Rule",
+      "target" : ""
+    },
+    {
+      "id" : "Botrule@definition",
+      "source" : "Render cell with rule on bottom",
+      "target" : ""
+    },
+    {
+      "id" : "Lrule",
+      "source" : "Left-sided rule",
+      "target" : ""
+    },
+    {
+      "id" : "Lrule@definition",
+      "source" : "Render cell with left-sided rule",
+      "target" : ""
+    },
+    {
+      "id" : "Rrule",
+      "source" : "Right-sided rule",
+      "target" : ""
+    },
+    {
+      "id" : "Rrule@definition",
+      "source" : "Render cell with right-sided rule",
+      "target" : ""
+    },
+    {
+      "id" : "Toprule",
+      "source" : "Top Rule",
+      "target" : ""
+    },
+    {
+      "id" : "Toprule@definition",
+      "source" : "Render cell with rule on top",
+      "target" : ""
+    },
+    {
+      "id" : "TORULE",
+      "source" : "Top Rule",
+      "target" : null
+    },
+    {
+      "id" : "TORULE@definition",
+      "source" : "Render cell with rule on top",
+      "target" : null
+    }]
+  }]
+}

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-constraint-severity",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "If the constraint is violated, the resource is not conformant.",
+      "target" : ""
+    },
+    {
+      "id" : "warning",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "warning@definition",
+      "source" : "If the constraint is violated, the resource is conformant, but it is not necessarily following best practice.",
+      "target" : ""
+    }]
+  }]
+}

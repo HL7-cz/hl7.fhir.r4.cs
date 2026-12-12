@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-immunization-origin" original="Resource CodeSystem-immunization-origin" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-immunization-origin" resname="provider">
+        <source>Other Provider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="provider@definition">
+        <source>The data for the immunization event originated with another provider.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="record">
+        <source>Written Record</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="record@definition">
+        <source>The data for the immunization event originated with a written record for the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="recall">
+        <source>Parent/Guardian/Patient Recall</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="recall@definition">
+        <source>The data for the immunization event originated from the recollection of the patient or parent/guardian of the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="school">
+        <source>School Record</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="school@definition">
+        <source>The data for the immunization event originated with a school record for the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="jurisdiction">
+        <source>Jurisdictional IIS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-origin" resname="jurisdiction@definition">
+        <source>The data for the immunization event originated with an immunization information system (IIS) or registry operating within the jurisdiction.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

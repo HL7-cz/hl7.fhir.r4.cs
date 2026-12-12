@@ -1,0 +1,332 @@
+{
+  "id" : "CodeSystem-v2-0335",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Q<integer>S",
+      "source" : "every <integer> seconds",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>S@definition",
+      "source" : "every <integer> seconds",
+      "target" : null
+    },
+    {
+      "id" : "Q<integer>M",
+      "source" : "every <integer> minutes",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>M@definition",
+      "source" : "every <integer> minutes",
+      "target" : null
+    },
+    {
+      "id" : "Q<integer>H",
+      "source" : "every <integer> hours",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>H@definition",
+      "source" : "every <integer> hours",
+      "target" : null
+    },
+    {
+      "id" : "Q<integer>D",
+      "source" : "every <integer> days",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>D@definition",
+      "source" : "every <integer> days",
+      "target" : null
+    },
+    {
+      "id" : "Q<integer>W",
+      "source" : "every <integer> weeks",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>W@definition",
+      "source" : "every <integer> weeks",
+      "target" : null
+    },
+    {
+      "id" : "Q<integer>L",
+      "source" : "every <integer> months (Lunar cycle)",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>L@definition",
+      "source" : "every <integer> months (Lunar cycle)",
+      "target" : null
+    },
+    {
+      "id" : "Q<integer>J<day#>",
+      "source" : "repeats on a particular day of the week,",
+      "target" : ""
+    },
+    {
+      "id" : "Q<integer>J<day#>@definition",
+      "source" : "repeats on a particular day of the week,",
+      "target" : null
+    },
+    {
+      "id" : "BID",
+      "source" : "twice a day at institution-specified times",
+      "target" : ""
+    },
+    {
+      "id" : "BID@definition",
+      "source" : "twice a day at institution-specified times",
+      "target" : null
+    },
+    {
+      "id" : "TID",
+      "source" : "three times a day at institution-specified times",
+      "target" : ""
+    },
+    {
+      "id" : "TID@definition",
+      "source" : "three times a day at institution-specified times",
+      "target" : null
+    },
+    {
+      "id" : "QID",
+      "source" : "four times a day at institution-specified times",
+      "target" : ""
+    },
+    {
+      "id" : "QID@definition",
+      "source" : "four times a day at institution-specified times",
+      "target" : null
+    },
+    {
+      "id" : "xID",
+      "source" : "\"X\" times per day at institution-specified times, where X is a numeral 5 or greater.",
+      "target" : ""
+    },
+    {
+      "id" : "xID@definition",
+      "source" : "\"X\" times per day at institution-specified times, where X is a numeral 5 or greater.",
+      "target" : null
+    },
+    {
+      "id" : "QAM",
+      "source" : "in the morning at institution-specified time",
+      "target" : ""
+    },
+    {
+      "id" : "QAM@definition",
+      "source" : "in the morning at institution-specified time",
+      "target" : null
+    },
+    {
+      "id" : "QSHIFT",
+      "source" : "during each of three eight-hour shifts at institution-specified times",
+      "target" : ""
+    },
+    {
+      "id" : "QSHIFT@definition",
+      "source" : "during each of three eight-hour shifts at institution-specified times",
+      "target" : null
+    },
+    {
+      "id" : "QOD",
+      "source" : "every other day",
+      "target" : ""
+    },
+    {
+      "id" : "QOD@definition",
+      "source" : "every other day",
+      "target" : null
+    },
+    {
+      "id" : "QHS",
+      "source" : "every day before the hour of sleep",
+      "target" : ""
+    },
+    {
+      "id" : "QHS@definition",
+      "source" : "every day before the hour of sleep",
+      "target" : null
+    },
+    {
+      "id" : "QPM",
+      "source" : "in the evening at institution-specified time",
+      "target" : ""
+    },
+    {
+      "id" : "QPM@definition",
+      "source" : "in the evening at institution-specified time",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "service is provided continuously between start time and stop time",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "service is provided continuously between start time and stop time",
+      "target" : null
+    },
+    {
+      "id" : "U <spec>",
+      "source" : "for future use, where <spec> is an interval specification as defined by the UNIX cron specification.",
+      "target" : ""
+    },
+    {
+      "id" : "U <spec>@definition",
+      "source" : "for future use, where <spec> is an interval specification as defined by the UNIX cron specification.",
+      "target" : null
+    },
+    {
+      "id" : "PRN",
+      "source" : "given as needed",
+      "target" : ""
+    },
+    {
+      "id" : "PRN@definition",
+      "source" : "given as needed",
+      "target" : null
+    },
+    {
+      "id" : "PRNxxx",
+      "source" : "where xxx is some frequency code",
+      "target" : ""
+    },
+    {
+      "id" : "PRNxxx@definition",
+      "source" : "where xxx is some frequency code",
+      "target" : null
+    },
+    {
+      "id" : "Once",
+      "source" : "one time only.",
+      "target" : ""
+    },
+    {
+      "id" : "Once@definition",
+      "source" : "one time only.",
+      "target" : null
+    },
+    {
+      "id" : "Meal Related Timings",
+      "source" : "<timing>C (\"cum\")<meal>",
+      "target" : ""
+    },
+    {
+      "id" : "Meal Related Timings@definition",
+      "source" : "<timing>C (\"cum\")<meal>",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Ante (before)",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Ante (before)",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Post (after)",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Post (after)",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Inter",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Inter",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "Cibus Matutinus (breakfast)",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Cibus Matutinus (breakfast)",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "Cibus Diurnus (lunch)",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Cibus Diurnus (lunch)",
+      "target" : null
+    },
+    {
+      "id" : "V",
+      "source" : "Cibus Vespertinus (dinner)",
+      "target" : ""
+    },
+    {
+      "id" : "V@definition",
+      "source" : "Cibus Vespertinus (dinner)",
+      "target" : null
+    },
+    {
+      "id" : "!!BID@codesystem-concept-comments",
+      "source" : "(e.g., 9AM-4PM)",
+      "target" : ""
+    },
+    {
+      "id" : "!!I@codesystem-concept-comments",
+      "source" : "(e.g., between this meal and the next, between dinner and sleep",
+      "target" : ""
+    },
+    {
+      "id" : "!!Once@codesystem-concept-comments",
+      "source" : "This is also the default when this component is null.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRNxxx@codesystem-concept-comments",
+      "source" : "(e.g., PRNQ6H); given as needed over the frequency period.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q<integer>J<day#>@codesystem-concept-comments",
+      "source" : "From the French jour (day). If <integer> is missing, the repeat rate is assumed to be 1. Day numbers are counted from 1=Monday to 7=Sunday. So Q2J2 means every second Tuesday; Q1J6 means every Saturday.",
+      "target" : ""
+    },
+    {
+      "id" : "!!QID@codesystem-concept-comments",
+      "source" : "(e.g., 9AM-11AM-4PM-9PM)",
+      "target" : ""
+    },
+    {
+      "id" : "!!QOD@codesystem-concept-comments",
+      "source" : "(same as Q2D)",
+      "target" : ""
+    },
+    {
+      "id" : "!!TID@codesystem-concept-comments",
+      "source" : "(e.g., 9AM-4PM-9PM)",
+      "target" : ""
+    },
+    {
+      "id" : "!!xID@codesystem-concept-comments",
+      "source" : "(e.g., 5ID=five times per day; 8ID=8 times per day)",
+      "target" : ""
+    }]
+  }]
+}

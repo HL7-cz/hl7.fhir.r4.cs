@@ -1,0 +1,82 @@
+{
+  "id" : "CodeSystem-v2-0868",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "M",
+      "source" : "Moved",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Moved",
+      "target" : null
+    },
+    {
+      "id" : "E",
+      "source" : "Added in error",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Added in error",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "On request",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "On request",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Corrected",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Corrected",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "No longer in service",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No longer in service",
+      "target" : null
+    },
+    {
+      "id" : "!!C@codesystem-concept-comments",
+      "source" : "The telecommunication address has been replaced with a corrected version.",
+      "target" : ""
+    },
+    {
+      "id" : "!!E@codesystem-concept-comments",
+      "source" : "The telecommunication address was incorrect and should never have been associated with the individual.",
+      "target" : ""
+    },
+    {
+      "id" : "!!M@codesystem-concept-comments",
+      "source" : "The individual associated with the telecommunication address has moved and is no longer reachable at the address.",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@codesystem-concept-comments",
+      "source" : "The telecommunication address is no longer connected or available",
+      "target" : ""
+    },
+    {
+      "id" : "!!R@codesystem-concept-comments",
+      "source" : "The associated individual requested that the telecommunication address be removed from their record (though it may still be correct).",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,98 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-filter-operator" original="Resource CodeSystem-filter-operator" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-filter-operator" resname="=">
+        <source>Equals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="=@definition">
+        <source>The specified property of the code equals the provided value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="is-a">
+        <source>Is A (by subsumption)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="is-a@definition">
+        <source>Includes all concept ids that have a transitive is-a relationship with the concept Id provided as the value, including the provided concept itself (include descendant codes and self).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="is-a@codesystem-concept-comments">
+        <source>The definition of is-a is that all the properties of the value are true for the specified property of the code, which means that a code has an is-a relationship with itself. To exclude the root code, use descendent-of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="descendent-of">
+        <source>Descendent Of (by subsumption)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="descendent-of@definition">
+        <source>Includes all concept ids that have a transitive is-a relationship with the concept Id provided as the value, excluding the provided concept itself i.e. include descendant codes only).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="descendent-of@codesystem-concept-comments">
+        <source>The definition of is-a is that all the properties of the value are true for the specified property of the code. 
+
+Spelling note: &quot;descendant&quot; is a more correct spelling, but the spelling &quot;descendent&quot; is maintained in the code for backwards compatibility reasons</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="is-not-a">
+        <source>Not (Is A) (by subsumption)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="is-not-a@definition">
+        <source>The specified property of the code does not have an is-a relationship with the provided value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="regex">
+        <source>Regular Expression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="regex@definition">
+        <source>The specified property of the code  matches the regex specified in the provided value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="in">
+        <source>In Set</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="in@definition">
+        <source>The specified property of the code is in the set of codes or concepts specified in the provided value (comma separated list).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="not-in">
+        <source>Not in Set</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="not-in@definition">
+        <source>The specified property of the code is not in the set of codes or concepts specified in the provided value (comma separated list).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="generalizes">
+        <source>Generalizes (by Subsumption)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="generalizes@definition">
+        <source>Includes all concept ids that have a transitive is-a relationship from the concept Id provided as the value, including the provided concept itself (i.e. include ancestor codes and self).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="generalizes@codesystem-concept-comments">
+        <source>The definition of is-a is that all the properties of the value are true for the specified property of the code, which means that a code has an is-a relationship with itself. To exclude the root code, add it explicitly to as an exclude</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="exists">
+        <source>Exists</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="exists@definition">
+        <source>The specified property of the code has at least one value (if the specified value is true; if the specified value is false, then matches when the specified property of the code has no values).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-filter-operator" resname="!!descendent-of@codesystem-concept-comments">
+        <source>The definition of is-a is that all the properties of the value are true for the specified property of the code. \n\nSpelling note: &quot;descendant&quot; is a more correct spelling, but the spelling &quot;descendent&quot; is maintained in the code for backwards compatibility reasons</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

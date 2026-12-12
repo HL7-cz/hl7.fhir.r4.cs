@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-questionnaire-usage-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "capture-display",
+      "source" : "Capture & Display",
+      "target" : ""
+    },
+    {
+      "id" : "capture-display@definition",
+      "source" : "Render the item regardless of usage mode.",
+      "target" : ""
+    },
+    {
+      "id" : "capture",
+      "source" : "Capture Only",
+      "target" : ""
+    },
+    {
+      "id" : "capture@definition",
+      "source" : "Render the item only when capturing data.",
+      "target" : ""
+    },
+    {
+      "id" : "display",
+      "source" : "Display Only",
+      "target" : ""
+    },
+    {
+      "id" : "display@definition",
+      "source" : "Render the item only when displaying a completed form.",
+      "target" : ""
+    },
+    {
+      "id" : "display-non-empty",
+      "source" : "Display when Answered",
+      "target" : ""
+    },
+    {
+      "id" : "display-non-empty@definition",
+      "source" : "Render the item only when displaying a completed form and the item has been answered (or has child items that have been answered).",
+      "target" : ""
+    },
+    {
+      "id" : "capture-display-non-empty",
+      "source" : "Capture or, if answered, Display",
+      "target" : ""
+    },
+    {
+      "id" : "capture-display-non-empty@definition",
+      "source" : "Render the item when capturing data or when displaying a completed form and the item has been answered (or has child items that have been answered).",
+      "target" : ""
+    }]
+  }]
+}

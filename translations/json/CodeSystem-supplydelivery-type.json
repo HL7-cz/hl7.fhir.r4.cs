@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-supplydelivery-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "medication",
+      "source" : "Medication",
+      "target" : ""
+    },
+    {
+      "id" : "medication@definition",
+      "source" : "Supply is a kind of medication.",
+      "target" : ""
+    },
+    {
+      "id" : "device",
+      "source" : "Device",
+      "target" : ""
+    },
+    {
+      "id" : "device@definition",
+      "source" : "What is supplied (or requested) is a device.",
+      "target" : ""
+    }]
+  }]
+}

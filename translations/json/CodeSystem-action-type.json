@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-action-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "create",
+      "source" : "Create",
+      "target" : ""
+    },
+    {
+      "id" : "create@definition",
+      "source" : "The action is to create a new resource.",
+      "target" : ""
+    },
+    {
+      "id" : "update",
+      "source" : "Update",
+      "target" : ""
+    },
+    {
+      "id" : "update@definition",
+      "source" : "The action is to update an existing resource.",
+      "target" : ""
+    },
+    {
+      "id" : "remove",
+      "source" : "Remove",
+      "target" : ""
+    },
+    {
+      "id" : "remove@definition",
+      "source" : "The action is to remove an existing resource.",
+      "target" : ""
+    },
+    {
+      "id" : "fire-event",
+      "source" : "Fire Event",
+      "target" : ""
+    },
+    {
+      "id" : "fire-event@definition",
+      "source" : "The action is to fire a specific event.",
+      "target" : ""
+    }]
+  }]
+}

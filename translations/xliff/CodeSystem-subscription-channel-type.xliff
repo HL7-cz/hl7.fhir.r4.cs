@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-subscription-channel-type" original="Resource CodeSystem-subscription-channel-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="rest-hook">
+        <source>Rest Hook</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="rest-hook@definition">
+        <source>The channel is executed by making a POST to the URI with the selected payload and MIME type.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="websocket">
+        <source>Websocket</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="websocket@definition">
+        <source>The channel is executed by sending a packet across a web socket connection maintained by the client. The URL identifies the websocket, and the client binds to this URL.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="email">
+        <source>Email</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="email@definition">
+        <source>The channel is executed by sending an email to the email addressed in the URI (which must be a mailto:).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="message">
+        <source>Message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="message@definition">
+        <source>The channel is executed by sending a message (e.g. a Bundle with a MessageHeader resource etc.) to the application identified in the URI.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="!!rest-hook@definition">
+        <source>The channel is executed by making a post to the URI. If a payload is included, the URL is interpreted as the service base, and an update (PUT) is made.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="!!sms">
+        <source>SMS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-channel-type" resname="!!sms@definition">
+        <source>The channel is executed by sending an SMS message to the phone number identified in the URL (tel:).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

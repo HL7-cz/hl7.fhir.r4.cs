@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-diagnosis-role" original="Resource CodeSystem-diagnosis-role" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="AD">
+        <source>Admission diagnosis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="AD@definition">
+        <source>The diagnoses documented for administrative purposes as the basis for a hospital or other institutional admission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="DD">
+        <source>Discharge diagnosis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="DD@definition">
+        <source>The diagnoses documented for administrative purposes at the time of hospital or other institutional discharge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="CC">
+        <source>Chief complaint</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="CM">
+        <source>Comorbidity diagnosis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="pre-op">
+        <source>pre-op diagnosis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="post-op">
+        <source>post-op diagnosis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="billing">
+        <source>Billing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnosis-role" resname="billing@definition">
+        <source>The diagnosis documented for billing purposes</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

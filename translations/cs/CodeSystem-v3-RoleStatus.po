@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: normal
+msgctxt "normal"
+msgid "normal"
+msgstr ""
+
+#: normal@definition
+msgctxt "normal@definition"
+msgid "The 'typical' state. Excludes \"nullified\" which represents the termination state of a Role instance that was created in error."
+msgstr ""
+
+#: active
+msgctxt "active"
+msgid "active"
+msgstr ""
+
+#: active@definition
+msgctxt "active@definition"
+msgid "The state representing the fact that the Entity is currently active in the Role."
+msgstr ""
+
+#: cancelled
+msgctxt "cancelled"
+msgid "cancelled"
+msgstr ""
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The terminal state resulting from cancellation of the role prior to activation."
+msgstr ""
+
+#: pending
+msgctxt "pending"
+msgid "pending"
+msgstr ""
+
+#: pending@definition
+msgctxt "pending@definition"
+msgid "The state representing that fact that the role has not yet become active."
+msgstr ""
+
+#: suspended
+msgctxt "suspended"
+msgid "suspended"
+msgstr ""
+
+#: suspended@definition
+msgctxt "suspended@definition"
+msgid "The state that represents a suspension of the Entity playing the Role. This state is arrived at from the \"active\" state."
+msgstr ""
+
+#: terminated
+msgctxt "terminated"
+msgid "terminated"
+msgstr ""
+
+#: terminated@definition
+msgctxt "terminated@definition"
+msgid "The state representing the successful termination of the Role."
+msgstr ""
+
+#: nullified
+msgctxt "nullified"
+msgid "nullified"
+msgstr ""
+
+#: nullified@definition
+msgctxt "nullified@definition"
+msgid "The state representing the termination of a Role instance that was created in error."
+msgstr ""

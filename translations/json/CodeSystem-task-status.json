@@ -1,0 +1,127 @@
+{
+  "id" : "CodeSystem-task-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "The task is not yet ready to be acted upon.",
+      "target" : ""
+    },
+    {
+      "id" : "requested",
+      "source" : "Requested",
+      "target" : ""
+    },
+    {
+      "id" : "requested@definition",
+      "source" : "The task is ready to be acted upon and action is sought.",
+      "target" : ""
+    },
+    {
+      "id" : "received",
+      "source" : "Received",
+      "target" : ""
+    },
+    {
+      "id" : "received@definition",
+      "source" : "A potential performer has claimed ownership of the task and is evaluating whether to perform it.",
+      "target" : ""
+    },
+    {
+      "id" : "accepted",
+      "source" : "Accepted",
+      "target" : ""
+    },
+    {
+      "id" : "accepted@definition",
+      "source" : "The potential performer has agreed to execute the task but has not yet started work.",
+      "target" : ""
+    },
+    {
+      "id" : "rejected",
+      "source" : "Rejected",
+      "target" : ""
+    },
+    {
+      "id" : "rejected@definition",
+      "source" : "The potential performer who claimed ownership of the task has decided not to execute it prior to performing any action.",
+      "target" : ""
+    },
+    {
+      "id" : "ready",
+      "source" : "Ready",
+      "target" : ""
+    },
+    {
+      "id" : "ready@definition",
+      "source" : "The task is ready to be performed, but no action has yet been taken.  Used in place of requested/received/accepted/rejected when request assignment and acceptance is a given.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The task was not completed.",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The task has been started but is not yet complete.",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold",
+      "source" : "On Hold",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold@definition",
+      "source" : "The task has been started but work has been paused.",
+      "target" : ""
+    },
+    {
+      "id" : "failed",
+      "source" : "Failed",
+      "target" : ""
+    },
+    {
+      "id" : "failed@definition",
+      "source" : "The task was attempted but could not be completed due to some error.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The task has been completed.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The task should never have existed and is retained only because of the possibility it may have used.",
+      "target" : ""
+    }]
+  }]
+}

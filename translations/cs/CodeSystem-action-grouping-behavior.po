@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: visual-group
+msgctxt "visual-group"
+msgid "Visual Group"
+msgstr "vizuální skupina"
+
+#: visual-group@definition
+msgctxt "visual-group@definition"
+msgid "Any group marked with this behavior should be displayed as a visual group to the end user."
+msgstr "Každá skupina s tímto chováním má být koncovému uživateli zobrazena jako vizuální skupina."
+
+#: logical-group
+msgctxt "logical-group"
+msgid "Logical Group"
+msgstr "logická skupina"
+
+#: logical-group@definition
+msgctxt "logical-group@definition"
+msgid "A group with this behavior logically groups its sub-elements, and may be shown as a visual group to the end user, but it is not required to do so."
+msgstr "Skupina s tímto chováním logicky sdružuje své dílčí prvky. Koncovému uživateli může být zobrazena jako vizuální skupina, ale není to vyžadováno."
+
+#: sentence-group
+msgctxt "sentence-group"
+msgid "Sentence Group"
+msgstr "skupina variant pokynu"
+
+#: sentence-group@definition
+msgctxt "sentence-group@definition"
+msgid "A group of related alternative actions is a sentence group if the target referenced by the action is the same in all the actions and each action simply constitutes a different variation on how to specify the details for the target. For example, two actions that could be in a SentenceGroup are \"aspirin, 500 mg, 2 times per day\" and \"aspirin, 300 mg, 3 times per day\". In both cases, aspirin is the target referenced by the action, and the two actions represent different options for how aspirin might be ordered for the patient. Note that a SentenceGroup would almost always have an associated selection behavior of \"AtMostOne\", unless it's a required action, in which case, it would be \"ExactlyOne\"."
+msgstr "Skupina souvisejících alternativních akcí tvoří skupinu variant pokynu (SentenceGroup), pokud všechny akce odkazují na stejný cíl a každá představuje pouze jiný způsob upřesnění údajů o tomto cíli. Například do takové skupiny mohou patřit akce „aspirin, 500 mg, 2krát denně“ a „aspirin, 300 mg, 3krát denně“. V obou případech je cílem, na který akce odkazuje, aspirin a obě akce představují různé možnosti jeho předepsání pacientovi. Skupina variant pokynu má téměř vždy přiřazené pravidlo výběru „nejvýše jedna“ (AtMostOne); jde-li však o povinnou akci, použije se pravidlo „právě jedna“ (ExactlyOne)."

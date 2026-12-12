@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-slotstatus" original="Resource CodeSystem-slotstatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-slotstatus" resname="busy">
+        <source>Busy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="busy@definition">
+        <source>Indicates that the time interval is busy because one  or more events have been scheduled for that interval.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="free">
+        <source>Free</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="free@definition">
+        <source>Indicates that the time interval is free for scheduling.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="busy-unavailable">
+        <source>Busy (Unavailable)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="busy-unavailable@definition">
+        <source>Indicates that the time interval is busy and that the interval cannot be scheduled.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="busy-tentative">
+        <source>Busy (Tentative)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="busy-tentative@definition">
+        <source>Indicates that the time interval is busy because one or more events have been tentatively scheduled for that interval.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="entered-in-error">
+        <source>Entered in error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-slotstatus" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

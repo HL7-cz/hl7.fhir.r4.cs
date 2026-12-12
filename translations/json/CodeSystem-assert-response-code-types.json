@@ -1,0 +1,127 @@
+{
+  "id" : "CodeSystem-assert-response-code-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "okay",
+      "source" : "okay",
+      "target" : ""
+    },
+    {
+      "id" : "okay@definition",
+      "source" : "Response code is 200.",
+      "target" : ""
+    },
+    {
+      "id" : "created",
+      "source" : "created",
+      "target" : ""
+    },
+    {
+      "id" : "created@definition",
+      "source" : "Response code is 201.",
+      "target" : ""
+    },
+    {
+      "id" : "noContent",
+      "source" : "noContent",
+      "target" : ""
+    },
+    {
+      "id" : "noContent@definition",
+      "source" : "Response code is 204.",
+      "target" : ""
+    },
+    {
+      "id" : "notModified",
+      "source" : "notModified",
+      "target" : ""
+    },
+    {
+      "id" : "notModified@definition",
+      "source" : "Response code is 304.",
+      "target" : ""
+    },
+    {
+      "id" : "bad",
+      "source" : "bad",
+      "target" : ""
+    },
+    {
+      "id" : "bad@definition",
+      "source" : "Response code is 400.",
+      "target" : ""
+    },
+    {
+      "id" : "forbidden",
+      "source" : "forbidden",
+      "target" : ""
+    },
+    {
+      "id" : "forbidden@definition",
+      "source" : "Response code is 403.",
+      "target" : ""
+    },
+    {
+      "id" : "notFound",
+      "source" : "notFound",
+      "target" : ""
+    },
+    {
+      "id" : "notFound@definition",
+      "source" : "Response code is 404.",
+      "target" : ""
+    },
+    {
+      "id" : "methodNotAllowed",
+      "source" : "methodNotAllowed",
+      "target" : ""
+    },
+    {
+      "id" : "methodNotAllowed@definition",
+      "source" : "Response code is 405.",
+      "target" : ""
+    },
+    {
+      "id" : "conflict",
+      "source" : "conflict",
+      "target" : ""
+    },
+    {
+      "id" : "conflict@definition",
+      "source" : "Response code is 409.",
+      "target" : ""
+    },
+    {
+      "id" : "gone",
+      "source" : "gone",
+      "target" : ""
+    },
+    {
+      "id" : "gone@definition",
+      "source" : "Response code is 410.",
+      "target" : ""
+    },
+    {
+      "id" : "preconditionFailed",
+      "source" : "preconditionFailed",
+      "target" : ""
+    },
+    {
+      "id" : "preconditionFailed@definition",
+      "source" : "Response code is 412.",
+      "target" : ""
+    },
+    {
+      "id" : "unprocessable",
+      "source" : "unprocessable",
+      "target" : ""
+    },
+    {
+      "id" : "unprocessable@definition",
+      "source" : "Response code is 422.",
+      "target" : ""
+    }]
+  }]
+}

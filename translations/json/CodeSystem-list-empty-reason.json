@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-list-empty-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "nilknown",
+      "source" : "Nil Known",
+      "target" : ""
+    },
+    {
+      "id" : "nilknown@definition",
+      "source" : "Clinical judgment that there are no known items for this list after reasonable investigation. Note that this a positive statement by a clinical user, and not a default position asserted by a computer system in the lack of other information. Example uses:  * For allergies: the patient or patient's agent/guardian has asserted that he/she is not aware of any allergies (NKA - nil known allergies)  * For medications: the patient or patient's agent/guardian has asserted that the patient is known to be taking no medications  * For diagnoses, problems and procedures: the patient or patient's agent/guardian has asserted that there is no known event to record.",
+      "target" : ""
+    },
+    {
+      "id" : "notasked",
+      "source" : "Not Asked",
+      "target" : ""
+    },
+    {
+      "id" : "notasked@definition",
+      "source" : "The investigation to find out whether there are items for this list has not occurred.",
+      "target" : ""
+    },
+    {
+      "id" : "withheld",
+      "source" : "Information Withheld",
+      "target" : ""
+    },
+    {
+      "id" : "withheld@definition",
+      "source" : "The content of the list was not provided due to privacy or confidentiality concerns. Note that it should not be assumed that this means that the particular information in question was withheld due to its contents - it can also be a policy decision.",
+      "target" : ""
+    },
+    {
+      "id" : "unavailable",
+      "source" : "Unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "unavailable@definition",
+      "source" : "Information to populate this list cannot be obtained; e.g. unconscious patient.",
+      "target" : ""
+    },
+    {
+      "id" : "notstarted",
+      "source" : "Not Started",
+      "target" : ""
+    },
+    {
+      "id" : "notstarted@definition",
+      "source" : "The work to populate this list has not yet begun.",
+      "target" : ""
+    },
+    {
+      "id" : "closed",
+      "source" : "Closed",
+      "target" : ""
+    },
+    {
+      "id" : "closed@definition",
+      "source" : "This list has now closed or has ceased to be relevant or useful.",
+      "target" : ""
+    }]
+  }]
+}

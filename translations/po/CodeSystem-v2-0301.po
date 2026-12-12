@@ -1,0 +1,236 @@
+
+# null
+#: CAP
+msgid "College of American Pathologist Accreditation Number"
+msgstr ""
+
+# null
+#: CAP@definition
+msgid "Allows for the ability to designate organization identifier as a \"CAP\" assigned number (for labs)"
+msgstr ""
+
+# null
+#: CLIA
+msgid "Clinical Laboratory Improvement Amendments"
+msgstr ""
+
+# null
+#: CLIA@definition
+msgid "Clinical Laboratory Improvement Amendments. Allows for the ability to designate organization identifier as a \"CLIA\" assigned number (for labs)"
+msgstr ""
+
+# null
+#: CLIP
+msgid "Clinical laboratory Improvement Program"
+msgstr ""
+
+# null
+#: CLIP@definition
+msgid "Clinical laboratory Improvement Program. Allows for the ability to designate organization identifier as a \"CLIP\" assigned number (for labs).Â  Used by US Department of Defense."
+msgstr ""
+
+# null
+#: DNS
+msgid "Domain Name System"
+msgstr ""
+
+# null
+#: DNS@definition
+msgid "An Internet host name, in accordance with RFC 1035; or an IP address. Either in ASCII or as integers, with periods between components (\"dotted\" notation)."
+msgstr ""
+
+# null
+#: EUI64
+msgid "IEEE 64-bit Extended Unique Identifier"
+msgstr ""
+
+# null
+#: EUI64@definition
+msgid "IEEE 64-bit Extended Unique Identifier is comprised of a  24-bit company identifier and a 40-bit instance identifier.  The value shall be formatted as 16 ASCII HEX digits, for example, “AABBCC1122334455”.  The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique.  The 40-bit extensions are assigned by manufacturers.  This identifier is often used in equipment interfaces (e.g., “MAC” address format for IPv4 & IPv6).  [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.html for a detailed explanation of the format.]"
+msgstr ""
+
+# null
+#: GUID
+msgid "globally unique identifier"
+msgstr ""
+
+# null
+#: GUID@definition
+msgid "Same as UUID."
+msgstr ""
+
+# null
+#: HCD
+msgid "CEN Healthcare Coding Identifier"
+msgstr ""
+
+# null
+#: HCD@definition
+msgid "The CEN Healthcare Coding Scheme Designator"
+msgstr ""
+
+# null
+#: HL7
+msgid "HL7 registration schemes"
+msgstr ""
+
+# null
+#: HL7@definition
+msgid "HL7 registration schemes"
+msgstr ""
+
+# null
+#: ISO
+msgid "ISO Object Identifier"
+msgstr ""
+
+# null
+#: ISO@definition
+msgid "An International Standards Organization Object Identifier (OID), in accordance with ISO/IEC 8824.  Formatted as decimal digits separated by periods; recommended limit of 64 characters"
+msgstr ""
+
+# null
+#: L
+msgid "Local"
+msgstr ""
+
+# null
+#: L@definition
+msgid "These are reserved for locally defined coding schemes."
+msgstr ""
+
+# null
+#: L,M,N
+msgid "Local"
+msgstr ""
+
+# null
+#: L,M,N@definition
+msgid "These are reserved for locally defined coding schemes."
+msgstr ""
+
+# null
+#: M
+msgid "Local"
+msgstr ""
+
+# null
+#: M@definition
+msgid "These are reserved for locally defined coding schemes."
+msgstr ""
+
+# null
+#: N
+msgid "Local"
+msgstr ""
+
+# null
+#: N@definition
+msgid "These are reserved for locally defined coding schemes."
+msgstr ""
+
+# null
+#: NPI
+msgid "US National Provider Identifier"
+msgstr ""
+
+# null
+#: NPI@definition
+msgid "Allows for the ability to designate organization identifier as a \"NPI\" assigned number (lab, any medical provider, can be a person or an organization)"
+msgstr ""
+
+# null
+#: Random
+msgid "Random"
+msgstr ""
+
+# null
+#: Random@definition
+msgid "Usually a base64 encoded string of random bits.<p>Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers"
+msgstr ""
+
+# null
+#: URI
+msgid "Uniform Resource Identifier"
+msgstr ""
+
+# null
+#: URI@definition
+msgid "Uniform Resource Identifier"
+msgstr ""
+
+# null
+#: UUID
+msgid "Universal Unique Identifier"
+msgstr ""
+
+# null
+#: UUID@definition
+msgid "The DCE Universal Unique Identifier, in accordance with RFC 4122. Recommended format is 32 hexadecimal digits separated by hyphens, in the digit grouping 8-4-4-4-12"
+msgstr ""
+
+# null
+#: x400
+msgid "X.400 MHS identifier"
+msgstr ""
+
+# null
+#: x400@definition
+msgid "An X.400 MHS identifier. Recommended format is in accordance with RFC 1649"
+msgstr ""
+
+# null
+#: x500
+msgid "X500 directory Name"
+msgstr ""
+
+# null
+#: x500@definition
+msgid "An X.500 directory name"
+msgstr ""
+
+# null
+#: !!EUI64@codesystem-concept-comments
+msgid "OUI-24 values are administered by the IEEE Registration Authority."
+msgstr ""
+
+# null
+#: !!GUID@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v2.7; use UUID instead"
+msgstr ""
+
+# null
+#: !!HCD@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v2.7; does not identify Assigning Authorities"
+msgstr ""
+
+# null
+#: !!HL7@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v2.7; HL7 assigns ISO OIDs for Assigning Authorities"
+msgstr ""
+
+# null
+#: !!L@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v 2.8"
+msgstr ""
+
+# null
+#: !!L,M,N@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v 2.8"
+msgstr ""
+
+# null
+#: !!M@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v 2.8"
+msgstr ""
+
+# null
+#: !!N@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v 2.8"
+msgstr ""
+
+# null
+#: !!Random@codesystem-concept-comments
+msgid "Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead."
+msgstr ""
+

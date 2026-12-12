@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-flag-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "A current flag that should be displayed to a user. A system may use the category to determine which user roles should view the flag.",
+      "target" : ""
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : ""
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The flag no longer needs to be displayed.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The flag was added in error and should no longer be displayed.",
+      "target" : ""
+    }]
+  }]
+}

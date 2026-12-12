@@ -1,0 +1,217 @@
+{
+  "id" : "CodeSystem-observation-statistics",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "average",
+      "source" : "Average",
+      "target" : ""
+    },
+    {
+      "id" : "average@definition",
+      "source" : "The [mean](https://en.wikipedia.org/wiki/Arithmetic_mean) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "maximum",
+      "source" : "Maximum",
+      "target" : ""
+    },
+    {
+      "id" : "maximum@definition",
+      "source" : "The [maximum](https://en.wikipedia.org/wiki/Maximal_element) value of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "minimum",
+      "source" : "Minimum",
+      "target" : ""
+    },
+    {
+      "id" : "minimum@definition",
+      "source" : "The [minimum](https://en.wikipedia.org/wiki/Minimal_element) value of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "count",
+      "source" : "Count",
+      "target" : ""
+    },
+    {
+      "id" : "count@definition",
+      "source" : "The [number] of valid measurements over the stated period that contributed to the other statistical outputs.",
+      "target" : ""
+    },
+    {
+      "id" : "total-count",
+      "source" : "Total Count",
+      "target" : ""
+    },
+    {
+      "id" : "total-count@definition",
+      "source" : "The total [number] of valid measurements over the stated period, including observations that were ignored because they did not contain valid result values.",
+      "target" : ""
+    },
+    {
+      "id" : "median",
+      "source" : "Median",
+      "target" : ""
+    },
+    {
+      "id" : "median@definition",
+      "source" : "The [median](https://en.wikipedia.org/wiki/Median) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "std-dev",
+      "source" : "Standard Deviation",
+      "target" : ""
+    },
+    {
+      "id" : "std-dev@definition",
+      "source" : "The [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "sum",
+      "source" : "Sum",
+      "target" : ""
+    },
+    {
+      "id" : "sum@definition",
+      "source" : "The [sum](https://en.wikipedia.org/wiki/Summation) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "variance",
+      "source" : "Variance",
+      "target" : ""
+    },
+    {
+      "id" : "variance@definition",
+      "source" : "The [variance](https://en.wikipedia.org/wiki/Variance) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "20-percent",
+      "source" : "20th Percentile",
+      "target" : ""
+    },
+    {
+      "id" : "20-percent@definition",
+      "source" : "The 20th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "80-percent",
+      "source" : "80th Percentile",
+      "target" : ""
+    },
+    {
+      "id" : "80-percent@definition",
+      "source" : "The 80th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "4-lower",
+      "source" : "Lower Quartile",
+      "target" : ""
+    },
+    {
+      "id" : "4-lower@definition",
+      "source" : "The lower [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "4-upper",
+      "source" : "Upper Quartile",
+      "target" : ""
+    },
+    {
+      "id" : "4-upper@definition",
+      "source" : "The upper [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period.",
+      "target" : ""
+    },
+    {
+      "id" : "4-dev",
+      "source" : "Quartile Deviation",
+      "target" : ""
+    },
+    {
+      "id" : "4-dev@definition",
+      "source" : "The difference between the upper and lower [Quartiles](https://en.wikipedia.org/wiki/Quartile) is called the Interquartile range. (IQR = Q3-Q1) Quartile deviation or Semi-interquartile range is one-half the difference between the first and the third quartiles.",
+      "target" : ""
+    },
+    {
+      "id" : "5-1",
+      "source" : "1st Quintile",
+      "target" : ""
+    },
+    {
+      "id" : "5-1@definition",
+      "source" : "The lowest of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : ""
+    },
+    {
+      "id" : "5-2",
+      "source" : "2nd Quintile",
+      "target" : ""
+    },
+    {
+      "id" : "5-2@definition",
+      "source" : "The second of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : ""
+    },
+    {
+      "id" : "5-3",
+      "source" : "3rd Quintile",
+      "target" : ""
+    },
+    {
+      "id" : "5-3@definition",
+      "source" : "The third of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : ""
+    },
+    {
+      "id" : "5-4",
+      "source" : "4th Quintile",
+      "target" : ""
+    },
+    {
+      "id" : "5-4@definition",
+      "source" : "The fourth of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : ""
+    },
+    {
+      "id" : "skew",
+      "source" : "Skew",
+      "target" : ""
+    },
+    {
+      "id" : "skew@definition",
+      "source" : "Skewness is a measure of the asymmetry of the probability distribution of a real-valued random variable about its mean. The skewness value can be positive or negative, or even undefined.  Source: [Wikipedia](https://en.wikipedia.org/wiki/Skewness).",
+      "target" : ""
+    },
+    {
+      "id" : "kurtosis",
+      "source" : "Kurtosis",
+      "target" : ""
+    },
+    {
+      "id" : "kurtosis@definition",
+      "source" : "Kurtosis  is a measure of the \"tailedness\" of the probability distribution of a real-valued random variable.   Source: [Wikipedia](https://en.wikipedia.org/wiki/Kurtosis).",
+      "target" : ""
+    },
+    {
+      "id" : "regression",
+      "source" : "Regression",
+      "target" : ""
+    },
+    {
+      "id" : "regression@definition",
+      "source" : "Linear regression is an approach for modeling two-dimensional sample points with one independent variable and one dependent variable (conventionally, the x and y coordinates in a Cartesian coordinate system) and finds a linear function (a non-vertical straight line) that, as accurately as possible, predicts the dependent variable values as a function of the independent variables. Source: [Wikipedia](https://en.wikipedia.org/wiki/Simple_linear_regression)  This Statistic code will return both a gradient and an intercept value.",
+      "target" : ""
+    }]
+  }]
+}

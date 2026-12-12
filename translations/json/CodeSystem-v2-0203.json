@@ -1,0 +1,1883 @@
+{
+  "id" : "CodeSystem-v2-0203",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AC",
+      "source" : "Accreditation/Certification Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "AC@definition",
+      "source" : "Identifier that has been assigned by an accreditation or certification organization in specific fields, indicating a recognized skill",
+      "target" : null
+    },
+    {
+      "id" : "ACSN",
+      "source" : "Accession ID",
+      "target" : ""
+    },
+    {
+      "id" : "ACSN@definition",
+      "source" : "Accession Identifier",
+      "target" : null
+    },
+    {
+      "id" : "AIN",
+      "source" : "Animal Identification Number (US Official)",
+      "target" : null
+    },
+    {
+      "id" : "AIN@definition",
+      "source" : "A numbering system for the official identification of individual animals in the United States that provides a nationally unique identification number for each animal. The first two numbers on a tag are the numbers assigned to a specific State.",
+      "target" : null
+    },
+    {
+      "id" : "AM",
+      "source" : "American Express",
+      "target" : ""
+    },
+    {
+      "id" : "AM@definition",
+      "source" : "American Express",
+      "target" : null
+    },
+    {
+      "id" : "AMA",
+      "source" : "American Medical Association Number",
+      "target" : ""
+    },
+    {
+      "id" : "AMA@definition",
+      "source" : "A physician identifier assigned by the AMA.",
+      "target" : null
+    },
+    {
+      "id" : "AN",
+      "source" : "Account number",
+      "target" : ""
+    },
+    {
+      "id" : "AN@definition",
+      "source" : "Account An identifier that is unique to an account.",
+      "target" : null
+    },
+    {
+      "id" : "ANC",
+      "source" : "Account number Creditor",
+      "target" : ""
+    },
+    {
+      "id" : "ANC@definition",
+      "source" : "A more precise definition of an account number",
+      "target" : null
+    },
+    {
+      "id" : "AND",
+      "source" : "Account number debitor",
+      "target" : ""
+    },
+    {
+      "id" : "AND@definition",
+      "source" : "A more precise definition of an account number",
+      "target" : null
+    },
+    {
+      "id" : "ANON",
+      "source" : "Anonymous identifier",
+      "target" : ""
+    },
+    {
+      "id" : "ANON@definition",
+      "source" : "An identifier for a living subject whose real identity is protected or suppressed",
+      "target" : null
+    },
+    {
+      "id" : "ANT",
+      "source" : "Temporary Account Number",
+      "target" : ""
+    },
+    {
+      "id" : "ANT@definition",
+      "source" : "Temporary version of an Account Number",
+      "target" : null
+    },
+    {
+      "id" : "APRN",
+      "source" : "Advanced Practice Registered Nurse number",
+      "target" : ""
+    },
+    {
+      "id" : "APRN@definition",
+      "source" : "An identifier that is unique to an advanced practice registered nurse within the jurisdiction of a certifying board",
+      "target" : null
+    },
+    {
+      "id" : "ASID",
+      "source" : "Ancestor Specimen ID",
+      "target" : ""
+    },
+    {
+      "id" : "ASID@definition",
+      "source" : "A unique identifier for the ancestor specimen.",
+      "target" : null
+    },
+    {
+      "id" : "BA",
+      "source" : "Bank Account Number",
+      "target" : ""
+    },
+    {
+      "id" : "BA@definition",
+      "source" : "Bank Account Number",
+      "target" : null
+    },
+    {
+      "id" : "BC",
+      "source" : "Bank Card Number",
+      "target" : ""
+    },
+    {
+      "id" : "BC@definition",
+      "source" : "An identifier that is unique to a person's bank card",
+      "target" : null
+    },
+    {
+      "id" : "BCFN",
+      "source" : "Birth Certificate File Number",
+      "target" : ""
+    },
+    {
+      "id" : "BCFN@definition",
+      "source" : "The identifier used within the jurisdictional vital records office file system as an auxiliary means of accessing the record associated with the birth certificate.",
+      "target" : null
+    },
+    {
+      "id" : "BCT",
+      "source" : "Birth Certificate",
+      "target" : ""
+    },
+    {
+      "id" : "BCT@definition",
+      "source" : "A number associated with a document identifying the event of a person's birth",
+      "target" : null
+    },
+    {
+      "id" : "BR",
+      "source" : "Birth registry number",
+      "target" : ""
+    },
+    {
+      "id" : "BR@definition",
+      "source" : "An identifier unique within the Assigning Authority that is the official legal record of a person's birth.",
+      "target" : null
+    },
+    {
+      "id" : "BRN",
+      "source" : "Breed Registry Number",
+      "target" : ""
+    },
+    {
+      "id" : "BRN@definition",
+      "source" : "Breed Registry Number",
+      "target" : null
+    },
+    {
+      "id" : "BSNR",
+      "source" : "Primary physician office number",
+      "target" : ""
+    },
+    {
+      "id" : "BSNR@definition",
+      "source" : "Primary physician office number",
+      "target" : null
+    },
+    {
+      "id" : "CAAI",
+      "source" : "Consumer Application Account Identifier",
+      "target" : null
+    },
+    {
+      "id" : "CAAI@definition",
+      "source" : "An identifier for the consumer (e.g., patient, caregiver) for an application such as a portal or App.",
+      "target" : null
+    },
+    {
+      "id" : "CC",
+      "source" : "Cost Center number",
+      "target" : ""
+    },
+    {
+      "id" : "CC@definition",
+      "source" : "Cost Center number",
+      "target" : null
+    },
+    {
+      "id" : "CONM",
+      "source" : "Change of Name Document",
+      "target" : ""
+    },
+    {
+      "id" : "CONM@definition",
+      "source" : "A number associated with a document identifying a person's legal change of name.",
+      "target" : null
+    },
+    {
+      "id" : "CY",
+      "source" : "County number",
+      "target" : ""
+    },
+    {
+      "id" : "CY@definition",
+      "source" : "County number",
+      "target" : null
+    },
+    {
+      "id" : "CZ",
+      "source" : "Citizenship Card",
+      "target" : ""
+    },
+    {
+      "id" : "CZ@definition",
+      "source" : "A number assigned by a person's country of residence to identify a person's citizenship.",
+      "target" : null
+    },
+    {
+      "id" : "DC",
+      "source" : "Death Certificate ID",
+      "target" : ""
+    },
+    {
+      "id" : "DC@definition",
+      "source" : "The identifier assigned to a death certificate, and printed on the death certificate when issued by a jurisdictional vital records office",
+      "target" : null
+    },
+    {
+      "id" : "DCFN",
+      "source" : "Death Certificate File Number",
+      "target" : ""
+    },
+    {
+      "id" : "DCFN@definition",
+      "source" : "The identifier used within the jurisdictional vital records office file system as an auxiliary means of accessing the record associated with the death certificate.",
+      "target" : null
+    },
+    {
+      "id" : "DDS",
+      "source" : "Dentist license number",
+      "target" : ""
+    },
+    {
+      "id" : "DDS@definition",
+      "source" : "An identifier that is unique to a dentist within the jurisdiction of the licensing board",
+      "target" : null
+    },
+    {
+      "id" : "DEA",
+      "source" : "Drug Enforcement Administration registration number",
+      "target" : ""
+    },
+    {
+      "id" : "DEA@definition",
+      "source" : "An identifier for an individual or organization relative to controlled substance regulation and transactions.",
+      "target" : null
+    },
+    {
+      "id" : "DFN",
+      "source" : "Drug Furnishing or prescriptive authority Number",
+      "target" : ""
+    },
+    {
+      "id" : "DFN@definition",
+      "source" : "An identifier issued to a health care provider authorizing the person to write drug orders",
+      "target" : null
+    },
+    {
+      "id" : "DI",
+      "source" : "Diner's Club card",
+      "target" : ""
+    },
+    {
+      "id" : "DI@definition",
+      "source" : "Diner's Club card",
+      "target" : null
+    },
+    {
+      "id" : "DL",
+      "source" : "Driver's license number",
+      "target" : ""
+    },
+    {
+      "id" : "DL@definition",
+      "source" : "Driver's license number",
+      "target" : null
+    },
+    {
+      "id" : "DN",
+      "source" : "Doctor number",
+      "target" : ""
+    },
+    {
+      "id" : "DN@definition",
+      "source" : "Doctor number",
+      "target" : null
+    },
+    {
+      "id" : "DO",
+      "source" : "Osteopathic License number",
+      "target" : ""
+    },
+    {
+      "id" : "DO@definition",
+      "source" : "An identifier that is unique to an osteopath within the jurisdiction of a licensing board.",
+      "target" : null
+    },
+    {
+      "id" : "DP",
+      "source" : "Diplomatic Passport",
+      "target" : ""
+    },
+    {
+      "id" : "DP@definition",
+      "source" : "A number assigned to a diplomatic passport.",
+      "target" : null
+    },
+    {
+      "id" : "DPM",
+      "source" : "Podiatrist license number",
+      "target" : ""
+    },
+    {
+      "id" : "DPM@definition",
+      "source" : "An identifier that is unique to a podiatrist within the jurisdiction of the licensing board.",
+      "target" : null
+    },
+    {
+      "id" : "DR",
+      "source" : "Donor Registration Number",
+      "target" : ""
+    },
+    {
+      "id" : "DR@definition",
+      "source" : "Donor Registration Number",
+      "target" : null
+    },
+    {
+      "id" : "DS",
+      "source" : "Discover Card",
+      "target" : ""
+    },
+    {
+      "id" : "DS@definition",
+      "source" : "Discover Card",
+      "target" : null
+    },
+    {
+      "id" : "DSG",
+      "source" : "Diagnostic Study Group",
+      "target" : null
+    },
+    {
+      "id" : "DSG@definition",
+      "source" : "Unique Identifier that groups several orders that are to be performed together.",
+      "target" : null
+    },
+    {
+      "id" : "EI",
+      "source" : "Employee number",
+      "target" : ""
+    },
+    {
+      "id" : "EI@definition",
+      "source" : "A number that uniquely identifies an employee to an employer.",
+      "target" : null
+    },
+    {
+      "id" : "EN",
+      "source" : "Employer number",
+      "target" : ""
+    },
+    {
+      "id" : "EN@definition",
+      "source" : "Employer number",
+      "target" : null
+    },
+    {
+      "id" : "ESN",
+      "source" : "Staff Enterprise Number",
+      "target" : ""
+    },
+    {
+      "id" : "ESN@definition",
+      "source" : "An identifier that is unique to a staff member within an enterprise (as identified by the Assigning Authority).",
+      "target" : null
+    },
+    {
+      "id" : "ETIN",
+      "source" : "Electronic Transmitter Identification Number",
+      "target" : null
+    },
+    {
+      "id" : "ETIN@definition",
+      "source" : "A unique identifier usually assigned by a health plan or clearinghouse to an organization or provider that electronically transmits healthcare transactions, such as claims, eligibility inquiries, or remittance advices.",
+      "target" : null
+    },
+    {
+      "id" : "FDR",
+      "source" : "Fetal Death Report ID",
+      "target" : ""
+    },
+    {
+      "id" : "FDR@definition",
+      "source" : "The identifier assigned to a fetal death report, and printed on the fetal death report when issued by a jurisdictional vital records office",
+      "target" : null
+    },
+    {
+      "id" : "FDRFN",
+      "source" : "Fetal Death Report File Number",
+      "target" : ""
+    },
+    {
+      "id" : "FDRFN@definition",
+      "source" : "The identifier used within the jurisdictional vital records office file system as an auxiliary means of accessing the record associated with the fetal death report certificate.",
+      "target" : null
+    },
+    {
+      "id" : "FGN",
+      "source" : "Filler Group Number",
+      "target" : null
+    },
+    {
+      "id" : "FGN@definition",
+      "source" : "Unique identifier assigned to a group of orders by the filler application.",
+      "target" : null
+    },
+    {
+      "id" : "FI",
+      "source" : "Facility ID",
+      "target" : ""
+    },
+    {
+      "id" : "FI@definition",
+      "source" : "Facility ID",
+      "target" : null
+    },
+    {
+      "id" : "FILL",
+      "source" : "Filler Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "FILL@definition",
+      "source" : "An identifier for a request where the identifier is issued by the person, or service, that produces the observations or fulfills the request.",
+      "target" : null
+    },
+    {
+      "id" : "GI",
+      "source" : "Guarantor internal identifier",
+      "target" : ""
+    },
+    {
+      "id" : "GI@definition",
+      "source" : "Guarantor internal identifier",
+      "target" : null
+    },
+    {
+      "id" : "GIN",
+      "source" : "Animal Group Identifier (US Official)",
+      "target" : null
+    },
+    {
+      "id" : "GIN@definition",
+      "source" : "Identifier that can be used to unambiguously describe a specific group of animals.",
+      "target" : null
+    },
+    {
+      "id" : "GKV",
+      "source" : "Insured's ID with Public Insurance",
+      "target" : null
+    },
+    {
+      "id" : "GKV@definition",
+      "source" : "Identifier that can be used to unambiguously describe the ID of a patient with a public insurance company.",
+      "target" : null
+    },
+    {
+      "id" : "GL",
+      "source" : "General ledger number",
+      "target" : ""
+    },
+    {
+      "id" : "GL@definition",
+      "source" : "General ledger number",
+      "target" : null
+    },
+    {
+      "id" : "GN",
+      "source" : "Guarantor external  identifier",
+      "target" : ""
+    },
+    {
+      "id" : "GN@definition",
+      "source" : "Guarantor external  identifier",
+      "target" : null
+    },
+    {
+      "id" : "HC",
+      "source" : "Health Card Number",
+      "target" : ""
+    },
+    {
+      "id" : "HC@definition",
+      "source" : "Health Card Number",
+      "target" : null
+    },
+    {
+      "id" : "IND",
+      "source" : "Indigenous/Aboriginal",
+      "target" : ""
+    },
+    {
+      "id" : "IND@definition",
+      "source" : "A number assigned to a member of an indigenous or aboriginal group outside of Canada.",
+      "target" : null
+    },
+    {
+      "id" : "IRISTEM",
+      "source" : "An IRI stem",
+      "target" : null
+    },
+    {
+      "id" : "IRISTEM@definition",
+      "source" : "An IRI string that can be prepended to the code to obtain a concept IRI for RDF applications. This should be a valid, absolute IRI as defined in RFC 3987. See https://hl7.org/fhir/rdf.html#iri-stem for details on how this value may be used.",
+      "target" : null
+    },
+    {
+      "id" : "JHN",
+      "original" : "Jurisdictional health number (Canada)",
+      "source" : "Jurisdictional health number",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHN@definition",
+      "source" : "Jurisdictional health number",
+      "target" : null
+    },
+    {
+      "id" : "KZVA",
+      "source" : "Dentist Office Number",
+      "target" : null
+    },
+    {
+      "id" : "KZVA@definition",
+      "source" : "Identifier that can be used to unambiguously identify the practice of a dentist.",
+      "target" : null
+    },
+    {
+      "id" : "LACSN",
+      "source" : "Laboratory Accession ID",
+      "target" : ""
+    },
+    {
+      "id" : "LACSN@definition",
+      "source" : "A laboratory accession id is used in the laboratory domain.",
+      "target" : null
+    },
+    {
+      "id" : "LANR",
+      "source" : "Lifelong physician number",
+      "target" : ""
+    },
+    {
+      "id" : "LANR@definition",
+      "source" : "Lifelong physician number",
+      "target" : null
+    },
+    {
+      "id" : "LI",
+      "source" : "Labor and industries number",
+      "target" : ""
+    },
+    {
+      "id" : "LI@definition",
+      "source" : "Labor and industries number",
+      "target" : null
+    },
+    {
+      "id" : "L&I",
+      "source" : "Labor and industries number",
+      "target" : null
+    },
+    {
+      "id" : "L&I@definition",
+      "source" : "Labor and industries number.  Note that this was introduced erroneously (with an ampersand in the code value) many years ago.",
+      "target" : null
+    },
+    {
+      "id" : "LN",
+      "source" : "License number",
+      "target" : ""
+    },
+    {
+      "id" : "LN@definition",
+      "source" : "License number",
+      "target" : null
+    },
+    {
+      "id" : "LR",
+      "source" : "Local Registry ID",
+      "target" : ""
+    },
+    {
+      "id" : "LR@definition",
+      "source" : "Local Registry ID",
+      "target" : null
+    },
+    {
+      "id" : "MA",
+      "source" : "Patient Medicaid number",
+      "target" : ""
+    },
+    {
+      "id" : "MA@definition",
+      "source" : "Patient Medicaid number",
+      "target" : null
+    },
+    {
+      "id" : "MB",
+      "source" : "Member Number",
+      "target" : ""
+    },
+    {
+      "id" : "MB@definition",
+      "source" : "An identifier for the insured of an insurance policy (this insured always has a subscriber), usually assigned by the insurance carrier.",
+      "target" : null
+    },
+    {
+      "id" : "MC",
+      "source" : "Patient's Medicare number",
+      "target" : ""
+    },
+    {
+      "id" : "MC@definition",
+      "source" : "Patient's Medicare number",
+      "target" : null
+    },
+    {
+      "id" : "MCD",
+      "source" : "Practitioner Medicaid number",
+      "target" : ""
+    },
+    {
+      "id" : "MCD@definition",
+      "source" : "Practitioner Medicaid number",
+      "target" : null
+    },
+    {
+      "id" : "MCN",
+      "source" : "Microchip Number",
+      "target" : ""
+    },
+    {
+      "id" : "MCN@definition",
+      "source" : "Microchip Number",
+      "target" : null
+    },
+    {
+      "id" : "MCR",
+      "source" : "Practitioner Medicare number",
+      "target" : ""
+    },
+    {
+      "id" : "MCR@definition",
+      "source" : "Practitioner Medicare number",
+      "target" : null
+    },
+    {
+      "id" : "MCT",
+      "source" : "Marriage Certificate",
+      "target" : ""
+    },
+    {
+      "id" : "MCT@definition",
+      "source" : "A number associated with a document identifying the event of a person's marriage.",
+      "target" : null
+    },
+    {
+      "id" : "MD",
+      "source" : "Medical License number",
+      "target" : ""
+    },
+    {
+      "id" : "MD@definition",
+      "source" : "An identifier that is unique to a medical doctor within the jurisdiction of a licensing board.",
+      "target" : null
+    },
+    {
+      "id" : "MI",
+      "source" : "Military ID number",
+      "target" : ""
+    },
+    {
+      "id" : "MI@definition",
+      "source" : "A number assigned to an individual who has had military duty, but is not currently on active duty. The number is assigned by the DOD or Veterans' Affairs (VA).",
+      "target" : null
+    },
+    {
+      "id" : "MR",
+      "source" : "Medical record number",
+      "target" : ""
+    },
+    {
+      "id" : "MR@definition",
+      "source" : "An identifier that is unique to a patient within a set of medical records, not necessarily unique within an application.",
+      "target" : null
+    },
+    {
+      "id" : "MRT",
+      "source" : "Temporary Medical Record Number",
+      "target" : ""
+    },
+    {
+      "id" : "MRT@definition",
+      "source" : "Temporary version of a Medical Record Number",
+      "target" : null
+    },
+    {
+      "id" : "MS",
+      "source" : "MasterCard",
+      "target" : ""
+    },
+    {
+      "id" : "MS@definition",
+      "source" : "MasterCard",
+      "target" : null
+    },
+    {
+      "id" : "NBSNR",
+      "source" : "Secondary physician office number",
+      "target" : ""
+    },
+    {
+      "id" : "NBSNR@definition",
+      "source" : "Secondary physician office number",
+      "target" : null
+    },
+    {
+      "id" : "NCT",
+      "source" : "Naturalization Certificate",
+      "target" : ""
+    },
+    {
+      "id" : "NCT@definition",
+      "source" : "A number associated with a document identifying a person's retention of citizenship in a particular country.",
+      "target" : null
+    },
+    {
+      "id" : "NE",
+      "source" : "National employer identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NE@definition",
+      "source" : "National employer identifier",
+      "target" : null
+    },
+    {
+      "id" : "NH",
+      "source" : "National Health Plan Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NH@definition",
+      "source" : "National Health Plan Identifier",
+      "target" : null
+    },
+    {
+      "id" : "NI",
+      "source" : "National unique individual identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NI@definition",
+      "source" : "National unique individual identifier",
+      "target" : null
+    },
+    {
+      "id" : "NII",
+      "source" : "National Insurance Organization Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NII@definition",
+      "source" : "National Insurance Organization Identifier",
+      "target" : null
+    },
+    {
+      "id" : "NIIH",
+      "source" : "National Insurance Headquarters Organization Identifier",
+      "target" : null
+    },
+    {
+      "id" : "NIIH@definition",
+      "source" : "National Insurance Headquarters Organization Identifier",
+      "target" : null
+    },
+    {
+      "id" : "NIIP",
+      "source" : "National Insurance Payor Identifier (Payor)",
+      "target" : ""
+    },
+    {
+      "id" : "NIIP@definition",
+      "source" : "National Insurance Payor Identifier (Payor)",
+      "target" : null
+    },
+    {
+      "id" : "NNxxx",
+      "source" : "National Person Identifier where the xxx is the ISO table 3166 3-character (alphabetic) country code",
+      "target" : ""
+    },
+    {
+      "id" : "NNxxx@definition",
+      "source" : "National Person Identifier where the xxx is the ISO table 3166 3-character (alphabetic) country code",
+      "target" : null
+    },
+    {
+      "id" : "NP",
+      "source" : "Nurse practitioner number",
+      "target" : ""
+    },
+    {
+      "id" : "NP@definition",
+      "source" : "An identifier that is unique to a nurse practitioner within the jurisdiction of a certifying board.",
+      "target" : null
+    },
+    {
+      "id" : "NPI",
+      "source" : "National provider identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NPI@definition",
+      "source" : "National provider identifier",
+      "target" : null
+    },
+    {
+      "id" : "OBI",
+      "source" : "Observation Instance Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "OBI@definition",
+      "source" : "Unique and persistent identifier for an observation instance",
+      "target" : null
+    },
+    {
+      "id" : "OD",
+      "source" : "Optometrist license number",
+      "target" : ""
+    },
+    {
+      "id" : "OD@definition",
+      "source" : "A number that is unique to an individual optometrist within the jurisdiction of the licensing board.",
+      "target" : null
+    },
+    {
+      "id" : "PA",
+      "source" : "Physician Assistant number",
+      "target" : ""
+    },
+    {
+      "id" : "PA@definition",
+      "source" : "An identifier that is unique to a physician assistant within the jurisdiction of a licensing board",
+      "target" : null
+    },
+    {
+      "id" : "PAYERID",
+      "source" : "Payer Identifier",
+      "target" : null
+    },
+    {
+      "id" : "PAYERID@definition",
+      "source" : "A unique identifier, usually assigned by a health plan or clearinghouse, used in electronic healthcare transactions to designate the specific health insurance company or plan that is the recipient or sender of the transaction.",
+      "target" : null
+    },
+    {
+      "id" : "PC",
+      "source" : "Parole Card",
+      "target" : ""
+    },
+    {
+      "id" : "PC@definition",
+      "source" : "A number identifying a person on parole.",
+      "target" : null
+    },
+    {
+      "id" : "PCN",
+      "source" : "Penitentiary/correctional institution Number",
+      "target" : ""
+    },
+    {
+      "id" : "PCN@definition",
+      "source" : "A number assigned to individual who is incarcerated.",
+      "target" : null
+    },
+    {
+      "id" : "PE",
+      "source" : "Living Subject Enterprise Number",
+      "target" : ""
+    },
+    {
+      "id" : "PE@definition",
+      "source" : "An identifier that is unique to a living subject within an enterprise (as identified by the Assigning Authority).",
+      "target" : null
+    },
+    {
+      "id" : "PEN",
+      "source" : "Pension Number",
+      "target" : ""
+    },
+    {
+      "id" : "PEN@definition",
+      "source" : "Pension Number",
+      "target" : null
+    },
+    {
+      "id" : "PGN",
+      "source" : "Placer Group Number",
+      "target" : null
+    },
+    {
+      "id" : "PGN@definition",
+      "source" : "Unique identifier assigned to a group of orders by the placer application.",
+      "target" : null
+    },
+    {
+      "id" : "PHC",
+      "source" : "Public Health Case Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "PHC@definition",
+      "source" : "Identifier assigned to a person during a case investigation as part of a public health event",
+      "target" : null
+    },
+    {
+      "id" : "PHE",
+      "source" : "Public Health Event Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "PHE@definition",
+      "source" : "Identifier assigned to an event of interest to public health",
+      "target" : null
+    },
+    {
+      "id" : "PHO",
+      "source" : "Public Health Official ID",
+      "target" : ""
+    },
+    {
+      "id" : "PHO@definition",
+      "source" : "An identifier for a person working at a public health agency (PHA),  assigned or issued by the agency",
+      "target" : null
+    },
+    {
+      "id" : "PI",
+      "source" : "Patient internal identifier",
+      "target" : ""
+    },
+    {
+      "id" : "PI@definition",
+      "source" : "A number that is unique to a patient within an Assigning Authority.",
+      "target" : null
+    },
+    {
+      "id" : "PIN",
+      "source" : "Premises Identifier Number (US Official)",
+      "target" : null
+    },
+    {
+      "id" : "PIN@definition",
+      "source" : "Identifier that uniquely identifies a geographic location in the US.",
+      "target" : null
+    },
+    {
+      "id" : "PKV",
+      "source" : "Insured's ID with Private Insurance",
+      "target" : null
+    },
+    {
+      "id" : "PKV@definition",
+      "source" : "Identifier that can be used to unambiguously describe the ID of a patient with a private insurance company.",
+      "target" : null
+    },
+    {
+      "id" : "PLAC",
+      "source" : "Placer Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "PLAC@definition",
+      "source" : "An identifier for a request where the identifier is issued by the person or service making the request.",
+      "target" : null
+    },
+    {
+      "id" : "PN",
+      "source" : "Person number",
+      "target" : ""
+    },
+    {
+      "id" : "PN@definition",
+      "source" : "A number that is unique to a living subject within an Assigning Authority.",
+      "target" : null
+    },
+    {
+      "id" : "PNT",
+      "source" : "Temporary Living Subject Number",
+      "target" : ""
+    },
+    {
+      "id" : "PNT@definition",
+      "source" : "Temporary version of a Living Subject Number.",
+      "target" : null
+    },
+    {
+      "id" : "PPIN",
+      "source" : "Medicare/CMS Performing Provider Identification Number",
+      "target" : ""
+    },
+    {
+      "id" : "PPIN@definition",
+      "source" : "Medicare/CMS Performing Provider Identification Number",
+      "target" : null
+    },
+    {
+      "id" : "PPN",
+      "source" : "Passport number",
+      "target" : ""
+    },
+    {
+      "id" : "PPN@definition",
+      "source" : "A unique number assigned to the document affirming that a person is a citizen of the country.",
+      "target" : null
+    },
+    {
+      "id" : "PRC",
+      "source" : "Permanent Resident Card Number",
+      "target" : ""
+    },
+    {
+      "id" : "PRC@definition",
+      "source" : "Permanent Resident Card Number",
+      "target" : null
+    },
+    {
+      "id" : "PRN",
+      "source" : "Provider number",
+      "target" : ""
+    },
+    {
+      "id" : "PRN@definition",
+      "source" : "A number that is unique to an individual provider, a provider group or an organization within an Assigning Authority.",
+      "target" : null
+    },
+    {
+      "id" : "PT",
+      "source" : "Patient external identifier",
+      "target" : ""
+    },
+    {
+      "id" : "PT@definition",
+      "source" : "Patient external identifier",
+      "target" : null
+    },
+    {
+      "id" : "QA",
+      "source" : "QA number",
+      "target" : ""
+    },
+    {
+      "id" : "QA@definition",
+      "source" : "QA number",
+      "target" : null
+    },
+    {
+      "id" : "RI",
+      "source" : "Resource identifier",
+      "target" : ""
+    },
+    {
+      "id" : "RI@definition",
+      "source" : "A generalized resource identifier.",
+      "target" : null
+    },
+    {
+      "id" : "RN",
+      "source" : "Registered Nurse Number",
+      "target" : ""
+    },
+    {
+      "id" : "RN@definition",
+      "source" : "An identifier that is unique to a registered nurse within the jurisdiction of the licensing board.",
+      "target" : null
+    },
+    {
+      "id" : "RPH",
+      "source" : "Pharmacist license number",
+      "target" : ""
+    },
+    {
+      "id" : "RPH@definition",
+      "source" : "An identifier that is unique to a pharmacist within the jurisdiction of the licensing board.",
+      "target" : null
+    },
+    {
+      "id" : "RR",
+      "source" : "Railroad Retirement number",
+      "target" : ""
+    },
+    {
+      "id" : "RR@definition",
+      "source" : "An identifier for an individual enrolled with the Railroad Retirement Administration.  Analogous to, but distinct from, a Social Security Number",
+      "target" : null
+    },
+    {
+      "id" : "RRI",
+      "source" : "Regional registry ID",
+      "target" : ""
+    },
+    {
+      "id" : "RRI@definition",
+      "source" : "Regional registry ID",
+      "target" : null
+    },
+    {
+      "id" : "RRP",
+      "source" : "Railroad Retirement Provider",
+      "target" : ""
+    },
+    {
+      "id" : "RRP@definition",
+      "source" : "Railroad Retirement Provider",
+      "target" : null
+    },
+    {
+      "id" : "SAMN",
+      "source" : "SAMN# accession Number",
+      "target" : null
+    },
+    {
+      "id" : "SAMN@definition",
+      "source" : "The accession number for the BioSample data repository at the National Center for Biotechnology Information (NCBI)",
+      "target" : null
+    },
+    {
+      "id" : "SB",
+      "source" : "Social Beneficiary Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "SB@definition",
+      "source" : "An identifier issued by a governmental organization to a person to identify the person should they apply for or receive social services and/or benefits",
+      "target" : null
+    },
+    {
+      "id" : "SID",
+      "source" : "Specimen ID",
+      "target" : ""
+    },
+    {
+      "id" : "SID@definition",
+      "source" : "Identifier for a specimen.",
+      "target" : null
+    },
+    {
+      "id" : "SL",
+      "source" : "State license",
+      "target" : ""
+    },
+    {
+      "id" : "SL@definition",
+      "source" : "State license",
+      "target" : null
+    },
+    {
+      "id" : "SN",
+      "source" : "Subscriber Number",
+      "target" : ""
+    },
+    {
+      "id" : "SN@definition",
+      "source" : "An identifier for a subscriber of an insurance policy which is unique for, and usually assigned by, the insurance carrier.",
+      "target" : null
+    },
+    {
+      "id" : "SNBSN",
+      "source" : "State assigned NDBS card Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "SNBSN@definition",
+      "source" : "The identifier on a Newborn Screening Dried Bloodspot (NDBS) card that is assigned by the state which provided the sample collection cards and to whom this information must be reported",
+      "target" : null
+    },
+    {
+      "id" : "SNO",
+      "source" : "Serial Number",
+      "target" : ""
+    },
+    {
+      "id" : "SNO@definition",
+      "source" : "An identifier affixed to an item by the manufacturer when it is first made, where each item has a different identifier.",
+      "target" : null
+    },
+    {
+      "id" : "SP",
+      "source" : "Study Permit",
+      "target" : ""
+    },
+    {
+      "id" : "SP@definition",
+      "source" : "A number associated with a permit identifying a person who is a resident of a jurisdiction for the purpose of education.",
+      "target" : null
+    },
+    {
+      "id" : "SR",
+      "source" : "State registry ID",
+      "target" : ""
+    },
+    {
+      "id" : "SR@definition",
+      "source" : "State registry ID",
+      "target" : null
+    },
+    {
+      "id" : "SRX",
+      "source" : "SRA Accession number",
+      "target" : null
+    },
+    {
+      "id" : "SRX@definition",
+      "source" : "The accession number generated by the Sequence Read Archive (SRA) at the National Center for Biotechnology Information (NCBI) when sequence data are uploaded to NCBI.",
+      "target" : null
+    },
+    {
+      "id" : "SS",
+      "source" : "Social Security number",
+      "target" : ""
+    },
+    {
+      "id" : "SS@definition",
+      "source" : "Social Security number",
+      "target" : null
+    },
+    {
+      "id" : "STN",
+      "source" : "Shipment Tracking Number",
+      "target" : ""
+    },
+    {
+      "id" : "STN@definition",
+      "source" : "Identifier assigned to a package being shipped",
+      "target" : null
+    },
+    {
+      "id" : "TAX",
+      "source" : "Tax ID number",
+      "target" : ""
+    },
+    {
+      "id" : "TAX@definition",
+      "source" : "Tax ID number",
+      "target" : null
+    },
+    {
+      "id" : "TN",
+      "source" : "Treaty Number/ (Canada)",
+      "target" : ""
+    },
+    {
+      "id" : "TN@definition",
+      "source" : "A number assigned to a member of an indigenous group in Canada.",
+      "target" : null
+    },
+    {
+      "id" : "TPR",
+      "source" : "Temporary Permanent Resident (Canada)",
+      "target" : ""
+    },
+    {
+      "id" : "TPR@definition",
+      "source" : "A number associated with a document identifying a person's temporary permanent resident status.",
+      "target" : null
+    },
+    {
+      "id" : "TRL",
+      "source" : "Training License Number",
+      "target" : ""
+    },
+    {
+      "id" : "TRL@definition",
+      "source" : "The license number used during training.",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Unspecified identifier",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Unspecified identifier",
+      "target" : null
+    },
+    {
+      "id" : "UDI",
+      "source" : "Universal Device Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "UDI@definition",
+      "source" : "An identifier assigned to a device using the Unique Device Identification framework as defined by IMDRF (http://imdrf.org).",
+      "target" : null
+    },
+    {
+      "id" : "UCID",
+      "source" : "Unique Claim Identifier",
+      "target" : null
+    },
+    {
+      "id" : "UCID@definition",
+      "source" : "A unique identifier assigned by a payer for a claim received from a provider or subscriber.",
+      "target" : null
+    },
+    {
+      "id" : "UMB",
+      "source" : "Unique Product-independent Payer Person Identifier",
+      "target" : null
+    },
+    {
+      "id" : "UMB@definition",
+      "source" : "A unique identifier assigned to an individual by a payer that remains consistent regardless of the individual's role (e.g., subscriber, dependent) or the specific product(s) they are enrolled in with that payer.",
+      "target" : null
+    },
+    {
+      "id" : "UPIN",
+      "source" : "Medicare/CMS (formerly HCFA)'s Universal Physician Identification numbers",
+      "target" : ""
+    },
+    {
+      "id" : "UPIN@definition",
+      "source" : "An identifier for a provider within the CMS/Medicare program.  A globally unique identifier for the provider in the Medicare program.",
+      "target" : null
+    },
+    {
+      "id" : "USID",
+      "source" : "Unique Specimen ID",
+      "target" : ""
+    },
+    {
+      "id" : "USID@definition",
+      "source" : "A unique identifier for a specimen.",
+      "target" : null
+    },
+    {
+      "id" : "VN",
+      "source" : "Visit number",
+      "target" : ""
+    },
+    {
+      "id" : "VN@definition",
+      "source" : "Visit number",
+      "target" : null
+    },
+    {
+      "id" : "VP",
+      "source" : "Visitor Permit",
+      "target" : ""
+    },
+    {
+      "id" : "VP@definition",
+      "source" : "A number associated with a document identifying a person as a visitor of a jurisdiction or country.",
+      "target" : null
+    },
+    {
+      "id" : "VS",
+      "source" : "VISA",
+      "target" : ""
+    },
+    {
+      "id" : "VS@definition",
+      "source" : "VISA",
+      "target" : null
+    },
+    {
+      "id" : "WC",
+      "source" : "WIC identifier",
+      "target" : ""
+    },
+    {
+      "id" : "WC@definition",
+      "source" : "WIC identifier",
+      "target" : null
+    },
+    {
+      "id" : "WCN",
+      "source" : "Workers' Comp Number",
+      "target" : ""
+    },
+    {
+      "id" : "WCN@definition",
+      "source" : "Workers' Comp Number",
+      "target" : null
+    },
+    {
+      "id" : "WP",
+      "source" : "Work Permit",
+      "target" : ""
+    },
+    {
+      "id" : "WP@definition",
+      "source" : "A number associated with a permit for a person who is granted permission to work in a country for a specified time period.",
+      "target" : null
+    },
+    {
+      "id" : "XV",
+      "source" : "Health Plan Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "XV@definition",
+      "source" : "National unique health plan identifier required by the US Department of Health and Human Services, Centers for Medicare and Medicaid Services (CMS) in the US Realm.",
+      "target" : null
+    },
+    {
+      "id" : "XX",
+      "source" : "Organization identifier",
+      "target" : ""
+    },
+    {
+      "id" : "XX@definition",
+      "source" : "Organization identifier",
+      "target" : null
+    },
+    {
+      "id" : "ZANR",
+      "source" : "Dentist Identifier",
+      "target" : null
+    },
+    {
+      "id" : "ZANR@definition",
+      "source" : "Identifier that can be used to unambiguously describe the ID of a dentist.",
+      "target" : null
+    },
+    {
+      "id" : "!!ACSN@codesystem-concept-comments",
+      "source" : "Accession Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "!!AM@codesystem-concept-comments",
+      "source" : "Deprecated and replaced by BC in v 2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AMA@codesystem-concept-comments",
+      "source" : "A physician identifier assigned by the AMA.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AN@codesystem-concept-comments",
+      "source" : "An identifier that is unique to an account.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ANC@codesystem-concept-comments",
+      "source" : "Class: Financial\\r\\nA more precise definition of an account number: sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.\\r\\nKreditorenkontonummer",
+      "target" : ""
+    },
+    {
+      "id" : "!!AND@codesystem-concept-comments",
+      "source" : "Class: Financial\\r\\nA more precise definition of an account number: sometimes two distinct account numbers must be transmitted in the same message, one as the creditor, the other as the debitor.\\r\\nDebitorenkontonummer",
+      "target" : ""
+    },
+    {
+      "id" : "!!ANON@codesystem-concept-comments",
+      "source" : "An identifier for a living subject whose real identity is protected or suppressed\\r\\nJustification: For public health reporting purposes, anonymous identifiers are occasionally used for protecting patient identity in reporting certain results. For instance, a state health department may choose to use a scheme for generating an anonymous identifier for reporting a patient that has had a positive human immunodeficiency virus antibody test. Anonymous identifiers can be used in PID 3 by replacing the medical record number or other non-anonymous identifier. The assigning authority for an anonymous identifier would be the state/local health department.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ANT@codesystem-concept-comments",
+      "source" : "Class: Financial\\r\\nTemporary version of an Account Number.\\r\\nUse Case: An ancillary system that does not normally assign account numbers is the first time to register a patient. This ancillary system will generate a temporary account number that will only be used until an official account number is assigned.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APRN@codesystem-concept-comments",
+      "source" : "An identifier that is unique to an advanced practice registered nurse within the jurisdiction of a certifying board",
+      "target" : ""
+    },
+    {
+      "id" : "!!ASID@codesystem-concept-comments",
+      "source" : "A unique identifier for the ancestor specimen. All child, grandchild, etc. specimens of the ancestor specimen share the same Ancestor Specimen ID.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BA@codesystem-concept-comments",
+      "source" : "Class: Financial",
+      "target" : ""
+    },
+    {
+      "id" : "!!BC@codesystem-concept-comments",
+      "source" : "Class: Financial\\r\\nAn identifier that is unique to a person's bank card. Replaces AM, DI, DS, MS, and VS beginning in v 2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BCT@codesystem-concept-comments",
+      "source" : "A number associated with a document identifying the event of a person's birth.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BR@codesystem-concept-comments",
+      "source" : "An identifier unique within the Assigning Authority that is the official legal record of a person's birth.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSNR@codesystem-concept-comments",
+      "source" : "Betriebsstättennummer - for use in the German realm.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC@codesystem-concept-comments",
+      "source" : "Class: Financial\\r\\nUse Case: needed especially for transmitting information about invoices.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONM@codesystem-concept-comments",
+      "source" : "A number associated with a document identifying a person's legal change of name.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CZ@codesystem-concept-comments",
+      "source" : "A number assigned by a person's country of residence to identify a person's citizenship.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DDS@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a dentist within the jurisdiction of the licensing board",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEA@codesystem-concept-comments",
+      "source" : "An identifier for an individual or organization relative to controlled substance regulation and transactions.\\r\\nUse case: This is a registration number that identifies an individual or organization relative to controlled substance regulation and transactions. \\r\\nA DEA number has a very precise and widely accepted meaning within the United States. Surprisingly, the US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital’s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Identifier Type is necessary in addition to DEA as an Assigning Authority.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DFN@codesystem-concept-comments",
+      "source" : "An identifier issued to a health care provider authorizing the person to write drug orders\\r\\nUse Case: A nurse practitioner has authorization to furnish or prescribe pharmaceutical substances; this identifier is in component 1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DI@codesystem-concept-comments",
+      "source" : "Deprecated and replaced by BC in v 2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DO@codesystem-concept-comments",
+      "source" : "An identifier that is unique to an osteopath within the jurisdiction of a licensing board.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DP@codesystem-concept-comments",
+      "source" : "A number assigned to a diplomatic passport.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DPM@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a podiatrist within the jurisdiction of the licensing board.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DS@codesystem-concept-comments",
+      "source" : "Deprecated and replaced by BC in v 2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EI@codesystem-concept-comments",
+      "source" : "A number that uniquely identifies an employee to an employer.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ESN@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a staff member within an enterprise (as identified by the Assigning Authority).",
+      "target" : ""
+    },
+    {
+      "id" : "!!GI@codesystem-concept-comments",
+      "source" : "Class: Financial",
+      "target" : ""
+    },
+    {
+      "id" : "!!GL@codesystem-concept-comments",
+      "source" : "Class: Financial",
+      "target" : ""
+    },
+    {
+      "id" : "!!GN@codesystem-concept-comments",
+      "source" : "Class: Financial",
+      "target" : ""
+    },
+    {
+      "id" : "!!IND@codesystem-concept-comments",
+      "source" : "A number assigned to a member of an indigenous or aboriginal group outside of Canada.",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHN@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\n2 uses: a) UK jurisdictional CHI number; b) Canadian provincial health card number:",
+      "target" : ""
+    },
+    {
+      "id" : "!!LACSN@codesystem-concept-comments",
+      "source" : "A laboratory accession id is used in the laboratory domain. The concept of accession is used in other domains such as radiology, so the LACSN is used to distinguish a lab accession id from an radiology accession id",
+      "target" : ""
+    },
+    {
+      "id" : "!!LANR@codesystem-concept-comments",
+      "source" : "Lebenslange Arztnummer - for use in German realm.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MA@codesystem-concept-comments",
+      "source" : "Class: Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "!!MB@codesystem-concept-comments",
+      "source" : "An identifier for the insured of an insurance policy (this insured always has a subscriber), usually assigned by the insurance carrier.\\r\\nUse Case: Person is covered by an insurance policy. This person may or may not be the subscriber of the policy.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MC@codesystem-concept-comments",
+      "source" : "Class: Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "!!MCD@codesystem-concept-comments",
+      "source" : "Class: Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "!!MCR@codesystem-concept-comments",
+      "source" : "Class: Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "!!MCT@codesystem-concept-comments",
+      "source" : "A number associated with a document identifying the event of a person's marriage.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MD@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a medical doctor within the jurisdiction of a licensing board.\\r\\nUse Case: These license numbers are sometimes used as identifiers. In some states, the same authority issues all three identifiers, e.g., medical, osteopathic, and physician assistant licenses all issued by one state medical board. For this case, the CX data type requires distinct identifier types to accurately interpret component 1. Additionally, the distinction among these license types is critical in most health care settings (this is not to convey full licensing information, which requires a segment to support all related attributes).",
+      "target" : ""
+    },
+    {
+      "id" : "!!MI@codesystem-concept-comments",
+      "source" : "A number assigned to an individual who has had military duty, but is not currently on active duty. The number is assigned by the DOD or Veterans' Affairs (VA).",
+      "target" : ""
+    },
+    {
+      "id" : "!!MR@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a patient within a set of medical records, not necessarily unique within an application.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MRT@codesystem-concept-comments",
+      "source" : "Temporary version of a Medical Record Number\\r\\nUse Case: An ancillary system that does not normally assign medical record numbers is the first time to register a patient. This ancillary system will generate a temporary medical record number that will only be used until an official medical record number is assigned.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MS@codesystem-concept-comments",
+      "source" : "Deprecated and replaced by BC in v 2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NBSNR@codesystem-concept-comments",
+      "source" : "Nebenbetriebsstättennummer - for use in the German realm.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NCT@codesystem-concept-comments",
+      "source" : "A number associated with a document identifying a person's retention of citizenship in a particular country.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NE@codesystem-concept-comments",
+      "source" : "In the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NH@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nUsed for the UK NHS national identifier.\\r\\nIn the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NI@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nIn the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NII@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nIn Germany a national identifier for an insurance company. It is printed on the insurance card (health card). It is not to be confused with the health card number itself.\\r\\nKrankenkassen-ID der KV-Karte",
+      "target" : ""
+    },
+    {
+      "id" : "!!NIIP@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nIn Germany the insurance identifier addressed as the payor.\\r\\nKrankenkassen-ID des Rechnungsempfängers\\r\\nUse case: a subdivision issues the card with their identifier, but the main division is going to pay the invoices.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NP@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a nurse practitioner within the jurisdiction of a certifying board.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NPI@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nIn the US, the Assigning Authority for this value is typically CMS, but it may be used by all providers and insurance companies in HIPAA related transactions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OD@codesystem-concept-comments",
+      "source" : "A number that is unique to an individual optometrist within the jurisdiction of the licensing board.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PA@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a physician assistant within the jurisdiction of a licensing board",
+      "target" : ""
+    },
+    {
+      "id" : "!!PC@codesystem-concept-comments",
+      "source" : "A number identifying a person on parole.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCN@codesystem-concept-comments",
+      "source" : "A number assigned to individual who is incarcerated.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PE@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a living subject within an enterprise (as identified by the Assigning Authority).",
+      "target" : ""
+    },
+    {
+      "id" : "!!PI@codesystem-concept-comments",
+      "source" : "A number that is unique to a patient within an Assigning Authority.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PN@codesystem-concept-comments",
+      "source" : "A number that is unique to a living subject within an Assigning Authority.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PNT@codesystem-concept-comments",
+      "source" : "Temporary version of a Lining Subject Number.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPIN@codesystem-concept-comments",
+      "source" : "Class:  Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPN@codesystem-concept-comments",
+      "source" : "A unique number assigned to the document affirming that a person is a citizen of the country. In the US this number is issued only by the State Department.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRN@codesystem-concept-comments",
+      "source" : "A number that is unique to an individual provider, a provider group or an organization within an Assigning Authority.\\r\\nUse case: This allows PRN to represent either an individual (a nurse) or a group/organization (orthopedic surgery team).",
+      "target" : ""
+    },
+    {
+      "id" : "!!RI@codesystem-concept-comments",
+      "source" : "A generalized resource identifier.\\r\\nUse Case: An identifier type is needed to accommodate what are commonly known as resources. The resources can include human (e.g. a respiratory therapist), non-human (e.g., a companion animal), inanimate object (e.g., an exam room), organization (e.g., diabetic education class) or any other physical or logical entity.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RN@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a registered nurse within the jurisdiction of the licensing board.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPH@codesystem-concept-comments",
+      "source" : "An identifier that is unique to a pharmacist within the jurisdiction of the licensing board.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RR@codesystem-concept-comments",
+      "source" : "An identifier for an individual enrolled with the Railroad Retirement Administration.  Analogous to, but distinct from, a Social Security Number",
+      "target" : ""
+    },
+    {
+      "id" : "!!RRP@codesystem-concept-comments",
+      "source" : "Class:  Insurance",
+      "target" : ""
+    },
+    {
+      "id" : "!!SID@codesystem-concept-comments",
+      "source" : "Identifier for a specimen. Used when it is not known if the specimen ID is a unique specimen ID (USID) or an ancestor ID (ASID).",
+      "target" : ""
+    },
+    {
+      "id" : "!!SN@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nAn identifier for a subscriber of an insurance policy which is unique for, and usually assigned by, the insurance carrier.\\r\\nUse Case: A person is the subscriber of an insurance policy. The person’s family may be plan members, but are not the subscriber.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SP@codesystem-concept-comments",
+      "source" : "A number associated with a permit identifying a person who is a resident of a jurisdiction for the purpose of education.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TN@codesystem-concept-comments",
+      "source" : "A number assigned to a member of an indigenous group in Canada.\\r\\nUse Case: First Nation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPR@codesystem-concept-comments",
+      "source" : "A number associated with a document identifying a person's temporary permanent resident status.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UPIN@codesystem-concept-comments",
+      "source" : "Class: Insurance\\r\\nAn identifier for a provider within the CMS/Medicare program.  A globally unique identifier for the provider in the Medicare program.",
+      "target" : ""
+    },
+    {
+      "id" : "!!USID@codesystem-concept-comments",
+      "source" : "A unique identifier for a specimen.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VP@codesystem-concept-comments",
+      "source" : "A number associated with a document identifying a person as a visitor of a jurisdiction or country.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VS@codesystem-concept-comments",
+      "source" : "Deprecated and replaced by BC in v 2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WP@codesystem-concept-comments",
+      "source" : "A number associated with a permit for a person who is granted permission to work in a country for a specified time period.",
+      "target" : ""
+    }]
+  }]
+}

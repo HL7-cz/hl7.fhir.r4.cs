@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: E1
+msgctxt "E1"
+msgid "exclusive try once"
+msgstr ""
+
+#: E1@definition
+msgctxt "E1@definition"
+msgid "The pre-condition associated with the branch is evaluated once and if true the branch may be entered. All other exclusive branches compete with each other and only one will be selected. This implements a COND, IF and CASE conditionals, or \"XOR-split.\" The order in which the branches are considered may be specified in the priorityNumber attribute."
+msgstr ""
+
+#: EW
+msgctxt "EW"
+msgid "exclusive wait"
+msgstr ""
+
+#: EW@definition
+msgctxt "EW@definition"
+msgid "A branch is selected as soon as the pre-condition associated with the branch evaluates to true.  If the condition is false, the branch may be entered later, when the condition turns true.  All other exclusive branches compete with each other and only one will be selected.  Each waiting branch executes in parallel with the default join code wait  (see below). The order in which the branches are considered may be specified in the Service_relationship.priority_nmb."
+msgstr ""
+
+#: I1
+msgctxt "I1"
+msgid "inclusive try once"
+msgstr ""
+
+#: I1@definition
+msgctxt "I1@definition"
+msgid "A branch is executed if its associated preconditions permit. If associated preconditions do not permit, the branch is dropped.  Inclusive branches are not suppressed and do not suppress other branches."
+msgstr ""
+
+#: IW
+msgctxt "IW"
+msgid "inclusive wait"
+msgstr ""
+
+#: IW@definition
+msgctxt "IW@definition"
+msgid "A branch is executed as soon as its associated conditions permit.  If the condition is false, the branch may be entered later, when the condition turns true.  Inclusive branches are not suppressed and do not suppress other branches.  Each waiting branch executes in parallel with the default join code wait  (see below)."
+msgstr ""

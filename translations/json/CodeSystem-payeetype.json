@@ -1,0 +1,54 @@
+{
+  "id" : "CodeSystem-payeetype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "subscriber",
+      "source" : "Subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "subscriber@definition",
+      "source" : "The subscriber (policy holder) will be reimbursed.",
+      "target" : ""
+    },
+    {
+      "id" : "provider",
+      "source" : "Provider",
+      "target" : ""
+    },
+    {
+      "id" : "provider@definition",
+      "source" : "Any benefit payable will be paid to the provider (Assignment of Benefit).",
+      "target" : ""
+    },
+    {
+      "id" : "beneficiary",
+      "source" : "Beneficiary",
+      "target" : null
+    },
+    {
+      "id" : "beneficiary@definition",
+      "source" : "The beneficiary (patient) will be reimbursed.",
+      "target" : null
+    },
+    {
+      "id" : "other",
+      "original" : "Provider",
+      "source" : "Other",
+      "target" : "!!"
+    },
+    {
+      "id" : "other@definition",
+      "original" : "Any benefit payable will be paid to a third party such as a guarrantor.",
+      "source" : "Any benefit payable will be paid to a third party such as a guarantor.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!other@definition",
+      "source" : "Any benefit payable will be paid to a third party such as a guarrantor.",
+      "target" : ""
+    }]
+  }]
+}

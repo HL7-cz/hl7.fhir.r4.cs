@@ -1,0 +1,184 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-statistic-type" original="Resource CodeSystem-statistic-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-statistic-type" resname="absolute-MedianDiff">
+        <source>Absolute Median Difference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="absolute-MedianDiff@definition">
+        <source>Computed by forming the difference between two medians.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C25463">
+        <source>Count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C25463@definition">
+        <source>The number or amount of something.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000301">
+        <source>Covariance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000301@definition">
+        <source>The strength of correlation between a set (2 or more) of random variables. The covariance is obtained by forming: cov(x,y)=e([x-e(x)][y-e(y)] where e(x), e(y) is the expected value (mean) of variable x and y respectively. Covariance is symmetric so cov(x,y)=cov(y,x). The covariance is usefull when looking at the variance of the sum of the 2 random variables since: var(x+y) = var(x) +var(y) +2cov(x,y) the covariance cov(x,y) is used to obtain the coefficient of correlation cor(x,y) by normalizing (dividing) cov(x,y) but the product of the standard deviations of x and y.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="predictedRisk">
+        <source>Predicted Risk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="predictedRisk@definition">
+        <source>A special use case where the proportion is derived from a formula rather than derived from summary evidence.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="descriptive">
+        <source>Descriptive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="descriptive@definition">
+        <source>Descriptive measure reported as narrative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C93150">
+        <source>Hazard Ratio</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C93150@definition">
+        <source>A measure of how often a particular event happens in one group compared to how often it happens in another group, over time. In cancer research, hazard ratios are often used in clinical trials to measure survival at any point in time in a group of patients who have been given a specific treatment compared to a control group given another treatment or a placebo. A hazard ratio of one means that there is no difference in survival between the two groups. A hazard ratio of greater than one or less than one means that survival was better in one of the groups.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C16726">
+        <source>Incidence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C16726@definition">
+        <source>The relative frequency of occurrence of something.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="rate-ratio">
+        <source>Incidence Rate Ratio</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="rate-ratio@definition">
+        <source>A type of relative effect estimate that compares rates over time (eg events per person-years).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C25564">
+        <source>Maximum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C25564@definition">
+        <source>The largest possible quantity or degree.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C53319">
+        <source>Mean</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C53319@definition">
+        <source>The sum of a set of values divided by the number of values in the set.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000457">
+        <source>Mean Difference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000457@definition">
+        <source>The mean difference, or difference in means, measures the absolute difference between the mean value in two different groups.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C28007">
+        <source>Median</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C28007@definition">
+        <source>The value which has an equal number of values greater and less than it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C25570">
+        <source>Minimum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C25570@definition">
+        <source>The smallest possible quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C16932">
+        <source>Odds Ratio</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C16932@definition">
+        <source>The ratio of the odds of an event occurring in one group to the odds of it occurring in another group, or to a sample-based estimate of that ratio.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C65172">
+        <source>Pearson Correlation Coefficient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C65172@definition">
+        <source>A measure of the correlation of two variables X and Y measured on the same object or organism, that is, a measure of the tendency of the variables to increase or decrease together. It is defined as the sum of the products of the standard scores of the two measures divided by the degrees of freedom.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C17010">
+        <source>Prevalence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C17010@definition">
+        <source>The ratio (for a given time period) of the number of occurrences of a disease or event to the number of units at risk in the population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C44256">
+        <source>Proportion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C44256@definition">
+        <source>Quotient of quantities of the same kind for different components within the same system. [Use for univariate outcomes within an individual.].</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000565">
+        <source>Regression Coefficient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000565@definition">
+        <source>Generated by a type of data transformation called a regression, which aims to model a response variable by expression the predictor variables as part of a function where variable terms are modified by a number. A regression coefficient is one such number.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C93152">
+        <source>Relative Risk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C93152@definition">
+        <source>A measure of the risk of a certain event happening in one group compared to the risk of the same event happening in another group. In cancer research, risk ratios are used in prospective (forward looking) studies, such as cohort studies and clinical trials. A risk ratio of one means there is no difference between two groups in terms of their risk of cancer, based on whether or not they were exposed to a certain substance or factor, or how they responded to two treatments being compared. A risk ratio of greater than one or of less than one usually means that being exposed to a certain substance or factor either increases (risk ratio greater than one) or decreases (risk ratio less than one) the risk of cancer, or that the treatments being compared do not have the same effects.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000424">
+        <source>Risk Difference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000424@definition">
+        <source>Difference between the observed risks (proportions of individuals with the outcome of interest) in the two groups. The risk difference is straightforward to interpret: it describes the actual difference in the observed risk of events between experimental and control interventions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C65171">
+        <source>Spearman Rank-Order Correlation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="C65171@definition">
+        <source>A distribution-free analog of correlation analysis. Like regression, it can be applied to compare two independent random variables, each at several levels (which may be discrete or continuous). Unlike regression, Spearman's rank correlation works on ranked (relative) data, rather than directly on the data itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000100">
+        <source>Standardized Mean Difference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-type" resname="0000100@definition">
+        <source>Computed by forming the difference between two means, divided by an estimate of the within-group standard deviation. It is used to provide an estimatation of the effect size between two treatments when the predictor (independent variable) is categorical and the response(dependent) variable is continuous.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

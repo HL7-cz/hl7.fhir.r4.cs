@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-risk-probability",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "negligible",
+      "source" : "Negligible likelihood",
+      "target" : ""
+    },
+    {
+      "id" : "negligible@definition",
+      "source" : "The specified outcome is exceptionally unlikely.",
+      "target" : ""
+    },
+    {
+      "id" : "low",
+      "source" : "Low likelihood",
+      "target" : ""
+    },
+    {
+      "id" : "low@definition",
+      "source" : "The specified outcome is possible but unlikely.",
+      "target" : ""
+    },
+    {
+      "id" : "moderate",
+      "source" : "Moderate likelihood",
+      "target" : ""
+    },
+    {
+      "id" : "moderate@definition",
+      "source" : "The specified outcome has a reasonable likelihood of occurrence.",
+      "target" : ""
+    },
+    {
+      "id" : "high",
+      "source" : "High likelihood",
+      "target" : ""
+    },
+    {
+      "id" : "high@definition",
+      "source" : "The specified outcome is more likely to occur than not.",
+      "target" : ""
+    },
+    {
+      "id" : "certain",
+      "source" : "Certain",
+      "target" : ""
+    },
+    {
+      "id" : "certain@definition",
+      "source" : "The specified outcome is effectively guaranteed.",
+      "target" : ""
+    }]
+  }]
+}

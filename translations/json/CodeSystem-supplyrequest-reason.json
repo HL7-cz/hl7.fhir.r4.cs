@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-supplyrequest-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "patient-care",
+      "source" : "Patient Care",
+      "target" : ""
+    },
+    {
+      "id" : "patient-care@definition",
+      "source" : "The supply has been requested for use in direct patient care.",
+      "target" : ""
+    },
+    {
+      "id" : "ward-stock",
+      "source" : "Ward Stock",
+      "target" : ""
+    },
+    {
+      "id" : "ward-stock@definition",
+      "source" : "The supply has been requested for creating or replenishing ward stock.",
+      "target" : ""
+    }]
+  }]
+}

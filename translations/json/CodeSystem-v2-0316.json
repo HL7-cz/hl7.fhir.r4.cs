@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-v2-0316",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Y",
+      "source" : "Yes, patient is a documented donor and documentation is on file",
+      "target" : ""
+    },
+    {
+      "id" : "Y@definition",
+      "source" : "Yes, patient is a documented donor and documentation is on file",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Yes, patient is a documented donor, but documentation is not on file",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Yes, patient is a documented donor, but documentation is not on file",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "No, patient has not agreed to be a donor",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No, patient has not agreed to be a donor",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "No, patient is not a documented donor, but information was provided",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "No, patient is not a documented donor, but information was provided",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Patient leaves organ donation decision to relatives",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Patient leaves organ donation decision to relatives",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Patient leaves organ donation decision to a specific person",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Patient leaves organ donation decision to a specific person",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Unknown",
+      "target" : null
+    }]
+  }]
+}

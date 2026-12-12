@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-composite-measure-scoring" original="Resource CodeSystem-composite-measure-scoring" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="opportunity">
+        <source>Opportunity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="opportunity@definition">
+        <source>Opportunity scoring combines the scores from component measures by combining the numerators and denominators for each component.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="all-or-nothing">
+        <source>All-or-nothing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="all-or-nothing@definition">
+        <source>All-or-nothing scoring includes an individual in the numerator of the composite measure if they are in the numerators of all of the component measures in which they are in the denominator.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="linear">
+        <source>Linear</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="linear@definition">
+        <source>Linear scoring gives an individual a score based on the number of numerators in which they appear.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="weighted">
+        <source>Weighted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composite-measure-scoring" resname="weighted@definition">
+        <source>Weighted scoring gives an individual a score based on a weighted factor for each component numerator in which they appear.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

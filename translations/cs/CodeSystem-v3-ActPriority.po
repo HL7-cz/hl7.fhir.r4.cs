@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: A
+msgctxt "A"
+msgid "ASAP"
+msgstr ""
+
+#: A@definition
+msgctxt "A@definition"
+msgid "As soon as possible, next highest priority after stat."
+msgstr ""
+
+#: CR
+msgctxt "CR"
+msgid "callback results"
+msgstr ""
+
+#: CR@definition
+msgctxt "CR@definition"
+msgid "Filler should contact the placer as soon as results are available, even for preliminary results.  (Was \"C\" in HL7 version 2.3's reporting priority.)"
+msgstr ""
+
+#: CS
+msgctxt "CS"
+msgid "callback for scheduling"
+msgstr ""
+
+#: CS@definition
+msgctxt "CS@definition"
+msgid "Filler should contact the placer (or target) to schedule the service.  (Was \"C\" in HL7 version 2.3's TQ-priority component.)"
+msgstr ""
+
+#: CSP
+msgctxt "CSP"
+msgid "callback placer for scheduling"
+msgstr ""
+
+#: CSP@definition
+msgctxt "CSP@definition"
+msgid "Filler should contact the placer to schedule the service.  (Was \"C\" in HL7 version 2.3's TQ-priority component.)"
+msgstr ""
+
+#: CSR
+msgctxt "CSR"
+msgid "contact recipient for scheduling"
+msgstr ""
+
+#: CSR@definition
+msgctxt "CSR@definition"
+msgid "Filler should contact the service recipient (target) to schedule the service.  (Was \"C\" in HL7 version 2.3's TQ-priority component.)"
+msgstr ""
+
+#: EL
+msgctxt "EL"
+msgid "elective"
+msgstr ""
+
+#: EL@definition
+msgctxt "EL@definition"
+msgid "Beneficial to the patient but not essential for survival."
+msgstr ""
+
+#: EM
+msgctxt "EM"
+msgid "emergency"
+msgstr ""
+
+#: EM@definition
+msgctxt "EM@definition"
+msgid "An unforeseen combination of circumstances or the resulting state that calls for immediate action."
+msgstr ""
+
+#: P
+msgctxt "P"
+msgid "preop"
+msgstr ""
+
+#: P@definition
+msgctxt "P@definition"
+msgid "Used to indicate that a service is to be performed prior to a scheduled surgery.  When ordering a service and using the pre-op priority, a check is done to see the amount of time that must be allowed for performance of the service.  When the order is placed, a message can be generated indicating the time needed for the service so that it is not ordered in conflict with a scheduled operation."
+msgstr ""
+
+#: PRN
+msgctxt "PRN"
+msgid "as needed"
+msgstr ""
+
+#: PRN@definition
+msgctxt "PRN@definition"
+msgid "An \"as needed\" order should be accompanied by a description of what constitutes a need. This description is represented by an observation service predicate as a precondition."
+msgstr ""
+
+#: R
+msgctxt "R"
+msgid "routine"
+msgstr ""
+
+#: R@definition
+msgctxt "R@definition"
+msgid "Routine service, do at usual work hours."
+msgstr ""
+
+#: RR
+msgctxt "RR"
+msgid "rush reporting"
+msgstr ""
+
+#: RR@definition
+msgctxt "RR@definition"
+msgid "A report should be prepared and sent as quickly as possible."
+msgstr ""
+
+#: S
+msgctxt "S"
+msgid "stat"
+msgstr ""
+
+#: S@definition
+msgctxt "S@definition"
+msgid "With highest priority (e.g., emergency)."
+msgstr ""
+
+#: T
+msgctxt "T"
+msgid "timing critical"
+msgstr ""
+
+#: T@definition
+msgctxt "T@definition"
+msgid "It is critical to come as close as possible to the requested time (e.g., for a through antimicrobial level)."
+msgstr ""
+
+#: UD
+msgctxt "UD"
+msgid "use as directed"
+msgstr ""
+
+#: UD@definition
+msgctxt "UD@definition"
+msgid "Drug is to be used as directed by the prescriber."
+msgstr ""
+
+#: UR
+msgctxt "UR"
+msgid "urgent"
+msgstr ""
+
+#: UR@definition
+msgctxt "UR@definition"
+msgid "Calls for prompt action."
+msgstr ""

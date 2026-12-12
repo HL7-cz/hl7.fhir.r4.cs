@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-v2-0530",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AE",
+      "source" : "American Express",
+      "target" : ""
+    },
+    {
+      "id" : "AE@definition",
+      "source" : "American Express",
+      "target" : null
+    },
+    {
+      "id" : "DEA",
+      "source" : "Drug Enforcement Agency",
+      "target" : ""
+    },
+    {
+      "id" : "DEA@definition",
+      "source" : "Drug Enforcement Agency",
+      "target" : null
+    },
+    {
+      "id" : "DOD",
+      "source" : "Department of Defense",
+      "target" : ""
+    },
+    {
+      "id" : "DOD@definition",
+      "source" : "Department of Defense",
+      "target" : null
+    },
+    {
+      "id" : "MC",
+      "source" : "Master Card",
+      "target" : ""
+    },
+    {
+      "id" : "MC@definition",
+      "source" : "Master Card",
+      "target" : null
+    },
+    {
+      "id" : "VA",
+      "source" : "Veterans Affairs",
+      "target" : ""
+    },
+    {
+      "id" : "VA@definition",
+      "source" : "Veterans Affairs",
+      "target" : null
+    },
+    {
+      "id" : "VI",
+      "source" : "Visa",
+      "target" : ""
+    },
+    {
+      "id" : "VI@definition",
+      "source" : "Visa",
+      "target" : null
+    },
+    {
+      "id" : "!!DEA@codesystem-concept-comments",
+      "source" : "The US Drug Enforcement Administration does not solely assign DEA numbers in the United States. Hospitals have the authority to issue DEA numbers to their medical residents. These DEA numbers are based upon the hospital’s DEA number, but the authority rests with the hospital on the assignment to the residents. Thus, DEA as an Assigning Authority is necessary in addition to DEA as an Identifier Type.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DOD@codesystem-concept-comments",
+      "source" : "In some countries e.g., the US, more than one department may issue a military identifier. Hence, US is not sufficient as the Assigning Authority.",
+      "target" : ""
+    }]
+  }]
+}

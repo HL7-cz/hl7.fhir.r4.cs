@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-search-param-type" original="Resource CodeSystem-search-param-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-search-param-type" resname="number">
+        <source>Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="number@definition">
+        <source>Search parameter SHALL be a number (a whole number, or a decimal).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="date">
+        <source>Date/DateTime</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="date@definition">
+        <source>Search parameter is on a date/time. The date format is the standard XML format, though other formats may be supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="string">
+        <source>String</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="string@definition">
+        <source>Search parameter is a simple string, like a name part. Search is case-insensitive and accent-insensitive. May match just the start of a string. String parameters may contain spaces.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="token">
+        <source>Token</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="token@definition">
+        <source>Search parameter on a coded element or identifier. May be used to search through the text, display, code and code/codesystem (for codes) and label, system and key (for identifier). Its value is either a string or a pair of namespace and value, separated by a &quot;|&quot;, depending on the modifier used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="reference">
+        <source>Reference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="reference@definition">
+        <source>A reference to another resource (Reference or canonical).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="composite">
+        <source>Composite</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="composite@definition">
+        <source>A composite search parameter that combines a search on two values together.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="quantity">
+        <source>Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="quantity@definition">
+        <source>A search parameter that searches on a quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="uri">
+        <source>URI</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="uri@definition">
+        <source>A search parameter that searches on a URI (RFC 3986).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="special">
+        <source>Special</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-param-type" resname="special@definition">
+        <source>Special logic applies to this parameter per the description of the search parameter.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

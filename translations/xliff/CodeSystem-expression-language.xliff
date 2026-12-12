@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-expression-language" original="Resource CodeSystem-expression-language" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-expression-language" resname="text/cql">
+        <source>CQL</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expression-language" resname="text/cql@definition">
+        <source>Clinical Quality Language.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expression-language" resname="text/fhirpath">
+        <source>FHIRPath</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expression-language" resname="text/fhirpath@definition">
+        <source>FHIRPath.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expression-language" resname="application/x-fhir-query">
+        <source>FHIR Query</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expression-language" resname="application/x-fhir-query@definition">
+        <source>FHIR's RESTful query syntax - typically independent of base URL.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

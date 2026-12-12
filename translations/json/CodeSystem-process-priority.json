@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-process-priority",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "stat",
+      "source" : "Immediate",
+      "target" : ""
+    },
+    {
+      "id" : "stat@definition",
+      "source" : "Immediately in real time.",
+      "target" : ""
+    },
+    {
+      "id" : "normal",
+      "source" : "Normal",
+      "target" : ""
+    },
+    {
+      "id" : "normal@definition",
+      "source" : "With best effort.",
+      "target" : ""
+    },
+    {
+      "id" : "deferred",
+      "source" : "Deferred",
+      "target" : ""
+    },
+    {
+      "id" : "deferred@definition",
+      "source" : "Later, when possible.",
+      "target" : ""
+    }]
+  }]
+}

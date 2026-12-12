@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-explanationofbenefit-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The resource instance is currently in-force.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The resource instance is withdrawn, rescinded or reversed.",
+      "target" : ""
+    },
+    {
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "A new resource instance the contents of which is not complete.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered In Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The resource instance was entered in error.",
+      "target" : ""
+    }]
+  }]
+}

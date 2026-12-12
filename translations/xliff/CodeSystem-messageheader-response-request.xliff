@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-messageheader-response-request" original="Resource CodeSystem-messageheader-response-request" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="always">
+        <source>Always</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="always@definition">
+        <source>initiator expects a response for this message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="on-error">
+        <source>Error/reject conditions only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="on-error@definition">
+        <source>initiator expects a response only if in error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="never">
+        <source>Never</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="never@definition">
+        <source>initiator does not expect a response.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="on-success">
+        <source>Successful completion only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-messageheader-response-request" resname="on-success@definition">
+        <source>initiator expects a response only if successful.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

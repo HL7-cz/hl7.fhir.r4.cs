@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-invoice-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "the invoice has been prepared but not yet finalized.",
+      "target" : ""
+    },
+    {
+      "id" : "issued",
+      "source" : "issued",
+      "target" : ""
+    },
+    {
+      "id" : "issued@definition",
+      "source" : "the invoice has been finalized and sent to the recipient.",
+      "target" : ""
+    },
+    {
+      "id" : "balanced",
+      "source" : "balanced",
+      "target" : ""
+    },
+    {
+      "id" : "balanced@definition",
+      "source" : "the invoice has been balaced / completely paid.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "the invoice was cancelled.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "entered in error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "the invoice was determined as entered in error before it was issued.",
+      "target" : ""
+    }]
+  }]
+}

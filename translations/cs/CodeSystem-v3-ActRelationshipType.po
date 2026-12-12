@@ -1,0 +1,1358 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: ART
+msgctxt "ART"
+msgid "act relationship type"
+msgstr ""
+
+#: ART@definition
+msgctxt "ART@definition"
+msgid "Description: A directed association between a source Act and a target Act.\r\n\n                        \n                           Usage Note: This code should never be transmitted in an instance as the value of ActRelationship.typeCode (attribute)"
+msgstr ""
+
+#: _ActClassTemporallyPertains
+msgctxt "_ActClassTemporallyPertains"
+msgid "ActClassTemporallyPertains"
+msgstr ""
+
+#: _ActClassTemporallyPertains@definition
+msgctxt "_ActClassTemporallyPertains@definition"
+msgid "ActClassTemporallyPertains"
+msgstr ""
+
+#: _ActRelationshipAccounting
+msgctxt "_ActRelationshipAccounting"
+msgid "ActRelationshipAccounting"
+msgstr ""
+
+#: _ActRelationshipAccounting@definition
+msgctxt "_ActRelationshipAccounting@definition"
+msgid "Codes that describe the relationship between an Act and a financial instrument such as a financial transaction, account or invoice element."
+msgstr ""
+
+#: _ActRelationshipCostTracking
+msgctxt "_ActRelationshipCostTracking"
+msgid "ActRelationshipCostTracking"
+msgstr ""
+
+#: _ActRelationshipCostTracking@definition
+msgctxt "_ActRelationshipCostTracking@definition"
+msgid "Expresses values for describing the relationship relationship between an InvoiceElement or InvoiceElementGroup and a billable act."
+msgstr ""
+
+#: CHRG
+msgctxt "CHRG"
+msgid "has charge"
+msgstr ""
+
+#: CHRG@definition
+msgctxt "CHRG@definition"
+msgid "A relationship that provides an ability to associate a financial transaction (target) as a charge to a clinical act (source).  A clinical act may have a charge associated with the execution or delivery of the service.\r\n\n                        The financial transaction will define the charge (bill) for delivery or performance of the service.\r\n\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product."
+msgstr ""
+
+#: COST
+msgctxt "COST"
+msgid "has cost"
+msgstr ""
+
+#: COST@definition
+msgctxt "COST@definition"
+msgid "A relationship that provides an ability to associate a financial transaction (target) as a cost to a clinical act (source).  A clinical act may have an inherit cost associated with the execution or delivery of the service.\r\n\n                        The financial transaction will define the cost of delivery or performance of the service.\r\n\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product."
+msgstr ""
+
+#: _ActRelationshipPosting
+msgctxt "_ActRelationshipPosting"
+msgid "ActRelationshipPosting"
+msgstr ""
+
+#: _ActRelationshipPosting@definition
+msgctxt "_ActRelationshipPosting@definition"
+msgid "Expresses values for describing the relationship between a FinancialTransaction and an Account."
+msgstr ""
+
+#: CREDIT
+msgctxt "CREDIT"
+msgid "has credit"
+msgstr ""
+
+#: CREDIT@definition
+msgctxt "CREDIT@definition"
+msgid "A credit relationship ties a financial transaction (target) to an account (source). A credit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account. An asset account credit will decrease the account balance. A non-asset account credit will decrease the account balance."
+msgstr ""
+
+#: DEBIT
+msgctxt "DEBIT"
+msgid "has debit"
+msgstr ""
+
+#: DEBIT@definition
+msgctxt "DEBIT@definition"
+msgid "A debit relationship ties a financial transaction (target) to an account (source).  A debit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account.  An asset account debit will increase the account balance.  A non-asset account debit will decrease the account balance."
+msgstr ""
+
+#: _ActRelationshipConditional
+msgctxt "_ActRelationshipConditional"
+msgid "ActRelationshipConditional"
+msgstr ""
+
+#: _ActRelationshipConditional@definition
+msgctxt "_ActRelationshipConditional@definition"
+msgid "Specifies under what circumstances (target Act) the source-Act may, must, must not or has occurred"
+msgstr ""
+
+#: CIND
+msgctxt "CIND"
+msgid "has contra-indication"
+msgstr ""
+
+#: CIND@definition
+msgctxt "CIND@definition"
+msgid "A contraindication is just a negation of a reason, i.e. it gives a condition under which the action is not to be done. Both, source and target can be any kind of service; target service is in criterion mood. How the strength of a contraindication is expressed (e.g., relative, absolute) is left as an open issue. The priorityNumber attribute could be used."
+msgstr ""
+
+#: PRCN
+msgctxt "PRCN"
+msgid "has pre-condition"
+msgstr ""
+
+#: PRCN@definition
+msgctxt "PRCN@definition"
+msgid "A requirement to be true before a service is performed. The target can be any service in criterion mood.  For multiple pre-conditions a conjunction attribute (AND, OR, XOR) is applicable."
+msgstr ""
+
+#: RSON
+msgctxt "RSON"
+msgid "has reason"
+msgstr ""
+
+#: RSON@definition
+msgctxt "RSON@definition"
+msgid "Description: The reason or rationale for a service. A reason link is weaker than a trigger, it only suggests that some service may be or might have been a reason for some action, but not that this reason requires/required the action to be taken. Also, as opposed to the trigger, there is no strong timely relation between the reason and the action.  As well as providing various types of information about the rationale for a service, the RSON act relationship is routinely used between a SBADM act and an OBS act to describe the indication for use of a medication.  Child concepts may be used to describe types of indication. \r\n\n                        \n                           Discussion: In prior releases, the code \"SUGG\" (suggests) was expressed as \"an inversion of the reason link.\" That code has been retired in favor of the inversion indicator that is an attribute of ActRelationship."
+msgstr ""
+
+#: BLOCK
+msgctxt "BLOCK"
+msgid "blocks"
+msgstr ""
+
+#: BLOCK@definition
+msgctxt "BLOCK@definition"
+msgid "Definition: The source act is performed to block the effects of the target act.  This act relationship should be used when describing near miss type incidents where potential harm could have occurred, but the action described in the source act blocked the potential harmful effects of the incident actually occurring."
+msgstr ""
+
+#: DIAG
+msgctxt "DIAG"
+msgid "diagnoses"
+msgstr ""
+
+#: DIAG@definition
+msgctxt "DIAG@definition"
+msgid "Description: The source act is intended to help establish the presence of a (an adverse) situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature."
+msgstr ""
+
+#: IMM
+msgctxt "IMM"
+msgid "immunization against"
+msgstr ""
+
+#: IMM@definition
+msgctxt "IMM@definition"
+msgid "Description: The source act is intented to provide immunity against the effects of the target act (the target act describes an infectious disease)"
+msgstr ""
+
+#: ACTIMM
+msgctxt "ACTIMM"
+msgid "active immunization against"
+msgstr ""
+
+#: ACTIMM@definition
+msgctxt "ACTIMM@definition"
+msgid "Description: The source act is intended to provide active immunity against the effects of the target act (the target act describes an infectious disease)"
+msgstr ""
+
+#: PASSIMM
+msgctxt "PASSIMM"
+msgid "passive immunization against"
+msgstr ""
+
+#: PASSIMM@definition
+msgctxt "PASSIMM@definition"
+msgid "Description: The source act is intended to provide passive immunity against the effects of the target act (the target act describes an infectious disease)."
+msgstr ""
+
+#: MITGT
+msgctxt "MITGT"
+msgid "mitigates"
+msgstr ""
+
+#: MITGT@definition
+msgctxt "MITGT@definition"
+msgid "The source act removes or lessens the occurrence or effect of the target act."
+msgstr ""
+
+#: RCVY
+msgctxt "RCVY"
+msgid "recovers"
+msgstr ""
+
+#: RCVY@definition
+msgctxt "RCVY@definition"
+msgid "Definition: The source act is performed to recover from the effects of the target act."
+msgstr ""
+
+#: PRYLX
+msgctxt "PRYLX"
+msgid "prophylaxis of"
+msgstr ""
+
+#: PRYLX@definition
+msgctxt "PRYLX@definition"
+msgid "Description: The source act is intended to reduce the risk of of an adverse situation to emerge as described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature."
+msgstr ""
+
+#: TREAT
+msgctxt "TREAT"
+msgid "treats"
+msgstr ""
+
+#: TREAT@definition
+msgctxt "TREAT@definition"
+msgid "Description: The source act is intended to improve a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature."
+msgstr ""
+
+#: ADJUNCT
+msgctxt "ADJUNCT"
+msgid "adjunctive treatment"
+msgstr ""
+
+#: ADJUNCT@definition
+msgctxt "ADJUNCT@definition"
+msgid "Description: The source act is intended to offer an additional treatment for the management or cure of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.  It is not a requirement that the non-adjunctive treatment is explicitly specified."
+msgstr ""
+
+#: MTREAT
+msgctxt "MTREAT"
+msgid "maintenance treatment"
+msgstr ""
+
+#: MTREAT@definition
+msgctxt "MTREAT@definition"
+msgid "Description: The source act is intended to provide long term maintenance improvement or management of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature."
+msgstr ""
+
+#: PALLTREAT
+msgctxt "PALLTREAT"
+msgid "palliates"
+msgstr ""
+
+#: PALLTREAT@definition
+msgctxt "PALLTREAT@definition"
+msgid "Description: The source act is intended to provide palliation for the effects of the target act."
+msgstr ""
+
+#: SYMP
+msgctxt "SYMP"
+msgid "symptomatic relief"
+msgstr ""
+
+#: SYMP@definition
+msgctxt "SYMP@definition"
+msgid "Description: The source act is intented to provide symptomatic relief for the effects of the target act."
+msgstr ""
+
+#: TRIG
+msgctxt "TRIG"
+msgid "has trigger"
+msgstr ""
+
+#: TRIG@definition
+msgctxt "TRIG@definition"
+msgid "A pre-condition that if true should result in the source Act being executed.  The target is in typically in criterion mood.  When reported after the fact (i.e. the criterion has been met) it may be in Event mood.  A delay between the trigger and the triggered action can be specified.\r\n\n                        \n                           Discussion: This includes the concept of a  required act for a service or financial instrument such as an insurance plan or policy. In such cases, the trigger is the occurrence of a specific condition such as coverage limits being exceeded."
+msgstr ""
+
+#: _ActRelationshipTemporallyPertains
+msgctxt "_ActRelationshipTemporallyPertains"
+msgid "ActRelationshipTemporallyPertains"
+msgstr ""
+
+#: _ActRelationshipTemporallyPertains@definition
+msgctxt "_ActRelationshipTemporallyPertains@definition"
+msgid "Abstract collector for ActRelationhsip types that relate two acts by their timing."
+msgstr ""
+
+#: _ActRelationshipTemporallyPertainsApproximates
+msgctxt "_ActRelationshipTemporallyPertainsApproximates"
+msgid "ActRelationshipTemporallyPertainsApproximates"
+msgstr ""
+
+#: _ActRelationshipTemporallyPertainsApproximates@definition
+msgctxt "_ActRelationshipTemporallyPertainsApproximates@definition"
+msgid "Abstract collector for ActRelationship types that relate two acts by their approximate timing."
+msgstr ""
+
+#: ENE
+msgctxt "ENE"
+msgid "ends near end"
+msgstr ""
+
+#: ENE@definition
+msgctxt "ENE@definition"
+msgid "A relationship in which the source act's effective time ends near the end of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is ENS"
+msgstr ""
+
+#: ECW
+msgctxt "ECW"
+msgid "ends concurrent with"
+msgstr ""
+
+#: ECW@definition
+msgctxt "ECW@definition"
+msgid "A relationship in which the source act's effective time ends with the end of the target act's effective time.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself."
+msgstr ""
+
+#: CONCURRENT
+msgctxt "CONCURRENT"
+msgid "concurrent with"
+msgstr ""
+
+#: CONCURRENT@definition
+msgctxt "CONCURRENT@definition"
+msgid "A relationship in which the source act's effective time is the same as the target act's effective time.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself."
+msgstr ""
+
+#: SBSECWE
+msgctxt "SBSECWE"
+msgid "starts before start of, ends with"
+msgstr ""
+
+#: SBSECWE@definition
+msgctxt "SBSECWE@definition"
+msgid "The source Act starts before the start of the target Act, and ends with the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SASECWE"
+msgstr ""
+
+#: ENS
+msgctxt "ENS"
+msgid "ends near start"
+msgstr ""
+
+#: ENS@definition
+msgctxt "ENS@definition"
+msgid "A relationship in which the source act's effective time ends near the start of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is ENE"
+msgstr ""
+
+#: ECWS
+msgctxt "ECWS"
+msgid "ends concurrent with start of"
+msgstr ""
+
+#: ECWS@definition
+msgctxt "ECWS@definition"
+msgid "The source Act ends when the target act starts (i.e. if we say \"ActOne ECWS ActTwo\", it means that ActOne ends when ActTwo starts, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is SCWE"
+msgstr ""
+
+#: SNE
+msgctxt "SNE"
+msgid "starts near end"
+msgstr ""
+
+#: SNE@definition
+msgctxt "SNE@definition"
+msgid "A relationship in which the source act's effective time starts near the end of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is SNS"
+msgstr ""
+
+#: SCWE
+msgctxt "SCWE"
+msgid "starts concurrent with end of"
+msgstr ""
+
+#: SCWE@definition
+msgctxt "SCWE@definition"
+msgid "The source Act starts when the target act ends (i.e. if we say \"ActOne SCWE ActTwo\", it means that ActOne starts when ActTwo ends, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is SBSECWS"
+msgstr ""
+
+#: SNS
+msgctxt "SNS"
+msgid "starts near start"
+msgstr ""
+
+#: SNS@definition
+msgctxt "SNS@definition"
+msgid "A relationship in which the source act's effective time starts near the start of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is SNE"
+msgstr ""
+
+#: SCW
+msgctxt "SCW"
+msgid "starts concurrent with"
+msgstr ""
+
+#: SCW@definition
+msgctxt "SCW@definition"
+msgid "A relationship in which the source act's effective time starts with the start of the target act's effective time.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself."
+msgstr ""
+
+#: SCWSEBE
+msgctxt "SCWSEBE"
+msgid "starts with. ends before end of"
+msgstr ""
+
+#: SCWSEBE@definition
+msgctxt "SCWSEBE@definition"
+msgid "The source Act starts with.the target Act and ends before the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SCWSEAE"
+msgstr ""
+
+#: SCWSEAE
+msgctxt "SCWSEAE"
+msgid "starts with, ends after end of"
+msgstr ""
+
+#: SCWSEAE@definition
+msgctxt "SCWSEAE@definition"
+msgid "The source Act starts with the target Act, and ends after the end of the target Act."
+msgstr ""
+
+#: EAS
+msgctxt "EAS"
+msgid "ends after start of"
+msgstr ""
+
+#: EAS@definition
+msgctxt "EAS@definition"
+msgid "A relationship in which the source act ends after the target act starts.\r\n\n                        \n                           UsageNote: Inverse code is SBE"
+msgstr ""
+
+#: EAE
+msgctxt "EAE"
+msgid "ends after end of"
+msgstr ""
+
+#: EAE@definition
+msgctxt "EAE@definition"
+msgid "A relationship in which the source act ends after the target act ends.\r\n\n                        \n                           UsageNote: Inverse code is EBE"
+msgstr ""
+
+#: SASEAE
+msgctxt "SASEAE"
+msgid "starts after start of, ends after end of"
+msgstr ""
+
+#: SASEAE@definition
+msgctxt "SASEAE@definition"
+msgid "The source Act starts after start of the target Act and ends after end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SBSEBE"
+msgstr ""
+
+#: SBEEAE
+msgctxt "SBEEAE"
+msgid "contains end of"
+msgstr ""
+
+#: SBEEAE@definition
+msgctxt "SBEEAE@definition"
+msgid "The source Act contains the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is EDU"
+msgstr ""
+
+#: SASSBEEAS
+msgctxt "SASSBEEAS"
+msgid "start after start of, contains end of"
+msgstr ""
+
+#: SASSBEEAS@definition
+msgctxt "SASSBEEAS@definition"
+msgid "The source Act start after the start of the target Act, and contains the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SBSEASEBE"
+msgstr ""
+
+#: SBSEAE
+msgctxt "SBSEAE"
+msgid "contains time of"
+msgstr ""
+
+#: SBSEAE@definition
+msgctxt "SBSEAE@definition"
+msgid "The source Act contains the time of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is DURING"
+msgstr ""
+
+#: SAS
+msgctxt "SAS"
+msgid "starts after start of"
+msgstr ""
+
+#: SAS@definition
+msgctxt "SAS@definition"
+msgid "The source Act starts after the start of the target Act (i.e. if we say \"ActOne SAS ActTwo\", it means that ActOne starts after the start of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is SBS"
+msgstr ""
+
+#: SAE
+msgctxt "SAE"
+msgid "starts after end of"
+msgstr ""
+
+#: SAE@definition
+msgctxt "SAE@definition"
+msgid "A relationship in which the source act starts after the target act ends.\r\n\n                        \n                           UsageNote: Inverse code is EBS"
+msgstr ""
+
+#: DURING
+msgctxt "DURING"
+msgid "occurs during"
+msgstr ""
+
+#: DURING@definition
+msgctxt "DURING@definition"
+msgid "A relationship in which the source act's effective time is wholly within the target act's effective time (including end points, as defined in the act's effective times)\r\n\n                        \n                           UsageNote: Inverse code is SBSEAE"
+msgstr ""
+
+#: SASECWE
+msgctxt "SASECWE"
+msgid "starts after start of, ends with"
+msgstr ""
+
+#: SASECWE@definition
+msgctxt "SASECWE@definition"
+msgid "The source Act starts after start of the target Act, and ends with the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SBSECWE"
+msgstr ""
+
+#: EASORECWS
+msgctxt "EASORECWS"
+msgid "ends after or concurrent with start of"
+msgstr ""
+
+#: EASORECWS@definition
+msgctxt "EASORECWS@definition"
+msgid "A relationship in which the source act's effective time ends after or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EBSORECWS"
+msgstr ""
+
+#: EAEORECW
+msgctxt "EAEORECW"
+msgid "ends after or concurrent with end of"
+msgstr ""
+
+#: EAEORECW@definition
+msgctxt "EAEORECW@definition"
+msgid "A relationship in which the source act's effective time ends after or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EBEORECW"
+msgstr ""
+
+#: INDEPENDENT
+msgctxt "INDEPENDENT"
+msgid "independent of time of"
+msgstr ""
+
+#: INDEPENDENT@definition
+msgctxt "INDEPENDENT@definition"
+msgid "The source Act is independent of the time of the target Act.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself."
+msgstr ""
+
+#: SAEORSCWE
+msgctxt "SAEORSCWE"
+msgid "starts after or concurrent with end of"
+msgstr ""
+
+#: SAEORSCWE@definition
+msgctxt "SAEORSCWE@definition"
+msgid "A relationship in which the source act's effective time starts after or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SBEORSCWE"
+msgstr ""
+
+#: SASORSCW
+msgctxt "SASORSCW"
+msgid "starts after or concurrent with start of"
+msgstr ""
+
+#: SASORSCW@definition
+msgctxt "SASORSCW@definition"
+msgid "A relationship in which the source act's effective time starts after or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SBSORSCW"
+msgstr ""
+
+#: SBEORSCWE
+msgctxt "SBEORSCWE"
+msgid "starts before or concurrent with end of"
+msgstr ""
+
+#: SBEORSCWE@definition
+msgctxt "SBEORSCWE@definition"
+msgid "A relationship in which the source act's effective time starts before or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SAEORSCWE"
+msgstr ""
+
+#: OVERLAP
+msgctxt "OVERLAP"
+msgid "overlaps with"
+msgstr ""
+
+#: OVERLAP@definition
+msgctxt "OVERLAP@definition"
+msgid "A relationship in which the source act's effective time overlaps the target act's effective time in any way.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself."
+msgstr ""
+
+#: EDU
+msgctxt "EDU"
+msgid "ends during"
+msgstr ""
+
+#: EDU@definition
+msgctxt "EDU@definition"
+msgid "A relationship in which the source act ends within the target act's effective time (including end points, as defined in the act's effective times)\r\n\n                        \n                           UsageNote: Inverse code is SBEEAE"
+msgstr ""
+
+#: SBSEASEBE
+msgctxt "SBSEASEBE"
+msgid "contains start of, ends before end of"
+msgstr ""
+
+#: SBSEASEBE@definition
+msgctxt "SBSEASEBE@definition"
+msgid "The source Act contains the start of the target Act,  and ends before the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SASSBEEAS"
+msgstr ""
+
+#: SBSEAS
+msgctxt "SBSEAS"
+msgid "contains start of"
+msgstr ""
+
+#: SBSEAS@definition
+msgctxt "SBSEAS@definition"
+msgid "The source Act contains the start of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SDU"
+msgstr ""
+
+#: SDU
+msgctxt "SDU"
+msgid "starts during"
+msgstr ""
+
+#: SDU@definition
+msgctxt "SDU@definition"
+msgid "A relationship in which the source act starts within the target act's effective time (including end points, as defined in the act's effective times)\r\n\n                        \n                           UsageNote: Inverse code is SBSEAS"
+msgstr ""
+
+#: SBE
+msgctxt "SBE"
+msgid "starts before end of"
+msgstr ""
+
+#: SBE@definition
+msgctxt "SBE@definition"
+msgid "The source Act starts before the end of the target Act (i.e. if we say \"ActOne SBE ActTwo\", it means that ActOne starts before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is EAS"
+msgstr ""
+
+#: EBE
+msgctxt "EBE"
+msgid "ends before end of"
+msgstr ""
+
+#: EBE@definition
+msgctxt "EBE@definition"
+msgid "The source Act ends before the end of the target Act (i.e. if we say \"ActOne EBE ActTwo\", it means that ActOne ends before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is EAE"
+msgstr ""
+
+#: SBSEBE
+msgctxt "SBSEBE"
+msgid "starts before start of, ends before end of"
+msgstr ""
+
+#: SBSEBE@definition
+msgctxt "SBSEBE@definition"
+msgid "The source Act starts before the start of the target Act, and ends before the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SASEAE"
+msgstr ""
+
+#: EBSORECWS
+msgctxt "EBSORECWS"
+msgid "ends before or concurrent with start of"
+msgstr ""
+
+#: EBSORECWS@definition
+msgctxt "EBSORECWS@definition"
+msgid "A relationship in which the source act's effective time ends before or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EASORECWS"
+msgstr ""
+
+#: EBS
+msgctxt "EBS"
+msgid "ends before start of"
+msgstr ""
+
+#: EBS@definition
+msgctxt "EBS@definition"
+msgid "A relationship in which the source act ends before the target act starts.\r\n\n                        \n                           UsageNote: Inverse code is SAE"
+msgstr ""
+
+#: EBEORECW
+msgctxt "EBEORECW"
+msgid "ends before or concurrent with end of"
+msgstr ""
+
+#: EBEORECW@definition
+msgctxt "EBEORECW@definition"
+msgid "A relationship in which the source act's effective time ends before or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EAEORECW"
+msgstr ""
+
+#: SBSORSCW
+msgctxt "SBSORSCW"
+msgid "starts before or concurrent with start of"
+msgstr ""
+
+#: SBSORSCW@definition
+msgctxt "SBSORSCW@definition"
+msgid "A relationship in which the source act's effective time starts before or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SASORSCW"
+msgstr ""
+
+#: SBS
+msgctxt "SBS"
+msgid "starts before start of"
+msgstr ""
+
+#: SBS@definition
+msgctxt "SBS@definition"
+msgid "A relationship in which the source act begins before the target act begins.\r\n\n                        \n                           UsageNote: Inverse code is SAS"
+msgstr ""
+
+#: AUTH
+msgctxt "AUTH"
+msgid "authorized by"
+msgstr ""
+
+#: AUTH@definition
+msgctxt "AUTH@definition"
+msgid "A relationship in which the target act authorizes or certifies the source act."
+msgstr ""
+
+#: CAUS
+msgctxt "CAUS"
+msgid "is etiology for"
+msgstr ""
+
+#: CAUS@definition
+msgctxt "CAUS@definition"
+msgid "Description: An assertion that an act was the cause of another act.This is stronger and more specific than the support link. The source (cause) is typically an observation, but may be any act, while the target may be any act.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           a growth of Staphylococcus aureus may be considered the cause of an abscess\n                           contamination of the infusion bag was deemed to be the cause of the infection that the patient experienced\n                           lack of staff on the shift was deemed to be a supporting factor (proximal factor) causing the patient safety incident where the patient fell out of bed because the  bed-sides had not been put up which caused the night patient to fall out of bed"
+msgstr ""
+
+#: COMP
+msgctxt "COMP"
+msgid "has component"
+msgstr ""
+
+#: COMP@definition
+msgctxt "COMP@definition"
+msgid "The target act is a component of the source act, with no semantics regarding composition or aggregation implied."
+msgstr ""
+
+#: CTRLV
+msgctxt "CTRLV"
+msgid "has control variable"
+msgstr ""
+
+#: CTRLV@definition
+msgctxt "CTRLV@definition"
+msgid "A relationship from an Act to a Control Variable.  For example, if a Device makes an Observation, this relates the Observation to its Control Variables documenting  the device's settings that influenced the observation."
+msgstr ""
+
+#: MBR
+msgctxt "MBR"
+msgid "has member"
+msgstr ""
+
+#: MBR@definition
+msgctxt "MBR@definition"
+msgid "The target Acts are aggregated by the source Act.  Target Acts may have independent existence, participate in multiple ActRelationships, and do not contribute to the meaning of the source.\r\n\n                        \n                           UsageNotes: This explicitly represents the conventional notion of aggregation.  The target Act is part of a collection of Acts (no implication is made of cardinality, a source of Acts may contain zero, one, or more member target Acts).\r\n\n                        It is expected that this will be primarily used with _ActClassRecordOrganizer, BATTERY, and LIST"
+msgstr ""
+
+#: STEP
+msgctxt "STEP"
+msgid "has step"
+msgstr ""
+
+#: STEP@definition
+msgctxt "STEP@definition"
+msgid "A collection of sub-services as steps or subtasks performed for the source service. Services may be performed sequentially or concurrently.\r\n\n                        \n                           UsageNotes: Sequence of steps may be indicated by use of _ActRelationshipTemporallyPertains, as well as via  ActRelationship.sequenceNumber, ActRelationship.pauseQuantity, Target.priorityCode.\r\n\n                        \n                           OpenIssue: Need Additional guidelines on when each approach should be used."
+msgstr ""
+
+#: ARR
+msgctxt "ARR"
+msgid "arrival"
+msgstr ""
+
+#: ARR@definition
+msgctxt "ARR@definition"
+msgid "The relationship that links to a Transportation Act (target) from another Act (source) indicating that the subject of the source Act entered into the source Act by means of the target Transportation act."
+msgstr ""
+
+#: DEP
+msgctxt "DEP"
+msgid "departure"
+msgstr ""
+
+#: DEP@definition
+msgctxt "DEP@definition"
+msgid "The relationship that links to a Transportation Act (target) from another Act (source) indicating that the subject of the source Act departed from the source Act by means of the target Transportation act."
+msgstr ""
+
+#: PART
+msgctxt "PART"
+msgid "has part"
+msgstr ""
+
+#: PART@definition
+msgctxt "PART@definition"
+msgid "The source Act is a composite of the target Acts. The target Acts do not have an existence independent of the source Act.\r\n\n                        \n                           UsageNote: In UML 1.1, this is a \"composition\" defined as: \n                           \"A form of aggregation with strong ownership and coincident lifetime as part of the whole. Parts with non-fixed multiplicity may be created after the composite itself, but once created they live and die with it (i.e., they share lifetimes). Such parts can also be explicitly removed before the death of the composite. Composition may be recursive.\""
+msgstr ""
+
+#: COVBY
+msgctxt "COVBY"
+msgid "covered by"
+msgstr ""
+
+#: COVBY@definition
+msgctxt "COVBY@definition"
+msgid "A relationship in which the source act is covered by or is under the authority of a target act.  A financial instrument such as an Invoice Element is covered by one or more specific instances of an Insurance Policy."
+msgstr ""
+
+#: DRIV
+msgctxt "DRIV"
+msgid "is derived from"
+msgstr ""
+
+#: DRIV@definition
+msgctxt "DRIV@definition"
+msgid "Associates a derived Act with its input parameters. E.G., an anion-gap observation can be associated as being derived from given sodium-, (potassium-,), chloride-, and bicarbonate-observations. The narrative content (Act.text) of a source act is wholly machine-derived from the collection of target acts."
+msgstr ""
+
+#: ELNK
+msgctxt "ELNK"
+msgid "episodeLink"
+msgstr ""
+
+#: ELNK@definition
+msgctxt "ELNK@definition"
+msgid "Expresses an association that links two instances of the same act over time, indicating that the instance are part of the same episode, e.g. linking two condition nodes for episode of illness; linking two encounters for episode of encounter."
+msgstr ""
+
+#: EVID
+msgctxt "EVID"
+msgid "provides evidence for"
+msgstr ""
+
+#: EVID@definition
+msgctxt "EVID@definition"
+msgid "Indicates that the target Act provides evidence in support of the action represented by the source Act. The target is not a 'reason' for the source act, but rather gives supporting information on why the source act is an appropriate course of action. Possible targets might be clinical trial results, journal articles, similar successful therapies, etc.\r\n\n                        \n                           Rationale: Provides a mechanism for conveying clinical justification for non-approved or otherwise non-traditional therapies."
+msgstr ""
+
+#: EXACBY
+msgctxt "EXACBY"
+msgid "exacerbated by"
+msgstr ""
+
+#: EXACBY@definition
+msgctxt "EXACBY@definition"
+msgid "Description:The source act is aggravated by the target act. (Example \"chest pain\" EXACBY \"exercise\")"
+msgstr ""
+
+#: EXPL
+msgctxt "EXPL"
+msgid "has explanation"
+msgstr ""
+
+#: EXPL@definition
+msgctxt "EXPL@definition"
+msgid "This is the inversion of support.  Used to indicate that a given observation is explained by another observation or condition."
+msgstr ""
+
+#: INTF
+msgctxt "INTF"
+msgid "interfered by"
+msgstr ""
+
+#: INTF@definition
+msgctxt "INTF@definition"
+msgid "the target act documents a set of circumstances (events, risks) which prevent successful completion, or degradation of quality of, the source Act.\r\n\n                        \n                           UsageNote: This provides the semantics to document barriers to care"
+msgstr ""
+
+#: ITEMSLOC
+msgctxt "ITEMSLOC"
+msgid "items located"
+msgstr ""
+
+#: ITEMSLOC@definition
+msgctxt "ITEMSLOC@definition"
+msgid "Items located"
+msgstr ""
+
+#: LIMIT
+msgctxt "LIMIT"
+msgid "limited by"
+msgstr ""
+
+#: LIMIT@definition
+msgctxt "LIMIT@definition"
+msgid "A relationship that limits or restricts the source act by the elements of the target act.  For example, an authorization may be limited by a financial amount (up to $500). Target Act must be in EVN.CRIT mood."
+msgstr ""
+
+#: META
+msgctxt "META"
+msgid "has metadata"
+msgstr ""
+
+#: META@definition
+msgctxt "META@definition"
+msgid "Definition: Indicates that the attributes and associations of the target act provide metadata (for example, identifiers, authorship, etc.) for the source act.\r\n\n                        \n                           Constraint:  Source act must have either a mood code that is not \"EVN\" (event) or its \"isCriterion\" attribute must set to \"true\".  Target act must be an Act with a mood code of EVN and with isCriterionInd attribute set to \"true\"."
+msgstr ""
+
+#: MFST
+msgctxt "MFST"
+msgid "is manifestation of"
+msgstr ""
+
+#: MFST@definition
+msgctxt "MFST@definition"
+msgid "An assertion that a new observation may be the manifestation of another existing observation or action.  This assumption is attributed to the same actor who asserts the manifestation.  This is stronger and more specific than an inverted support link.  For example, an agitated appearance can be asserted to be the manifestation (effect) of a known hyperthyroxia.  This expresses that one might not have realized a symptom if it would not be a common manifestation of a known condition.  The target (cause) may be any service, while the source (manifestation) must be an observation."
+msgstr ""
+
+#: NAME
+msgctxt "NAME"
+msgid "assigns name"
+msgstr ""
+
+#: NAME@definition
+msgctxt "NAME@definition"
+msgid "Used to assign a \"name\" to a condition thread. Source is a condition node, target can be any service."
+msgstr ""
+
+#: OUTC
+msgctxt "OUTC"
+msgid "has outcome"
+msgstr ""
+
+#: OUTC@definition
+msgctxt "OUTC@definition"
+msgid "An observation that should follow or does actually follow as a result or consequence of a condition or action (sometimes called \"post-conditional\".) Target must be an observation as a goal, risk or any criterion. For complex outcomes a conjunction attribute (AND, OR, XOR) can be used.  An outcome link is often inverted to describe an outcome assessment."
+msgstr ""
+
+#: _ActRelationsipObjective
+msgctxt "_ActRelationsipObjective"
+msgid "Act Relationsip Objective"
+msgstr ""
+
+#: _ActRelationsipObjective@definition
+msgctxt "_ActRelationsipObjective@definition"
+msgid "The target act is a desired outcome of the source act. Source is any act (typically an intervention). Target must be an observation in criterion mood."
+msgstr ""
+
+#: OBJC
+msgctxt "OBJC"
+msgid "has continuing objective"
+msgstr ""
+
+#: OBJC@definition
+msgctxt "OBJC@definition"
+msgid "A desired state that a service action aims to maintain.  E.g., keep systolic blood pressure between 90 and 110 mm Hg.  Source is an intervention service.  Target must be an observation in criterion mood."
+msgstr ""
+
+#: OBJF
+msgctxt "OBJF"
+msgid "has final objective"
+msgstr ""
+
+#: OBJF@definition
+msgctxt "OBJF@definition"
+msgid "A desired outcome that a service action aims to meet finally.  Source is any service (typically an intervention).  Target must be an observation in criterion mood."
+msgstr ""
+
+#: GOAL
+msgctxt "GOAL"
+msgid "has goal"
+msgstr ""
+
+#: GOAL@definition
+msgctxt "GOAL@definition"
+msgid "A goal that one defines given a patient's health condition.  Subsequently planned actions aim to meet that goal.  Source is an observation or condition node, target must be an observation in goal mood."
+msgstr ""
+
+#: RISK
+msgctxt "RISK"
+msgid "has risk"
+msgstr ""
+
+#: RISK@definition
+msgctxt "RISK@definition"
+msgid "A noteworthy undesired outcome of a patient's condition that is either likely enough to become an issue or is less likely but dangerous enough to be addressed."
+msgstr ""
+
+#: PERT
+msgctxt "PERT"
+msgid "has pertinent information"
+msgstr ""
+
+#: PERT@definition
+msgctxt "PERT@definition"
+msgid "This is a very unspecific relationship from one item of clinical information to another.  It does not judge about the role the pertinent information plays."
+msgstr ""
+
+#: PREV
+msgctxt "PREV"
+msgid "has previous instance"
+msgstr ""
+
+#: PREV@definition
+msgctxt "PREV@definition"
+msgid "A relationship in which the target act is a predecessor instance to the source act.  Generally each of these instances is similar, but no identical.  In healthcare coverage it is used to link a claim item to a previous claim item that might have claimed for the same set of services."
+msgstr ""
+
+#: REFR
+msgctxt "REFR"
+msgid "refers to"
+msgstr ""
+
+#: REFR@definition
+msgctxt "REFR@definition"
+msgid "A relationship in which the target act is referred to by the source act.  This permits a simple reference relationship that distinguishes between the referent and the referee."
+msgstr ""
+
+#: USE
+msgctxt "USE"
+msgid "uses"
+msgstr ""
+
+#: USE@definition
+msgctxt "USE@definition"
+msgid "Indicates that the source act makes use of (or will make use of) the information content of the target act.\r\n\n                        \n                           UsageNotes: A usage relationship only makes sense if the target act is authored and occurs independently of the source act.  Otherwise a simpler relationship such as COMP would be appropriate.\r\n\n                        \n                           Rationale: There is a need when defining a clinical trial protocol to indicate that the protocol makes use of other protocol or treatment specifications.  This is stronger than the assertion of \"references\".  References may exist without usage, and in a clinical trial protocol is common to assert both: what other specifications does this trial use and what other specifications does it merely reference."
+msgstr ""
+
+#: REFV
+msgctxt "REFV"
+msgid "has reference values"
+msgstr ""
+
+#: REFV@definition
+msgctxt "REFV@definition"
+msgid "Reference ranges are essentially descriptors of a class of result values assumed to be \"normal\", \"abnormal\", or \"critical.\"  Those can vary by sex, age, or any other criterion. Source and target are observations, the target is in criterion mood.  This link type can act as a trigger in case of alarms being triggered by critical results."
+msgstr ""
+
+#: RELVBY
+msgctxt "RELVBY"
+msgid "relieved by"
+msgstr ""
+
+#: RELVBY@definition
+msgctxt "RELVBY@definition"
+msgid "Description:The source act is wholly or partially alleviated by the target act. (Example \"chest pain\" RELVBY \"sublingual nitroglycerin administration\")"
+msgstr ""
+
+#: SEQL
+msgctxt "SEQL"
+msgid "is sequel"
+msgstr ""
+
+#: SEQL@definition
+msgctxt "SEQL@definition"
+msgid "An act relationship indicating that the source act follows the target act. The source act should in principle represent the same kind of act as the target. Source and target need not have the same mood code (mood will often differ). The target of a sequel is called antecedent. Examples for sequel relationships are: revision, transformation, derivation from a prototype (as a specialization is a derivation of a generalization), followup, realization, instantiation."
+msgstr ""
+
+#: APND
+msgctxt "APND"
+msgid "is appendage"
+msgstr ""
+
+#: APND@definition
+msgctxt "APND@definition"
+msgid "An addendum (source) to an existing service object (target), containing supplemental information.  The addendum is itself an original service object linked to the supplemented service object.  The supplemented service object remains in place and its content and status are unaltered."
+msgstr ""
+
+#: BSLN
+msgctxt "BSLN"
+msgid "has baseline"
+msgstr ""
+
+#: BSLN@definition
+msgctxt "BSLN@definition"
+msgid "Indicates that the target observation(s) provide an initial reference for the source observation or observation group.\r\n\n                        \n                           UsageConstraints: Both source and target must be Observations or specializations thereof."
+msgstr ""
+
+#: COMPLY
+msgctxt "COMPLY"
+msgid "complies with"
+msgstr ""
+
+#: COMPLY@definition
+msgctxt "COMPLY@definition"
+msgid "Description:The source act complies with, adheres to, conforms to, or is permissible under (in whole or in part) the policy, contract, agreement, law, conformance criteria, certification guidelines or requirement conveyed by the target act.\r\n\n                        Examples for compliance relationships are: audits of adherence with a security policy, certificate of conformance to system certification requirements, or consent directive in compliance with or permissible under a privacy policy."
+msgstr ""
+
+#: DOC
+msgctxt "DOC"
+msgid "documents"
+msgstr ""
+
+#: DOC@definition
+msgctxt "DOC@definition"
+msgid "The source act documents the target act."
+msgstr ""
+
+#: FLFS
+msgctxt "FLFS"
+msgid "fulfills"
+msgstr ""
+
+#: FLFS@definition
+msgctxt "FLFS@definition"
+msgid "The source act fulfills (in whole or in part) the target act. Source act must be in a mood equal or more actual than the target act."
+msgstr ""
+
+#: OCCR
+msgctxt "OCCR"
+msgid "occurrence"
+msgstr ""
+
+#: OCCR@definition
+msgctxt "OCCR@definition"
+msgid "The source act is a single occurrence of a repeatable target act. The source and target act can be in any mood on the \"completion track\" but the source act must be as far as or further along the track than the target act (i.e., the occurrence of an intent can be an event but not vice versa)."
+msgstr ""
+
+#: OREF
+msgctxt "OREF"
+msgid "references order"
+msgstr ""
+
+#: OREF@definition
+msgctxt "OREF@definition"
+msgid "Relates either an appointment request or an appointment to the order for the service being scheduled."
+msgstr ""
+
+#: SCH
+msgctxt "SCH"
+msgid "schedules request"
+msgstr ""
+
+#: SCH@definition
+msgctxt "SCH@definition"
+msgid "Associates a specific time (and associated resources) with a scheduling request or other intent."
+msgstr ""
+
+#: GEN
+msgctxt "GEN"
+msgid "has generalization"
+msgstr ""
+
+#: GEN@definition
+msgctxt "GEN@definition"
+msgid "The generalization relationship can be used to express categorical knowledge about services (e.g., amilorid, triamterene, and spironolactone have the common generalization potassium sparing diuretic)."
+msgstr ""
+
+#: GEVL
+msgctxt "GEVL"
+msgid "evaluates (goal)"
+msgstr ""
+
+#: GEVL@definition
+msgctxt "GEVL@definition"
+msgid "A goal-evaluation links an observation (intent or actual) to a goal to indicate that the observation evaluates the goal. Given the goal and the observation, a \"goal distance\" (e.g., goal to observation) can be \"calculated\" and need not be sent explicitly."
+msgstr ""
+
+#: INST
+msgctxt "INST"
+msgid "instantiates (master)"
+msgstr ""
+
+#: INST@definition
+msgctxt "INST@definition"
+msgid "Used to capture the link between a potential service (\"master\" or plan) and an actual service, where the actual service instantiates the potential service. The instantiation may override the master's defaults."
+msgstr ""
+
+#: MOD
+msgctxt "MOD"
+msgid "modifies"
+msgstr ""
+
+#: MOD@definition
+msgctxt "MOD@definition"
+msgid "Definition: Used to link a newer version or 'snapshot' of a business object (source) to an older version or 'snapshot' of the same business object (target).\r\n\n                        \n                           Usage:The identifier of the Act should be the same for both source and target. If the identifiers are distinct, RPLC should be used instead.\r\n\n                        Name from source to target = \"modifiesPrior\"\r\n\n                        Name from target to source = \"modifiesByNew\""
+msgstr ""
+
+#: MTCH
+msgctxt "MTCH"
+msgid "matches (trigger)"
+msgstr ""
+
+#: MTCH@definition
+msgctxt "MTCH@definition"
+msgid "A trigger-match links an actual service (e.g., an observation or procedure that took place) with a service in criterion mood.  For example if the trigger is \"observation of pain\" and pain is actually observed, and if that pain-observation caused the trigger to fire, that pain-observation can be linked with the trigger."
+msgstr ""
+
+#: OPTN
+msgctxt "OPTN"
+msgid "has option"
+msgstr ""
+
+#: OPTN@definition
+msgctxt "OPTN@definition"
+msgid "A relationship between a source Act that provides more detailed properties to the target Act.\r\n\n                        The source act thus is a specialization of the target act, but instead of mentioning all the inherited properties it only mentions new property bindings or refinements.\r\n\n                        The typical use case is to specify certain alternative variants of one kind of Act. The priorityNumber attribute is used to weigh refinements as preferred over other alternative refinements.\r\n\n                        Example: several routing options for a drug are specified as one SubstanceAdministration for the general treatment with attached refinements for the various routing options."
+msgstr ""
+
+#: RCHAL
+msgctxt "RCHAL"
+msgid "re-challenge"
+msgstr ""
+
+#: RCHAL@definition
+msgctxt "RCHAL@definition"
+msgid "Description:A relationship in which the target act is carried out to determine whether an effect attributed to the source act can be recreated."
+msgstr ""
+
+#: REV
+msgctxt "REV"
+msgid "reverses"
+msgstr ""
+
+#: REV@definition
+msgctxt "REV@definition"
+msgid "A relationship between a source Act that seeks to reverse or undo the action of the prior target Act.\r\n\n                        Example: A posted financial transaction (e.g., a debit transaction) was applied in error and must be reversed (e.g., by a credit transaction) the credit transaction is identified as an undo (or reversal) of the prior target transaction.\r\n\n                        Constraints: the \"completion track\" mood of the target Act must be equally or more \"actual\" than the source act. I.e., when the target act is EVN the source act can be EVN, or any INT. If the target act is INT, the source act can be INT."
+msgstr ""
+
+#: RPLC
+msgctxt "RPLC"
+msgid "replaces"
+msgstr ""
+
+#: RPLC@definition
+msgctxt "RPLC@definition"
+msgid "A replacement source act replaces an existing target act. The state of the target act being replaced becomes obselete, but the act is typically still retained in the system for historical reference.  The source and target must be of the same type."
+msgstr ""
+
+#: SUCC
+msgctxt "SUCC"
+msgid "succeeds"
+msgstr ""
+
+#: SUCC@definition
+msgctxt "SUCC@definition"
+msgid "Definition:  A new act that carries forward the intention of the original act, but does not completely replace it.  The status of the predecessor act must be 'completed'.  The original act is the target act and the successor is the source act."
+msgstr ""
+
+#: UPDT
+msgctxt "UPDT"
+msgid "updates (condition)"
+msgstr ""
+
+#: UPDT@definition
+msgctxt "UPDT@definition"
+msgid "A condition thread relationship specifically links condition nodes together to form a condition thread. The source is the new condition node and the target links to the most recent node of the existing condition thread."
+msgstr ""
+
+#: XCRPT
+msgctxt "XCRPT"
+msgid "Excerpts"
+msgstr ""
+
+#: XCRPT@definition
+msgctxt "XCRPT@definition"
+msgid "The source is an excerpt from the target."
+msgstr ""
+
+#: VRXCRPT
+msgctxt "VRXCRPT"
+msgid "Excerpt verbatim"
+msgstr ""
+
+#: VRXCRPT@definition
+msgctxt "VRXCRPT@definition"
+msgid "The source is a direct quote from the target."
+msgstr ""
+
+#: XFRM
+msgctxt "XFRM"
+msgid "transformation"
+msgstr ""
+
+#: XFRM@definition
+msgctxt "XFRM@definition"
+msgid "Used when the target Act is a transformation of the source Act. (For instance, used to show that a CDA document is a transformation of a DICOM SR document.)"
+msgstr ""
+
+#: SPRT
+msgctxt "SPRT"
+msgid "has support"
+msgstr ""
+
+#: SPRT@definition
+msgctxt "SPRT@definition"
+msgid "Used to indicate that an existing service is suggesting evidence for a new observation. The assumption of support is attributed to the same actor who asserts the observation. Source must be an observation, target may be any service  (e.g., to indicate a status post)."
+msgstr ""
+
+#: SPRTBND
+msgctxt "SPRTBND"
+msgid "has bounded support"
+msgstr ""
+
+#: SPRTBND@definition
+msgctxt "SPRTBND@definition"
+msgid "A specialization of \"has support\" (SPRT), used to relate a secondary observation to a Region of Interest on a multidimensional observation, if the ROI specifies the true boundaries of the secondary observation as opposed to only marking the approximate area.  For example, if the start and end of an ST elevation episode is visible in an EKG, this relation would indicate the ROI bounds the  \"ST elevation\" observation -- the ROI defines the true beginning and ending of the episode.  Conversely, if a ROI simply contains ST elevation, but it does not define the bounds (start and end) of the episode, the more general \"has support\" relation is used.  Likewise, if a ROI on an image defines the true bounds of a \"1st degree burn\", the relation \"has bounded support\" is used; but if the ROI only points to the approximate area of the burn, the general \"has support\" relation is used."
+msgstr ""
+
+#: SUBJ
+msgctxt "SUBJ"
+msgid "has subject"
+msgstr ""
+
+#: SUBJ@definition
+msgctxt "SUBJ@definition"
+msgid "Relates an Act to its subject Act that the first Act is primarily concerned with.\r\n\n                        Examples\r\n\n                        \n                           \n                              The first Act may be a ControlAct manipulating the subject Act \r\n\n                           \n                           \n                              The first act is a region of interest (ROI) that defines a region within the subject Act.\r\n\n                           \n                           \n                              The first act is a reporting or notification Act, that echos the subject Act for a specific new purpose.\r\n\n                           \n                        \n                        Constraints\r\n\n                        An Act may have multiple subject acts.\r\n\n                        Rationale\r\n\n                        The ActRelationshipType \"has subject\" is similar to the ParticipationType \"subject\", Acts that primarily operate on physical subjects use the Participation, those Acts that primarily operate on other Acts (other information) use the ActRelationship."
+msgstr ""
+
+#: QUALF
+msgctxt "QUALF"
+msgid "has qualifier"
+msgstr ""
+
+#: QUALF@definition
+msgctxt "QUALF@definition"
+msgid "The target observation qualifies (refines) the semantics of the source observation.\r\n\n                        \n                           UsageNote: This is not intended to replace concept refinement and qualification via vocabulary.  It is used when there are multiple components which together provide the complete understanding of the source Act."
+msgstr ""
+
+#: SUMM
+msgctxt "SUMM"
+msgid "summarized by"
+msgstr ""
+
+#: SUMM@definition
+msgctxt "SUMM@definition"
+msgid "An act that contains summary values for a list or set of subordinate acts.  For example, a summary of transactions for a particular accounting period."
+msgstr ""
+
+#: VALUE
+msgctxt "VALUE"
+msgid "has value"
+msgstr ""
+
+#: VALUE@definition
+msgctxt "VALUE@definition"
+msgid "Description:Indicates that the target Act represents the result of the source observation Act.\r\n\n                        \n                           FormalConstraint: Source Act must be an Observation or specialization there-of. Source Act must not have the value attribute specified\r\n\n                        \n                           UsageNote: This relationship allows the result of an observation to be fully expressed as RIM acts as opposed to being embedded in the value attribute.  For example, sending a Document act as the result of an imaging observation, sending a list of Procedures and/or other acts as the result of a medical history observation.\r\n\n                        The valueNegationInd attribute on the source Act has the same semantics of \"negated finding\" when it applies to the target of a VALUE ActRelationship as it does to the value attribute.  On the other hand, if the ActRelationship.negationInd is true for a VALUE ActRelationship, that means the specified observation does not have the indicated value but does not imply a negated finding.  Because the semantics are extremely close, it is recommended that Observation.valueNegationInd be used, not ActRelationship.negationInd.\r\n\n                        \n                           OpenIssue: The implications of negationInd on ActRelationship and the valueNegationind on Observation."
+msgstr ""
+
+#: CURE
+msgctxt "CURE"
+msgid "curative indication"
+msgstr ""
+
+#: CURE@definition
+msgctxt "CURE@definition"
+msgid "curative indication"
+msgstr ""
+
+#: CURE.ADJ
+msgctxt "CURE.ADJ"
+msgid "adjunct curative indication"
+msgstr ""
+
+#: CURE.ADJ@definition
+msgctxt "CURE.ADJ@definition"
+msgid "adjunct curative indication"
+msgstr ""
+
+#: MTGT.ADJ
+msgctxt "MTGT.ADJ"
+msgid "adjunct mitigation"
+msgstr ""
+
+#: MTGT.ADJ@definition
+msgctxt "MTGT.ADJ@definition"
+msgid "adjunct mitigation"
+msgstr ""

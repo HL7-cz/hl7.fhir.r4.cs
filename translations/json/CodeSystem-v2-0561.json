@@ -1,0 +1,92 @@
+{
+  "id" : "CodeSystem-v2-0561",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "DTCTR",
+      "source" : "Data Center Number",
+      "target" : ""
+    },
+    {
+      "id" : "DTCTR@definition",
+      "source" : "Data Center Number",
+      "target" : null
+    },
+    {
+      "id" : "SEQ",
+      "source" : "Sequence Number",
+      "target" : ""
+    },
+    {
+      "id" : "SEQ@definition",
+      "source" : "Sequence Number",
+      "target" : null
+    },
+    {
+      "id" : "DGAPP",
+      "source" : "Diagnostic Approval Number",
+      "target" : ""
+    },
+    {
+      "id" : "DGAPP@definition",
+      "source" : "Diagnostic Approval Number",
+      "target" : null
+    },
+    {
+      "id" : "CLCTR",
+      "source" : "Claim Center",
+      "target" : ""
+    },
+    {
+      "id" : "CLCTR@definition",
+      "source" : "Claim Center",
+      "target" : null
+    },
+    {
+      "id" : "ENC",
+      "source" : "Encounter Number",
+      "target" : ""
+    },
+    {
+      "id" : "ENC@definition",
+      "source" : "Encounter Number",
+      "target" : null
+    },
+    {
+      "id" : "OOP",
+      "source" : "Out of Province Indicator",
+      "target" : ""
+    },
+    {
+      "id" : "OOP@definition",
+      "source" : "Out of Province Indicator",
+      "target" : null
+    },
+    {
+      "id" : "GFTH",
+      "source" : "Good Faith Indicator",
+      "target" : ""
+    },
+    {
+      "id" : "GFTH@definition",
+      "source" : "Good Faith Indicator",
+      "target" : null
+    },
+    {
+      "id" : "!!DGAPP@codesystem-concept-comments",
+      "source" : "MSP: assigned by MSP",
+      "target" : ""
+    },
+    {
+      "id" : "!!DTCTR@codesystem-concept-comments",
+      "source" : "MSP: Data Center Number associated with the Provider's Network Application ID",
+      "target" : ""
+    },
+    {
+      "id" : "!!SEQ@codesystem-concept-comments",
+      "source" : "MSP: Must be sequential by Data Center Number",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: draft
+msgctxt "draft"
+msgid "Draft"
+msgstr ""
+
+#: draft@definition
+msgctxt "draft@definition"
+msgid "The request has been created but is not yet complete or ready for action."
+msgstr ""
+
+#: active
+msgctxt "active"
+msgid "Active"
+msgstr ""
+
+#: active@definition
+msgctxt "active@definition"
+msgid "The request is ready to be acted upon."
+msgstr ""
+
+#: suspended
+msgctxt "suspended"
+msgid "Suspended"
+msgstr ""
+
+#: suspended@definition
+msgctxt "suspended@definition"
+msgid "The authorization/request to act has been temporarily withdrawn but is expected to resume in the future."
+msgstr ""
+
+#: cancelled
+msgctxt "cancelled"
+msgid "Cancelled"
+msgstr ""
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The authorization/request to act has been terminated prior to the full completion of the intended actions.  No further activity should occur."
+msgstr ""
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr ""
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "Activity against the request has been sufficiently completed to the satisfaction of the requester."
+msgstr ""
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr ""
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "This electronic record should never have existed, though it is possible that real-world decisions were based on it.  (If real-world activity has occurred, the status should be \"cancelled\" rather than \"entered-in-error\".)."
+msgstr ""
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr ""
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, but the authoring/source system does not know which."
+msgstr ""

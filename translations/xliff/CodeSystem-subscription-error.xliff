@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-subscription-error" original="Resource CodeSystem-subscription-error" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-subscription-error" resname="dns-resolution-error">
+        <source>DNS resolution error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-error" resname="dns-resolution-error@definition">
+        <source>DNS resolution error for client rest-hook endpoint.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-error" resname="no-response">
+        <source>No response</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-error" resname="no-response@definition">
+        <source>No response for client rest-hook endpoint.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-error" resname="error-response">
+        <source>Error response</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-error" resname="error-response@definition">
+        <source>Error response from client rest-hook endpoint. Recommended practice: convey the actual HTTP error in an adjacent Coding or in text</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

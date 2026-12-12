@@ -1,0 +1,112 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-MessageCondition" original="Resource CodeSystem-v3-MessageCondition" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="0">
+        <source>Message accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="0@definition">
+        <source>Success. Optional, as in version 2.x the AA conveys success. Used for systems that must always return a status code.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="100">
+        <source>Sequence error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="100@definition">
+        <source>The message elements were not in the proper order, or required elements are missing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="101">
+        <source>Missing required element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="101@definition">
+        <source>A required message element is missing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="102">
+        <source>Data type error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="102@definition">
+        <source>An element is represented by a data type that is not compatible with that which is allowable.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="103">
+        <source>Table value not found</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="103@definition">
+        <source>The value received for a common HL7 or user defined table was not found to match allowable table values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="200">
+        <source>Unsupported message type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="200@definition">
+        <source>The message type is not supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="201">
+        <source>Unsupported interaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="201@definition">
+        <source>The identified interaction is not supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="202">
+        <source>Unsupported ProcessingID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="202@definition">
+        <source>The ProcessingID is not supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="203">
+        <source>Unsupported VersionID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="203@definition">
+        <source>The VersionID is not supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="204">
+        <source>Unknown key identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="204@definition">
+        <source>The identifier for a patient, order, etc. was not found. Occurs for transactions other than additions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="205">
+        <source>Duplicate key identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="205@definition">
+        <source>The identifier for a patient, order, etc. already exists. Occurs in response to addition transactions (e.g. new Admit, new Order, etc.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="206">
+        <source>Application record locked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="206@definition">
+        <source>The transaction could not be performed at the application storage level, e.g. database locked.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="207">
+        <source>Application internal error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MessageCondition" resname="207@definition">
+        <source>A catchall for internal errors not explicitly covered by other error codes.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

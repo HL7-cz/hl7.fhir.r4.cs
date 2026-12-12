@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-MDFSubjectAreaPrefix",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "COI",
+      "source" : "Class of Interest",
+      "target" : ""
+    },
+    {
+      "id" : "COI@definition",
+      "source" : "Holds classes that are of interest to the committee identified by the rest of the Subject Area Name.",
+      "target" : ""
+    },
+    {
+      "id" : "DIM",
+      "source" : "Domain model",
+      "target" : ""
+    },
+    {
+      "id" : "DIM@definition",
+      "source" : "Holds a sub-set of the RIM that is the domain information model for the committee identified by the rest of the Subject Area name.",
+      "target" : ""
+    },
+    {
+      "id" : "RIM",
+      "source" : "RIM content",
+      "target" : ""
+    },
+    {
+      "id" : "RIM@definition",
+      "source" : "Is one of a set of subject areas that hold the classes defined in the Reference Information Model (RIM).",
+      "target" : ""
+    },
+    {
+      "id" : "STW",
+      "source" : "Stewardship",
+      "target" : ""
+    },
+    {
+      "id" : "STW@definition",
+      "source" : "Holds classes whose steward is the committee identified by the remaining portions of the Subject Area Name.",
+      "target" : ""
+    }]
+  }]
+}

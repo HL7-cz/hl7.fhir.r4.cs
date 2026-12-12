@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v3-QueryStatusCode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "aborted",
+      "source" : "aborted",
+      "target" : ""
+    },
+    {
+      "id" : "aborted@definition",
+      "source" : "Query status aborted",
+      "target" : ""
+    },
+    {
+      "id" : "deliveredResponse",
+      "source" : "deliveredResponse",
+      "target" : ""
+    },
+    {
+      "id" : "deliveredResponse@definition",
+      "source" : "Query Status delivered response",
+      "target" : ""
+    },
+    {
+      "id" : "executing",
+      "source" : "executing",
+      "target" : ""
+    },
+    {
+      "id" : "executing@definition",
+      "source" : "Query Status executing",
+      "target" : ""
+    },
+    {
+      "id" : "new",
+      "source" : "new",
+      "target" : ""
+    },
+    {
+      "id" : "new@definition",
+      "source" : "Query Status new",
+      "target" : ""
+    },
+    {
+      "id" : "waitContinuedQueryResponse",
+      "source" : "waitContinuedQueryResponse",
+      "target" : ""
+    },
+    {
+      "id" : "waitContinuedQueryResponse@definition",
+      "source" : "Query Status wait continued",
+      "target" : ""
+    }]
+  }]
+}

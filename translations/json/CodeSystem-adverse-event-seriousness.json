@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-adverse-event-seriousness",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "non-serious",
+      "source" : "Non-serious",
+      "target" : null
+    },
+    {
+      "id" : "non-serious@definition",
+      "source" : "This event is considered not to have the potential for persistent or costly injury or consequence.",
+      "target" : null
+    },
+    {
+      "id" : "serious",
+      "source" : "Serious",
+      "target" : null
+    },
+    {
+      "id" : "serious@definition",
+      "source" : "This event is considered to have the potential for persistent or costly injury or consequence.",
+      "target" : null
+    },
+    {
+      "id" : "!!Non-serious",
+      "source" : "Non-serious",
+      "target" : ""
+    },
+    {
+      "id" : "!!Non-serious@definition",
+      "source" : "Non-serious.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Serious",
+      "source" : "Serious",
+      "target" : ""
+    },
+    {
+      "id" : "!!Serious@definition",
+      "source" : "Serious.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousResultsInDeath",
+      "source" : "Results in death",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousResultsInDeath@definition",
+      "source" : "Results in death.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousIsLifeThreatening",
+      "source" : "Is Life-threatening",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousIsLifeThreatening@definition",
+      "source" : "Is Life-threatening.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousResultsInHospitalization",
+      "source" : "Requires or prolongs inpatient hospitalization",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousResultsInHospitalization@definition",
+      "source" : "Requires inpatient hospitalization or causes prolongation of existing hospitalization.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousResultsInDisability",
+      "source" : "Results in persistent or significant disability/incapacity",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousResultsInDisability@definition",
+      "source" : "Results in persistent or significant disability/incapacity.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousIsBirthDefect",
+      "source" : "Is a congenital anomaly/birth defect",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousIsBirthDefect@definition",
+      "source" : "Is a congenital anomaly/birth defect.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousRequiresPreventImpairment",
+      "source" : "Requires intervention to prevent permanent impairment",
+      "target" : ""
+    },
+    {
+      "id" : "!!SeriousRequiresPreventImpairment@definition",
+      "source" : "Requires intervention to prevent permanent impairment or damage (i.e., an important medical event that requires medical judgement).",
+      "target" : ""
+    }]
+  }]
+}

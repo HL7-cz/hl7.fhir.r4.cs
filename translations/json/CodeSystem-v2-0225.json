@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v2-0225",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "R",
+      "source" : "Required",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Required",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Not Required",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Not Required",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Unknown",
+      "target" : null
+    }]
+  }]
+}

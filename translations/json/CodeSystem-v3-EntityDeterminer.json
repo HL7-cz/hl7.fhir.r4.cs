@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v3-EntityDeterminer",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "INSTANCE",
+      "source" : "specific",
+      "target" : ""
+    },
+    {
+      "id" : "INSTANCE@definition",
+      "original" : "Description:A determiner that specifies that the Entity object represents a particular physical thing (as opposed to a universal, kind, or class of physical thing).\\r\\n\\n                        \\n                           Discussion: It does not matter whether an INSTANCE still exists as a whole at the point in time (or process) when we mention it, for example, a drug product lot is an INSTANCE even though it has been portioned out for retail purpose.",
+      "source" : "**Description:**A determiner that specifies that the Entity object represents a particular physical thing (as opposed to a universal, kind, or class of physical thing).\r\n\r\n**Discussion:** It does not matter whether an INSTANCE still exists as a whole at the point in time (or process) when we mention it, for example, a drug product lot is an INSTANCE even though it has been portioned out for retail purpose.",
+      "target" : "!!"
+    },
+    {
+      "id" : "GROUP",
+      "source" : "specific group",
+      "target" : ""
+    },
+    {
+      "id" : "GROUP@definition",
+      "original" : "A determiner that specifies that the Entity object represents a particular collection of physical things (as opposed to a universal, kind, or class of physical thing).  While the collection may resolve to having only a single individual (or even no individuals), the potential should exist for it to cover multiple individuals.",
+      "source" : "A determiner that specifies that the Entity object represents a particular collection of physical things (as opposed to a universal, kind, or class of physical thing). While the collection may resolve to having only a single individual (or even no individuals), the potential should exist for it to cover multiple individuals.",
+      "target" : "!!"
+    },
+    {
+      "id" : "KIND",
+      "source" : "described",
+      "target" : ""
+    },
+    {
+      "id" : "KIND@definition",
+      "original" : "Description:A determiner that specifies that the Entity object represents a universal, kind or class of physical thing (as opposed to a particular thing).",
+      "source" : "**Description:**A determiner that specifies that the Entity object represents a universal, kind or class of physical thing (as opposed to a particular thing).",
+      "target" : "!!"
+    },
+    {
+      "id" : "GROUPKIND",
+      "source" : "described group",
+      "target" : ""
+    },
+    {
+      "id" : "GROUPKIND@definition",
+      "original" : "A determiner that specifies that the Entity object represents a universal, kind or class of collections physical things.  While the collection may resolve to having only a single individual (or even no individuals), the potential should exist for it to cover multiple individuals.",
+      "source" : "A determiner that specifies that the Entity object represents a universal, kind or class of collections physical things. While the collection may resolve to having only a single individual (or even no individuals), the potential should exist for it to cover multiple individuals.",
+      "target" : "!!"
+    },
+    {
+      "id" : "QUANTIFIED_KIND",
+      "source" : "described quantified",
+      "target" : ""
+    },
+    {
+      "id" : "QUANTIFIED_KIND@definition",
+      "original" : "The described quantified determiner indicates that the given Entity is taken as a general description of a specific amount of a thing. For example, QUANTIFIED_KIND of syringe (quantity = 3,) stands for exactly three syringes.",
+      "source" : "The described quantified determiner indicates that the given Entity is taken as a general description of a specific amount of a thing. For example, QUANTIFIED\\_KIND of syringe (quantity = 3,) stands for exactly three syringes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!INSTANCE@definition",
+      "source" : "Description:A determiner that specifies that the Entity object represents a particular physical thing (as opposed to a universal, kind, or class of physical thing).\\r\\n\\n                        \\n                           Discussion: It does not matter whether an INSTANCE still exists as a whole at the point in time (or process) when we mention it, for example, a drug product lot is an INSTANCE even though it has been portioned out for retail purpose.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GROUP@definition",
+      "source" : "A determiner that specifies that the Entity object represents a particular collection of physical things (as opposed to a universal, kind, or class of physical thing).  While the collection may resolve to having only a single individual (or even no individuals), the potential should exist for it to cover multiple individuals.",
+      "target" : ""
+    },
+    {
+      "id" : "!!KIND@definition",
+      "source" : "Description:A determiner that specifies that the Entity object represents a universal, kind or class of physical thing (as opposed to a particular thing).",
+      "target" : ""
+    },
+    {
+      "id" : "!!GROUPKIND@definition",
+      "source" : "A determiner that specifies that the Entity object represents a universal, kind or class of collections physical things.  While the collection may resolve to having only a single individual (or even no individuals), the potential should exist for it to cover multiple individuals.",
+      "target" : ""
+    },
+    {
+      "id" : "!!QUANTIFIED_KIND@definition",
+      "source" : "The described quantified determiner indicates that the given Entity is taken as a general description of a specific amount of a thing. For example, QUANTIFIED_KIND of syringe (quantity = 3,) stands for exactly three syringes.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-v2-0924",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Annual",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Annual",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "Per Day",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Per Day",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "Per Month",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Per Month",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "Duration of the Order",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Duration of the Order",
+      "target" : null
+    },
+    {
+      "id" : "PL",
+      "source" : "Patients Lifetime",
+      "target" : ""
+    },
+    {
+      "id" : "PL@definition",
+      "source" : "Patients Lifetime",
+      "target" : null
+    },
+    {
+      "id" : "WK",
+      "source" : "Per Week",
+      "target" : ""
+    },
+    {
+      "id" : "WK@definition",
+      "source" : "Per Week",
+      "target" : null
+    },
+    {
+      "id" : "!!O@codesystem-concept-comments",
+      "source" : "Not from UCUM",
+      "target" : ""
+    },
+    {
+      "id" : "!!PL@codesystem-concept-comments",
+      "source" : "Not from UCUM",
+      "target" : ""
+    }]
+  }]
+}

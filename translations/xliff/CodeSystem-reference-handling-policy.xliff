@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-reference-handling-policy" original="Resource CodeSystem-reference-handling-policy" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="literal">
+        <source>Literal References</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="literal@definition">
+        <source>The server supports and populates Literal references (i.e. using Reference.reference) where they are known (this code does not guarantee that all references are literal; see 'enforced').</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="logical">
+        <source>Logical References</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="logical@definition">
+        <source>The server allows logical references (i.e. using Reference.identifier).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="resolves">
+        <source>Resolves References</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="resolves@definition">
+        <source>The server will attempt to resolve logical references to literal references - i.e. converting Reference.identifier to Reference.reference (if resolution fails, the server may still accept resources; see logical).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="enforced">
+        <source>Reference Integrity Enforced</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="enforced@definition">
+        <source>The server enforces that references have integrity - e.g. it ensures that references can always be resolved. This is typically the case for clinical record systems, but often not the case for middleware/proxy systems.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="local">
+        <source>Local References Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reference-handling-policy" resname="local@definition">
+        <source>The server does not support references that point to other servers.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

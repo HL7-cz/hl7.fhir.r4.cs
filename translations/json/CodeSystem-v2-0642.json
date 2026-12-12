@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-v2-0642",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "D",
+      "source" : "DOP/DOQ",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "DOP/DOQ",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "MIN/MAX",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "MIN/MAX",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "Override",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Override",
+      "target" : null
+    },
+    {
+      "id" : "!!D@codesystem-concept-comments",
+      "source" : "Corresponds to the theory that calculates the appropriate order point and recommends the quantity to order based on system parameters and historical trends.  DOP stands for Dynamic Order Point, and DOQ stands for Dynamic Order Quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "!!M@codesystem-concept-comments",
+      "source" : "Corresponds to theory - the quantity recommended is the Order Quantity, less the On Hand Quantity, and less the On Order Quantity.  The Order Amount is the desired Maximum On Hand Quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "!!O@codesystem-concept-comments",
+      "source" : "The quantity recommended is the Order Quantity, less the On Order Quantity.  The Order Amount is the amount to order when the On Hand reaches the Order Point.",
+      "target" : ""
+    }]
+  }]
+}

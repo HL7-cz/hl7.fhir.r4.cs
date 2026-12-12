@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-care-team-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "proposed",
+      "source" : "Proposed",
+      "target" : ""
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "The care team has been drafted and proposed, but not yet participating in the coordination and delivery of patient care.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The care team is currently participating in the coordination and delivery of care.",
+      "target" : ""
+    },
+    {
+      "id" : "suspended",
+      "source" : "Suspended",
+      "target" : ""
+    },
+    {
+      "id" : "suspended@definition",
+      "source" : "The care team is temporarily on hold or suspended and not participating in the coordination and delivery of care.",
+      "target" : ""
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : ""
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The care team was, but is no longer, participating in the coordination and delivery of care.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The care team should have never existed.",
+      "target" : ""
+    }]
+  }]
+}

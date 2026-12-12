@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0334",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PT",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "PT@definition",
+      "source" : "Patient",
+      "target" : null
+    },
+    {
+      "id" : "GT",
+      "source" : "Guarantor",
+      "target" : ""
+    },
+    {
+      "id" : "GT@definition",
+      "source" : "Guarantor",
+      "target" : null
+    },
+    {
+      "id" : "IN",
+      "source" : "Insured",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "source" : "Insured",
+      "target" : null
+    },
+    {
+      "id" : "AP",
+      "source" : "Associated party",
+      "target" : ""
+    },
+    {
+      "id" : "AP@definition",
+      "source" : "Associated party",
+      "target" : null
+    }]
+  }]
+}

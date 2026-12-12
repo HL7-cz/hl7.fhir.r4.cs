@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-CodeSystemType" original="Resource CodeSystem-v3-CodeSystemType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-CodeSystemType" resname="E">
+        <source>External</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CodeSystemType" resname="E@definition">
+        <source>Code system is created and maintained by an organization outside of HL7</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CodeSystemType" resname="EI">
+        <source>external-internal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CodeSystemType" resname="EI@definition">
+        <source>Code system is created and updated by an organization outside of HL7, but an internal copy is mainted by HL7 for convenience</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CodeSystemType" resname="I">
+        <source>Internal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-CodeSystemType" resname="I@definition">
+        <source>Code system is created and maintained by HL7</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,69 @@
+{
+  "id" : "CodeSystem-v3-ActRelationshipCheckpoint",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "B",
+      "source" : "beginning",
+      "target" : ""
+    },
+    {
+      "id" : "B@definition",
+      "source" : "Condition is tested every time before execution of the service (WHILE condition DO service).",
+      "target" : ""
+    },
+    {
+      "id" : "E",
+      "source" : "end",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "original" : "Condition is tested at the end of a repeated service execution.  The service is repeated only if the condition is true (DO service WHILE condition).",
+      "source" : "Condition is tested at the end of a repeated service execution. The service is repeated only if the condition is true (DO service WHILE condition).",
+      "target" : "!!"
+    },
+    {
+      "id" : "S",
+      "source" : "entry",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Condition is tested once before the service is executed (IF condition THEN service).",
+      "target" : ""
+    },
+    {
+      "id" : "T",
+      "source" : "through",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "original" : "Condition must be true throughout the execution and the service is interrupted (asynchronously) as soon as the condition turns false (asynchronous WHILE loop).  The service must be interruptible.",
+      "source" : "Condition must be true throughout the execution and the service is interrupted (asynchronously) as soon as the condition turns false (asynchronous WHILE loop). The service must be interruptible.",
+      "target" : "!!"
+    },
+    {
+      "id" : "X",
+      "source" : "exit",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Condition is a loop checkpoint, i.e. it is a step of an activity plan and, if negative causes the containing loop to exit.",
+      "target" : ""
+    },
+    {
+      "id" : "!!E@definition",
+      "source" : "Condition is tested at the end of a repeated service execution.  The service is repeated only if the condition is true (DO service WHILE condition).",
+      "target" : ""
+    },
+    {
+      "id" : "!!T@definition",
+      "source" : "Condition must be true throughout the execution and the service is interrupted (asynchronously) as soon as the condition turns false (asynchronous WHILE loop).  The service must be interruptible.",
+      "target" : ""
+    }]
+  }]
+}

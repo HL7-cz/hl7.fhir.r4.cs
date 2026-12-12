@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-reference-version-rules",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "either",
+      "source" : "Either Specific or independent",
+      "target" : ""
+    },
+    {
+      "id" : "either@definition",
+      "source" : "The reference may be either version independent or version specific.",
+      "target" : ""
+    },
+    {
+      "id" : "independent",
+      "source" : "Version independent",
+      "target" : ""
+    },
+    {
+      "id" : "independent@definition",
+      "source" : "The reference must be version independent.",
+      "target" : ""
+    },
+    {
+      "id" : "specific",
+      "source" : "Version Specific",
+      "target" : ""
+    },
+    {
+      "id" : "specific@definition",
+      "source" : "The reference must be version specific.",
+      "target" : ""
+    }]
+  }]
+}

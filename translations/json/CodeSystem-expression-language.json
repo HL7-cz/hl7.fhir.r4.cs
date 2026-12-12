@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-expression-language",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "text/cql",
+      "source" : "CQL",
+      "target" : ""
+    },
+    {
+      "id" : "text/cql@definition",
+      "source" : "Clinical Quality Language.",
+      "target" : ""
+    },
+    {
+      "id" : "text/fhirpath",
+      "source" : "FHIRPath",
+      "target" : ""
+    },
+    {
+      "id" : "text/fhirpath@definition",
+      "source" : "FHIRPath.",
+      "target" : ""
+    },
+    {
+      "id" : "application/x-fhir-query",
+      "source" : "FHIR Query",
+      "target" : ""
+    },
+    {
+      "id" : "application/x-fhir-query@definition",
+      "source" : "FHIR's RESTful query syntax - typically independent of base URL.",
+      "target" : ""
+    }]
+  }]
+}

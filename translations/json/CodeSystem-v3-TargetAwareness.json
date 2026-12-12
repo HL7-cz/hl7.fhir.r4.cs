@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v3-TargetAwareness",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "D",
+      "source" : "denying",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Target person has been informed about the issue but currently denies it.",
+      "target" : ""
+    },
+    {
+      "id" : "F",
+      "source" : "full awareness",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Target person is fully aware of the issue.",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "incapable",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Target person is not capable of comprehending the issue.",
+      "target" : ""
+    },
+    {
+      "id" : "M",
+      "source" : "marginal",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Target person is marginally aware of the issue.",
+      "target" : ""
+    },
+    {
+      "id" : "P",
+      "source" : "partial",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Target person is partially aware of the issue.",
+      "target" : ""
+    },
+    {
+      "id" : "U",
+      "source" : "uninformed",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Target person has not yet been informed of the issue.",
+      "target" : ""
+    }]
+  }]
+}

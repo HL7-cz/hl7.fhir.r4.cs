@@ -1,0 +1,59 @@
+{
+  "id" : "CodeSystem-encounter-location-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : ""
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "The patient is planned to be moved to this location at some point in the future.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "original" : "The patient is currently at this location, or was between the period specified.\\r\\rA system may update these records when the patient leaves the location to either reserved, or completed.",
+      "source" : "The patient is currently at this location, or was between the period specified.\r\rA system may update these records when the patient leaves the location to either reserved, or completed.",
+      "target" : "!!"
+    },
+    {
+      "id" : "reserved",
+      "source" : "Reserved",
+      "target" : ""
+    },
+    {
+      "id" : "reserved@definition",
+      "source" : "This location is held empty for this patient.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "original" : "The patient was at this location during the period specified.\\r\\rNot to be used when the patient is currently at the location.",
+      "source" : "The patient was at this location during the period specified.\r\rNot to be used when the patient is currently at the location.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!active@definition",
+      "source" : "The patient is currently at this location, or was between the period specified.\\r\\rA system may update these records when the patient leaves the location to either reserved, or completed.",
+      "target" : ""
+    },
+    {
+      "id" : "!!completed@definition",
+      "source" : "The patient was at this location during the period specified.\\r\\rNot to be used when the patient is currently at the location.",
+      "target" : ""
+    }]
+  }]
+}

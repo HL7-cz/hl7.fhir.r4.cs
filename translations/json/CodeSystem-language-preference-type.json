@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-language-preference-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "verbal",
+      "source" : "verbal",
+      "target" : ""
+    },
+    {
+      "id" : "verbal@definition",
+      "source" : "The patient prefers to verbally communicate with the associated language.",
+      "target" : ""
+    },
+    {
+      "id" : "written",
+      "source" : "written",
+      "target" : ""
+    },
+    {
+      "id" : "written@definition",
+      "source" : "The patient prefers to communicate in writing with the associated language.",
+      "target" : ""
+    }]
+  }]
+}

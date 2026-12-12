@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-goal-priority",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "high-priority",
+      "source" : "High Priority",
+      "target" : ""
+    },
+    {
+      "id" : "high-priority@definition",
+      "source" : "Indicates that the goal is of considerable importance and should be a primary focus of care delivery.",
+      "target" : ""
+    },
+    {
+      "id" : "medium-priority",
+      "source" : "Medium Priority",
+      "target" : ""
+    },
+    {
+      "id" : "medium-priority@definition",
+      "source" : "Indicates that the goal has a reasonable degree of importance and that concrete action should be taken towards the goal.  Attainment is not as critical as high-priority goals.",
+      "target" : ""
+    },
+    {
+      "id" : "low-priority",
+      "source" : "Low Priority",
+      "target" : ""
+    },
+    {
+      "id" : "low-priority@definition",
+      "source" : "The goal is desirable but is not sufficiently important to devote significant resources to.  Achievement of the goal may be sought when incidental to achieving other goals.",
+      "target" : ""
+    }]
+  }]
+}

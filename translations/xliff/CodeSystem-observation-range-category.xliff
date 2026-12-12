@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-observation-range-category" original="Resource CodeSystem-observation-range-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-observation-range-category" resname="reference">
+        <source>reference range</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-range-category" resname="reference@definition">
+        <source>Reference (Normal) Range for Ordinal and Continuous Observations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-range-category" resname="critical">
+        <source>critical range</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-range-category" resname="critical@definition">
+        <source>Critical Range for Ordinal and Continuous Observations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-range-category" resname="absolute">
+        <source>absolute range</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-range-category" resname="absolute@definition">
+        <source>Absolute Range for Ordinal and Continuous Observations. Results outside this range are not possible.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

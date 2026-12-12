@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-service-delivery-method",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "virtual",
+      "source" : "Virtual",
+      "target" : ""
+    },
+    {
+      "id" : "virtual@definition",
+      "source" : "Delivery not requiring provider and patient to be physically co-located, such as tele-medicine",
+      "target" : ""
+    },
+    {
+      "id" : "physical",
+      "source" : "Physical",
+      "target" : ""
+    },
+    {
+      "id" : "physical@definition",
+      "source" : "Traditional delivery requiring provider and patient to be physically co-located.",
+      "target" : ""
+    }]
+  }]
+}

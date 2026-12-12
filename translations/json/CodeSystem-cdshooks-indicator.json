@@ -1,0 +1,40 @@
+{
+  "id" : "CodeSystem-cdshooks-indicator",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "info",
+      "original" : "The response is informational",
+      "source" : "Information",
+      "target" : "!!"
+    },
+    {
+      "id" : "info@definition",
+      "source" : "The response is informational and indicates that it contains additional information      or relevant guidance that may be of interest",
+      "target" : null
+    },
+    {
+      "id" : "warning",
+      "original" : "The response is a warning",
+      "source" : "Warning",
+      "target" : "!!"
+    },
+    {
+      "id" : "warning@definition",
+      "source" : "The response is a warning and indicates that it contains urgent or highly relevant      information that should be considered",
+      "target" : null
+    },
+    {
+      "id" : "critical",
+      "original" : "The response is critical and indicates the workflow should not be allowed to proceed",
+      "source" : "Critical",
+      "target" : "!!"
+    },
+    {
+      "id" : "critical@definition",
+      "source" : "The response is critical and indicates that it contains information or activities      that have high urgency and importance that should be immediately addressed",
+      "target" : null
+    }]
+  }]
+}

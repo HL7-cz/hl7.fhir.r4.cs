@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-goal-acceptance-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "agree",
+      "source" : "Agree",
+      "target" : ""
+    },
+    {
+      "id" : "agree@definition",
+      "source" : "Stakeholder supports pursuit of the goal.",
+      "target" : ""
+    },
+    {
+      "id" : "disagree",
+      "source" : "Disagree",
+      "target" : ""
+    },
+    {
+      "id" : "disagree@definition",
+      "source" : "Stakeholder is not in support of the pursuit of the goal.",
+      "target" : ""
+    },
+    {
+      "id" : "pending",
+      "source" : "Pending",
+      "target" : ""
+    },
+    {
+      "id" : "pending@definition",
+      "source" : "Stakeholder has not yet made a decision on whether they support the goal.",
+      "target" : ""
+    }]
+  }]
+}

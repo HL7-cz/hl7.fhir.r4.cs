@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-v2-0948",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CAUS",
+      "source" : "Causes/caused",
+      "target" : ""
+    },
+    {
+      "id" : "CAUS@definition",
+      "source" : "Source universal service identifier causes/caused the outcome(s) on the target",
+      "target" : ""
+    },
+    {
+      "id" : "COMP",
+      "source" : "Component of",
+      "target" : ""
+    },
+    {
+      "id" : "COMP@definition",
+      "source" : "Target universal service identifier is a component of source universal identifier",
+      "target" : ""
+    },
+    {
+      "id" : "CONCR",
+      "source" : "Concurrently",
+      "target" : ""
+    },
+    {
+      "id" : "CONCR@definition",
+      "source" : "Source and target universal service identifier should start concurrently",
+      "target" : ""
+    },
+    {
+      "id" : "EVID",
+      "source" : "Evidence",
+      "target" : ""
+    },
+    {
+      "id" : "EVID@definition",
+      "source" : "Source universal service identifier provides evidence for target universal service identifier",
+      "target" : ""
+    },
+    {
+      "id" : "INTF",
+      "source" : "Interferes / interfered",
+      "target" : ""
+    },
+    {
+      "id" : "INTF@definition",
+      "source" : "Source universal service identifier interferes / interfered with fulfilment of target universal service identifier",
+      "target" : ""
+    },
+    {
+      "id" : "LIMIT",
+      "source" : "Limits/limited",
+      "target" : ""
+    },
+    {
+      "id" : "LIMIT@definition",
+      "source" : "Source universal service identifier limits/limited the fulfillment of target universal service identifier",
+      "target" : ""
+    },
+    {
+      "id" : "SUCCD",
+      "source" : "Succeeds",
+      "target" : ""
+    },
+    {
+      "id" : "SUCCD@definition",
+      "source" : "Target universal service identifier should succeed (starts after end of) source universal service identifier",
+      "target" : ""
+    },
+    {
+      "id" : "SVTGT",
+      "source" : "Service target",
+      "target" : ""
+    },
+    {
+      "id" : "SVTGT@definition",
+      "source" : "Target universal service identifier is the object of the service identified by the source universal service identifier",
+      "target" : ""
+    },
+    {
+      "id" : "TRIG",
+      "source" : "Triggers/triggered",
+      "target" : ""
+    },
+    {
+      "id" : "TRIG@definition",
+      "source" : "Source universal service identifier triggers action of target universal service identifier",
+      "target" : ""
+    }]
+  }]
+}

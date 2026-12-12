@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-claim-adjudication-basis-categories" original="Resource CodeSystem-claim-adjudication-basis-categories" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="billing-network-status">
+        <source>Billing Provider Network Status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="billing-network-status@definition">
+        <source>Indicates the billing provider's participation status with the payer's network or contractual arrangements used in the adjudication of the claim, including determination of applicable pricing, coverage, or payment rules.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="rendering-network-status">
+        <source>Rendering Provider Network Status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="rendering-network-status@definition">
+        <source>Indicates the rendering provider's participation status with the payer's network or contractual arrangements used in the adjudication of the claim, including determination of applicable pricing, coverage, or payment rules.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="benefit-payment-status">
+        <source>Benefit Payment Status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="benefit-payment-status@definition">
+        <source>Indicates the network or contractual status of the service or product (in or out of network) in context to its provisioning used in the adjudication of the claim, including determination of applicable pricing, coverage, or payment rules</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="adjustment-reason">
+        <source>Adjustment Reason</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="adjustment-reason@definition">
+        <source>Indicates that a policy, contract, or administratively defined adjustment rationale was applied during claim adjudication, affecting the allowed amount, payment amount, or member liability.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="medical-management-requirement">
+        <source>Medical Management Requirements</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-claim-adjudication-basis-categories" resname="medical-management-requirement@definition">
+        <source>Indicates that compliance with a medical management requirement (such as prior authorization, referral, step therapy, or utilization review) was a factor in the adjudication of the claim.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

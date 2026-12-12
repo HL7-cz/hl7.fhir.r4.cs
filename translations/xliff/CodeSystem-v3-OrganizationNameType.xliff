@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-OrganizationNameType" original="Resource CodeSystem-v3-OrganizationNameType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-OrganizationNameType" resname="A">
+        <source>Alias</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-OrganizationNameType" resname="A@definition">
+        <source>An alias, typically a shorter name than the legal name. This is the default.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-OrganizationNameType" resname="L">
+        <source>Legal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-OrganizationNameType" resname="L@definition">
+        <source>The full legal name of the organization as used in public records.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-OrganizationNameType" resname="ST">
+        <source>Stock exchange</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-OrganizationNameType" resname="ST@definition">
+        <source>A stock market ticker symbol.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

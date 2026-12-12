@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-measure-report-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "individual",
+      "source" : "Individual",
+      "target" : ""
+    },
+    {
+      "id" : "individual@definition",
+      "source" : "An individual report that provides information on the performance for a given measure with respect to a single subject.",
+      "target" : ""
+    },
+    {
+      "id" : "subject-list",
+      "source" : "Subject List",
+      "target" : ""
+    },
+    {
+      "id" : "subject-list@definition",
+      "source" : "A subject list report that includes a listing of subjects that satisfied each population criteria in the measure.",
+      "target" : ""
+    },
+    {
+      "id" : "summary",
+      "source" : "Summary",
+      "target" : ""
+    },
+    {
+      "id" : "summary@definition",
+      "source" : "A summary report that returns the number of members in each population criteria for the measure.",
+      "target" : ""
+    },
+    {
+      "id" : "data-collection",
+      "source" : "Data Collection",
+      "target" : ""
+    },
+    {
+      "id" : "data-collection@definition",
+      "source" : "A data collection report that contains data-of-interest for the measure.",
+      "target" : ""
+    }]
+  }]
+}

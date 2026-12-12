@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-map-source-list-mode" original="Resource CodeSystem-map-source-list-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="first">
+        <source>First</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="first@definition">
+        <source>Only process this rule for the first in the list.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="not_first">
+        <source>All but the first</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="not_first@definition">
+        <source>Process this rule for all but the first.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="last">
+        <source>Last</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="last@definition">
+        <source>Only process this rule for the last in the list.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="not_last">
+        <source>All but the last</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="not_last@definition">
+        <source>Process this rule for all but the last.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="only_one">
+        <source>Enforce only one</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-source-list-mode" resname="only_one@definition">
+        <source>Only process this rule is there is only item.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

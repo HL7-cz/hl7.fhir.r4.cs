@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ManagedParticipationStatus" original="Resource CodeSystem-v3-ManagedParticipationStatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="normal">
+        <source>normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="normal@definition">
+        <source>The 'typical' state. Excludes &quot;nullified&quot; which represents the termination state of a participation instance that was created in error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="active">
+        <source>active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="active@definition">
+        <source>The state representing the fact that the Participation is in progress.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="cancelled">
+        <source>cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="cancelled@definition">
+        <source>The terminal state resulting from cancellation of the Participation prior to activation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="completed">
+        <source>completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="completed@definition">
+        <source>The terminal state representing the successful completion of the Participation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="pending">
+        <source>pending</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="pending@definition">
+        <source>The state representing that fact that the Participation has not yet become active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="nullified">
+        <source>nullified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ManagedParticipationStatus" resname="nullified@definition">
+        <source>The state representing the termination of a Participation instance that was created in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

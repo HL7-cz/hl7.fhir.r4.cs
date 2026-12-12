@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-measure-data-usage",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "supplemental-data",
+      "source" : "Supplemental Data",
+      "target" : ""
+    },
+    {
+      "id" : "supplemental-data@definition",
+      "source" : "The data is intended to be provided as additional information alongside the measure results.",
+      "target" : ""
+    },
+    {
+      "id" : "risk-adjustment-factor",
+      "source" : "Risk Adjustment Factor",
+      "target" : ""
+    },
+    {
+      "id" : "risk-adjustment-factor@definition",
+      "source" : "The data is intended to be used to calculate and apply a risk adjustment model for the measure.",
+      "target" : ""
+    }]
+  }]
+}

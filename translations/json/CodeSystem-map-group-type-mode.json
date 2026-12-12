@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-map-group-type-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "none",
+      "source" : "Not a Default",
+      "target" : ""
+    },
+    {
+      "id" : "none@definition",
+      "source" : "This group is not a default group for the types.",
+      "target" : ""
+    },
+    {
+      "id" : "types",
+      "source" : "Default for Type Combination",
+      "target" : ""
+    },
+    {
+      "id" : "types@definition",
+      "source" : "This group is a default mapping group for the specified types and for the primary source type.",
+      "target" : ""
+    },
+    {
+      "id" : "type-and-types",
+      "source" : "Default for type + combination",
+      "target" : ""
+    },
+    {
+      "id" : "type-and-types@definition",
+      "source" : "This group is a default mapping group for the specified types.",
+      "target" : ""
+    }]
+  }]
+}

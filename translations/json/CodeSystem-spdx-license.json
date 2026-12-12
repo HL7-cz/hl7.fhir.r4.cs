@@ -1,0 +1,4531 @@
+{
+  "id" : "CodeSystem-spdx-license",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "not-open-source",
+      "source" : "Not open source",
+      "target" : ""
+    },
+    {
+      "id" : "not-open-source@definition",
+      "source" : "Not an open source license.",
+      "target" : ""
+    },
+    {
+      "id" : "0BSD",
+      "source" : "BSD Zero Clause License",
+      "target" : ""
+    },
+    {
+      "id" : "AAL",
+      "source" : "Attribution Assurance License",
+      "target" : ""
+    },
+    {
+      "id" : "Abstyles",
+      "source" : "Abstyles License",
+      "target" : ""
+    },
+    {
+      "id" : "AdaCore-doc",
+      "source" : "AdaCore Doc License",
+      "target" : null
+    },
+    {
+      "id" : "Adobe-2006",
+      "source" : "Adobe Systems Incorporated Source Code License Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "Adobe-Glyph",
+      "source" : "Adobe Glyph List License",
+      "target" : ""
+    },
+    {
+      "id" : "ADSL",
+      "source" : "Amazon Digital Services License",
+      "target" : ""
+    },
+    {
+      "id" : "AFL-1.1",
+      "source" : "Academic Free License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "AFL-1.2",
+      "source" : "Academic Free License v1.2",
+      "target" : ""
+    },
+    {
+      "id" : "AFL-2.0",
+      "source" : "Academic Free License v2.0",
+      "target" : ""
+    },
+    {
+      "id" : "AFL-2.1",
+      "source" : "Academic Free License v2.1",
+      "target" : ""
+    },
+    {
+      "id" : "AFL-3.0",
+      "source" : "Academic Free License v3.0",
+      "target" : ""
+    },
+    {
+      "id" : "Afmparse",
+      "source" : "Afmparse License",
+      "target" : ""
+    },
+    {
+      "id" : "AGPL-1.0",
+      "source" : "Affero General Public License v1.0",
+      "target" : null
+    },
+    {
+      "id" : "AGPL-1.0-only",
+      "source" : "Affero General Public License v1.0 only",
+      "target" : ""
+    },
+    {
+      "id" : "AGPL-1.0-or-later",
+      "source" : "Affero General Public License v1.0 or later",
+      "target" : ""
+    },
+    {
+      "id" : "AGPL-3.0",
+      "source" : "GNU Affero General Public License v3.0",
+      "target" : null
+    },
+    {
+      "id" : "AGPL-3.0-only",
+      "source" : "GNU Affero General Public License v3.0 only",
+      "target" : ""
+    },
+    {
+      "id" : "AGPL-3.0-or-later",
+      "source" : "GNU Affero General Public License v3.0 or later",
+      "target" : ""
+    },
+    {
+      "id" : "Aladdin",
+      "source" : "Aladdin Free Public License",
+      "target" : ""
+    },
+    {
+      "id" : "AMDPLPA",
+      "source" : "AMD's plpa_map.c License",
+      "target" : ""
+    },
+    {
+      "id" : "AML",
+      "source" : "Apple MIT License",
+      "target" : ""
+    },
+    {
+      "id" : "AMPAS",
+      "source" : "Academy of Motion Picture Arts and Sciences BSD",
+      "target" : ""
+    },
+    {
+      "id" : "ANTLR-PD",
+      "source" : "ANTLR Software Rights Notice",
+      "target" : ""
+    },
+    {
+      "id" : "ANTLR-PD-fallback",
+      "source" : "ANTLR Software Rights Notice with license fallback",
+      "target" : null
+    },
+    {
+      "id" : "Apache-1.0",
+      "source" : "Apache License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "Apache-1.1",
+      "source" : "Apache License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "Apache-2.0",
+      "source" : "Apache License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "APAFML",
+      "source" : "Adobe Postscript AFM License",
+      "target" : ""
+    },
+    {
+      "id" : "APL-1.0",
+      "source" : "Adaptive Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "App-s2p",
+      "source" : "App::s2p License",
+      "target" : null
+    },
+    {
+      "id" : "APSL-1.0",
+      "source" : "Apple Public Source License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "APSL-1.1",
+      "source" : "Apple Public Source License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "APSL-1.2",
+      "source" : "Apple Public Source License 1.2",
+      "target" : ""
+    },
+    {
+      "id" : "APSL-2.0",
+      "source" : "Apple Public Source License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "Arphic-1999",
+      "source" : "Arphic Public License",
+      "target" : null
+    },
+    {
+      "id" : "Artistic-1.0",
+      "source" : "Artistic License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "Artistic-1.0-cl8",
+      "source" : "Artistic License 1.0 w/clause 8",
+      "target" : ""
+    },
+    {
+      "id" : "Artistic-1.0-Perl",
+      "source" : "Artistic License 1.0 (Perl)",
+      "target" : ""
+    },
+    {
+      "id" : "Artistic-2.0",
+      "source" : "Artistic License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "ASWF-Digital-Assets-1.0",
+      "source" : "ASWF Digital Assets License version 1.0",
+      "target" : null
+    },
+    {
+      "id" : "ASWF-Digital-Assets-1.1",
+      "source" : "ASWF Digital Assets License 1.1",
+      "target" : null
+    },
+    {
+      "id" : "Baekmuk",
+      "source" : "Baekmuk License",
+      "target" : null
+    },
+    {
+      "id" : "Bahyph",
+      "source" : "Bahyph License",
+      "target" : ""
+    },
+    {
+      "id" : "Barr",
+      "source" : "Barr License",
+      "target" : ""
+    },
+    {
+      "id" : "Beerware",
+      "source" : "Beerware License",
+      "target" : ""
+    },
+    {
+      "id" : "Bitstream-Charter",
+      "source" : "Bitstream Charter Font License",
+      "target" : null
+    },
+    {
+      "id" : "Bitstream-Vera",
+      "source" : "Bitstream Vera Font License",
+      "target" : null
+    },
+    {
+      "id" : "BitTorrent-1.0",
+      "source" : "BitTorrent Open Source License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "BitTorrent-1.1",
+      "source" : "BitTorrent Open Source License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "blessing",
+      "source" : "SQLite Blessing",
+      "target" : null
+    },
+    {
+      "id" : "BlueOak-1.0.0",
+      "source" : "Blue Oak Model License 1.0.0",
+      "target" : null
+    },
+    {
+      "id" : "Boehm-GC",
+      "source" : "Boehm-Demers-Weiser GC License",
+      "target" : null
+    },
+    {
+      "id" : "Borceux",
+      "source" : "Borceux license",
+      "target" : ""
+    },
+    {
+      "id" : "Brian-Gladman-3-Clause",
+      "source" : "Brian Gladman 3-Clause License",
+      "target" : null
+    },
+    {
+      "id" : "BSD-1-Clause",
+      "source" : "BSD 1-Clause License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-2-Clause",
+      "source" : "BSD 2-Clause \"Simplified\" License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-2-Clause-FreeBSD",
+      "source" : "BSD 2-Clause FreeBSD License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-2-Clause-NetBSD",
+      "source" : "BSD 2-Clause NetBSD License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-2-Clause-Patent",
+      "source" : "BSD-2-Clause Plus Patent License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-2-Clause-Views",
+      "source" : "BSD 2-Clause with views sentence",
+      "target" : null
+    },
+    {
+      "id" : "BSD-3-Clause",
+      "source" : "BSD 3-Clause \"New\" or \"Revised\" License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-Attribution",
+      "source" : "BSD with attribution",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-Clear",
+      "source" : "BSD 3-Clause Clear License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-LBNL",
+      "source" : "Lawrence Berkeley National Labs BSD variant license",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-Modification",
+      "source" : "BSD 3-Clause Modification",
+      "target" : null
+    },
+    {
+      "id" : "BSD-3-Clause-No-Military-License",
+      "source" : "BSD 3-Clause No Military License",
+      "target" : null
+    },
+    {
+      "id" : "BSD-3-Clause-No-Nuclear-License",
+      "source" : "BSD 3-Clause No Nuclear License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-No-Nuclear-License-2014",
+      "source" : "BSD 3-Clause No Nuclear License 2014",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-No-Nuclear-Warranty",
+      "source" : "BSD 3-Clause No Nuclear Warranty",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-3-Clause-Open-MPI",
+      "source" : "BSD 3-Clause Open MPI variant",
+      "target" : null
+    },
+    {
+      "id" : "BSD-4-Clause",
+      "source" : "BSD 4-Clause \"Original\" or \"Old\" License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-4-Clause-Shortened",
+      "source" : "BSD 4 Clause Shortened",
+      "target" : null
+    },
+    {
+      "id" : "BSD-4-Clause-UC",
+      "source" : "BSD-4-Clause (University of California-Specific)",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-4.3RENO",
+      "source" : "BSD 4.3 RENO License",
+      "target" : null
+    },
+    {
+      "id" : "BSD-4.3TAHOE",
+      "source" : "BSD 4.3 TAHOE License",
+      "target" : null
+    },
+    {
+      "id" : "BSD-Advertising-Acknowledgement",
+      "source" : "BSD Advertising Acknowledgement License",
+      "target" : null
+    },
+    {
+      "id" : "BSD-Attribution-HPND-disclaimer",
+      "source" : "BSD with Attribution and HPND disclaimer",
+      "target" : null
+    },
+    {
+      "id" : "BSD-Protection",
+      "source" : "BSD Protection License",
+      "target" : ""
+    },
+    {
+      "id" : "BSD-Source-Code",
+      "source" : "BSD Source Code Attribution",
+      "target" : ""
+    },
+    {
+      "id" : "BSL-1.0",
+      "source" : "Boost Software License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "BUSL-1.1",
+      "source" : "Business Source License 1.1",
+      "target" : null
+    },
+    {
+      "id" : "bzip2-1.0.5",
+      "source" : "bzip2 and libbzip2 License v1.0.5",
+      "target" : ""
+    },
+    {
+      "id" : "bzip2-1.0.6",
+      "source" : "bzip2 and libbzip2 License v1.0.6",
+      "target" : ""
+    },
+    {
+      "id" : "C-UDA-1.0",
+      "source" : "Computational Use of Data Agreement v1.0",
+      "target" : null
+    },
+    {
+      "id" : "CAL-1.0",
+      "source" : "Cryptographic Autonomy License 1.0",
+      "target" : null
+    },
+    {
+      "id" : "CAL-1.0-Combined-Work-Exception",
+      "source" : "Cryptographic Autonomy License 1.0 (Combined Work Exception)",
+      "target" : null
+    },
+    {
+      "id" : "Caldera",
+      "source" : "Caldera License",
+      "target" : ""
+    },
+    {
+      "id" : "CATOSL-1.1",
+      "source" : "Computer Associates Trusted Open Source License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-1.0",
+      "source" : "Creative Commons Attribution 1.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-2.0",
+      "source" : "Creative Commons Attribution 2.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-2.5",
+      "source" : "Creative Commons Attribution 2.5 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-2.5-AU",
+      "source" : "Creative Commons Attribution 2.5 Australia",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-3.0",
+      "source" : "Creative Commons Attribution 3.0 Unported",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-3.0-AT",
+      "source" : "Creative Commons Attribution 3.0 Austria",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-3.0-DE",
+      "source" : "Creative Commons Attribution 3.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-3.0-IGO",
+      "source" : "Creative Commons Attribution 3.0 IGO",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-3.0-NL",
+      "source" : "Creative Commons Attribution 3.0 Netherlands",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-3.0-US",
+      "source" : "Creative Commons Attribution 3.0 United States",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-4.0",
+      "source" : "Creative Commons Attribution 4.0 International",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-1.0",
+      "source" : "Creative Commons Attribution Non Commercial 1.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-2.0",
+      "source" : "Creative Commons Attribution Non Commercial 2.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-2.5",
+      "source" : "Creative Commons Attribution Non Commercial 2.5 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-3.0",
+      "source" : "Creative Commons Attribution Non Commercial 3.0 Unported",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-3.0-DE",
+      "source" : "Creative Commons Attribution Non Commercial 3.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-4.0",
+      "source" : "Creative Commons Attribution Non Commercial 4.0 International",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-ND-1.0",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 1.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-ND-2.0",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 2.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-ND-2.5",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 2.5 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-ND-3.0",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 3.0 Unported",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-ND-3.0-DE",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 3.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-ND-3.0-IGO",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 3.0 IGO",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-ND-4.0",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-SA-1.0",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 1.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-SA-2.0",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 2.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-SA-2.0-DE",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 2.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-SA-2.0-FR",
+      "source" : "Creative Commons Attribution-NonCommercial-ShareAlike 2.0 France",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-SA-2.0-UK",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 2.0 England and Wales",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-SA-2.5",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 2.5 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-SA-3.0",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 3.0 Unported",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-NC-SA-3.0-DE",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 3.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-SA-3.0-IGO",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 3.0 IGO",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-NC-SA-4.0",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-ND-1.0",
+      "source" : "Creative Commons Attribution No Derivatives 1.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-ND-2.0",
+      "source" : "Creative Commons Attribution No Derivatives 2.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-ND-2.5",
+      "source" : "Creative Commons Attribution No Derivatives 2.5 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-ND-3.0",
+      "source" : "Creative Commons Attribution No Derivatives 3.0 Unported",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-ND-3.0-DE",
+      "source" : "Creative Commons Attribution No Derivatives 3.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-ND-4.0",
+      "source" : "Creative Commons Attribution No Derivatives 4.0 International",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-SA-1.0",
+      "source" : "Creative Commons Attribution Share Alike 1.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-SA-2.0",
+      "source" : "Creative Commons Attribution Share Alike 2.0 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-SA-2.0-UK",
+      "source" : "Creative Commons Attribution Share Alike 2.0 England and Wales",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-SA-2.1-JP",
+      "source" : "Creative Commons Attribution Share Alike 2.1 Japan",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-SA-2.5",
+      "source" : "Creative Commons Attribution Share Alike 2.5 Generic",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-SA-3.0",
+      "source" : "Creative Commons Attribution Share Alike 3.0 Unported",
+      "target" : ""
+    },
+    {
+      "id" : "CC-BY-SA-3.0-AT",
+      "source" : "Creative Commons Attribution Share Alike 3.0 Austria",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-SA-3.0-DE",
+      "source" : "Creative Commons Attribution Share Alike 3.0 Germany",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-SA-3.0-IGO",
+      "source" : "Creative Commons Attribution-ShareAlike 3.0 IGO",
+      "target" : null
+    },
+    {
+      "id" : "CC-BY-SA-4.0",
+      "source" : "Creative Commons Attribution Share Alike 4.0 International",
+      "target" : ""
+    },
+    {
+      "id" : "CC-PDDC",
+      "source" : "Creative Commons Public Domain Dedication and Certification",
+      "target" : null
+    },
+    {
+      "id" : "CC0-1.0",
+      "source" : "Creative Commons Zero v1.0 Universal",
+      "target" : ""
+    },
+    {
+      "id" : "CDDL-1.0",
+      "source" : "Common Development and Distribution License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "CDDL-1.1",
+      "source" : "Common Development and Distribution License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "CDL-1.0",
+      "source" : "Common Documentation License 1.0",
+      "target" : null
+    },
+    {
+      "id" : "CDLA-Permissive-1.0",
+      "source" : "Community Data License Agreement Permissive 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "CDLA-Permissive-2.0",
+      "source" : "Community Data License Agreement Permissive 2.0",
+      "target" : null
+    },
+    {
+      "id" : "CDLA-Sharing-1.0",
+      "source" : "Community Data License Agreement Sharing 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "CECILL-1.0",
+      "source" : "CeCILL Free Software License Agreement v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "CECILL-1.1",
+      "source" : "CeCILL Free Software License Agreement v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "CECILL-2.0",
+      "source" : "CeCILL Free Software License Agreement v2.0",
+      "target" : ""
+    },
+    {
+      "id" : "CECILL-2.1",
+      "source" : "CeCILL Free Software License Agreement v2.1",
+      "target" : ""
+    },
+    {
+      "id" : "CECILL-B",
+      "source" : "CeCILL-B Free Software License Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "CECILL-C",
+      "source" : "CeCILL-C Free Software License Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "CERN-OHL-1.1",
+      "source" : "CERN Open Hardware Licence v1.1",
+      "target" : null
+    },
+    {
+      "id" : "CERN-OHL-1.2",
+      "source" : "CERN Open Hardware Licence v1.2",
+      "target" : null
+    },
+    {
+      "id" : "CERN-OHL-P-2.0",
+      "source" : "CERN Open Hardware Licence Version 2 - Permissive",
+      "target" : null
+    },
+    {
+      "id" : "CERN-OHL-S-2.0",
+      "source" : "CERN Open Hardware Licence Version 2 - Strongly Reciprocal",
+      "target" : null
+    },
+    {
+      "id" : "CERN-OHL-W-2.0",
+      "source" : "CERN Open Hardware Licence Version 2 - Weakly Reciprocal",
+      "target" : null
+    },
+    {
+      "id" : "CFITSIO",
+      "source" : "CFITSIO License",
+      "target" : null
+    },
+    {
+      "id" : "checkmk",
+      "source" : "Checkmk License",
+      "target" : null
+    },
+    {
+      "id" : "ClArtistic",
+      "source" : "Clarified Artistic License",
+      "target" : ""
+    },
+    {
+      "id" : "Clips",
+      "source" : "Clips License",
+      "target" : null
+    },
+    {
+      "id" : "CMU-Mach",
+      "source" : "CMU Mach License",
+      "target" : null
+    },
+    {
+      "id" : "CNRI-Jython",
+      "source" : "CNRI Jython License",
+      "target" : ""
+    },
+    {
+      "id" : "CNRI-Python",
+      "source" : "CNRI Python License",
+      "target" : ""
+    },
+    {
+      "id" : "CNRI-Python-GPL-Compatible",
+      "source" : "CNRI Python Open Source GPL Compatible License Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "COIL-1.0",
+      "source" : "Copyfree Open Innovation License",
+      "target" : null
+    },
+    {
+      "id" : "Community-Spec-1.0",
+      "source" : "Community Specification License 1.0",
+      "target" : null
+    },
+    {
+      "id" : "Condor-1.1",
+      "source" : "Condor Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "copyleft-next-0.3.0",
+      "source" : "copyleft-next 0.3.0",
+      "target" : null
+    },
+    {
+      "id" : "copyleft-next-0.3.1",
+      "source" : "copyleft-next 0.3.1",
+      "target" : null
+    },
+    {
+      "id" : "Cornell-Lossless-JPEG",
+      "source" : "Cornell Lossless JPEG License",
+      "target" : null
+    },
+    {
+      "id" : "CPAL-1.0",
+      "source" : "Common Public Attribution License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "CPL-1.0",
+      "source" : "Common Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "CPOL-1.02",
+      "source" : "Code Project Open License 1.02",
+      "target" : ""
+    },
+    {
+      "id" : "Crossword",
+      "source" : "Crossword License",
+      "target" : ""
+    },
+    {
+      "id" : "CrystalStacker",
+      "source" : "CrystalStacker License",
+      "target" : ""
+    },
+    {
+      "id" : "CUA-OPL-1.0",
+      "source" : "CUA Office Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "Cube",
+      "source" : "Cube License",
+      "target" : ""
+    },
+    {
+      "id" : "curl",
+      "source" : "curl License",
+      "target" : ""
+    },
+    {
+      "id" : "D-FSL-1.0",
+      "source" : "Deutsche Freie Software Lizenz",
+      "target" : ""
+    },
+    {
+      "id" : "diffmark",
+      "source" : "diffmark license",
+      "target" : ""
+    },
+    {
+      "id" : "DL-DE-BY-2.0",
+      "source" : "Data licence Germany – attribution – version 2.0",
+      "target" : null
+    },
+    {
+      "id" : "DOC",
+      "source" : "DOC License",
+      "target" : ""
+    },
+    {
+      "id" : "Dotseqn",
+      "source" : "Dotseqn License",
+      "target" : ""
+    },
+    {
+      "id" : "DRL-1.0",
+      "source" : "Detection Rule License 1.0",
+      "target" : null
+    },
+    {
+      "id" : "DSDP",
+      "source" : "DSDP License",
+      "target" : ""
+    },
+    {
+      "id" : "dtoa",
+      "source" : "David M. Gay dtoa License",
+      "target" : null
+    },
+    {
+      "id" : "dvipdfm",
+      "source" : "dvipdfm License",
+      "target" : ""
+    },
+    {
+      "id" : "ECL-1.0",
+      "source" : "Educational Community License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "ECL-2.0",
+      "source" : "Educational Community License v2.0",
+      "target" : ""
+    },
+    {
+      "id" : "eCos-2.0",
+      "source" : "eCos license version 2.0",
+      "target" : null
+    },
+    {
+      "id" : "EFL-1.0",
+      "source" : "Eiffel Forum License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "EFL-2.0",
+      "source" : "Eiffel Forum License v2.0",
+      "target" : ""
+    },
+    {
+      "id" : "eGenix",
+      "source" : "eGenix.com Public License 1.1.0",
+      "target" : ""
+    },
+    {
+      "id" : "Elastic-2.0",
+      "source" : "Elastic License 2.0",
+      "target" : null
+    },
+    {
+      "id" : "Entessa",
+      "source" : "Entessa Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "EPICS",
+      "source" : "EPICS Open License",
+      "target" : null
+    },
+    {
+      "id" : "EPL-1.0",
+      "source" : "Eclipse Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "EPL-2.0",
+      "source" : "Eclipse Public License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "ErlPL-1.1",
+      "source" : "Erlang Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "etalab-2.0",
+      "source" : "Etalab Open License 2.0",
+      "target" : null
+    },
+    {
+      "id" : "EUDatagrid",
+      "source" : "EU DataGrid Software License",
+      "target" : ""
+    },
+    {
+      "id" : "EUPL-1.0",
+      "source" : "European Union Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "EUPL-1.1",
+      "source" : "European Union Public License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "EUPL-1.2",
+      "source" : "European Union Public License 1.2",
+      "target" : ""
+    },
+    {
+      "id" : "Eurosym",
+      "source" : "Eurosym License",
+      "target" : ""
+    },
+    {
+      "id" : "Fair",
+      "source" : "Fair License",
+      "target" : ""
+    },
+    {
+      "id" : "FDK-AAC",
+      "source" : "Fraunhofer FDK AAC Codec Library",
+      "target" : null
+    },
+    {
+      "id" : "Frameworx-1.0",
+      "source" : "Frameworx Open License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "FreeBSD-DOC",
+      "source" : "FreeBSD Documentation License",
+      "target" : null
+    },
+    {
+      "id" : "FreeImage",
+      "source" : "FreeImage Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "FSFAP",
+      "source" : "FSF All Permissive License",
+      "target" : ""
+    },
+    {
+      "id" : "FSFUL",
+      "source" : "FSF Unlimited License",
+      "target" : ""
+    },
+    {
+      "id" : "FSFULLR",
+      "source" : "FSF Unlimited License (with License Retention)",
+      "target" : ""
+    },
+    {
+      "id" : "FSFULLRWD",
+      "source" : "FSF Unlimited License (With License Retention and Warranty Disclaimer)",
+      "target" : null
+    },
+    {
+      "id" : "FTL",
+      "source" : "Freetype Project License",
+      "target" : ""
+    },
+    {
+      "id" : "GD",
+      "source" : "GD License",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.1",
+      "source" : "GNU Free Documentation License v1.1",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.1-invariants-only",
+      "source" : "GNU Free Documentation License v1.1 only - invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.1-invariants-or-later",
+      "source" : "GNU Free Documentation License v1.1 or later - invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.1-no-invariants-only",
+      "source" : "GNU Free Documentation License v1.1 only - no invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.1-no-invariants-or-later",
+      "source" : "GNU Free Documentation License v1.1 or later - no invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.1-only",
+      "source" : "GNU Free Documentation License v1.1 only",
+      "target" : ""
+    },
+    {
+      "id" : "GFDL-1.1-or-later",
+      "source" : "GNU Free Documentation License v1.1 or later",
+      "target" : ""
+    },
+    {
+      "id" : "GFDL-1.2",
+      "source" : "GNU Free Documentation License v1.2",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.2-invariants-only",
+      "source" : "GNU Free Documentation License v1.2 only - invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.2-invariants-or-later",
+      "source" : "GNU Free Documentation License v1.2 or later - invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.2-no-invariants-only",
+      "source" : "GNU Free Documentation License v1.2 only - no invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.2-no-invariants-or-later",
+      "source" : "GNU Free Documentation License v1.2 or later - no invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.2-only",
+      "source" : "GNU Free Documentation License v1.2 only",
+      "target" : ""
+    },
+    {
+      "id" : "GFDL-1.2-or-later",
+      "source" : "GNU Free Documentation License v1.2 or later",
+      "target" : ""
+    },
+    {
+      "id" : "GFDL-1.3",
+      "source" : "GNU Free Documentation License v1.3",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.3-invariants-only",
+      "source" : "GNU Free Documentation License v1.3 only - invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.3-invariants-or-later",
+      "source" : "GNU Free Documentation License v1.3 or later - invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.3-no-invariants-only",
+      "source" : "GNU Free Documentation License v1.3 only - no invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.3-no-invariants-or-later",
+      "source" : "GNU Free Documentation License v1.3 or later - no invariants",
+      "target" : null
+    },
+    {
+      "id" : "GFDL-1.3-only",
+      "source" : "GNU Free Documentation License v1.3 only",
+      "target" : ""
+    },
+    {
+      "id" : "GFDL-1.3-or-later",
+      "source" : "GNU Free Documentation License v1.3 or later",
+      "target" : ""
+    },
+    {
+      "id" : "Giftware",
+      "source" : "Giftware License",
+      "target" : ""
+    },
+    {
+      "id" : "GL2PS",
+      "source" : "GL2PS License",
+      "target" : ""
+    },
+    {
+      "id" : "Glide",
+      "source" : "3dfx Glide License",
+      "target" : ""
+    },
+    {
+      "id" : "Glulxe",
+      "source" : "Glulxe License",
+      "target" : ""
+    },
+    {
+      "id" : "GLWTPL",
+      "source" : "Good Luck With That Public License",
+      "target" : null
+    },
+    {
+      "id" : "gnuplot",
+      "source" : "gnuplot License",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-1.0",
+      "source" : "GNU General Public License v1.0 only",
+      "target" : null
+    },
+    {
+      "id" : "GPL-1.0+",
+      "source" : "GNU General Public License v1.0 or later",
+      "target" : null
+    },
+    {
+      "id" : "GPL-1.0-only",
+      "source" : "GNU General Public License v1.0 only",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-1.0-or-later",
+      "source" : "GNU General Public License v1.0 or later",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-2.0",
+      "source" : "GNU General Public License v2.0 only",
+      "target" : null
+    },
+    {
+      "id" : "GPL-2.0+",
+      "source" : "GNU General Public License v2.0 or later",
+      "target" : null
+    },
+    {
+      "id" : "GPL-2.0-only",
+      "source" : "GNU General Public License v2.0 only",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-2.0-or-later",
+      "source" : "GNU General Public License v2.0 or later",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-2.0-with-autoconf-exception",
+      "source" : "GNU General Public License v2.0 w/Autoconf exception",
+      "target" : null
+    },
+    {
+      "id" : "GPL-2.0-with-bison-exception",
+      "source" : "GNU General Public License v2.0 w/Bison exception",
+      "target" : null
+    },
+    {
+      "id" : "GPL-2.0-with-classpath-exception",
+      "source" : "GNU General Public License v2.0 w/Classpath exception",
+      "target" : null
+    },
+    {
+      "id" : "GPL-2.0-with-font-exception",
+      "source" : "GNU General Public License v2.0 w/Font exception",
+      "target" : null
+    },
+    {
+      "id" : "GPL-2.0-with-GCC-exception",
+      "source" : "GNU General Public License v2.0 w/GCC Runtime Library exception",
+      "target" : null
+    },
+    {
+      "id" : "GPL-3.0",
+      "source" : "GNU General Public License v3.0 only",
+      "target" : null
+    },
+    {
+      "id" : "GPL-3.0+",
+      "source" : "GNU General Public License v3.0 or later",
+      "target" : null
+    },
+    {
+      "id" : "GPL-3.0-only",
+      "source" : "GNU General Public License v3.0 only",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-3.0-or-later",
+      "source" : "GNU General Public License v3.0 or later",
+      "target" : ""
+    },
+    {
+      "id" : "GPL-3.0-with-autoconf-exception",
+      "source" : "GNU General Public License v3.0 w/Autoconf exception",
+      "target" : null
+    },
+    {
+      "id" : "GPL-3.0-with-GCC-exception",
+      "source" : "GNU General Public License v3.0 w/GCC Runtime Library exception",
+      "target" : null
+    },
+    {
+      "id" : "Graphics-Gems",
+      "source" : "Graphics Gems License",
+      "target" : null
+    },
+    {
+      "id" : "gSOAP-1.3b",
+      "source" : "gSOAP Public License v1.3b",
+      "target" : ""
+    },
+    {
+      "id" : "HaskellReport",
+      "source" : "Haskell Language Report License",
+      "target" : ""
+    },
+    {
+      "id" : "Hippocratic-2.1",
+      "source" : "Hippocratic License 2.1",
+      "target" : null
+    },
+    {
+      "id" : "HP-1986",
+      "source" : "Hewlett-Packard 1986 License",
+      "target" : null
+    },
+    {
+      "id" : "HPND",
+      "source" : "Historical Permission Notice and Disclaimer",
+      "target" : ""
+    },
+    {
+      "id" : "HPND-export-US",
+      "source" : "HPND with US Government export control warning",
+      "target" : null
+    },
+    {
+      "id" : "HPND-Markus-Kuhn",
+      "source" : "Historical Permission Notice and Disclaimer - Markus Kuhn variant",
+      "target" : null
+    },
+    {
+      "id" : "HPND-sell-variant",
+      "source" : "Historical Permission Notice and Disclaimer - sell variant",
+      "target" : null
+    },
+    {
+      "id" : "HPND-sell-variant-MIT-disclaimer",
+      "source" : "HPND sell variant with MIT disclaimer",
+      "target" : null
+    },
+    {
+      "id" : "HTMLTIDY",
+      "source" : "HTML Tidy License",
+      "target" : null
+    },
+    {
+      "id" : "IBM-pibs",
+      "source" : "IBM PowerPC Initialization and Boot Software",
+      "target" : ""
+    },
+    {
+      "id" : "ICU",
+      "source" : "ICU License",
+      "target" : ""
+    },
+    {
+      "id" : "IEC-Code-Components-EULA",
+      "source" : "IEC    Code Components End-user licence agreement",
+      "target" : null
+    },
+    {
+      "id" : "IJG",
+      "source" : "Independent JPEG Group License",
+      "target" : ""
+    },
+    {
+      "id" : "IJG-short",
+      "source" : "Independent JPEG Group License - short",
+      "target" : null
+    },
+    {
+      "id" : "ImageMagick",
+      "source" : "ImageMagick License",
+      "target" : ""
+    },
+    {
+      "id" : "iMatix",
+      "source" : "iMatix Standard Function Library Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "Imlib2",
+      "source" : "Imlib2 License",
+      "target" : ""
+    },
+    {
+      "id" : "Info-ZIP",
+      "source" : "Info-ZIP License",
+      "target" : ""
+    },
+    {
+      "id" : "Inner-Net-2.0",
+      "source" : "Inner Net License v2.0",
+      "target" : null
+    },
+    {
+      "id" : "Intel",
+      "source" : "Intel Open Source License",
+      "target" : ""
+    },
+    {
+      "id" : "Intel-ACPI",
+      "source" : "Intel ACPI Software License Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "Interbase-1.0",
+      "source" : "Interbase Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "IPA",
+      "source" : "IPA Font License",
+      "target" : ""
+    },
+    {
+      "id" : "IPL-1.0",
+      "source" : "IBM Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "ISC",
+      "source" : "ISC License",
+      "target" : ""
+    },
+    {
+      "id" : "Jam",
+      "source" : "Jam License",
+      "target" : null
+    },
+    {
+      "id" : "JasPer-2.0",
+      "source" : "JasPer License",
+      "target" : ""
+    },
+    {
+      "id" : "JPL-image",
+      "source" : "JPL Image Use Policy",
+      "target" : null
+    },
+    {
+      "id" : "JPNIC",
+      "source" : "Japan Network Information Center License",
+      "target" : null
+    },
+    {
+      "id" : "JSON",
+      "source" : "JSON License",
+      "target" : ""
+    },
+    {
+      "id" : "Kazlib",
+      "source" : "Kazlib License",
+      "target" : null
+    },
+    {
+      "id" : "Knuth-CTAN",
+      "source" : "Knuth CTAN License",
+      "target" : null
+    },
+    {
+      "id" : "LAL-1.2",
+      "source" : "Licence Art Libre 1.2",
+      "target" : ""
+    },
+    {
+      "id" : "LAL-1.3",
+      "source" : "Licence Art Libre 1.3",
+      "target" : ""
+    },
+    {
+      "id" : "Latex2e",
+      "source" : "Latex2e License",
+      "target" : ""
+    },
+    {
+      "id" : "Latex2e-translated-notice",
+      "source" : "Latex2e with translated notice permission",
+      "target" : null
+    },
+    {
+      "id" : "Leptonica",
+      "source" : "Leptonica License",
+      "target" : ""
+    },
+    {
+      "id" : "LGPL-2.0",
+      "source" : "GNU Library General Public License v2 only",
+      "target" : null
+    },
+    {
+      "id" : "LGPL-2.0+",
+      "source" : "GNU Library General Public License v2 or later",
+      "target" : null
+    },
+    {
+      "id" : "LGPL-2.0-only",
+      "source" : "GNU Library General Public License v2 only",
+      "target" : ""
+    },
+    {
+      "id" : "LGPL-2.0-or-later",
+      "source" : "GNU Library General Public License v2 or later",
+      "target" : ""
+    },
+    {
+      "id" : "LGPL-2.1",
+      "source" : "GNU Lesser General Public License v2.1 only",
+      "target" : null
+    },
+    {
+      "id" : "LGPL-2.1+",
+      "source" : "GNU Lesser General Public License v2.1 or later",
+      "target" : null
+    },
+    {
+      "id" : "LGPL-2.1-only",
+      "source" : "GNU Lesser General Public License v2.1 only",
+      "target" : ""
+    },
+    {
+      "id" : "LGPL-2.1-or-later",
+      "source" : "GNU Lesser General Public License v2.1 or later",
+      "target" : ""
+    },
+    {
+      "id" : "LGPL-3.0",
+      "source" : "GNU Lesser General Public License v3.0 only",
+      "target" : null
+    },
+    {
+      "id" : "LGPL-3.0+",
+      "source" : "GNU Lesser General Public License v3.0 or later",
+      "target" : null
+    },
+    {
+      "id" : "LGPL-3.0-only",
+      "source" : "GNU Lesser General Public License v3.0 only",
+      "target" : ""
+    },
+    {
+      "id" : "LGPL-3.0-or-later",
+      "source" : "GNU Lesser General Public License v3.0 or later",
+      "target" : ""
+    },
+    {
+      "id" : "LGPLLR",
+      "source" : "Lesser General Public License For Linguistic Resources",
+      "target" : ""
+    },
+    {
+      "id" : "Libpng",
+      "source" : "libpng License",
+      "target" : ""
+    },
+    {
+      "id" : "libpng-2.0",
+      "source" : "PNG Reference Library version 2",
+      "target" : null
+    },
+    {
+      "id" : "libselinux-1.0",
+      "source" : "libselinux public domain notice",
+      "target" : null
+    },
+    {
+      "id" : "libtiff",
+      "source" : "libtiff License",
+      "target" : ""
+    },
+    {
+      "id" : "libutil-David-Nugent",
+      "source" : "libutil David Nugent License",
+      "target" : null
+    },
+    {
+      "id" : "LiLiQ-P-1.1",
+      "source" : "Licence Libre du Québec – Permissive version 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "LiLiQ-R-1.1",
+      "source" : "Licence Libre du Québec – Réciprocité version 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "LiLiQ-Rplus-1.1",
+      "source" : "Licence Libre du Québec – Réciprocité forte version 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "Linux-man-pages-1-para",
+      "source" : "Linux man-pages - 1 paragraph",
+      "target" : null
+    },
+    {
+      "id" : "Linux-man-pages-copyleft",
+      "source" : "Linux man-pages Copyleft",
+      "target" : null
+    },
+    {
+      "id" : "Linux-man-pages-copyleft-2-para",
+      "source" : "Linux man-pages Copyleft - 2 paragraphs",
+      "target" : null
+    },
+    {
+      "id" : "Linux-man-pages-copyleft-var",
+      "source" : "Linux man-pages Copyleft Variant",
+      "target" : null
+    },
+    {
+      "id" : "Linux-OpenIB",
+      "source" : "Linux Kernel Variant of OpenIB.org license",
+      "target" : ""
+    },
+    {
+      "id" : "LOOP",
+      "source" : "Common Lisp LOOP License",
+      "target" : null
+    },
+    {
+      "id" : "LPL-1.0",
+      "source" : "Lucent Public License Version 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "LPL-1.02",
+      "source" : "Lucent Public License v1.02",
+      "target" : ""
+    },
+    {
+      "id" : "LPPL-1.0",
+      "source" : "LaTeX Project Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "LPPL-1.1",
+      "source" : "LaTeX Project Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "LPPL-1.2",
+      "source" : "LaTeX Project Public License v1.2",
+      "target" : ""
+    },
+    {
+      "id" : "LPPL-1.3a",
+      "source" : "LaTeX Project Public License v1.3a",
+      "target" : ""
+    },
+    {
+      "id" : "LPPL-1.3c",
+      "source" : "LaTeX Project Public License v1.3c",
+      "target" : ""
+    },
+    {
+      "id" : "LZMA-SDK-9.11-to-9.20",
+      "source" : "LZMA SDK License (versions 9.11 to 9.20)",
+      "target" : null
+    },
+    {
+      "id" : "LZMA-SDK-9.22",
+      "source" : "LZMA SDK License (versions 9.22 and beyond)",
+      "target" : null
+    },
+    {
+      "id" : "MakeIndex",
+      "source" : "MakeIndex License",
+      "target" : ""
+    },
+    {
+      "id" : "Martin-Birgmeier",
+      "source" : "Martin Birgmeier License",
+      "target" : null
+    },
+    {
+      "id" : "metamail",
+      "source" : "metamail License",
+      "target" : null
+    },
+    {
+      "id" : "Minpack",
+      "source" : "Minpack License",
+      "target" : null
+    },
+    {
+      "id" : "MirOS",
+      "original" : "MirOS License",
+      "source" : "The MirOS Licence",
+      "target" : "!!"
+    },
+    {
+      "id" : "MIT",
+      "source" : "MIT License",
+      "target" : ""
+    },
+    {
+      "id" : "MIT-0",
+      "source" : "MIT No Attribution",
+      "target" : ""
+    },
+    {
+      "id" : "MIT-advertising",
+      "source" : "Enlightenment License (e16)",
+      "target" : ""
+    },
+    {
+      "id" : "MIT-CMU",
+      "source" : "CMU License",
+      "target" : ""
+    },
+    {
+      "id" : "MIT-enna",
+      "source" : "enna License",
+      "target" : ""
+    },
+    {
+      "id" : "MIT-feh",
+      "source" : "feh License",
+      "target" : ""
+    },
+    {
+      "id" : "MIT-Festival",
+      "source" : "MIT Festival Variant",
+      "target" : null
+    },
+    {
+      "id" : "MIT-Modern-Variant",
+      "source" : "MIT License Modern Variant",
+      "target" : null
+    },
+    {
+      "id" : "MIT-open-group",
+      "source" : "MIT Open Group variant",
+      "target" : null
+    },
+    {
+      "id" : "MIT-Wu",
+      "source" : "MIT Tom Wu Variant",
+      "target" : null
+    },
+    {
+      "id" : "MITNFA",
+      "source" : "MIT +no-false-attribs license",
+      "target" : ""
+    },
+    {
+      "id" : "Motosoto",
+      "source" : "Motosoto License",
+      "target" : ""
+    },
+    {
+      "id" : "mpi-permissive",
+      "source" : "mpi Permissive License",
+      "target" : null
+    },
+    {
+      "id" : "mpich2",
+      "source" : "mpich2 License",
+      "target" : ""
+    },
+    {
+      "id" : "MPL-1.0",
+      "source" : "Mozilla Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "MPL-1.1",
+      "source" : "Mozilla Public License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "MPL-2.0",
+      "source" : "Mozilla Public License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "MPL-2.0-no-copyleft-exception",
+      "source" : "Mozilla Public License 2.0 (no copyleft exception)",
+      "target" : ""
+    },
+    {
+      "id" : "mplus",
+      "source" : "mplus Font License",
+      "target" : null
+    },
+    {
+      "id" : "MS-LPL",
+      "source" : "Microsoft Limited Public License",
+      "target" : null
+    },
+    {
+      "id" : "MS-PL",
+      "source" : "Microsoft Public License",
+      "target" : ""
+    },
+    {
+      "id" : "MS-RL",
+      "source" : "Microsoft Reciprocal License",
+      "target" : ""
+    },
+    {
+      "id" : "MTLL",
+      "source" : "Matrix Template Library License",
+      "target" : ""
+    },
+    {
+      "id" : "MulanPSL-1.0",
+      "source" : "Mulan Permissive Software License, Version 1",
+      "target" : null
+    },
+    {
+      "id" : "MulanPSL-2.0",
+      "source" : "Mulan Permissive Software License, Version 2",
+      "target" : null
+    },
+    {
+      "id" : "Multics",
+      "source" : "Multics License",
+      "target" : ""
+    },
+    {
+      "id" : "Mup",
+      "source" : "Mup License",
+      "target" : ""
+    },
+    {
+      "id" : "NAIST-2003",
+      "source" : "Nara Institute of Science and Technology License (2003)",
+      "target" : null
+    },
+    {
+      "id" : "NASA-1.3",
+      "source" : "NASA Open Source Agreement 1.3",
+      "target" : ""
+    },
+    {
+      "id" : "Naumen",
+      "source" : "Naumen Public License",
+      "target" : ""
+    },
+    {
+      "id" : "NBPL-1.0",
+      "source" : "Net Boolean Public License v1",
+      "target" : ""
+    },
+    {
+      "id" : "NCGL-UK-2.0",
+      "source" : "Non-Commercial Government Licence",
+      "target" : null
+    },
+    {
+      "id" : "NCSA",
+      "source" : "University of Illinois/NCSA Open Source License",
+      "target" : ""
+    },
+    {
+      "id" : "Net-SNMP",
+      "source" : "Net-SNMP License",
+      "target" : ""
+    },
+    {
+      "id" : "NetCDF",
+      "source" : "NetCDF license",
+      "target" : ""
+    },
+    {
+      "id" : "Newsletr",
+      "source" : "Newsletr License",
+      "target" : ""
+    },
+    {
+      "id" : "NGPL",
+      "source" : "Nethack General Public License",
+      "target" : ""
+    },
+    {
+      "id" : "NICTA-1.0",
+      "source" : "NICTA Public Software License, Version 1.0",
+      "target" : null
+    },
+    {
+      "id" : "NIST-PD",
+      "source" : "NIST Public Domain Notice",
+      "target" : null
+    },
+    {
+      "id" : "NIST-PD-fallback",
+      "source" : "NIST Public Domain Notice with license fallback",
+      "target" : null
+    },
+    {
+      "id" : "NIST-Software",
+      "source" : "NIST Software License",
+      "target" : null
+    },
+    {
+      "id" : "NLOD-1.0",
+      "original" : "Norwegian Licence for Open Government Data",
+      "source" : "Norwegian Licence for Open Government Data (NLOD) 1.0",
+      "target" : "!!"
+    },
+    {
+      "id" : "NLOD-2.0",
+      "source" : "Norwegian Licence for Open Government Data (NLOD) 2.0",
+      "target" : null
+    },
+    {
+      "id" : "NLPL",
+      "source" : "No Limit Public License",
+      "target" : ""
+    },
+    {
+      "id" : "Nokia",
+      "source" : "Nokia Open Source License",
+      "target" : ""
+    },
+    {
+      "id" : "NOSL",
+      "source" : "Netizen Open Source License",
+      "target" : ""
+    },
+    {
+      "id" : "Noweb",
+      "source" : "Noweb License",
+      "target" : ""
+    },
+    {
+      "id" : "NPL-1.0",
+      "source" : "Netscape Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "NPL-1.1",
+      "source" : "Netscape Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "NPOSL-3.0",
+      "source" : "Non-Profit Open Software License 3.0",
+      "target" : ""
+    },
+    {
+      "id" : "NRL",
+      "source" : "NRL License",
+      "target" : ""
+    },
+    {
+      "id" : "NTP",
+      "source" : "NTP License",
+      "target" : ""
+    },
+    {
+      "id" : "NTP-0",
+      "source" : "NTP No Attribution",
+      "target" : null
+    },
+    {
+      "id" : "Nunit",
+      "source" : "Nunit License",
+      "target" : null
+    },
+    {
+      "id" : "O-UDA-1.0",
+      "source" : "Open Use of Data Agreement v1.0",
+      "target" : null
+    },
+    {
+      "id" : "OCCT-PL",
+      "source" : "Open CASCADE Technology Public License",
+      "target" : ""
+    },
+    {
+      "id" : "OCLC-2.0",
+      "source" : "OCLC Research Public License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "ODbL-1.0",
+      "original" : "ODC Open Database License v1.0",
+      "source" : "Open Data Commons Open Database License v1.0",
+      "target" : "!!"
+    },
+    {
+      "id" : "ODC-By-1.0",
+      "source" : "Open Data Commons Attribution License v1.0",
+      "target" : null
+    },
+    {
+      "id" : "OFFIS",
+      "source" : "OFFIS License",
+      "target" : null
+    },
+    {
+      "id" : "OFL-1.0",
+      "source" : "SIL Open Font License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "OFL-1.0-no-RFN",
+      "source" : "SIL Open Font License 1.0 with no Reserved Font Name",
+      "target" : null
+    },
+    {
+      "id" : "OFL-1.0-RFN",
+      "source" : "SIL Open Font License 1.0 with Reserved Font Name",
+      "target" : null
+    },
+    {
+      "id" : "OFL-1.1",
+      "source" : "SIL Open Font License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "OFL-1.1-no-RFN",
+      "source" : "SIL Open Font License 1.1 with no Reserved Font Name",
+      "target" : null
+    },
+    {
+      "id" : "OFL-1.1-RFN",
+      "source" : "SIL Open Font License 1.1 with Reserved Font Name",
+      "target" : null
+    },
+    {
+      "id" : "OGC-1.0",
+      "source" : "OGC Software License, Version 1.0",
+      "target" : null
+    },
+    {
+      "id" : "OGDL-Taiwan-1.0",
+      "source" : "Taiwan Open Government Data License, version 1.0",
+      "target" : null
+    },
+    {
+      "id" : "OGL-Canada-2.0",
+      "source" : "Open Government Licence - Canada",
+      "target" : null
+    },
+    {
+      "id" : "OGL-UK-1.0",
+      "source" : "Open Government Licence v1.0",
+      "target" : null
+    },
+    {
+      "id" : "OGL-UK-2.0",
+      "source" : "Open Government Licence v2.0",
+      "target" : null
+    },
+    {
+      "id" : "OGL-UK-3.0",
+      "source" : "Open Government Licence v3.0",
+      "target" : null
+    },
+    {
+      "id" : "OGTSL",
+      "source" : "Open Group Test Suite License",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-1.1",
+      "source" : "Open LDAP Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-1.2",
+      "source" : "Open LDAP Public License v1.2",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-1.3",
+      "source" : "Open LDAP Public License v1.3",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-1.4",
+      "source" : "Open LDAP Public License v1.4",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.0",
+      "source" : "Open LDAP Public License v2.0 (or possibly 2.0A and 2.0B)",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.0.1",
+      "source" : "Open LDAP Public License v2.0.1",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.1",
+      "source" : "Open LDAP Public License v2.1",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.2",
+      "source" : "Open LDAP Public License v2.2",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.2.1",
+      "source" : "Open LDAP Public License v2.2.1",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.2.2",
+      "source" : "Open LDAP Public License 2.2.2",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.3",
+      "source" : "Open LDAP Public License v2.3",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.4",
+      "source" : "Open LDAP Public License v2.4",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.5",
+      "source" : "Open LDAP Public License v2.5",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.6",
+      "source" : "Open LDAP Public License v2.6",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.7",
+      "source" : "Open LDAP Public License v2.7",
+      "target" : ""
+    },
+    {
+      "id" : "OLDAP-2.8",
+      "source" : "Open LDAP Public License v2.8",
+      "target" : ""
+    },
+    {
+      "id" : "OLFL-1.3",
+      "source" : "Open Logistics Foundation License Version 1.3",
+      "target" : null
+    },
+    {
+      "id" : "OML",
+      "source" : "Open Market License",
+      "target" : ""
+    },
+    {
+      "id" : "OpenPBS-2.3",
+      "source" : "OpenPBS v2.3 Software License",
+      "target" : null
+    },
+    {
+      "id" : "OpenSSL",
+      "source" : "OpenSSL License",
+      "target" : ""
+    },
+    {
+      "id" : "OPL-1.0",
+      "source" : "Open Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "OPL-UK-3.0",
+      "source" : "United    Kingdom Open Parliament Licence v3.0",
+      "target" : null
+    },
+    {
+      "id" : "OPUBL-1.0",
+      "source" : "Open Publication License v1.0",
+      "target" : null
+    },
+    {
+      "id" : "OSET-PL-2.1",
+      "source" : "OSET Public License version 2.1",
+      "target" : ""
+    },
+    {
+      "id" : "OSL-1.0",
+      "source" : "Open Software License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "OSL-1.1",
+      "source" : "Open Software License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "OSL-2.0",
+      "source" : "Open Software License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "OSL-2.1",
+      "source" : "Open Software License 2.1",
+      "target" : ""
+    },
+    {
+      "id" : "OSL-3.0",
+      "source" : "Open Software License 3.0",
+      "target" : ""
+    },
+    {
+      "id" : "Parity-6.0.0",
+      "source" : "The Parity Public License 6.0.0",
+      "target" : null
+    },
+    {
+      "id" : "Parity-7.0.0",
+      "source" : "The Parity Public License 7.0.0",
+      "target" : null
+    },
+    {
+      "id" : "PDDL-1.0",
+      "original" : "ODC Public Domain Dedication & License 1.0",
+      "source" : "Open Data Commons Public Domain Dedication & License 1.0",
+      "target" : "!!"
+    },
+    {
+      "id" : "PHP-3.0",
+      "source" : "PHP License v3.0",
+      "target" : ""
+    },
+    {
+      "id" : "PHP-3.01",
+      "source" : "PHP License v3.01",
+      "target" : ""
+    },
+    {
+      "id" : "Plexus",
+      "source" : "Plexus Classworlds License",
+      "target" : ""
+    },
+    {
+      "id" : "PolyForm-Noncommercial-1.0.0",
+      "source" : "PolyForm Noncommercial License 1.0.0",
+      "target" : null
+    },
+    {
+      "id" : "PolyForm-Small-Business-1.0.0",
+      "source" : "PolyForm Small Business License 1.0.0",
+      "target" : null
+    },
+    {
+      "id" : "PostgreSQL",
+      "source" : "PostgreSQL License",
+      "target" : ""
+    },
+    {
+      "id" : "PSF-2.0",
+      "source" : "Python Software Foundation License 2.0",
+      "target" : null
+    },
+    {
+      "id" : "psfrag",
+      "source" : "psfrag License",
+      "target" : ""
+    },
+    {
+      "id" : "psutils",
+      "source" : "psutils License",
+      "target" : ""
+    },
+    {
+      "id" : "Python-2.0",
+      "source" : "Python License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "Python-2.0.1",
+      "source" : "Python License 2.0.1",
+      "target" : null
+    },
+    {
+      "id" : "Qhull",
+      "source" : "Qhull License",
+      "target" : ""
+    },
+    {
+      "id" : "QPL-1.0",
+      "source" : "Q Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "QPL-1.0-INRIA-2004",
+      "source" : "Q Public License 1.0 - INRIA 2004 variant",
+      "target" : null
+    },
+    {
+      "id" : "Rdisc",
+      "source" : "Rdisc License",
+      "target" : ""
+    },
+    {
+      "id" : "RHeCos-1.1",
+      "source" : "Red Hat eCos Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "RPL-1.1",
+      "source" : "Reciprocal Public License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "RPL-1.5",
+      "source" : "Reciprocal Public License 1.5",
+      "target" : ""
+    },
+    {
+      "id" : "RPSL-1.0",
+      "source" : "RealNetworks Public Source License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "RSA-MD",
+      "source" : "RSA Message-Digest License",
+      "target" : ""
+    },
+    {
+      "id" : "RSCPL",
+      "source" : "Ricoh Source Code Public License",
+      "target" : ""
+    },
+    {
+      "id" : "Ruby",
+      "source" : "Ruby License",
+      "target" : ""
+    },
+    {
+      "id" : "SAX-PD",
+      "source" : "Sax Public Domain Notice",
+      "target" : ""
+    },
+    {
+      "id" : "Saxpath",
+      "source" : "Saxpath License",
+      "target" : ""
+    },
+    {
+      "id" : "SCEA",
+      "source" : "SCEA Shared Source License",
+      "target" : ""
+    },
+    {
+      "id" : "SchemeReport",
+      "source" : "Scheme Language Report License",
+      "target" : null
+    },
+    {
+      "id" : "Sendmail",
+      "source" : "Sendmail License",
+      "target" : ""
+    },
+    {
+      "id" : "Sendmail-8.23",
+      "source" : "Sendmail License 8.23",
+      "target" : null
+    },
+    {
+      "id" : "SGI-B-1.0",
+      "source" : "SGI Free Software License B v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "SGI-B-1.1",
+      "source" : "SGI Free Software License B v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "SGI-B-2.0",
+      "source" : "SGI Free Software License B v2.0",
+      "target" : ""
+    },
+    {
+      "id" : "SGP4",
+      "source" : "SGP4 Permission Notice",
+      "target" : null
+    },
+    {
+      "id" : "SHL-0.5",
+      "source" : "Solderpad Hardware License v0.5",
+      "target" : null
+    },
+    {
+      "id" : "SHL-0.51",
+      "source" : "Solderpad Hardware License, Version 0.51",
+      "target" : null
+    },
+    {
+      "id" : "SimPL-2.0",
+      "source" : "Simple Public License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "SISSL",
+      "source" : "Sun Industry Standards Source License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "SISSL-1.2",
+      "source" : "Sun Industry Standards Source License v1.2",
+      "target" : ""
+    },
+    {
+      "id" : "Sleepycat",
+      "source" : "Sleepycat License",
+      "target" : ""
+    },
+    {
+      "id" : "SMLNJ",
+      "source" : "Standard ML of New Jersey License",
+      "target" : ""
+    },
+    {
+      "id" : "SMPPL",
+      "source" : "Secure Messaging Protocol Public License",
+      "target" : ""
+    },
+    {
+      "id" : "SNIA",
+      "source" : "SNIA Public License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "snprintf",
+      "source" : "snprintf License",
+      "target" : null
+    },
+    {
+      "id" : "Spencer-86",
+      "source" : "Spencer License 86",
+      "target" : ""
+    },
+    {
+      "id" : "Spencer-94",
+      "source" : "Spencer License 94",
+      "target" : ""
+    },
+    {
+      "id" : "Spencer-99",
+      "source" : "Spencer License 99",
+      "target" : ""
+    },
+    {
+      "id" : "SPL-1.0",
+      "source" : "Sun Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "SSH-OpenSSH",
+      "source" : "SSH OpenSSH license",
+      "target" : null
+    },
+    {
+      "id" : "SSH-short",
+      "source" : "SSH short notice",
+      "target" : null
+    },
+    {
+      "id" : "SSPL-1.0",
+      "source" : "Server Side Public License, v 1",
+      "target" : null
+    },
+    {
+      "id" : "StandardML-NJ",
+      "source" : "Standard ML of New Jersey License",
+      "target" : null
+    },
+    {
+      "id" : "SugarCRM-1.1.3",
+      "source" : "SugarCRM Public License v1.1.3",
+      "target" : ""
+    },
+    {
+      "id" : "SunPro",
+      "source" : "SunPro License",
+      "target" : null
+    },
+    {
+      "id" : "SWL",
+      "source" : "Scheme Widget Library (SWL) Software License Agreement",
+      "target" : ""
+    },
+    {
+      "id" : "Symlinks",
+      "source" : "Symlinks License",
+      "target" : null
+    },
+    {
+      "id" : "TAPR-OHL-1.0",
+      "source" : "TAPR Open Hardware License v1.0",
+      "target" : null
+    },
+    {
+      "id" : "TCL",
+      "source" : "TCL/TK License",
+      "target" : ""
+    },
+    {
+      "id" : "TCP-wrappers",
+      "source" : "TCP Wrappers License",
+      "target" : ""
+    },
+    {
+      "id" : "TermReadKey",
+      "source" : "TermReadKey License",
+      "target" : null
+    },
+    {
+      "id" : "TMate",
+      "source" : "TMate Open Source License",
+      "target" : ""
+    },
+    {
+      "id" : "TORQUE-1.1",
+      "source" : "TORQUE v2.5+ Software License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "TOSL",
+      "source" : "Trusster Open Source License",
+      "target" : ""
+    },
+    {
+      "id" : "TPDL",
+      "source" : "Time::ParseDate License",
+      "target" : null
+    },
+    {
+      "id" : "TPL-1.0",
+      "source" : "THOR Public License 1.0",
+      "target" : null
+    },
+    {
+      "id" : "TTWL",
+      "source" : "Text-Tabs+Wrap License",
+      "target" : null
+    },
+    {
+      "id" : "TU-Berlin-1.0",
+      "source" : "Technische Universitaet Berlin License 1.0",
+      "target" : null
+    },
+    {
+      "id" : "TU-Berlin-2.0",
+      "source" : "Technische Universitaet Berlin License 2.0",
+      "target" : null
+    },
+    {
+      "id" : "UCAR",
+      "source" : "UCAR License",
+      "target" : null
+    },
+    {
+      "id" : "UCL-1.0",
+      "source" : "Upstream Compatibility License v1.0",
+      "target" : null
+    },
+    {
+      "id" : "Unicode-DFS-2015",
+      "source" : "Unicode License Agreement - Data Files and Software (2015)",
+      "target" : ""
+    },
+    {
+      "id" : "Unicode-DFS-2016",
+      "source" : "Unicode License Agreement - Data Files and Software (2016)",
+      "target" : ""
+    },
+    {
+      "id" : "Unicode-TOU",
+      "source" : "Unicode Terms of Use",
+      "target" : ""
+    },
+    {
+      "id" : "UnixCrypt",
+      "source" : "UnixCrypt License",
+      "target" : null
+    },
+    {
+      "id" : "Unlicense",
+      "source" : "The Unlicense",
+      "target" : ""
+    },
+    {
+      "id" : "UPL-1.0",
+      "source" : "Universal Permissive License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "Vim",
+      "source" : "Vim License",
+      "target" : ""
+    },
+    {
+      "id" : "VOSTROM",
+      "source" : "VOSTROM Public License for Open Source",
+      "target" : ""
+    },
+    {
+      "id" : "VSL-1.0",
+      "source" : "Vovida Software License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "W3C",
+      "source" : "W3C Software Notice and License (2002-12-31)",
+      "target" : ""
+    },
+    {
+      "id" : "W3C-19980720",
+      "source" : "W3C Software Notice and License (1998-07-20)",
+      "target" : ""
+    },
+    {
+      "id" : "W3C-20150513",
+      "source" : "W3C Software Notice and Document License (2015-05-13)",
+      "target" : ""
+    },
+    {
+      "id" : "w3m",
+      "source" : "w3m License",
+      "target" : null
+    },
+    {
+      "id" : "Watcom-1.0",
+      "source" : "Sybase Open Watcom Public License 1.0",
+      "target" : ""
+    },
+    {
+      "id" : "Widget-Workshop",
+      "source" : "Widget Workshop License",
+      "target" : null
+    },
+    {
+      "id" : "Wsuipa",
+      "source" : "Wsuipa License",
+      "target" : ""
+    },
+    {
+      "id" : "WTFPL",
+      "source" : "Do What The F*ck You Want To Public License",
+      "target" : ""
+    },
+    {
+      "id" : "wxWindows",
+      "source" : "wxWindows Library License",
+      "target" : null
+    },
+    {
+      "id" : "X11",
+      "source" : "X11 License",
+      "target" : ""
+    },
+    {
+      "id" : "X11-distribute-modifications-variant",
+      "source" : "X11 License Distribution Modification Variant",
+      "target" : null
+    },
+    {
+      "id" : "Xdebug-1.03",
+      "source" : "Xdebug License v 1.03",
+      "target" : null
+    },
+    {
+      "id" : "Xerox",
+      "source" : "Xerox License",
+      "target" : ""
+    },
+    {
+      "id" : "Xfig",
+      "source" : "Xfig License",
+      "target" : null
+    },
+    {
+      "id" : "XFree86-1.1",
+      "source" : "XFree86 License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "xinetd",
+      "source" : "xinetd License",
+      "target" : ""
+    },
+    {
+      "id" : "xlock",
+      "source" : "xlock License",
+      "target" : null
+    },
+    {
+      "id" : "Xnet",
+      "source" : "X.Net License",
+      "target" : ""
+    },
+    {
+      "id" : "xpp",
+      "source" : "XPP License",
+      "target" : ""
+    },
+    {
+      "id" : "XSkat",
+      "source" : "XSkat License",
+      "target" : ""
+    },
+    {
+      "id" : "YPL-1.0",
+      "source" : "Yahoo! Public License v1.0",
+      "target" : ""
+    },
+    {
+      "id" : "YPL-1.1",
+      "source" : "Yahoo! Public License v1.1",
+      "target" : ""
+    },
+    {
+      "id" : "Zed",
+      "source" : "Zed License",
+      "target" : ""
+    },
+    {
+      "id" : "Zend-2.0",
+      "source" : "Zend License v2.0",
+      "target" : ""
+    },
+    {
+      "id" : "Zimbra-1.3",
+      "source" : "Zimbra Public License v1.3",
+      "target" : ""
+    },
+    {
+      "id" : "Zimbra-1.4",
+      "source" : "Zimbra Public License v1.4",
+      "target" : ""
+    },
+    {
+      "id" : "Zlib",
+      "source" : "zlib License",
+      "target" : ""
+    },
+    {
+      "id" : "zlib-acknowledgement",
+      "source" : "zlib/libpng License with Acknowledgement",
+      "target" : ""
+    },
+    {
+      "id" : "ZPL-1.1",
+      "source" : "Zope Public License 1.1",
+      "target" : ""
+    },
+    {
+      "id" : "ZPL-2.0",
+      "source" : "Zope Public License 2.0",
+      "target" : ""
+    },
+    {
+      "id" : "ZPL-2.1",
+      "source" : "Zope Public License 2.1",
+      "target" : ""
+    },
+    {
+      "id" : "!!0BSD@definition",
+      "source" : "BSD Zero Clause License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AAL@definition",
+      "source" : "Attribution Assurance License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Abstyles@definition",
+      "source" : "Abstyles License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Adobe-2006@definition",
+      "source" : "Adobe Systems Incorporated Source Code License Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Adobe-Glyph@definition",
+      "source" : "Adobe Glyph List License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADSL@definition",
+      "source" : "Amazon Digital Services License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AFL-1.1@definition",
+      "source" : "Academic Free License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AFL-1.2@definition",
+      "source" : "Academic Free License v1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AFL-2.0@definition",
+      "source" : "Academic Free License v2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AFL-2.1@definition",
+      "source" : "Academic Free License v2.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AFL-3.0@definition",
+      "source" : "Academic Free License v3.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Afmparse@definition",
+      "source" : "Afmparse License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AGPL-1.0-only@definition",
+      "source" : "Affero General Public License v1.0 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AGPL-1.0-or-later@definition",
+      "source" : "Affero General Public License v1.0 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AGPL-3.0-only@definition",
+      "source" : "GNU Affero General Public License v3.0 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AGPL-3.0-or-later@definition",
+      "source" : "GNU Affero General Public License v3.0 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Aladdin@definition",
+      "source" : "Aladdin Free Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AMDPLPA@definition",
+      "source" : "AMD's plpa_map.c License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AML@definition",
+      "source" : "Apple MIT License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AMPAS@definition",
+      "source" : "Academy of Motion Picture Arts and Sciences BSD.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ANTLR-PD@definition",
+      "source" : "ANTLR Software Rights Notice.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Apache-1.0@definition",
+      "source" : "Apache License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Apache-1.1@definition",
+      "source" : "Apache License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Apache-2.0@definition",
+      "source" : "Apache License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APAFML@definition",
+      "source" : "Adobe Postscript AFM License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APL-1.0@definition",
+      "source" : "Adaptive Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APSL-1.0@definition",
+      "source" : "Apple Public Source License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APSL-1.1@definition",
+      "source" : "Apple Public Source License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APSL-1.2@definition",
+      "source" : "Apple Public Source License 1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APSL-2.0@definition",
+      "source" : "Apple Public Source License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Artistic-1.0-cl8@definition",
+      "source" : "Artistic License 1.0 w/clause 8.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Artistic-1.0-Perl@definition",
+      "source" : "Artistic License 1.0 (Perl).",
+      "target" : ""
+    },
+    {
+      "id" : "!!Artistic-1.0@definition",
+      "source" : "Artistic License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Artistic-2.0@definition",
+      "source" : "Artistic License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Bahyph@definition",
+      "source" : "Bahyph License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Barr@definition",
+      "source" : "Barr License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Beerware@definition",
+      "source" : "Beerware License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BitTorrent-1.0@definition",
+      "source" : "BitTorrent Open Source License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BitTorrent-1.1@definition",
+      "source" : "BitTorrent Open Source License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Borceux@definition",
+      "source" : "Borceux license.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-1-Clause@definition",
+      "source" : "BSD 1-Clause License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-2-Clause-FreeBSD@definition",
+      "source" : "BSD 2-Clause FreeBSD License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-2-Clause-NetBSD@definition",
+      "source" : "BSD 2-Clause NetBSD License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-2-Clause-Patent@definition",
+      "source" : "BSD-2-Clause Plus Patent License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-2-Clause@definition",
+      "source" : "BSD 2-Clause \"Simplified\" License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause-Attribution@definition",
+      "source" : "BSD with attribution.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause-Clear@definition",
+      "source" : "BSD 3-Clause Clear License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause-LBNL@definition",
+      "source" : "Lawrence Berkeley National Labs BSD variant license.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause-No-Nuclear-License-2014@definition",
+      "source" : "BSD 3-Clause No Nuclear License 2014.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause-No-Nuclear-License@definition",
+      "source" : "BSD 3-Clause No Nuclear License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause-No-Nuclear-Warranty@definition",
+      "source" : "BSD 3-Clause No Nuclear Warranty.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-3-Clause@definition",
+      "source" : "BSD 3-Clause \"New\" or \"Revised\" License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-4-Clause-UC@definition",
+      "source" : "BSD-4-Clause (University of California-Specific).",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-4-Clause@definition",
+      "source" : "BSD 4-Clause \"Original\" or \"Old\" License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-Protection@definition",
+      "source" : "BSD Protection License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSD-Source-Code@definition",
+      "source" : "BSD Source Code Attribution.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSL-1.0@definition",
+      "source" : "Boost Software License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!bzip2-1.0.5@definition",
+      "source" : "bzip2 and libbzip2 License v1.0.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!bzip2-1.0.6@definition",
+      "source" : "bzip2 and libbzip2 License v1.0.6.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Caldera@definition",
+      "source" : "Caldera License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CATOSL-1.1@definition",
+      "source" : "Computer Associates Trusted Open Source License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-1.0@definition",
+      "source" : "Creative Commons Attribution 1.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-2.0@definition",
+      "source" : "Creative Commons Attribution 2.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-2.5@definition",
+      "source" : "Creative Commons Attribution 2.5 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-3.0@definition",
+      "source" : "Creative Commons Attribution 3.0 Unported.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-4.0@definition",
+      "source" : "Creative Commons Attribution 4.0 International.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-1.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial 1.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-2.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial 2.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-2.5@definition",
+      "source" : "Creative Commons Attribution Non Commercial 2.5 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-3.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial 3.0 Unported.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-4.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial 4.0 International.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-ND-1.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 1.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-ND-2.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 2.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-ND-2.5@definition",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 2.5 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-ND-3.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 3.0 Unported.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-ND-4.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial No Derivatives 4.0 International.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-SA-1.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 1.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-SA-2.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 2.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-SA-2.5@definition",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 2.5 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-SA-3.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 3.0 Unported.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-NC-SA-4.0@definition",
+      "source" : "Creative Commons Attribution Non Commercial Share Alike 4.0 International.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-ND-1.0@definition",
+      "source" : "Creative Commons Attribution No Derivatives 1.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-ND-2.0@definition",
+      "source" : "Creative Commons Attribution No Derivatives 2.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-ND-2.5@definition",
+      "source" : "Creative Commons Attribution No Derivatives 2.5 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-ND-3.0@definition",
+      "source" : "Creative Commons Attribution No Derivatives 3.0 Unported.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-ND-4.0@definition",
+      "source" : "Creative Commons Attribution No Derivatives 4.0 International.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-SA-1.0@definition",
+      "source" : "Creative Commons Attribution Share Alike 1.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-SA-2.0@definition",
+      "source" : "Creative Commons Attribution Share Alike 2.0 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-SA-2.5@definition",
+      "source" : "Creative Commons Attribution Share Alike 2.5 Generic.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-SA-3.0@definition",
+      "source" : "Creative Commons Attribution Share Alike 3.0 Unported.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC-BY-SA-4.0@definition",
+      "source" : "Creative Commons Attribution Share Alike 4.0 International.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CC0-1.0@definition",
+      "source" : "Creative Commons Zero v1.0 Universal.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDDL-1.0@definition",
+      "source" : "Common Development and Distribution License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDDL-1.1@definition",
+      "source" : "Common Development and Distribution License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDLA-Permissive-1.0@definition",
+      "source" : "Community Data License Agreement Permissive 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDLA-Sharing-1.0@definition",
+      "source" : "Community Data License Agreement Sharing 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CECILL-1.0@definition",
+      "source" : "CeCILL Free Software License Agreement v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CECILL-1.1@definition",
+      "source" : "CeCILL Free Software License Agreement v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CECILL-2.0@definition",
+      "source" : "CeCILL Free Software License Agreement v2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CECILL-2.1@definition",
+      "source" : "CeCILL Free Software License Agreement v2.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CECILL-B@definition",
+      "source" : "CeCILL-B Free Software License Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CECILL-C@definition",
+      "source" : "CeCILL-C Free Software License Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ClArtistic@definition",
+      "source" : "Clarified Artistic License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNRI-Jython@definition",
+      "source" : "CNRI Jython License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNRI-Python-GPL-Compatible@definition",
+      "source" : "CNRI Python Open Source GPL Compatible License Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNRI-Python@definition",
+      "source" : "CNRI Python License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Condor-1.1@definition",
+      "source" : "Condor Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CPAL-1.0@definition",
+      "source" : "Common Public Attribution License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CPL-1.0@definition",
+      "source" : "Common Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CPOL-1.02@definition",
+      "source" : "Code Project Open License 1.02.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Crossword@definition",
+      "source" : "Crossword License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CrystalStacker@definition",
+      "source" : "CrystalStacker License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CUA-OPL-1.0@definition",
+      "source" : "CUA Office Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Cube@definition",
+      "source" : "Cube License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!curl@definition",
+      "source" : "curl License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!D-FSL-1.0@definition",
+      "source" : "Deutsche Freie Software Lizenz.",
+      "target" : ""
+    },
+    {
+      "id" : "!!diffmark@definition",
+      "source" : "diffmark license.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DOC@definition",
+      "source" : "DOC License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Dotseqn@definition",
+      "source" : "Dotseqn License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DSDP@definition",
+      "source" : "DSDP License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!dvipdfm@definition",
+      "source" : "dvipdfm License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ECL-1.0@definition",
+      "source" : "Educational Community License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ECL-2.0@definition",
+      "source" : "Educational Community License v2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EFL-1.0@definition",
+      "source" : "Eiffel Forum License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EFL-2.0@definition",
+      "source" : "Eiffel Forum License v2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!eGenix@definition",
+      "source" : "eGenix.com Public License 1.1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Entessa@definition",
+      "source" : "Entessa Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EPL-1.0@definition",
+      "source" : "Eclipse Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EPL-2.0@definition",
+      "source" : "Eclipse Public License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ErlPL-1.1@definition",
+      "source" : "Erlang Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EUDatagrid@definition",
+      "source" : "EU DataGrid Software License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EUPL-1.0@definition",
+      "source" : "European Union Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EUPL-1.1@definition",
+      "source" : "European Union Public License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EUPL-1.2@definition",
+      "source" : "European Union Public License 1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Eurosym@definition",
+      "source" : "Eurosym License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Fair@definition",
+      "source" : "Fair License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Frameworx-1.0@definition",
+      "source" : "Frameworx Open License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FreeImage@definition",
+      "source" : "FreeImage Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FSFAP@definition",
+      "source" : "FSF All Permissive License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FSFUL@definition",
+      "source" : "FSF Unlimited License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FSFULLR@definition",
+      "source" : "FSF Unlimited License (with License Retention).",
+      "target" : ""
+    },
+    {
+      "id" : "!!FTL@definition",
+      "source" : "Freetype Project License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GFDL-1.1-only@definition",
+      "source" : "GNU Free Documentation License v1.1 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GFDL-1.1-or-later@definition",
+      "source" : "GNU Free Documentation License v1.1 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GFDL-1.2-only@definition",
+      "source" : "GNU Free Documentation License v1.2 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GFDL-1.2-or-later@definition",
+      "source" : "GNU Free Documentation License v1.2 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GFDL-1.3-only@definition",
+      "source" : "GNU Free Documentation License v1.3 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GFDL-1.3-or-later@definition",
+      "source" : "GNU Free Documentation License v1.3 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Giftware@definition",
+      "source" : "Giftware License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GL2PS@definition",
+      "source" : "GL2PS License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Glide@definition",
+      "source" : "3dfx Glide License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Glulxe@definition",
+      "source" : "Glulxe License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!gnuplot@definition",
+      "source" : "gnuplot License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GPL-1.0-only@definition",
+      "source" : "GNU General Public License v1.0 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GPL-1.0-or-later@definition",
+      "source" : "GNU General Public License v1.0 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GPL-2.0-only@definition",
+      "source" : "GNU General Public License v2.0 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GPL-2.0-or-later@definition",
+      "source" : "GNU General Public License v2.0 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GPL-3.0-only@definition",
+      "source" : "GNU General Public License v3.0 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GPL-3.0-or-later@definition",
+      "source" : "GNU General Public License v3.0 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!gSOAP-1.3b@definition",
+      "source" : "gSOAP Public License v1.3b.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HaskellReport@definition",
+      "source" : "Haskell Language Report License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HPND@definition",
+      "source" : "Historical Permission Notice and Disclaimer.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IBM-pibs@definition",
+      "source" : "IBM PowerPC Initialization and Boot Software.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ICU@definition",
+      "source" : "ICU License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IJG@definition",
+      "source" : "Independent JPEG Group License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ImageMagick@definition",
+      "source" : "ImageMagick License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!iMatix@definition",
+      "source" : "iMatix Standard Function Library Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Imlib2@definition",
+      "source" : "Imlib2 License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Info-ZIP@definition",
+      "source" : "Info-ZIP License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Intel-ACPI@definition",
+      "source" : "Intel ACPI Software License Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Intel@definition",
+      "source" : "Intel Open Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Interbase-1.0@definition",
+      "source" : "Interbase Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IPA@definition",
+      "source" : "IPA Font License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IPL-1.0@definition",
+      "source" : "IBM Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ISC@definition",
+      "source" : "ISC License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!JasPer-2.0@definition",
+      "source" : "JasPer License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!JSON@definition",
+      "source" : "JSON License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LAL-1.2@definition",
+      "source" : "Licence Art Libre 1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LAL-1.3@definition",
+      "source" : "Licence Art Libre 1.3.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Latex2e@definition",
+      "source" : "Latex2e License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Leptonica@definition",
+      "source" : "Leptonica License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPL-2.0-only@definition",
+      "source" : "GNU Library General Public License v2 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPL-2.0-or-later@definition",
+      "source" : "GNU Library General Public License v2 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPL-2.1-only@definition",
+      "source" : "GNU Lesser General Public License v2.1 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPL-2.1-or-later@definition",
+      "source" : "GNU Lesser General Public License v2.1 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPL-3.0-only@definition",
+      "source" : "GNU Lesser General Public License v3.0 only.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPL-3.0-or-later@definition",
+      "source" : "GNU Lesser General Public License v3.0 or later.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LGPLLR@definition",
+      "source" : "Lesser General Public License For Linguistic Resources.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Libpng@definition",
+      "source" : "libpng License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!libtiff@definition",
+      "source" : "libtiff License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LiLiQ-P-1.1@definition",
+      "source" : "Licence Libre du Québec – Permissive version 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LiLiQ-R-1.1@definition",
+      "source" : "Licence Libre du Québec – Réciprocité version 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LiLiQ-Rplus-1.1@definition",
+      "source" : "Licence Libre du Québec – Réciprocité forte version 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Linux-OpenIB@definition",
+      "source" : "Linux Kernel Variant of OpenIB.org license.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPL-1.0@definition",
+      "source" : "Lucent Public License Version 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPL-1.02@definition",
+      "source" : "Lucent Public License v1.02.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPPL-1.0@definition",
+      "source" : "LaTeX Project Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPPL-1.1@definition",
+      "source" : "LaTeX Project Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPPL-1.2@definition",
+      "source" : "LaTeX Project Public License v1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPPL-1.3a@definition",
+      "source" : "LaTeX Project Public License v1.3a.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LPPL-1.3c@definition",
+      "source" : "LaTeX Project Public License v1.3c.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MakeIndex@definition",
+      "source" : "MakeIndex License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MirOS@definition",
+      "source" : "MirOS License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIT-0@definition",
+      "source" : "MIT No Attribution.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIT-advertising@definition",
+      "source" : "Enlightenment License (e16).",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIT-CMU@definition",
+      "source" : "CMU License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIT-enna@definition",
+      "source" : "enna License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIT-feh@definition",
+      "source" : "feh License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIT@definition",
+      "source" : "MIT License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MITNFA@definition",
+      "source" : "MIT +no-false-attribs license.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Motosoto@definition",
+      "source" : "Motosoto License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!mpich2@definition",
+      "source" : "mpich2 License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MPL-1.0@definition",
+      "source" : "Mozilla Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MPL-1.1@definition",
+      "source" : "Mozilla Public License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MPL-2.0-no-copyleft-exception@definition",
+      "source" : "Mozilla Public License 2.0 (no copyleft exception).",
+      "target" : ""
+    },
+    {
+      "id" : "!!MPL-2.0@definition",
+      "source" : "Mozilla Public License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MS-PL@definition",
+      "source" : "Microsoft Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MS-RL@definition",
+      "source" : "Microsoft Reciprocal License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MTLL@definition",
+      "source" : "Matrix Template Library License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Multics@definition",
+      "source" : "Multics License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Mup@definition",
+      "source" : "Mup License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NASA-1.3@definition",
+      "source" : "NASA Open Source Agreement 1.3.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Naumen@definition",
+      "source" : "Naumen Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NBPL-1.0@definition",
+      "source" : "Net Boolean Public License v1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NCSA@definition",
+      "source" : "University of Illinois/NCSA Open Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Net-SNMP@definition",
+      "source" : "Net-SNMP License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NetCDF@definition",
+      "source" : "NetCDF license.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Newsletr@definition",
+      "source" : "Newsletr License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NGPL@definition",
+      "source" : "Nethack General Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NLOD-1.0@definition",
+      "source" : "Norwegian Licence for Open Government Data.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NLPL@definition",
+      "source" : "No Limit Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Nokia@definition",
+      "source" : "Nokia Open Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NOSL@definition",
+      "source" : "Netizen Open Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Noweb@definition",
+      "source" : "Noweb License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NPL-1.0@definition",
+      "source" : "Netscape Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NPL-1.1@definition",
+      "source" : "Netscape Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NPOSL-3.0@definition",
+      "source" : "Non-Profit Open Software License 3.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NRL@definition",
+      "source" : "NRL License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NTP@definition",
+      "source" : "NTP License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OCCT-PL@definition",
+      "source" : "Open CASCADE Technology Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OCLC-2.0@definition",
+      "source" : "OCLC Research Public License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ODbL-1.0@definition",
+      "source" : "ODC Open Database License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OFL-1.0@definition",
+      "source" : "SIL Open Font License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OFL-1.1@definition",
+      "source" : "SIL Open Font License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OGTSL@definition",
+      "source" : "Open Group Test Suite License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-1.1@definition",
+      "source" : "Open LDAP Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-1.2@definition",
+      "source" : "Open LDAP Public License v1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-1.3@definition",
+      "source" : "Open LDAP Public License v1.3.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-1.4@definition",
+      "source" : "Open LDAP Public License v1.4.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.0.1@definition",
+      "source" : "Open LDAP Public License v2.0.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.0@definition",
+      "source" : "Open LDAP Public License v2.0 (or possibly 2.0A and 2.0B).",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.1@definition",
+      "source" : "Open LDAP Public License v2.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.2.1@definition",
+      "source" : "Open LDAP Public License v2.2.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.2.2@definition",
+      "source" : "Open LDAP Public License 2.2.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.2@definition",
+      "source" : "Open LDAP Public License v2.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.3@definition",
+      "source" : "Open LDAP Public License v2.3.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.4@definition",
+      "source" : "Open LDAP Public License v2.4.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.5@definition",
+      "source" : "Open LDAP Public License v2.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.6@definition",
+      "source" : "Open LDAP Public License v2.6.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.7@definition",
+      "source" : "Open LDAP Public License v2.7.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLDAP-2.8@definition",
+      "source" : "Open LDAP Public License v2.8.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OML@definition",
+      "source" : "Open Market License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OpenSSL@definition",
+      "source" : "OpenSSL License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPL-1.0@definition",
+      "source" : "Open Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSET-PL-2.1@definition",
+      "source" : "OSET Public License version 2.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSL-1.0@definition",
+      "source" : "Open Software License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSL-1.1@definition",
+      "source" : "Open Software License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSL-2.0@definition",
+      "source" : "Open Software License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSL-2.1@definition",
+      "source" : "Open Software License 2.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSL-3.0@definition",
+      "source" : "Open Software License 3.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PDDL-1.0@definition",
+      "source" : "ODC Public Domain Dedication & License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PHP-3.0@definition",
+      "source" : "PHP License v3.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PHP-3.01@definition",
+      "source" : "PHP License v3.01.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Plexus@definition",
+      "source" : "Plexus Classworlds License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PostgreSQL@definition",
+      "source" : "PostgreSQL License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!psfrag@definition",
+      "source" : "psfrag License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!psutils@definition",
+      "source" : "psutils License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Python-2.0@definition",
+      "source" : "Python License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Qhull@definition",
+      "source" : "Qhull License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!QPL-1.0@definition",
+      "source" : "Q Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Rdisc@definition",
+      "source" : "Rdisc License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RHeCos-1.1@definition",
+      "source" : "Red Hat eCos Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPL-1.1@definition",
+      "source" : "Reciprocal Public License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPL-1.5@definition",
+      "source" : "Reciprocal Public License 1.5.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPSL-1.0@definition",
+      "source" : "RealNetworks Public Source License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RSA-MD@definition",
+      "source" : "RSA Message-Digest License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RSCPL@definition",
+      "source" : "Ricoh Source Code Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Ruby@definition",
+      "source" : "Ruby License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAX-PD@definition",
+      "source" : "Sax Public Domain Notice.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Saxpath@definition",
+      "source" : "Saxpath License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCEA@definition",
+      "source" : "SCEA Shared Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Sendmail@definition",
+      "source" : "Sendmail License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SGI-B-1.0@definition",
+      "source" : "SGI Free Software License B v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SGI-B-1.1@definition",
+      "source" : "SGI Free Software License B v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SGI-B-2.0@definition",
+      "source" : "SGI Free Software License B v2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SimPL-2.0@definition",
+      "source" : "Simple Public License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SISSL-1.2@definition",
+      "source" : "Sun Industry Standards Source License v1.2.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SISSL@definition",
+      "source" : "Sun Industry Standards Source License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Sleepycat@definition",
+      "source" : "Sleepycat License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SMLNJ@definition",
+      "source" : "Standard ML of New Jersey License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SMPPL@definition",
+      "source" : "Secure Messaging Protocol Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SNIA@definition",
+      "source" : "SNIA Public License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Spencer-86@definition",
+      "source" : "Spencer License 86.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Spencer-94@definition",
+      "source" : "Spencer License 94.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Spencer-99@definition",
+      "source" : "Spencer License 99.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPL-1.0@definition",
+      "source" : "Sun Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SugarCRM-1.1.3@definition",
+      "source" : "SugarCRM Public License v1.1.3.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SWL@definition",
+      "source" : "Scheme Widget Library (SWL) Software License Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TCL@definition",
+      "source" : "TCL/TK License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TCP-wrappers@definition",
+      "source" : "TCP Wrappers License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TMate@definition",
+      "source" : "TMate Open Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TORQUE-1.1@definition",
+      "source" : "TORQUE v2.5+ Software License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOSL@definition",
+      "source" : "Trusster Open Source License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Unicode-DFS-2015@definition",
+      "source" : "Unicode License Agreement - Data Files and Software (2015).",
+      "target" : ""
+    },
+    {
+      "id" : "!!Unicode-DFS-2016@definition",
+      "source" : "Unicode License Agreement - Data Files and Software (2016).",
+      "target" : ""
+    },
+    {
+      "id" : "!!Unicode-TOU@definition",
+      "source" : "Unicode Terms of Use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Unlicense@definition",
+      "source" : "The Unlicense.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UPL-1.0@definition",
+      "source" : "Universal Permissive License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Vim@definition",
+      "source" : "Vim License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VOSTROM@definition",
+      "source" : "VOSTROM Public License for Open Source.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VSL-1.0@definition",
+      "source" : "Vovida Software License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!W3C-19980720@definition",
+      "source" : "W3C Software Notice and License (1998-07-20).",
+      "target" : ""
+    },
+    {
+      "id" : "!!W3C-20150513@definition",
+      "source" : "W3C Software Notice and Document License (2015-05-13).",
+      "target" : ""
+    },
+    {
+      "id" : "!!W3C@definition",
+      "source" : "W3C Software Notice and License (2002-12-31).",
+      "target" : ""
+    },
+    {
+      "id" : "!!Watcom-1.0@definition",
+      "source" : "Sybase Open Watcom Public License 1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Wsuipa@definition",
+      "source" : "Wsuipa License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WTFPL@definition",
+      "source" : "Do What The F*ck You Want To Public License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!X11@definition",
+      "source" : "X11 License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Xerox@definition",
+      "source" : "Xerox License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!XFree86-1.1@definition",
+      "source" : "XFree86 License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!xinetd@definition",
+      "source" : "xinetd License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Xnet@definition",
+      "source" : "X.Net License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!xpp@definition",
+      "source" : "XPP License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!XSkat@definition",
+      "source" : "XSkat License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!YPL-1.0@definition",
+      "source" : "Yahoo! Public License v1.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!YPL-1.1@definition",
+      "source" : "Yahoo! Public License v1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Zed@definition",
+      "source" : "Zed License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Zend-2.0@definition",
+      "source" : "Zend License v2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Zimbra-1.3@definition",
+      "source" : "Zimbra Public License v1.3.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Zimbra-1.4@definition",
+      "source" : "Zimbra Public License v1.4.",
+      "target" : ""
+    },
+    {
+      "id" : "!!zlib-acknowledgement@definition",
+      "source" : "zlib/libpng License with Acknowledgement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Zlib@definition",
+      "source" : "zlib License.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ZPL-1.1@definition",
+      "source" : "Zope Public License 1.1.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ZPL-2.0@definition",
+      "source" : "Zope Public License 2.0.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ZPL-2.1@definition",
+      "source" : "Zope Public License 2.1.",
+      "target" : ""
+    }]
+  }]
+}

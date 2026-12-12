@@ -1,0 +1,3103 @@
+{
+  "id" : "CodeSystem-v3-ObservationMethod",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_DecisionObservationMethod",
+      "source" : "DecisionObservationMethod",
+      "target" : ""
+    },
+    {
+      "id" : "_DecisionObservationMethod@definition",
+      "source" : "Provides codes for decision methods, initially for assessing the causality of events.",
+      "target" : ""
+    },
+    {
+      "id" : "ALGM",
+      "source" : "algorithm",
+      "target" : ""
+    },
+    {
+      "id" : "ALGM@definition",
+      "source" : "Reaching a decision through the application of an algorithm designed to weigh the different factors involved.",
+      "target" : ""
+    },
+    {
+      "id" : "BYCL",
+      "source" : "bayesian calculation",
+      "target" : ""
+    },
+    {
+      "id" : "BYCL@definition",
+      "source" : "Reaching a decision through the use of Bayesian statistical analysis.",
+      "target" : ""
+    },
+    {
+      "id" : "GINT",
+      "source" : "global introspection",
+      "target" : ""
+    },
+    {
+      "id" : "GINT@definition",
+      "source" : "Reaching a decision by consideration of the totality of factors involved in order to reach a judgement.",
+      "target" : ""
+    },
+    {
+      "id" : "_GeneticObservationMethod",
+      "source" : "GeneticObservationMethod",
+      "target" : ""
+    },
+    {
+      "id" : "_GeneticObservationMethod@definition",
+      "source" : "A code that provides additional detail about the means or technique used to ascertain the genetic analysis. Example, PCR, Micro Array",
+      "target" : ""
+    },
+    {
+      "id" : "PCR",
+      "source" : "PCR",
+      "target" : ""
+    },
+    {
+      "id" : "PCR@definition",
+      "original" : "Description: Polymerase Chain Reaction",
+      "source" : "**Description:** Polymerase Chain Reaction",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ObservationMethodAggregate",
+      "source" : "observation method aggregate",
+      "target" : ""
+    },
+    {
+      "id" : "_ObservationMethodAggregate@definition",
+      "source" : "Provides additional detail about the aggregation methods used to compute the aggregated values for an observation. This is an abstract code.",
+      "target" : ""
+    },
+    {
+      "id" : "AVERAGE",
+      "source" : "average",
+      "target" : ""
+    },
+    {
+      "id" : "AVERAGE@definition",
+      "source" : "Average of non-null values in the referenced set of values",
+      "target" : ""
+    },
+    {
+      "id" : "COUNT",
+      "source" : "count",
+      "target" : ""
+    },
+    {
+      "id" : "COUNT@definition",
+      "source" : "Count of non-null values in the referenced set of values",
+      "target" : ""
+    },
+    {
+      "id" : "MAX",
+      "source" : "maxima",
+      "target" : ""
+    },
+    {
+      "id" : "MAX@definition",
+      "source" : "Largest of all non-null values in the referenced set of values.",
+      "target" : ""
+    },
+    {
+      "id" : "MEDIAN",
+      "source" : "median",
+      "target" : ""
+    },
+    {
+      "id" : "MEDIAN@definition",
+      "source" : "The median of all non-null values in the referenced set of values.",
+      "target" : ""
+    },
+    {
+      "id" : "MIN",
+      "source" : "minima",
+      "target" : ""
+    },
+    {
+      "id" : "MIN@definition",
+      "source" : "Smallest of all non-null values in the referenced set of values.",
+      "target" : ""
+    },
+    {
+      "id" : "MODE",
+      "source" : "mode",
+      "target" : ""
+    },
+    {
+      "id" : "MODE@definition",
+      "source" : "The most common value of all non-null values in the referenced set of values.",
+      "target" : ""
+    },
+    {
+      "id" : "STDEV.P",
+      "source" : "population standard deviation",
+      "target" : ""
+    },
+    {
+      "id" : "STDEV.P@definition",
+      "source" : "Standard Deviation of the values in the referenced set of values, computed over the population.",
+      "target" : ""
+    },
+    {
+      "id" : "STDEV.S",
+      "source" : "sample standard deviation",
+      "target" : ""
+    },
+    {
+      "id" : "STDEV.S@definition",
+      "source" : "Standard Deviation of the values in the referenced set of values, computed over a sample of the population.",
+      "target" : ""
+    },
+    {
+      "id" : "SUM",
+      "source" : "sum",
+      "target" : ""
+    },
+    {
+      "id" : "SUM@definition",
+      "source" : "Sum of non-null values in the referenced set of values",
+      "target" : ""
+    },
+    {
+      "id" : "VARIANCE.P",
+      "source" : "population variance",
+      "target" : ""
+    },
+    {
+      "id" : "VARIANCE.P@definition",
+      "source" : "Variance of the values in the referenced set of values, computed over the population.",
+      "target" : ""
+    },
+    {
+      "id" : "VARIANCE.S",
+      "source" : "sample variance",
+      "target" : ""
+    },
+    {
+      "id" : "VARIANCE.S@definition",
+      "source" : "Variance of the values in the referenced set of values, computed over a sample of the population.",
+      "target" : ""
+    },
+    {
+      "id" : "_VerificationMethod",
+      "source" : "VerificationMethod",
+      "target" : ""
+    },
+    {
+      "id" : "VDOC",
+      "source" : "document verification",
+      "target" : ""
+    },
+    {
+      "id" : "VDOC@definition",
+      "original" : "Verification by means of document.\\r\\n\\n                        \\n                           Example: Fax, letter, attachment to e-mail.",
+      "source" : "Verification by means of document.\r\n\r\n*Example:* Fax, letter, attachment to e-mail.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VREG",
+      "source" : "registry verification",
+      "target" : ""
+    },
+    {
+      "id" : "VREG@definition",
+      "original" : "verification by means of  a response to an electronic query\\r\\n\\n                        \\n                           Example: query message to a Covered Party registry application or Coverage Administrator.",
+      "source" : "verification by means of a response to an electronic query\r\n\r\n*Example:* query message to a Covered Party registry application or Coverage Administrator.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VTOKEN",
+      "source" : "electronic token verification",
+      "target" : ""
+    },
+    {
+      "id" : "VTOKEN@definition",
+      "original" : "Verification by means of electronic token.\\r\\n\\n                        \\n                           Example: smartcard, magnetic swipe card, RFID device.",
+      "source" : "Verification by means of electronic token.\r\n\r\n*Example:* smartcard, magnetic swipe card, RFID device.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VVOICE",
+      "source" : "voice-based verification",
+      "target" : ""
+    },
+    {
+      "id" : "VVOICE@definition",
+      "original" : "Verification by means of voice.\\r\\n\\n                        \\n                           Example: By speaking with or calling the Coverage Administrator or Covered Party",
+      "source" : "Verification by means of voice.\r\n\r\n*Example:* By speaking with or calling the Coverage Administrator or Covered Party",
+      "target" : "!!"
+    },
+    {
+      "id" : "0001",
+      "source" : "Complement fixation",
+      "target" : ""
+    },
+    {
+      "id" : "0001@definition",
+      "source" : "Complement fixation",
+      "target" : ""
+    },
+    {
+      "id" : "0002",
+      "source" : "Computed axial tomography",
+      "target" : ""
+    },
+    {
+      "id" : "0002@definition",
+      "source" : "Computed axial tomography",
+      "target" : ""
+    },
+    {
+      "id" : "0003",
+      "source" : "HLAR agar test",
+      "target" : ""
+    },
+    {
+      "id" : "0003@definition",
+      "source" : "Susceptibility, High Level Aminoglycoside Resistance agar test",
+      "target" : ""
+    },
+    {
+      "id" : "0004",
+      "source" : "Macroscopic observation",
+      "target" : ""
+    },
+    {
+      "id" : "0004@definition",
+      "source" : "Visual, Macroscopic observation",
+      "target" : ""
+    },
+    {
+      "id" : "0005",
+      "source" : "Magnetic resonance",
+      "target" : ""
+    },
+    {
+      "id" : "0005@definition",
+      "source" : "Computed, Magnetic resonance",
+      "target" : ""
+    },
+    {
+      "id" : "0006",
+      "source" : "Morphometry",
+      "target" : ""
+    },
+    {
+      "id" : "0006@definition",
+      "source" : "Computed, Morphometry",
+      "target" : ""
+    },
+    {
+      "id" : "0007",
+      "source" : "Positron emission tomography",
+      "target" : ""
+    },
+    {
+      "id" : "0007@definition",
+      "source" : "Computed, Positron emission tomography",
+      "target" : ""
+    },
+    {
+      "id" : "0008",
+      "source" : "SAMHSA confirmation",
+      "target" : ""
+    },
+    {
+      "id" : "0008@definition",
+      "source" : "SAMHSA drug assay confirmation",
+      "target" : ""
+    },
+    {
+      "id" : "0009",
+      "source" : "SAMHSA screening",
+      "target" : ""
+    },
+    {
+      "id" : "0009@definition",
+      "source" : "SAMHSA drug assay screening",
+      "target" : ""
+    },
+    {
+      "id" : "0010",
+      "source" : "Serum Neutralization",
+      "target" : ""
+    },
+    {
+      "id" : "0010@definition",
+      "source" : "Serum Neutralization",
+      "target" : ""
+    },
+    {
+      "id" : "0011",
+      "source" : "Titration",
+      "target" : ""
+    },
+    {
+      "id" : "0011@definition",
+      "source" : "Titration",
+      "target" : ""
+    },
+    {
+      "id" : "0012",
+      "source" : "Ultrasound",
+      "target" : ""
+    },
+    {
+      "id" : "0012@definition",
+      "source" : "Ultrasound",
+      "target" : ""
+    },
+    {
+      "id" : "0013",
+      "source" : "X-ray crystallography",
+      "target" : ""
+    },
+    {
+      "id" : "0013@definition",
+      "source" : "X-ray crystallography",
+      "target" : ""
+    },
+    {
+      "id" : "0014",
+      "source" : "Agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0014@definition",
+      "source" : "Agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0015",
+      "source" : "Buffered acidified plate agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0015@definition",
+      "source" : "Agglutination, Buffered acidified plate",
+      "target" : ""
+    },
+    {
+      "id" : "0016",
+      "source" : "Card agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0016@definition",
+      "source" : "Agglutination, Card",
+      "target" : ""
+    },
+    {
+      "id" : "0017",
+      "source" : "Hemagglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0017@definition",
+      "source" : "Agglutination, Hemagglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0018",
+      "source" : "Hemagglutination inhibition",
+      "target" : ""
+    },
+    {
+      "id" : "0018@definition",
+      "source" : "Agglutination, Hemagglutination inhibition",
+      "target" : ""
+    },
+    {
+      "id" : "0019",
+      "source" : "Latex agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0019@definition",
+      "source" : "Agglutination, Latex",
+      "target" : ""
+    },
+    {
+      "id" : "0020",
+      "source" : "Plate agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0020@definition",
+      "source" : "Agglutination, Plate",
+      "target" : ""
+    },
+    {
+      "id" : "0021",
+      "source" : "Rapid agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0021@definition",
+      "source" : "Agglutination, Rapid Plate",
+      "target" : ""
+    },
+    {
+      "id" : "0022",
+      "source" : "RBC agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0022@definition",
+      "source" : "Agglutination, RBC",
+      "target" : ""
+    },
+    {
+      "id" : "0023",
+      "source" : "Rivanol agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0023@definition",
+      "source" : "Agglutination, Rivanol",
+      "target" : ""
+    },
+    {
+      "id" : "0024",
+      "source" : "Tube agglutination",
+      "target" : ""
+    },
+    {
+      "id" : "0024@definition",
+      "source" : "Agglutination, Tube",
+      "target" : ""
+    },
+    {
+      "id" : "0025",
+      "source" : "Bioassay",
+      "target" : ""
+    },
+    {
+      "id" : "0025@definition",
+      "source" : "Bioassay",
+      "target" : ""
+    },
+    {
+      "id" : "0026",
+      "source" : "Animal Inoculation",
+      "target" : ""
+    },
+    {
+      "id" : "0026@definition",
+      "source" : "Bioassay, Animal Inoculation",
+      "target" : ""
+    },
+    {
+      "id" : "0027",
+      "source" : "Cytotoxicity",
+      "target" : ""
+    },
+    {
+      "id" : "0027@definition",
+      "source" : "Bioassay, Cytotoxicity",
+      "target" : ""
+    },
+    {
+      "id" : "0028",
+      "source" : "Embryo infective dose 50",
+      "target" : ""
+    },
+    {
+      "id" : "0028@definition",
+      "source" : "Bioassay, Embryo Infective Dose 50",
+      "target" : ""
+    },
+    {
+      "id" : "0029",
+      "source" : "Embryo lethal dose 50",
+      "target" : ""
+    },
+    {
+      "id" : "0029@definition",
+      "source" : "Bioassay, Embryo Lethal Dose 50",
+      "target" : ""
+    },
+    {
+      "id" : "0030",
+      "source" : "Mouse intercerebral inoculation",
+      "target" : ""
+    },
+    {
+      "id" : "0030@definition",
+      "source" : "Bioassay, Mouse intercerebral inoculation",
+      "target" : ""
+    },
+    {
+      "id" : "0031",
+      "source" : "Bioassay, qualitative",
+      "target" : ""
+    },
+    {
+      "id" : "0031@definition",
+      "source" : "Bioassay, qualitative",
+      "target" : ""
+    },
+    {
+      "id" : "0032",
+      "source" : "Bioassay, quantitative",
+      "target" : ""
+    },
+    {
+      "id" : "0032@definition",
+      "source" : "Bioassay, quantitative",
+      "target" : ""
+    },
+    {
+      "id" : "0033",
+      "source" : "Chemical method",
+      "target" : ""
+    },
+    {
+      "id" : "0033@definition",
+      "source" : "Chemical",
+      "target" : ""
+    },
+    {
+      "id" : "0034",
+      "source" : "Differential light absorption chemical test",
+      "target" : ""
+    },
+    {
+      "id" : "0034@definition",
+      "source" : "Chemical, Differential light absorption",
+      "target" : ""
+    },
+    {
+      "id" : "0035",
+      "source" : "Dipstick",
+      "target" : ""
+    },
+    {
+      "id" : "0035@definition",
+      "source" : "Chemical, Dipstick",
+      "target" : ""
+    },
+    {
+      "id" : "0036",
+      "source" : "Dipstick colorimetric laboratory test",
+      "target" : ""
+    },
+    {
+      "id" : "0036@definition",
+      "source" : "Chemical, Dipstick colorimetric laboratory test",
+      "target" : ""
+    },
+    {
+      "id" : "0037",
+      "source" : "Test strip",
+      "target" : ""
+    },
+    {
+      "id" : "0037@definition",
+      "source" : "Chemical, Test strip",
+      "target" : ""
+    },
+    {
+      "id" : "0038",
+      "source" : "Chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0038@definition",
+      "source" : "Chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0039",
+      "source" : "Affinity chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0039@definition",
+      "source" : "Chromatography, Affinity",
+      "target" : ""
+    },
+    {
+      "id" : "0040",
+      "source" : "Gas liquid chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0040@definition",
+      "source" : "Chromatography, Gas liquid",
+      "target" : ""
+    },
+    {
+      "id" : "0041",
+      "source" : "High performance liquid chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0041@definition",
+      "source" : "Chromatography, High performance liquid",
+      "target" : ""
+    },
+    {
+      "id" : "0042",
+      "source" : "Liquid Chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0042@definition",
+      "source" : "Chromatography, Liquid",
+      "target" : ""
+    },
+    {
+      "id" : "0043",
+      "source" : "Protein A affinity chromatography",
+      "target" : ""
+    },
+    {
+      "id" : "0043@definition",
+      "source" : "Chromatography, Protein A affinity",
+      "target" : ""
+    },
+    {
+      "id" : "0044",
+      "source" : "Coagulation",
+      "target" : ""
+    },
+    {
+      "id" : "0044@definition",
+      "source" : "Coagulation",
+      "target" : ""
+    },
+    {
+      "id" : "0045",
+      "source" : "Tilt tube coagulation time",
+      "target" : ""
+    },
+    {
+      "id" : "0045@definition",
+      "source" : "Coagulation, Tilt tube",
+      "target" : ""
+    },
+    {
+      "id" : "0046",
+      "source" : "Tilt tube reptilase induced coagulation",
+      "target" : ""
+    },
+    {
+      "id" : "0046@definition",
+      "source" : "Coagulation, Tilt tube reptilase induced",
+      "target" : ""
+    },
+    {
+      "id" : "0047",
+      "source" : "Automated count",
+      "target" : ""
+    },
+    {
+      "id" : "0047@definition",
+      "source" : "Count, Automated",
+      "target" : ""
+    },
+    {
+      "id" : "0048",
+      "source" : "Manual cell count",
+      "target" : ""
+    },
+    {
+      "id" : "0048@definition",
+      "source" : "Count, Manual",
+      "target" : ""
+    },
+    {
+      "id" : "0049",
+      "source" : "Platelet count, Rees-Ecker",
+      "target" : ""
+    },
+    {
+      "id" : "0049@definition",
+      "source" : "Count, Platelet, Rees-Ecker",
+      "target" : ""
+    },
+    {
+      "id" : "0050",
+      "source" : "Aerobic Culture",
+      "target" : ""
+    },
+    {
+      "id" : "0050@definition",
+      "source" : "Culture, Aerobic",
+      "target" : ""
+    },
+    {
+      "id" : "0051",
+      "source" : "Anaerobic Culture",
+      "target" : ""
+    },
+    {
+      "id" : "0051@definition",
+      "source" : "Culture, Anaerobic",
+      "target" : ""
+    },
+    {
+      "id" : "0052",
+      "source" : "Chicken embryo culture",
+      "target" : ""
+    },
+    {
+      "id" : "0052@definition",
+      "source" : "Culture, Chicken Embryo",
+      "target" : ""
+    },
+    {
+      "id" : "0053",
+      "source" : "Delayed secondary enrichment",
+      "target" : ""
+    },
+    {
+      "id" : "0053@definition",
+      "source" : "Culture, Delayed secondary enrichment",
+      "target" : ""
+    },
+    {
+      "id" : "0054",
+      "source" : "Microaerophilic Culture",
+      "target" : ""
+    },
+    {
+      "id" : "0054@definition",
+      "source" : "Culture, Microaerophilic",
+      "target" : ""
+    },
+    {
+      "id" : "0055",
+      "source" : "Quantitative microbial culture, cup",
+      "target" : ""
+    },
+    {
+      "id" : "0055@definition",
+      "source" : "Culture, Quantitative microbial, cup",
+      "target" : ""
+    },
+    {
+      "id" : "0056",
+      "source" : "Quantitative microbial culture, droplet",
+      "target" : ""
+    },
+    {
+      "id" : "0056@definition",
+      "source" : "Culture, Quantitative microbial, droplet",
+      "target" : ""
+    },
+    {
+      "id" : "0057",
+      "source" : "Quantitative microbial culture, filter paper",
+      "target" : ""
+    },
+    {
+      "id" : "0057@definition",
+      "source" : "Culture, Quantitative microbial, filter paper",
+      "target" : ""
+    },
+    {
+      "id" : "0058",
+      "source" : "Quantitative microbial culture, pad culture",
+      "target" : ""
+    },
+    {
+      "id" : "0058@definition",
+      "source" : "Culture, Quantitative microbial, pad",
+      "target" : ""
+    },
+    {
+      "id" : "0059",
+      "source" : "Quantitative microbial culture, pour plate",
+      "target" : ""
+    },
+    {
+      "id" : "0059@definition",
+      "source" : "Culture, Quantitative microbial, pour plate",
+      "target" : ""
+    },
+    {
+      "id" : "0060",
+      "source" : "Quantitative microbial culture, surface streak",
+      "target" : ""
+    },
+    {
+      "id" : "0060@definition",
+      "source" : "Culture, Quantitative microbial, surface streak",
+      "target" : ""
+    },
+    {
+      "id" : "0061",
+      "source" : "Somatic Cell culture",
+      "target" : ""
+    },
+    {
+      "id" : "0061@definition",
+      "source" : "Culture, Somatic Cell",
+      "target" : ""
+    },
+    {
+      "id" : "0062",
+      "source" : "Agar diffusion",
+      "target" : ""
+    },
+    {
+      "id" : "0062@definition",
+      "source" : "Diffusion, Agar",
+      "target" : ""
+    },
+    {
+      "id" : "0063",
+      "source" : "Agar Gel Immunodiffusion",
+      "target" : ""
+    },
+    {
+      "id" : "0063@definition",
+      "source" : "Diffusion, Agar Gel Immunodiffusion",
+      "target" : ""
+    },
+    {
+      "id" : "0064",
+      "source" : "Electrophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "0064@definition",
+      "source" : "Electrophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "0065",
+      "source" : "Agaorse gel electrophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "0065@definition",
+      "source" : "Electrophoresis, Agaorse gel",
+      "target" : ""
+    },
+    {
+      "id" : "0066",
+      "source" : "Electrophoresis, citrate agar",
+      "target" : ""
+    },
+    {
+      "id" : "0066@definition",
+      "source" : "Electrophoresis, citrate agar",
+      "target" : ""
+    },
+    {
+      "id" : "0067",
+      "source" : "Immunoelectrophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "0067@definition",
+      "source" : "Electrophoresis, Immuno",
+      "target" : ""
+    },
+    {
+      "id" : "0068",
+      "source" : "Polyacrylamide gel electrophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "0068@definition",
+      "source" : "Electrophoresis, Polyacrylamide gel",
+      "target" : ""
+    },
+    {
+      "id" : "0069",
+      "source" : "Starch gel electrophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "0069@definition",
+      "source" : "Electrophoresis, Starch gel",
+      "target" : ""
+    },
+    {
+      "id" : "0070",
+      "source" : "ELISA",
+      "target" : ""
+    },
+    {
+      "id" : "0070@definition",
+      "source" : "ELISA",
+      "target" : ""
+    },
+    {
+      "id" : "0071",
+      "source" : "ELISA, antigen capture",
+      "target" : ""
+    },
+    {
+      "id" : "0071@definition",
+      "source" : "ELISA, antigen capture",
+      "target" : ""
+    },
+    {
+      "id" : "0072",
+      "source" : "ELISA, avidin biotin peroxidase complex",
+      "target" : ""
+    },
+    {
+      "id" : "0072@definition",
+      "source" : "ELISA, avidin biotin peroxidase complex",
+      "target" : ""
+    },
+    {
+      "id" : "0073",
+      "source" : "Kinetic ELISA",
+      "target" : ""
+    },
+    {
+      "id" : "0073@definition",
+      "source" : "ELISA, Kinetic",
+      "target" : ""
+    },
+    {
+      "id" : "0074",
+      "source" : "ELISA, peroxidase-antiperoxidase",
+      "target" : ""
+    },
+    {
+      "id" : "0074@definition",
+      "source" : "ELISA, peroxidase-antiperoxidase",
+      "target" : ""
+    },
+    {
+      "id" : "0075",
+      "source" : "API 20 Strep",
+      "target" : ""
+    },
+    {
+      "id" : "0075@definition",
+      "source" : "Identification, API 20 Strep",
+      "target" : ""
+    },
+    {
+      "id" : "0076",
+      "source" : "API 20A",
+      "target" : ""
+    },
+    {
+      "id" : "0076@definition",
+      "source" : "Identification, API 20A",
+      "target" : ""
+    },
+    {
+      "id" : "0077",
+      "source" : "API 20C AUX",
+      "target" : ""
+    },
+    {
+      "id" : "0077@definition",
+      "source" : "Identification, API 20C AUX",
+      "target" : ""
+    },
+    {
+      "id" : "0078",
+      "source" : "API 20E",
+      "target" : ""
+    },
+    {
+      "id" : "0078@definition",
+      "source" : "Identification, API 20E",
+      "target" : ""
+    },
+    {
+      "id" : "0079",
+      "source" : "API 20NE",
+      "target" : ""
+    },
+    {
+      "id" : "0079@definition",
+      "source" : "Identification, API 20NE",
+      "target" : ""
+    },
+    {
+      "id" : "0080",
+      "source" : "API 50 CH",
+      "target" : ""
+    },
+    {
+      "id" : "0080@definition",
+      "source" : "Identification, API 50 CH",
+      "target" : ""
+    },
+    {
+      "id" : "0081",
+      "source" : "API An-IDENT",
+      "target" : ""
+    },
+    {
+      "id" : "0081@definition",
+      "source" : "Identification, API An-IDENT",
+      "target" : ""
+    },
+    {
+      "id" : "0082",
+      "source" : "API Coryne",
+      "target" : ""
+    },
+    {
+      "id" : "0082@definition",
+      "source" : "Identification, API Coryne",
+      "target" : ""
+    },
+    {
+      "id" : "0083",
+      "source" : "API Rapid 20E",
+      "target" : ""
+    },
+    {
+      "id" : "0083@definition",
+      "source" : "Identification, API Rapid 20E",
+      "target" : ""
+    },
+    {
+      "id" : "0084",
+      "source" : "API Staph",
+      "target" : ""
+    },
+    {
+      "id" : "0084@definition",
+      "source" : "Identification, API Staph",
+      "target" : ""
+    },
+    {
+      "id" : "0085",
+      "source" : "API ZYM",
+      "target" : ""
+    },
+    {
+      "id" : "0085@definition",
+      "source" : "Identification, API ZYM",
+      "target" : ""
+    },
+    {
+      "id" : "0086",
+      "source" : "Bacterial identification",
+      "target" : ""
+    },
+    {
+      "id" : "0086@definition",
+      "source" : "Identification, Bacterial",
+      "target" : ""
+    },
+    {
+      "id" : "0087",
+      "source" : "mini VIDAS",
+      "target" : ""
+    },
+    {
+      "id" : "0087@definition",
+      "source" : "Identification, mini VIDAS",
+      "target" : ""
+    },
+    {
+      "id" : "0088",
+      "source" : "Phage susceptibility typing",
+      "target" : ""
+    },
+    {
+      "id" : "0088@definition",
+      "source" : "Identification, Phage susceptibility typing",
+      "target" : ""
+    },
+    {
+      "id" : "0089",
+      "source" : "Quad-FERM+",
+      "target" : ""
+    },
+    {
+      "id" : "0089@definition",
+      "source" : "Identification, Quad-FERM+",
+      "target" : ""
+    },
+    {
+      "id" : "0090",
+      "source" : "RAPIDEC Staph",
+      "target" : ""
+    },
+    {
+      "id" : "0090@definition",
+      "source" : "Identification, RAPIDEC Staph",
+      "target" : ""
+    },
+    {
+      "id" : "0091",
+      "source" : "Staphaurex",
+      "target" : ""
+    },
+    {
+      "id" : "0091@definition",
+      "source" : "Identification, Staphaurex",
+      "target" : ""
+    },
+    {
+      "id" : "0092",
+      "source" : "VIDAS",
+      "target" : ""
+    },
+    {
+      "id" : "0092@definition",
+      "source" : "Identification, VIDAS",
+      "target" : ""
+    },
+    {
+      "id" : "0093",
+      "source" : "Vitek",
+      "target" : ""
+    },
+    {
+      "id" : "0093@definition",
+      "source" : "Identification, Vitek",
+      "target" : ""
+    },
+    {
+      "id" : "0094",
+      "source" : "VITEK 2",
+      "target" : ""
+    },
+    {
+      "id" : "0094@definition",
+      "source" : "Identification, VITEK 2",
+      "target" : ""
+    },
+    {
+      "id" : "0095",
+      "source" : "Immune stain",
+      "target" : ""
+    },
+    {
+      "id" : "0095@definition",
+      "source" : "Immune stain",
+      "target" : ""
+    },
+    {
+      "id" : "0096",
+      "source" : "Immunofluorescent antibody, direct",
+      "target" : ""
+    },
+    {
+      "id" : "0096@definition",
+      "source" : "Immune stain, Immunofluorescent antibody, direct",
+      "target" : ""
+    },
+    {
+      "id" : "0097",
+      "source" : "Immunofluorescent antibody, indirect",
+      "target" : ""
+    },
+    {
+      "id" : "0097@definition",
+      "source" : "Immune stain, Immunofluorescent antibody, indirect",
+      "target" : ""
+    },
+    {
+      "id" : "0098",
+      "source" : "Immunoperoxidase, Avidin-Biotin Complex",
+      "target" : ""
+    },
+    {
+      "id" : "0098@definition",
+      "source" : "Immune stain, Immunoperoxidase, Avidin-Biotin Complex",
+      "target" : ""
+    },
+    {
+      "id" : "0099",
+      "source" : "Immunoperoxidase, Peroxidase anti-peroxidase complex",
+      "target" : ""
+    },
+    {
+      "id" : "0099@definition",
+      "source" : "Immune stain, Immunoperoxidase, Peroxidase anti-peroxidase complex",
+      "target" : ""
+    },
+    {
+      "id" : "0100",
+      "source" : "Immunoperoxidase, Protein A-peroxidase complex",
+      "target" : ""
+    },
+    {
+      "id" : "0100@definition",
+      "source" : "Immune stain, Immunoperoxidase, Protein A-peroxidase complex",
+      "target" : ""
+    },
+    {
+      "id" : "0101",
+      "source" : "Immunoassay",
+      "target" : ""
+    },
+    {
+      "id" : "0101@definition",
+      "source" : "Immunoassay",
+      "target" : ""
+    },
+    {
+      "id" : "0102",
+      "source" : "Immunoassay, qualitative, multiple step",
+      "target" : ""
+    },
+    {
+      "id" : "0102@definition",
+      "source" : "Immunoassay, qualitative, multiple step",
+      "target" : ""
+    },
+    {
+      "id" : "0103",
+      "source" : "Immunoassay, qualitative, single step",
+      "target" : ""
+    },
+    {
+      "id" : "0103@definition",
+      "source" : "Immunoassay, qualitative, single step",
+      "target" : ""
+    },
+    {
+      "id" : "0104",
+      "source" : "Radioimmunoassay",
+      "target" : ""
+    },
+    {
+      "id" : "0104@definition",
+      "source" : "Immunoassay, Radioimmunoassay",
+      "target" : ""
+    },
+    {
+      "id" : "0105",
+      "source" : "Immunoassay, semi-quantitative, multiple step",
+      "target" : ""
+    },
+    {
+      "id" : "0105@definition",
+      "source" : "Immunoassay, semi-quantitative, multiple step",
+      "target" : ""
+    },
+    {
+      "id" : "0106",
+      "source" : "Immunoassay, semi-quantitative, single step",
+      "target" : ""
+    },
+    {
+      "id" : "0106@definition",
+      "source" : "Immunoassay, semi-quantitative, single step",
+      "target" : ""
+    },
+    {
+      "id" : "0107",
+      "source" : "Microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0107@definition",
+      "source" : "Microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0108",
+      "source" : "Darkfield microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0108@definition",
+      "source" : "Microscopy, Darkfield",
+      "target" : ""
+    },
+    {
+      "id" : "0109",
+      "source" : "Electron microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0109@definition",
+      "source" : "Microscopy, Electron",
+      "target" : ""
+    },
+    {
+      "id" : "0110",
+      "source" : "Electron microscopy tomography",
+      "target" : ""
+    },
+    {
+      "id" : "0110@definition",
+      "source" : "Microscopy, Electron microscopy tomography",
+      "target" : ""
+    },
+    {
+      "id" : "0111",
+      "source" : "Electron microscopy, negative stain",
+      "target" : ""
+    },
+    {
+      "id" : "0111@definition",
+      "source" : "Microscopy, Electron, negative stain",
+      "target" : ""
+    },
+    {
+      "id" : "0112",
+      "source" : "Electron microscopy, thick section",
+      "target" : ""
+    },
+    {
+      "id" : "0112@definition",
+      "source" : "Microscopy, Electron, thick section transmission",
+      "target" : ""
+    },
+    {
+      "id" : "0113",
+      "source" : "Electron microscopy, thin section",
+      "target" : ""
+    },
+    {
+      "id" : "0113@definition",
+      "source" : "Microscopy, Electron, thin section transmission",
+      "target" : ""
+    },
+    {
+      "id" : "0114",
+      "source" : "Microscopy, Light",
+      "target" : ""
+    },
+    {
+      "id" : "0114@definition",
+      "source" : "Microscopy, Light",
+      "target" : ""
+    },
+    {
+      "id" : "0115",
+      "source" : "Polarizing light microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0115@definition",
+      "source" : "Microscopy, Polarized light",
+      "target" : ""
+    },
+    {
+      "id" : "0116",
+      "source" : "Scanning electron microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0116@definition",
+      "source" : "Microscopy, Scanning electron",
+      "target" : ""
+    },
+    {
+      "id" : "0117",
+      "source" : "Transmission electron microscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0117@definition",
+      "source" : "Microscopy, Transmission electron",
+      "target" : ""
+    },
+    {
+      "id" : "0118",
+      "source" : "Transparent tape direct examination",
+      "target" : ""
+    },
+    {
+      "id" : "0118@definition",
+      "source" : "Microscopy, Transparent tape direct examination",
+      "target" : ""
+    },
+    {
+      "id" : "0119",
+      "source" : "3 Self-Sustaining Sequence Replication",
+      "target" : ""
+    },
+    {
+      "id" : "0119@definition",
+      "source" : "Molecular, 3 Self-Sustaining Sequence Replication",
+      "target" : ""
+    },
+    {
+      "id" : "0120",
+      "source" : "Branched Chain DNA",
+      "target" : ""
+    },
+    {
+      "id" : "0120@definition",
+      "source" : "Molecular, Branched Chain DNA",
+      "target" : ""
+    },
+    {
+      "id" : "0121",
+      "source" : "Hybridization Protection Assay",
+      "target" : ""
+    },
+    {
+      "id" : "0121@definition",
+      "source" : "Molecular, Hybridization Protection Assay",
+      "target" : ""
+    },
+    {
+      "id" : "0122",
+      "source" : "Immune blot",
+      "target" : ""
+    },
+    {
+      "id" : "0122@definition",
+      "source" : "Molecular, Immune blot",
+      "target" : ""
+    },
+    {
+      "id" : "0123",
+      "source" : "In-situ hybridization",
+      "target" : ""
+    },
+    {
+      "id" : "0123@definition",
+      "source" : "Molecular, In-situ hybridization",
+      "target" : ""
+    },
+    {
+      "id" : "0124",
+      "source" : "Ligase Chain Reaction",
+      "target" : ""
+    },
+    {
+      "id" : "0124@definition",
+      "source" : "Molecular, Ligase Chain Reaction",
+      "target" : ""
+    },
+    {
+      "id" : "0125",
+      "source" : "Ligation Activated Transcription",
+      "target" : ""
+    },
+    {
+      "id" : "0125@definition",
+      "source" : "Molecular, Ligation Activated Transcription",
+      "target" : ""
+    },
+    {
+      "id" : "0126",
+      "source" : "Nucleic Acid Probe",
+      "target" : ""
+    },
+    {
+      "id" : "0126@definition",
+      "source" : "Molecular, Nucleic Acid Probe",
+      "target" : ""
+    },
+    {
+      "id" : "0128",
+      "source" : "Nucleic acid probe with amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0128@definition",
+      "original" : "Molecular, Nucleic acid probe with amplification\\r\\n\\n                        \\r\\n\\n                        Rationale: Duplicate of code 0126. Use code 0126 instead.",
+      "source" : "Molecular, Nucleic acid probe with amplification\r\n\r\n*Rationale:* Duplicate of code 0126. Use code 0126 instead.",
+      "target" : "!!"
+    },
+    {
+      "id" : "0129",
+      "source" : "Nucleic acid probe with target amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0129@definition",
+      "source" : "Molecular, Nucleic acid probe with target amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0130",
+      "source" : "Nucleic acid reverse transcription",
+      "target" : ""
+    },
+    {
+      "id" : "0130@definition",
+      "source" : "Molecular, Nucleic acid reverse transcription",
+      "target" : ""
+    },
+    {
+      "id" : "0131",
+      "source" : "Nucleic Acid Sequence Based Analysis",
+      "target" : ""
+    },
+    {
+      "id" : "0131@definition",
+      "source" : "Molecular, Nucleic Acid Sequence Based Analysis",
+      "target" : ""
+    },
+    {
+      "id" : "0132",
+      "source" : "Polymerase chain reaction",
+      "target" : ""
+    },
+    {
+      "id" : "0132@definition",
+      "source" : "Molecular, Polymerase chain reaction",
+      "target" : ""
+    },
+    {
+      "id" : "0133",
+      "source" : "Q-Beta Replicase or probe amplification category method",
+      "target" : ""
+    },
+    {
+      "id" : "0133@definition",
+      "source" : "Molecular, Q-Beta Replicase or probe amplification category method",
+      "target" : ""
+    },
+    {
+      "id" : "0134",
+      "source" : "Restriction Fragment Length Polymorphism",
+      "target" : ""
+    },
+    {
+      "id" : "0134@definition",
+      "source" : "Molecular, Restriction Fragment Length Polymorphism",
+      "target" : ""
+    },
+    {
+      "id" : "0135",
+      "source" : "Southern Blot",
+      "target" : ""
+    },
+    {
+      "id" : "0135@definition",
+      "source" : "Molecular, Southern Blot",
+      "target" : ""
+    },
+    {
+      "id" : "0136",
+      "source" : "Strand Displacement Amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0136@definition",
+      "source" : "Molecular, Strand Displacement Amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0137",
+      "source" : "Transcription Mediated Amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0137@definition",
+      "source" : "Molecular, Transcription Mediated Amplification",
+      "target" : ""
+    },
+    {
+      "id" : "0138",
+      "source" : "Western Blot",
+      "target" : ""
+    },
+    {
+      "id" : "0138@definition",
+      "source" : "Molecular, Western Blot",
+      "target" : ""
+    },
+    {
+      "id" : "0139",
+      "source" : "Flocculation",
+      "target" : ""
+    },
+    {
+      "id" : "0139@definition",
+      "source" : "Precipitation, Flocculation",
+      "target" : ""
+    },
+    {
+      "id" : "0140",
+      "source" : "Immune precipitation",
+      "target" : ""
+    },
+    {
+      "id" : "0140@definition",
+      "source" : "Precipitation, Immune precipitation",
+      "target" : ""
+    },
+    {
+      "id" : "0141",
+      "source" : "Milk ring test",
+      "target" : ""
+    },
+    {
+      "id" : "0141@definition",
+      "source" : "Precipitation, Milk ring test",
+      "target" : ""
+    },
+    {
+      "id" : "0142",
+      "source" : "Precipitin",
+      "target" : ""
+    },
+    {
+      "id" : "0142@definition",
+      "source" : "Precipitation, Precipitin",
+      "target" : ""
+    },
+    {
+      "id" : "0143",
+      "source" : "Acid fast stain",
+      "target" : ""
+    },
+    {
+      "id" : "0143@definition",
+      "source" : "Stain, Acid fast",
+      "target" : ""
+    },
+    {
+      "id" : "0144",
+      "source" : "Acid fast stain, fluorochrome",
+      "target" : ""
+    },
+    {
+      "id" : "0144@definition",
+      "source" : "Stain, Acid fast, fluorochrome",
+      "target" : ""
+    },
+    {
+      "id" : "0145",
+      "source" : "Acid fast stain, Kinyoun's cold carbolfuchsin",
+      "target" : ""
+    },
+    {
+      "id" : "0145@definition",
+      "source" : "Stain, Acid fast, Kinyoun's cold carbolfuchsin",
+      "target" : ""
+    },
+    {
+      "id" : "0146",
+      "source" : "Acid fast stain, Ziehl-Neelsen",
+      "target" : ""
+    },
+    {
+      "id" : "0146@definition",
+      "source" : "Stain, Acid fast, Ziehl-Neelsen",
+      "target" : ""
+    },
+    {
+      "id" : "0147",
+      "source" : "Acid phosphatase stain",
+      "target" : ""
+    },
+    {
+      "id" : "0147@definition",
+      "source" : "Stain, Acid phosphatase",
+      "target" : ""
+    },
+    {
+      "id" : "0148",
+      "source" : "Acridine orange stain",
+      "target" : ""
+    },
+    {
+      "id" : "0148@definition",
+      "source" : "Stain, Acridine orange",
+      "target" : ""
+    },
+    {
+      "id" : "0149",
+      "source" : "Active brilliant orange KH stain",
+      "target" : ""
+    },
+    {
+      "id" : "0149@definition",
+      "source" : "Stain, Active brilliant orange KH",
+      "target" : ""
+    },
+    {
+      "id" : "0150",
+      "source" : "Alazarin red S stain",
+      "target" : ""
+    },
+    {
+      "id" : "0150@definition",
+      "source" : "Stain, Alazarin red S",
+      "target" : ""
+    },
+    {
+      "id" : "0151",
+      "source" : "Alcian blue stain",
+      "target" : ""
+    },
+    {
+      "id" : "0151@definition",
+      "source" : "Stain, Alcian blue",
+      "target" : ""
+    },
+    {
+      "id" : "0152",
+      "source" : "Alcian blue with Periodic acid Schiff stain",
+      "target" : ""
+    },
+    {
+      "id" : "0152@definition",
+      "source" : "Stain, Alcian blue with Periodic acid Schiff",
+      "target" : ""
+    },
+    {
+      "id" : "0153",
+      "source" : "Argentaffin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0153@definition",
+      "source" : "Stain, Argentaffin",
+      "target" : ""
+    },
+    {
+      "id" : "0154",
+      "source" : "Argentaffin silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0154@definition",
+      "source" : "Stain, Argentaffin silver",
+      "target" : ""
+    },
+    {
+      "id" : "0155",
+      "source" : "Azure-eosin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0155@definition",
+      "source" : "Stain, Azure-eosin",
+      "target" : ""
+    },
+    {
+      "id" : "0156",
+      "source" : "Basic Fuschin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0156@definition",
+      "source" : "Stain, Basic Fuschin",
+      "target" : ""
+    },
+    {
+      "id" : "0157",
+      "source" : "Bennhold stain",
+      "target" : ""
+    },
+    {
+      "id" : "0157@definition",
+      "source" : "Stain, Bennhold",
+      "target" : ""
+    },
+    {
+      "id" : "0158",
+      "source" : "Bennhold's Congo red stain",
+      "target" : ""
+    },
+    {
+      "id" : "0158@definition",
+      "source" : "Stain, Bennhold's Congo red",
+      "target" : ""
+    },
+    {
+      "id" : "0159",
+      "source" : "Bielschowsky stain",
+      "target" : ""
+    },
+    {
+      "id" : "0159@definition",
+      "source" : "Stain, Bielschowsky",
+      "target" : ""
+    },
+    {
+      "id" : "0160",
+      "source" : "Bielschowsky's silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0160@definition",
+      "source" : "Stain, Bielschowsky's silver",
+      "target" : ""
+    },
+    {
+      "id" : "0161",
+      "source" : "Bleach stain",
+      "target" : ""
+    },
+    {
+      "id" : "0161@definition",
+      "source" : "Stain, Bleach",
+      "target" : ""
+    },
+    {
+      "id" : "0162",
+      "source" : "Bodian stain",
+      "target" : ""
+    },
+    {
+      "id" : "0162@definition",
+      "source" : "Stain, Bodian",
+      "target" : ""
+    },
+    {
+      "id" : "0163",
+      "source" : "Brown-Brenn stain",
+      "target" : ""
+    },
+    {
+      "id" : "0163@definition",
+      "source" : "Stain, Brown-Brenn",
+      "target" : ""
+    },
+    {
+      "id" : "0164",
+      "source" : "Butyrate-esterase stain",
+      "target" : ""
+    },
+    {
+      "id" : "0164@definition",
+      "source" : "Stain, Butyrate-esterase",
+      "target" : ""
+    },
+    {
+      "id" : "0165",
+      "source" : "Calcofluor white fluorescent stain",
+      "target" : ""
+    },
+    {
+      "id" : "0165@definition",
+      "source" : "Stain, Calcofluor white fluorescent",
+      "target" : ""
+    },
+    {
+      "id" : "0166",
+      "source" : "Carbol-fuchsin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0166@definition",
+      "source" : "Stain, Carbol-fuchsin",
+      "target" : ""
+    },
+    {
+      "id" : "0167",
+      "source" : "Carmine stain",
+      "target" : ""
+    },
+    {
+      "id" : "0167@definition",
+      "source" : "Stain, Carmine",
+      "target" : ""
+    },
+    {
+      "id" : "0168",
+      "source" : "Churukian-Schenk stain",
+      "target" : ""
+    },
+    {
+      "id" : "0168@definition",
+      "source" : "Stain, Churukian-Schenk",
+      "target" : ""
+    },
+    {
+      "id" : "0169",
+      "source" : "Congo red stain",
+      "target" : ""
+    },
+    {
+      "id" : "0169@definition",
+      "source" : "Stain, Congo red",
+      "target" : ""
+    },
+    {
+      "id" : "0170",
+      "source" : "Cresyl echt violet stain",
+      "target" : ""
+    },
+    {
+      "id" : "0170@definition",
+      "source" : "Stain, Cresyl echt violet",
+      "target" : ""
+    },
+    {
+      "id" : "0171",
+      "source" : "Crystal violet stain",
+      "target" : ""
+    },
+    {
+      "id" : "0171@definition",
+      "source" : "Stain, Crystal violet",
+      "target" : ""
+    },
+    {
+      "id" : "0172",
+      "source" : "De Galantha stain",
+      "target" : ""
+    },
+    {
+      "id" : "0172@definition",
+      "source" : "Stain, De Galantha",
+      "target" : ""
+    },
+    {
+      "id" : "0173",
+      "source" : "Dieterle silver impregnation stain",
+      "target" : ""
+    },
+    {
+      "id" : "0173@definition",
+      "source" : "Stain, Dieterle silver impregnation",
+      "target" : ""
+    },
+    {
+      "id" : "0174",
+      "source" : "Fite-Farco stain",
+      "target" : ""
+    },
+    {
+      "id" : "0174@definition",
+      "source" : "Stain, Fite-Farco",
+      "target" : ""
+    },
+    {
+      "id" : "0175",
+      "source" : "Fontana-Masson silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0175@definition",
+      "source" : "Stain, Fontana-Masson silver",
+      "target" : ""
+    },
+    {
+      "id" : "0176",
+      "source" : "Fouchet stain",
+      "target" : ""
+    },
+    {
+      "id" : "0176@definition",
+      "source" : "Stain, Fouchet",
+      "target" : ""
+    },
+    {
+      "id" : "0177",
+      "source" : "Gomori stain",
+      "target" : ""
+    },
+    {
+      "id" : "0177@definition",
+      "source" : "Stain, Gomori",
+      "target" : ""
+    },
+    {
+      "id" : "0178",
+      "source" : "Gomori methenamine silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0178@definition",
+      "source" : "Stain, Gomori methenamine silver",
+      "target" : ""
+    },
+    {
+      "id" : "0179",
+      "source" : "Gomori-Wheatly trichrome stain",
+      "target" : ""
+    },
+    {
+      "id" : "0179@definition",
+      "source" : "Stain, Gomori-Wheatly trichrome",
+      "target" : ""
+    },
+    {
+      "id" : "0180",
+      "source" : "Gridley stain",
+      "target" : ""
+    },
+    {
+      "id" : "0180@definition",
+      "source" : "Stain, Gridley",
+      "target" : ""
+    },
+    {
+      "id" : "0181",
+      "source" : "Grimelius silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0181@definition",
+      "source" : "Stain, Grimelius silver",
+      "target" : ""
+    },
+    {
+      "id" : "0182",
+      "source" : "Grocott stain",
+      "target" : ""
+    },
+    {
+      "id" : "0182@definition",
+      "source" : "Stain, Grocott",
+      "target" : ""
+    },
+    {
+      "id" : "0183",
+      "source" : "Grocott methenamine silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0183@definition",
+      "source" : "Stain, Grocott methenamine silver",
+      "target" : ""
+    },
+    {
+      "id" : "0184",
+      "source" : "Hale's colloidal ferric oxide stain",
+      "target" : ""
+    },
+    {
+      "id" : "0184@definition",
+      "source" : "Stain, Hale's colloidal ferric oxide",
+      "target" : ""
+    },
+    {
+      "id" : "0185",
+      "source" : "Hale's colloidal iron stain",
+      "target" : ""
+    },
+    {
+      "id" : "0185@definition",
+      "source" : "Stain, Hale's colloidal iron",
+      "target" : ""
+    },
+    {
+      "id" : "0186",
+      "source" : "Hansel stain",
+      "target" : ""
+    },
+    {
+      "id" : "0186@definition",
+      "source" : "Stain, Hansel",
+      "target" : ""
+    },
+    {
+      "id" : "0187",
+      "source" : "Harris regressive hematoxylin and eosin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0187@definition",
+      "source" : "Stain, Harris regressive hematoxylin and eosin",
+      "target" : ""
+    },
+    {
+      "id" : "0188",
+      "source" : "Hematoxylin and eosin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0188@definition",
+      "source" : "Stain, Hematoxylin and eosin",
+      "target" : ""
+    },
+    {
+      "id" : "0189",
+      "source" : "Highman stain",
+      "target" : ""
+    },
+    {
+      "id" : "0189@definition",
+      "source" : "Stain, Highman",
+      "target" : ""
+    },
+    {
+      "id" : "0190",
+      "source" : "Holzer stain",
+      "target" : ""
+    },
+    {
+      "id" : "0190@definition",
+      "source" : "Stain, Holzer",
+      "target" : ""
+    },
+    {
+      "id" : "0191",
+      "source" : "Iron hematoxylin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0191@definition",
+      "source" : "Stain, Iron hematoxylin",
+      "target" : ""
+    },
+    {
+      "id" : "0192",
+      "source" : "Jones stain",
+      "target" : ""
+    },
+    {
+      "id" : "0192@definition",
+      "source" : "Stain, Jones",
+      "target" : ""
+    },
+    {
+      "id" : "0193",
+      "source" : "Jones methenamine silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0193@definition",
+      "source" : "Stain, Jones methenamine silver",
+      "target" : ""
+    },
+    {
+      "id" : "0194",
+      "source" : "Kossa stain",
+      "target" : ""
+    },
+    {
+      "id" : "0194@definition",
+      "source" : "Stain, Kossa",
+      "target" : ""
+    },
+    {
+      "id" : "0195",
+      "source" : "Lawson-Van Gieson stain",
+      "target" : ""
+    },
+    {
+      "id" : "0195@definition",
+      "source" : "Stain, Lawson-Van Gieson",
+      "target" : ""
+    },
+    {
+      "id" : "0196",
+      "source" : "Loeffler methylene blue stain",
+      "target" : ""
+    },
+    {
+      "id" : "0196@definition",
+      "source" : "Stain, Loeffler methylene blue",
+      "target" : ""
+    },
+    {
+      "id" : "0197",
+      "source" : "Luxol fast blue with cresyl violet stain",
+      "target" : ""
+    },
+    {
+      "id" : "0197@definition",
+      "source" : "Stain, Luxol fast blue with cresyl violet",
+      "target" : ""
+    },
+    {
+      "id" : "0198",
+      "source" : "Luxol fast blue with Periodic acid-Schiff stain",
+      "target" : ""
+    },
+    {
+      "id" : "0198@definition",
+      "source" : "Stain, Luxol fast blue with Periodic acid-Schiff",
+      "target" : ""
+    },
+    {
+      "id" : "0199",
+      "source" : "MacNeal's tetrachrome blood stain",
+      "target" : ""
+    },
+    {
+      "id" : "0199@definition",
+      "source" : "Stain, MacNeal's tetrachrome blood",
+      "target" : ""
+    },
+    {
+      "id" : "0200",
+      "source" : "Mallory-Heidenhain stain",
+      "target" : ""
+    },
+    {
+      "id" : "0200@definition",
+      "source" : "Stain, Mallory-Heidenhain",
+      "target" : ""
+    },
+    {
+      "id" : "0201",
+      "source" : "Masson trichrome stain",
+      "target" : ""
+    },
+    {
+      "id" : "0201@definition",
+      "source" : "Stain, Masson trichrome",
+      "target" : ""
+    },
+    {
+      "id" : "0202",
+      "source" : "Mayer mucicarmine stain",
+      "target" : ""
+    },
+    {
+      "id" : "0202@definition",
+      "source" : "Stain, Mayer mucicarmine",
+      "target" : ""
+    },
+    {
+      "id" : "0203",
+      "source" : "Mayers progressive hematoxylin and eosin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0203@definition",
+      "source" : "Stain, Mayers progressive hematoxylin and eosin",
+      "target" : ""
+    },
+    {
+      "id" : "0204",
+      "source" : "May-Grunwald Giemsa stain",
+      "target" : ""
+    },
+    {
+      "id" : "0204@definition",
+      "source" : "Stain, May-Grunwald Giemsa",
+      "target" : ""
+    },
+    {
+      "id" : "0205",
+      "source" : "Methyl green stain",
+      "target" : ""
+    },
+    {
+      "id" : "0205@definition",
+      "source" : "Stain, Methyl green",
+      "target" : ""
+    },
+    {
+      "id" : "0206",
+      "source" : "Methyl green pyronin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0206@definition",
+      "source" : "Stain, Methyl green pyronin",
+      "target" : ""
+    },
+    {
+      "id" : "0207",
+      "source" : "Modified Gomori-Wheatly trichrome stain",
+      "target" : ""
+    },
+    {
+      "id" : "0207@definition",
+      "source" : "Stain, Modified Gomori-Wheatly trichrome",
+      "target" : ""
+    },
+    {
+      "id" : "0208",
+      "source" : "Modified Masson trichrome stain",
+      "target" : ""
+    },
+    {
+      "id" : "0208@definition",
+      "source" : "Stain, Modified Masson trichrome",
+      "target" : ""
+    },
+    {
+      "id" : "0209",
+      "source" : "Modified trichrome stain",
+      "target" : ""
+    },
+    {
+      "id" : "0209@definition",
+      "source" : "Stain, Modified trichrome",
+      "target" : ""
+    },
+    {
+      "id" : "0210",
+      "source" : "Movat pentachrome stain",
+      "target" : ""
+    },
+    {
+      "id" : "0210@definition",
+      "source" : "Stain, Movat pentachrome",
+      "target" : ""
+    },
+    {
+      "id" : "0211",
+      "source" : "Mucicarmine stain",
+      "target" : ""
+    },
+    {
+      "id" : "0211@definition",
+      "source" : "Stain, Mucicarmine",
+      "target" : ""
+    },
+    {
+      "id" : "0212",
+      "source" : "Neutral red stain",
+      "target" : ""
+    },
+    {
+      "id" : "0212@definition",
+      "source" : "Stain, Neutral red",
+      "target" : ""
+    },
+    {
+      "id" : "0213",
+      "source" : "Night blue stain",
+      "target" : ""
+    },
+    {
+      "id" : "0213@definition",
+      "source" : "Stain, Night blue",
+      "target" : ""
+    },
+    {
+      "id" : "0214",
+      "source" : "Non-specific esterase stain",
+      "target" : ""
+    },
+    {
+      "id" : "0214@definition",
+      "source" : "Stain, Non-specific esterase",
+      "target" : ""
+    },
+    {
+      "id" : "0215",
+      "source" : "Oil red-O stain",
+      "target" : ""
+    },
+    {
+      "id" : "0215@definition",
+      "source" : "Stain, Oil red-O",
+      "target" : ""
+    },
+    {
+      "id" : "0216",
+      "source" : "Orcein stain",
+      "target" : ""
+    },
+    {
+      "id" : "0216@definition",
+      "source" : "Stain, Orcein",
+      "target" : ""
+    },
+    {
+      "id" : "0217",
+      "source" : "Perls' stain",
+      "target" : ""
+    },
+    {
+      "id" : "0217@definition",
+      "source" : "Stain, Perls'",
+      "target" : ""
+    },
+    {
+      "id" : "0218",
+      "source" : "Phosphotungstic acid-hematoxylin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0218@definition",
+      "source" : "Stain, Phosphotungstic acid-hematoxylin",
+      "target" : ""
+    },
+    {
+      "id" : "0219",
+      "source" : "Potassium ferrocyanide stain",
+      "target" : ""
+    },
+    {
+      "id" : "0219@definition",
+      "source" : "Stain, Potassium ferrocyanide",
+      "target" : ""
+    },
+    {
+      "id" : "0220",
+      "source" : "Prussian blue stain",
+      "target" : ""
+    },
+    {
+      "id" : "0220@definition",
+      "source" : "Stain, Prussian blue",
+      "target" : ""
+    },
+    {
+      "id" : "0221",
+      "source" : "Putchler modified Bennhold stain",
+      "target" : ""
+    },
+    {
+      "id" : "0221@definition",
+      "source" : "Stain, Putchler modified Bennhold",
+      "target" : ""
+    },
+    {
+      "id" : "0222",
+      "source" : "Quinacrine fluorescent stain",
+      "target" : ""
+    },
+    {
+      "id" : "0222@definition",
+      "source" : "Stain, Quinacrine fluorescent",
+      "target" : ""
+    },
+    {
+      "id" : "0223",
+      "source" : "Reticulin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0223@definition",
+      "source" : "Stain, Reticulin",
+      "target" : ""
+    },
+    {
+      "id" : "0224",
+      "source" : "Rhodamine stain",
+      "target" : ""
+    },
+    {
+      "id" : "0224@definition",
+      "source" : "Stain, Rhodamine",
+      "target" : ""
+    },
+    {
+      "id" : "0225",
+      "source" : "Safranin stain",
+      "target" : ""
+    },
+    {
+      "id" : "0225@definition",
+      "source" : "Stain, Safranin",
+      "target" : ""
+    },
+    {
+      "id" : "0226",
+      "source" : "Schmorl stain",
+      "target" : ""
+    },
+    {
+      "id" : "0226@definition",
+      "source" : "Stain, Schmorl",
+      "target" : ""
+    },
+    {
+      "id" : "0227",
+      "source" : "Seiver-Munger stain",
+      "target" : ""
+    },
+    {
+      "id" : "0227@definition",
+      "source" : "Stain, Seiver-Munger",
+      "target" : ""
+    },
+    {
+      "id" : "0228",
+      "source" : "Silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0228@definition",
+      "source" : "Stain, Silver",
+      "target" : ""
+    },
+    {
+      "id" : "0229",
+      "source" : "Specific esterase stain",
+      "target" : ""
+    },
+    {
+      "id" : "0229@definition",
+      "source" : "Stain, Specific esterase",
+      "target" : ""
+    },
+    {
+      "id" : "0230",
+      "source" : "Steiner silver stain",
+      "target" : ""
+    },
+    {
+      "id" : "0230@definition",
+      "source" : "Stain, Steiner silver",
+      "target" : ""
+    },
+    {
+      "id" : "0231",
+      "source" : "Sudan III stain",
+      "target" : ""
+    },
+    {
+      "id" : "0231@definition",
+      "source" : "Stain, Sudan III",
+      "target" : ""
+    },
+    {
+      "id" : "0232",
+      "source" : "Sudan IVI stain",
+      "target" : ""
+    },
+    {
+      "id" : "0232@definition",
+      "source" : "Stain, Sudan IVI",
+      "target" : ""
+    },
+    {
+      "id" : "0233",
+      "source" : "Sulfated alcian blue stain",
+      "target" : ""
+    },
+    {
+      "id" : "0233@definition",
+      "source" : "Stain, Sulfated alcian blue",
+      "target" : ""
+    },
+    {
+      "id" : "0234",
+      "source" : "Supravital stain",
+      "target" : ""
+    },
+    {
+      "id" : "0234@definition",
+      "source" : "Stain, Supravital",
+      "target" : ""
+    },
+    {
+      "id" : "0235",
+      "source" : "Thioflavine-S stain",
+      "target" : ""
+    },
+    {
+      "id" : "0235@definition",
+      "source" : "Stain, Thioflavine-S",
+      "target" : ""
+    },
+    {
+      "id" : "0236",
+      "source" : "Three micron Giemsa stain",
+      "target" : ""
+    },
+    {
+      "id" : "0236@definition",
+      "source" : "Stain, Three micron Giemsa",
+      "target" : ""
+    },
+    {
+      "id" : "0237",
+      "source" : "Vassar-Culling stain",
+      "target" : ""
+    },
+    {
+      "id" : "0237@definition",
+      "source" : "Stain, Vassar-Culling",
+      "target" : ""
+    },
+    {
+      "id" : "0238",
+      "source" : "Vital Stain",
+      "target" : ""
+    },
+    {
+      "id" : "0238@definition",
+      "source" : "Stain, Vital",
+      "target" : ""
+    },
+    {
+      "id" : "0239",
+      "source" : "von Kossa stain",
+      "target" : ""
+    },
+    {
+      "id" : "0239@definition",
+      "source" : "Stain, von Kossa",
+      "target" : ""
+    },
+    {
+      "id" : "0243",
+      "source" : "Minimum bactericidal concentration test, macrodilution",
+      "target" : ""
+    },
+    {
+      "id" : "0243@definition",
+      "source" : "Susceptibility, Minimum bactericidal concentration, macrodilution",
+      "target" : ""
+    },
+    {
+      "id" : "0244",
+      "source" : "Minimum bactericidal concentration test, microdilution",
+      "target" : ""
+    },
+    {
+      "id" : "0244@definition",
+      "source" : "Susceptibility, Minimum bactericidal concentration, microdilution",
+      "target" : ""
+    },
+    {
+      "id" : "0247",
+      "source" : "Turbidometric",
+      "target" : ""
+    },
+    {
+      "id" : "0247@definition",
+      "source" : "Turbidometric",
+      "target" : ""
+    },
+    {
+      "id" : "0248",
+      "source" : "Refractometric",
+      "target" : ""
+    },
+    {
+      "id" : "0248@definition",
+      "source" : "Turbidometric, Refractometric",
+      "target" : ""
+    },
+    {
+      "id" : "0249",
+      "source" : "Thin layer chromatography (TLC)",
+      "target" : ""
+    },
+    {
+      "id" : "0249@definition",
+      "source" : "Chromatography, Thin Layer",
+      "target" : ""
+    },
+    {
+      "id" : "0250",
+      "source" : "EMIT",
+      "target" : ""
+    },
+    {
+      "id" : "0250@definition",
+      "source" : "Immunoassay, enzyme-multiplied technique (EMIT)",
+      "target" : ""
+    },
+    {
+      "id" : "0251",
+      "source" : "Flow cytometry (FC)",
+      "target" : ""
+    },
+    {
+      "id" : "0251@definition",
+      "source" : "Flow Cytometry",
+      "target" : ""
+    },
+    {
+      "id" : "0252",
+      "source" : "Radial immunodiffusion (RID)",
+      "target" : ""
+    },
+    {
+      "id" : "0252@definition",
+      "source" : "Radial Immunodiffusion",
+      "target" : ""
+    },
+    {
+      "id" : "0253",
+      "source" : "Fluorescence polarization immunoassay (FPIA)",
+      "target" : ""
+    },
+    {
+      "id" : "0253@definition",
+      "source" : "Immunoassay, Fluorescence Polarization",
+      "target" : ""
+    },
+    {
+      "id" : "0254",
+      "source" : "Immunofixation electrophoresis (IFE)",
+      "target" : ""
+    },
+    {
+      "id" : "0254@definition",
+      "source" : "Electrophoresis, Immunofixation",
+      "target" : ""
+    },
+    {
+      "id" : "0255",
+      "source" : "Equilibrium dialysis",
+      "target" : ""
+    },
+    {
+      "id" : "0255@definition",
+      "source" : "Dialysis, Direct Equilibrium",
+      "target" : ""
+    },
+    {
+      "id" : "0256",
+      "source" : "Kleihauer-Betke acid elution",
+      "target" : ""
+    },
+    {
+      "id" : "0256@definition",
+      "source" : "Acid Elution, Kleihauer-Betke Method",
+      "target" : ""
+    },
+    {
+      "id" : "0257",
+      "source" : "Anti-complement immunofluorescence (ACIF)",
+      "target" : ""
+    },
+    {
+      "id" : "0257@definition",
+      "source" : "Immunofluorescence, Anti-Complement",
+      "target" : ""
+    },
+    {
+      "id" : "0258",
+      "source" : "GC/MS",
+      "target" : ""
+    },
+    {
+      "id" : "0258@definition",
+      "source" : "Gas Chromatography/Mass Spectroscopy",
+      "target" : ""
+    },
+    {
+      "id" : "0259",
+      "source" : "Nephelometry",
+      "target" : ""
+    },
+    {
+      "id" : "0259@definition",
+      "source" : "Light Scatter, Nephelometry",
+      "target" : ""
+    },
+    {
+      "id" : "0260",
+      "source" : "IgE immunoassay antibody",
+      "target" : ""
+    },
+    {
+      "id" : "0260@definition",
+      "source" : "Immunoassay, IgE Antibody Test",
+      "target" : ""
+    },
+    {
+      "id" : "0261",
+      "source" : "Lymphocyte Microcytotoxicity Assay",
+      "target" : ""
+    },
+    {
+      "id" : "0261@definition",
+      "source" : "Lymphocyte Microcytotoxicity Assay",
+      "target" : ""
+    },
+    {
+      "id" : "0262",
+      "source" : "Spectrophotometry",
+      "target" : ""
+    },
+    {
+      "id" : "0262@definition",
+      "source" : "Spectrophotometry",
+      "target" : ""
+    },
+    {
+      "id" : "0263",
+      "source" : "Atomic absorption spectrophotometry (AAS)",
+      "target" : ""
+    },
+    {
+      "id" : "0263@definition",
+      "source" : "Spectrophotometry, Atomic Absorption",
+      "target" : ""
+    },
+    {
+      "id" : "0264",
+      "source" : "Ion selective electrode (ISE)",
+      "target" : ""
+    },
+    {
+      "id" : "0264@definition",
+      "source" : "Electrochemical, Ion Selective Electrode",
+      "target" : ""
+    },
+    {
+      "id" : "0265",
+      "source" : "Gas chromatography (GC)",
+      "target" : ""
+    },
+    {
+      "id" : "0265@definition",
+      "source" : "Chromatography, Gas",
+      "target" : ""
+    },
+    {
+      "id" : "0266",
+      "source" : "Isoelectric focusing (IEF)",
+      "target" : ""
+    },
+    {
+      "id" : "0266@definition",
+      "source" : "Isoelectric Focusing",
+      "target" : ""
+    },
+    {
+      "id" : "0267",
+      "source" : "Immunochemiluminescence",
+      "target" : ""
+    },
+    {
+      "id" : "0267@definition",
+      "source" : "Immunoassay, Chemiluminescent",
+      "target" : ""
+    },
+    {
+      "id" : "0268",
+      "source" : "Microparticle enzyme immunoassay (MEIA)",
+      "target" : ""
+    },
+    {
+      "id" : "0268@definition",
+      "source" : "Immunoassay, Microparticle Enzyme",
+      "target" : ""
+    },
+    {
+      "id" : "0269",
+      "source" : "ICP/MS",
+      "target" : ""
+    },
+    {
+      "id" : "0269@definition",
+      "source" : "Inductively-Coupled Plasma/Mass Spectrometry",
+      "target" : ""
+    },
+    {
+      "id" : "0270",
+      "source" : "Immunoradiometric assay (IRMA)",
+      "target" : ""
+    },
+    {
+      "id" : "0270@definition",
+      "source" : "Immunoassay, Immunoradiometric Assay",
+      "target" : ""
+    },
+    {
+      "id" : "0271",
+      "source" : "Photo optical clot detection",
+      "target" : ""
+    },
+    {
+      "id" : "0271@definition",
+      "source" : "Coagulation, Photo Optical Clot Detection",
+      "target" : ""
+    },
+    {
+      "id" : "0280",
+      "source" : "Susceptibility Testing",
+      "target" : ""
+    },
+    {
+      "id" : "0280@definition",
+      "source" : "Test methods designed to determine a microorganismaTMs susceptibility to being killed by an antibiotic.",
+      "target" : ""
+    },
+    {
+      "id" : "0240",
+      "source" : "Antibiotic sensitivity, disk",
+      "target" : ""
+    },
+    {
+      "id" : "0240@definition",
+      "source" : "Susceptibility, Antibiotic sensitivity, disk",
+      "target" : ""
+    },
+    {
+      "id" : "0241",
+      "source" : "BACTEC susceptibility test",
+      "target" : ""
+    },
+    {
+      "id" : "0241@definition",
+      "source" : "Susceptibility, BACTEC susceptibility test",
+      "target" : ""
+    },
+    {
+      "id" : "0242",
+      "source" : "Disk dilution",
+      "target" : ""
+    },
+    {
+      "id" : "0242@definition",
+      "source" : "Susceptibility, Disk dilution",
+      "target" : ""
+    },
+    {
+      "id" : "0272",
+      "source" : "Minimum Inhibitory Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "0272@definition",
+      "source" : "Testing to measure the minimum concentration of the antibacterial agent in a given culture medium below which bacterial growth is not inhibited.",
+      "target" : ""
+    },
+    {
+      "id" : "0245",
+      "source" : "Minimum Inhibitory Concentration, macrodilution",
+      "target" : ""
+    },
+    {
+      "id" : "0245@definition",
+      "source" : "Susceptibility, Minimum Inhibitory concentration, macrodilution",
+      "target" : ""
+    },
+    {
+      "id" : "0246",
+      "source" : "Minimum Inhibitory Concentration, microdilution",
+      "target" : ""
+    },
+    {
+      "id" : "0246@definition",
+      "source" : "Susceptibility, Minimum Inhibitory concentration, microdilution",
+      "target" : ""
+    },
+    {
+      "id" : "0273",
+      "source" : "Viral Genotype Susceptibility",
+      "target" : ""
+    },
+    {
+      "id" : "0274",
+      "source" : "Viral Phenotype Susceptibility",
+      "target" : ""
+    },
+    {
+      "id" : "0275",
+      "source" : "Gradient Strip",
+      "target" : ""
+    },
+    {
+      "id" : "0275a",
+      "source" : "Minimum Lethal Concentration (MLC)",
+      "target" : ""
+    },
+    {
+      "id" : "0276",
+      "source" : "Slow Mycobacteria Susceptibility",
+      "target" : ""
+    },
+    {
+      "id" : "0276@definition",
+      "source" : "Testing to measure the minimum concentration of the antibacterial agent in a given culture medium below which bacterial growth is not inhibited.",
+      "target" : ""
+    },
+    {
+      "id" : "0277",
+      "source" : "Serum bactericidal titer",
+      "target" : ""
+    },
+    {
+      "id" : "0278",
+      "source" : "Agar screen",
+      "target" : ""
+    },
+    {
+      "id" : "0279",
+      "source" : "Disk induction",
+      "target" : ""
+    },
+    {
+      "id" : "_AllergyTestObservationMethod",
+      "source" : "allergy test observation",
+      "target" : null
+    },
+    {
+      "id" : "_AllergyTestObservationMethod@definition",
+      "source" : "**Description:**Provides additional methodology information not present in the associated AllergyTestCode term.",
+      "target" : null
+    },
+    {
+      "id" : "_CommonClinicalObservationMethod",
+      "source" : "common clinical observation",
+      "target" : null
+    },
+    {
+      "id" : "_CommonClinicalObservationMethod@definition",
+      "source" : "**Description:**Used in a patient care message to value simple clinical (non-lab) observation methods, such as found in SOAP (subjective, objective, assessment, plan) progress notes: subjective section (used for history from patient and other informants); objective section (used for physical exam, lab, and other common results), and assessment section (used for the clinicians assessment of the implications of subjective and objective sections).",
+      "target" : null
+    },
+    {
+      "id" : "0127",
+      "source" : "Nucleic acid probe",
+      "target" : ""
+    },
+    {
+      "id" : "0127@definition",
+      "source" : "Molecular, Nucleic acid probe",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCR@definition",
+      "source" : "Description: Polymerase Chain Reaction",
+      "target" : ""
+    },
+    {
+      "id" : "!!_VerificationMethod@definition",
+      "source" : "VerificationMethod",
+      "target" : ""
+    },
+    {
+      "id" : "!!VDOC@definition",
+      "source" : "Verification by means of document.\\r\\n\\n                        \\n                           Example: Fax, letter, attachment to e-mail.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VREG@definition",
+      "source" : "verification by means of  a response to an electronic query\\r\\n\\n                        \\n                           Example: query message to a Covered Party registry application or Coverage Administrator.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VTOKEN@definition",
+      "source" : "Verification by means of electronic token.\\r\\n\\n                        \\n                           Example: smartcard, magnetic swipe card, RFID device.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VVOICE@definition",
+      "source" : "Verification by means of voice.\\r\\n\\n                        \\n                           Example: By speaking with or calling the Coverage Administrator or Covered Party",
+      "target" : ""
+    },
+    {
+      "id" : "!!0128@definition",
+      "source" : "Molecular, Nucleic acid probe with amplification\\r\\n\\n                        \\r\\n\\n                        Rationale: Duplicate of code 0126. Use code 0126 instead.",
+      "target" : ""
+    },
+    {
+      "id" : "!!0273@definition",
+      "source" : "Viral Genotype Susceptibility",
+      "target" : ""
+    },
+    {
+      "id" : "!!0274@definition",
+      "source" : "Viral Phenotype Susceptibility",
+      "target" : ""
+    },
+    {
+      "id" : "!!0275@definition",
+      "source" : "Gradient Strip",
+      "target" : ""
+    },
+    {
+      "id" : "!!0275a@definition",
+      "source" : "Minimum Lethal Concentration (MLC)",
+      "target" : ""
+    },
+    {
+      "id" : "!!0277@definition",
+      "source" : "Serum bactericidal titer",
+      "target" : ""
+    },
+    {
+      "id" : "!!0278@definition",
+      "source" : "Agar screen",
+      "target" : ""
+    },
+    {
+      "id" : "!!0279@definition",
+      "source" : "Disk induction",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,277 @@
+{
+  "id" : "CodeSystem-iso-21089-lifecycle",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "access",
+      "source" : "Access/View Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "access@definition",
+      "source" : "Occurs when an agent causes the system to obtain and open a record entry for inspection or review.",
+      "target" : ""
+    },
+    {
+      "id" : "hold",
+      "source" : "Add Legal Hold Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "hold@definition",
+      "source" : "Occurs when an agent causes the system to tag or otherwise indicate special access management and suspension of record entry deletion/destruction, if deemed relevant to a lawsuit or which are reasonably anticipated to be relevant or to fulfill organizational policy under the legal doctrine of “duty to preserve”.",
+      "target" : ""
+    },
+    {
+      "id" : "amend",
+      "source" : "Amend (Update) Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "amend@definition",
+      "source" : "Occurs when an agent makes any change to record entry content currently residing in storage considered permanent (persistent).",
+      "target" : ""
+    },
+    {
+      "id" : "archive",
+      "source" : "Archive Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "archive@definition",
+      "source" : "Occurs when an agent causes the system to create and move archive artifacts containing record entry content, typically to long-term offline storage.",
+      "target" : ""
+    },
+    {
+      "id" : "attest",
+      "source" : "Attest Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "attest@definition",
+      "source" : "Occurs when an agent causes the system to capture the agent’s digital signature (or equivalent indication) during formal validation of record entry content.",
+      "target" : ""
+    },
+    {
+      "id" : "decrypt",
+      "source" : "Decrypt Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "decrypt@definition",
+      "source" : "Occurs when an agent causes the system to decode record entry content from a cipher.",
+      "target" : ""
+    },
+    {
+      "id" : "deidentify",
+      "source" : "De-Identify (Anononymize) Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "deidentify@definition",
+      "source" : "Occurs when an agent causes the system to scrub record entry content to reduce the association between a set of identifying data and the data subject in a way that might or might not be reversible.",
+      "target" : ""
+    },
+    {
+      "id" : "deprecate",
+      "source" : "Deprecate Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "deprecate@definition",
+      "source" : "Occurs when an agent causes the system to tag record entry(ies) as obsolete, erroneous or untrustworthy, to warn against its future use.",
+      "target" : ""
+    },
+    {
+      "id" : "destroy",
+      "source" : "Destroy/Delete Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "destroy@definition",
+      "source" : "Occurs when an agent causes the system to permanently erase record entry content from the system.",
+      "target" : ""
+    },
+    {
+      "id" : "disclose",
+      "source" : "Disclose Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "disclose@definition",
+      "source" : "Occurs when an agent causes the system to release, transfer, provision access to, or otherwise divulge record entry content.",
+      "target" : ""
+    },
+    {
+      "id" : "encrypt",
+      "source" : "Encrypt Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "encrypt@definition",
+      "source" : "Occurs when an agent causes the system to encode record entry content in a cipher.",
+      "target" : ""
+    },
+    {
+      "id" : "extract",
+      "source" : "Extract Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "extract@definition",
+      "source" : "Occurs when an agent causes the system to selectively pull out a subset of record entry content, based on explicit criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "link",
+      "source" : "Link Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "link@definition",
+      "source" : "Occurs when an agent causes the system to connect related record entries.",
+      "target" : ""
+    },
+    {
+      "id" : "merge",
+      "source" : "Merge Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "merge@definition",
+      "source" : "Occurs when an agent causes the system to combine or join content from two or more record entries, resulting in a single logical record entry.",
+      "target" : ""
+    },
+    {
+      "id" : "originate",
+      "source" : "Originate/Retain Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "originate@definition",
+      "source" : "Occurs when an agent causes the system to: a) initiate capture of potential record content, and b) incorporate that content into the storage considered a permanent part of the health record.",
+      "target" : ""
+    },
+    {
+      "id" : "pseudonymize",
+      "source" : "Pseudonymize Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "pseudonymize@definition",
+      "source" : "Occurs when an agent causes the system to remove record entry content to reduce the association between a set of identifying data and the data subject in a way that may be reversible.",
+      "target" : ""
+    },
+    {
+      "id" : "reactivate",
+      "source" : "Re-activate Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "reactivate@definition",
+      "source" : "Occurs when an agent causes the system to recreate or restore full status to record entries previously deleted or deprecated.",
+      "target" : ""
+    },
+    {
+      "id" : "receive",
+      "source" : "Receive/Retain Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "receive@definition",
+      "source" : "Occurs when an agent causes the system to a) initiate capture of data content from elsewhere, and b) incorporate that content into the storage considered a permanent part of the health record.",
+      "target" : ""
+    },
+    {
+      "id" : "reidentify",
+      "source" : "Re-identify Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "reidentify@definition",
+      "source" : "Occurs when an agent causes the system to restore information to data that allows identification of information source and/or information subject.",
+      "target" : ""
+    },
+    {
+      "id" : "unhold",
+      "source" : "Remove Legal Hold Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "unhold@definition",
+      "source" : "Occurs when an agent causes the system to remove a tag or other cues for special access management had required to fulfill organizational policy under the legal doctrine of “duty to preserve”.",
+      "target" : ""
+    },
+    {
+      "id" : "report",
+      "source" : "Report (Output) Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "report@definition",
+      "source" : "Occurs when an agent causes the system to produce and deliver record entry content in a particular form and manner.",
+      "target" : ""
+    },
+    {
+      "id" : "restore",
+      "source" : "Restore Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "restore@definition",
+      "source" : "Occurs when an agent causes the system to recreate record entries and their content from a previous created archive artefact.",
+      "target" : ""
+    },
+    {
+      "id" : "transform",
+      "source" : "Transform/Translate Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "transform@definition",
+      "source" : "Occurs when an agent causes the system to change the form, language or code system used to represent record entry content.",
+      "target" : ""
+    },
+    {
+      "id" : "transmit",
+      "source" : "Transmit Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "transmit@definition",
+      "source" : "Occurs when an agent causes the system to send record entry content from one (EHR/PHR/other) system to another.",
+      "target" : ""
+    },
+    {
+      "id" : "unlink",
+      "source" : "Unlink Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "unlink@definition",
+      "source" : "Occurs when an agent causes the system to disconnect two or more record entries previously connected, rendering them separate (disconnected) again.",
+      "target" : ""
+    },
+    {
+      "id" : "unmerge",
+      "source" : "Unmerge Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "unmerge@definition",
+      "source" : "Occurs when an agent causes the system to reverse a previous record entry merge operation, rendering them separate again.",
+      "target" : ""
+    },
+    {
+      "id" : "verify",
+      "source" : "Verify Record Lifecycle Event",
+      "target" : ""
+    },
+    {
+      "id" : "verify@definition",
+      "source" : "Occurs when an agent causes the system to confirm compliance of data or data objects with regulations, requirements, specifications, or other imposed conditions based on organizational policy.",
+      "target" : ""
+    }]
+  }]
+}

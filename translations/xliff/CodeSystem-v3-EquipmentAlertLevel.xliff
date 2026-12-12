@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EquipmentAlertLevel" original="Resource CodeSystem-v3-EquipmentAlertLevel" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="C">
+        <source>Critical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="C@definition">
+        <source>Shut Down, Fix Problem and Re-init</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="N">
+        <source>Normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="N@definition">
+        <source>No Corrective Action Needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="S">
+        <source>Serious</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="S@definition">
+        <source>Corrective Action Required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="W">
+        <source>Warning</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EquipmentAlertLevel" resname="W@definition">
+        <source>Corrective Action Anticipated</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

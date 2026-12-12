@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0207",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Archive",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Archive",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Restore from archive",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Restore from archive",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Initial load",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Initial load",
+      "target" : null
+    },
+    {
+      "id" : "T",
+      "source" : "Current processing, transmitted at intervals (scheduled or on demand)",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Current processing, transmitted at intervals (scheduled or on demand)",
+      "target" : null
+    },
+    {
+      "id" : "Not present",
+      "source" : "Not present (the default, meaning current  processing)",
+      "target" : ""
+    },
+    {
+      "id" : "Not present@definition",
+      "source" : "Not present (the default, meaning current  processing)",
+      "target" : null
+    },
+    {
+      "id" : "not present",
+      "source" : "Not present (the default, meaning current  processing)",
+      "target" : null
+    },
+    {
+      "id" : "not present@definition",
+      "source" : "Not present (the default, meaning current  processing)",
+      "target" : null
+    }]
+  }]
+}

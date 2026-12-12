@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-us-claim-information-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "place-of-service",
+      "source" : "Place of Service",
+      "target" : ""
+    },
+    {
+      "id" : "place-of-service@definition",
+      "source" : "Place of service codes placed on health care claims to indicate the setting in which a service was provided.",
+      "target" : ""
+    },
+    {
+      "id" : "type-of-bill",
+      "source" : "Type of Bill",
+      "target" : ""
+    },
+    {
+      "id" : "type-of-bill@definition",
+      "source" : "Categorization of the type of bill.",
+      "target" : ""
+    },
+    {
+      "id" : "service-facility",
+      "source" : "Service Facility",
+      "target" : ""
+    },
+    {
+      "id" : "service-facility@definition",
+      "source" : "The facility where the service occurred.",
+      "target" : ""
+    },
+    {
+      "id" : "drg",
+      "source" : "DRG",
+      "target" : ""
+    },
+    {
+      "id" : "drg@definition",
+      "source" : "Identifies the Diagnosis Related Group (DRG) assigned to an inpatient stay, representing the clinical classification used for reimbursement and resource grouping.",
+      "target" : ""
+    },
+    {
+      "id" : "point-of-origin",
+      "source" : "Point of Origin",
+      "target" : ""
+    },
+    {
+      "id" : "point-of-origin@definition",
+      "source" : "Institutional claim Point of origin for the patient's admission or visit.",
+      "target" : ""
+    },
+    {
+      "id" : "adm-type",
+      "source" : "Admission Type",
+      "target" : ""
+    },
+    {
+      "id" : "adm-type@definition",
+      "source" : "Institutional Type of admission.",
+      "target" : ""
+    },
+    {
+      "id" : "claim-frequency",
+      "source" : "Claim Frequency",
+      "target" : ""
+    },
+    {
+      "id" : "claim-frequency@definition",
+      "source" : "Indicates the billing frequency or submission type of the claim, such as original, replacement, or void.",
+      "target" : ""
+    },
+    {
+      "id" : "discharge-status",
+      "source" : "Discharge Status",
+      "target" : ""
+    },
+    {
+      "id" : "discharge-status@definition",
+      "source" : "Indicates the patient's status as of the discharge date for a facility stay.",
+      "target" : ""
+    }]
+  }]
+}

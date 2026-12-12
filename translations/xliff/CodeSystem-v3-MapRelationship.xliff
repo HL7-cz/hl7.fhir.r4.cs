@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-MapRelationship" original="Resource CodeSystem-v3-MapRelationship" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="BT">
+        <source>Broader Than</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="BT@definition">
+        <source>The first concept is at a more abstract level than the second concept. For example, Hepatitis is broader than Hepatitis A, and endocrine disease is broader than Diabetes Mellitus. Broader than is the opposite of the narrower than relationship.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="E">
+        <source>Exact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="E@definition">
+        <source>The two concepts have identical meaning.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="NT">
+        <source>Narrower Than</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="NT@definition">
+        <source>The first concept is at a more detailed level than the second concept. For example, Pennicillin G is narrower than Pennicillin, and vellus hair is narrower than hair. Narrower than is the opposite of broader than.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="!!BT@definition">
+        <source>The first concept is at a more abstract level than the second concept.  For example, Hepatitis is broader than Hepatitis A, and endocrine disease is broader than Diabetes Mellitus.  Broader than is the opposite of the narrower than relationship.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MapRelationship" resname="!!NT@definition">
+        <source>The first concept is at a more detailed level than the second concept.  For example, Pennicillin G is narrower than Pennicillin, and vellus hair is narrower than hair.  Narrower than is the opposite of broader than.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

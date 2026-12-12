@@ -1,0 +1,277 @@
+{
+  "id" : "CodeSystem-v2-0175",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "OM1",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM1@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "OM2",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM2@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "OM3",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM3@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "OM4",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM4@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "OM5",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM5@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "OM6",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM6@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "CM0",
+      "source" : "Clinical study master",
+      "target" : ""
+    },
+    {
+      "id" : "CM0@definition",
+      "source" : "Clinical study master",
+      "target" : null
+    },
+    {
+      "id" : "CM1",
+      "source" : "Clinical study phase master",
+      "target" : ""
+    },
+    {
+      "id" : "CM1@definition",
+      "source" : "Clinical study phase master",
+      "target" : null
+    },
+    {
+      "id" : "CM2",
+      "source" : "Clinical study Data Schedule Master",
+      "target" : ""
+    },
+    {
+      "id" : "CM2@definition",
+      "source" : "Clinical study Data Schedule Master",
+      "target" : null
+    },
+    {
+      "id" : "OM1-OM6",
+      "source" : "Observation text master file segments (e.g., Lab)",
+      "target" : ""
+    },
+    {
+      "id" : "OM1-OM6@definition",
+      "source" : "Observation text master file segments (e.g., Lab) (see Chapter 87, Appendix B):",
+      "target" : null
+    },
+    {
+      "id" : "CDM",
+      "source" : "Charge description master file",
+      "target" : ""
+    },
+    {
+      "id" : "CDM@definition",
+      "source" : "Charge description master file",
+      "target" : null
+    },
+    {
+      "id" : "CMA",
+      "source" : "Clinical study with phases and scheduled master file",
+      "target" : ""
+    },
+    {
+      "id" : "CMA@definition",
+      "source" : "Clinical study with phases and scheduled master file",
+      "target" : null
+    },
+    {
+      "id" : "CMB",
+      "source" : "Clinical study without phases but with scheduled master file",
+      "target" : ""
+    },
+    {
+      "id" : "CMB@definition",
+      "source" : "Clinical study without phases but with scheduled master file",
+      "target" : null
+    },
+    {
+      "id" : "LOC",
+      "source" : "Location master file",
+      "target" : ""
+    },
+    {
+      "id" : "LOC@definition",
+      "source" : "Location master file",
+      "target" : null
+    },
+    {
+      "id" : "OMA",
+      "source" : "Numerical observation master file",
+      "target" : ""
+    },
+    {
+      "id" : "OMA@definition",
+      "source" : "Numerical observation master file",
+      "target" : null
+    },
+    {
+      "id" : "OMB",
+      "source" : "Categorical observation master file",
+      "target" : ""
+    },
+    {
+      "id" : "OMB@definition",
+      "source" : "Categorical observation master file",
+      "target" : null
+    },
+    {
+      "id" : "OMC",
+      "source" : "Observation batteries master file",
+      "target" : ""
+    },
+    {
+      "id" : "OMC@definition",
+      "source" : "Observation batteries master file",
+      "target" : null
+    },
+    {
+      "id" : "OMD",
+      "source" : "Calculated observations master file",
+      "target" : ""
+    },
+    {
+      "id" : "OMD@definition",
+      "source" : "Calculated observations master file",
+      "target" : null
+    },
+    {
+      "id" : "OMM",
+      "source" : "Mixed type observation master file",
+      "target" : ""
+    },
+    {
+      "id" : "OMM@definition",
+      "source" : "Mixed type observation master file",
+      "target" : null
+    },
+    {
+      "id" : "PRA",
+      "source" : "Practitioner master file",
+      "target" : ""
+    },
+    {
+      "id" : "PRA@definition",
+      "source" : "Practitioner master file",
+      "target" : null
+    },
+    {
+      "id" : "STF",
+      "source" : "Staff master file",
+      "target" : ""
+    },
+    {
+      "id" : "STF@definition",
+      "source" : "Staff master file",
+      "target" : null
+    },
+    {
+      "id" : "CLN",
+      "source" : "Clinic master file",
+      "target" : ""
+    },
+    {
+      "id" : "CLN@definition",
+      "source" : "Clinic master file",
+      "target" : null
+    },
+    {
+      "id" : "OME",
+      "source" : "Other Observation/Service Item master file",
+      "target" : ""
+    },
+    {
+      "id" : "OME@definition",
+      "source" : "Other Observation/Service Item master file",
+      "target" : null
+    },
+    {
+      "id" : "INV",
+      "source" : "Inventory master file",
+      "target" : ""
+    },
+    {
+      "id" : "INV@definition",
+      "source" : "Inventory master file",
+      "target" : null
+    },
+    {
+      "id" : "MLCP",
+      "source" : "Medicare Limited Coverage Process",
+      "target" : ""
+    },
+    {
+      "id" : "MLCP@definition",
+      "source" : "Medicare Limited Coverage Process",
+      "target" : null
+    },
+    {
+      "id" : "MACP",
+      "source" : "Medicare Approved Coverage Process",
+      "target" : ""
+    },
+    {
+      "id" : "MACP@definition",
+      "source" : "Medicare Approved Coverage Process",
+      "target" : null
+    },
+    {
+      "id" : "!!MACP@codesystem-concept-comments",
+      "source" : "This identifies Universal Service Identifier that are approved for an ICD based on the CPT.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MLCP@codesystem-concept-comments",
+      "source" : "This identifies Universal Service Identifiers that are not approved for a CPT code based on an ICD.",
+      "target" : ""
+    }]
+  }]
+}

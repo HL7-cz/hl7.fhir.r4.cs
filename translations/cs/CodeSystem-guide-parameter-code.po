@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: apply
+msgctxt "apply"
+msgid "Apply Metadata Value"
+msgstr ""
+
+#: apply@definition
+msgctxt "apply@definition"
+msgid "If the value of this string 0..* parameter is one of the metadata fields then all conformance resources will have any specified [Resource].[field] overwritten with the ImplementationGuide.[field], where field is one of: version, date, status, publisher, contact, copyright, experimental, jurisdiction, useContext."
+msgstr ""
+
+#: path-resource
+msgctxt "path-resource"
+msgid "Resource Path"
+msgstr ""
+
+#: path-resource@definition
+msgctxt "path-resource@definition"
+msgid "The value of this string 0..* parameter is a subfolder of the build context's location that is to be scanned to load resources. Scope is (if present) a particular resource type."
+msgstr ""
+
+#: path-pages
+msgctxt "path-pages"
+msgid "Pages Path"
+msgstr ""
+
+#: path-pages@definition
+msgctxt "path-pages@definition"
+msgid "The value of this string 0..1 parameter is a subfolder of the build context's location that contains files that are part of the html content processed by the builder."
+msgstr ""
+
+#: path-tx-cache
+msgctxt "path-tx-cache"
+msgid "Terminology Cache Path"
+msgstr ""
+
+#: path-tx-cache@definition
+msgctxt "path-tx-cache@definition"
+msgid "The value of this string 0..1 parameter is a subfolder of the build context's location that is used as the terminology cache. If this is not present, the terminology cache is on the local system, not under version control."
+msgstr ""
+
+#: expansion-parameter
+msgctxt "expansion-parameter"
+msgid "Expansion Profile"
+msgstr ""
+
+#: expansion-parameter@definition
+msgctxt "expansion-parameter@definition"
+msgid "The value of this string 0..* parameter is a parameter (name=value) when expanding value sets for this implementation guide. This is particularly used to specify the versions of published terminologies such as SNOMED CT."
+msgstr ""
+
+#: rule-broken-links
+msgctxt "rule-broken-links"
+msgid "Broken Links Rule"
+msgstr ""
+
+#: rule-broken-links@definition
+msgctxt "rule-broken-links@definition"
+msgid "The value of this string 0..1 parameter is either \"warning\" or \"error\" (default = \"error\"). If the value is \"warning\" then IG build tools allow the IG to be considered successfully build even when there is no internal broken links."
+msgstr ""
+
+#: generate-xml
+msgctxt "generate-xml"
+msgid "Generate XML"
+msgstr ""
+
+#: generate-xml@definition
+msgctxt "generate-xml@definition"
+msgid "The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in XML format. If not present, the Publication Tool decides whether to generate XML."
+msgstr ""
+
+#: generate-json
+msgctxt "generate-json"
+msgid "Generate JSON"
+msgstr ""
+
+#: generate-json@definition
+msgctxt "generate-json@definition"
+msgid "The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in JSON format. If not present, the Publication Tool decides whether to generate JSON."
+msgstr ""
+
+#: generate-turtle
+msgctxt "generate-turtle"
+msgid "Generate Turtle"
+msgstr ""
+
+#: generate-turtle@definition
+msgctxt "generate-turtle@definition"
+msgid "The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in Turtle format. If not present, the Publication Tool decides whether to generate Turtle."
+msgstr ""
+
+#: html-template
+msgctxt "html-template"
+msgid "HTML Template"
+msgstr ""
+
+#: html-template@definition
+msgctxt "html-template@definition"
+msgid "The value of this string singleton parameter is the name of the file to use as the builder template for each generated page (see templating)."
+msgstr ""

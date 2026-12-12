@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medication-admin-status" original="Resource CodeSystem-medication-admin-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="in-progress@definition">
+        <source>The administration has started but has not yet completed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="not-done">
+        <source>Not Done</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="not-done@definition">
+        <source>The administration was terminated prior to any impact on the subject (though preparatory actions may have been taken)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="on-hold@definition">
+        <source>Actions implied by the administration have been temporarily halted, but are expected to continue later. May also be called 'suspended'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="completed@definition">
+        <source>All actions that are implied by the administration have occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="entered-in-error@definition">
+        <source>The administration was entered in error and therefore nullified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="stopped">
+        <source>Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="stopped@definition">
+        <source>Actions implied by the administration have been permanently halted, before all of them occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-admin-status" resname="unknown@definition">
+        <source>The authoring system does not know which of the status values currently applies for this request. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, it's just not known which one.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

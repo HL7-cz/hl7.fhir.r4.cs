@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-VocabularyDomainQualifier" original="Resource CodeSystem-v3-VocabularyDomainQualifier" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="_Extensibility">
+        <source>Extensibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="_Extensibility@definition">
+        <source>The extensibility of coding determines whether or not extensions are allowed in the domain of a coded attribute.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="CNE">
+        <source>Coded No Extensions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="CNE@definition">
+        <source>The coded attribute allows only concepts from the defined value set. No extensions are allowed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="CWE">
+        <source>Coded With Extensions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="CWE@definition">
+        <source>The coded attribute allows local codes or user entered text to be sent when the concept that the user would like to express is not a member of the defined value set. If the concept that the user wants to express is represented by a code in the standard value set, the standard code must be sent. The local code can be sent in addition to the standard code if desired. Only if the concept that the user wants to express is NOT represented by a standard code, can a solitary local code be sent.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="_RealmOfUse">
+        <source>RealmOfUse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="_RealmOfUse@definition">
+        <source>The jurisdiction or realm within which the domain will be used. A realm might be a country, a group of countries, a region of the world, or an organization.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="Canada">
+        <source>Canada</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="NorthAmerica">
+        <source>North America</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="USA">
+        <source>United States</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="UV">
+        <source>Universal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="UV@definition">
+        <source>The root or universal HL7 jurisdiction or realm from which all subsequent specializations are derived.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="U">
+        <source>Universal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-VocabularyDomainQualifier" resname="U@definition">
+        <source>The root or universal HL7 jurisdiction or realm from which all subsequent specializations are derived.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,262 @@
+{
+  "id" : "CodeSystem-operation-outcome",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "DELETE_MULTIPLE_MATCHES",
+      "source" : "Error: Multiple matches exist for the conditional delete",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_AUTH_REQUIRED",
+      "source" : "You must authenticate before you can use this service",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_BAD_FORMAT",
+      "source" : "Bad Syntax: \"%s\" must be a %s'",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_BAD_SYNTAX",
+      "source" : "Bad Syntax in %s",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_CANT_PARSE_CONTENT",
+      "source" : "Unable to parse feed (entry content type = \"%s\")",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_CANT_PARSE_ROOT",
+      "source" : "Unable to parse feed (root element name = \"%s\")",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_CREATED",
+      "source" : "New resource created",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_DATE_FORMAT",
+      "source" : "The Date value %s is not in the correct format (Xml Date Format required)",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_DELETED",
+      "source" : "This resource has been deleted",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_DELETED_DONE",
+      "source" : "Resource deleted",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_DELETED_ID",
+      "source" : "The resource \"%s\" has been deleted",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_DUPLICATE_ID",
+      "source" : "Duplicate Id %s for resource type %s",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_ERROR_PARSING",
+      "source" : "Error parsing resource Xml (%s)",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_EXTERNAL_FAIL",
+      "source" : "Unable to resolve external reference to resource %s",
+      "target" : null
+    },
+    {
+      "id" : "MSG_ID_INVALID",
+      "source" : "Id \"%s\" has an invalid character \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_ID_TOO_LONG",
+      "source" : "Id \"%s\" too long (length limit 36)",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_INVALID_ID",
+      "source" : "Id not accepted",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_JSON_OBJECT",
+      "source" : "Json Source for a resource should start with an object",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_LOCAL_FAIL",
+      "source" : "Unable to resolve local reference to resource %s",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_NO_EXIST",
+      "source" : "Resource Id \"%s\" does not exist",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_NO_MATCH",
+      "source" : "No Resource found matching the query \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_NO_MODULE",
+      "source" : "No module could be found to handle the request \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_NO_SUMMARY",
+      "source" : "No Summary for this resource",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_OP_NOT_ALLOWED",
+      "source" : "Operation %s not allowed for resource %s (due to local configuration)",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_PARAM_CHAINED",
+      "source" : "Unknown chained parameter name \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_PARAM_INVALID",
+      "source" : "Parameter \"%s\" content is invalid",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_PARAM_MODIFIER_INVALID",
+      "source" : "Parameter \"%s\" modifier is invalid",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_PARAM_NO_REPEAT",
+      "source" : "Parameter \"%s\" is not allowed to repeat",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_PARAM_UNKNOWN",
+      "source" : "Parameter \"%s\" not understood",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_EXAMPLE_PROTECTED",
+      "source" : "Resources with identity \"example\" cannot be deleted (for testing/training purposes)",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_ID_FAIL",
+      "source" : "unable to allocate resource id",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_ID_MISMATCH",
+      "source" : "Resource Id Mismatch",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_ID_MISSING",
+      "source" : "Resource Id Missing",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_NOT_ALLOWED",
+      "source" : "Not allowed to submit a resource for this operation",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_REQUIRED",
+      "source" : "A resource is required",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_RESOURCE_TYPE_MISMATCH",
+      "source" : "Resource Type Mismatch",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_SORT_UNKNOWN",
+      "source" : "Unknown sort parameter name \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_TRANSACTION_DUPLICATE_ID",
+      "source" : "Duplicate Identifier in transaction: %s",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_TRANSACTION_MISSING_ID",
+      "source" : "Missing Identifier in transaction - an entry.id must be provided",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_UNHANDLED_NODE_TYPE",
+      "source" : "Unhandled xml node type \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_UNKNOWN_CONTENT",
+      "source" : "Unknown Content (%s) at %s",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_UNKNOWN_OPERATION",
+      "source" : "unknown FHIR http operation",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_UNKNOWN_TYPE",
+      "source" : "Resource Type \"%s\" not recognised",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_UPDATED",
+      "source" : "existing resource updated",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_VERSION_AWARE",
+      "source" : "Version aware updates are required for this resource",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_VERSION_AWARE_CONFLICT",
+      "source" : "Update Conflict (server current version = \"%s\", client version referenced = \"%s\")",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_VERSION_AWARE_URL",
+      "source" : "Version specific URL not recognised",
+      "target" : ""
+    },
+    {
+      "id" : "MSG_WRONG_NS",
+      "source" : "This does not appear to be a FHIR element or resource (wrong namespace \"%s\")",
+      "target" : ""
+    },
+    {
+      "id" : "SEARCH_MULTIPLE",
+      "source" : "Error: Multiple matches exist for %s search parameters \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "SEARCH_NONE",
+      "source" : "Error: no processable search found for %s search parameters \"%s\"",
+      "target" : ""
+    },
+    {
+      "id" : "UPDATE_MULTIPLE_MATCHES",
+      "source" : "Error: Multiple matches exist for the conditional update",
+      "target" : ""
+    }]
+  }]
+}

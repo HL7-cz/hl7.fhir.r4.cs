@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-endpoint-payload-type" original="Resource CodeSystem-endpoint-payload-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-endpoint-payload-type" resname="any">
+        <source>Any</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-payload-type" resname="any@definition">
+        <source>Any payload type can be used with this endpoint, it is either a payload agnostic infrastructure (such as a storage repository), or some other type of endpoint where payload considerations are internally handled, and not available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-payload-type" resname="none">
+        <source>None</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-payload-type" resname="none@definition">
+        <source>This endpoint does not require any content to be sent; simply connecting to the endpoint is enough notification. This can be used as a 'ping' to wakeup a service to retrieve content, which could be to ensure security considerations are correctly handled</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

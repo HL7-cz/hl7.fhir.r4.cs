@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-concept-map-equivalence" original="Resource CodeSystem-concept-map-equivalence" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="relatedto">
+        <source>Related To</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="relatedto@definition">
+        <source>The concepts are related to each other, and have at least some overlap in meaning, but the exact relationship is not known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="equivalent">
+        <source>Equivalent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="equivalent@definition">
+        <source>The definitions of the concepts mean the same thing (including when structural implications of meaning are considered) (i.e. extensionally identical).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="equal">
+        <source>Equal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="equal@definition">
+        <source>The definitions of the concepts are exactly the same (i.e. only grammatical differences) and structural implications of meaning are identical or irrelevant (i.e. intentionally identical).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="wider">
+        <source>Wider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="wider@definition">
+        <source>The target mapping is wider in meaning than the source concept.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="subsumes">
+        <source>Subsumes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="subsumes@definition">
+        <source>The target mapping subsumes the meaning of the source concept (e.g. the source is-a target).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="narrower">
+        <source>Narrower</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="narrower@definition">
+        <source>The target mapping is narrower in meaning than the source concept. The sense in which the mapping is narrower SHALL be described in the comments in this case, and applications should be careful when attempting to use these mappings operationally.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="specializes">
+        <source>Specializes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="specializes@definition">
+        <source>The target mapping specializes the meaning of the source concept (e.g. the target is-a source).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="inexact">
+        <source>Inexact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="inexact@definition">
+        <source>The target mapping overlaps with the source concept, but both source and target cover additional meaning, or the definitions are imprecise and it is uncertain whether they have the same boundaries to their meaning. The sense in which the mapping is inexact SHALL be described in the comments in this case, and applications should be careful when attempting to use these mappings operationally.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="unmatched">
+        <source>Unmatched</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="unmatched@definition">
+        <source>There is no match for this concept in the target code system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="disjoint">
+        <source>Disjoint</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-map-equivalence" resname="disjoint@definition">
+        <source>This is an explicit assertion that there is no mapping between the source and target concept.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

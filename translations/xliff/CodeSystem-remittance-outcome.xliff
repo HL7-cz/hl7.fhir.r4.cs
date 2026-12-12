@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-remittance-outcome" original="Resource CodeSystem-remittance-outcome" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="queued">
+        <source>Queued</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="queued@definition">
+        <source>The Claim/Pre-authorization/Pre-determination has been received but processing has not begun.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="complete">
+        <source>Processing Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="complete@definition">
+        <source>The processing has completed without errors</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="error">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="error@definition">
+        <source>One or more errors have been detected in the Claim</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="partial">
+        <source>Partial Processing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-remittance-outcome" resname="partial@definition">
+        <source>No errors have been detected in the Claim and some of the adjudication has been performed.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

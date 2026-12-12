@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-communication-topic",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "prescription-refill-request",
+      "source" : "Prescription Refill Request",
+      "target" : ""
+    },
+    {
+      "id" : "prescription-refill-request@definition",
+      "source" : "The purpose or content of the communication is a prescription refill request.",
+      "target" : ""
+    },
+    {
+      "id" : "progress-update",
+      "source" : "Progress Update",
+      "target" : ""
+    },
+    {
+      "id" : "progress-update@definition",
+      "source" : "The purpose or content of the communication is a progress update.",
+      "target" : ""
+    },
+    {
+      "id" : "report-labs",
+      "source" : "Report Labs",
+      "target" : ""
+    },
+    {
+      "id" : "report-labs@definition",
+      "source" : "The purpose or content of the communication is to report labs.",
+      "target" : ""
+    },
+    {
+      "id" : "appointment-reminder",
+      "source" : "Appointment Reminder",
+      "target" : ""
+    },
+    {
+      "id" : "appointment-reminder@definition",
+      "source" : "The purpose or content of the communication is an appointment reminder.",
+      "target" : ""
+    },
+    {
+      "id" : "phone-consult",
+      "source" : "Phone Consult",
+      "target" : ""
+    },
+    {
+      "id" : "phone-consult@definition",
+      "source" : "The purpose or content of the communication is a phone consult.",
+      "target" : ""
+    },
+    {
+      "id" : "summary-report",
+      "source" : "Summary Report",
+      "target" : ""
+    },
+    {
+      "id" : "summary-report@definition",
+      "source" : "The purpose or content of the communication is a summary report.",
+      "target" : ""
+    }]
+  }]
+}

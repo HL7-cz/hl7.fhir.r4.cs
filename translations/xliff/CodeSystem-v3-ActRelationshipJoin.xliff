@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ActRelationshipJoin" original="Resource CodeSystem-v3-ActRelationshipJoin" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="D">
+        <source>detached</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="D@definition">
+        <source>Detach this branch from the other branches so it will not be resynchronized with the other branches.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="K">
+        <source>kill</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="K@definition">
+        <source>When all other concurrent branches are terminated, interrupt and discontinue this branch.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="W">
+        <source>wait</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="W@definition">
+        <source>Wait for this branch to terminate.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="X">
+        <source>exclusive wait</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipJoin" resname="X@definition">
+        <source>Wait for any one of the branches in the set of exclusive wait branches to terminate, then discontinue all the other exclusive wait branches.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

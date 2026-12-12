@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0498",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Active - Consent has been granted",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Active - Consent has been granted",
+      "target" : null
+    },
+    {
+      "id" : "L",
+      "source" : "Limited - Consent has been granted with limitations",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "Limited - Consent has been granted with limitations",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Refused - Consent has been refused",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Refused - Consent has been refused",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Pending - Consent has not yet been sought",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Pending - Consent has not yet been sought",
+      "target" : null
+    },
+    {
+      "id" : "X",
+      "source" : "Rescinded - Consent was initially granted, but was subsequently revoked or ended.",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Rescinded - Consent was initially granted, but was subsequently revoked or ended.",
+      "target" : null
+    },
+    {
+      "id" : "B",
+      "source" : "Bypassed (Consent not sought)",
+      "target" : ""
+    },
+    {
+      "id" : "B@definition",
+      "source" : "Bypassed (Consent not sought)",
+      "target" : null
+    }]
+  }]
+}

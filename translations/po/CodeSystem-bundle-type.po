@@ -1,0 +1,91 @@
+
+# null
+#: document
+msgid "Document"
+msgstr ""
+
+# null
+#: document@definition
+msgid "The bundle is a document. The first resource is a Composition."
+msgstr ""
+
+# null
+#: message
+msgid "Message"
+msgstr ""
+
+# null
+#: message@definition
+msgid "The bundle is a message. The first resource is a MessageHeader."
+msgstr ""
+
+# null
+#: transaction
+msgid "Transaction"
+msgstr ""
+
+# null
+#: transaction@definition
+msgid "The bundle is a transaction - intended to be processed by a server as an atomic commit."
+msgstr ""
+
+# null
+#: transaction-response
+msgid "Transaction Response"
+msgstr ""
+
+# null
+#: transaction-response@definition
+msgid "The bundle is a transaction response. Because the response is a transaction response, the transaction has succeeded, and all responses are error free."
+msgstr ""
+
+# null
+#: batch
+msgid "Batch"
+msgstr ""
+
+# null
+#: batch@definition
+msgid "The bundle is a set of actions - intended to be processed by a server as a group of independent actions."
+msgstr ""
+
+# null
+#: batch-response
+msgid "Batch Response"
+msgstr ""
+
+# null
+#: batch-response@definition
+msgid "The bundle is a batch response. Note that as a batch, some responses may indicate failure and others success."
+msgstr ""
+
+# null
+#: history
+msgid "History List"
+msgstr ""
+
+# null
+#: history@definition
+msgid "The bundle is a list of resources from a history interaction on a server."
+msgstr ""
+
+# null
+#: searchset
+msgid "Search Results"
+msgstr ""
+
+# null
+#: searchset@definition
+msgid "The bundle is a list of resources returned as a result of a search/query interaction, operation, or message."
+msgstr ""
+
+# null
+#: collection
+msgid "Collection"
+msgstr ""
+
+# null
+#: collection@definition
+msgid "The bundle is a set of resources collected into a single package for ease of distribution that imposes no processing obligations or behavioral rules beyond persistence."
+msgstr ""
+

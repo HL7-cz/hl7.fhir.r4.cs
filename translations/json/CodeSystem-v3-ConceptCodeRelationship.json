@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-ConceptCodeRelationship",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "hasPart",
+      "source" : "has part",
+      "target" : ""
+    },
+    {
+      "id" : "hasPart@definition",
+      "source" : "The target concept is a part or portion of the source concept.",
+      "target" : ""
+    },
+    {
+      "id" : "hasSubtype",
+      "source" : "has subtype",
+      "target" : ""
+    },
+    {
+      "id" : "hasSubtype@definition",
+      "source" : "Target concept is a subtype / subclass or the source (or the target concept implies the source",
+      "target" : ""
+    },
+    {
+      "id" : "smallerThan",
+      "source" : "is smaller than",
+      "target" : ""
+    },
+    {
+      "id" : "smallerThan@definition",
+      "source" : "The source concept code is \"less than\" the target concept in a strictly ordinal sense.",
+      "target" : ""
+    }]
+  }]
+}

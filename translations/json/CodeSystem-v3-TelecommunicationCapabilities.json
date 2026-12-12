@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v3-TelecommunicationCapabilities",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "data",
+      "source" : "data",
+      "target" : ""
+    },
+    {
+      "id" : "data@definition",
+      "original" : "Description: This device can receive data calls (i.e. modem).",
+      "source" : "**Description:** This device can receive data calls (i.e. modem).",
+      "target" : "!!"
+    },
+    {
+      "id" : "fax",
+      "source" : "fax",
+      "target" : ""
+    },
+    {
+      "id" : "fax@definition",
+      "original" : "Description: This device can receive faxes.",
+      "source" : "**Description:** This device can receive faxes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "sms",
+      "source" : "sms",
+      "target" : ""
+    },
+    {
+      "id" : "sms@definition",
+      "original" : "Description: This device can receive SMS messages.",
+      "source" : "**Description:** This device can receive SMS messages.",
+      "target" : "!!"
+    },
+    {
+      "id" : "tty",
+      "source" : "text",
+      "target" : ""
+    },
+    {
+      "id" : "tty@definition",
+      "original" : "Description: This device is a text telephone.",
+      "source" : "**Description:** This device is a text telephone.",
+      "target" : "!!"
+    },
+    {
+      "id" : "voice",
+      "source" : "voice",
+      "target" : ""
+    },
+    {
+      "id" : "voice@definition",
+      "original" : "Description: This device can receive voice calls (i.e. talking to another person, or a recording device, or a voice activated computer).",
+      "source" : "**Description:** This device can receive voice calls (i.e. talking to another person, or a recording device, or a voice activated computer).",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!data@definition",
+      "source" : "Description: This device can receive data calls (i.e. modem).",
+      "target" : ""
+    },
+    {
+      "id" : "!!fax@definition",
+      "source" : "Description: This device can receive faxes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!sms@definition",
+      "source" : "Description: This device can receive SMS messages.",
+      "target" : ""
+    },
+    {
+      "id" : "!!tty@definition",
+      "source" : "Description: This device is a text telephone.",
+      "target" : ""
+    },
+    {
+      "id" : "!!voice@definition",
+      "source" : "Description: This device can receive voice calls (i.e. talking to another person, or a recording device, or a voice activated computer).",
+      "target" : ""
+    }]
+  }]
+}

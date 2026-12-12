@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-QueryResponse" original="Resource CodeSystem-v3-QueryResponse" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="AE">
+        <source>ApplicationError</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="AE@definition">
+        <source>Query Error. Application Error.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="NF">
+        <source>No data found</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="NF@definition">
+        <source>No errors, but no data was found matching the query request specification.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="OK">
+        <source>Data found</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="OK@definition">
+        <source>Query reponse data found for 1 or more result sets matching the query request specification.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="QE">
+        <source>QueryParameterError</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="QE@definition">
+        <source>QueryError. Problem with input ParmetersError</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryResponse" resname="!!AE@definition">
+        <source>Query Error.  Application Error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

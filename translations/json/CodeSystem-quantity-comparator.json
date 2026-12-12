@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-quantity-comparator",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "<",
+      "source" : "Less than",
+      "target" : ""
+    },
+    {
+      "id" : "<@definition",
+      "source" : "The actual value is less than the given value.",
+      "target" : ""
+    },
+    {
+      "id" : "<=",
+      "source" : "Less or Equal to",
+      "target" : ""
+    },
+    {
+      "id" : "<=@definition",
+      "source" : "The actual value is less than or equal to the given value.",
+      "target" : ""
+    },
+    {
+      "id" : ">=",
+      "source" : "Greater or Equal to",
+      "target" : ""
+    },
+    {
+      "id" : ">=@definition",
+      "source" : "The actual value is greater than or equal to the given value.",
+      "target" : ""
+    },
+    {
+      "id" : ">",
+      "source" : "Greater than",
+      "target" : ""
+    },
+    {
+      "id" : ">@definition",
+      "source" : "The actual value is greater than the given value.",
+      "target" : ""
+    }]
+  }]
+}

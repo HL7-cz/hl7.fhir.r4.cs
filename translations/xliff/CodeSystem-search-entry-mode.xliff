@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-search-entry-mode" original="Resource CodeSystem-search-entry-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-search-entry-mode" resname="match">
+        <source>Match</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-entry-mode" resname="match@definition">
+        <source>This resource matched the search specification.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-entry-mode" resname="include">
+        <source>Include</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-entry-mode" resname="include@definition">
+        <source>This resource is returned because it is referred to from another resource in the search set.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-entry-mode" resname="outcome">
+        <source>Outcome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-entry-mode" resname="outcome@definition">
+        <source>An OperationOutcome that provides additional information about the processing of a search.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

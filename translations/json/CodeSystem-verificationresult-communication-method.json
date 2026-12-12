@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-verificationresult-communication-method",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "manual",
+      "source" : "Manual",
+      "target" : ""
+    },
+    {
+      "id" : "manual@definition",
+      "source" : "The information is submitted/retrieved manually (e.g. by phone, fax, paper-based)",
+      "target" : ""
+    },
+    {
+      "id" : "portal",
+      "source" : "Portal",
+      "target" : ""
+    },
+    {
+      "id" : "portal@definition",
+      "source" : "The information is submitted/retrieved via a portal",
+      "target" : ""
+    },
+    {
+      "id" : "pull",
+      "source" : "Pull",
+      "target" : ""
+    },
+    {
+      "id" : "pull@definition",
+      "source" : "The information is retrieved (i.e. pulled) from a source (e.g. over an API)",
+      "target" : ""
+    },
+    {
+      "id" : "push",
+      "source" : "Push",
+      "target" : ""
+    },
+    {
+      "id" : "push@definition",
+      "source" : "The information is sent (i.e. pushed) from a source (e.g. over an API, asynchronously, secure messaging)",
+      "target" : ""
+    }]
+  }]
+}

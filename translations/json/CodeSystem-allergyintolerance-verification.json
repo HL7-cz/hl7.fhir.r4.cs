@@ -1,0 +1,69 @@
+{
+  "id" : "CodeSystem-allergyintolerance-verification",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "unconfirmed",
+      "source" : "Unconfirmed",
+      "target" : ""
+    },
+    {
+      "id" : "unconfirmed@definition",
+      "original" : "A low level of certainty about the propensity for a reaction to the identified substance.",
+      "source" : "The propensity for a reaction to the identified substance has not been objectively verified.",
+      "target" : "!!"
+    },
+    {
+      "id" : "presumed",
+      "source" : "Presumed",
+      "target" : null
+    },
+    {
+      "id" : "presumed@definition",
+      "source" : "The available clinical information supports a high liklihood of the propensity for a reaction to the identified substance.",
+      "target" : null
+    },
+    {
+      "id" : "confirmed",
+      "source" : "Confirmed",
+      "target" : ""
+    },
+    {
+      "id" : "confirmed@definition",
+      "original" : "A high level of certainty about the propensity for a reaction to the identified substance, which may include clinical evidence by testing or rechallenge.",
+      "source" : "The propensity for a reaction to the identified substance has been objectively verified (which may include clinical evidence by testing, rechallenge, or observation).",
+      "target" : "!!"
+    },
+    {
+      "id" : "refuted",
+      "source" : "Refuted",
+      "target" : ""
+    },
+    {
+      "id" : "refuted@definition",
+      "source" : "A propensity for a reaction to the identified substance has been disputed or disproven with a sufficient level of clinical certainty to justify invalidating the assertion. This might or might not include testing or rechallenge.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The statement was entered in error and is not valid.",
+      "target" : ""
+    },
+    {
+      "id" : "!!unconfirmed@definition",
+      "source" : "A low level of certainty about the propensity for a reaction to the identified substance.",
+      "target" : ""
+    },
+    {
+      "id" : "!!confirmed@definition",
+      "source" : "A high level of certainty about the propensity for a reaction to the identified substance, which may include clinical evidence by testing or rechallenge.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-financial-taskinputtype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "include",
+      "source" : "Include",
+      "target" : ""
+    },
+    {
+      "id" : "include@definition",
+      "source" : "The name of a resource to include in a selection.",
+      "target" : ""
+    },
+    {
+      "id" : "exclude",
+      "source" : "Exclude",
+      "target" : ""
+    },
+    {
+      "id" : "exclude@definition",
+      "source" : "The name of a resource to not include in a selection.",
+      "target" : ""
+    },
+    {
+      "id" : "origresponse",
+      "source" : "Original Response",
+      "target" : ""
+    },
+    {
+      "id" : "origresponse@definition",
+      "source" : "A reference to the response resource to the original processing of a resource.",
+      "target" : ""
+    },
+    {
+      "id" : "reference",
+      "source" : "Reference Number",
+      "target" : ""
+    },
+    {
+      "id" : "reference@definition",
+      "source" : "A reference value which must be quoted to authorize an action.",
+      "target" : ""
+    },
+    {
+      "id" : "item",
+      "source" : "Item Number",
+      "target" : ""
+    },
+    {
+      "id" : "item@definition",
+      "source" : "The sequence number associated with an item for reprocessing.",
+      "target" : ""
+    },
+    {
+      "id" : "period",
+      "source" : "Period",
+      "target" : ""
+    },
+    {
+      "id" : "period@definition",
+      "source" : "The reference period for the action being requested.",
+      "target" : ""
+    },
+    {
+      "id" : "status",
+      "source" : "Status code",
+      "target" : ""
+    },
+    {
+      "id" : "status@definition",
+      "source" : "The processing status from a check on the processing status of a resource such as the adjudication of a claim.",
+      "target" : ""
+    }]
+  }]
+}

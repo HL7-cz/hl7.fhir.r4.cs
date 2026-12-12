@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-HL7ConformanceInclusion" original="Resource CodeSystem-v3-HL7ConformanceInclusion" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="_InclusionNotMandatory">
+        <source>InclusionNotMandatory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="_InclusionNotMandatory@definition">
+        <source>The message element is not mandatory, but its appearance may be constrained by one of the non-mandatory concepts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="NP">
+        <source>Not permitted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="NP@definition">
+        <source>This message element may not appear when the message is communicated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="NR">
+        <source>Not required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="NR@definition">
+        <source>The message element may be populated or used by one system sponsor (or profile), but not by another. Each system sponsor or profile is required to state the ability to accept or send the message element as part of a conformance claim.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="RE">
+        <source>Required may be empty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="RE@definition">
+        <source>Pursuant to a profile or vendor conformance claim, the message element must appear every time the message is communicated, but the value may be communicated as null.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="X">
+        <source>Excluded</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="X@definition">
+        <source>Pursuant to a profile or vendor conformance claim, this message element may not appear when the message is communicated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="RQ">
+        <source>Required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="RQ@definition">
+        <source>The message element must appear every time the message is communicated, but the value may be communicated as null.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="M">
+        <source>Mandatory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="M@definition">
+        <source>The message element must appear every time the message is communicated and its value must not be null. This condition is subject to the rules of multiplicity and conditionality. If a non-null default value is defined for the element, a null value may be communicated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="R">
+        <source>Mandatory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7ConformanceInclusion" resname="R@definition">
+        <source>The message element must appear every time the message is communicated and its value must not be null. This condition is subject to the rules of multiplicity and conditionality. If a non-null default value is defined for the element, a null value may be communicated.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

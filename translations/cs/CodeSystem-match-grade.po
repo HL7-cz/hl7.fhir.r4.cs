@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: certain
+msgctxt "certain"
+msgid "Certain Match"
+msgstr ""
+
+#: certain@definition
+msgctxt "certain@definition"
+msgid "This record meets the matching criteria to be automatically considered as a full match."
+msgstr ""
+
+#: probable
+msgctxt "probable"
+msgid "Probable Match"
+msgstr ""
+
+#: probable@definition
+msgctxt "probable@definition"
+msgid "This record is a close match, but not a certain match. Additional review (e.g. by a human) may be required before using this as a match."
+msgstr ""
+
+#: possible
+msgctxt "possible"
+msgid "Possible Match"
+msgstr ""
+
+#: possible@definition
+msgctxt "possible@definition"
+msgid "This record may be a matching one. Additional review (e.g. by a human) SHOULD be performed before using this as a match."
+msgstr ""
+
+#: certainly-not
+msgctxt "certainly-not"
+msgid "Certainly Not a Match"
+msgstr ""
+
+#: certainly-not@definition
+msgctxt "certainly-not@definition"
+msgid "This record is known not to be a match. Note that usually non-matching records are not returned, but in some cases records previously or likely considered as a match may specifically be negated by the matching engine."
+msgstr ""

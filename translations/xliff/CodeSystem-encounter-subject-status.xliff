@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-encounter-subject-status" original="Resource CodeSystem-encounter-subject-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="arrived">
+        <source>Arrived</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="arrived@definition">
+        <source>The subject has arrived at the physical or virtual location and is ready to receive care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="triaged">
+        <source>Triaged</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="triaged@definition">
+        <source>The subject has been seen triaged by staff and is waiting for further care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="receiving-care">
+        <source>Receiving Care</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="receiving-care@definition">
+        <source>The subject is present and commenced receiving care.  This can include periods of waiting between care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="on-leave">
+        <source>On Leave</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="on-leave@definition">
+        <source>The subject has left the physical or virtual location, but is expected to return and resume care as part of this encounter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="departed">
+        <source>Departed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-subject-status" resname="departed@definition">
+        <source>The subject has left the physical or virtual location, and is not expected to return as part of this encounter.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

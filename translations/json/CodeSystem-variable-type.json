@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-variable-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "dichotomous",
+      "source" : "Dichotomous",
+      "target" : ""
+    },
+    {
+      "id" : "dichotomous@definition",
+      "source" : "The variable is dichotomous, such as present or absent.",
+      "target" : ""
+    },
+    {
+      "id" : "continuous",
+      "source" : "Continuous",
+      "target" : ""
+    },
+    {
+      "id" : "continuous@definition",
+      "source" : "The variable is a continuous result such as a quantity.",
+      "target" : ""
+    },
+    {
+      "id" : "descriptive",
+      "source" : "Descriptive",
+      "target" : ""
+    },
+    {
+      "id" : "descriptive@definition",
+      "source" : "The variable is described narratively rather than quantitatively.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,137 @@
+{
+  "id" : "CodeSystem-v2-0384",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SR",
+      "source" : "Single Test Reagent",
+      "target" : ""
+    },
+    {
+      "id" : "SR@definition",
+      "source" : "Single Test Reagent",
+      "target" : null
+    },
+    {
+      "id" : "MR",
+      "source" : "Multiple Test Reagent",
+      "target" : ""
+    },
+    {
+      "id" : "MR@definition",
+      "source" : "Multiple Test Reagent",
+      "target" : null
+    },
+    {
+      "id" : "DI",
+      "source" : "Diluent",
+      "target" : ""
+    },
+    {
+      "id" : "DI@definition",
+      "source" : "Diluent",
+      "target" : null
+    },
+    {
+      "id" : "PT",
+      "source" : "Pretreatment",
+      "target" : ""
+    },
+    {
+      "id" : "PT@definition",
+      "source" : "Pretreatment",
+      "target" : null
+    },
+    {
+      "id" : "RC",
+      "source" : "Reagent Calibrator",
+      "target" : ""
+    },
+    {
+      "id" : "RC@definition",
+      "source" : "Reagent Calibrator",
+      "target" : null
+    },
+    {
+      "id" : "CO",
+      "source" : "Control Reagent",
+      "target" : ""
+    },
+    {
+      "id" : "CO@definition",
+      "source" : "Control Reagent",
+      "target" : null
+    },
+    {
+      "id" : "PW",
+      "source" : "Purified Water",
+      "target" : ""
+    },
+    {
+      "id" : "PW@definition",
+      "source" : "Purified Water",
+      "target" : null
+    },
+    {
+      "id" : "LW",
+      "source" : "Liquid Waste",
+      "target" : ""
+    },
+    {
+      "id" : "LW@definition",
+      "source" : "Liquid Waste",
+      "target" : null
+    },
+    {
+      "id" : "SW",
+      "source" : "Solid Waste",
+      "target" : ""
+    },
+    {
+      "id" : "SW@definition",
+      "source" : "Solid Waste",
+      "target" : null
+    },
+    {
+      "id" : "SC",
+      "source" : "Countable Solid Item",
+      "target" : ""
+    },
+    {
+      "id" : "SC@definition",
+      "source" : "Countable Solid Item",
+      "target" : null
+    },
+    {
+      "id" : "LI",
+      "source" : "Measurable Liquid Item",
+      "target" : ""
+    },
+    {
+      "id" : "LI@definition",
+      "source" : "Measurable Liquid Item",
+      "target" : null
+    },
+    {
+      "id" : "OT",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "OT@definition",
+      "source" : "Other",
+      "target" : null
+    },
+    {
+      "id" : "!!MR@codesystem-concept-comments",
+      "source" : "The consumption cannot be tied to orders for a single test",
+      "target" : ""
+    },
+    {
+      "id" : "!!SC@codesystem-concept-comments",
+      "source" : "E.g., Pipetting tip",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: instance
+msgctxt "instance"
+msgid "Instance"
+msgstr "konkrétní instance zdroje"
+
+#: instance@definition
+msgctxt "instance@definition"
+msgid "The consent applies directly to the instance of the resource."
+msgstr "Souhlas se vztahuje přímo na danou instanci zdroje."
+
+#: related
+msgctxt "related"
+msgid "Related"
+msgstr "instance zdroje a jí odkazované instance"
+
+#: related@definition
+msgctxt "related@definition"
+msgid "The consent applies directly to the instance of the resource and instances it refers to."
+msgstr "Souhlas se vztahuje přímo na danou instanci zdroje a na instance, na které odkazuje."
+
+#: dependents
+msgctxt "dependents"
+msgid "Dependents"
+msgstr "instance zdroje a instance, které na ni odkazují"
+
+#: dependents@definition
+msgctxt "dependents@definition"
+msgid "The consent applies directly to the instance of the resource and instances that refer to it."
+msgstr "Souhlas se vztahuje přímo na danou instanci zdroje a na instance, které na ni odkazují."
+
+# K revizi: anglická definice je neúplná; neuvádí, kdo je autorem zdrojů.
+#: authoredby
+msgctxt "authoredby"
+msgid "AuthoredBy"
+msgstr "podle autora zdrojů"
+
+#: authoredby@definition
+msgctxt "authoredby@definition"
+msgid "The consent applies to instances of resources that are authored by."
+msgstr "Souhlas se vztahuje na instance zdrojů vymezené jejich autorem."

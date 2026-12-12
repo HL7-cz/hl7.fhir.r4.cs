@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-reaction-event-certainty",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "unlikely",
+      "source" : "Unlikely",
+      "target" : ""
+    },
+    {
+      "id" : "unlikely@definition",
+      "source" : "There is a low level of clinical certainty that the reaction was caused by the identified substance.",
+      "target" : ""
+    },
+    {
+      "id" : "likely",
+      "source" : "Likely",
+      "target" : ""
+    },
+    {
+      "id" : "likely@definition",
+      "source" : "There is a high level of clinical certainty that the reaction was caused by the identified substance.",
+      "target" : ""
+    },
+    {
+      "id" : "confirmed",
+      "source" : "Confirmed",
+      "target" : ""
+    },
+    {
+      "id" : "confirmed@definition",
+      "source" : "There is a very high level of clinical certainty that the reaction was due to the identified substance, which may include clinical evidence by testing or rechallenge.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The clinical certainty that the reaction was caused by the identified substance is unknown.  It is an explicit assertion that certainty is not known.",
+      "target" : ""
+    }]
+  }]
+}

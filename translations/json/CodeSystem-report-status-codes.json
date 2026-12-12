@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-report-status-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "All test operations have completed.",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "A test operations is currently executing.",
+      "target" : ""
+    },
+    {
+      "id" : "waiting",
+      "source" : "Waiting",
+      "target" : ""
+    },
+    {
+      "id" : "waiting@definition",
+      "source" : "A test operation is waiting for an external client request.",
+      "target" : ""
+    },
+    {
+      "id" : "stopped",
+      "source" : "Stopped",
+      "target" : ""
+    },
+    {
+      "id" : "stopped@definition",
+      "source" : "The test script execution was manually stopped.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered In Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This test report was entered or created in error.",
+      "target" : ""
+    }]
+  }]
+}

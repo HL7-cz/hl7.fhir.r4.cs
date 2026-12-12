@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: AL
+msgctxt "AL"
+msgid "Always.  All MFA segments (whether denoting errors or not) must be returned via the application-level acknowledgment message"
+msgstr ""
+
+#: ER
+msgctxt "ER"
+msgid "Error/Reject conditions only.  Only MFA segments denoting errors must be returned via the application-level acknowledgment for this message"
+msgstr ""
+
+#: NE
+msgctxt "NE"
+msgid "Never.  No application-level response needed"
+msgstr ""
+
+#: SU
+msgctxt "SU"
+msgid "Success.  Only MFA segments denoting success must be returned via the application-level acknowledgment for this message"
+msgstr ""

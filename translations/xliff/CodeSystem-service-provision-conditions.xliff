@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-service-provision-conditions" original="Resource CodeSystem-service-provision-conditions" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-service-provision-conditions" resname="free">
+        <source>Free</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-provision-conditions" resname="free@definition">
+        <source>This service is available for no patient cost.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-provision-conditions" resname="disc">
+        <source>Discounts Available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-provision-conditions" resname="disc@definition">
+        <source>There are discounts available on this service for qualifying patients.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-provision-conditions" resname="cost">
+        <source>Fees apply</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-provision-conditions" resname="cost@definition">
+        <source>Fees apply for this service.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

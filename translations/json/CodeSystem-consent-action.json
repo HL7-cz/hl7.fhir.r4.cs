@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-consent-action",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "collect",
+      "source" : "Collect",
+      "target" : ""
+    },
+    {
+      "id" : "collect@definition",
+      "source" : "Gather retrieved information for storage",
+      "target" : ""
+    },
+    {
+      "id" : "access",
+      "source" : "Access",
+      "target" : ""
+    },
+    {
+      "id" : "access@definition",
+      "source" : "Retrieval without permitting collection, use or disclosure. e.g., no screen-scraping for collection, use or disclosure (view-only access)",
+      "target" : ""
+    },
+    {
+      "id" : "use",
+      "source" : "Use",
+      "target" : ""
+    },
+    {
+      "id" : "use@definition",
+      "source" : "Utilize the retrieved information",
+      "target" : ""
+    },
+    {
+      "id" : "disclose",
+      "source" : "Disclose",
+      "target" : ""
+    },
+    {
+      "id" : "disclose@definition",
+      "source" : "Transfer retrieved information",
+      "target" : ""
+    },
+    {
+      "id" : "correct",
+      "source" : "Access and Correct",
+      "target" : ""
+    },
+    {
+      "id" : "correct@definition",
+      "source" : "Allow retrieval of a patient's information for the purpose of update or rectify",
+      "target" : ""
+    }]
+  }]
+}

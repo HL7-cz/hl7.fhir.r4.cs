@@ -1,0 +1,223 @@
+{
+  "id" : "CodeSystem-v3-TimingEvent",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AC",
+      "source" : "AC",
+      "target" : ""
+    },
+    {
+      "id" : "AC@definition",
+      "source" : "before meal (from lat. ante cibus)",
+      "target" : ""
+    },
+    {
+      "id" : "ACD",
+      "source" : "ACD",
+      "target" : ""
+    },
+    {
+      "id" : "ACD@definition",
+      "source" : "before lunch (from lat. ante cibus diurnus)",
+      "target" : ""
+    },
+    {
+      "id" : "ACM",
+      "source" : "ACM",
+      "target" : ""
+    },
+    {
+      "id" : "ACM@definition",
+      "source" : "before breakfast (from lat. ante cibus matutinus)",
+      "target" : ""
+    },
+    {
+      "id" : "ACV",
+      "source" : "ACV",
+      "target" : ""
+    },
+    {
+      "id" : "ACV@definition",
+      "source" : "before dinner (from lat. ante cibus vespertinus)",
+      "target" : ""
+    },
+    {
+      "id" : "C",
+      "source" : "C",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "original" : "Description: meal (from lat. ante cibus)",
+      "source" : "**Description:** meal (from lat. ante cibus)",
+      "target" : "!!"
+    },
+    {
+      "id" : "CD",
+      "source" : "CD",
+      "target" : ""
+    },
+    {
+      "id" : "CD@definition",
+      "original" : "Description: lunch (from lat. cibus diurnus)",
+      "source" : "**Description:** lunch (from lat. cibus diurnus)",
+      "target" : "!!"
+    },
+    {
+      "id" : "CM",
+      "source" : "CM",
+      "target" : ""
+    },
+    {
+      "id" : "CM@definition",
+      "original" : "Description: breakfast (from lat. cibus matutinus)",
+      "source" : "**Description:** breakfast (from lat. cibus matutinus)",
+      "target" : "!!"
+    },
+    {
+      "id" : "CV",
+      "source" : "CV",
+      "target" : ""
+    },
+    {
+      "id" : "CV@definition",
+      "original" : "Description: dinner (from lat. cibus vespertinus)",
+      "source" : "**Description:** dinner (from lat. cibus vespertinus)",
+      "target" : "!!"
+    },
+    {
+      "id" : "HS",
+      "source" : "HS",
+      "target" : ""
+    },
+    {
+      "id" : "HS@definition",
+      "original" : "Description: Prior to beginning a regular period of extended sleep (this would exclude naps).  Note that this might occur at different times of day depending on a person's regular sleep schedule.",
+      "source" : "**Description:** Prior to beginning a regular period of extended sleep (this would exclude naps). Note that this might occur at different times of day depending on a person's regular sleep schedule.",
+      "target" : "!!"
+    },
+    {
+      "id" : "IC",
+      "source" : "IC",
+      "target" : ""
+    },
+    {
+      "id" : "IC@definition",
+      "source" : "between meals (from lat. inter cibus)",
+      "target" : ""
+    },
+    {
+      "id" : "ICD",
+      "source" : "ICD",
+      "target" : ""
+    },
+    {
+      "id" : "ICD@definition",
+      "source" : "between lunch and dinner",
+      "target" : ""
+    },
+    {
+      "id" : "ICM",
+      "source" : "ICM",
+      "target" : ""
+    },
+    {
+      "id" : "ICM@definition",
+      "source" : "between breakfast and lunch",
+      "target" : ""
+    },
+    {
+      "id" : "ICV",
+      "source" : "ICV",
+      "target" : ""
+    },
+    {
+      "id" : "ICV@definition",
+      "source" : "between dinner and the hour of sleep",
+      "target" : ""
+    },
+    {
+      "id" : "PC",
+      "source" : "PC",
+      "target" : ""
+    },
+    {
+      "id" : "PC@definition",
+      "source" : "after meal (from lat. post cibus)",
+      "target" : ""
+    },
+    {
+      "id" : "PCD",
+      "source" : "PCD",
+      "target" : ""
+    },
+    {
+      "id" : "PCD@definition",
+      "source" : "after lunch (from lat. post cibus diurnus)",
+      "target" : ""
+    },
+    {
+      "id" : "PCM",
+      "source" : "PCM",
+      "target" : ""
+    },
+    {
+      "id" : "PCM@definition",
+      "source" : "after breakfast (from lat. post cibus matutinus)",
+      "target" : ""
+    },
+    {
+      "id" : "PCV",
+      "source" : "PCV",
+      "target" : ""
+    },
+    {
+      "id" : "PCV@definition",
+      "source" : "after dinner (from lat. post cibus vespertinus)",
+      "target" : ""
+    },
+    {
+      "id" : "WAKE",
+      "source" : "WAKE",
+      "target" : ""
+    },
+    {
+      "id" : "WAKE@definition",
+      "original" : "Description: Upon waking up from a regular period of sleep, in order to start regular activities (this would exclude waking up from a nap or temporarily waking up during a period of sleep)\\r\\n\\n                        \\n                           Usage Notes: e.g.\\r\\n\\n                        Take pulse rate on waking in management of thyrotoxicosis.\\r\\n\\n                        Take BP on waking in management of hypertension\\r\\n\\n                        Take basal body temperature on waking in establishing date of ovulation",
+      "source" : "**Description:** Upon waking up from a regular period of sleep, in order to start regular activities (this would exclude waking up from a nap or temporarily waking up during a period of sleep)\r\n\r\n**Usage Notes:** e.g.\r\n\r\nTake pulse rate on waking in management of thyrotoxicosis.\r\n\r\nTake BP on waking in management of hypertension\r\n\r\nTake basal body temperature on waking in establishing date of ovulation",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!C@definition",
+      "source" : "Description: meal (from lat. ante cibus)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CD@definition",
+      "source" : "Description: lunch (from lat. cibus diurnus)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CM@definition",
+      "source" : "Description: breakfast (from lat. cibus matutinus)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CV@definition",
+      "source" : "Description: dinner (from lat. cibus vespertinus)",
+      "target" : ""
+    },
+    {
+      "id" : "!!HS@definition",
+      "source" : "Description: Prior to beginning a regular period of extended sleep (this would exclude naps).  Note that this might occur at different times of day depending on a person's regular sleep schedule.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WAKE@definition",
+      "source" : "Description: Upon waking up from a regular period of sleep, in order to start regular activities (this would exclude waking up from a nap or temporarily waking up during a period of sleep)\\r\\n\\n                        \\n                           Usage Notes: e.g.\\r\\n\\n                        Take pulse rate on waking in management of thyrotoxicosis.\\r\\n\\n                        Take BP on waking in management of hypertension\\r\\n\\n                        Take basal body temperature on waking in establishing date of ovulation",
+      "target" : ""
+    }]
+  }]
+}

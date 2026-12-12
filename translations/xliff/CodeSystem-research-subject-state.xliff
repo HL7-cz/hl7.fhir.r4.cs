@@ -1,0 +1,146 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-research-subject-state" original="Resource CodeSystem-research-subject-state" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-research-subject-state" resname="candidate">
+        <source>Candidate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="candidate@definition">
+        <source>A subject (ResearchSubject) potentially eligible for participation in a study (ResearchStudy) who has not completed an evaluation to determine whether they are eligible or ineligible for consideration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="in-prescreening">
+        <source>In-Prescreening</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="in-prescreening@definition">
+        <source>A subject (ResearchSubject) potentially eligible for participation in a study (ResearchStudy) who has not completed an evaluation to determine whether they are eligible or ineligible for consideration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="in-screening">
+        <source>In-Screening</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="in-screening@definition">
+        <source>A subject (ResearchSubject) undergoing a full evaluation to determine if they are eligible or ineligible for inclusion in a study (ResearchStudy).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="eligible">
+        <source>Eligible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="eligible@definition">
+        <source>A subject (ResearchSubject) who has passed a full evaluation against the protocol specified eligibility criteria to determine if they are eligible or ineligible for inclusion in a study (ResearchStudy).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="ineligible">
+        <source>Ineligible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="ineligible@definition">
+        <source>A subject (ResearchSubject) who has failed an evaluation against the protocol specified eligibility criteria to determine if they are eligible or ineligible for inclusion in a study (ResearchStudy).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="on-study">
+        <source>On-Study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="on-study@definition">
+        <source>A subject (ResearchSubject) who is enrolled in a study (ResearchStudy).
+In a retrospective study context: the start of the period during which a subject's data is included, observed, or considered as part of the study analysis.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="on-study-intervention">
+        <source>On-Study-Intervention</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="on-study-intervention@definition">
+        <source>A subject (ResearchSubject) who is in an intervention phase of a study (ResearchStudy).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="in-follow-up">
+        <source>In-Follow-Up</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="in-follow-up@definition">
+        <source>A subject (ResearchSubject) who has completed planned study (ResearchStudy) procedures and tests and is being monitored based on a protocol-prescribed schedule.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="off-study">
+        <source>Off-Study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="off-study@definition">
+        <source>A subject (ResearchSubject) who is no longer participating in a study (ResearchStudy).
+In a retrospective study context: the end of the period during which a subject's data is included, observed, or considered as part of the study analysis.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="follow-up">
+        <source>Follow-up</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="follow-up@definition">
+        <source>A person is no longer receiving study intervention and/or being evaluated with tests and procedures according to the protocol, but they are being monitored on a protocol-prescribed schedule.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="not-registered">
+        <source>Not Registered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="not-registered@definition">
+        <source>A person for whom registration was not completed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="on-study-observation">
+        <source>On-study-observation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="on-study-observation@definition">
+        <source>The subject is being evaluated via tests and assessments according to the study calendar, but is not receiving any intervention. Note that this state is study-dependent and might not exist in all studies. A synonym for this is 'short-term follow-up'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="pending-on-study">
+        <source>Pending on-study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="pending-on-study@definition">
+        <source>A person is pre-registered for a study.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="potential-candidate">
+        <source>Potential Candidate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="potential-candidate@definition">
+        <source>A person that is potentially eligible for participation in the study.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="screening">
+        <source>Screening</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="screening@definition">
+        <source>A person who is being evaluated for eligibility for a study.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="withdrawn">
+        <source>Withdrawn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="withdrawn@definition">
+        <source>The person has withdrawn their participation in the study before registration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="!!on-study@definition">
+        <source>A subject (ResearchSubject) who is enrolled in a study (ResearchStudy).\nIn a retrospective study context: the start of the period during which a subject's data is included, observed, or considered as part of the study analysis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state" resname="!!off-study@definition">
+        <source>A subject (ResearchSubject) who is no longer participating in a study (ResearchStudy).\nIn a retrospective study context: the end of the period during which a subject's data is included, observed, or considered as part of the study analysis.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

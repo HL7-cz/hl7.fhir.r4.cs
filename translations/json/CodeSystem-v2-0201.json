@@ -1,0 +1,122 @@
+{
+  "id" : "CodeSystem-v2-0201",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PRN",
+      "source" : "Primary Residence Number",
+      "target" : ""
+    },
+    {
+      "id" : "PRN@definition",
+      "source" : "Primary Residence Number",
+      "target" : null
+    },
+    {
+      "id" : "ORN",
+      "source" : "Other Residence Number",
+      "target" : ""
+    },
+    {
+      "id" : "ORN@definition",
+      "source" : "Other Residence Number",
+      "target" : null
+    },
+    {
+      "id" : "WPN",
+      "source" : "Work Number",
+      "target" : ""
+    },
+    {
+      "id" : "WPN@definition",
+      "source" : "Work Number",
+      "target" : null
+    },
+    {
+      "id" : "VHN",
+      "source" : "Vacation Home Number",
+      "target" : ""
+    },
+    {
+      "id" : "VHN@definition",
+      "source" : "Vacation Home Number",
+      "target" : null
+    },
+    {
+      "id" : "ASN",
+      "source" : "Answering Service Number",
+      "target" : ""
+    },
+    {
+      "id" : "ASN@definition",
+      "source" : "Answering Service Number",
+      "target" : null
+    },
+    {
+      "id" : "EMR",
+      "source" : "Emergency Number",
+      "target" : ""
+    },
+    {
+      "id" : "EMR@definition",
+      "source" : "Emergency Number",
+      "target" : null
+    },
+    {
+      "id" : "NET",
+      "source" : "Network (email) Address",
+      "target" : ""
+    },
+    {
+      "id" : "NET@definition",
+      "source" : "Network (email) Address",
+      "target" : null
+    },
+    {
+      "id" : "BPN",
+      "source" : "Beeper Number",
+      "target" : ""
+    },
+    {
+      "id" : "BPN@definition",
+      "source" : "Beeper Number",
+      "target" : null
+    },
+    {
+      "id" : "PRS",
+      "source" : "Personal",
+      "target" : ""
+    },
+    {
+      "id" : "PRS@definition",
+      "source" : "Personal",
+      "target" : null
+    },
+    {
+      "id" : "DSM",
+      "source" : "Direct Secure Messaging",
+      "target" : null
+    },
+    {
+      "id" : "DSM@definition",
+      "source" : "Direct Secure Messaging using the Direct Protocol",
+      "target" : null
+    },
+    {
+      "id" : "!!BPN@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility as of v 2.6",
+      "target" : ""
+    },
+    {
+      "id" : "!!NET@codesystem-concept-comments",
+      "source" : "Retained for backward compatibility as of v 2.6",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRS@codesystem-concept-comments",
+      "source" : "Not tied to a location or role",
+      "target" : ""
+    }]
+  }]
+}

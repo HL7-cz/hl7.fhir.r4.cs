@@ -1,0 +1,238 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-AddressUse" original="Resource CodeSystem-v3-AddressUse" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="_GeneralAddressUse">
+        <source>_GeneralAddressUse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="_GeneralAddressUse@definition">
+        <source>**Description:** Address uses that can apply to both postal and telecommunication addresses.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="BAD">
+        <source>bad address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="BAD@definition">
+        <source>**Description:** A flag indicating that the address is bad, in fact, useless.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="CONF">
+        <source>confidential address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="CONF@definition">
+        <source>**Description:** Indicates that the address is considered sensitive and should only be shared or published in accordance with organizational controls governing patient demographic information with increased sensitivity. Uses of Addresses. Lloyd to supply more complete description.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="H">
+        <source>home address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="H@definition">
+        <source>**Description:** A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="HP">
+        <source>primary home</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="HP@definition">
+        <source>**Description:** The primary home, to reach a person after business hours.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="HV">
+        <source>vacation home</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="HV@definition">
+        <source>**Description:** A vacation home, to reach a person while on vacation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="OLD">
+        <source>no longer in use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="OLD@definition">
+        <source>This address is no longer in use.
+
+*Usage Note:* Address may also carry valid time ranges. This code is used to cover the situations where it is known that the address is no longer valid, but no particular time range for its use is known.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="TMP">
+        <source>temporary address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="TMP@definition">
+        <source>**Description:** A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="WP">
+        <source>work place</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="WP@definition">
+        <source>**Description:** An office address. First choice for business related contacts during business hours.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="DIR">
+        <source>direct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="DIR@definition">
+        <source>**Description:** Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PUB">
+        <source>public</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PUB@definition">
+        <source>**Description:** Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="_PostalAddressUse">
+        <source>_PostalAddressUse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="_PostalAddressUse@definition">
+        <source>**Description:** Address uses that only apply to postal addresses, not telecommunication addresses.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PHYS">
+        <source>physical visit address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PHYS@definition">
+        <source>**Description:** Used primarily to visit an address.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PST">
+        <source>postal address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PST@definition">
+        <source>**Description:** Used to send mail.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="_TelecommunicationAddressUse">
+        <source>_TelecommunicationAddressUse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="_TelecommunicationAddressUse@definition">
+        <source>**Description:** Address uses that only apply to telecommunication addresses, not postal addresses.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="AS">
+        <source>answering service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="AS@definition">
+        <source>**Description:** An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="EC">
+        <source>emergency contact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="EC@definition">
+        <source>**Description:** A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="MC">
+        <source>mobile contact</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="MC@definition">
+        <source>**Description:** A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PG">
+        <source>pager</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="PG@definition">
+        <source>**Description:** A paging device suitable to solicit a callback or to leave a very short message.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!_GeneralAddressUse@definition">
+        <source>Description: Address uses that can apply to both postal and telecommunication addresses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!BAD@definition">
+        <source>Description: A flag indicating that the address is bad, in fact, useless.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!CONF@definition">
+        <source>Description: Indicates that the address is considered sensitive and should only be shared or published in accordance with organizational controls governing patient demographic information with increased sensitivity. Uses of Addresses.   Lloyd to supply more complete description.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!H@definition">
+        <source>Description: A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!HP@definition">
+        <source>Description: The primary home, to reach a person after business hours.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!HV@definition">
+        <source>Description: A vacation home, to reach a person while on vacation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!OLD@definition">
+        <source>This address is no longer in use.\r\n\n                        \n                           Usage Note: Address may also carry valid time ranges. This code is used to cover the situations where it is known that the address is no longer valid, but no particular time range for its use is known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!TMP@definition">
+        <source>Description: A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!WP@definition">
+        <source>Description: An office address. First choice for business related contacts during business hours.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!DIR@definition">
+        <source>Description: Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!PUB@definition">
+        <source>Description: Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!_PostalAddressUse@definition">
+        <source>Description: Address uses that only apply to postal addresses, not telecommunication addresses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!PHYS@definition">
+        <source>Description: Used primarily to visit an address.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!PST@definition">
+        <source>Description: Used to send mail.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!_TelecommunicationAddressUse@definition">
+        <source>Description: Address uses that only apply to telecommunication addresses, not postal addresses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!AS@definition">
+        <source>Description: An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!EC@definition">
+        <source>Description: A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!MC@definition">
+        <source>Description: A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AddressUse" resname="!!PG@definition">
+        <source>Description: A paging device suitable to solicit a callback or to leave a very short message.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

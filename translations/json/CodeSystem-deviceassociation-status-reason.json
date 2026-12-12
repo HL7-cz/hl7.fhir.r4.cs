@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-deviceassociation-status-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "lost-to-follow-up",
+      "source" : "Lost To Follow-Up",
+      "target" : ""
+    },
+    {
+      "id" : "lost-to-follow-up@definition",
+      "source" : "The relationship status changed because follow-up with the subject or responsible party was lost.",
+      "target" : ""
+    },
+    {
+      "id" : "record-archived",
+      "source" : "Record Archived",
+      "target" : ""
+    },
+    {
+      "id" : "record-archived@definition",
+      "source" : "The relationship status changed because the association record was archived.",
+      "target" : ""
+    },
+    {
+      "id" : "superseded",
+      "source" : "Superseded",
+      "target" : ""
+    },
+    {
+      "id" : "superseded@definition",
+      "source" : "The relationship status changed because the association was replaced by a newer association record.",
+      "target" : ""
+    },
+    {
+      "id" : "duplicate",
+      "source" : "Duplicate",
+      "target" : ""
+    },
+    {
+      "id" : "duplicate@definition",
+      "source" : "The relationship status changed because the association record was identified as a duplicate.",
+      "target" : ""
+    },
+    {
+      "id" : "patient-deceased",
+      "source" : "Patient Deceased",
+      "target" : ""
+    },
+    {
+      "id" : "patient-deceased@definition",
+      "source" : "The relationship status changed because the patient associated with the device is deceased.",
+      "target" : ""
+    },
+    {
+      "id" : "device-retired",
+      "source" : "Device Retired",
+      "target" : ""
+    },
+    {
+      "id" : "device-retired@definition",
+      "source" : "The relationship status changed because the device was retired from service.",
+      "target" : ""
+    },
+    {
+      "id" : "association-ended",
+      "source" : "Association Ended",
+      "target" : ""
+    },
+    {
+      "id" : "association-ended@definition",
+      "source" : "The relationship status changed because the association ended.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The reason for the relationship status is not known.",
+      "target" : ""
+    }]
+  }]
+}

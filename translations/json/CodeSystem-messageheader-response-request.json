@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-messageheader-response-request",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "always",
+      "source" : "Always",
+      "target" : ""
+    },
+    {
+      "id" : "always@definition",
+      "source" : "initiator expects a response for this message.",
+      "target" : ""
+    },
+    {
+      "id" : "on-error",
+      "source" : "Error/reject conditions only",
+      "target" : ""
+    },
+    {
+      "id" : "on-error@definition",
+      "source" : "initiator expects a response only if in error.",
+      "target" : ""
+    },
+    {
+      "id" : "never",
+      "source" : "Never",
+      "target" : ""
+    },
+    {
+      "id" : "never@definition",
+      "source" : "initiator does not expect a response.",
+      "target" : ""
+    },
+    {
+      "id" : "on-success",
+      "source" : "Successful completion only",
+      "target" : ""
+    },
+    {
+      "id" : "on-success@definition",
+      "source" : "initiator expects a response only if successful.",
+      "target" : ""
+    }]
+  }]
+}

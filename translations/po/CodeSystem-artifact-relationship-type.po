@@ -1,0 +1,391 @@
+
+# null
+#: documentation
+msgid "Documentation"
+msgstr ""
+
+# null
+#: documentation@definition
+msgid "Additional documentation for the knowledge resource. This would include additional      instructions on usage as well as additional information on clinical context or      appropriateness."
+msgstr ""
+
+# null
+#: justification
+msgid "Justification"
+msgstr ""
+
+# null
+#: justification@definition
+msgid "The target artifact is a summary of the justification for the knowledge resource      including supporting evidence, relevant guidelines, or other clinically important      information. This information is intended to provide a way to make the justification      for the knowledge resource available to the consumer of interventions or results      produced by the knowledge resource."
+msgstr ""
+
+# null
+#: citation
+msgid "Citation"
+msgstr ""
+
+# null
+#: citation@definition
+msgid "Bibliographic citation for papers, references, or other relevant material for the      knowledge resource. This is intended to allow for citation of related material,      but that was not necessarily specifically prepared in connection with this knowledge      resource."
+msgstr ""
+
+# null
+#: predecessor
+msgid "Predecessor"
+msgstr ""
+
+# null
+#: predecessor@definition
+msgid "The previous version of the knowledge artifact, used to establish an ordering of      versions of an artifact, independent of the status of each version."
+msgstr ""
+
+# null
+#: successor
+msgid "Successor"
+msgstr ""
+
+# null
+#: successor@definition
+msgid "The subsequent version of the knowledge artfact, used to establish an ordering      of versions of an artifact, independent of the status of each version."
+msgstr ""
+
+# null
+#: derived-from
+msgid "Derived From"
+msgstr ""
+
+# null
+#: derived-from@definition
+msgid "This artifact is derived from the target artifact. This is intended to capture      the relationship in which a particular knowledge resource is based on the content      of another artifact, but is modified to capture either a different set of overall      requirements, or a more specific set of requirements such as those involved in      a particular institution or clinical setting. The artifact may be derived from      one or more target artifacts."
+msgstr ""
+
+# null
+#: depends-on
+msgid "Depends On"
+msgstr ""
+
+# null
+#: depends-on@definition
+msgid "This artifact depends on the target artifact. There is a requirement to use the      target artifact in the creation or interpretation of this artifact."
+msgstr ""
+
+# null
+#: composed-of
+msgid "Composed Of"
+msgstr ""
+
+# null
+#: composed-of@definition
+msgid "This artifact incorposrates the target artifact."
+msgstr ""
+
+# null
+#: part-of
+msgid "Part Of"
+msgstr ""
+
+# null
+#: part-of@definition
+msgid "This artifact is a part of the target artifact. The target artifact is composed      of this artifact (and possibly other artifacts)."
+msgstr ""
+
+# null
+#: amends
+msgid "Amends"
+msgstr ""
+
+# null
+#: amends@definition
+msgid "This artifact amends or changes the target artifact. This artifact adds additional      information that is functionally expected to replace information in the target      artifact. This artifact replaces a part but not all of the target artifact."
+msgstr ""
+
+# null
+#: amended-with
+msgid "Amended With"
+msgstr ""
+
+# null
+#: amended-with@definition
+msgid "This artifact is amended with or changed by the target artifact. There is information      in this artifact that should be functionally replaced with information in the target      artifact."
+msgstr ""
+
+# null
+#: appends
+msgid "Appends"
+msgstr ""
+
+# null
+#: appends@definition
+msgid "This artifact adds additional information to the target artifact. The additional      information does not replace or change information in the target artifact."
+msgstr ""
+
+# null
+#: appended-with
+msgid "Appended With"
+msgstr ""
+
+# null
+#: appended-with@definition
+msgid "This artifact has additional information in the target artifact."
+msgstr ""
+
+# null
+#: cites
+msgid "Cites"
+msgstr ""
+
+# null
+#: cites@definition
+msgid "This artifact cites the target artifact. This may be a bibliographic citation for      papers, references, or other relevant material for the knowledge resource. This      is intended to allow for citation of related material, but that was not necessarily      specifically prepared in connection with this knowledge resource."
+msgstr ""
+
+# null
+#: cited-by
+msgid "Cited By"
+msgstr ""
+
+# null
+#: cited-by@definition
+msgid "This artifact is cited by the target artifact."
+msgstr ""
+
+# null
+#: comments-on
+msgid "Is Comment On"
+msgstr ""
+
+# null
+#: comments-on@definition
+msgid "This artifact contains comments about the target artifact."
+msgstr ""
+
+# null
+#: comment-in
+msgid "Has Comment In"
+msgstr ""
+
+# null
+#: comment-in@definition
+msgid "This artifact has comments about it in the target artifact.  The type of comments      may be expressed in the targetClassifier element such as reply, review, editorial,      feedback, solicited, unsolicited, structured, unstructured."
+msgstr ""
+
+# null
+#: contains
+msgid "Contains"
+msgstr ""
+
+# null
+#: contains@definition
+msgid "This artifact is a container in which the target artifact is contained. A container      is a data structure whose instances are collections of other objects. (A database      contains the dataset.)."
+msgstr ""
+
+# null
+#: contained-in
+msgid "Contained In"
+msgstr ""
+
+# null
+#: contained-in@definition
+msgid "This artifact is contained in the target artifact. The target artifact is a data      structure whose instances are collections of other objects."
+msgstr ""
+
+# null
+#: corrects
+msgid "Corrects"
+msgstr ""
+
+# null
+#: corrects@definition
+msgid "This artifact identifies errors and replacement content for the target artifact."
+msgstr ""
+
+# null
+#: correction-in
+msgid "Correction In"
+msgstr ""
+
+# null
+#: correction-in@definition
+msgid "This artifact has corrections to it in the target artifact. The target artifact      identifies errors and replacement content for this artifact."
+msgstr ""
+
+# null
+#: replaces
+msgid "Replaces"
+msgstr ""
+
+# null
+#: replaces@definition
+msgid "This artifact replaces or supersedes the target artifact. The target artifact may      be considered deprecated."
+msgstr ""
+
+# null
+#: replaced-with
+msgid "Replaced With"
+msgstr ""
+
+# null
+#: replaced-with@definition
+msgid "This artifact is replaced with or superseded by the target artifact. This artifact      may be considered deprecated."
+msgstr ""
+
+# null
+#: retracts
+msgid "Retracts"
+msgstr ""
+
+# null
+#: retracts@definition
+msgid "This artifact retracts the target artifact. The content that was published in the      target artifact should be considered removed from publication and should no longer      be considered part of the public record."
+msgstr ""
+
+# null
+#: retracted-by
+msgid "Retracted By"
+msgstr ""
+
+# null
+#: retracted-by@definition
+msgid "This artifact is retracted by the target artifact. The content that was published      in this artifact should be considered removed from publication and should no longer      be considered part of the public record."
+msgstr ""
+
+# null
+#: signs
+msgid "Signs"
+msgstr ""
+
+# null
+#: signs@definition
+msgid "This artifact is a signature of the target artifact."
+msgstr ""
+
+# null
+#: similar-to
+msgid "Similar To"
+msgstr ""
+
+# null
+#: similar-to@definition
+msgid "This artifact has characteristics in common with the target artifact. This relationship      may be used in systems to “deduplicate” knowledge artifacts from different sources,      or in systems to show “similar items”."
+msgstr ""
+
+# null
+#: supports
+msgid "Supports"
+msgstr ""
+
+# null
+#: supports@definition
+msgid "This artifact provides documentation or other support for the target artifact. This could      include additional instructions on usage as well as additional information on clinical      context or appropriateness."
+msgstr ""
+
+# null
+#: supported-with
+msgid "Supported With"
+msgstr ""
+
+# null
+#: supported-with@definition
+msgid "The target artifact contains additional information related to the knowledge artifact. This may include an associated dataset or additional information that describes, explains, or instructs regarding the knowledge artifact content or its application."
+msgstr ""
+
+# null
+#: transforms
+msgid "Transforms"
+msgstr ""
+
+# null
+#: transforms@definition
+msgid "This artifact was generated by transforming the target artifact (e.g., format or      language conversion). This is intended to capture the relationship in which a particular      knowledge resource is based on the content of another artifact, but changes are      only apparent in form and there is only one target artifact with the “transforms”      relationship type."
+msgstr ""
+
+# null
+#: transformed-into
+msgid "Transformed Into"
+msgstr ""
+
+# null
+#: transformed-into@definition
+msgid "This artifact was transformed into the target artifact (e.g., by format or language      conversion)."
+msgstr ""
+
+# null
+#: transformed-with
+msgid "Transformed With"
+msgstr ""
+
+# null
+#: transformed-with@definition
+msgid "This artifact was generated by transforming a related artifact (e.g., format or      language conversion), noted separately with the “transforms” relationship type.      This transformation used the target artifact to inform the transformation. The      target artifact may be a conversion script or translation guide."
+msgstr ""
+
+# null
+#: documents
+msgid "Documents"
+msgstr ""
+
+# null
+#: documents@definition
+msgid "This artifact provides additional documentation for the target artifact. This could      include additional instructions on usage as well as additional information on clinical      context or appropriateness."
+msgstr ""
+
+# null
+#: specification-of
+msgid "Specification Of"
+msgstr ""
+
+# null
+#: specification-of@definition
+msgid "The target artifact is a precise description of a concept in this artifact. This      may be used when the RelatedArtifact datatype is used in elements contained in      this artifact."
+msgstr ""
+
+# null
+#: created-with
+msgid "Created With"
+msgstr ""
+
+# null
+#: created-with@definition
+msgid "This artifact was created with the target artifact. The target artifact is a tool      or support material used in the creation of the artifact, and not content that      the artifact was derived from."
+msgstr ""
+
+# null
+#: cite-as
+msgid "Cite As"
+msgstr ""
+
+# null
+#: cite-as@definition
+msgid "The related artifact is the citation for this artifact."
+msgstr ""
+
+# null
+#: reprint
+msgid "Reprint"
+msgstr ""
+
+# null
+#: reprint@definition
+msgid "A copy of the artifact in a publication with a different artifact identifier."
+msgstr ""
+
+# null
+#: reprint-of
+msgid "Reprint Of"
+msgstr ""
+
+# null
+#: reprint-of@definition
+msgid "The original version of record for which the current artifact is a copy."
+msgstr ""
+
+# null
+#: summarizes
+msgid "Summarizes"
+msgstr ""
+
+# null
+#: summarizes@definition
+msgid "This document summarizes the content from the (source) target document."
+msgstr ""
+

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v2-0121",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "E",
+      "source" : "Report exceptions only",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Report exceptions only",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Same as E, also Replacement and Parent-Child",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Report exceptions, replacement and parent-child",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "Same as R, also other associated segments",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Report exceptions, replacement, parent-child and other associated segments",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Same as D, plus confirmations explicitly",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Report exceptions, replacement, parent-child, other associated segments and explicit confirmations",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Only the MSA segment is returned",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Only the MSA segment is returned",
+      "target" : null
+    }]
+  }]
+}

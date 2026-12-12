@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-list-order",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "user",
+      "source" : "Sorted by User",
+      "target" : ""
+    },
+    {
+      "id" : "user@definition",
+      "source" : "The list was sorted by a user. The criteria the user used are not specified.",
+      "target" : ""
+    },
+    {
+      "id" : "system",
+      "source" : "Sorted by System",
+      "target" : ""
+    },
+    {
+      "id" : "system@definition",
+      "source" : "The list was sorted by the system. The criteria the user used are not specified; define additional codes to specify a particular order (or use other defined codes).",
+      "target" : ""
+    },
+    {
+      "id" : "event-date",
+      "source" : "Sorted by Event Date",
+      "target" : ""
+    },
+    {
+      "id" : "event-date@definition",
+      "source" : "The list is sorted by the data of the event. This can be used when the list has items which are dates with past or future events.",
+      "target" : ""
+    },
+    {
+      "id" : "entry-date",
+      "source" : "Sorted by Item Date",
+      "target" : ""
+    },
+    {
+      "id" : "entry-date@definition",
+      "source" : "The list is sorted by the date the item was added to the list. Note that the date added to the list is not explicit in the list itself.",
+      "target" : ""
+    },
+    {
+      "id" : "priority",
+      "source" : "Sorted by Priority",
+      "target" : ""
+    },
+    {
+      "id" : "priority@definition",
+      "source" : "The list is sorted by priority. The exact method in which priority has been determined is not specified.",
+      "target" : ""
+    },
+    {
+      "id" : "alphabetic",
+      "source" : "Sorted Alphabetically",
+      "target" : ""
+    },
+    {
+      "id" : "alphabetic@definition",
+      "source" : "The list is sorted alphabetically by an unspecified property of the items in the list.",
+      "target" : ""
+    },
+    {
+      "id" : "category",
+      "source" : "Sorted by Category",
+      "target" : ""
+    },
+    {
+      "id" : "category@definition",
+      "source" : "The list is sorted categorically by an unspecified property of the items in the list.",
+      "target" : ""
+    },
+    {
+      "id" : "patient",
+      "source" : "Sorted by Patient",
+      "target" : ""
+    },
+    {
+      "id" : "patient@definition",
+      "source" : "The list is sorted by patient, with items for each patient grouped together.",
+      "target" : ""
+    },
+    {
+      "id" : "publication-date",
+      "source" : "Sorted by Publication Date",
+      "target" : null
+    },
+    {
+      "id" : "publication-date@definition",
+      "source" : "The list is sorted by the date the item was published or made publicly available. This is distinct from when an event occurred (event-date) or when the item was added to the list (entry-date).",
+      "target" : null
+    }]
+  }]
+}

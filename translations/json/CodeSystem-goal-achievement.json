@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-goal-achievement",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The goal is being sought but has not yet been reached. (Also applies if the goal was reached in the past but there has been regression and the goal is again being sought).",
+      "target" : ""
+    },
+    {
+      "id" : "improving",
+      "source" : "Improving",
+      "target" : ""
+    },
+    {
+      "id" : "improving@definition",
+      "source" : "The goal is being sought, and is progressing.",
+      "target" : ""
+    },
+    {
+      "id" : "worsening",
+      "source" : "Worsening",
+      "target" : ""
+    },
+    {
+      "id" : "worsening@definition",
+      "source" : "The goal is being sought, but is regressing.",
+      "target" : ""
+    },
+    {
+      "id" : "no-change",
+      "source" : "No Change",
+      "target" : ""
+    },
+    {
+      "id" : "no-change@definition",
+      "source" : "The goal is being sought, but the trend is flat.",
+      "target" : ""
+    },
+    {
+      "id" : "achieved",
+      "source" : "Achieved",
+      "target" : ""
+    },
+    {
+      "id" : "achieved@definition",
+      "source" : "The goal has been met.",
+      "target" : ""
+    },
+    {
+      "id" : "sustaining",
+      "source" : "Sustaining",
+      "target" : ""
+    },
+    {
+      "id" : "sustaining@definition",
+      "source" : "The goal has been met, but ongoing activity is needed to sustain the goal objective.",
+      "target" : ""
+    },
+    {
+      "id" : "not-achieved",
+      "source" : "Not Achieved",
+      "target" : ""
+    },
+    {
+      "id" : "not-achieved@definition",
+      "source" : "The goal has not been met and there might or might not have been progress towards target.",
+      "target" : ""
+    },
+    {
+      "id" : "no-progress",
+      "source" : "No Progress",
+      "target" : ""
+    },
+    {
+      "id" : "no-progress@definition",
+      "source" : "The goal has not been met and little to no progress towards target.",
+      "target" : ""
+    },
+    {
+      "id" : "not-attainable",
+      "source" : "Not Attainable",
+      "target" : ""
+    },
+    {
+      "id" : "not-attainable@definition",
+      "source" : "The goal is not possible to be met.",
+      "target" : ""
+    }]
+  }]
+}

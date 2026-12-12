@@ -1,0 +1,105 @@
+{
+  "id" : "CodeSystem-v3-CodingRationale",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "O",
+      "source" : "originally produced code",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "original" : "Description: Originally produced code.",
+      "source" : "**Description:** Originally produced code.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OR",
+      "source" : "original and required",
+      "target" : ""
+    },
+    {
+      "id" : "OR@definition",
+      "source" : "Originally produced code, required by the specification describing the use of the coded concept.",
+      "target" : ""
+    },
+    {
+      "id" : "P",
+      "source" : "post-coded",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "original" : "Description: Post-coded from free text source</description>",
+      "source" : "**Description:** Post-coded from free text source</description>",
+      "target" : "!!"
+    },
+    {
+      "id" : "PR",
+      "source" : "post-coded and required",
+      "target" : ""
+    },
+    {
+      "id" : "PR@definition",
+      "source" : "Post-coded from free text source, required by the specification describing the use of the coded concept.",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "required",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "original" : "Description: Required standard code for HL7.",
+      "source" : "**Description:** Required standard code for HL7.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HL7",
+      "source" : "HL7 Specified or Mandated",
+      "target" : ""
+    },
+    {
+      "id" : "HL7@definition",
+      "source" : "HL7 Specified or Mandated",
+      "target" : ""
+    },
+    {
+      "id" : "SH",
+      "source" : "Both HL7 mandated and the original code",
+      "target" : ""
+    },
+    {
+      "id" : "SH@definition",
+      "source" : "Both HL7 mandated and the original code (precoordination)",
+      "target" : ""
+    },
+    {
+      "id" : "SRC",
+      "source" : "Source (or original) code",
+      "target" : ""
+    },
+    {
+      "id" : "SRC@definition",
+      "source" : "Source (or original) code",
+      "target" : ""
+    },
+    {
+      "id" : "!!O@definition",
+      "source" : "Description: Originally produced code.",
+      "target" : ""
+    },
+    {
+      "id" : "!!P@definition",
+      "source" : "Description: Post-coded from free text source</description>",
+      "target" : ""
+    },
+    {
+      "id" : "!!R@definition",
+      "source" : "Description: Required standard code for HL7.",
+      "target" : ""
+    }]
+  }]
+}

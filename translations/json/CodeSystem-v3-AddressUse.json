@@ -1,0 +1,312 @@
+{
+  "id" : "CodeSystem-v3-AddressUse",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_GeneralAddressUse",
+      "source" : "_GeneralAddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "_GeneralAddressUse@definition",
+      "original" : "Description: Address uses that can apply to both postal and telecommunication addresses.",
+      "source" : "**Description:** Address uses that can apply to both postal and telecommunication addresses.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BAD",
+      "source" : "bad address",
+      "target" : ""
+    },
+    {
+      "id" : "BAD@definition",
+      "original" : "Description: A flag indicating that the address is bad, in fact, useless.",
+      "source" : "**Description:** A flag indicating that the address is bad, in fact, useless.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CONF",
+      "source" : "confidential address",
+      "target" : ""
+    },
+    {
+      "id" : "CONF@definition",
+      "original" : "Description: Indicates that the address is considered sensitive and should only be shared or published in accordance with organizational controls governing patient demographic information with increased sensitivity. Uses of Addresses.   Lloyd to supply more complete description.",
+      "source" : "**Description:** Indicates that the address is considered sensitive and should only be shared or published in accordance with organizational controls governing patient demographic information with increased sensitivity. Uses of Addresses. Lloyd to supply more complete description.",
+      "target" : "!!"
+    },
+    {
+      "id" : "H",
+      "source" : "home address",
+      "target" : ""
+    },
+    {
+      "id" : "H@definition",
+      "original" : "Description: A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.",
+      "source" : "**Description:** A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HP",
+      "source" : "primary home",
+      "target" : ""
+    },
+    {
+      "id" : "HP@definition",
+      "original" : "Description: The primary home, to reach a person after business hours.",
+      "source" : "**Description:** The primary home, to reach a person after business hours.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HV",
+      "source" : "vacation home",
+      "target" : ""
+    },
+    {
+      "id" : "HV@definition",
+      "original" : "Description: A vacation home, to reach a person while on vacation.",
+      "source" : "**Description:** A vacation home, to reach a person while on vacation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OLD",
+      "source" : "no longer in use",
+      "target" : ""
+    },
+    {
+      "id" : "OLD@definition",
+      "original" : "This address is no longer in use.\\r\\n\\n                        \\n                           Usage Note: Address may also carry valid time ranges. This code is used to cover the situations where it is known that the address is no longer valid, but no particular time range for its use is known.",
+      "source" : "This address is no longer in use.\r\n\r\n*Usage Note:* Address may also carry valid time ranges. This code is used to cover the situations where it is known that the address is no longer valid, but no particular time range for its use is known.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TMP",
+      "source" : "temporary address",
+      "target" : ""
+    },
+    {
+      "id" : "TMP@definition",
+      "original" : "Description: A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.",
+      "source" : "**Description:** A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "WP",
+      "source" : "work place",
+      "target" : ""
+    },
+    {
+      "id" : "WP@definition",
+      "original" : "Description: An office address. First choice for business related contacts during business hours.",
+      "source" : "**Description:** An office address. First choice for business related contacts during business hours.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DIR",
+      "source" : "direct",
+      "target" : ""
+    },
+    {
+      "id" : "DIR@definition",
+      "original" : "Description: Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.",
+      "source" : "**Description:** Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PUB",
+      "source" : "public",
+      "target" : ""
+    },
+    {
+      "id" : "PUB@definition",
+      "original" : "Description: Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.",
+      "source" : "**Description:** Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_PostalAddressUse",
+      "source" : "_PostalAddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "_PostalAddressUse@definition",
+      "original" : "Description: Address uses that only apply to postal addresses, not telecommunication addresses.",
+      "source" : "**Description:** Address uses that only apply to postal addresses, not telecommunication addresses.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PHYS",
+      "source" : "physical visit address",
+      "target" : ""
+    },
+    {
+      "id" : "PHYS@definition",
+      "original" : "Description: Used primarily to visit an address.",
+      "source" : "**Description:** Used primarily to visit an address.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PST",
+      "source" : "postal address",
+      "target" : ""
+    },
+    {
+      "id" : "PST@definition",
+      "original" : "Description: Used to send mail.",
+      "source" : "**Description:** Used to send mail.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_TelecommunicationAddressUse",
+      "source" : "_TelecommunicationAddressUse",
+      "target" : ""
+    },
+    {
+      "id" : "_TelecommunicationAddressUse@definition",
+      "original" : "Description: Address uses that only apply to telecommunication addresses, not postal addresses.",
+      "source" : "**Description:** Address uses that only apply to telecommunication addresses, not postal addresses.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AS",
+      "source" : "answering service",
+      "target" : ""
+    },
+    {
+      "id" : "AS@definition",
+      "original" : "Description: An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.",
+      "source" : "**Description:** An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EC",
+      "source" : "emergency contact",
+      "target" : ""
+    },
+    {
+      "id" : "EC@definition",
+      "original" : "Description: A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.",
+      "source" : "**Description:** A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MC",
+      "original" : "mobile contact)",
+      "source" : "mobile contact",
+      "target" : "!!"
+    },
+    {
+      "id" : "MC@definition",
+      "original" : "Description: A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.",
+      "source" : "**Description:** A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PG",
+      "source" : "pager",
+      "target" : ""
+    },
+    {
+      "id" : "PG@definition",
+      "original" : "Description: A paging device suitable to solicit a callback or to leave a very short message.",
+      "source" : "**Description:** A paging device suitable to solicit a callback or to leave a very short message.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!_GeneralAddressUse@definition",
+      "source" : "Description: Address uses that can apply to both postal and telecommunication addresses.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BAD@definition",
+      "source" : "Description: A flag indicating that the address is bad, in fact, useless.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONF@definition",
+      "source" : "Description: Indicates that the address is considered sensitive and should only be shared or published in accordance with organizational controls governing patient demographic information with increased sensitivity. Uses of Addresses.   Lloyd to supply more complete description.",
+      "target" : ""
+    },
+    {
+      "id" : "!!H@definition",
+      "source" : "Description: A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HP@definition",
+      "source" : "Description: The primary home, to reach a person after business hours.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HV@definition",
+      "source" : "Description: A vacation home, to reach a person while on vacation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OLD@definition",
+      "source" : "This address is no longer in use.\\r\\n\\n                        \\n                           Usage Note: Address may also carry valid time ranges. This code is used to cover the situations where it is known that the address is no longer valid, but no particular time range for its use is known.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TMP@definition",
+      "source" : "Description: A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WP@definition",
+      "source" : "Description: An office address. First choice for business related contacts during business hours.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DIR@definition",
+      "source" : "Description: Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PUB@definition",
+      "source" : "Description: Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_PostalAddressUse@definition",
+      "source" : "Description: Address uses that only apply to postal addresses, not telecommunication addresses.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PHYS@definition",
+      "source" : "Description: Used primarily to visit an address.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PST@definition",
+      "source" : "Description: Used to send mail.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_TelecommunicationAddressUse@definition",
+      "source" : "Description: Address uses that only apply to telecommunication addresses, not postal addresses.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AS@definition",
+      "source" : "Description: An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EC@definition",
+      "source" : "Description: A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MC@definition",
+      "source" : "Description: A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PG@definition",
+      "source" : "Description: A paging device suitable to solicit a callback or to leave a very short message.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-cited-medium",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "internet",
+      "source" : "Internet",
+      "target" : ""
+    },
+    {
+      "id" : "internet@definition",
+      "source" : "Online publication in a periodic release. Used to match NLM JournalIssue CitedMedium code for online version.",
+      "target" : ""
+    },
+    {
+      "id" : "print",
+      "source" : "Print",
+      "target" : ""
+    },
+    {
+      "id" : "print@definition",
+      "source" : "Print publication in a periodic release. Used to match NLM JournalIssue CitedMedium code for print version.",
+      "target" : ""
+    },
+    {
+      "id" : "offline-digital-storage",
+      "source" : "Offline Digital Storage",
+      "target" : ""
+    },
+    {
+      "id" : "offline-digital-storage@definition",
+      "source" : "Publication in a physical device for electronic data storage, organized in issues for periodic release.",
+      "target" : ""
+    },
+    {
+      "id" : "internet-without-issue",
+      "source" : "Internet without issue",
+      "target" : ""
+    },
+    {
+      "id" : "internet-without-issue@definition",
+      "source" : "Online publication without any periodic release. Used for article specific publication date which could be the same as or different from journal issue publication date.",
+      "target" : ""
+    },
+    {
+      "id" : "print-without-issue",
+      "source" : "Print without issue",
+      "target" : ""
+    },
+    {
+      "id" : "print-without-issue@definition",
+      "source" : "Print publication without any periodic release.",
+      "target" : ""
+    },
+    {
+      "id" : "offline-digital-storage-without-issue",
+      "source" : "Offline Digital Storage without issue",
+      "target" : ""
+    },
+    {
+      "id" : "offline-digital-storage-without-issue@definition",
+      "source" : "Publication in a physical device for electronic data storage, without any periodic release.",
+      "target" : ""
+    }]
+  }]
+}

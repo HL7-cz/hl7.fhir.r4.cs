@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: active
+msgctxt "active"
+msgid "Active"
+msgstr ""
+
+#: active@definition
+msgctxt "active@definition"
+msgid "The medication is still being taken."
+msgstr ""
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr ""
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "The medication is no longer being taken."
+msgstr ""
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr ""
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "Some of the actions that are implied by the medication statement may have occurred.  For example, the patient may have taken some of the medication.  Clinical decision support systems should take this status into account."
+msgstr ""
+
+#: intended
+msgctxt "intended"
+msgid "Intended"
+msgstr ""
+
+#: intended@definition
+msgctxt "intended@definition"
+msgid "The medication may be taken at some time in the future."
+msgstr ""
+
+#: stopped
+msgctxt "stopped"
+msgid "Stopped"
+msgstr ""
+
+#: stopped@definition
+msgctxt "stopped@definition"
+msgid "Actions implied by the statement have been permanently halted, before all of them occurred. This should not be used if the statement was entered in error."
+msgstr ""
+
+#: on-hold
+msgctxt "on-hold"
+msgid "On Hold"
+msgstr ""
+
+#: on-hold@definition
+msgctxt "on-hold@definition"
+msgid "Actions implied by the statement have been temporarily halted, but are expected to continue later. May also be called 'suspended'."
+msgstr ""
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr ""
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The state of the medication use is not currently known."
+msgstr ""
+
+#: not-taken
+msgctxt "not-taken"
+msgid "Not Taken"
+msgstr ""
+
+#: not-taken@definition
+msgctxt "not-taken@definition"
+msgid "The medication was not consumed by the patient"
+msgstr ""

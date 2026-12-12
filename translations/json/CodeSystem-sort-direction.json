@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-sort-direction",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ascending",
+      "source" : "Ascending",
+      "target" : ""
+    },
+    {
+      "id" : "ascending@definition",
+      "source" : "Sort by the value ascending, so that lower values appear first.",
+      "target" : ""
+    },
+    {
+      "id" : "descending",
+      "source" : "Descending",
+      "target" : ""
+    },
+    {
+      "id" : "descending@definition",
+      "source" : "Sort by the value descending, so that lower values appear last.",
+      "target" : ""
+    }]
+  }]
+}

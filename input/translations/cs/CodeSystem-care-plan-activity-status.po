@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: not-started
+msgctxt "not-started"
+msgid "Not Started"
+msgstr "nezahájeno"
+
+#: not-started@definition
+msgctxt "not-started@definition"
+msgid "Care plan activity is planned but no action has yet been taken."
+msgstr "Činnost v rámci plánu péče je plánována, ale dosud nebyly podniknuty žádné kroky k jejímu provedení."
+
+#: scheduled
+msgctxt "scheduled"
+msgid "Scheduled"
+msgstr "termín stanoven"
+
+#: scheduled@definition
+msgctxt "scheduled@definition"
+msgid "Appointment or other booking has occurred but activity has not yet begun."
+msgstr "Byl sjednán termín návštěvy nebo provedena jiná rezervace, ale činnost dosud nezačala."
+
+#: in-progress
+msgctxt "in-progress"
+msgid "In Progress"
+msgstr "probíhá"
+
+#: in-progress@definition
+msgctxt "in-progress@definition"
+msgid "Care plan activity has been started but is not yet complete."
+msgstr "Činnost v rámci plánu péče byla zahájena, ale dosud není dokončena."
+
+#: on-hold
+msgctxt "on-hold"
+msgid "On Hold"
+msgstr "přerušeno"
+
+#: on-hold@definition
+msgctxt "on-hold@definition"
+msgid "Care plan activity was started but has temporarily ceased with an expectation of resumption at a future time."
+msgstr "Činnost v rámci plánu péče byla zahájena, ale byla dočasně přerušena s očekáváním jejího pozdějšího obnovení."
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr "dokončeno"
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "Care plan activity has been completed (more or less) as planned."
+msgstr "Činnost v rámci plánu péče byla dokončena víceméně podle plánu."
+
+#: cancelled
+msgctxt "cancelled"
+msgid "Cancelled"
+msgstr "zrušeno"
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The planned care plan activity has been withdrawn."
+msgstr "Plánovaná činnost v rámci plánu péče byla zrušena."
+
+#: stopped
+msgctxt "stopped"
+msgid "Stopped"
+msgstr "předčasně ukončeno"
+
+#: stopped@definition
+msgctxt "stopped@definition"
+msgid "The planned care plan activity has been ended prior to completion after the activity was started."
+msgstr "Činnost v rámci plánu péče byla po zahájení ukončena před svým dokončením."
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr "neznámý"
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The current state of the care plan activity is not known.  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, but the authoring/source system does not know which one."
+msgstr "Aktuální stav činnosti v rámci plánu péče není znám. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který."
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr "zadáno chybně"
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "Care plan activity was entered in error and voided."
+msgstr "Činnost v rámci plánu péče byla zadána chybně a záznam o ní byl zneplatněn."

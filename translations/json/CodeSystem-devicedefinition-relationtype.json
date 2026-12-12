@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-devicedefinition-relationtype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "gateway",
+      "source" : "Gateway",
+      "target" : ""
+    },
+    {
+      "id" : "gateway@definition",
+      "source" : "Gateway.",
+      "target" : ""
+    },
+    {
+      "id" : "replaces",
+      "source" : "Replaces",
+      "target" : ""
+    },
+    {
+      "id" : "replaces@definition",
+      "source" : "The current device replaces the linked device.",
+      "target" : ""
+    },
+    {
+      "id" : "previous",
+      "source" : "Previous",
+      "target" : ""
+    },
+    {
+      "id" : "previous@definition",
+      "source" : "The current device is a previous device and has been replaced by the linked device.",
+      "target" : ""
+    }]
+  }]
+}

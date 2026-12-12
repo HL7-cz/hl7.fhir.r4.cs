@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-measure-aggregate-method" original="Resource CodeSystem-measure-aggregate-method" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="sum">
+        <source>Sum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="sum@definition">
+        <source>The measure score is determined by adding together the observations derived from      the measure population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="average">
+        <source>Average</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="average@definition">
+        <source>The measure score is determined by taking the average of the observations derived      from the measure population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="median">
+        <source>Median</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="median@definition">
+        <source>The measure score is determined by taking the median of the observations derived      from the measure population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="minimum">
+        <source>Minimum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="minimum@definition">
+        <source>The measure score is determined by taking the minimum of the observations derived      from the measure population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="maximum">
+        <source>Maximum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="maximum@definition">
+        <source>The measure score is determined by taking the maximum of the observations derived      from the measure population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="count">
+        <source>Count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-aggregate-method" resname="count@definition">
+        <source>The measure score is determined as the number of observations derived from the      measure population.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

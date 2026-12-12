@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-eligibilityrequest-purpose",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "auth-requirements",
+      "source" : "Coverage auth-requirements",
+      "target" : ""
+    },
+    {
+      "id" : "auth-requirements@definition",
+      "source" : "The prior authorization requirements for the listed, or discovered if specified, converages for the categories of service and/or specifed biling codes are requested.",
+      "target" : ""
+    },
+    {
+      "id" : "benefits",
+      "source" : "Coverage benefits",
+      "target" : ""
+    },
+    {
+      "id" : "benefits@definition",
+      "source" : "The plan benefits and optionally benefits consumed  for the listed, or discovered if specified, converages are requested.",
+      "target" : ""
+    },
+    {
+      "id" : "discovery",
+      "source" : "Coverage Discovery",
+      "target" : ""
+    },
+    {
+      "id" : "discovery@definition",
+      "source" : "The insurer is requested to report on any coverages which they are aware of in addition to any specifed.",
+      "target" : ""
+    },
+    {
+      "id" : "validation",
+      "source" : "Coverage Validation",
+      "target" : ""
+    },
+    {
+      "id" : "validation@definition",
+      "source" : "A check that the specified coverages are in-force is requested.",
+      "target" : ""
+    }]
+  }]
+}

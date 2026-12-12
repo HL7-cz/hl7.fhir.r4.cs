@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-device-statement-status" original="Resource CodeSystem-device-statement-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-device-statement-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="active@definition">
+        <source>The device is still being used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="completed@definition">
+        <source>The device is no longer being used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="entered-in-error@definition">
+        <source>The statement was recorded incorrectly.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="intended">
+        <source>Intended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="intended@definition">
+        <source>The device may be used at some time in the future.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="stopped">
+        <source>Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="stopped@definition">
+        <source>Actions implied by the statement have been permanently halted, before all of them occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-statement-status" resname="on-hold@definition">
+        <source>Actions implied by the statement have been temporarily halted, but are expected to continue later. May also be called &quot;suspended&quot;.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

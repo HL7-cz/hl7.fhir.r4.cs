@@ -1,0 +1,311 @@
+
+# null
+#: OPERATE
+msgid "operate"
+msgstr ""
+
+# null (!!when last translated was: Description:Act on an object or objects.)
+#: OPERATE@definition
+msgid "Act on an object or objects."
+msgstr "!!"
+
+# null
+#: CREATE
+msgid "create"
+msgstr ""
+
+# null (!!when last translated was: Description:Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: CREATE@definition
+msgid "Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: DELETE
+msgid "delete"
+msgstr ""
+
+# null (!!when last translated was: Description:Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.)
+#: DELETE@definition
+msgid "Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr "!!"
+
+# null
+#: EXECUTE
+msgid "execute"
+msgstr ""
+
+# null (!!when last translated was: Description:Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.)
+#: EXECUTE@definition
+msgid "Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr "!!"
+
+# null
+#: READ
+msgid "read"
+msgstr ""
+
+# null (!!when last translated was: Description:Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.)
+#: READ@definition
+msgid "Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr "!!"
+
+# null
+#: UPDATE
+msgid "revise"
+msgstr ""
+
+# null (!!when last translated was: Definition:Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.)
+#: UPDATE@definition
+msgid "Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr "!!"
+
+# null
+#: APPEND
+msgid "append"
+msgstr ""
+
+# null (!!when last translated was: Description:Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.)
+#: APPEND@definition
+msgid "Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr "!!"
+
+# null
+#: MODIFYSTATUS
+msgid "modify status"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act.)
+#: MODIFYSTATUS@definition
+msgid "Change the status of an object representing an Act."
+msgstr "!!"
+
+# null
+#: ABORT
+msgid "abort"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "aborted", i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: ABORT@definition
+msgid "Change the status of an object representing an Act to \"aborted\", i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: ACTIVATE
+msgid "activate"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "active", i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: ACTIVATE@definition
+msgid "Change the status of an object representing an Act to \"active\", i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: CANCEL
+msgid "cancel"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "cancelled", i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: CANCEL@definition
+msgid "Change the status of an object representing an Act to \"cancelled\", i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: COMPLETE
+msgid "complete"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "completed", i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: COMPLETE@definition
+msgid "Change the status of an object representing an Act to \"completed\", i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: HOLD
+msgid "hold"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "held", i.e., put aside an Act that is still in preparatory stages.  No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: HOLD@definition
+msgid "Change the status of an object representing an Act to \"held\", i.e., put aside an Act that is still in preparatory stages. No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: JUMP
+msgid "jump"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: JUMP@definition
+msgid "Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: NULLIFY
+msgid "nullify"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "nullified", i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: NULLIFY@definition
+msgid "Change the status of an object representing an Act to \"nullified\", i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: OBSOLETE
+msgid "obsolete"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act to "obsolete" when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: OBSOLETE@definition
+msgid "Change the status of an object representing an Act to \"obsolete\" when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: DEPRECATE
+msgid "deprecate"
+msgstr ""
+
+# null
+#: DEPRECATE@definition
+msgid "Fundamental operation in HL7 Standards Governance that results only in the addition of deprecation information to an object already in existence without changing the status of the object.  Operation used internally in the maintenance and recordkeeping of HL7 terminology and standards artifacts."
+msgstr ""
+
+# null
+#: REACTIVATE
+msgid "reactivate"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of a formerly active object representing an Act to "active", i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: REACTIVATE@definition
+msgid "Change the status of a formerly active object representing an Act to \"active\", i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: RELEASE
+msgid "release"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of an object representing an Act so it is no longer "held", i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: RELEASE@definition
+msgid "Change the status of an object representing an Act so it is no longer \"held\", i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: RESUME
+msgid "resume"
+msgstr ""
+
+# null (!!when last translated was: Description:Change the status of a suspended object representing an Act to "active", i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.)
+#: RESUME@definition
+msgid "Change the status of a suspended object representing an Act to \"active\", i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr "!!"
+
+# null
+#: SUSPEND
+msgid "suspend"
+msgstr ""
+
+# null (!!when last translated was: Definition:Change the status of an object representing an Act to suspended, i.e., so it is temporarily not in service.)
+#: SUSPEND@definition
+msgid "Change the status of an object representing an Act to **suspended**, i.e., so it is temporarily not in service."
+msgstr "!!"
+
+# null
+#: !!OPERATE@definition
+msgid "Description:Act on an object or objects."
+msgstr ""
+
+# null
+#: !!CREATE@definition
+msgid "Description:Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!DELETE@definition
+msgid "Description:Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr ""
+
+# null
+#: !!EXECUTE@definition
+msgid "Description:Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr ""
+
+# null
+#: !!READ@definition
+msgid "Description:Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr ""
+
+# null
+#: !!UPDATE@definition
+msgid "Definition:Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr ""
+
+# null
+#: !!APPEND@definition
+msgid "Description:Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface."
+msgstr ""
+
+# null
+#: !!MODIFYSTATUS@definition
+msgid "Description:Change the status of an object representing an Act."
+msgstr ""
+
+# null
+#: !!ABORT@definition
+msgid "Description:Change the status of an object representing an Act to \"aborted\", i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!ACTIVATE@definition
+msgid "Description:Change the status of an object representing an Act to \"active\", i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!CANCEL@definition
+msgid "Description:Change the status of an object representing an Act to \"cancelled\", i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!COMPLETE@definition
+msgid "Description:Change the status of an object representing an Act to \"completed\", i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!HOLD@definition
+msgid "Description:Change the status of an object representing an Act to \"held\", i.e., put aside an Act that is still in preparatory stages.  No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!JUMP@definition
+msgid "Description:Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!NULLIFY@definition
+msgid "Description:Change the status of an object representing an Act to \"nullified\", i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!OBSOLETE@definition
+msgid "Description:Change the status of an object representing an Act to \"obsolete\" when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!REACTIVATE@definition
+msgid "Description:Change the status of a formerly active object representing an Act to \"active\", i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!RELEASE@definition
+msgid "Description:Change the status of an object representing an Act so it is no longer \"held\", i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!RESUME@definition
+msgid "Description:Change the status of a suspended object representing an Act to \"active\", i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model."
+msgstr ""
+
+# null
+#: !!SUSPEND@definition
+msgid "Definition:Change the status of an object representing an Act to suspended, i.e., so it is temporarily not in service."
+msgstr ""
+

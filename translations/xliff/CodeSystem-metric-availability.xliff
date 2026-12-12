@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-metric-availability" original="Resource CodeSystem-metric-availability" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-metric-availability" resname="intr">
+        <source>Intermittent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-availability" resname="intr@definition">
+        <source>Stopping or ceasing for a time; alternately ceasing and beginning again.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-availability" resname="cont">
+        <source>Continuous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-availability" resname="cont@definition">
+        <source>Without break, cessation, or interruption; without intervening time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-availability" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-availability" resname="unknown@definition">
+        <source>The availability of the means of derivation of the metric is unknown.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

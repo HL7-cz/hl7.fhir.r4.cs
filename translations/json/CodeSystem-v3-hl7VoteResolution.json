@@ -1,0 +1,215 @@
+{
+  "id" : "CodeSystem-v3-hl7VoteResolution",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "affirmativeResolution",
+      "source" : "affirmative resolution",
+      "target" : ""
+    },
+    {
+      "id" : "affirmativeResolution@definition",
+      "original" : "Description: An abstract concept grouping resolutions that can be applied to affirmative ballot comments.",
+      "source" : "**Description:** An abstract concept grouping resolutions that can be applied to affirmative ballot comments.",
+      "target" : "!!"
+    },
+    {
+      "id" : "affdef",
+      "source" : "affirmative-deferred",
+      "target" : ""
+    },
+    {
+      "id" : "affdef@definition",
+      "original" : "Description: The recommended change has been deferred to consideration for a future release.",
+      "source" : "**Description:** The recommended change has been deferred to consideration for a future release.",
+      "target" : "!!"
+    },
+    {
+      "id" : "affi",
+      "source" : "affirmative-incorporated",
+      "target" : ""
+    },
+    {
+      "id" : "affi@definition",
+      "original" : "Description: The recommended change has been incorporated or identified issue has been answered.",
+      "source" : "**Description:** The recommended change has been incorporated or identified issue has been answered.",
+      "target" : "!!"
+    },
+    {
+      "id" : "affr",
+      "source" : "affirmative-rejected",
+      "target" : ""
+    },
+    {
+      "id" : "affr@definition",
+      "original" : "Description: The recommended change has been refused and is not expected to be incorporated.",
+      "source" : "**Description:** The recommended change has been refused and is not expected to be incorporated.",
+      "target" : "!!"
+    },
+    {
+      "id" : "negativeResolution",
+      "source" : "negative resolution",
+      "target" : ""
+    },
+    {
+      "id" : "negativeResolution@definition",
+      "original" : "Description: An abstract concept grouping resolutions that can be applied to negative ballot comments.",
+      "source" : "**Description:** An abstract concept grouping resolutions that can be applied to negative ballot comments.",
+      "target" : "!!"
+    },
+    {
+      "id" : "nonsubp",
+      "source" : "non-substantive proposed",
+      "target" : ""
+    },
+    {
+      "id" : "nonsubp@definition",
+      "original" : "Description: Responsible group has recommended that the negative vote be considered non-substantive.  (Issue raised does not provide sufficiently convincing reason to make changes to the item under ballot, or otherwise impede its adoption.)",
+      "source" : "**Description:** Responsible group has recommended that the negative vote be considered non-substantive. (Issue raised does not provide sufficiently convincing reason to make changes to the item under ballot, or otherwise impede its adoption.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "nonsubv",
+      "source" : "non-substantive voted",
+      "target" : ""
+    },
+    {
+      "id" : "nonsubv@definition",
+      "original" : "Description: Ballot group has voted and declared the negative vote non-substantive.",
+      "source" : "**Description:** Ballot group has voted and declared the negative vote non-substantive.",
+      "target" : "!!"
+    },
+    {
+      "id" : "notrelp",
+      "source" : "not related proposed",
+      "target" : ""
+    },
+    {
+      "id" : "notrelp@definition",
+      "original" : "Description: Responsible group has recommended that the negative vote be considered not-related.  (Issue raised is not related to the current scope of the item under ballot, or does not prevent the item under ballot for being used for its defined intent.  Recommended changes may be considered as part of future versions.)  (Perhaps after further reading or explanation).",
+      "source" : "**Description:** Responsible group has recommended that the negative vote be considered not-related. (Issue raised is not related to the current scope of the item under ballot, or does not prevent the item under ballot for being used for its defined intent. Recommended changes may be considered as part of future versions.) (Perhaps after further reading or explanation).",
+      "target" : "!!"
+    },
+    {
+      "id" : "notrelv",
+      "source" : "not related voted",
+      "target" : ""
+    },
+    {
+      "id" : "notrelv@definition",
+      "original" : "Description: Ballot group has voted and declared the negative vote non-related.",
+      "source" : "**Description:** Ballot group has voted and declared the negative vote non-related.",
+      "target" : "!!"
+    },
+    {
+      "id" : "prevcons",
+      "source" : "previously considered",
+      "target" : ""
+    },
+    {
+      "id" : "prevcons@definition",
+      "original" : "Description: Committee identifies that the same issue has been raised as part of a previous ballot on the same element version and was found by the ballot group to be non-substantive or not related.)",
+      "source" : "**Description:** Committee identifies that the same issue has been raised as part of a previous ballot on the same element version and was found by the ballot group to be non-substantive or not related.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "retract",
+      "source" : "retracted",
+      "target" : ""
+    },
+    {
+      "id" : "retract@definition",
+      "original" : "Description: Voter has formally withdrawn their vote or comment as having been in error.  (Perhaps after further reading or explanation).",
+      "source" : "**Description:** Voter has formally withdrawn their vote or comment as having been in error. (Perhaps after further reading or explanation).",
+      "target" : "!!"
+    },
+    {
+      "id" : "unresolved",
+      "source" : "unresolved",
+      "target" : ""
+    },
+    {
+      "id" : "unresolved@definition",
+      "original" : "Description: Vote has not yet gone through resolution.",
+      "source" : "**Description:** Vote has not yet gone through resolution.",
+      "target" : "!!"
+    },
+    {
+      "id" : "withdraw",
+      "source" : "withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdraw@definition",
+      "original" : "Description: Voter has formally withdrawn their vote or comment on the basis of agreed changes or proposed future changes.",
+      "source" : "**Description:** Voter has formally withdrawn their vote or comment on the basis of agreed changes or proposed future changes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!affirmativeResolution@definition",
+      "source" : "Description: An abstract concept grouping resolutions that can be applied to affirmative ballot comments.",
+      "target" : ""
+    },
+    {
+      "id" : "!!affdef@definition",
+      "source" : "Description: The recommended change has been deferred to consideration for a future release.",
+      "target" : ""
+    },
+    {
+      "id" : "!!affi@definition",
+      "source" : "Description: The recommended change has been incorporated or identified issue has been answered.",
+      "target" : ""
+    },
+    {
+      "id" : "!!affr@definition",
+      "source" : "Description: The recommended change has been refused and is not expected to be incorporated.",
+      "target" : ""
+    },
+    {
+      "id" : "!!negativeResolution@definition",
+      "source" : "Description: An abstract concept grouping resolutions that can be applied to negative ballot comments.",
+      "target" : ""
+    },
+    {
+      "id" : "!!nonsubp@definition",
+      "source" : "Description: Responsible group has recommended that the negative vote be considered non-substantive.  (Issue raised does not provide sufficiently convincing reason to make changes to the item under ballot, or otherwise impede its adoption.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!nonsubv@definition",
+      "source" : "Description: Ballot group has voted and declared the negative vote non-substantive.",
+      "target" : ""
+    },
+    {
+      "id" : "!!notrelp@definition",
+      "source" : "Description: Responsible group has recommended that the negative vote be considered not-related.  (Issue raised is not related to the current scope of the item under ballot, or does not prevent the item under ballot for being used for its defined intent.  Recommended changes may be considered as part of future versions.)  (Perhaps after further reading or explanation).",
+      "target" : ""
+    },
+    {
+      "id" : "!!notrelv@definition",
+      "source" : "Description: Ballot group has voted and declared the negative vote non-related.",
+      "target" : ""
+    },
+    {
+      "id" : "!!prevcons@definition",
+      "source" : "Description: Committee identifies that the same issue has been raised as part of a previous ballot on the same element version and was found by the ballot group to be non-substantive or not related.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!retract@definition",
+      "source" : "Description: Voter has formally withdrawn their vote or comment as having been in error.  (Perhaps after further reading or explanation).",
+      "target" : ""
+    },
+    {
+      "id" : "!!unresolved@definition",
+      "source" : "Description: Vote has not yet gone through resolution.",
+      "target" : ""
+    },
+    {
+      "id" : "!!withdraw@definition",
+      "source" : "Description: Voter has formally withdrawn their vote or comment on the basis of agreed changes or proposed future changes.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,183 @@
+{
+  "id" : "CodeSystem-v3-MDFAttributeType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ADDR",
+      "source" : "Address",
+      "target" : ""
+    },
+    {
+      "id" : "ADDR@definition",
+      "source" : "For attributes representing the location at which an organization, person, or item may be found or reached.",
+      "target" : ""
+    },
+    {
+      "id" : "CD",
+      "source" : "Code",
+      "target" : ""
+    },
+    {
+      "id" : "CD@definition",
+      "source" : "For attributes representing some concept. Note that names of individual things are not considered concepts.",
+      "target" : ""
+    },
+    {
+      "id" : "COM",
+      "source" : "Communication Address",
+      "target" : ""
+    },
+    {
+      "id" : "COM@definition",
+      "source" : "For attributes representing communication addresses, such as telephones, fax, pagers, e-mail, Web-sites and other devices and their respective protocols. See also PHON.",
+      "target" : ""
+    },
+    {
+      "id" : "DESC",
+      "source" : "Description",
+      "target" : ""
+    },
+    {
+      "id" : "DESC@definition",
+      "source" : "For attributes representing a statement used to describe something.",
+      "target" : ""
+    },
+    {
+      "id" : "DTTM",
+      "source" : "Date and Time",
+      "target" : ""
+    },
+    {
+      "id" : "DTTM@definition",
+      "source" : "For attributes representing a point in time at which an event happened or will happen. Levels of precision and variation are part of this concept and should usually not be specified in separate attributes.",
+      "target" : ""
+    },
+    {
+      "id" : "EXPR",
+      "source" : "Formal Expression",
+      "target" : ""
+    },
+    {
+      "id" : "EXPR@definition",
+      "original" : "For attributes representing formalized text that is to be evaluated primarily by computes. An attribute named \"constraint\\\\_text\" is most likely such a formal expression and should be renamed to \"constraint\\\\_expr\".",
+      "source" : "For attributes representing formalized text that is to be evaluated primarily by computes. An attribute named \"constraint\\_text\" is most likely such a formal expression and should be renamed to \"constraint\\_expr\".",
+      "target" : "!!"
+    },
+    {
+      "id" : "FRC",
+      "source" : "Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "FRC@definition",
+      "source" : "For attributes that represent a fraction or proportion. The former attribute type PCT for \"percentage\" is superceded by FRC and is no longer permitted. See also QTY.",
+      "target" : ""
+    },
+    {
+      "id" : "ID",
+      "source" : "Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "ID@definition",
+      "source" : "For attributes that serve to identify some instance of an information model class. Note that real world Identifiers (e.g., SSN) exist not as attributes but as an association to a special information model class. The attribute type \"id\" without a prefix is reserved to be the main instance identifier of the class.",
+      "target" : ""
+    },
+    {
+      "id" : "IND",
+      "source" : "Indicator",
+      "target" : ""
+    },
+    {
+      "id" : "IND@definition",
+      "source" : "For attributes representing a specific condition as true or false.",
+      "target" : ""
+    },
+    {
+      "id" : "NBR",
+      "source" : "Number",
+      "target" : ""
+    },
+    {
+      "id" : "NBR@definition",
+      "source" : "For attributes representing dimensionless numbers. Note that there is a big conceptual difference between integer numbers and floating point numbers. See also QTY.",
+      "target" : ""
+    },
+    {
+      "id" : "NM",
+      "source" : "Name",
+      "target" : ""
+    },
+    {
+      "id" : "NM@definition",
+      "source" : "For attributes that represent a name by which an instance of the class is known.",
+      "target" : ""
+    },
+    {
+      "id" : "PHON",
+      "source" : "Phone",
+      "target" : ""
+    },
+    {
+      "id" : "PHON@definition",
+      "source" : "For attributes representing telephone number of a telecommunication device. See also COM.",
+      "target" : ""
+    },
+    {
+      "id" : "QTY",
+      "source" : "Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "QTY@definition",
+      "source" : "For attributes representing a quantity. The nature of the quantity must be further specified through the choice of data type and through additional constraints. For physical quantities (including elapsed time) the PQ data type must be used. For monetary amounts the MO data type must be used. Parallel unit attributes are not permitted in these cases. Counted objects are not physical quantities and the count nouns are not units of measure.",
+      "target" : ""
+    },
+    {
+      "id" : "TIME",
+      "source" : "General Timing",
+      "target" : ""
+    },
+    {
+      "id" : "TIME@definition",
+      "source" : "A range of time between a start and an end time having a duration. The range may be infinite or undefined on either side.",
+      "target" : ""
+    },
+    {
+      "id" : "TMR",
+      "source" : "Time Range",
+      "target" : ""
+    },
+    {
+      "id" : "TMR@definition",
+      "source" : "A range of time between a start and an end time having a duration. The range may be infinite or undefined on either side.",
+      "target" : ""
+    },
+    {
+      "id" : "TXT",
+      "source" : "Text",
+      "target" : ""
+    },
+    {
+      "id" : "TXT@definition",
+      "source" : "For attributes representing non-descriptive, non-naming text not targeted to human interpretation. Formal expressions evaluated by computers should use the EXPR attribute type instead.",
+      "target" : ""
+    },
+    {
+      "id" : "VALUE",
+      "source" : "Value",
+      "target" : ""
+    },
+    {
+      "id" : "VALUE@definition",
+      "source" : "For an attribute (e.g., Observation.value) that represents a value whose data type is determined dynamically and is not predefined by the static class diagram.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPR@definition",
+      "source" : "For attributes representing formalized text that is to be evaluated primarily by computes. An attribute named \"constraint\\\\_text\" is most likely such a formal expression and should be renamed to \"constraint\\\\_expr\".",
+      "target" : ""
+    }]
+  }]
+}

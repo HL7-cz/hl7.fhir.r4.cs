@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-metric-calibration-state",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "not-calibrated",
+      "source" : "Not Calibrated",
+      "target" : ""
+    },
+    {
+      "id" : "not-calibrated@definition",
+      "source" : "The metric has not been calibrated.",
+      "target" : ""
+    },
+    {
+      "id" : "calibration-required",
+      "source" : "Calibration Required",
+      "target" : ""
+    },
+    {
+      "id" : "calibration-required@definition",
+      "source" : "The metric needs to be calibrated.",
+      "target" : ""
+    },
+    {
+      "id" : "calibrated",
+      "source" : "Calibrated",
+      "target" : ""
+    },
+    {
+      "id" : "calibrated@definition",
+      "source" : "The metric has been calibrated.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : null
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The state of calibration of this metric is unspecified.",
+      "target" : null
+    },
+    {
+      "id" : "!!unspecified",
+      "source" : "Unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "!!unspecified@definition",
+      "source" : "The state of calibration of this metric is unspecified.",
+      "target" : ""
+    }]
+  }]
+}

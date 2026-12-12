@@ -1,0 +1,200 @@
+{
+  "id" : "CodeSystem-v3-EntityNameUse",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_NameRepresentationUse",
+      "source" : "NameRepresentationUse",
+      "target" : ""
+    },
+    {
+      "id" : "_NameRepresentationUse@definition",
+      "original" : "Identifies the different representations of a name.  The representation may affect how the name is used.  (E.g. use of Ideographic for formal communications.)",
+      "source" : "Identifies the different representations of a name. The representation may affect how the name is used. (E.g. use of Ideographic for formal communications.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "ABC",
+      "source" : "Alphabetic",
+      "target" : ""
+    },
+    {
+      "id" : "ABC@definition",
+      "source" : "Alphabetic transcription of name (Japanese: romaji)",
+      "target" : ""
+    },
+    {
+      "id" : "IDE",
+      "source" : "Ideographic",
+      "target" : ""
+    },
+    {
+      "id" : "IDE@definition",
+      "source" : "Ideographic representation of name (e.g., Japanese kanji, Chinese characters)",
+      "target" : ""
+    },
+    {
+      "id" : "SYL",
+      "source" : "Syllabic",
+      "target" : ""
+    },
+    {
+      "id" : "SYL@definition",
+      "source" : "Syllabic transcription of name (e.g., Japanese kana, Korean hangul)",
+      "target" : ""
+    },
+    {
+      "id" : "ASGN",
+      "source" : "assigned",
+      "target" : ""
+    },
+    {
+      "id" : "ASGN@definition",
+      "source" : "A name assigned to a person. Reasons some organizations assign alternate names may include not knowing the person's name, or to maintain anonymity. Some, but not necessarily all, of the name types that people call \"alias\" may fit into this category.",
+      "target" : ""
+    },
+    {
+      "id" : "C",
+      "source" : "License",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "As recorded on a license, record, certificate, etc. (only if different from legal name)",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "Indigenous/Tribal",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "e.g. Chief Red Cloud",
+      "target" : ""
+    },
+    {
+      "id" : "L",
+      "source" : "Legal",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "Known as/conventional/the one you use",
+      "target" : ""
+    },
+    {
+      "id" : "OR",
+      "source" : "official registry",
+      "target" : ""
+    },
+    {
+      "id" : "OR@definition",
+      "original" : "Definition:The formal name as registered in an official (government) registry, but which name might not be commonly used. Particularly used in countries with a law system based on Napoleonic law.",
+      "source" : "**Definition:**The formal name as registered in an official (government) registry, but which name might not be commonly used. Particularly used in countries with a law system based on Napoleonic law.",
+      "target" : "!!"
+    },
+    {
+      "id" : "P",
+      "source" : "pseudonym",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "A self asserted name that the person is using or has used.",
+      "target" : ""
+    },
+    {
+      "id" : "A",
+      "source" : "Artist/Stage",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Includes writer's pseudonym, stage name, etc",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Religious",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "e.g. Sister Mary Francis, Brother John",
+      "target" : ""
+    },
+    {
+      "id" : "SRCH",
+      "source" : "search",
+      "target" : ""
+    },
+    {
+      "id" : "SRCH@definition",
+      "source" : "A name intended for use in searching or matching.",
+      "target" : ""
+    },
+    {
+      "id" : "PHON",
+      "source" : "phonetic",
+      "target" : ""
+    },
+    {
+      "id" : "PHON@definition",
+      "original" : "A name spelled phonetically.\\r\\n\\n                        There are a variety of phonetic spelling algorithms. This code value does not distinguish between these.Discussion:",
+      "source" : "A name spelled phonetically.\r\n\r\nThere are a variety of phonetic spelling algorithms. This code value does not distinguish between these.*Discussion:*",
+      "target" : "!!"
+    },
+    {
+      "id" : "SNDX",
+      "source" : "Soundex",
+      "target" : ""
+    },
+    {
+      "id" : "SNDX@definition",
+      "source" : "A name spelled according to the SoundEx algorithm.",
+      "target" : ""
+    },
+    {
+      "id" : "_EntityNameSearchUse",
+      "source" : "EntityNameSearchUse",
+      "target" : null
+    },
+    {
+      "id" : "_EntityNameSearchUse@definition",
+      "source" : "**Description:** A name intended for use in searching or matching.",
+      "target" : null
+    },
+    {
+      "id" : "_OrganizationNameUse",
+      "source" : "OrganizationNameUse",
+      "target" : null
+    },
+    {
+      "id" : "_PersonNameUse",
+      "source" : "PersonNameUse",
+      "target" : null
+    },
+    {
+      "id" : "_PersonNameUse@definition",
+      "source" : "A code indicating the type of name (e.g. nickname, alias, maiden name, legal, adopted)",
+      "target" : null
+    },
+    {
+      "id" : "!!_NameRepresentationUse@definition",
+      "source" : "Identifies the different representations of a name.  The representation may affect how the name is used.  (E.g. use of Ideographic for formal communications.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!OR@definition",
+      "source" : "Definition:The formal name as registered in an official (government) registry, but which name might not be commonly used. Particularly used in countries with a law system based on Napoleonic law.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PHON@definition",
+      "source" : "A name spelled phonetically.\\r\\n\\n                        There are a variety of phonetic spelling algorithms. This code value does not distinguish between these.Discussion:",
+      "target" : ""
+    }]
+  }]
+}

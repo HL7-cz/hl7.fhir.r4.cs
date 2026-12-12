@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-identity-assuranceLevel",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "level1",
+      "source" : "Level 1",
+      "target" : ""
+    },
+    {
+      "id" : "level1@definition",
+      "source" : "Little or no confidence in the asserted identity's accuracy.",
+      "target" : ""
+    },
+    {
+      "id" : "level2",
+      "source" : "Level 2",
+      "target" : ""
+    },
+    {
+      "id" : "level2@definition",
+      "source" : "Some confidence in the asserted identity's accuracy.",
+      "target" : ""
+    },
+    {
+      "id" : "level3",
+      "source" : "Level 3",
+      "target" : ""
+    },
+    {
+      "id" : "level3@definition",
+      "source" : "High confidence in the asserted identity's accuracy.",
+      "target" : ""
+    },
+    {
+      "id" : "level4",
+      "source" : "Level 4",
+      "target" : ""
+    },
+    {
+      "id" : "level4@definition",
+      "source" : "Very high confidence in the asserted identity's accuracy.",
+      "target" : ""
+    }]
+  }]
+}

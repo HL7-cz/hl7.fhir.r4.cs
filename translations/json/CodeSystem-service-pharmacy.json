@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-service-pharmacy",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "smokecess",
+      "source" : "Smoking cessation",
+      "target" : ""
+    },
+    {
+      "id" : "smokecess@definition",
+      "source" : "Smoking cessation",
+      "target" : ""
+    },
+    {
+      "id" : "flushot",
+      "source" : "Flu Shot",
+      "target" : ""
+    },
+    {
+      "id" : "flushot@definition",
+      "source" : "Flu Shot",
+      "target" : ""
+    },
+    {
+      "id" : "drugcost",
+      "source" : "Drug Cost",
+      "target" : ""
+    },
+    {
+      "id" : "drugcost@definition",
+      "source" : "The wholesale price of the medication.",
+      "target" : ""
+    },
+    {
+      "id" : "markup",
+      "source" : "Markup",
+      "target" : ""
+    },
+    {
+      "id" : "markup@definition",
+      "source" : "The additional cost assessed on the drug.",
+      "target" : ""
+    },
+    {
+      "id" : "dispensefee",
+      "source" : "Dispense Fee",
+      "target" : ""
+    },
+    {
+      "id" : "dispensefee@definition",
+      "source" : "The professional fee charged for dispensing the product or service.",
+      "target" : ""
+    },
+    {
+      "id" : "compoundfee",
+      "source" : "Compounding Fee",
+      "target" : ""
+    },
+    {
+      "id" : "compoundfee@definition",
+      "source" : "The professional fee charged for compounding the medication.",
+      "target" : ""
+    }]
+  }]
+}

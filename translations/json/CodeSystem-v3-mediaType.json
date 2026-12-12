@@ -1,0 +1,371 @@
+{
+  "id" : "CodeSystem-v3-mediaType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "application",
+      "source" : "ApplicationMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "application@definition",
+      "source" : "Application specific media type.",
+      "target" : ""
+    },
+    {
+      "id" : "application/dicom",
+      "source" : "DICOM",
+      "target" : ""
+    },
+    {
+      "id" : "application/dicom@definition",
+      "original" : "Digital Imaging and Communications in Medicine (DICOM) MIME type defined in RFC3240 \\\\[http://ietf.org/rfc/rfc3240.txt\\\\].",
+      "source" : "Digital Imaging and Communications in Medicine (DICOM) MIME type defined in RFC3240 \\[http://ietf.org/rfc/rfc3240.txt\\].",
+      "target" : "!!"
+    },
+    {
+      "id" : "application/msword",
+      "source" : "MSWORD",
+      "target" : ""
+    },
+    {
+      "id" : "application/msword@definition",
+      "source" : "This format is very prone to compatibility problems. If sharing of edit-able text is required, text/plain, text/html or text/rtf should be used instead.",
+      "target" : ""
+    },
+    {
+      "id" : "application/pdf",
+      "source" : "PDF",
+      "target" : ""
+    },
+    {
+      "id" : "application/pdf@definition",
+      "source" : "The Portable Document Format is recommended for written text that is completely laid out and read-only. PDF is a platform independent, widely deployed, and open specification with freely available creation and rendering tools.",
+      "target" : ""
+    },
+    {
+      "id" : "audio",
+      "source" : "AudioMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "audio@definition",
+      "source" : "Audio media type.",
+      "target" : ""
+    },
+    {
+      "id" : "audio/basic",
+      "source" : "Basic Audio",
+      "target" : ""
+    },
+    {
+      "id" : "audio/basic@definition",
+      "original" : "This is a format for single channel audio, encoded using 8bit ISDN mu-law \\\\[PCM\\\\] at a sample rate of 8000 Hz. This format is standardized by: CCITT, Fascicle III.4 -Recommendation G.711. Pulse Code Modulation (PCM) of Voice Frequencies. Geneva, 1972.",
+      "source" : "This is a format for single channel audio, encoded using 8bit ISDN mu-law \\[PCM\\] at a sample rate of 8000 Hz. This format is standardized by: CCITT, Fascicle III.4 -Recommendation G.711. Pulse Code Modulation (PCM) of Voice Frequencies. Geneva, 1972.",
+      "target" : "!!"
+    },
+    {
+      "id" : "audio/k32adpcm",
+      "source" : "K32ADPCM Audio",
+      "target" : ""
+    },
+    {
+      "id" : "audio/k32adpcm@definition",
+      "original" : "ADPCM allows compressing audio data. It is defined in the Internet specification RFC 2421 \\\\[ftp://ftp.isi.edu/in-notes/rfc2421.txt\\\\]. Its implementation base is unclear.",
+      "source" : "ADPCM allows compressing audio data. It is defined in the Internet specification RFC 2421 \\[ftp://ftp.isi.edu/in-notes/rfc2421.txt\\]. Its implementation base is unclear.",
+      "target" : "!!"
+    },
+    {
+      "id" : "audio/mpeg",
+      "source" : "MPEG audio layer 3",
+      "target" : ""
+    },
+    {
+      "id" : "audio/mpeg@definition",
+      "source" : "MPEG-1 Audio layer-3 is an audio compression algorithm and file format defined in ISO 11172-3 and ISO 13818-3. MP3 has an adjustable sampling frequency for highly compressed telephone to CD quality audio.",
+      "target" : ""
+    },
+    {
+      "id" : "image",
+      "source" : "ImageMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "image@definition",
+      "source" : "Image media type.",
+      "target" : ""
+    },
+    {
+      "id" : "image/g3fax",
+      "source" : "G3Fax Image",
+      "target" : ""
+    },
+    {
+      "id" : "image/g3fax@definition",
+      "source" : "This is recommended only for fax applications.",
+      "target" : ""
+    },
+    {
+      "id" : "image/gif",
+      "source" : "GIF Image",
+      "target" : ""
+    },
+    {
+      "id" : "image/gif@definition",
+      "source" : "GIF is a popular format that is universally well supported. However GIF is patent encumbered and should therefore be used with caution.",
+      "target" : ""
+    },
+    {
+      "id" : "image/jpeg",
+      "source" : "JPEG Image",
+      "target" : ""
+    },
+    {
+      "id" : "image/jpeg@definition",
+      "source" : "This format is required for high compression of high color photographs. It is a \"lossy\" compression, but the difference to lossless compression is almost unnoticeable to the human vision.",
+      "target" : ""
+    },
+    {
+      "id" : "image/png",
+      "source" : "PNG Image",
+      "target" : ""
+    },
+    {
+      "id" : "image/png@definition",
+      "original" : "Portable Network Graphics (PNG) \\\\[http://www.cdrom.com/pub/png\\\\] is a widely supported lossless image compression standard with open source code available.",
+      "source" : "Portable Network Graphics (PNG) \\[http://www.cdrom.com/pub/png\\] is a widely supported lossless image compression standard with open source code available.",
+      "target" : "!!"
+    },
+    {
+      "id" : "image/tiff",
+      "source" : "TIFF Image",
+      "target" : ""
+    },
+    {
+      "id" : "image/tiff@definition",
+      "source" : "Although TIFF (Tag Image File Format) is an international standard it has many interoperability problems in practice. Too many different versions that are not handled by all software alike.",
+      "target" : ""
+    },
+    {
+      "id" : "model",
+      "source" : "ModelMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "model@definition",
+      "source" : "Model media type.",
+      "target" : ""
+    },
+    {
+      "id" : "model/vrml",
+      "source" : "VRML Model",
+      "target" : ""
+    },
+    {
+      "id" : "model/vrml@definition",
+      "source" : "This is an openly standardized format for 3D models that can be useful for virtual reality applications such as anatomy or biochemical research (visualization of the steric structure of macromolecules)",
+      "target" : ""
+    },
+    {
+      "id" : "multipart",
+      "source" : "MultipartMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "multipart@definition",
+      "source" : "Multipart Media Type",
+      "target" : ""
+    },
+    {
+      "id" : "multipart/x-hl7-cda-level-one",
+      "source" : "CDA Level 1 Multipart",
+      "target" : ""
+    },
+    {
+      "id" : "multipart/x-hl7-cda-level-one@definition",
+      "source" : "The HL7 clinical document Architecture, Level 1 MIME package.",
+      "target" : ""
+    },
+    {
+      "id" : "multipart/x-hl7-cda-level1",
+      "source" : "CDA Level 1 Multipart",
+      "target" : ""
+    },
+    {
+      "id" : "multipart/x-hl7-cda-level1@definition",
+      "source" : "The HL7 clinical document Architecture, Level 1 MIME package.",
+      "target" : ""
+    },
+    {
+      "id" : "text",
+      "source" : "TextMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "text@definition",
+      "source" : "For any text",
+      "target" : ""
+    },
+    {
+      "id" : "text/html",
+      "source" : "HTML Text",
+      "target" : ""
+    },
+    {
+      "id" : "text/html@definition",
+      "source" : "For marked-up text according to the Hypertext Mark-up Language. HTML markup is sufficient for typographically marking-up most written-text documents. HTML is platform independent and widely deployed.",
+      "target" : ""
+    },
+    {
+      "id" : "text/plain",
+      "source" : "Plain Text",
+      "target" : ""
+    },
+    {
+      "id" : "text/plain@definition",
+      "source" : "**Description:**For any plain text. This is the default and is used for a character string (ST) data type.",
+      "target" : ""
+    },
+    {
+      "id" : "text/rtf",
+      "source" : "RTF Text",
+      "target" : ""
+    },
+    {
+      "id" : "text/rtf@definition",
+      "source" : "The Rich Text Format is widely used to share word-processor documents. However, RTF does have compatibility problems, as it is quite dependent on the word processor. May be useful if word processor edit-able text should be shared.",
+      "target" : ""
+    },
+    {
+      "id" : "text/sgml",
+      "source" : "SGML Text",
+      "target" : ""
+    },
+    {
+      "id" : "text/sgml@definition",
+      "source" : "For structured character based data. There is a risk that general SGML/XML is too powerful to allow a sharing of general SGML/XML documents between different applications.",
+      "target" : ""
+    },
+    {
+      "id" : "text/x-hl7-ft",
+      "source" : "HL7 Text",
+      "target" : ""
+    },
+    {
+      "id" : "text/x-hl7-ft@definition",
+      "source" : "For compatibility, this represents the HL7 v2.x FT data type. Its use is recommended only for backward compatibility with HL7 v2.x systems.",
+      "target" : ""
+    },
+    {
+      "id" : "text/x-hl7-text+xml",
+      "source" : "HL7 Structured Narrative",
+      "target" : ""
+    },
+    {
+      "id" : "text/x-hl7-text+xml@definition",
+      "source" : "**Description:**  The content described by the CDA Narrative Block (not just used by CDA).",
+      "target" : ""
+    },
+    {
+      "id" : "text/xml",
+      "source" : "XML Text",
+      "target" : ""
+    },
+    {
+      "id" : "text/xml@definition",
+      "source" : "For structured character based data. There is a risk that general SGML/XML is too powerful to allow a sharing of general SGML/XML documents between different applications.",
+      "target" : ""
+    },
+    {
+      "id" : "video",
+      "source" : "VideoMediaType",
+      "target" : ""
+    },
+    {
+      "id" : "video@definition",
+      "source" : "Video media type.",
+      "target" : ""
+    },
+    {
+      "id" : "video/mp4",
+      "source" : "MP4 Video",
+      "target" : ""
+    },
+    {
+      "id" : "video/mp4@definition",
+      "source" : "Video format by the Motion Picture Experts Group under ISO/IEC 14496",
+      "target" : ""
+    },
+    {
+      "id" : "video/mpeg",
+      "source" : "MPEG Video",
+      "target" : ""
+    },
+    {
+      "id" : "video/mpeg@definition",
+      "source" : "MPEG is an international standard, widely deployed, highly efficient for high color video; open source code exists; highly interoperable.",
+      "target" : ""
+    },
+    {
+      "id" : "video/quicktime",
+      "source" : "QuickTime Video",
+      "target" : ""
+    },
+    {
+      "id" : "video/quicktime@definition",
+      "source" : "Proprietary video format from Apple, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "video/webm",
+      "source" : "WebM Video",
+      "target" : ""
+    },
+    {
+      "id" : "video/webm@definition",
+      "source" : "A royalty-free audiovisual media file format.",
+      "target" : ""
+    },
+    {
+      "id" : "video/x-avi",
+      "source" : "X-AVI Video",
+      "target" : ""
+    },
+    {
+      "id" : "video/x-avi@definition",
+      "source" : "The AVI file format is just a wrapper for many different codecs; it is a source of many interoperability problems.",
+      "target" : ""
+    },
+    {
+      "id" : "video/x-ms-wmv",
+      "source" : "Windows Media Video",
+      "target" : ""
+    },
+    {
+      "id" : "video/x-ms-wmv@definition",
+      "source" : "Proprietary video format from Microsoft, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "!!application/dicom@definition",
+      "source" : "Digital Imaging and Communications in Medicine (DICOM) MIME type defined in RFC3240 \\\\[http://ietf.org/rfc/rfc3240.txt\\\\].",
+      "target" : ""
+    },
+    {
+      "id" : "!!audio/basic@definition",
+      "source" : "This is a format for single channel audio, encoded using 8bit ISDN mu-law \\\\[PCM\\\\] at a sample rate of 8000 Hz. This format is standardized by: CCITT, Fascicle III.4 -Recommendation G.711. Pulse Code Modulation (PCM) of Voice Frequencies. Geneva, 1972.",
+      "target" : ""
+    },
+    {
+      "id" : "!!audio/k32adpcm@definition",
+      "source" : "ADPCM allows compressing audio data. It is defined in the Internet specification RFC 2421 \\\\[ftp://ftp.isi.edu/in-notes/rfc2421.txt\\\\]. Its implementation base is unclear.",
+      "target" : ""
+    },
+    {
+      "id" : "!!image/png@definition",
+      "source" : "Portable Network Graphics (PNG) \\\\[http://www.cdrom.com/pub/png\\\\] is a widely supported lossless image compression standard with open source code available.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: primitive-type
+msgctxt "primitive-type"
+msgid "Primitive Data Type"
+msgstr ""
+
+#: primitive-type@definition
+msgctxt "primitive-type@definition"
+msgid "A primitive type that has a value and an extension. These can be used throughout complex datatype, Resource and extension definitions. Only the base specification can define primitive types."
+msgstr ""
+
+#: complex-type
+msgctxt "complex-type"
+msgid "Complex Data Type"
+msgstr ""
+
+#: complex-type@definition
+msgctxt "complex-type@definition"
+msgid "A  complex structure that defines a set of data elements that is suitable for use in 'resources'. The base specification defines a number of complex types, and other specifications can define additional types. These structures do not have a maintained identity."
+msgstr ""
+
+#: resource
+msgctxt "resource"
+msgid "Resource"
+msgstr ""
+
+#: resource@definition
+msgctxt "resource@definition"
+msgid "A 'resource' - a directed acyclic graph of elements that aggregrates other types into an identifiable entity. The base FHIR resources are defined by the FHIR specification itself but other 'resources' can be defined in additional specifications (though these will not be recognised as 'resources' by the FHIR specification (i.e. they do not get end-points etc, or act as the targets of references in FHIR defined resources - though other specificatiosn can treat them this way)."
+msgstr ""
+
+#: logical
+msgctxt "logical"
+msgid "Logical"
+msgstr ""
+
+#: logical@definition
+msgctxt "logical@definition"
+msgid "A pattern or a template that is not intended to be a real resource or complex type."
+msgstr ""

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-TelecommunicationAddressUse" original="Resource CodeSystem-v3-TelecommunicationAddressUse" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="AS">
+        <source>answering service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="AS@definition">
+        <source>An automated answering machine used for less urgent cases and if the main purpose of contact is to leave a message or access an automated announcement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="EC">
+        <source>emergency contact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="EC@definition">
+        <source>A contact specifically designated to be used for emergencies. This is the first choice in emergencies, independent of any other use codes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="MC">
+        <source>mobile contact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="MC@definition">
+        <source>A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="PG">
+        <source>pager</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-TelecommunicationAddressUse" resname="PG@definition">
+        <source>A paging device suitable to solicit a callback or to leave a very short message.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

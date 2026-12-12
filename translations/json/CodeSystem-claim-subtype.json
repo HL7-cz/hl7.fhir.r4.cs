@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-claim-subtype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ortho",
+      "source" : "Orthodontic Claim",
+      "target" : ""
+    },
+    {
+      "id" : "ortho@definition",
+      "source" : "A claim for Orthodontic Services.",
+      "target" : ""
+    },
+    {
+      "id" : "emergency",
+      "source" : "Emergency Claim",
+      "target" : ""
+    },
+    {
+      "id" : "emergency@definition",
+      "source" : "A claim for emergency services.",
+      "target" : ""
+    }]
+  }]
+}

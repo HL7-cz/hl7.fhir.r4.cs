@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: any
+msgctxt "any"
+msgid "Any"
+msgstr "libovolný počet"
+
+#: any@definition
+msgctxt "any@definition"
+msgid "Any number of the actions in the group may be chosen, from zero to all."
+msgstr "Ze skupiny lze vybrat libovolný počet akcí, od žádné až po všechny."
+
+#: all
+msgctxt "all"
+msgid "All"
+msgstr "všechny"
+
+#: all@definition
+msgctxt "all@definition"
+msgid "All the actions in the group must be selected as a single unit."
+msgstr "Všechny akce ve skupině musí být vybrány jako jeden celek."
+
+#: all-or-none
+msgctxt "all-or-none"
+msgid "All Or None"
+msgstr "všechny, nebo žádná"
+
+#: all-or-none@definition
+msgctxt "all-or-none@definition"
+msgid "All the actions in the group are meant to be chosen as a single unit: either all must be selected by the end user, or none may be selected."
+msgstr "Všechny akce ve skupině se vybírají jako jeden celek: koncový uživatel musí vybrat buď všechny, nebo žádnou."
+
+#: exactly-one
+msgctxt "exactly-one"
+msgid "Exactly One"
+msgstr "právě jedna"
+
+#: exactly-one@definition
+msgctxt "exactly-one@definition"
+msgid "The end user must choose one and only one of the selectable actions in the group. The user SHALL NOT choose none of the actions in the group."
+msgstr "Koncový uživatel musí ze skupiny vybrat právě jednu z dostupných akcí. Uživatel NESMÍ ponechat skupinu bez vybrané akce."
+
+#: at-most-one
+msgctxt "at-most-one"
+msgid "At Most One"
+msgstr "nejvýše jedna"
+
+#: at-most-one@definition
+msgctxt "at-most-one@definition"
+msgid "The end user may choose zero or at most one of the actions in the group."
+msgstr "Koncový uživatel smí ze skupiny vybrat nejvýše jednu akci; může také nevybrat žádnou."
+
+#: one-or-more
+msgctxt "one-or-more"
+msgid "One Or More"
+msgstr "jedna nebo více"
+
+#: one-or-more@definition
+msgctxt "one-or-more@definition"
+msgid "The end user must choose a minimum of one, and as many additional as desired."
+msgstr "Koncový uživatel musí vybrat alespoň jednu akci a může vybrat libovolný počet dalších akcí."

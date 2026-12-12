@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: C
+msgctxt "C"
+msgid "Common MET"
+msgstr ""
+
+#: C@definition
+msgctxt "C@definition"
+msgid "This message element type is an HL7 common message element type."
+msgstr ""
+
+#: D
+msgctxt "D"
+msgid "Data type"
+msgstr ""
+
+#: D@definition
+msgctxt "D@definition"
+msgid "This message element type is an HL7 data type."
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "Reference"
+msgstr ""
+
+#: I@definition
+msgctxt "I@definition"
+msgid "This row represents a reference to a previously defined type. Such a reference means that, in a given message, the message element instance for the current row is identical to the message element instance that instantiates the referred row."
+msgstr ""
+
+#: N
+msgctxt "N"
+msgid "New type"
+msgstr ""
+
+#: N@definition
+msgctxt "N@definition"
+msgid "New type. This row starts the definition of a new message element type. The subordinate rows beneath it compose the definition of the type. Each of these subordinate rows has the name of the message element type being defined in the In Message Element Type column. That name will be the same one that is in the Of Message Element Type of this row."
+msgstr ""
+
+#: R
+msgctxt "R"
+msgid "Recursive"
+msgstr ""
+
+#: R@definition
+msgctxt "R@definition"
+msgid "This row represents the recursive reuse of the message element type within which is appears. See 10.3.3.3."
+msgstr ""
+
+#: U
+msgctxt "U"
+msgid "Re-used MET"
+msgstr ""
+
+#: U@definition
+msgctxt "U@definition"
+msgid "This message element type was previously defined in this HMD and is being reused"
+msgstr ""

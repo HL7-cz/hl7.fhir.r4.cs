@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: any
+msgctxt "any"
+msgid "Any"
+msgstr ""
+
+#: any@definition
+msgctxt "any@definition"
+msgid "Any payload type can be used with this endpoint, it is either a payload agnostic infrastructure (such as a storage repository), or some other type of endpoint where payload considerations are internally handled, and not available"
+msgstr ""
+
+#: none
+msgctxt "none"
+msgid "None"
+msgstr ""
+
+#: none@definition
+msgctxt "none@definition"
+msgid "This endpoint does not require any content to be sent; simply connecting to the endpoint is enough notification. This can be used as a 'ping' to wakeup a service to retrieve content, which could be to ensure security considerations are correctly handled"
+msgstr ""

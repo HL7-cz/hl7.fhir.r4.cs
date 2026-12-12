@@ -1,0 +1,73 @@
+{
+  "id" : "CodeSystem-service-referral-method",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "fax",
+      "source" : "Fax",
+      "target" : ""
+    },
+    {
+      "id" : "fax@definition",
+      "source" : "Referrals may be accepted by fax.",
+      "target" : ""
+    },
+    {
+      "id" : "phone",
+      "source" : "Phone",
+      "target" : ""
+    },
+    {
+      "id" : "phone@definition",
+      "original" : "Referrals may be accepted over the phone from a practitioner.",
+      "source" : "Referrals may be accepted over the phone.",
+      "target" : "!!"
+    },
+    {
+      "id" : "elec",
+      "source" : "Secure Messaging",
+      "target" : ""
+    },
+    {
+      "id" : "elec@definition",
+      "source" : "Referrals may be accepted via a secure messaging system. To determine the types of secure messaging systems supported, refer to the identifiers collection. Callers will need to understand the specific identifier system used to know that they are able to transmit messages.",
+      "target" : ""
+    },
+    {
+      "id" : "semail",
+      "source" : "Secure Email",
+      "target" : ""
+    },
+    {
+      "id" : "semail@definition",
+      "source" : "Referrals may be accepted via a secure email. To send please encrypt with the services public key.",
+      "target" : ""
+    },
+    {
+      "id" : "mail",
+      "source" : "Mail",
+      "target" : ""
+    },
+    {
+      "id" : "mail@definition",
+      "source" : "Referrals may be accepted via regular postage (or hand delivered).",
+      "target" : ""
+    },
+    {
+      "id" : "self",
+      "source" : "Self-referral",
+      "target" : null
+    },
+    {
+      "id" : "self@definition",
+      "source" : "Referrals may be accepted via self-referral.",
+      "target" : null
+    },
+    {
+      "id" : "!!phone@definition",
+      "source" : "Referrals may be accepted over the phone from a practitioner.",
+      "target" : ""
+    }]
+  }]
+}

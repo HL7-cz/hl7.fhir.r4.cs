@@ -1,0 +1,69 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0174" original="Resource CodeSystem-v2-0174" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0174" resname="P">
+        <source>Profile or battery consisting of many independent atomic observations (e.g., SMA12, electrolytes), usually done at one instrument on one specimen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="P@definition">
+        <source>Profile or battery consisting of many independent atomic observations (e.g., SMA12, electrolytes), usually done at one instrument on one specimen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="F">
+        <source>Functional procedure that may consist of one or more interrelated measures (e.g., glucose tolerance test, creatinine clearance), usually done at different times and/or on different specimens</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="F@definition">
+        <source>Functional procedure that may consist of one or more interrelated measures (e.g., glucose tolerance test, creatinine clearance), usually done at different times and/or on different specimens</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="A">
+        <source>Atomic service/test/observation (test code or treatment code)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="A@definition">
+        <source>Atomic service/test/observation (test code or treatment code)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="S">
+        <source>Superset-a set of batteries or procedures ordered under a single code unit but processed as separate batteries (e.g., routines = CBC, UA, electrolytes)&lt;p&gt;This set indicates that the code being described is used to order multiple service/test/observation b</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="S@definition">
+        <source>Superset—a set of batteries or procedures ordered under a single code unit but processed as separate batteries (e.g., routines = CBC, UA, electrolytes)
+This set indicates that the code being described is used to order multiple service/test/observation batteries.  For example, a client who routinely orders a CBC, a differential, and a thyroxine as an outpatient profile might use a single, special code to order all three test batteries, instead of having to submit three separate order codes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="C">
+        <source>Single observation calculated via a rule or formula from other independent observations (e.g., Alveolar-arterial ratio, cardiac output)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="C@definition">
+        <source>Single observation calculated via a rule or formula from other independent observations (e.g., Alveolar-arterial ratio, cardiac output)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="!!A@codesystem-concept-comments">
+        <source>can be associated with one or more OM4 (specimen) segments\r\na single direct observation and would usually be associated with an OM2 and/or OM3 segments</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="!!C@codesystem-concept-comments">
+        <source>can be associated with one or more OM4 (specimen) segments\r\na derived quantity and would usually be associated with an OM6 segment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="!!F@codesystem-concept-comments">
+        <source>can be associated with one or more OM4 (specimen) segments\r\nSee comment for value S</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="!!P@codesystem-concept-comments">
+        <source>can be associated with one or more OM4 (specimen) segments\r\nSee comment for value S</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0174" resname="!!S@codesystem-concept-comments">
+        <source>can be associated with one or more OM4 (specimen) segments\r\nCodes P, F, and S identify sets (batteries) and should be associated with an OM5 segment that defines the list of elements.  The definitions for the contained elements would have to be sent in other independent OMx segments, one for each contained element.  In the ASTM context, most text reports – such as discharge summaries, admission H&amp;Ps, and chest X-ray reports – are considered as sets, in which each section of the report (e.g., description, impression, and recommendation of an X-ray report) is considered a separate observation</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

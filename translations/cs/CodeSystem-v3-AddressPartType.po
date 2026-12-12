@@ -1,0 +1,308 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: ADL
+msgctxt "ADL"
+msgid "additional locator"
+msgstr ""
+
+#: ADL@definition
+msgctxt "ADL@definition"
+msgid "This can be a unit designator, such as apartment number, suite number, or floor. There may be several unit designators in an address (e.g., \"3rd floor, Appt. 342\"). This can also be a designator pointing away from the location, rather than specifying a smaller location within some larger one (e.g., Dutch \"t.o.\" means \"opposite to\" for house boats located across the street facing houses)."
+msgstr ""
+
+#: AL
+msgctxt "AL"
+msgid "address line"
+msgstr ""
+
+#: AL@definition
+msgctxt "AL@definition"
+msgid "Description: An address line is for either an additional locator, a delivery address or a street address."
+msgstr ""
+
+#: DAL
+msgctxt "DAL"
+msgid "delivery address line"
+msgstr ""
+
+#: DAL@definition
+msgctxt "DAL@definition"
+msgid "A delivery address line is frequently used instead of breaking out delivery mode, delivery installation, etc.  An address generally has only a delivery address line or a street address line, but not both."
+msgstr ""
+
+#: SAL
+msgctxt "SAL"
+msgid "street address line"
+msgstr ""
+
+#: SAL@definition
+msgctxt "SAL@definition"
+msgid "Description: A street address line is frequently used instead of breaking out build number, street name, street type, etc. An address generally has only a delivery address line or a street address line, but not both."
+msgstr ""
+
+#: BNN
+msgctxt "BNN"
+msgid "building number numeric"
+msgstr ""
+
+#: BNN@definition
+msgctxt "BNN@definition"
+msgid "The numeric portion of a building number"
+msgstr ""
+
+#: BNR
+msgctxt "BNR"
+msgid "building number"
+msgstr ""
+
+#: BNR@definition
+msgctxt "BNR@definition"
+msgid "The number of a building, house or lot alongside the street.  Also known as \"primary street number\".  This does not number the street but rather the building."
+msgstr ""
+
+#: BNS
+msgctxt "BNS"
+msgid "building number suffix"
+msgstr ""
+
+#: BNS@definition
+msgctxt "BNS@definition"
+msgid "Any alphabetic character, fraction or other text that may appear after the numeric portion of a building number"
+msgstr ""
+
+#: CAR
+msgctxt "CAR"
+msgid "care of"
+msgstr ""
+
+#: CAR@definition
+msgctxt "CAR@definition"
+msgid "The name of the party who will take receipt at the specified address, and will take on responsibility for ensuring delivery to the target recipient"
+msgstr ""
+
+#: CEN
+msgctxt "CEN"
+msgid "census tract"
+msgstr ""
+
+#: CEN@definition
+msgctxt "CEN@definition"
+msgid "A geographic sub-unit delineated for demographic purposes."
+msgstr ""
+
+#: CNT
+msgctxt "CNT"
+msgid "country"
+msgstr ""
+
+#: CNT@definition
+msgctxt "CNT@definition"
+msgid "Country"
+msgstr ""
+
+#: CPA
+msgctxt "CPA"
+msgid "county or parish"
+msgstr ""
+
+#: CPA@definition
+msgctxt "CPA@definition"
+msgid "A sub-unit of a state or province. (49 of the United States of America use the term \"county;\" Louisiana uses the term \"parish\".)"
+msgstr ""
+
+#: CTY
+msgctxt "CTY"
+msgid "municipality"
+msgstr ""
+
+#: CTY@definition
+msgctxt "CTY@definition"
+msgid "The name of the city, town, village, or other community or delivery center"
+msgstr ""
+
+#: DEL
+msgctxt "DEL"
+msgid "delimiter"
+msgstr ""
+
+#: DEL@definition
+msgctxt "DEL@definition"
+msgid "Delimiters are printed without framing white space.  If no value component is provided, the delimiter appears as a line break."
+msgstr ""
+
+#: DINST
+msgctxt "DINST"
+msgid "delivery installation type"
+msgstr ""
+
+#: DINST@definition
+msgctxt "DINST@definition"
+msgid "Indicates the type of delivery installation (the facility to which the mail will be delivered prior to final shipping via the delivery mode.) Example: post office, letter carrier depot, community mail center, station, etc."
+msgstr ""
+
+#: DINSTA
+msgctxt "DINSTA"
+msgid "delivery installation area"
+msgstr ""
+
+#: DINSTA@definition
+msgctxt "DINSTA@definition"
+msgid "The location of the delivery installation, usually a town or city, and is only required if the area is different from the municipality. Area to which mail delivery service is provided from any postal facility or service such as an individual letter carrier, rural route, or postal route."
+msgstr ""
+
+#: DINSTQ
+msgctxt "DINSTQ"
+msgid "delivery installation qualifier"
+msgstr ""
+
+#: DINSTQ@definition
+msgctxt "DINSTQ@definition"
+msgid "A number, letter or name identifying a delivery installation.  E.g., for Station A, the delivery installation qualifier would be 'A'."
+msgstr ""
+
+#: DIR
+msgctxt "DIR"
+msgid "direction"
+msgstr ""
+
+#: DIR@definition
+msgctxt "DIR@definition"
+msgid "Direction (e.g., N, S, W, E)"
+msgstr ""
+
+#: DMOD
+msgctxt "DMOD"
+msgid "delivery mode"
+msgstr ""
+
+#: DMOD@definition
+msgctxt "DMOD@definition"
+msgid "Indicates the type of service offered, method of delivery.  For example: post office box, rural route, general delivery, etc."
+msgstr ""
+
+#: DMODID
+msgctxt "DMODID"
+msgid "delivery mode identifier"
+msgstr ""
+
+#: DMODID@definition
+msgctxt "DMODID@definition"
+msgid "Represents the routing information such as a letter carrier route number.  It is the identifying number of the designator (the box number or rural route number)."
+msgstr ""
+
+#: DPID
+msgctxt "DPID"
+msgid "delivery point identifier"
+msgstr ""
+
+#: DPID@definition
+msgctxt "DPID@definition"
+msgid "A value that uniquely identifies the postal address."
+msgstr ""
+
+#: INT
+msgctxt "INT"
+msgid "intersection"
+msgstr ""
+
+#: INT@definition
+msgctxt "INT@definition"
+msgid "Description:An intersection denotes that the actual address is located AT or CLOSE TO the intersection OF two or more streets."
+msgstr ""
+
+#: POB
+msgctxt "POB"
+msgid "post box"
+msgstr ""
+
+#: POB@definition
+msgctxt "POB@definition"
+msgid "A numbered box located in a post station."
+msgstr ""
+
+#: PRE
+msgctxt "PRE"
+msgid "precinct"
+msgstr ""
+
+#: PRE@definition
+msgctxt "PRE@definition"
+msgid "A subsection of a municipality"
+msgstr ""
+
+#: STA
+msgctxt "STA"
+msgid "state or province"
+msgstr ""
+
+#: STA@definition
+msgctxt "STA@definition"
+msgid "A sub-unit of a country with limited sovereignty in a federally organized country."
+msgstr ""
+
+#: STB
+msgctxt "STB"
+msgid "street name base"
+msgstr ""
+
+#: STB@definition
+msgctxt "STB@definition"
+msgid "The base name of a roadway or artery recognized by a municipality (excluding street type and direction)"
+msgstr ""
+
+#: STR
+msgctxt "STR"
+msgid "street name"
+msgstr ""
+
+#: STR@definition
+msgctxt "STR@definition"
+msgid "street name"
+msgstr ""
+
+#: STTYP
+msgctxt "STTYP"
+msgid "street type"
+msgstr ""
+
+#: STTYP@definition
+msgctxt "STTYP@definition"
+msgid "The designation given to the street.  (e.g. Street, Avenue, Crescent, etc.)"
+msgstr ""
+
+#: UNID
+msgctxt "UNID"
+msgid "unit identifier"
+msgstr ""
+
+#: UNID@definition
+msgctxt "UNID@definition"
+msgid "The number or name of a specific unit contained within a building or complex, as assigned by that building or complex."
+msgstr ""
+
+#: UNIT
+msgctxt "UNIT"
+msgid "unit designator"
+msgstr ""
+
+#: UNIT@definition
+msgctxt "UNIT@definition"
+msgid "Indicates the type of specific unit contained within a building or complex.  E.g. Appartment, Floor"
+msgstr ""
+
+#: ZIP
+msgctxt "ZIP"
+msgid "postal code"
+msgstr ""
+
+#: ZIP@definition
+msgctxt "ZIP@definition"
+msgid "A postal code designating a region defined by the postal service."
+msgstr ""

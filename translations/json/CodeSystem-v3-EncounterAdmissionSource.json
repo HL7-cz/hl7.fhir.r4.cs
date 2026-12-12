@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-EncounterAdmissionSource",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "E",
+      "source" : "emergency",
+      "target" : ""
+    },
+    {
+      "id" : "LD",
+      "source" : "labor and delivery",
+      "target" : ""
+    },
+    {
+      "id" : "NB",
+      "source" : "newborn",
+      "target" : ""
+    },
+    {
+      "id" : "!!E@definition",
+      "source" : "emergency",
+      "target" : ""
+    },
+    {
+      "id" : "!!LD@definition",
+      "source" : "labor and delivery",
+      "target" : ""
+    },
+    {
+      "id" : "!!NB@definition",
+      "source" : "newborn",
+      "target" : ""
+    }]
+  }]
+}

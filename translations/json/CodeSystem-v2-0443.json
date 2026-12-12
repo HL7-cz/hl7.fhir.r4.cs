@@ -1,0 +1,312 @@
+{
+  "id" : "CodeSystem-v2-0443",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AD",
+      "source" : "Admitting",
+      "target" : ""
+    },
+    {
+      "id" : "AD@definition",
+      "source" : "Admitting",
+      "target" : null
+    },
+    {
+      "id" : "AP",
+      "source" : "Administering Provider",
+      "target" : ""
+    },
+    {
+      "id" : "AP@definition",
+      "source" : "Administering Provider",
+      "target" : null
+    },
+    {
+      "id" : "AT",
+      "source" : "Attending",
+      "target" : ""
+    },
+    {
+      "id" : "AT@definition",
+      "source" : "Attending",
+      "target" : null
+    },
+    {
+      "id" : "CLP",
+      "source" : "Collecting Provider",
+      "target" : ""
+    },
+    {
+      "id" : "CLP@definition",
+      "source" : "Collecting Provider",
+      "target" : null
+    },
+    {
+      "id" : "CP",
+      "source" : "Consulting Provider",
+      "target" : ""
+    },
+    {
+      "id" : "CP@definition",
+      "source" : "Consulting Provider",
+      "target" : null
+    },
+    {
+      "id" : "DP",
+      "source" : "Dispensing Provider",
+      "target" : ""
+    },
+    {
+      "id" : "DP@definition",
+      "source" : "Dispensing Provider",
+      "target" : null
+    },
+    {
+      "id" : "EP",
+      "source" : "Entering Provider (probably not the same as transcriptionist?)",
+      "target" : ""
+    },
+    {
+      "id" : "EP@definition",
+      "source" : "Entering Provider (probably not the same as transcriptionist?)",
+      "target" : null
+    },
+    {
+      "id" : "FHCP",
+      "source" : "Family Health Care Professional",
+      "target" : ""
+    },
+    {
+      "id" : "FHCP@definition",
+      "source" : "Family Health Care Professional",
+      "target" : null
+    },
+    {
+      "id" : "IP",
+      "source" : "Initiating Provider (as in action by)",
+      "target" : ""
+    },
+    {
+      "id" : "IP@definition",
+      "source" : "Initiating Provider (as in action by)",
+      "target" : null
+    },
+    {
+      "id" : "MDIR",
+      "source" : "Medical Director",
+      "target" : ""
+    },
+    {
+      "id" : "MDIR@definition",
+      "source" : "Medical Director",
+      "target" : null
+    },
+    {
+      "id" : "OP",
+      "source" : "Ordering Provider",
+      "target" : ""
+    },
+    {
+      "id" : "OP@definition",
+      "source" : "Ordering Provider",
+      "target" : null
+    },
+    {
+      "id" : "PH",
+      "source" : "Pharmacist   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : ""
+    },
+    {
+      "id" : "PH@definition",
+      "source" : "Pharmacist   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : null
+    },
+    {
+      "id" : "PP",
+      "source" : "Primary Care Provider",
+      "target" : ""
+    },
+    {
+      "id" : "PP@definition",
+      "source" : "Primary Care Provider",
+      "target" : null
+    },
+    {
+      "id" : "RO",
+      "source" : "Responsible Observer",
+      "target" : ""
+    },
+    {
+      "id" : "RO@definition",
+      "source" : "Responsible Observer",
+      "target" : null
+    },
+    {
+      "id" : "RP",
+      "source" : "Referring Provider",
+      "target" : ""
+    },
+    {
+      "id" : "RP@definition",
+      "source" : "Referring Provider",
+      "target" : null
+    },
+    {
+      "id" : "RT",
+      "source" : "Referred to Provider",
+      "target" : ""
+    },
+    {
+      "id" : "RT@definition",
+      "source" : "Referred to Provider",
+      "target" : null
+    },
+    {
+      "id" : "TR",
+      "source" : "Transcriptionist",
+      "target" : ""
+    },
+    {
+      "id" : "TR@definition",
+      "source" : "Transcriptionist",
+      "target" : null
+    },
+    {
+      "id" : "PI",
+      "source" : "Primary Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "PI@definition",
+      "source" : "Primary Interpreter",
+      "target" : null
+    },
+    {
+      "id" : "AI",
+      "source" : "Assistant/Alternate Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "AI@definition",
+      "source" : "Assistant/Alternate Interpreter",
+      "target" : null
+    },
+    {
+      "id" : "TN",
+      "source" : "Technician",
+      "target" : ""
+    },
+    {
+      "id" : "TN@definition",
+      "source" : "Technician",
+      "target" : null
+    },
+    {
+      "id" : "VP",
+      "source" : "Verifying Provider",
+      "target" : ""
+    },
+    {
+      "id" : "VP@definition",
+      "source" : "Verifying Provider",
+      "target" : null
+    },
+    {
+      "id" : "VPS",
+      "source" : "Verifying Pharmaceutical Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : ""
+    },
+    {
+      "id" : "VPS@definition",
+      "source" : "Verifying Pharmaceutical Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : null
+    },
+    {
+      "id" : "VTS",
+      "source" : "Verifying Treatment Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : ""
+    },
+    {
+      "id" : "VTS@definition",
+      "source" : "Verifying Treatment Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : null
+    },
+    {
+      "id" : "!!AD@codesystem-concept-comments",
+      "source" : "PV1-17 Admitting doctor",
+      "target" : ""
+    },
+    {
+      "id" : "!!AP@codesystem-concept-comments",
+      "source" : "RXA-10 Administering Provider",
+      "target" : ""
+    },
+    {
+      "id" : "!!AT@codesystem-concept-comments",
+      "source" : "PV1-7 Attending doctor",
+      "target" : ""
+    },
+    {
+      "id" : "!!CLP@codesystem-concept-comments",
+      "source" : "OBR-10 Collector Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "!!DP@codesystem-concept-comments",
+      "source" : "RXD-10 Dispensing Provider",
+      "target" : ""
+    },
+    {
+      "id" : "!!EP@codesystem-concept-comments",
+      "source" : "ORC-10 Entered By",
+      "target" : ""
+    },
+    {
+      "id" : "!!IP@codesystem-concept-comments",
+      "source" : "ORC-19 Action By",
+      "target" : ""
+    },
+    {
+      "id" : "!!MDIR@codesystem-concept-comments",
+      "source" : "OBX-25 Performing Organization Medical Director",
+      "target" : ""
+    },
+    {
+      "id" : "!!OP@codesystem-concept-comments",
+      "source" : "ORC-12 Ordering Provider, OBR-16 Ordering Provider, RXO-14 Ordering Provider's DEA Number, RXE-13 Ordering Provider's DEA Number, ORC-24 Ordering Provider Address",
+      "target" : ""
+    },
+    {
+      "id" : "!!PH@codesystem-concept-comments",
+      "source" : "RXE-14 Pharmacist/Treatment Supplier's Verifier ID",
+      "target" : ""
+    },
+    {
+      "id" : "!!RO@codesystem-concept-comments",
+      "source" : "OBX-16 Responsible Observer",
+      "target" : ""
+    },
+    {
+      "id" : "!!RP@codesystem-concept-comments",
+      "source" : "PV1-8 Referring doctor",
+      "target" : ""
+    },
+    {
+      "id" : "!!VP@codesystem-concept-comments",
+      "source" : "ORC-11 Verified By",
+      "target" : ""
+    },
+    {
+      "id" : "!!VPS@codesystem-concept-comments",
+      "source" : "RXE-14 Pharmacist/Treatment Supplier's Verifier ID",
+      "target" : ""
+    },
+    {
+      "id" : "!!VTS@codesystem-concept-comments",
+      "source" : "RXE-14 Pharmacist/Treatment Supplier's Verifier ID",
+      "target" : ""
+    }]
+  }]
+}

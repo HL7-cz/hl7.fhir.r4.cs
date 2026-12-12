@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-DocumentStorage" original="Resource CodeSystem-v3-DocumentStorage" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="AC">
+        <source>active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="AC@definition">
+        <source>A storage status in which a document is available on-line.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="AA">
+        <source>active and archived</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="AA@definition">
+        <source>A storage status in which a document is available on-line and is also stored off-line for long-term access.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="AR">
+        <source>archived (not active)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="AR@definition">
+        <source>A storage status in which a document has been stored off-line for long-term access.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="PU">
+        <source>purged</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentStorage" resname="PU@definition">
+        <source>A storage status in which a document is no longer available in this system.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

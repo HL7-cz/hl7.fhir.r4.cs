@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-encounter-subject-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "arrived",
+      "source" : "Arrived",
+      "target" : ""
+    },
+    {
+      "id" : "arrived@definition",
+      "source" : "The subject has arrived at the physical or virtual location and is ready to receive care.",
+      "target" : ""
+    },
+    {
+      "id" : "triaged",
+      "source" : "Triaged",
+      "target" : ""
+    },
+    {
+      "id" : "triaged@definition",
+      "source" : "The subject has been seen triaged by staff and is waiting for further care.",
+      "target" : ""
+    },
+    {
+      "id" : "receiving-care",
+      "source" : "Receiving Care",
+      "target" : ""
+    },
+    {
+      "id" : "receiving-care@definition",
+      "source" : "The subject is present and commenced receiving care.  This can include periods of waiting between care.",
+      "target" : ""
+    },
+    {
+      "id" : "on-leave",
+      "source" : "On Leave",
+      "target" : ""
+    },
+    {
+      "id" : "on-leave@definition",
+      "source" : "The subject has left the physical or virtual location, but is expected to return and resume care as part of this encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "departed",
+      "source" : "Departed",
+      "target" : ""
+    },
+    {
+      "id" : "departed@definition",
+      "source" : "The subject has left the physical or virtual location, and is not expected to return as part of this encounter.",
+      "target" : ""
+    }]
+  }]
+}

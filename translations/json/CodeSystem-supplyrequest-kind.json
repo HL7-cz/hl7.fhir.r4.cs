@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-supplyrequest-kind",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "central",
+      "source" : "Central Supply",
+      "target" : ""
+    },
+    {
+      "id" : "central@definition",
+      "source" : "Supply is stored and requested from central supply.",
+      "target" : ""
+    },
+    {
+      "id" : "nonstock",
+      "source" : "Non-Stock",
+      "target" : ""
+    },
+    {
+      "id" : "nonstock@definition",
+      "source" : "Supply is not onsite and must be requested from an outside vendor using a non-stock requisition.",
+      "target" : ""
+    }]
+  }]
+}

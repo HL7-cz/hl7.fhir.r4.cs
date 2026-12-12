@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-example",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "chol-mmol",
+      "source" : "SChol (mmol/L)",
+      "target" : ""
+    },
+    {
+      "id" : "chol-mmol@definition",
+      "source" : "Serum Cholesterol, in mmol/L",
+      "target" : ""
+    },
+    {
+      "id" : "chol-mmol@internal-label",
+      "source" : "From ACME POC Testing",
+      "target" : ""
+    },
+    {
+      "id" : "chol-mass",
+      "source" : "SChol (mg/L)",
+      "target" : ""
+    },
+    {
+      "id" : "chol-mass@definition",
+      "source" : "Serum Cholesterol, in mg/L",
+      "target" : ""
+    },
+    {
+      "id" : "chol-mass@internal-label",
+      "source" : "From Paragon Labs",
+      "target" : ""
+    },
+    {
+      "id" : "chol",
+      "source" : "SChol",
+      "target" : ""
+    },
+    {
+      "id" : "chol@definition",
+      "source" : "Serum Cholesterol",
+      "target" : ""
+    },
+    {
+      "id" : "chol@internal-label",
+      "source" : "Obdurate Labs uses this with both kinds of units...",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,157 @@
+{
+  "id" : "CodeSystem-artifact-url-classifier",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "abstract",
+      "source" : "Abstract",
+      "target" : ""
+    },
+    {
+      "id" : "abstract@definition",
+      "source" : "The URL will reach a brief summary for the article.",
+      "target" : ""
+    },
+    {
+      "id" : "full-text",
+      "source" : "Full-Text",
+      "target" : ""
+    },
+    {
+      "id" : "full-text@definition",
+      "source" : "The URL will reach the full-text of the article.",
+      "target" : ""
+    },
+    {
+      "id" : "supplement",
+      "source" : "Supplement",
+      "target" : ""
+    },
+    {
+      "id" : "supplement@definition",
+      "source" : "The URL will reach a supplement, appendix, or additional supporting information for the article.",
+      "target" : ""
+    },
+    {
+      "id" : "webpage",
+      "source" : "Webpage",
+      "target" : ""
+    },
+    {
+      "id" : "webpage@definition",
+      "source" : "The URL will reach a webpage related to the article, where the content is not easily classified as abstract, full-text or supplement.",
+      "target" : ""
+    },
+    {
+      "id" : "file-directory",
+      "source" : "File directory",
+      "target" : ""
+    },
+    {
+      "id" : "file-directory@definition",
+      "source" : "The URL will reach a file directory.",
+      "target" : ""
+    },
+    {
+      "id" : "code-repository",
+      "source" : "Code repository",
+      "target" : ""
+    },
+    {
+      "id" : "code-repository@definition",
+      "source" : "File archive and web hosting facility for source code of software, documentation, web pages, and other works.",
+      "target" : ""
+    },
+    {
+      "id" : "restricted",
+      "source" : "Restricted",
+      "target" : ""
+    },
+    {
+      "id" : "restricted@definition",
+      "source" : "The URL content has restricted access (e.g. subcription required).",
+      "target" : ""
+    },
+    {
+      "id" : "compressed-file",
+      "source" : "Compressed file",
+      "target" : ""
+    },
+    {
+      "id" : "compressed-file@definition",
+      "source" : "Compressed archive file (e.g. a zip file) that contains multiple files",
+      "target" : ""
+    },
+    {
+      "id" : "doi-based",
+      "source" : "DOI Based",
+      "target" : ""
+    },
+    {
+      "id" : "doi-based@definition",
+      "source" : "The URL is derived from the Digital Object Identifier (DOI).",
+      "target" : ""
+    },
+    {
+      "id" : "pdf",
+      "source" : "PDF",
+      "target" : ""
+    },
+    {
+      "id" : "pdf@definition",
+      "source" : "The URL will reach content in PDF form.",
+      "target" : ""
+    },
+    {
+      "id" : "json",
+      "source" : "JSON",
+      "target" : ""
+    },
+    {
+      "id" : "json@definition",
+      "source" : "The URL will reach content in JSON format.",
+      "target" : ""
+    },
+    {
+      "id" : "xml",
+      "source" : "XML",
+      "target" : ""
+    },
+    {
+      "id" : "xml@definition",
+      "source" : "The URL will reach content in XML format.",
+      "target" : ""
+    },
+    {
+      "id" : "version-specific",
+      "source" : "Version Specific",
+      "target" : ""
+    },
+    {
+      "id" : "version-specific@definition",
+      "source" : "The URL will reach content that is a specific version of the article.",
+      "target" : ""
+    },
+    {
+      "id" : "computable-resource",
+      "source" : "Computable resource",
+      "target" : ""
+    },
+    {
+      "id" : "computable-resource@definition",
+      "source" : "The URL will reach content that is machine-interpretable.",
+      "target" : ""
+    },
+    {
+      "id" : "not-specified",
+      "source" : "Not Specified",
+      "target" : ""
+    },
+    {
+      "id" : "not-specified@definition",
+      "source" : "Used when URL classifier is not specified but expected in a system.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,227 @@
+{
+  "id" : "CodeSystem-insurance-product-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "commppo",
+      "source" : "Commercial PPO",
+      "target" : ""
+    },
+    {
+      "id" : "commppo@definition",
+      "source" : "Health insurance provided through a Preferred Provider Organization (PPO).",
+      "target" : ""
+    },
+    {
+      "id" : "commhdhp",
+      "source" : "Commercial HDHP",
+      "target" : ""
+    },
+    {
+      "id" : "commhdhp@definition",
+      "source" : "Health insurance provided through a High Deductible Health Plan (HDHP).",
+      "target" : ""
+    },
+    {
+      "id" : "commpos",
+      "source" : "Commercial POS",
+      "target" : ""
+    },
+    {
+      "id" : "commpos@definition",
+      "source" : "Health insurance provided through a Point-of-Service (POS) Plan.",
+      "target" : ""
+    },
+    {
+      "id" : "commhmo",
+      "source" : "Commercial HMO",
+      "target" : ""
+    },
+    {
+      "id" : "commhmo@definition",
+      "source" : "Health insurance provided through a Health Maintenance Organization (HMO).",
+      "target" : ""
+    },
+    {
+      "id" : "commepo",
+      "source" : "Commercial EPO",
+      "target" : ""
+    },
+    {
+      "id" : "commepo@definition",
+      "source" : "Health insurance provided through a Exclusive Provider Organization(EPO)",
+      "target" : ""
+    },
+    {
+      "id" : "medi",
+      "source" : "Medicaid",
+      "target" : ""
+    },
+    {
+      "id" : "medi@definition",
+      "source" : "Health insurance provided to eligible adults and children under the Federal Medicaid program",
+      "target" : ""
+    },
+    {
+      "id" : "medihmo",
+      "source" : "Medicaid HMO",
+      "target" : ""
+    },
+    {
+      "id" : "medihmo@definition",
+      "source" : "Health insurance provided to eligible adults and children under the Federal Medicaid program through a Health Maintenance Organization (HMO).",
+      "target" : ""
+    },
+    {
+      "id" : "mediadv",
+      "source" : "Medicare Advantage",
+      "target" : ""
+    },
+    {
+      "id" : "mediadv@definition",
+      "source" : "Health insurance provided by a private company that contracts with Medicare to provide all Medicare Part A and Part B benefits.",
+      "target" : ""
+    },
+    {
+      "id" : "mediadvhmo",
+      "source" : "Medicare Advantage HMO",
+      "target" : ""
+    },
+    {
+      "id" : "mediadvhmo@definition",
+      "source" : "Health insurance offered by a private company that contracts with Medicare to provide all Medicare Part A and Part B benefits through a Health Maintenance Organization (HMO).",
+      "target" : ""
+    },
+    {
+      "id" : "media",
+      "source" : "Medicare Part A",
+      "target" : ""
+    },
+    {
+      "id" : "media@definition",
+      "source" : "Health insurance provided under the Federal Medicare program covering inpatient hospital stays, care in a skilled nursing facility, hospice care, and some home health care.",
+      "target" : ""
+    },
+    {
+      "id" : "medib",
+      "source" : "Medicare Part B",
+      "target" : ""
+    },
+    {
+      "id" : "medib@definition",
+      "source" : "Health insurance provided under the Federal Medicfare program covering certain doctors' services, outpatient care, medical supplies, and preventive services.",
+      "target" : ""
+    },
+    {
+      "id" : "medid",
+      "source" : "Medicare Part D",
+      "target" : ""
+    },
+    {
+      "id" : "medid@definition",
+      "source" : "Health insurance provided under the Federal Medicare program covering prescription drugs.",
+      "target" : ""
+    },
+    {
+      "id" : "mediab",
+      "source" : "Medicare A/B",
+      "target" : ""
+    },
+    {
+      "id" : "mediab@definition",
+      "source" : "Health insurance provided under the Federal Medicare program covering inpatient hospital stays, care in a skilled nursing facility, hospice care, some home health care, certain doctors' services, outpatient care, medical supplies, and preventive services.",
+      "target" : ""
+    },
+    {
+      "id" : "qhp",
+      "source" : "Qualified Health Plan",
+      "target" : ""
+    },
+    {
+      "id" : "qhp@definition",
+      "source" : "Health insurance provided through and certified by the Health Insurance Marketplace that provides essential health benefits (EHBs), follows established limits on cost sharing, and meets other requirements outlined within the application process.",
+      "target" : ""
+    },
+    {
+      "id" : "ihs",
+      "source" : "Indian Health Service",
+      "target" : ""
+    },
+    {
+      "id" : "ihs@definition",
+      "source" : "Health care program provided to United States American Indians and Alaska Natives.",
+      "target" : ""
+    },
+    {
+      "id" : "fep",
+      "source" : "Federal Employee Program",
+      "target" : ""
+    },
+    {
+      "id" : "fep@definition",
+      "source" : "Health insurance provided to employees of the Federal government.",
+      "target" : ""
+    },
+    {
+      "id" : "tri",
+      "source" : "TRICARE",
+      "target" : ""
+    },
+    {
+      "id" : "tri@definition",
+      "source" : "Health care program provided to uniformed service members, retirees, and their families around the world.",
+      "target" : ""
+    },
+    {
+      "id" : "va",
+      "source" : "Veterans Affairs Plan",
+      "target" : ""
+    },
+    {
+      "id" : "va@definition",
+      "source" : "Health care program provided to eligible veterans.",
+      "target" : ""
+    },
+    {
+      "id" : "dent",
+      "source" : "Dental Plan",
+      "target" : ""
+    },
+    {
+      "id" : "dent@definition",
+      "source" : "Health insurance provided to cover services related to the study, diagnosis, prevention, and treatment of diseases, disorders, and conditions of the oral cavity.",
+      "target" : ""
+    },
+    {
+      "id" : "denthmo",
+      "source" : "Dental HMO",
+      "target" : ""
+    },
+    {
+      "id" : "denthmo@definition",
+      "source" : "Health insurance provided to cover services related to the study, diagnosis, prevention, and treatment of diseases, disorders, and conditions of the oral cavity provided through a Health Maintenance Organization (HMO).",
+      "target" : ""
+    },
+    {
+      "id" : "vis",
+      "source" : "Vision Plan",
+      "target" : ""
+    },
+    {
+      "id" : "vis@definition",
+      "source" : "Health insurance provided to cover services related to the study, diagnosis, prevention, and treatment of diseases, disorders, and conditions of the eyes.",
+      "target" : ""
+    },
+    {
+      "id" : "vishmo",
+      "source" : "Vision HMO",
+      "target" : ""
+    },
+    {
+      "id" : "vishmo@definition",
+      "source" : "Health insurance provided to cover services related to the study, diagnosis, prevention, and treatment of diseases, disorders, and conditions of the eyes provided through a Health Maintenance Organization (HMO).",
+      "target" : ""
+    }]
+  }]
+}

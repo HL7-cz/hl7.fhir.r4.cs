@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-research-subject-state-type" original="Resource CodeSystem-research-subject-state-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-research-subject-state-type" resname="Milestone">
+        <source>Milestone status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state-type" resname="Milestone@definition">
+        <source>One of a set of milestone events that once they have occurred remain true thereafter.  For example once a subject has reached the &quot;Signed Informed Consent&quot; milestone they achieve a status of &quot;Consented&quot; that will be true thereafter, even when they have left the study.  For a subject a number of these states can be simulataneously true and should be recorded.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state-type" resname="Enrollment">
+        <source>Enrollment status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-subject-state-type" resname="Enrollment@definition">
+        <source>This is a status that can only have a single value at a given point in time.  The subject is either on-study or off-study.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

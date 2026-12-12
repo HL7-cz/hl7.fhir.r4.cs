@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-transaction-mode" original="Resource CodeSystem-transaction-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-transaction-mode" resname="not-supported">
+        <source>None</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="not-supported@definition">
+        <source>Neither batch or transaction is supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="batch">
+        <source>Batches supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="batch@definition">
+        <source>Batches are  supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="transaction">
+        <source>Transactions Supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="transaction@definition">
+        <source>Transactions are supported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="both">
+        <source>Batches &amp; Transactions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-transaction-mode" resname="both@definition">
+        <source>Both batches and transactions are supported.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

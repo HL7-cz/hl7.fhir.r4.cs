@@ -1,0 +1,71 @@
+{
+  "id" : "CodeSystem-v3-IdentifierScope",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BUSN",
+      "source" : "Business Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "BUSN@definition",
+      "original" : "Description: An identifier whose scope is defined by the business practices associated with the object. In contrast to the other scope identifiers, the scope of the use of the id is not necessarily restricted to a single object, but may be reused for other objects closely associated with the object due to business practice.",
+      "source" : "**Description:** An identifier whose scope is defined by the business practices associated with the object. In contrast to the other scope identifiers, the scope of the use of the id is not necessarily restricted to a single object, but may be reused for other objects closely associated with the object due to business practice.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OBJ",
+      "source" : "Object Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "OBJ@definition",
+      "original" : "Description: The identifier associated with a particular object. It remains consistent as the object undergoes state transitions.",
+      "source" : "**Description:** The identifier associated with a particular object. It remains consistent as the object undergoes state transitions.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VER",
+      "source" : "Version Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "VER@definition",
+      "original" : "Description: An identifier that references a particular object as it existed at a given point in time. The identifier SHALL change with each state transition on the object. I.e. The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\\r\\n\\n                        \\n                            NOTE: Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.",
+      "source" : "**Description:** An identifier that references a particular object as it existed at a given point in time. The identifier **SHALL** change with each state transition on the object. I.e. The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\r\n\r\n **NOTE:** Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VW",
+      "source" : "View Specific Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "VW@definition",
+      "original" : "Description: An identifier that references a particular object as it existed at a given point in time. The identifier SHALL change with each state transition on the object.\\r\\n\\n                        \\n                           Example The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\\r\\n\\n                        \\n                            NOTE: Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.",
+      "source" : "**Description:** An identifier that references a particular object as it existed at a given point in time. The identifier **SHALL** change with each state transition on the object.\r\n\r\n**Example** The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\r\n\r\n **NOTE:** Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!BUSN@definition",
+      "source" : "Description: An identifier whose scope is defined by the business practices associated with the object. In contrast to the other scope identifiers, the scope of the use of the id is not necessarily restricted to a single object, but may be reused for other objects closely associated with the object due to business practice.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OBJ@definition",
+      "source" : "Description: The identifier associated with a particular object. It remains consistent as the object undergoes state transitions.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VER@definition",
+      "source" : "Description: An identifier that references a particular object as it existed at a given point in time. The identifier SHALL change with each state transition on the object. I.e. The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\\r\\n\\n                        \\n                            NOTE: Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VW@definition",
+      "source" : "Description: An identifier that references a particular object as it existed at a given point in time. The identifier SHALL change with each state transition on the object.\\r\\n\\n                        \\n                           Example The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\\r\\n\\n                        \\n                            NOTE: Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.",
+      "target" : ""
+    }]
+  }]
+}

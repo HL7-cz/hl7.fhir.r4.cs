@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-payeetype" original="Resource CodeSystem-payeetype" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-payeetype" resname="subscriber">
+        <source>Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="subscriber@definition">
+        <source>The subscriber (policy holder) will be reimbursed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="provider">
+        <source>Provider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="provider@definition">
+        <source>Any benefit payable will be paid to the provider (Assignment of Benefit).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="beneficiary">
+        <source>Beneficiary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="beneficiary@definition">
+        <source>The beneficiary (patient) will be reimbursed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="other">
+        <source>Other</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="other@definition">
+        <source>Any benefit payable will be paid to a third party such as a guarantor.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="!!other@definition">
+        <source>Any benefit payable will be paid to a third party such as a guarrantor.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

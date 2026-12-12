@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-related-artifact-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "documentation",
+      "source" : "Documentation",
+      "target" : ""
+    },
+    {
+      "id" : "documentation@definition",
+      "source" : "Additional documentation for the knowledge resource. This would include additional instructions on usage as well as additional information on clinical context or appropriateness.",
+      "target" : ""
+    },
+    {
+      "id" : "justification",
+      "source" : "Justification",
+      "target" : ""
+    },
+    {
+      "id" : "justification@definition",
+      "source" : "A summary of the justification for the knowledge resource including supporting evidence, relevant guidelines, or other clinically important information. This information is intended to provide a way to make the justification for the knowledge resource available to the consumer of interventions or results produced by the knowledge resource.",
+      "target" : ""
+    },
+    {
+      "id" : "citation",
+      "source" : "Citation",
+      "target" : ""
+    },
+    {
+      "id" : "citation@definition",
+      "source" : "Bibliographic citation for papers, references, or other relevant material for the knowledge resource. This is intended to allow for citation of related material, but that was not necessarily specifically prepared in connection with this knowledge resource.",
+      "target" : ""
+    },
+    {
+      "id" : "predecessor",
+      "source" : "Predecessor",
+      "target" : ""
+    },
+    {
+      "id" : "predecessor@definition",
+      "source" : "The previous version of the knowledge resource.",
+      "target" : ""
+    },
+    {
+      "id" : "successor",
+      "source" : "Successor",
+      "target" : ""
+    },
+    {
+      "id" : "successor@definition",
+      "source" : "The next version of the knowledge resource.",
+      "target" : ""
+    },
+    {
+      "id" : "derived-from",
+      "source" : "Derived From",
+      "target" : ""
+    },
+    {
+      "id" : "derived-from@definition",
+      "source" : "The knowledge resource is derived from the related artifact. This is intended to capture the relationship in which a particular knowledge resource is based on the content of another artifact, but is modified to capture either a different set of overall requirements, or a more specific set of requirements such as those involved in a particular institution or clinical setting.",
+      "target" : ""
+    },
+    {
+      "id" : "depends-on",
+      "source" : "Depends On",
+      "target" : ""
+    },
+    {
+      "id" : "depends-on@definition",
+      "source" : "The knowledge resource depends on the given related artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "composed-of",
+      "source" : "Composed Of",
+      "target" : ""
+    },
+    {
+      "id" : "composed-of@definition",
+      "source" : "The knowledge resource is composed of the given related artifact.",
+      "target" : ""
+    }]
+  }]
+}

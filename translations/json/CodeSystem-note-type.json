@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-note-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "display",
+      "source" : "Display",
+      "target" : ""
+    },
+    {
+      "id" : "display@definition",
+      "source" : "Display the note.",
+      "target" : ""
+    },
+    {
+      "id" : "print",
+      "source" : "Print (Form)",
+      "target" : ""
+    },
+    {
+      "id" : "print@definition",
+      "source" : "Print the note on the form.",
+      "target" : ""
+    },
+    {
+      "id" : "printoper",
+      "source" : "Print (Operator)",
+      "target" : ""
+    },
+    {
+      "id" : "printoper@definition",
+      "source" : "Print the note for the operator.",
+      "target" : ""
+    }]
+  }]
+}

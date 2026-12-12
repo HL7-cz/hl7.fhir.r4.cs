@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-encounter-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : ""
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "The Encounter has not yet started.",
+      "target" : ""
+    },
+    {
+      "id" : "arrived",
+      "source" : "Arrived",
+      "target" : ""
+    },
+    {
+      "id" : "arrived@definition",
+      "source" : "The Patient is present for the encounter, however is not currently meeting with a practitioner.",
+      "target" : ""
+    },
+    {
+      "id" : "triaged",
+      "source" : "Triaged",
+      "target" : ""
+    },
+    {
+      "id" : "triaged@definition",
+      "source" : "The patient has been assessed for the priority of their treatment based on the severity of their condition.",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The Encounter has begun and the patient is present / the practitioner and the patient are meeting.",
+      "target" : ""
+    },
+    {
+      "id" : "onleave",
+      "source" : "On Leave",
+      "target" : ""
+    },
+    {
+      "id" : "onleave@definition",
+      "source" : "The Encounter has begun, but the patient is temporarily on leave.",
+      "target" : ""
+    },
+    {
+      "id" : "finished",
+      "source" : "Finished",
+      "target" : ""
+    },
+    {
+      "id" : "finished@definition",
+      "source" : "The Encounter has ended.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The Encounter has ended before it has begun.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This instance should not have been part of this patient's medical record.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The encounter status is unknown. Note that \"unknown\" is a value of last resort and every attempt should be made to provide a meaningful value other than \"unknown\".",
+      "target" : ""
+    }]
+  }]
+}

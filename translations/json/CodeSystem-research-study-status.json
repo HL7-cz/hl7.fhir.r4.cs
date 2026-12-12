@@ -1,0 +1,329 @@
+{
+  "id" : "CodeSystem-research-study-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "overall-study",
+      "source" : "Overall study",
+      "target" : null
+    },
+    {
+      "id" : "overall-study@definition",
+      "source" : "Used for documenting the start and end of the overall study, distinct from progress states.",
+      "target" : null
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "Study is opened for accrual.",
+      "target" : ""
+    },
+    {
+      "id" : "active-but-not-recruiting",
+      "source" : "Active, not recruiting",
+      "target" : null
+    },
+    {
+      "id" : "active-but-not-recruiting@definition",
+      "source" : "The study is ongoing, and participants are receiving an intervention or being examined, but potential participants are not currently being recruited or enrolled.",
+      "target" : null
+    },
+    {
+      "id" : "administratively-completed",
+      "source" : "Administratively Completed",
+      "target" : ""
+    },
+    {
+      "id" : "administratively-completed@definition",
+      "source" : "Study is completed prematurely and will not resume; patients are no longer examined nor treated.",
+      "target" : ""
+    },
+    {
+      "id" : "approved",
+      "source" : "Approved",
+      "target" : ""
+    },
+    {
+      "id" : "approved@definition",
+      "source" : "Protocol is approved by the review board.",
+      "target" : ""
+    },
+    {
+      "id" : "closed-to-accrual",
+      "source" : "Closed to Accrual",
+      "target" : ""
+    },
+    {
+      "id" : "closed-to-accrual@definition",
+      "source" : "Study is closed for accrual; patients can be examined and treated.",
+      "target" : ""
+    },
+    {
+      "id" : "closed-to-accrual-and-intervention",
+      "source" : "Closed to Accrual and Intervention",
+      "target" : ""
+    },
+    {
+      "id" : "closed-to-accrual-and-intervention@definition",
+      "original" : "Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment or intervention but are still being followed according to the primary objective of the study.",
+      "source" : "Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment or intervention but are still being      followed according to the primary objective of the study.",
+      "target" : "!!"
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "original" : "Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment\\nor intervention but are still being followed according to the primary objective of the study.",
+      "source" : "The study closed according to the study plan. There will be no further treatments,      interventions or data collection.",
+      "target" : "!!"
+    },
+    {
+      "id" : "disapproved",
+      "source" : "Disapproved",
+      "target" : ""
+    },
+    {
+      "id" : "disapproved@definition",
+      "source" : "Protocol was disapproved by the review board.",
+      "target" : ""
+    },
+    {
+      "id" : "enrolling-by-invitation",
+      "source" : "Enrolling by invitation",
+      "target" : null
+    },
+    {
+      "id" : "enrolling-by-invitation@definition",
+      "source" : "The study is selecting its participants from a population, or group of people,      decided on by the researchers in advance. These studies are not open to everyone      who meets the eligibility criteria but only to people in that particular population,      who are specifically invited to participate.",
+      "target" : null
+    },
+    {
+      "id" : "in-review",
+      "source" : "In Review",
+      "target" : ""
+    },
+    {
+      "id" : "in-review@definition",
+      "source" : "Protocol is submitted to the review board for approval.",
+      "target" : ""
+    },
+    {
+      "id" : "not-yet-recruiting",
+      "source" : "Not yet recruiting",
+      "target" : null
+    },
+    {
+      "id" : "not-yet-recruiting@definition",
+      "source" : "The study has not started recruiting participants.",
+      "target" : null
+    },
+    {
+      "id" : "recruiting",
+      "source" : "Recruiting",
+      "target" : null
+    },
+    {
+      "id" : "recruiting@definition",
+      "source" : "The study is currently recruiting participants.",
+      "target" : null
+    },
+    {
+      "id" : "temporarily-closed-to-accrual",
+      "source" : "Temporarily Closed to Accrual",
+      "target" : ""
+    },
+    {
+      "id" : "temporarily-closed-to-accrual@definition",
+      "source" : "Study is temporarily closed for accrual; can be potentially resumed in the future; patients can be examined and treated.",
+      "target" : ""
+    },
+    {
+      "id" : "temporarily-closed-to-accrual-and-intervention",
+      "source" : "Temporarily Closed to Accrual and Intervention",
+      "target" : ""
+    },
+    {
+      "id" : "temporarily-closed-to-accrual-and-intervention@definition",
+      "source" : "Study is temporarily closed for accrual and intervention and potentially can be resumed in the future.",
+      "target" : ""
+    },
+    {
+      "id" : "terminated",
+      "source" : "Terminated",
+      "target" : null
+    },
+    {
+      "id" : "terminated@definition",
+      "source" : "The study has stopped early and will not start again. Participants are no longer being examined or treated.",
+      "target" : null
+    },
+    {
+      "id" : "withdrawn",
+      "source" : "Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn@definition",
+      "source" : "Protocol was withdrawn by the lead organization.",
+      "target" : ""
+    },
+    {
+      "id" : "record-verification",
+      "source" : "Record Verification",
+      "target" : null
+    },
+    {
+      "id" : "record-verification@definition",
+      "source" : "Record has been verified.",
+      "target" : null
+    },
+    {
+      "id" : "primary-outcome-data-collection",
+      "source" : "Primary outcome data collection",
+      "target" : null
+    },
+    {
+      "id" : "primary-outcome-data-collection@definition",
+      "source" : "The data has been obtained for the primary outcomes from all participants.",
+      "target" : null
+    },
+    {
+      "id" : "registration-submission",
+      "source" : "Registration submission",
+      "target" : null
+    },
+    {
+      "id" : "registration-submission@definition",
+      "source" : "The initial record has been submitted for registration.",
+      "target" : null
+    },
+    {
+      "id" : "registration-submission-qc",
+      "source" : "Registration submission Quality Check",
+      "target" : null
+    },
+    {
+      "id" : "registration-submission-qc@definition",
+      "source" : "The initial record submission has been confirmed to meet acceptance criteria for registration.",
+      "target" : null
+    },
+    {
+      "id" : "registration-posting",
+      "source" : "Registration posting",
+      "target" : null
+    },
+    {
+      "id" : "registration-posting@definition",
+      "source" : "The initial record has been registered and published.",
+      "target" : null
+    },
+    {
+      "id" : "results-submission",
+      "source" : "Results submission",
+      "target" : null
+    },
+    {
+      "id" : "results-submission@definition",
+      "source" : "Study results have been submitted.",
+      "target" : null
+    },
+    {
+      "id" : "results-submission-qc",
+      "source" : "Results submission Quality Check",
+      "target" : null
+    },
+    {
+      "id" : "results-submission-qc@definition",
+      "source" : "The submitted study results have been confirmed to meet acceptance criteria for publication.",
+      "target" : null
+    },
+    {
+      "id" : "results-posting",
+      "source" : "Results posting",
+      "target" : null
+    },
+    {
+      "id" : "results-posting@definition",
+      "source" : "Study results have been published in the registry.",
+      "target" : null
+    },
+    {
+      "id" : "disposition-submission",
+      "source" : "Disposition submission",
+      "target" : null
+    },
+    {
+      "id" : "disposition-submission@definition",
+      "source" : "A request for deferral of study submission requirements has been submitted.",
+      "target" : null
+    },
+    {
+      "id" : "disposition-submission-qc",
+      "source" : "Disposition submission Quality Check",
+      "target" : null
+    },
+    {
+      "id" : "disposition-submission-qc@definition",
+      "source" : "The submitted request for deferral of study submission requirements has been confirmed for acceptance for publication.",
+      "target" : null
+    },
+    {
+      "id" : "disposition-posting",
+      "source" : "Disposition posting",
+      "target" : null
+    },
+    {
+      "id" : "disposition-posting@definition",
+      "source" : "The request for deferral of study submission requirements has been published in the registry.",
+      "target" : null
+    },
+    {
+      "id" : "update-submission",
+      "source" : "Update submission",
+      "target" : null
+    },
+    {
+      "id" : "update-submission@definition",
+      "source" : "An update to the record has been submitted.",
+      "target" : null
+    },
+    {
+      "id" : "update-posting",
+      "source" : "Update posting",
+      "target" : null
+    },
+    {
+      "id" : "update-posting@definition",
+      "source" : "An update to the record has been published in the registry.",
+      "target" : null
+    },
+    {
+      "id" : "update-submission-qc",
+      "source" : "Update Submission Quality Check",
+      "target" : null
+    },
+    {
+      "id" : "update-submission-qc@definition",
+      "source" : "The submitted record has been confirmed to meet acceptance criteria for publication.",
+      "target" : null
+    },
+    {
+      "id" : "!!closed-to-accrual-and-intervention@definition",
+      "source" : "Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment or intervention but are still being followed according to the primary objective of the study.",
+      "target" : ""
+    },
+    {
+      "id" : "!!completed@definition",
+      "source" : "Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment\\nor intervention but are still being followed according to the primary objective of the study.",
+      "target" : ""
+    }]
+  }]
+}

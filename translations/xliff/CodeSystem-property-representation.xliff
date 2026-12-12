@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-property-representation" original="Resource CodeSystem-property-representation" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlAttr">
+        <source>XML Attribute</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlAttr@definition">
+        <source>In XML, this property is represented as an attribute not an element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlText">
+        <source>XML Text</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlText@definition">
+        <source>This element is represented using the XML text attribute (primitives only).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="typeAttr">
+        <source>Type Attribute</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="typeAttr@definition">
+        <source>The type of this element is indicated using xsi:type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="cdaText">
+        <source>CDA Text Format</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="cdaText@definition">
+        <source>Use CDA narrative instead of XHTML.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xhtml">
+        <source>XHTML</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xhtml@definition">
+        <source>The property is represented using XHTML.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

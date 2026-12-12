@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-consent-data-meaning" original="Resource CodeSystem-consent-data-meaning" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="instance">
+        <source>Instance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="instance@definition">
+        <source>The consent applies directly to the instance of the resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="related">
+        <source>Related</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="related@definition">
+        <source>The consent applies directly to the instance of the resource and instances it refers to.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="dependents">
+        <source>Dependents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="dependents@definition">
+        <source>The consent applies directly to the instance of the resource and instances that refer to it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="authoredby">
+        <source>AuthoredBy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="authoredby@definition">
+        <source>The consent applies to instances of resources that are authored by.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

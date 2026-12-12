@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v2-0180",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "MAD",
+      "source" : "Add record to master file",
+      "target" : ""
+    },
+    {
+      "id" : "MAD@definition",
+      "source" : "Add record to master file",
+      "target" : null
+    },
+    {
+      "id" : "MDL",
+      "source" : "Delete record from master file",
+      "target" : ""
+    },
+    {
+      "id" : "MDL@definition",
+      "source" : "Delete record from master file",
+      "target" : null
+    },
+    {
+      "id" : "MUP",
+      "source" : "Update record for master file",
+      "target" : ""
+    },
+    {
+      "id" : "MUP@definition",
+      "source" : "Update record for master file",
+      "target" : null
+    },
+    {
+      "id" : "MDC",
+      "source" : "Deactivate: discontinue using record in master file, but do not delete from database",
+      "target" : ""
+    },
+    {
+      "id" : "MDC@definition",
+      "source" : "Deactivate: discontinue using record in master file, but do not delete from database",
+      "target" : null
+    },
+    {
+      "id" : "MAC",
+      "source" : "Reactivate deactivated record",
+      "target" : ""
+    },
+    {
+      "id" : "MAC@definition",
+      "source" : "Reactivate deactivated record",
+      "target" : null
+    }]
+  }]
+}

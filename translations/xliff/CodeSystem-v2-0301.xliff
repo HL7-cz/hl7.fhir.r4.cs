@@ -1,0 +1,196 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0301" original="Resource CodeSystem-v2-0301" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0301" resname="CAP">
+        <source>College of American Pathologist Accreditation Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="CAP@definition">
+        <source>Allows for the ability to designate organization identifier as a &quot;CAP&quot; assigned number (for labs)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="CLIA">
+        <source>Clinical Laboratory Improvement Amendments</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="CLIA@definition">
+        <source>Clinical Laboratory Improvement Amendments. Allows for the ability to designate organization identifier as a &quot;CLIA&quot; assigned number (for labs)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="CLIP">
+        <source>Clinical laboratory Improvement Program</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="CLIP@definition">
+        <source>Clinical laboratory Improvement Program. Allows for the ability to designate organization identifier as a &quot;CLIP&quot; assigned number (for labs).Â  Used by US Department of Defense.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="DNS">
+        <source>Domain Name System</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="DNS@definition">
+        <source>An Internet host name, in accordance with RFC 1035; or an IP address. Either in ASCII or as integers, with periods between components (&quot;dotted&quot; notation).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="EUI64">
+        <source>IEEE 64-bit Extended Unique Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="EUI64@definition">
+        <source>IEEE 64-bit Extended Unique Identifier is comprised of a  24-bit company identifier and a 40-bit instance identifier.  The value shall be formatted as 16 ASCII HEX digits, for example, “AABBCC1122334455”.  The 24-bit company identifier, formally known as Organizationally Unique Identifier (OUI-24), is guaranteed to be globally unique.  The 40-bit extensions are assigned by manufacturers.  This identifier is often used in equipment interfaces (e.g., “MAC” address format for IPv4 &amp; IPv6).  [See http://standards.ieee.org/regauth/oui/tutorials/EUI64.html for a detailed explanation of the format.]</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="GUID">
+        <source>globally unique identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="GUID@definition">
+        <source>Same as UUID.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="HCD">
+        <source>CEN Healthcare Coding Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="HCD@definition">
+        <source>The CEN Healthcare Coding Scheme Designator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="HL7">
+        <source>HL7 registration schemes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="HL7@definition">
+        <source>HL7 registration schemes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="ISO">
+        <source>ISO Object Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="ISO@definition">
+        <source>An International Standards Organization Object Identifier (OID), in accordance with ISO/IEC 8824.  Formatted as decimal digits separated by periods; recommended limit of 64 characters</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="L">
+        <source>Local</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="L@definition">
+        <source>These are reserved for locally defined coding schemes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="L,M,N">
+        <source>Local</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="L,M,N@definition">
+        <source>These are reserved for locally defined coding schemes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="M">
+        <source>Local</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="M@definition">
+        <source>These are reserved for locally defined coding schemes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="N">
+        <source>Local</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="N@definition">
+        <source>These are reserved for locally defined coding schemes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="NPI">
+        <source>US National Provider Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="NPI@definition">
+        <source>Allows for the ability to designate organization identifier as a &quot;NPI&quot; assigned number (lab, any medical provider, can be a person or an organization)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="Random">
+        <source>Random</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="Random@definition">
+        <source>Usually a base64 encoded string of random bits.&lt;p&gt;Note: Random IDs are typically used for instance identifiers, rather than an identifier of an Assigning Authority that issues instance identifiers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="URI">
+        <source>Uniform Resource Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="URI@definition">
+        <source>Uniform Resource Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="UUID">
+        <source>Universal Unique Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="UUID@definition">
+        <source>The DCE Universal Unique Identifier, in accordance with RFC 4122. Recommended format is 32 hexadecimal digits separated by hyphens, in the digit grouping 8-4-4-4-12</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="x400">
+        <source>X.400 MHS identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="x400@definition">
+        <source>An X.400 MHS identifier. Recommended format is in accordance with RFC 1649</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="x500">
+        <source>X500 directory Name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="x500@definition">
+        <source>An X.500 directory name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!EUI64@codesystem-concept-comments">
+        <source>OUI-24 values are administered by the IEEE Registration Authority.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!GUID@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v2.7; use UUID instead</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!HCD@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v2.7; does not identify Assigning Authorities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!HL7@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v2.7; HL7 assigns ISO OIDs for Assigning Authorities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!L@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v 2.8</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!L,M,N@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v 2.8</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!M@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v 2.8</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!N@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v 2.8</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0301" resname="!!Random@codesystem-concept-comments">
+        <source>Retained for backward compatibility only as of v2.7; equivalent to a locally defined entity identifier scheme; use L. M, or N instead.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

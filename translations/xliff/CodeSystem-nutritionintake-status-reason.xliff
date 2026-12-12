@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-nutritionintake-status-reason" original="Resource CodeSystem-nutritionintake-status-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="incomplete-data">
+        <source>Incomplete Data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="incomplete-data@definition">
+        <source>Data needed to safely act on the intake which was expected to become available independent of the intake is not yet available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="unable-to-provide-care">
+        <source>Unable to provide care</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="unable-to-provide-care@definition">
+        <source>Fulfiller not able to provide appropriate care associated with fulfilling the intake.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="request-clarification">
+        <source>Request requires clarification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="request-clarification@definition">
+        <source>Clarification is required before the intake can be acted upon.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="allergy">
+        <source>Allergy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="allergy@definition">
+        <source>The patient/subject is believed to be allergic to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="suspected-intolerance">
+        <source>Suspected intolerance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="suspected-intolerance@definition">
+        <source>The patient/subject is believed to have an intolerance to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="scheduled-for-surgery">
+        <source>Patient/subject scheduled for surgery</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="scheduled-for-surgery@definition">
+        <source>Patient/subject is receiving surgery and/or the subject is scheduled to be admitted for surgery in the near future. The intake will be resumed when the subject has sufficiently recovered from the surgery.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="product-not-available">
+        <source>Product not available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-nutritionintake-status-reason" resname="product-not-available@definition">
+        <source>Cannot supply product.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

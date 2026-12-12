@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-device-status" original="Resource CodeSystem-device-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-device-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="active@definition">
+        <source>The device is available for use.  Note: For *implanted devices*  this means that the device is implanted in the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="inactive@definition">
+        <source>The device is no longer available for use (e.g. lost, expired, damaged).  Note: For *implanted devices*  this means that the device has been removed from the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="entered-in-error@definition">
+        <source>The device was entered in error and voided.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-status" resname="unknown@definition">
+        <source>The status of the device has not been determined.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,53 @@
+{
+  "id" : "CodeSystem-v3-QueryResponse",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AE",
+      "source" : "ApplicationError",
+      "target" : ""
+    },
+    {
+      "id" : "AE@definition",
+      "original" : "Query Error.  Application Error.",
+      "source" : "Query Error. Application Error.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NF",
+      "source" : "No data found",
+      "target" : ""
+    },
+    {
+      "id" : "NF@definition",
+      "source" : "No errors, but no data was found matching the query request specification.",
+      "target" : ""
+    },
+    {
+      "id" : "OK",
+      "source" : "Data found",
+      "target" : ""
+    },
+    {
+      "id" : "OK@definition",
+      "source" : "Query reponse data found for 1 or more result sets matching the query request specification.",
+      "target" : ""
+    },
+    {
+      "id" : "QE",
+      "source" : "QueryParameterError",
+      "target" : ""
+    },
+    {
+      "id" : "QE@definition",
+      "source" : "QueryError. Problem with input ParmetersError",
+      "target" : ""
+    },
+    {
+      "id" : "!!AE@definition",
+      "source" : "Query Error.  Application Error.",
+      "target" : ""
+    }]
+  }]
+}

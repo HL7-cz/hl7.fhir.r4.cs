@@ -1,0 +1,42 @@
+{
+  "id" : "CodeSystem-v2-0355",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PL",
+      "source" : "Person location",
+      "target" : ""
+    },
+    {
+      "id" : "PL@definition",
+      "source" : "Person location",
+      "target" : null
+    },
+    {
+      "id" : "CE",
+      "source" : "Coded element",
+      "target" : ""
+    },
+    {
+      "id" : "CE@definition",
+      "source" : "Coded element",
+      "target" : null
+    },
+    {
+      "id" : "CWE",
+      "source" : "Coded with Exceptions",
+      "target" : ""
+    },
+    {
+      "id" : "CWE@definition",
+      "source" : "Coded with Exceptions",
+      "target" : null
+    },
+    {
+      "id" : "!!CE@codesystem-concept-comments",
+      "source" : "Withdrawn as of v2.6 - CE has been replaced by CNE and CWE",
+      "target" : ""
+    }]
+  }]
+}

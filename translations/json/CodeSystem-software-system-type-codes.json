@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-software-system-type-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "authoring",
+      "source" : "Authoring",
+      "target" : ""
+    },
+    {
+      "id" : "authoring@definition",
+      "source" : "A knowledge authoring environment",
+      "target" : ""
+    },
+    {
+      "id" : "testing",
+      "source" : "Testing",
+      "target" : ""
+    },
+    {
+      "id" : "testing@definition",
+      "source" : "A testing environment",
+      "target" : ""
+    },
+    {
+      "id" : "tooling",
+      "source" : "Tooling",
+      "target" : ""
+    },
+    {
+      "id" : "tooling@definition",
+      "source" : "Tooling software",
+      "target" : ""
+    },
+    {
+      "id" : "evaluation",
+      "source" : "Evaluation",
+      "target" : ""
+    },
+    {
+      "id" : "evaluation@definition",
+      "source" : "A knowledge evaluation environment",
+      "target" : ""
+    },
+    {
+      "id" : "reporting",
+      "source" : "Reporting",
+      "target" : ""
+    },
+    {
+      "id" : "reporting@definition",
+      "source" : "A quality reporting system",
+      "target" : ""
+    },
+    {
+      "id" : "data-capture",
+      "source" : "Data Capture",
+      "target" : ""
+    },
+    {
+      "id" : "data-capture@definition",
+      "source" : "A system that performs data-capture as part of a reporting pipeline",
+      "target" : ""
+    }]
+  }]
+}

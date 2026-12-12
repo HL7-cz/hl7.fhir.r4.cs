@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-conceptmap-unmapped-mode" original="Resource CodeSystem-conceptmap-unmapped-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-conceptmap-unmapped-mode" resname="provided">
+        <source>Provided Code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conceptmap-unmapped-mode" resname="provided@definition">
+        <source>Use the code as provided in the $translate request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conceptmap-unmapped-mode" resname="fixed">
+        <source>Fixed Code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conceptmap-unmapped-mode" resname="fixed@definition">
+        <source>Use the code explicitly provided in the group.unmapped.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conceptmap-unmapped-mode" resname="other-map">
+        <source>Other Map</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conceptmap-unmapped-mode" resname="other-map@definition">
+        <source>Use the map identified by the canonical URL in the url element.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

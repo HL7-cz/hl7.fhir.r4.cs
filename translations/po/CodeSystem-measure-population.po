@@ -1,0 +1,147 @@
+
+# null
+#: initial-population
+msgid "Initial Population"
+msgstr ""
+
+# null (!!when last translated was: The initial population refers to all patients or events to be evaluated by a quality measure involving patients who share a common set of specified characterstics. All patients or events counted (for example, as numerator, as denominator) are drawn from the initial population.)
+#: initial-population@definition
+msgid "The initial population criteria refers to all patients, subjects, or events to be evaluated by a quality measure involving patients or subjects who share a common set of specified characterstics. All patients, subjects, or events counted (for example, as numerator, as denominator) are drawn from the initial population."
+msgstr "!!"
+
+# null
+#: numerator
+msgid "Numerator"
+msgstr ""
+
+# null (!!when last translated was: The upper portion of a fraction used to calculate a rate, proportion, or ratio. Also called the measure focus, it is the target process, condition, event, or outcome. Numerator criteria are the processes or outcomes expected for each patient, or event defined in the denominator. A numerator statement describes the clinical action that satisfies the conditions of the measure.)
+#: numerator@definition
+msgid "The numerator inclusion statement describes the process, condition, event, or outcome that satisfies the measure’s focus or intent. The numerator inclusion statement includes parameters such as: 
+
+ * the Event or events that will satisfy the numerator inclusion criteria 
+ * the Performance period or time interval in which the numerator event must occur, if it is different from that used for identifying the denominator. 
+
+ Note that this code is used to identify the starting inclusion criteria for the numerator. The final calculated numerator must be determined by considering all relevant criteria for the scoring type, including numerator inclusion and exclusion criteria. 
+
+ Source: https://mmshub.cms.gov/measure-lifecycle/measure-specification/develop-specification/numerator"
+msgstr "!!"
+
+# null
+#: numerator-exclusion
+msgid "Numerator Exclusion"
+msgstr ""
+
+# null (!!when last translated was: Numerator exclusion criteria define patients or events to be removed from the numerator. Numerator exclusions are used in proportion and ratio measures to help narrow the numerator (for inverted measures).)
+#: numerator-exclusion@definition
+msgid "Numerator exclusion criteria define patients, subjects, or events to be excluded from the numerator. Numerator exclusions are used in proportion and ratio measures to help narrow the numerator (for inverted measures)."
+msgstr "!!"
+
+# null
+#: denominator
+msgid "Denominator"
+msgstr ""
+
+# null (!!when last translated was: The lower portion of a fraction used to calculate a rate, proportion, or ratio. The denominator can be the same as the initial population, or a subset of the initial population to further constrain the population for the purpose of the measure.)
+#: denominator@definition
+msgid "Denominator inclusion criteria define the patients, subjects, or events that should be included in the lower portion of a fraction used to calculate a rate, proportion, or ratio. 
+
+ Note that this code is used to identify the starting inclusion criteria for the denominator. The final calculated denominator must be determined by considering all relevant criteria for the scoring type, including denominator inclusion, exclusion, and exception criteria. The final calculated denominator can be the same as the initial population, or a subset of the initial population to further constrain the population for the purpose of the measure."
+msgstr "!!"
+
+# null
+#: denominator-exclusion
+msgid "Denominator Exclusion"
+msgstr ""
+
+# null (!!when last translated was: Denominator exclusion criteria define patients or events that should be removed from the denominator before determining if numerator criteria are met. Denominator exclusions are used in proportion and ratio measures to help narrow the denominator. For example, patients with bilateral lower extremity amputations would be listed as a denominator exclusion for a measure requiring foot exams.)
+#: denominator-exclusion@definition
+msgid "Denominator exclusion criteria define patients, subjects, or events that should be excluded from the denominator. Denominator exclusions are used in proportion and ratio measures to help narrow the denominator. For example, patients with bilateral lower extremity amputations would be listed as a denominator exclusion for a measure requiring foot exams."
+msgstr "!!"
+
+# null
+#: denominator-exception
+msgid "Denominator Exception"
+msgstr ""
+
+# null (!!when last translated was: Denominator exceptions are conditions that should remove a patient or event from the denominator of a measure only if the numerator criteria are not met. Denominator exception allows for adjustment of the calculated score for those providers with higher risk populations. Denominator exception criteria are only used in proportion measures.)
+#: denominator-exception@definition
+msgid "Denominator exceptions are conditions that should remove a patient, subject, or event from the denominator of a measure only if the numerator criteria are not met. Denominator exception allows for adjustment of the calculated score for those providers with higher risk populations. Denominator exception criteria are only used in proportion measures."
+msgstr "!!"
+
+# null
+#: measure-population
+msgid "Measure Population"
+msgstr ""
+
+# null (!!when last translated was: Measure population criteria define the patients or events for which the individual observation for the measure should be taken. Measure populations are used for continuous variable measures rather than numerator and denominator criteria.)
+#: measure-population@definition
+msgid "Measure population inclusion criteria define the patients, subjects, or events for which the measure observation should be taken. Measure populations are used for continuous variable measures rather than numerator and denominator criteria. 
+
+ Note that this code is used to identify the starting inclusion criteria for the measure population. The final calculated measure population must be determined by considering all relevant criteria for the scoring type, including measure population inclusion and exclusion criteria."
+msgstr "!!"
+
+# null
+#: measure-population-exclusion
+msgid "Measure Population Exclusion"
+msgstr ""
+
+# null (!!when last translated was: Measure population criteria define the patients or events that should be removed from the measure population before determining the outcome of one or more continuous variables defined for the measure observation. Measure population exclusion criteria are used within continuous variable measures to help narrow the measure population.)
+#: measure-population-exclusion@definition
+msgid "Measure population exclusion criteria define the patients or events that should be excluded from the measure population before determining the outcome of one or more continuous variables defined for the measure observation. Measure population exclusion criteria are used within continuous variable measures to help narrow the measure population."
+msgstr "!!"
+
+# null
+#: measure-observation
+msgid "Measure Observation"
+msgstr ""
+
+# null (!!when last translated was: Defines the individual observation to be performed for each patient or event in the measure population. Measure observations for each case in the population are aggregated to determine the overall measure score for the population.)
+#: measure-observation@definition
+msgid "Measure observation criteria are used to define an individual observation to be performed for each patient, subject, or event in the measure population. Measure observations for each case in the population are aggregated to determine the overall measure score for the population."
+msgstr "!!"
+
+# null
+#: !!initial-population@definition
+msgid "The initial population refers to all patients or events to be evaluated by a quality measure involving patients who share a common set of specified characterstics. All patients or events counted (for example, as numerator, as denominator) are drawn from the initial population."
+msgstr ""
+
+# null
+#: !!numerator@definition
+msgid "The upper portion of a fraction used to calculate a rate, proportion, or ratio. Also called the measure focus, it is the target process, condition, event, or outcome. Numerator criteria are the processes or outcomes expected for each patient, or event defined in the denominator. A numerator statement describes the clinical action that satisfies the conditions of the measure."
+msgstr ""
+
+# null
+#: !!numerator-exclusion@definition
+msgid "Numerator exclusion criteria define patients or events to be removed from the numerator. Numerator exclusions are used in proportion and ratio measures to help narrow the numerator (for inverted measures)."
+msgstr ""
+
+# null
+#: !!denominator@definition
+msgid "The lower portion of a fraction used to calculate a rate, proportion, or ratio. The denominator can be the same as the initial population, or a subset of the initial population to further constrain the population for the purpose of the measure."
+msgstr ""
+
+# null
+#: !!denominator-exclusion@definition
+msgid "Denominator exclusion criteria define patients or events that should be removed from the denominator before determining if numerator criteria are met. Denominator exclusions are used in proportion and ratio measures to help narrow the denominator. For example, patients with bilateral lower extremity amputations would be listed as a denominator exclusion for a measure requiring foot exams."
+msgstr ""
+
+# null
+#: !!denominator-exception@definition
+msgid "Denominator exceptions are conditions that should remove a patient or event from the denominator of a measure only if the numerator criteria are not met. Denominator exception allows for adjustment of the calculated score for those providers with higher risk populations. Denominator exception criteria are only used in proportion measures."
+msgstr ""
+
+# null
+#: !!measure-population@definition
+msgid "Measure population criteria define the patients or events for which the individual observation for the measure should be taken. Measure populations are used for continuous variable measures rather than numerator and denominator criteria."
+msgstr ""
+
+# null
+#: !!measure-population-exclusion@definition
+msgid "Measure population criteria define the patients or events that should be removed from the measure population before determining the outcome of one or more continuous variables defined for the measure observation. Measure population exclusion criteria are used within continuous variable measures to help narrow the measure population."
+msgstr ""
+
+# null
+#: !!measure-observation@definition
+msgid "Defines the individual observation to be performed for each patient or event in the measure population. Measure observations for each case in the population are aggregated to determine the overall measure score for the population."
+msgstr ""
+

@@ -1,0 +1,479 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0078" original="Resource CodeSystem-v2-0078" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0078" resname="<">
+        <source>Off scale low</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="<@codesystem-concept-comments">
+        <source>The result is below the minimum detection limit (the test procedure or equipment is the limiting factor).
+Synonyms: Below analytical limit, low off scale</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname=">">
+        <source>Off scale high</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname=">@codesystem-concept-comments">
+        <source>The result is above the maximum quantifiable limit (the test procedure or equipment is the limiting factor).
+Synonyms: Above analytical limit, high off scale</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="A">
+        <source>Abnormal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="A@codesystem-concept-comments">
+        <source>The result or observation value is outside the reference range or expected norm (as defined for the respective test procedure).
+Note: Typically applies to non-numeric results.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="AA">
+        <source>Critically abnormal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="AA@codesystem-concept-comments">
+        <source>The result or observation value is outside a reference range or expected norm at a level at which immediate action should be considered for patient safety (as defined for the respective test procedure).
+[Note: Typically applies to non-numeric results.  Analogous to critical/panic limits for numeric results.]</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="AC">
+        <source>Anti-complementary substances present</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="AC@codesystem-concept-comments">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="B">
+        <source>Better</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="B@codesystem-concept-comments">
+        <source>The current result or observation value has improved compared to the previous result or observation value (the change is significant as defined in the respective test procedure).
+Note: This can be applied to quantitative or qualitative observations.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="D">
+        <source>Significant change down</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="D@codesystem-concept-comments">
+        <source>The current result has decreased from the previous result for a quantitative observation (the change is significant as defined in the respective test procedure).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="DET">
+        <source>Detected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="DET@codesystem-concept-comments">
+        <source>The measurement of the specified component / analyte, organism or clinical sign above the limit of detection of the performed test or procedure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="H">
+        <source>High</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="H@codesystem-concept-comments">
+        <source>The result for a quantitative observation is above the upper limit of the reference range (as defined for the respective test procedure).
+Synonym: Above high normal</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="HH">
+        <source>Critically high</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="HH@codesystem-concept-comments">
+        <source>The result for a quantitative observation is above a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).
+Synonym: Above upper panic limits</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="HM">
+        <source>Hold for Medical Review</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="HM@codesystem-concept-comments">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="HU">
+        <source>Very high</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="HU@codesystem-concept-comments">
+        <source>Significantly high: A test result that is significantly higher than the reference (normal) or therapeutic interval, but has not reached the critically high value and might need special attention, as defined by the laboratory or the clinician.
+
+Note: This level is situated between ‘H’ and ‘HH’.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="I">
+        <source>Intermediate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="I@codesystem-concept-comments">
+        <source>Bacterial strain inhibited in vitro by a
+concentration of an antimicrobial agent that is associated with
+uncertain therapeutic effect.
+Reference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)
+Projects: ISO 20776-1, ISO 20776-2
+
+Note 1: Bacterial strains are categorized as intermediate by applying the appropriate breakpoints in a defined phenotypic test system.
+
+Note 2: This class of susceptibility implies that an infection due to the
+isolate can be appropriately treated in body sites where the drugs are physiologically concentrated or when a high dosage of drug can be used.
+
+Note 3: This class also indicates a “buffer zone,” to prevent small, uncontrolled, technical factors from causing major discrepancies in interpretations.
+
+Note 4: These breakpoints can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="IE">
+        <source>Insufficient evidence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="IE@codesystem-concept-comments">
+        <source>There is insufficient evidence that the species in question is a good target for therapy with the drug.  A categorical interpretation is not possible.
+Reference: EUCAST
+
+Note: A MIC with “IE” and/or a comment may be reported (without an accompanying S, I or R-categorization).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="IND">
+        <source>Indeterminate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="IND@codesystem-concept-comments">
+        <source>The specified component / analyte, organism or clinical sign could neither be declared positive / negative or detected / not detected by the performed test or procedure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="L">
+        <source>Low</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="L@codesystem-concept-comments">
+        <source>The result for a quantitative observation is below the lower limit of the reference range (as defined for the respective test procedure).
+Synonym: Below low normal</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="LL">
+        <source>Critically low</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="LL@codesystem-concept-comments">
+        <source>The result for a quantitative observation is below a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).
+Synonym: Below lower panic limits</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="LU">
+        <source>Very low</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="LU@codesystem-concept-comments">
+        <source>Significantly low: A test result that is significantly lower than the reference (normal) or therapeutic interval, but has not reached the critically low value and might need special attention, as defined by the laboratory or the clinician.
+
+Note: This level is situated between ‘L’ and ‘LL’.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="MS">
+        <source>Moderately susceptible. Indicates for microbiology susceptibilities only.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="MS@codesystem-concept-comments">
+        <source>Deprecated - CLSI now only supports S, I &amp; R. This information can be found in CLSI document M100-S22;  Vol. 32 No.3;  CLSI Performance
+Standards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement.  Jan 2012.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="N">
+        <source>Normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="N@codesystem-concept-comments">
+        <source>The result or observation value is within the reference range or expected norm (as defined for the respective test procedure).
+Note: Applies to numeric or non-numeric results.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="ND">
+        <source>Not Detected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="ND@codesystem-concept-comments">
+        <source>The presence of the specified component / analyte, organism or clinical sign could not be determined  within the limit of detection of the performed test or procedure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="NEG">
+        <source>Negative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="NEG@codesystem-concept-comments">
+        <source>An absence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure.
+Note: Negative does not necessarily imply the complete absence of the specified item.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="NR">
+        <source>Non-reactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="NR@codesystem-concept-comments">
+        <source>An absence finding used to indicate that the specified component / analyte did not react measurably with the reagent.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="NS">
+        <source>Non-susceptible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="NS@codesystem-concept-comments">
+        <source>A category used for isolates for which only a susceptible interpretive criterion has been designated because of the absence or rare occurrence of resistant strains. Isolates that have MICs above or zone diameters below the value indicated for the susceptible breakpoint should be reported as non-susceptible.
+
+Synonym: decreased susceptibility
+
+Note 1: An isolate that is interpreted as non-susceptible does not necessarily mean that the isolate has a resistance mechanism. It is possible that isolates with MICs above the susceptible breakpoint that lack resistance mechanisms may be encountered within the wild-type distribution subsequent to the time the susceptible-only breakpoint is set.
+
+Note 2: For strains yielding results in the “nonsusceptible” category, organism identification and antimicrobial susceptibility test results should be confirmed.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="null">
+        <source>No range defined, or normal ranges don't apply</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="null@codesystem-concept-comments">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="OBX">
+        <source>Interpretation qualifiers in separate OBX segments</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="OBX@codesystem-concept-comments">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="POS">
+        <source>Positive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="POS@codesystem-concept-comments">
+        <source>A presence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="QCF">
+        <source>Quality Control Failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="QCF@codesystem-concept-comments">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="R">
+        <source>Resistant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="R@codesystem-concept-comments">
+        <source>Bacterial strain inhibited in vitro by a concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic failure.
+Reference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)
+Projects: ISO 20776-1, ISO 20776-2
+
+Note 1: Bacterial strains are categorized as resistant by applying the appropriate breakpoints in a defined phenotypic test system.
+
+Note 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="RR">
+        <source>Reactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="RR@codesystem-concept-comments">
+        <source>A presence finding used to indicate that the specified component / analyte reacted with the reagent above the reliably measurable limit of the performed test.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="S">
+        <source>Susceptible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="S@codesystem-concept-comments">
+        <source>Bacterial strain inhibited by in vitro concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic success.
+Reference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm) 
+Projects: ISO 20776-1, ISO 20776-2
+
+Synonym (earlier term): Sensitive
+
+Note 1: Bacterial strains are categorized as susceptible by applying the appropriate breakpoints in a defined phenotypic system.
+
+Note 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="SDD">
+        <source>Susceptible-dose dependent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="SDD@codesystem-concept-comments">
+        <source>A category that includes isolates with antimicrobial agent minimum inhibitory concentrations (MICs) that approach usually attainable blood and tissue levels and for which response rates may be lower than for susceptible isolates.
+Reference: CLSI document M44-A2 2009 “Method for antifungal disk diffusion susceptibility testing of yeasts; approved guideline – second edition” – page 2.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="SYN-R">
+        <source>Synergy - resistant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="SYN-R@codesystem-concept-comments">
+        <source>A category for isolates where the bacteria (e.g. enterococci) are not susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent). This is predictive that this combination therapy will not be effective. 
+
+Usage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.
+
+Open Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="SYN-S">
+        <source>Synergy - susceptible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="SYN-S@codesystem-concept-comments">
+        <source>A category for isolates where the bacteria (e.g. enterococci) are susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent). This is predictive that this combination therapy will be effective. 
+
+Usage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.
+
+Open Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="TOX">
+        <source>Cytotoxic substance present</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="TOX@codesystem-concept-comments">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="U">
+        <source>Significant change up</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="U@codesystem-concept-comments">
+        <source>The current result has increased from the previous result for a quantitative observation (the change is significant as defined in the respective test procedure).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="VS">
+        <source>Very susceptible. Indicates for microbiology susceptibilities only.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="VS@codesystem-concept-comments">
+        <source>Deprecated - CLSI now only supports S, I &amp; R. This information can be found in CLSI document M100-S22;  Vol. 32 No.3;  CLSI Performance
+Standards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement.  Jan 2012.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="W">
+        <source>Worse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="W@codesystem-concept-comments">
+        <source>The current result or observation value has degraded compared to the previous result or observation value (the change is significant as defined in the respective test procedure).
+Note: This can be applied to quantitative or qualitative observations.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="WR">
+        <source>Weakly reactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="WR@codesystem-concept-comments">
+        <source>A weighted presence finding used to indicate that the specified component / analyte reacted with the reagent, but below the reliably measurable limit of the performed test.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!<@codesystem-concept-comments">
+        <source>The result is below the minimum detection limit (the test procedure or equipment is the limiting factor).\r\nSynonyms: Below analytical limit, low off scale</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!>@codesystem-concept-comments">
+        <source>The result is above the maximum quantifiable limit (the test procedure or equipment is the limiting factor).\r\nSynonyms: Above analytical limit, high off scale</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!A@codesystem-concept-comments">
+        <source>The result or observation value is outside the reference range or expected norm (as defined for the respective test procedure).\r\nNote: Typically applies to non-numeric results.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!AA@codesystem-concept-comments">
+        <source>The result or observation value is outside a reference range or expected norm at a level at which immediate action should be considered for patient safety (as defined for the respective test procedure).\r\n[Note: Typically applies to non-numeric results.  Analogous to critical/panic limits for numeric results.]</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!B@codesystem-concept-comments">
+        <source>The current result or observation value has improved compared to the previous result or observation value (the change is significant as defined in the respective test procedure).\r\nNote: This can be applied to quantitative or qualitative observations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!H@codesystem-concept-comments">
+        <source>The result for a quantitative observation is above the upper limit of the reference range (as defined for the respective test procedure).\r\nSynonym: Above high normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!HH@codesystem-concept-comments">
+        <source>The result for a quantitative observation is above a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).\r\nSynonym: Above upper panic limits</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!HU@codesystem-concept-comments">
+        <source>Significantly high: A test result that is significantly higher than the reference (normal) or therapeutic interval, but has not reached the critically high value and might need special attention, as defined by the laboratory or the clinician.\r\n\r\nNote: This level is situated between ‘H’ and ‘HH’.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!I@codesystem-concept-comments">
+        <source>Bacterial strain inhibited in vitro by a\r\nconcentration of an antimicrobial agent that is associated with\r\nuncertain therapeutic effect.\r\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)\r\nProjects: ISO 20776-1, ISO 20776-2\r\n\r\nNote 1: Bacterial strains are categorized as intermediate by applying the appropriate breakpoints in a defined phenotypic test system.\r\n\r\nNote 2: This class of susceptibility implies that an infection due to the\r\nisolate can be appropriately treated in body sites where the drugs are physiologically concentrated or when a high dosage of drug can be used.\r\n\r\nNote 3: This class also indicates a “buffer zone,” to prevent small, uncontrolled, technical factors from causing major discrepancies in interpretations.\r\n\r\nNote 4: These breakpoints can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!IE@codesystem-concept-comments">
+        <source>There is insufficient evidence that the species in question is a good target for therapy with the drug.  A categorical interpretation is not possible.\r\nReference: EUCAST\r\n\r\nNote: A MIC with “IE” and/or a comment may be reported (without an accompanying S, I or R-categorization).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!L@codesystem-concept-comments">
+        <source>The result for a quantitative observation is below the lower limit of the reference range (as defined for the respective test procedure).\r\nSynonym: Below low normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!LL@codesystem-concept-comments">
+        <source>The result for a quantitative observation is below a reference level at which immediate action should be considered for patient safety (as defined for the respective test procedure).\r\nSynonym: Below lower panic limits</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!LU@codesystem-concept-comments">
+        <source>Significantly low: A test result that is significantly lower than the reference (normal) or therapeutic interval, but has not reached the critically low value and might need special attention, as defined by the laboratory or the clinician.\r\n\r\nNote: This level is situated between ‘L’ and ‘LL’.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!MS@codesystem-concept-comments">
+        <source>Deprecated - CLSI now only supports S, I &amp; R. This information can be found in CLSI document M100-S22;  Vol. 32 No.3;  CLSI Performance\r\nStandards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement.  Jan 2012.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!N@codesystem-concept-comments">
+        <source>The result or observation value is within the reference range or expected norm (as defined for the respective test procedure).\r\nNote: Applies to numeric or non-numeric results.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!NEG@codesystem-concept-comments">
+        <source>An absence finding of the specified component / analyte, organism or clinical sign based on the established threshold of the performed test or procedure.\r\nNote: Negative does not necessarily imply the complete absence of the specified item.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!NS@codesystem-concept-comments">
+        <source>A category used for isolates for which only a susceptible interpretive criterion has been designated because of the absence or rare occurrence of resistant strains. Isolates that have MICs above or zone diameters below the value indicated for the susceptible breakpoint should be reported as non-susceptible.\r\n\r\nSynonym: decreased susceptibility\r\n\r\nNote 1: An isolate that is interpreted as non-susceptible does not necessarily mean that the isolate has a resistance mechanism. It is possible that isolates with MICs above the susceptible breakpoint that lack resistance mechanisms may be encountered within the wild-type distribution subsequent to the time the susceptible-only breakpoint is set.\r\n\r\nNote 2: For strains yielding results in the “nonsusceptible” category, organism identification and antimicrobial susceptibility test results should be confirmed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!R@codesystem-concept-comments">
+        <source>Bacterial strain inhibited in vitro by a concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic failure.\r\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm)\r\nProjects: ISO 20776-1, ISO 20776-2\r\n\r\nNote 1: Bacterial strains are categorized as resistant by applying the appropriate breakpoints in a defined phenotypic test system.\r\n\r\nNote 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!S@codesystem-concept-comments">
+        <source>Bacterial strain inhibited by in vitro concentration of an antimicrobial agent that is associated with a high likelihood of therapeutic success.\r\nReference: CLSI (http://www.clsi.org/Content/NavigationMenu/Resources/HarmonizedTerminologyDatabase/Harmonized_Terminolo.htm) \r\nProjects: ISO 20776-1, ISO 20776-2\r\n\r\nSynonym (earlier term): Sensitive\r\n\r\nNote 1: Bacterial strains are categorized as susceptible by applying the appropriate breakpoints in a defined phenotypic system.\r\n\r\nNote 2: This breakpoint can be altered due to changes in circumstances (e.g., changes in commonly used drug dosages, emergence of new resistance mechanisms).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!SDD@codesystem-concept-comments">
+        <source>A category that includes isolates with antimicrobial agent minimum inhibitory concentrations (MICs) that approach usually attainable blood and tissue levels and for which response rates may be lower than for susceptible isolates.\r\nReference: CLSI document M44-A2 2009 “Method for antifungal disk diffusion susceptibility testing of yeasts; approved guideline – second edition” – page 2.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!SYN-R@codesystem-concept-comments">
+        <source>A category for isolates where the bacteria (e.g. enterococci) are not susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent). This is predictive that this combination therapy will not be effective. \r\n\r\nUsage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.\r\n\r\nOpen Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!SYN-S@codesystem-concept-comments">
+        <source>A category for isolates where the bacteria (e.g. enterococci) are susceptible in vitro to a combination therapy (e.g., high-level aminoglycoside and cell wall active agent). This is predictive that this combination therapy will be effective. \r\n\r\nUsage Note: Since the use of penicillin or ampicillin alone often results in treatment failure of serious enterococcal or other bacterial infections, combination therapy is usually indicated to enhance bactericidal activity. The synergy between a cell wall active agent (such as penicillin, ampicillin, or vancomycin) and an aminoglycoside (such as gentamicin, kanamycin or streptomycin) is best predicted by screening for high-level bacterial resistance to the aminoglycoside.\r\n\r\nOpen Issue: The print name of the code is very general and the description is very specific to a pair of classes of agents, which may lead to confusion of these concepts in the future should other synergies be found.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!VS@codesystem-concept-comments">
+        <source>Deprecated - CLSI now only supports S, I &amp; R. This information can be found in CLSI document M100-S22;  Vol. 32 No.3;  CLSI Performance\r\nStandards for Antimicrobial Susceptibility Testing; Twenty-Second Informational Supplement.  Jan 2012.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0078" resname="!!W@codesystem-concept-comments">
+        <source>The current result or observation value has degraded compared to the previous result or observation value (the change is significant as defined in the respective test procedure).\r\nNote: This can be applied to quantitative or qualitative observations.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

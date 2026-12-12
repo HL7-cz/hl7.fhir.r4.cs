@@ -1,0 +1,168 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-QueryParameterValue" original="Resource CodeSystem-v3-QueryParameterValue" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_DispenseQueryFilterCode">
+        <source>dispense query filter code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_DispenseQueryFilterCode@definition">
+        <source>**Description:**Filter codes used to manage volume of dispenses returned by a parameter-based queries.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ALLDISP">
+        <source>all dispenses</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ALLDISP@definition">
+        <source>**Description:**Returns all dispenses to date for a prescription.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="LASTDISP">
+        <source>last dispense</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="LASTDISP@definition">
+        <source>**Description:**Returns the most recent dispense for a prescription.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="NODISP">
+        <source>no dispense</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="NODISP@definition">
+        <source>**Description:**Returns no dispense for a prescription.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_OrderFilterCode">
+        <source>_OrderFilterCode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_OrderFilterCode@definition">
+        <source>Filter codes used to manage types of orders being returned by a parameter-based query.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="AO">
+        <source>all orders</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="AO@definition">
+        <source>Return all orders.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ONR">
+        <source>orders without results</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ONR@definition">
+        <source>Return only those orders that do not have results.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="OWR">
+        <source>orders with results</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="OWR@definition">
+        <source>Return only those orders that have results.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_PrescriptionDispenseFilterCode">
+        <source>Prescription Dispense Filter Code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_PrescriptionDispenseFilterCode@definition">
+        <source>A &quot;helper&quot; vocabulary used to construct complex query filters based on how and whether a prescription has been dispensed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="C">
+        <source>Completely dispensed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="C@definition">
+        <source>Filter to only include SubstanceAdministration orders which have no remaining quantity authorized to be dispensed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="N">
+        <source>Never Dispensed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="N@definition">
+        <source>Filter to only include SubstanceAdministration orders which have no fulfilling supply events performed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="R">
+        <source>Dispensed with remaining fills</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="R@definition">
+        <source>Filter to only include SubstanceAdministration orders which have had at least one fulfilling supply event, but which still have outstanding quantity remaining to be authorized.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_QueryParameterValue">
+        <source>QueryParameterValue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="_QueryParameterValue@definition">
+        <source>**Description:**Indicates how result sets should be filtered based on whether they have associated issues.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ISSFA">
+        <source>all</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ISSFA@definition">
+        <source>**Description:**Result set should not be filtered based on the presence of issues.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ISSFI">
+        <source>with issues</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ISSFI@definition">
+        <source>**Description:**Result set should be filtered to only include records with associated issues.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ISSFU">
+        <source>with unmanaged issues</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="ISSFU@definition">
+        <source>**Description:**Result set should be filtered to only include records with associated unmanaged issues.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!_DispenseQueryFilterCode@definition">
+        <source>Description:Filter codes used to manage volume of dispenses returned by  a parameter-based queries.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!ALLDISP@definition">
+        <source>Description:Returns all dispenses to date for a prescription.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!LASTDISP@definition">
+        <source>Description:Returns the most recent dispense for a prescription.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!NODISP@definition">
+        <source>Description:Returns no dispense for a prescription.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!_QueryParameterValue@definition">
+        <source>Description:Indicates how result sets should be filtered based on whether they have associated issues.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!ISSFA@definition">
+        <source>Description:Result set should not be filtered based on the presence of issues.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!ISSFI@definition">
+        <source>Description:Result set should be filtered to only include records with associated issues.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-QueryParameterValue" resname="!!ISSFU@definition">
+        <source>Description:Result set should be filtered to only include records with associated unmanaged issues.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

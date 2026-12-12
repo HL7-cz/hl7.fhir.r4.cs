@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-request-intent",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "proposal",
+      "source" : "Proposal",
+      "target" : ""
+    },
+    {
+      "id" : "proposal@definition",
+      "source" : "The request is a suggestion made by someone/something that does not have an intention to ensure it occurs and without providing an authorization to act.",
+      "target" : ""
+    },
+    {
+      "id" : "plan",
+      "source" : "Plan",
+      "target" : ""
+    },
+    {
+      "id" : "plan@definition",
+      "source" : "The request represents an intention to ensure something occurs without providing an authorization for others to act.",
+      "target" : ""
+    },
+    {
+      "id" : "directive",
+      "source" : "Directive",
+      "target" : ""
+    },
+    {
+      "id" : "directive@definition",
+      "source" : "The request represents a legally binding instruction authored by a Patient or RelatedPerson.",
+      "target" : ""
+    },
+    {
+      "id" : "order",
+      "source" : "Order",
+      "target" : ""
+    },
+    {
+      "id" : "order@definition",
+      "source" : "The request represents a request/demand and authorization for action by a Practitioner.",
+      "target" : ""
+    },
+    {
+      "id" : "original-order",
+      "source" : "Original Order",
+      "target" : ""
+    },
+    {
+      "id" : "original-order@definition",
+      "source" : "The request represents an original authorization for action.",
+      "target" : ""
+    },
+    {
+      "id" : "reflex-order",
+      "source" : "Reflex Order",
+      "target" : ""
+    },
+    {
+      "id" : "reflex-order@definition",
+      "source" : "The request represents an automatically generated supplemental authorization for action based on a parent authorization together with initial results of the action taken against that parent authorization.",
+      "target" : ""
+    },
+    {
+      "id" : "filler-order",
+      "source" : "Filler Order",
+      "target" : ""
+    },
+    {
+      "id" : "filler-order@definition",
+      "source" : "The request represents the view of an authorization instantiated by a fulfilling system representing the details of the fulfiller's intention to act upon a submitted order.",
+      "target" : ""
+    },
+    {
+      "id" : "instance-order",
+      "source" : "Instance Order",
+      "target" : ""
+    },
+    {
+      "id" : "instance-order@definition",
+      "source" : "An order created in fulfillment of a broader order that represents the authorization for a single activity occurrence.  E.g. The administration of a single dose of a drug.",
+      "target" : ""
+    },
+    {
+      "id" : "option",
+      "source" : "Option",
+      "target" : ""
+    },
+    {
+      "id" : "option@definition",
+      "source" : "The request represents a component or option for a RequestGroup that establishes timing, conditionality and/or other constraints among a set of requests.  Refer to [[[RequestGroup]]] for additional information on how this status is used.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-media-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "image",
+      "source" : "Image",
+      "target" : ""
+    },
+    {
+      "id" : "image@definition",
+      "source" : "The media consists of one or more unmoving images, including photographs, computer-generated graphs and charts, and scanned documents",
+      "target" : ""
+    },
+    {
+      "id" : "video",
+      "source" : "Video",
+      "target" : ""
+    },
+    {
+      "id" : "video@definition",
+      "source" : "The media consists of a series of frames that capture a moving image",
+      "target" : ""
+    },
+    {
+      "id" : "audio",
+      "source" : "Audio",
+      "target" : ""
+    },
+    {
+      "id" : "audio@definition",
+      "source" : "The media consists of a sound recording",
+      "target" : ""
+    },
+    {
+      "id" : "STYLESHEET",
+      "source" : "Stylesheet",
+      "target" : ""
+    },
+    {
+      "id" : "STYLESHEET@definition",
+      "source" : "The stylesheet for use",
+      "target" : ""
+    },
+    {
+      "id" : "WORKFLOW_DEFINITION",
+      "source" : "Workflow Definitions",
+      "target" : ""
+    },
+    {
+      "id" : "WORKFLOW_DEFINITION@definition",
+      "source" : "The workflow definition",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-coverage-copay-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "gpvisit",
+      "source" : "GP Office Visit",
+      "target" : ""
+    },
+    {
+      "id" : "gpvisit@definition",
+      "source" : "An office visit for a general practitioner of a discipline.",
+      "target" : ""
+    },
+    {
+      "id" : "spvisit",
+      "source" : "Specialist Office Visit",
+      "target" : ""
+    },
+    {
+      "id" : "spvisit@definition",
+      "source" : "An office visit for a specialist practitioner of a discipline",
+      "target" : ""
+    },
+    {
+      "id" : "emergency",
+      "source" : "Emergency",
+      "target" : ""
+    },
+    {
+      "id" : "emergency@definition",
+      "source" : "An episode in an emergency department.",
+      "target" : ""
+    },
+    {
+      "id" : "inpthosp",
+      "source" : "Inpatient Hospital",
+      "target" : ""
+    },
+    {
+      "id" : "inpthosp@definition",
+      "source" : "An episode of an Inpatient hospital stay.",
+      "target" : ""
+    },
+    {
+      "id" : "televisit",
+      "source" : "Tele-visit",
+      "target" : ""
+    },
+    {
+      "id" : "televisit@definition",
+      "source" : "A visit held where the patient is remote relative to the practitioner, e.g. by phone, computer or video conference.",
+      "target" : ""
+    },
+    {
+      "id" : "urgentcare",
+      "source" : "Urgent Care",
+      "target" : ""
+    },
+    {
+      "id" : "urgentcare@definition",
+      "source" : "A visit to an urgent care facility - typically a community care clinic.",
+      "target" : ""
+    },
+    {
+      "id" : "copaypct",
+      "source" : "Copay Percentage",
+      "target" : ""
+    },
+    {
+      "id" : "copaypct@definition",
+      "source" : "A standard percentage applied to all classes or service or product not otherwise specified.",
+      "target" : ""
+    },
+    {
+      "id" : "copay",
+      "source" : "Copay Amount",
+      "target" : ""
+    },
+    {
+      "id" : "copay@definition",
+      "source" : "A standard fixed currency amount applied to all classes or service or product not otherwise specified.",
+      "target" : ""
+    },
+    {
+      "id" : "deductible",
+      "source" : "Deductible",
+      "target" : ""
+    },
+    {
+      "id" : "deductible@definition",
+      "source" : "The accumulated amount of patient payment before the coverage begins to pay for services.",
+      "target" : ""
+    },
+    {
+      "id" : "maxoutofpocket",
+      "source" : "Maximum out of pocket",
+      "target" : ""
+    },
+    {
+      "id" : "maxoutofpocket@definition",
+      "source" : "The maximum amout of payment for services which a patient, or family, is expected to incur - typically annually.",
+      "target" : ""
+    }]
+  }]
+}

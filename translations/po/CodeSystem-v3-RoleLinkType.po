@@ -1,0 +1,103 @@
+
+# null
+#: REL
+msgid "related"
+msgstr ""
+
+# null (!!when last translated was: An action taken with respect to a subject Entity by a regulatory or authoritative body with supervisory capacity over that entity. The action is taken in response to behavior by the subject Entity that body finds to be undesirable.\r\n\n                        Suspension, license restrictions, monetary fine, letter of reprimand, mandated training, mandated supervision, etc.Examples:)
+#: REL@definition
+msgid "An action taken with respect to a subject Entity by a regulatory or authoritative body with supervisory capacity over that entity. The action is taken in response to behavior by the subject Entity that body finds to be undesirable.
+
+Suspension, license restrictions, monetary fine, letter of reprimand, mandated training, mandated supervision, etc.*Examples:*"
+msgstr "!!"
+
+# null
+#: BACKUP
+msgid "is backup for"
+msgstr ""
+
+# null
+#: BACKUP@definition
+msgid "This relationship indicates the source Role is available to the target Role as a backup. An entity in a backup role will be available as a substitute or replacement in the event that the entity assigned the role is unavailable. In medical roles where it is critical that the function be performed and there is a possibility that the individual assigned may be ill or otherwise indisposed, another individual is assigned to cover for the individual originally assigned the role. A backup may be required to be identified, but unless the backup is actually used, he/she would not assume the assigned entity role."
+msgstr ""
+
+# null
+#: CONT
+msgid "has contact"
+msgstr ""
+
+# null (!!when last translated was: This relationship indicates the target Role provides or receives information regarding the target role.  For example, AssignedEntity is a contact for a ServiceDeliveryLocation.)
+#: CONT@definition
+msgid "This relationship indicates the target Role provides or receives information regarding the target role. For example, AssignedEntity is a contact for a ServiceDeliveryLocation."
+msgstr "!!"
+
+# null
+#: DIRAUTH
+msgid "has direct authority over"
+msgstr ""
+
+# null
+#: DIRAUTH@definition
+msgid "The source Role has direct authority over the target role in a chain of authority."
+msgstr ""
+
+# null
+#: IDENT
+msgid "Identification"
+msgstr ""
+
+# null (!!when last translated was: Description: The source role provides identification for the target role. The source role must be IDENT. The player entity of the source role is constrained to be the same as (i.e. the equivalent of, or equal to) the player of the target role if present. If the player is absent from the source role, then it is assumed to be the same as the player of the target role.)
+#: IDENT@definition
+msgid "**Description:** The source role provides identification for the target role. The source role must be IDENT. The player entity of the source role is constrained to be the same as (i.e. the equivalent of, or equal to) the player of the target role if present. If the player is absent from the source role, then it is assumed to be the same as the player of the target role."
+msgstr "!!"
+
+# null
+#: INDAUTH
+msgid "has indirect authority over"
+msgstr ""
+
+# null
+#: INDAUTH@definition
+msgid "The source Role has indirect authority over the target role in a chain of authority."
+msgstr ""
+
+# null
+#: PART
+msgid "has part"
+msgstr ""
+
+# null
+#: PART@definition
+msgid "The target Role is part of the Source Role."
+msgstr ""
+
+# null
+#: REPL
+msgid "replaces"
+msgstr ""
+
+# null (!!when last translated was: This relationship indicates that the source Role replaces (or subsumes) the target Role.  Allows for new identifiers and/or new effective time for a registry entry or a certification, etc.)
+#: REPL@definition
+msgid "This relationship indicates that the source Role replaces (or subsumes) the target Role. Allows for new identifiers and/or new effective time for a registry entry or a certification, etc."
+msgstr "!!"
+
+# null
+#: !!REL@definition
+msgid "An action taken with respect to a subject Entity by a regulatory or authoritative body with supervisory capacity over that entity. The action is taken in response to behavior by the subject Entity that body finds to be undesirable.\r\n\n                        Suspension, license restrictions, monetary fine, letter of reprimand, mandated training, mandated supervision, etc.Examples:"
+msgstr ""
+
+# null
+#: !!CONT@definition
+msgid "This relationship indicates the target Role provides or receives information regarding the target role.  For example, AssignedEntity is a contact for a ServiceDeliveryLocation."
+msgstr ""
+
+# null
+#: !!IDENT@definition
+msgid "Description: The source role provides identification for the target role. The source role must be IDENT. The player entity of the source role is constrained to be the same as (i.e. the equivalent of, or equal to) the player of the target role if present. If the player is absent from the source role, then it is assumed to be the same as the player of the target role."
+msgstr ""
+
+# null
+#: !!REPL@definition
+msgid "This relationship indicates that the source Role replaces (or subsumes) the target Role.  Allows for new identifiers and/or new effective time for a registry entry or a certification, etc."
+msgstr ""
+

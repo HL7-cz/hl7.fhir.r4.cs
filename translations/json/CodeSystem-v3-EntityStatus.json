@@ -1,0 +1,63 @@
+{
+  "id" : "CodeSystem-v3-EntityStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "normal",
+      "source" : "normal",
+      "target" : ""
+    },
+    {
+      "id" : "normal@definition",
+      "source" : "The 'typical' state. Excludes \"nullified\" which represents the termination state of an Entity record instance that was created in error.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The state representing the fact that the Entity record is currently active.",
+      "target" : ""
+    },
+    {
+      "id" : "inactive",
+      "source" : "inactive",
+      "target" : ""
+    },
+    {
+      "id" : "inactive@definition",
+      "original" : "Definition: The state representing the fact that the entity is inactive.",
+      "source" : "**Definition:** The state representing the fact that the entity is inactive.",
+      "target" : "!!"
+    },
+    {
+      "id" : "terminated",
+      "source" : "terminated",
+      "target" : ""
+    },
+    {
+      "id" : "terminated@definition",
+      "source" : "The state representing the normal termination of an Entity record.",
+      "target" : ""
+    },
+    {
+      "id" : "nullified",
+      "source" : "nullified",
+      "target" : ""
+    },
+    {
+      "id" : "nullified@definition",
+      "source" : "The state representing the termination of an Entity record instance that was created in error.",
+      "target" : ""
+    },
+    {
+      "id" : "!!inactive@definition",
+      "source" : "Definition: The state representing the fact that the entity is inactive.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-contactentity-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BILL",
+      "source" : "Billing",
+      "target" : ""
+    },
+    {
+      "id" : "BILL@definition",
+      "source" : "Contact details for information regarding to billing/general finance enquiries.",
+      "target" : ""
+    },
+    {
+      "id" : "ADMIN",
+      "source" : "Administrative",
+      "target" : ""
+    },
+    {
+      "id" : "ADMIN@definition",
+      "source" : "Contact details for administrative enquiries.",
+      "target" : ""
+    },
+    {
+      "id" : "HR",
+      "source" : "Human Resource",
+      "target" : ""
+    },
+    {
+      "id" : "HR@definition",
+      "source" : "Contact details for issues related to Human Resources, such as staff matters, OH&S etc.",
+      "target" : ""
+    },
+    {
+      "id" : "PAYOR",
+      "source" : "Payor",
+      "target" : ""
+    },
+    {
+      "id" : "PAYOR@definition",
+      "source" : "Contact details for dealing with issues related to insurance claims/adjudication/payment.",
+      "target" : ""
+    },
+    {
+      "id" : "PATINF",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "PATINF@definition",
+      "source" : "Generic information contact for patients.",
+      "target" : ""
+    },
+    {
+      "id" : "PRESS",
+      "source" : "Press",
+      "target" : ""
+    },
+    {
+      "id" : "PRESS@definition",
+      "source" : "Dedicated contact point for matters relating to press enquiries.",
+      "target" : ""
+    }]
+  }]
+}

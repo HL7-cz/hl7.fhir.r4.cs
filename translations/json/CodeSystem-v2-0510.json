@@ -1,0 +1,172 @@
+{
+  "id" : "CodeSystem-v2-0510",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "RI",
+      "source" : "Received into inventory (for specified patient)",
+      "target" : ""
+    },
+    {
+      "id" : "RI@definition",
+      "source" : "Received into inventory (for specified patient)",
+      "target" : null
+    },
+    {
+      "id" : "RD",
+      "source" : "Reserved and ready to dispense",
+      "target" : ""
+    },
+    {
+      "id" : "RD@definition",
+      "source" : "Reserved and ready to dispense",
+      "target" : null
+    },
+    {
+      "id" : "RS",
+      "source" : "Reserved (ordered and product allocated for the patient)",
+      "target" : ""
+    },
+    {
+      "id" : "RS@definition",
+      "source" : "Reserved (ordered and product allocated for the patient)",
+      "target" : null
+    },
+    {
+      "id" : "RE",
+      "source" : "Released (no longer allocated for the patient)",
+      "target" : ""
+    },
+    {
+      "id" : "RE@definition",
+      "source" : "Released (no longer allocated for the patient)",
+      "target" : null
+    },
+    {
+      "id" : "DS",
+      "source" : "Dispensed to patient location",
+      "target" : ""
+    },
+    {
+      "id" : "DS@definition",
+      "source" : "Dispensed to patient location",
+      "target" : null
+    },
+    {
+      "id" : "RA",
+      "source" : "Returned unused/no longer needed",
+      "target" : ""
+    },
+    {
+      "id" : "RA@definition",
+      "source" : "Returned unused/no longer needed",
+      "target" : null
+    },
+    {
+      "id" : "RL",
+      "source" : "Returned unused/keep linked to patient for possible use later",
+      "target" : ""
+    },
+    {
+      "id" : "RL@definition",
+      "source" : "Returned unused/keep linked to patient for possible use later",
+      "target" : null
+    },
+    {
+      "id" : "WA",
+      "source" : "Wasted (product no longer viable)",
+      "target" : ""
+    },
+    {
+      "id" : "WA@definition",
+      "source" : "Wasted (product no longer viable)",
+      "target" : null
+    },
+    {
+      "id" : "PT",
+      "source" : "Presumed transfused (dispensed and not returned)",
+      "target" : ""
+    },
+    {
+      "id" : "PT@definition",
+      "source" : "Presumed transfused (dispensed and not returned)",
+      "target" : null
+    },
+    {
+      "id" : "CR",
+      "source" : "Released into inventory for general availability",
+      "target" : ""
+    },
+    {
+      "id" : "CR@definition",
+      "source" : "Released into inventory for general availability",
+      "target" : null
+    },
+    {
+      "id" : "RQ",
+      "source" : "Request to dispense blood product",
+      "target" : ""
+    },
+    {
+      "id" : "RQ@definition",
+      "source" : "Request to dispense blood product",
+      "target" : null
+    },
+    {
+      "id" : "!!CR@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!DS@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!PT@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!RA@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!RD@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!RE@codesystem-concept-comments",
+      "source" : "Status determined by Placer or Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!RI@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!RL@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!RQ@codesystem-concept-comments",
+      "source" : "Status determined by Placer",
+      "target" : ""
+    },
+    {
+      "id" : "!!RS@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    },
+    {
+      "id" : "!!WA@codesystem-concept-comments",
+      "source" : "Status determined by Filler",
+      "target" : ""
+    }]
+  }]
+}

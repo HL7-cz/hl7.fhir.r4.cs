@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-fm-status" original="Resource CodeSystem-fm-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-fm-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="active@definition">
+        <source>The instance is currently in-force.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="cancelled@definition">
+        <source>The instance is withdrawn, rescinded or reversed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="draft@definition">
+        <source>A new instance the contents of which is not complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fm-status" resname="entered-in-error@definition">
+        <source>The instance was entered in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

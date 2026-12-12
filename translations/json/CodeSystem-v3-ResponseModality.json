@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-ResponseModality",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "B",
+      "source" : "Batch",
+      "target" : ""
+    },
+    {
+      "id" : "B@definition",
+      "source" : "Query response to be sent as an HL7 Batch.",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Real Time",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Query response to occur in real time.",
+      "target" : ""
+    },
+    {
+      "id" : "T",
+      "source" : "Bolus",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Query response to sent as a series of responses at the same time without the use of batch formatting.",
+      "target" : ""
+    }]
+  }]
+}

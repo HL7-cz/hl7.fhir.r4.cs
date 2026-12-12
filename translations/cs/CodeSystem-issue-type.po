@@ -1,0 +1,318 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: invalid
+msgctxt "invalid"
+msgid "Invalid Content"
+msgstr ""
+
+#: invalid@definition
+msgctxt "invalid@definition"
+msgid "Content invalid against the specification or a profile."
+msgstr ""
+
+#: structure
+msgctxt "structure"
+msgid "Structural Issue"
+msgstr ""
+
+#: structure@definition
+msgctxt "structure@definition"
+msgid "A structural issue in the content such as wrong namespace, unable to parse the content completely, invalid syntax, etc."
+msgstr ""
+
+#: required
+msgctxt "required"
+msgid "Required element missing"
+msgstr ""
+
+#: required@definition
+msgctxt "required@definition"
+msgid "A required element is missing."
+msgstr ""
+
+#: value
+msgctxt "value"
+msgid "Element value invalid"
+msgstr ""
+
+#: value@definition
+msgctxt "value@definition"
+msgid "An element or header value is invalid."
+msgstr ""
+
+#: invariant
+msgctxt "invariant"
+msgid "Validation rule failed"
+msgstr ""
+
+#: invariant@definition
+msgctxt "invariant@definition"
+msgid "A content validation rule failed - e.g. a schematron rule."
+msgstr ""
+
+#: security
+msgctxt "security"
+msgid "Security Problem"
+msgstr ""
+
+#: security@definition
+msgctxt "security@definition"
+msgid "An authentication/authorization/permissions issue of some kind."
+msgstr ""
+
+#: login
+msgctxt "login"
+msgid "Login Required"
+msgstr ""
+
+#: login@definition
+msgctxt "login@definition"
+msgid "The client needs to initiate an authentication process."
+msgstr ""
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown User"
+msgstr ""
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The user or system was not able to be authenticated (either there is no process, or the proferred token is unacceptable)."
+msgstr ""
+
+#: expired
+msgctxt "expired"
+msgid "Session Expired"
+msgstr ""
+
+#: expired@definition
+msgctxt "expired@definition"
+msgid "User session expired; a login may be required."
+msgstr ""
+
+#: forbidden
+msgctxt "forbidden"
+msgid "Forbidden"
+msgstr ""
+
+#: forbidden@definition
+msgctxt "forbidden@definition"
+msgid "The user does not have the rights to perform this action."
+msgstr ""
+
+#: suppressed
+msgctxt "suppressed"
+msgid "Information  Suppressed"
+msgstr ""
+
+#: suppressed@definition
+msgctxt "suppressed@definition"
+msgid "Some information was not or might not have been returned due to business rules, consent or privacy rules, or access permission constraints.  This information may be accessible through alternate processes."
+msgstr ""
+
+#: processing
+msgctxt "processing"
+msgid "Processing Failure"
+msgstr ""
+
+#: processing@definition
+msgctxt "processing@definition"
+msgid "Processing issues. These are expected to be final e.g. there is no point resubmitting the same content unchanged."
+msgstr ""
+
+#: not-supported
+msgctxt "not-supported"
+msgid "Content not supported"
+msgstr ""
+
+#: not-supported@definition
+msgctxt "not-supported@definition"
+msgid "The interaction, operation, resource or profile is not supported."
+msgstr ""
+
+#: duplicate
+msgctxt "duplicate"
+msgid "Duplicate"
+msgstr ""
+
+#: duplicate@definition
+msgctxt "duplicate@definition"
+msgid "An attempt was made to create a duplicate record."
+msgstr ""
+
+#: multiple-matches
+msgctxt "multiple-matches"
+msgid "Multiple Matches"
+msgstr ""
+
+#: multiple-matches@definition
+msgctxt "multiple-matches@definition"
+msgid "Multiple matching records were found when the operation required only one match."
+msgstr ""
+
+#: not-found
+msgctxt "not-found"
+msgid "Not Found"
+msgstr ""
+
+#: not-found@definition
+msgctxt "not-found@definition"
+msgid "The reference provided was not found. In a pure RESTful environment, this would be an HTTP 404 error, but this code may be used where the content is not found further into the application architecture."
+msgstr ""
+
+#: deleted
+msgctxt "deleted"
+msgid "Deleted"
+msgstr ""
+
+#: deleted@definition
+msgctxt "deleted@definition"
+msgid "The reference pointed to content (usually a resource) that has been deleted."
+msgstr ""
+
+#: too-long
+msgctxt "too-long"
+msgid "Content Too Long"
+msgstr ""
+
+#: too-long@definition
+msgctxt "too-long@definition"
+msgid "Provided content is too long (typically, this is a denial of service protection type of error)."
+msgstr ""
+
+#: code-invalid
+msgctxt "code-invalid"
+msgid "Invalid Code"
+msgstr ""
+
+#: code-invalid@definition
+msgctxt "code-invalid@definition"
+msgid "The code or system could not be understood, or it was not valid in the context of a particular ValueSet.code."
+msgstr ""
+
+#: extension
+msgctxt "extension"
+msgid "Unacceptable Extension"
+msgstr ""
+
+#: extension@definition
+msgctxt "extension@definition"
+msgid "An extension was found that was not acceptable, could not be resolved, or a modifierExtension was not recognized."
+msgstr ""
+
+#: too-costly
+msgctxt "too-costly"
+msgid "Operation Too Costly"
+msgstr ""
+
+#: too-costly@definition
+msgctxt "too-costly@definition"
+msgid "The operation was stopped to protect server resources; e.g. a request for a value set expansion on all of SNOMED CT."
+msgstr ""
+
+#: business-rule
+msgctxt "business-rule"
+msgid "Business Rule Violation"
+msgstr ""
+
+#: business-rule@definition
+msgctxt "business-rule@definition"
+msgid "The content/operation failed to pass some business rule and so could not proceed."
+msgstr ""
+
+#: conflict
+msgctxt "conflict"
+msgid "Edit Version Conflict"
+msgstr ""
+
+#: conflict@definition
+msgctxt "conflict@definition"
+msgid "Content could not be accepted because of an edit conflict (i.e. version aware updates). (In a pure RESTful environment, this would be an HTTP 409 error, but this code may be used where the conflict is discovered further into the application architecture.)."
+msgstr ""
+
+#: transient
+msgctxt "transient"
+msgid "Transient Issue"
+msgstr ""
+
+#: transient@definition
+msgctxt "transient@definition"
+msgid "Transient processing issues. The system receiving the message may be able to resubmit the same content once an underlying issue is resolved."
+msgstr ""
+
+#: lock-error
+msgctxt "lock-error"
+msgid "Lock Error"
+msgstr ""
+
+#: lock-error@definition
+msgctxt "lock-error@definition"
+msgid "A resource/record locking failure (usually in an underlying database)."
+msgstr ""
+
+#: no-store
+msgctxt "no-store"
+msgid "No Store Available"
+msgstr ""
+
+#: no-store@definition
+msgctxt "no-store@definition"
+msgid "The persistent store is unavailable; e.g. the database is down for maintenance or similar action, and the interaction or operation cannot be processed."
+msgstr ""
+
+#: exception
+msgctxt "exception"
+msgid "Exception"
+msgstr ""
+
+#: exception@definition
+msgctxt "exception@definition"
+msgid "An unexpected internal error has occurred."
+msgstr ""
+
+#: timeout
+msgctxt "timeout"
+msgid "Timeout"
+msgstr ""
+
+#: timeout@definition
+msgctxt "timeout@definition"
+msgid "An internal timeout has occurred."
+msgstr ""
+
+#: incomplete
+msgctxt "incomplete"
+msgid "Incomplete Results"
+msgstr ""
+
+#: incomplete@definition
+msgctxt "incomplete@definition"
+msgid "Not all data sources typically accessed could be reached or responded in time, so the returned information might not be complete (applies to search interactions and some operations)."
+msgstr ""
+
+#: throttled
+msgctxt "throttled"
+msgid "Throttled"
+msgstr ""
+
+#: throttled@definition
+msgctxt "throttled@definition"
+msgid "The system is not prepared to handle this request due to load management."
+msgstr ""
+
+#: informational
+msgctxt "informational"
+msgid "Informational Note"
+msgstr ""
+
+#: informational@definition
+msgctxt "informational@definition"
+msgid "A message unrelated to the processing success of the completed operation (examples of the latter include things like reminders of password expiry, system maintenance times, etc.)."
+msgstr ""

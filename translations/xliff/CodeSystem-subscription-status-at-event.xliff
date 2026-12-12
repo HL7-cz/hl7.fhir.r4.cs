@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-subscription-status-at-event" original="Resource CodeSystem-subscription-status-at-event" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="requested">
+        <source>Requested</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="requested@definition">
+        <source>The client has requested the subscription, and the server has not yet set it up.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="active@definition">
+        <source>The subscription is active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="error">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="error@definition">
+        <source>The server has an error executing the notification.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="off">
+        <source>Off</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-status-at-event" resname="off@definition">
+        <source>Too many errors have occurred or the subscription has expired.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

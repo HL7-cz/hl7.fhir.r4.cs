@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-devicealert-priority" original="Resource CodeSystem-devicealert-priority" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="high">
+        <source>High Priority</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="high@definition">
+        <source>The alert is about a potentially life-threatening condition that should be addressed immediately.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="medium">
+        <source>Medium Priority</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="medium@definition">
+        <source>The alert is about a significant condition that should be addressed promptly.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="low">
+        <source>Low Priority</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="low@definition">
+        <source>The alert is about a condition that should be addressed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="info">
+        <source>Information Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-priority" resname="info@definition">
+        <source>The alert is about a condition that does not need addressing.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

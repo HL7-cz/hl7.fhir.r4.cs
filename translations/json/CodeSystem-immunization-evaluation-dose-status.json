@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-immunization-evaluation-dose-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "valid",
+      "source" : "Valid",
+      "target" : ""
+    },
+    {
+      "id" : "valid@definition",
+      "source" : "The dose counts toward fulfilling a path to immunity for a patient, providing protection against the target disease.",
+      "target" : ""
+    },
+    {
+      "id" : "notvalid",
+      "source" : "Not valid",
+      "target" : ""
+    },
+    {
+      "id" : "notvalid@definition",
+      "source" : "The dose does not count toward fulfilling a path to immunity for a patient.",
+      "target" : ""
+    }]
+  }]
+}

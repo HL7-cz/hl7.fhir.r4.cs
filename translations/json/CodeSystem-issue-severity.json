@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-issue-severity",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "fatal",
+      "source" : "Fatal",
+      "target" : ""
+    },
+    {
+      "id" : "fatal@definition",
+      "source" : "The issue caused the action to fail and no further checking could be performed.",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "The issue is sufficiently important to cause the action to fail.",
+      "target" : ""
+    },
+    {
+      "id" : "warning",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "warning@definition",
+      "source" : "The issue is not important enough to cause the action to fail but may cause it to be performed suboptimally or in a way that is not as desired.",
+      "target" : ""
+    },
+    {
+      "id" : "information",
+      "source" : "Information",
+      "target" : ""
+    },
+    {
+      "id" : "information@definition",
+      "source" : "The issue has no relation to the degree of success of the action.",
+      "target" : ""
+    }]
+  }]
+}

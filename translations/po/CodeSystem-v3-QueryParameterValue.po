@@ -1,0 +1,201 @@
+
+# null
+#: _DispenseQueryFilterCode
+msgid "dispense query filter code"
+msgstr ""
+
+# null (!!when last translated was: Description:Filter codes used to manage volume of dispenses returned by  a parameter-based queries.)
+#: _DispenseQueryFilterCode@definition
+msgid "**Description:**Filter codes used to manage volume of dispenses returned by a parameter-based queries."
+msgstr "!!"
+
+# null
+#: ALLDISP
+msgid "all dispenses"
+msgstr ""
+
+# null (!!when last translated was: Description:Returns all dispenses to date for a prescription.)
+#: ALLDISP@definition
+msgid "**Description:**Returns all dispenses to date for a prescription."
+msgstr "!!"
+
+# null
+#: LASTDISP
+msgid "last dispense"
+msgstr ""
+
+# null (!!when last translated was: Description:Returns the most recent dispense for a prescription.)
+#: LASTDISP@definition
+msgid "**Description:**Returns the most recent dispense for a prescription."
+msgstr "!!"
+
+# null
+#: NODISP
+msgid "no dispense"
+msgstr ""
+
+# null (!!when last translated was: Description:Returns no dispense for a prescription.)
+#: NODISP@definition
+msgid "**Description:**Returns no dispense for a prescription."
+msgstr "!!"
+
+# null
+#: _OrderFilterCode
+msgid "_OrderFilterCode"
+msgstr ""
+
+# null
+#: _OrderFilterCode@definition
+msgid "Filter codes used to manage types of orders being returned by a parameter-based query."
+msgstr ""
+
+# null
+#: AO
+msgid "all orders"
+msgstr ""
+
+# null
+#: AO@definition
+msgid "Return all orders."
+msgstr ""
+
+# null
+#: ONR
+msgid "orders without results"
+msgstr ""
+
+# null
+#: ONR@definition
+msgid "Return only those orders that do not have results."
+msgstr ""
+
+# null
+#: OWR
+msgid "orders with results"
+msgstr ""
+
+# null
+#: OWR@definition
+msgid "Return only those orders that have results."
+msgstr ""
+
+# null
+#: _PrescriptionDispenseFilterCode
+msgid "Prescription Dispense Filter Code"
+msgstr ""
+
+# null
+#: _PrescriptionDispenseFilterCode@definition
+msgid "A \"helper\" vocabulary used to construct complex query filters based on how and whether a prescription has been dispensed."
+msgstr ""
+
+# null
+#: C
+msgid "Completely dispensed"
+msgstr ""
+
+# null
+#: C@definition
+msgid "Filter to only include SubstanceAdministration orders which have no remaining quantity authorized to be dispensed."
+msgstr ""
+
+# null
+#: N
+msgid "Never Dispensed"
+msgstr ""
+
+# null
+#: N@definition
+msgid "Filter to only include SubstanceAdministration orders which have no fulfilling supply events performed."
+msgstr ""
+
+# null
+#: R
+msgid "Dispensed with remaining fills"
+msgstr ""
+
+# null
+#: R@definition
+msgid "Filter to only include SubstanceAdministration orders which have had at least one fulfilling supply event, but which still have outstanding quantity remaining to be authorized."
+msgstr ""
+
+# null
+#: _QueryParameterValue
+msgid "QueryParameterValue"
+msgstr ""
+
+# null (!!when last translated was: Description:Indicates how result sets should be filtered based on whether they have associated issues.)
+#: _QueryParameterValue@definition
+msgid "**Description:**Indicates how result sets should be filtered based on whether they have associated issues."
+msgstr "!!"
+
+# null
+#: ISSFA
+msgid "all"
+msgstr ""
+
+# null (!!when last translated was: Description:Result set should not be filtered based on the presence of issues.)
+#: ISSFA@definition
+msgid "**Description:**Result set should not be filtered based on the presence of issues."
+msgstr "!!"
+
+# null
+#: ISSFI
+msgid "with issues"
+msgstr ""
+
+# null (!!when last translated was: Description:Result set should be filtered to only include records with associated issues.)
+#: ISSFI@definition
+msgid "**Description:**Result set should be filtered to only include records with associated issues."
+msgstr "!!"
+
+# null
+#: ISSFU
+msgid "with unmanaged issues"
+msgstr ""
+
+# null (!!when last translated was: Description:Result set should be filtered to only include records with associated unmanaged issues.)
+#: ISSFU@definition
+msgid "**Description:**Result set should be filtered to only include records with associated unmanaged issues."
+msgstr "!!"
+
+# null
+#: !!_DispenseQueryFilterCode@definition
+msgid "Description:Filter codes used to manage volume of dispenses returned by  a parameter-based queries."
+msgstr ""
+
+# null
+#: !!ALLDISP@definition
+msgid "Description:Returns all dispenses to date for a prescription."
+msgstr ""
+
+# null
+#: !!LASTDISP@definition
+msgid "Description:Returns the most recent dispense for a prescription."
+msgstr ""
+
+# null
+#: !!NODISP@definition
+msgid "Description:Returns no dispense for a prescription."
+msgstr ""
+
+# null
+#: !!_QueryParameterValue@definition
+msgid "Description:Indicates how result sets should be filtered based on whether they have associated issues."
+msgstr ""
+
+# null
+#: !!ISSFA@definition
+msgid "Description:Result set should not be filtered based on the presence of issues."
+msgstr ""
+
+# null
+#: !!ISSFI@definition
+msgid "Description:Result set should be filtered to only include records with associated issues."
+msgstr ""
+
+# null
+#: !!ISSFU@definition
+msgid "Description:Result set should be filtered to only include records with associated unmanaged issues."
+msgstr ""
+

@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: D
+msgctxt "D"
+msgid "deferred"
+msgstr ""
+
+#: D@definition
+msgctxt "D@definition"
+msgid "The receiver may respond in a non-immediate manner. Note: this will be the default value."
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "immediate"
+msgstr ""
+
+#: I@definition
+msgctxt "I@definition"
+msgid "The receiver is required to assume that the sender is blocking and behave appropriately by sending an immediate response."
+msgstr ""
+
+#: Q
+msgctxt "Q"
+msgid "queue"
+msgstr ""
+
+#: Q@definition
+msgctxt "Q@definition"
+msgid "The receiver shall keep any application responses in a queue until such time as the queue is polled."
+msgstr ""

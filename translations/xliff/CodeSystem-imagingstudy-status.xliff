@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-imagingstudy-status" original="Resource CodeSystem-imagingstudy-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="registered">
+        <source>Registered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="registered@definition">
+        <source>The existence of the imaging study is registered, but there is nothing yet available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="available">
+        <source>Available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="available@definition">
+        <source>At least one instance has been associated with this imaging study.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="cancelled@definition">
+        <source>The imaging study is unavailable because the imaging study was not started or not completed (also sometimes called &quot;aborted&quot;).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="entered-in-error@definition">
+        <source>The imaging study has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be &quot;cancelled&quot; rather than &quot;entered-in-error&quot;.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-imagingstudy-status" resname="unknown@definition">
+        <source>The system does not know which of the status values currently applies for this request. Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, it's just not known which one.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

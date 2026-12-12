@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-care-team-status" original="Resource CodeSystem-care-team-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-care-team-status" resname="proposed">
+        <source>Proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="proposed@definition">
+        <source>The care team has been drafted and proposed, but not yet participating in the coordination and delivery of patient care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="active@definition">
+        <source>The care team is currently participating in the coordination and delivery of care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="suspended">
+        <source>Suspended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="suspended@definition">
+        <source>The care team is temporarily on hold or suspended and not participating in the coordination and delivery of care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="inactive@definition">
+        <source>The care team was, but is no longer, participating in the coordination and delivery of care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="entered-in-error@definition">
+        <source>The care team should have never existed.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

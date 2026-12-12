@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-participationstatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "accepted",
+      "source" : "Accepted",
+      "target" : ""
+    },
+    {
+      "id" : "accepted@definition",
+      "source" : "The participant has accepted the appointment.",
+      "target" : ""
+    },
+    {
+      "id" : "declined",
+      "source" : "Declined",
+      "target" : ""
+    },
+    {
+      "id" : "declined@definition",
+      "source" : "The participant has declined the appointment and will not participate in the appointment.",
+      "target" : ""
+    },
+    {
+      "id" : "tentative",
+      "source" : "Tentative",
+      "target" : ""
+    },
+    {
+      "id" : "tentative@definition",
+      "source" : "The participant has  tentatively accepted the appointment. This could be automatically created by a system and requires further processing before it can be accepted. There is no commitment that attendance will occur.",
+      "target" : ""
+    },
+    {
+      "id" : "needs-action",
+      "source" : "Needs Action",
+      "target" : ""
+    },
+    {
+      "id" : "needs-action@definition",
+      "source" : "The participant needs to indicate if they accept the appointment by changing this status to one of the other statuses.",
+      "target" : ""
+    }]
+  }]
+}

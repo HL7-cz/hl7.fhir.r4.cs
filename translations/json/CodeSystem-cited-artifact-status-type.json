@@ -1,0 +1,167 @@
+{
+  "id" : "CodeSystem-cited-artifact-status-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "created",
+      "source" : "Created",
+      "target" : ""
+    },
+    {
+      "id" : "created@definition",
+      "source" : "The content was originally constructed or composed.",
+      "target" : ""
+    },
+    {
+      "id" : "submitted",
+      "source" : "Submitted",
+      "target" : ""
+    },
+    {
+      "id" : "submitted@definition",
+      "source" : "The content was sent to the publisher for consideration of publication.",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn",
+      "source" : "Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn@definition",
+      "source" : "The content that was not published has been removed from consideration for publishing by the submitter.",
+      "target" : ""
+    },
+    {
+      "id" : "pre-review",
+      "source" : "Pre review",
+      "target" : ""
+    },
+    {
+      "id" : "pre-review@definition",
+      "source" : "The content is awaiting assignment and delivery to reviewer(s).",
+      "target" : ""
+    },
+    {
+      "id" : "under-review",
+      "source" : "Under review",
+      "target" : ""
+    },
+    {
+      "id" : "under-review@definition",
+      "source" : "The content is in a state of being reviewed.",
+      "target" : ""
+    },
+    {
+      "id" : "post-review-pre-published",
+      "source" : "Post review pre published",
+      "target" : ""
+    },
+    {
+      "id" : "post-review-pre-published@definition",
+      "source" : "The content is in a state between the review(s) being completed and being published.",
+      "target" : ""
+    },
+    {
+      "id" : "rejected",
+      "source" : "Rejected",
+      "target" : ""
+    },
+    {
+      "id" : "rejected@definition",
+      "source" : "The content that was not published has been removed from consideration for publishing by a publisher or editor.",
+      "target" : ""
+    },
+    {
+      "id" : "published-early-form",
+      "source" : "Published early form",
+      "target" : ""
+    },
+    {
+      "id" : "published-early-form@definition",
+      "source" : "The content is published but future changes to the published version are expected.",
+      "target" : ""
+    },
+    {
+      "id" : "published-final-form",
+      "source" : "Published final form",
+      "target" : ""
+    },
+    {
+      "id" : "published-final-form@definition",
+      "source" : "The content is published and further changes to the content are not expected.",
+      "target" : ""
+    },
+    {
+      "id" : "accepted",
+      "source" : "Accepted",
+      "target" : ""
+    },
+    {
+      "id" : "accepted@definition",
+      "source" : "The content that was not published yet has been approved for publication by the publisher and/or editor.",
+      "target" : ""
+    },
+    {
+      "id" : "archived",
+      "source" : "Archived",
+      "target" : ""
+    },
+    {
+      "id" : "archived@definition",
+      "source" : "The content is retired or considered no longer current but still available as part of the public record.",
+      "target" : ""
+    },
+    {
+      "id" : "retracted",
+      "source" : "Retracted",
+      "target" : ""
+    },
+    {
+      "id" : "retracted@definition",
+      "source" : "The content that was published is removed from publication and should no longer be considered part of the public record.",
+      "target" : ""
+    },
+    {
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "The content is considered unfinished or incomplete and not representative of the current state desired by the content creator.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The content is considered complete for its current state by the content creator.",
+      "target" : ""
+    },
+    {
+      "id" : "approved",
+      "source" : "Approved",
+      "target" : ""
+    },
+    {
+      "id" : "approved@definition",
+      "source" : "The content has been approved for a state transition, with the focus of approval described in the text associated with this coding.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The status of the content is not recorded in the metadata.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-message-significance-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "consequence",
+      "source" : "Consequence",
+      "target" : ""
+    },
+    {
+      "id" : "consequence@definition",
+      "source" : "The message represents/requests a change that should not be processed more than once; e.g., making a booking for an appointment.",
+      "target" : ""
+    },
+    {
+      "id" : "currency",
+      "source" : "Currency",
+      "target" : ""
+    },
+    {
+      "id" : "currency@definition",
+      "source" : "The message represents a response to query for current information. Retrospective processing is wrong and/or wasteful.",
+      "target" : ""
+    },
+    {
+      "id" : "notification",
+      "source" : "Notification",
+      "target" : ""
+    },
+    {
+      "id" : "notification@definition",
+      "source" : "The content is not necessarily intended to be current, and it can be reprocessed, though there may be version issues created by processing old notifications.",
+      "target" : ""
+    }]
+  }]
+}

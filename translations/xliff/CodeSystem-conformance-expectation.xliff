@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-conformance-expectation" original="Resource CodeSystem-conformance-expectation" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="SHALL">
+        <source>SHALL</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="SHALL@definition">
+        <source>Support for the specified capability is required to be considered conformant.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="SHOULD">
+        <source>SHOULD</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="SHOULD@definition">
+        <source>Support for the specified capability is strongly encouraged, and failure to support it should only occur after careful consideration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="MAY">
+        <source>MAY</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="MAY@definition">
+        <source>Support for the specified capability is not necessary to be considered conformant, and the requirement should be considered strictly optional.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="SHOULD-NOT">
+        <source>SHOULD-NOT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conformance-expectation" resname="SHOULD-NOT@definition">
+        <source>Support for the specified capability is strongly discouraged and should occur only after careful consideration.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

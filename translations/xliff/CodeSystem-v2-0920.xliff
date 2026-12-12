@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0920" original="Resource CodeSystem-v2-0920" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0920" resname="P">
+        <source>Preferred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0920" resname="P@definition">
+        <source>Preferred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0920" resname="A">
+        <source>Alternate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0920" resname="A@definition">
+        <source>Alternate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0920" resname="!!A@codesystem-concept-comments">
+        <source>This is a specimen that is acceptable as a replacement for a preferred specimen.  In the following field (OM4-17), the sequence number of the preferred specimen must be messaged.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0920" resname="!!P@codesystem-concept-comments">
+        <source>This specimen is Preferred for all attributes (Container and Additive) identified in the OM4 segment.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

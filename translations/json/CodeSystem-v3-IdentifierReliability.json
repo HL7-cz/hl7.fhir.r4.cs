@@ -1,0 +1,65 @@
+{
+  "id" : "CodeSystem-v3-IdentifierReliability",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ISS",
+      "source" : "Issued by System",
+      "target" : ""
+    },
+    {
+      "id" : "ISS@definition",
+      "original" : "Description: The identifier was issued by the system responsible for constructing the instance.",
+      "source" : "**Description:** The identifier was issued by the system responsible for constructing the instance.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UNV",
+      "source" : "Unverified by system",
+      "target" : ""
+    },
+    {
+      "id" : "UNV@definition",
+      "original" : "Description: The identifier was provided to the system that constructed the instance, but has not been verified. e.g. a Drivers  license entered manually into a system by a user.",
+      "source" : "**Description:** The identifier was provided to the system that constructed the instance, but has not been verified. e.g. a Drivers license entered manually into a system by a user.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VRF",
+      "source" : "Verified by system",
+      "target" : ""
+    },
+    {
+      "id" : "VRF@definition",
+      "original" : "Description: The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.",
+      "source" : "**Description:** The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VER",
+      "source" : "Verified by system",
+      "target" : null
+    },
+    {
+      "id" : "VER@definition",
+      "source" : "**Description:** The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.",
+      "target" : null
+    },
+    {
+      "id" : "!!ISS@definition",
+      "source" : "Description: The identifier was issued by the system responsible for constructing the instance.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UNV@definition",
+      "source" : "Description: The identifier was provided to the system that constructed the instance, but has not been verified. e.g. a Drivers  license entered manually into a system by a user.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VRF@definition",
+      "source" : "Description: The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.",
+      "target" : ""
+    }]
+  }]
+}

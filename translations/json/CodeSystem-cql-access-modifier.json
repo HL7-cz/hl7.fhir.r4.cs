@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-cql-access-modifier",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "public",
+      "source" : "Public",
+      "target" : ""
+    },
+    {
+      "id" : "public@definition",
+      "source" : "The component is public, meaning it can be referenced from any CQL Library that references the library in which the component is defined.",
+      "target" : ""
+    },
+    {
+      "id" : "private",
+      "source" : "Private",
+      "target" : ""
+    },
+    {
+      "id" : "private@definition",
+      "source" : "The component is private, meaning it can only be referenced within the library in which the declaration is defined.",
+      "target" : ""
+    }]
+  }]
+}

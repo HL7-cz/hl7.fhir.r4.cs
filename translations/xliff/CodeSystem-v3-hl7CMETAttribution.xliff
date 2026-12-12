@@ -1,0 +1,92 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-hl7CMETAttribution" original="Resource CodeSystem-v3-hl7CMETAttribution" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="contact">
+        <source>contact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="contact@definition">
+        <source>**Description:** Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="identified">
+        <source>identified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="identified@definition">
+        <source>**Description:** This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="identified-confirmable">
+        <source>identified-confirmable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="identified-confirmable@definition">
+        <source>**Description:** This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="identified-informational">
+        <source>identified-informational</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="identified-informational@definition">
+        <source>**Description:** Generally the same information content as &quot;contactable&quot; but using new &quot;informational&quot; CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="informational">
+        <source>informational</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="informational@definition">
+        <source>**Description:** Generally the same information content as &quot;contactable&quot;, but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="minimal">
+        <source>minimal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="minimal@definition">
+        <source>**Description:** Provides more than identified, but not as much as universal. There are not expected to be many of these.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="universal">
+        <source>universal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="universal@definition">
+        <source>**Description:** This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!contact@definition">
+        <source>Description: Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!identified@definition">
+        <source>Description: This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!identified-confirmable@definition">
+        <source>Description: This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!identified-informational@definition">
+        <source>Description: Generally the same information content as &quot;contactable&quot; but using new &quot;informational&quot; CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!informational@definition">
+        <source>Description: Generally the same information content as &quot;contactable&quot;, but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!minimal@definition">
+        <source>Description: Provides more than identified, but not as much as universal. There are not expected to be many of these.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7CMETAttribution" resname="!!universal@definition">
+        <source>Description: This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

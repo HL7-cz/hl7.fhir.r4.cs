@@ -1,0 +1,171 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason|2.1.1
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: pat
+msgctxt "pat"
+msgid "Patient"
+msgstr "pacient"
+
+#: pat-crs
+msgctxt "pat-crs"
+msgid "Patient: Canceled via automated reminder system"
+msgstr "pacient: zrušeno prostřednictvím notifikačního systému"
+
+#: pat-cpp
+msgctxt "pat-cpp"
+msgid "Patient: Canceled via Patient Portal"
+msgstr "pacient: zrušeno prostřednictvím pacientského portálu"
+
+#: pat-dec
+msgctxt "pat-dec"
+msgid "Patient: Deceased"
+msgstr "pacient: úmrtí"
+
+#: pat-fb
+msgctxt "pat-fb"
+msgid "Patient: Feeling Better"
+msgstr "pacient: zlepšení zdravotního stavu"
+
+#: pat-lt
+msgctxt "pat-lt"
+msgid "Patient: Lack of Transportation"
+msgstr "pacient: nedostupná doprava"
+
+#: pat-mt
+msgctxt "pat-mt"
+msgid "Patient: No longer covered by insurance or other payers"
+msgstr "pacient: ukončené krytí pojištěním nebo jiným plátcem"
+
+#: pat-mv
+msgctxt "pat-mv"
+msgid "Patient: Moved Residence"
+msgstr "pacient: přestěhování"
+
+#: pat-preg
+msgctxt "pat-preg"
+msgid "Patient: Pregnant"
+msgstr "pacient: těhotenství"
+
+#: pat-swl
+msgctxt "pat-swl"
+msgid "Patient: Scheduled from Wait List"
+msgstr "pacient: přidělení termínu z čekací listiny"
+
+#: pat-ucp
+msgctxt "pat-ucp"
+msgid "Patient: Unhappy/Changed Provider"
+msgstr "pacient: nespokojenost nebo změna poskytovatele"
+
+#: prov
+msgctxt "prov"
+msgid "Provider"
+msgstr "poskytovatel"
+
+#: prov-pers
+msgctxt "prov-pers"
+msgid "Provider: Personal"
+msgstr "poskytovatel: osobní důvody"
+
+#: prov-dch
+msgctxt "prov-dch"
+msgid "Provider: Discharged"
+msgstr "poskytovatel: propuštění pacienta"
+
+#: prov-edu
+msgctxt "prov-edu"
+msgid "Provider: Edu/Meeting"
+msgstr "poskytovatel: vzdělávání nebo jednání"
+
+#: prov-hosp
+msgctxt "prov-hosp"
+msgid "Provider: Hospitalized"
+msgstr "poskytovatel: hospitalizace"
+
+#: prov-labs
+msgctxt "prov-labs"
+msgid "Provider: Labs Out of Acceptable Range"
+msgstr "poskytovatel: laboratorní výsledky mimo přijatelné rozmezí"
+
+#: prov-mri
+msgctxt "prov-mri"
+msgid "Provider: MRI Screening Form Marked Do Not Proceed"
+msgstr "poskytovatel: ve screeningovém formuláři pro MR uveden pokyn nepokračovat"
+
+#: prov-onc
+msgctxt "prov-onc"
+msgid "Provider: Oncology Treatment Plan Changes"
+msgstr "poskytovatel: změna plánu onkologické léčby"
+
+#: maint
+msgctxt "maint"
+msgid "Equipment Maintenance/Repair"
+msgstr "údržba nebo oprava vybavení"
+
+#: meds-inc
+msgctxt "meds-inc"
+msgid "Prep/Med Incomplete"
+msgstr "nedokončená příprava nebo medikace"
+
+#: other
+msgctxt "other"
+msgid "Other"
+msgstr "jiný důvod"
+
+# Překlad vynechán: limit úhrad CMS je specifický pro americký systém zdravotní péče.
+#: oth-cms
+msgctxt "oth-cms"
+msgid "Other: CMS Therapy Cap Service Not Authorized"
+msgstr ""
+
+#: oth-err
+msgctxt "oth-err"
+msgid "Other: Error"
+msgstr "jiný důvod: chyba"
+
+#: oth-fin
+msgctxt "oth-fin"
+msgid "Other: Financial"
+msgstr "jiný důvod: finanční důvody"
+
+#: oth-iv
+msgctxt "oth-iv"
+msgid "Other: Improper IV Access/Infiltrate IV"
+msgstr "jiný důvod: nevyhovující nitrožilní vstup nebo únik infuze mimo žílu"
+
+#: oth-int
+msgctxt "oth-int"
+msgid "Other: No Interpreter Available"
+msgstr "jiný důvod: nedostupný tlumočník"
+
+#: oth-mu
+msgctxt "oth-mu"
+msgid "Other: Prep/Med/Results Unavailable"
+msgstr "jiný důvod: nedostupná příprava, léčiva nebo výsledky"
+
+#: oth-room
+msgctxt "oth-room"
+msgid "Other: Room/Resource Maintenance"
+msgstr "jiný důvod: údržba místnosti nebo jiného zdroje"
+
+#: oth-oerr
+msgctxt "oth-oerr"
+msgid "Other: Schedule Order Error"
+msgstr "jiný důvod: chyba při zadání objednání"
+
+# Překlad odložen: význam „Silent Walk In Error“ není ve zdroji vysvětlen.
+#: oth-swie
+msgctxt "oth-swie"
+msgid "Other: Silent Walk In Error"
+msgstr ""
+
+#: oth-weath
+msgctxt "oth-weath"
+msgid "Other: Weather"
+msgstr "jiný důvod: počasí"

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-audit-event-outcome",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "0",
+      "source" : "Success",
+      "target" : ""
+    },
+    {
+      "id" : "0@definition",
+      "source" : "The operation completed successfully (whether with warnings or not).",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "Minor failure",
+      "target" : ""
+    },
+    {
+      "id" : "4@definition",
+      "source" : "The action was not successful due to some kind of minor failure (often equivalent to an HTTP 400 response).",
+      "target" : ""
+    },
+    {
+      "id" : "8",
+      "source" : "Serious failure",
+      "target" : ""
+    },
+    {
+      "id" : "8@definition",
+      "source" : "The action was not successful due to some kind of unexpected error (often equivalent to an HTTP 500 response).",
+      "target" : ""
+    },
+    {
+      "id" : "12",
+      "source" : "Major failure",
+      "target" : ""
+    },
+    {
+      "id" : "12@definition",
+      "source" : "An error of such magnitude occurred that the system is no longer available for use (i.e. the system died).",
+      "target" : ""
+    }]
+  }]
+}

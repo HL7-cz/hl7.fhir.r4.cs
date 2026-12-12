@@ -1,0 +1,202 @@
+{
+  "id" : "CodeSystem-v2-0553",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "OR",
+      "source" : "Original Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "OR@definition",
+      "source" : "Original Invoice",
+      "target" : null
+    },
+    {
+      "id" : "CN",
+      "source" : "Cancel Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "CN@definition",
+      "source" : "Cancel Invoice",
+      "target" : null
+    },
+    {
+      "id" : "CG",
+      "source" : "Cancel Invoice Product/Service Group",
+      "target" : ""
+    },
+    {
+      "id" : "CG@definition",
+      "source" : "Cancel Invoice Product/Service Group",
+      "target" : null
+    },
+    {
+      "id" : "CL",
+      "source" : "Cancel Invoice Product/Service Line Item",
+      "target" : ""
+    },
+    {
+      "id" : "CL@definition",
+      "source" : "Cancel Invoice Product/Service Line Item",
+      "target" : null
+    },
+    {
+      "id" : "PD",
+      "source" : "Pre-Determination Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "PD@definition",
+      "source" : "Pre-Determination Invoice",
+      "target" : null
+    },
+    {
+      "id" : "RA",
+      "source" : "Re-Assessment",
+      "target" : ""
+    },
+    {
+      "id" : "RA@definition",
+      "source" : "Re-Assessment",
+      "target" : null
+    },
+    {
+      "id" : "OA",
+      "source" : "Original Authorization",
+      "target" : ""
+    },
+    {
+      "id" : "OA@definition",
+      "source" : "Original Authorization",
+      "target" : null
+    },
+    {
+      "id" : "SA",
+      "source" : "Special Authorization",
+      "target" : ""
+    },
+    {
+      "id" : "SA@definition",
+      "source" : "Special Authorization",
+      "target" : null
+    },
+    {
+      "id" : "AI",
+      "source" : "Combined Authorization and Adjudication request",
+      "target" : ""
+    },
+    {
+      "id" : "AI@definition",
+      "source" : "Combined Authorization and Adjudication request",
+      "target" : null
+    },
+    {
+      "id" : "PA",
+      "source" : "Pre-Authorization",
+      "target" : ""
+    },
+    {
+      "id" : "PA@definition",
+      "source" : "Pre-Authorization",
+      "target" : null
+    },
+    {
+      "id" : "AA",
+      "source" : "Authorization request for inpatient admission",
+      "target" : ""
+    },
+    {
+      "id" : "AA@definition",
+      "source" : "Authorization request for inpatient admission",
+      "target" : null
+    },
+    {
+      "id" : "EA",
+      "source" : "Authorization request for inpatient stay extension",
+      "target" : ""
+    },
+    {
+      "id" : "EA@definition",
+      "source" : "Authorization request for inpatient stay extension",
+      "target" : null
+    },
+    {
+      "id" : "RC",
+      "source" : "Referral Pre-Authorization",
+      "target" : ""
+    },
+    {
+      "id" : "RC@definition",
+      "source" : "Referral Pre-Authorization",
+      "target" : null
+    },
+    {
+      "id" : "CA",
+      "source" : "Cancel Authorization request",
+      "target" : ""
+    },
+    {
+      "id" : "CA@definition",
+      "source" : "Cancel Authorization request",
+      "target" : null
+    },
+    {
+      "id" : "CP",
+      "source" : "Copy of Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "CP@definition",
+      "source" : "Copy of Invoice",
+      "target" : null
+    },
+    {
+      "id" : "CQ",
+      "source" : "Coverage Register Query",
+      "target" : ""
+    },
+    {
+      "id" : "CQ@definition",
+      "source" : "Coverage Register Query",
+      "target" : null
+    },
+    {
+      "id" : "RU",
+      "source" : "Referral authorization",
+      "target" : ""
+    },
+    {
+      "id" : "RU@definition",
+      "source" : "Referral authorization",
+      "target" : null
+    },
+    {
+      "id" : "!!CG@codesystem-concept-comments",
+      "source" : "Cancel a specific Product/Service Group in an Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "!!CL@codesystem-concept-comments",
+      "source" : "Cancel a specific Product/Service Line Item in an Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "!!CN@codesystem-concept-comments",
+      "source" : "Can be used to reverse or cancel an invoice in progress or reverse a paid invoice.  Receiver may only mark Invoice as cancelled, not purge records",
+      "target" : ""
+    },
+    {
+      "id" : "!!PD@codesystem-concept-comments",
+      "source" : "Can be used to submit an invoice through a Payer's edit and adjudication engine to determine if the invoice will be paid - does not result in payment by Payer",
+      "target" : ""
+    },
+    {
+      "id" : "!!RA@codesystem-concept-comments",
+      "source" : "Used on EHC^E04 only",
+      "target" : ""
+    }]
+  }]
+}

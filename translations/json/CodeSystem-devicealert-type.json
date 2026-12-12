@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-devicealert-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "physiological",
+      "source" : "Physiological",
+      "target" : ""
+    },
+    {
+      "id" : "physiological@definition",
+      "source" : "alert is related to a non-nominal patient condition",
+      "target" : ""
+    },
+    {
+      "id" : "technical",
+      "source" : "Technical",
+      "target" : ""
+    },
+    {
+      "id" : "technical@definition",
+      "source" : "alert is related to a non-nominal device state",
+      "target" : ""
+    },
+    {
+      "id" : "advisory",
+      "source" : "Advisory",
+      "target" : ""
+    },
+    {
+      "id" : "advisory@definition",
+      "source" : "alert is related to a nominal change in state or condition (not necessarily patient or device related)",
+      "target" : ""
+    }]
+  }]
+}

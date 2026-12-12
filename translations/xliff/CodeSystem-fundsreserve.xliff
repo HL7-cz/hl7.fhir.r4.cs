@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-fundsreserve" original="Resource CodeSystem-fundsreserve" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-fundsreserve" resname="patient">
+        <source>Patient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fundsreserve" resname="patient@definition">
+        <source>The payor is requested to reserve funds for the provision of the named services by any provider for settlement of future claims related to this request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fundsreserve" resname="provider">
+        <source>Provider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fundsreserve" resname="provider@definition">
+        <source>The payor is requested to reserve funds solely for the named provider for settlement of future claims related to this request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fundsreserve" resname="none">
+        <source>None</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-fundsreserve" resname="none@definition">
+        <source>The payor is not being requested to reserve any funds for the settlement of future claims.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

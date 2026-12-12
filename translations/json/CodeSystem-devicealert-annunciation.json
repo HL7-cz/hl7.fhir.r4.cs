@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-devicealert-annunciation",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "local",
+      "source" : "Local",
+      "target" : ""
+    },
+    {
+      "id" : "local@definition",
+      "source" : "The signal is annunciated on or adjacent to the detecting device (e.g., at the bedside)",
+      "target" : ""
+    },
+    {
+      "id" : "remote",
+      "source" : "Remote",
+      "target" : ""
+    },
+    {
+      "id" : "remote@definition",
+      "source" : "The signal is annunciated at a place away from the detecting device (e.g., at a nursing station)",
+      "target" : ""
+    }]
+  }]
+}

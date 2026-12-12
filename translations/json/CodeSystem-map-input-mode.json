@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-map-input-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "source",
+      "source" : "Source Instance",
+      "target" : ""
+    },
+    {
+      "id" : "source@definition",
+      "source" : "Names an input instance used a source for mapping.",
+      "target" : ""
+    },
+    {
+      "id" : "target",
+      "source" : "Target Instance",
+      "target" : ""
+    },
+    {
+      "id" : "target@definition",
+      "source" : "Names an instance that is being populated.",
+      "target" : ""
+    }]
+  }]
+}

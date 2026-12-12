@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-audit-source-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "1",
+      "source" : "User Device",
+      "target" : ""
+    },
+    {
+      "id" : "1@definition",
+      "source" : "End-user display device, diagnostic device.",
+      "target" : ""
+    },
+    {
+      "id" : "2",
+      "source" : "Data Interface",
+      "target" : ""
+    },
+    {
+      "id" : "2@definition",
+      "source" : "Data acquisition device or instrument.",
+      "target" : ""
+    },
+    {
+      "id" : "3",
+      "source" : "Web Server",
+      "target" : ""
+    },
+    {
+      "id" : "3@definition",
+      "source" : "Web Server process or thread.",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "Application Server",
+      "target" : ""
+    },
+    {
+      "id" : "4@definition",
+      "source" : "Application Server process or thread.",
+      "target" : ""
+    },
+    {
+      "id" : "5",
+      "source" : "Database Server",
+      "target" : ""
+    },
+    {
+      "id" : "5@definition",
+      "source" : "Database Server process or thread.",
+      "target" : ""
+    },
+    {
+      "id" : "6",
+      "source" : "Security Server",
+      "target" : ""
+    },
+    {
+      "id" : "6@definition",
+      "source" : "Security server, e.g. a domain controller.",
+      "target" : ""
+    },
+    {
+      "id" : "7",
+      "source" : "Network Device",
+      "target" : ""
+    },
+    {
+      "id" : "7@definition",
+      "source" : "ISO level 1-3 network component.",
+      "target" : ""
+    },
+    {
+      "id" : "8",
+      "source" : "Network Router",
+      "target" : ""
+    },
+    {
+      "id" : "8@definition",
+      "source" : "ISO level 4-6 operating software.",
+      "target" : ""
+    },
+    {
+      "id" : "9",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "9@definition",
+      "source" : "Other kind of device (defined by DICOM, but some other code/system can be used).",
+      "target" : ""
+    }]
+  }]
+}

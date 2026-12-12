@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-unknown-content-code",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "no",
+      "source" : "Neither Elements or Extensions",
+      "target" : ""
+    },
+    {
+      "id" : "no@definition",
+      "source" : "The application does not accept either unknown elements or extensions.",
+      "target" : ""
+    },
+    {
+      "id" : "extensions",
+      "source" : "Unknown Extensions",
+      "target" : ""
+    },
+    {
+      "id" : "extensions@definition",
+      "source" : "The application accepts unknown extensions, but not unknown elements.",
+      "target" : ""
+    },
+    {
+      "id" : "elements",
+      "source" : "Unknown Elements",
+      "target" : ""
+    },
+    {
+      "id" : "elements@definition",
+      "source" : "The application accepts unknown elements, but not unknown extensions.",
+      "target" : ""
+    },
+    {
+      "id" : "both",
+      "source" : "Unknown Elements and Extensions",
+      "target" : ""
+    },
+    {
+      "id" : "both@definition",
+      "source" : "The application accepts unknown elements and extensions.",
+      "target" : ""
+    }]
+  }]
+}

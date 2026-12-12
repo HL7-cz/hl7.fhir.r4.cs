@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ConceptCodeRelationship" original="Resource CodeSystem-v3-ConceptCodeRelationship" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ConceptCodeRelationship" resname="hasPart">
+        <source>has part</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptCodeRelationship" resname="hasPart@definition">
+        <source>The target concept is a part or portion of the source concept.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptCodeRelationship" resname="hasSubtype">
+        <source>has subtype</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptCodeRelationship" resname="hasSubtype@definition">
+        <source>Target concept is a subtype / subclass or the source (or the target concept implies the source</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptCodeRelationship" resname="smallerThan">
+        <source>is smaller than</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptCodeRelationship" resname="smallerThan@definition">
+        <source>The source concept code is &quot;less than&quot; the target concept in a strictly ordinal sense.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

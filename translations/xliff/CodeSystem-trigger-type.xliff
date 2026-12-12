@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-trigger-type" original="Resource CodeSystem-trigger-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-trigger-type" resname="named-event">
+        <source>Named Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="named-event@definition">
+        <source>The trigger occurs in response to a specific named event, and no other information about the trigger is specified. Named events are completely pre-coordinated, and the formal semantics of the trigger are not provided.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="periodic">
+        <source>Periodic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="periodic@definition">
+        <source>The trigger occurs at a specific time or periodically as described by a timing or schedule. A periodic event cannot have any data elements, but may have a name assigned as a shorthand for the event.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-changed">
+        <source>Data Changed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-changed@definition">
+        <source>The trigger occurs whenever data of a particular type is changed in any way, either added, modified, or removed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-added">
+        <source>Data Added</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-added@definition">
+        <source>The trigger occurs whenever data of a particular type is added.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-modified">
+        <source>Data Updated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-modified@definition">
+        <source>The trigger occurs whenever data of a particular type is modified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-removed">
+        <source>Data Removed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-removed@definition">
+        <source>The trigger occurs whenever data of a particular type is removed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-accessed">
+        <source>Data Accessed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-accessed@definition">
+        <source>The trigger occurs whenever data of a particular type is accessed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-access-ended">
+        <source>Data Access Ended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-trigger-type" resname="data-access-ended@definition">
+        <source>The trigger occurs whenever access to data of a particular type is completed.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

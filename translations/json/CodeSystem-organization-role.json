@@ -1,0 +1,82 @@
+{
+  "id" : "CodeSystem-organization-role",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "provider",
+      "source" : "Provider",
+      "target" : ""
+    },
+    {
+      "id" : "agency",
+      "source" : "Agency",
+      "target" : ""
+    },
+    {
+      "id" : "agency@definition",
+      "source" : "An organization such as a public health agency, community/social services provider, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "research",
+      "source" : "Research",
+      "target" : ""
+    },
+    {
+      "id" : "research@definition",
+      "source" : "An organization providing research-related services such as conducting research, recruiting research participants, analyzing data, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "payer",
+      "source" : "Payer",
+      "target" : ""
+    },
+    {
+      "id" : "payer@definition",
+      "source" : "An organization providing reimbursement, payment, or related services",
+      "target" : ""
+    },
+    {
+      "id" : "diagnostics",
+      "source" : "Diagnostics",
+      "target" : ""
+    },
+    {
+      "id" : "diagnostics@definition",
+      "source" : "An organization providing diagnostic testing/laboratory services",
+      "target" : ""
+    },
+    {
+      "id" : "supplier",
+      "source" : "Supplier",
+      "target" : ""
+    },
+    {
+      "id" : "supplier@definition",
+      "source" : "An organization that provides medical supplies (e.g. medical devices, equipment, pharmaceutical products, etc.)",
+      "target" : ""
+    },
+    {
+      "id" : "HIE/HIO",
+      "source" : "HIE/HIO",
+      "target" : ""
+    },
+    {
+      "id" : "HIE/HIO@definition",
+      "source" : "An organization that facilitates electronic clinical data exchange between entities",
+      "target" : ""
+    },
+    {
+      "id" : "member",
+      "source" : "Member",
+      "target" : ""
+    },
+    {
+      "id" : "member@definition",
+      "source" : "A type of non-ownership relationship between entities (encompasses partnerships, collaboration, joint ventures, etc.)",
+      "target" : ""
+    }]
+  }]
+}

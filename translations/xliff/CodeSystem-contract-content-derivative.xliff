@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-contract-content-derivative" original="Resource CodeSystem-contract-content-derivative" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="registration">
+        <source>Content Registration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="registration@definition">
+        <source>Content derivative that conveys sufficient information needed to register the source basal content from which it is derived.  This derivative content may be used to register the basal content as it changes status in its lifecycle.  For example, content registration may occur when the basal content is created, updated, inactive, or deleted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="retrieval">
+        <source>Content Retrieval</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="retrieval@definition">
+        <source>A content derivative that conveys sufficient information to locate and retrieve the content.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="statement">
+        <source>Content Statement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="statement@definition">
+        <source>Content derivative that has less than full fidelity to the basal information source from which it was 'transcribed'. It provides recipients with the full content representation they may require for compliance purposes, and typically include a reference to or an attached unstructured representation for recipients needing an exact copy of the legal agreement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="shareable">
+        <source>Shareable Content</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-contract-content-derivative" resname="shareable@definition">
+        <source>A Content Derivative that conveys sufficient information to determine the authorized entities with which the content may be shared.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

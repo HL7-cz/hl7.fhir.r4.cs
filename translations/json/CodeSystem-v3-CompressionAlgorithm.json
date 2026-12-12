@@ -1,0 +1,103 @@
+{
+  "id" : "CodeSystem-v3-CompressionAlgorithm",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BZ",
+      "source" : "bzip",
+      "target" : ""
+    },
+    {
+      "id" : "BZ@definition",
+      "original" : "bzip-2 compression format. See [http://www.bzip.org/] for more information.",
+      "source" : "bzip-2 compression format. See \\[http://www.bzip.org/\\] for more information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DF",
+      "source" : "deflate",
+      "target" : ""
+    },
+    {
+      "id" : "DF@definition",
+      "original" : "The deflate compressed data format as specified in RFC 1951 [http://www.ietf.org/rfc/rfc1951.txt].",
+      "source" : "The deflate compressed data format as specified in RFC 1951 \\[http://www.ietf.org/rfc/rfc1951.txt\\].",
+      "target" : "!!"
+    },
+    {
+      "id" : "GZ",
+      "source" : "gzip",
+      "target" : ""
+    },
+    {
+      "id" : "GZ@definition",
+      "original" : "A compressed data format that is compatible with the widely used GZIP utility as specified in RFC 1952 [http://www.ietf.org/rfc/rfc1952.txt] (uses the deflate algorithm).",
+      "source" : "A compressed data format that is compatible with the widely used GZIP utility as specified in RFC 1952 \\[http://www.ietf.org/rfc/rfc1952.txt\\] (uses the deflate algorithm).",
+      "target" : "!!"
+    },
+    {
+      "id" : "Z",
+      "source" : "compress",
+      "target" : ""
+    },
+    {
+      "id" : "Z@definition",
+      "original" : "Original UNIX compress algorithm and file format using the LZC algorithm (a variant of LZW).  Patent encumbered and less efficient than deflate.",
+      "source" : "Original UNIX compress algorithm and file format using the LZC algorithm (a variant of LZW). Patent encumbered and less efficient than deflate.",
+      "target" : "!!"
+    },
+    {
+      "id" : "Z7",
+      "source" : "Z7",
+      "target" : ""
+    },
+    {
+      "id" : "Z7@definition",
+      "original" : "7z compression file format. See [http://www.7-zip.org/7z.html] for more information.",
+      "source" : "7z compression file format. See \\[http://www.7-zip.org/7z.html\\] for more information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ZL",
+      "source" : "zlib",
+      "target" : ""
+    },
+    {
+      "id" : "ZL@definition",
+      "original" : "A compressed data format that also uses the deflate algorithm.  Specified as RFC 1950 [http://www.ietf.org/rfc/rfc1952.txt]",
+      "source" : "A compressed data format that also uses the deflate algorithm. Specified as RFC 1950 \\[http://www.ietf.org/rfc/rfc1952.txt\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!BZ@definition",
+      "source" : "bzip-2 compression format. See [http://www.bzip.org/] for more information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DF@definition",
+      "source" : "The deflate compressed data format as specified in RFC 1951 [http://www.ietf.org/rfc/rfc1951.txt].",
+      "target" : ""
+    },
+    {
+      "id" : "!!GZ@definition",
+      "source" : "A compressed data format that is compatible with the widely used GZIP utility as specified in RFC 1952 [http://www.ietf.org/rfc/rfc1952.txt] (uses the deflate algorithm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!Z@definition",
+      "source" : "Original UNIX compress algorithm and file format using the LZC algorithm (a variant of LZW).  Patent encumbered and less efficient than deflate.",
+      "target" : ""
+    },
+    {
+      "id" : "!!Z7@definition",
+      "source" : "7z compression file format. See [http://www.7-zip.org/7z.html] for more information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ZL@definition",
+      "source" : "A compressed data format that also uses the deflate algorithm.  Specified as RFC 1950 [http://www.ietf.org/rfc/rfc1952.txt]",
+      "target" : ""
+    }]
+  }]
+}

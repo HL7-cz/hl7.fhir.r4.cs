@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-bundle-type" original="Resource CodeSystem-bundle-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-bundle-type" resname="document">
+        <source>Document</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="document@definition">
+        <source>The bundle is a document. The first resource is a Composition.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="message">
+        <source>Message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="message@definition">
+        <source>The bundle is a message. The first resource is a MessageHeader.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="transaction">
+        <source>Transaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="transaction@definition">
+        <source>The bundle is a transaction - intended to be processed by a server as an atomic commit.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="transaction-response">
+        <source>Transaction Response</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="transaction-response@definition">
+        <source>The bundle is a transaction response. Because the response is a transaction response, the transaction has succeeded, and all responses are error free.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="batch">
+        <source>Batch</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="batch@definition">
+        <source>The bundle is a set of actions - intended to be processed by a server as a group of independent actions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="batch-response">
+        <source>Batch Response</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="batch-response@definition">
+        <source>The bundle is a batch response. Note that as a batch, some responses may indicate failure and others success.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="history">
+        <source>History List</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="history@definition">
+        <source>The bundle is a list of resources from a history interaction on a server.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="searchset">
+        <source>Search Results</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="searchset@definition">
+        <source>The bundle is a list of resources returned as a result of a search/query interaction, operation, or message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="collection">
+        <source>Collection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-bundle-type" resname="collection@definition">
+        <source>The bundle is a set of resources collected into a single package for ease of distribution that imposes no processing obligations or behavioral rules beyond persistence.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

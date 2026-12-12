@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-v2-0480",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "M",
+      "source" : "Medication",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Medication",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "IV Large Volume Solutions",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "IV Large Volume Solutions",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "Other solution as medication orders",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Other solution as medication orders",
+      "target" : null
+    },
+    {
+      "id" : "!!M@codesystem-concept-comments",
+      "source" : "Default value.  Includes, but is not limited to, tables, capsules, powders, puffs, and other non-injected/non-infused products.",
+      "target" : ""
+    },
+    {
+      "id" : "!!O@codesystem-concept-comments",
+      "source" : "Includes, but is not limited to, piggybacks and syringes",
+      "target" : ""
+    },
+    {
+      "id" : "!!S@codesystem-concept-comments",
+      "source" : "Includes, but is not limited to, TPNs, admixtures, solutions and drips.",
+      "target" : ""
+    }]
+  }]
+}

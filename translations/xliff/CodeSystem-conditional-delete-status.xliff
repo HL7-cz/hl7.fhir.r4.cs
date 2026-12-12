@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-conditional-delete-status" original="Resource CodeSystem-conditional-delete-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-conditional-delete-status" resname="not-supported">
+        <source>Not Supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-delete-status" resname="not-supported@definition">
+        <source>No support for conditional deletes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-delete-status" resname="single">
+        <source>Single Deletes Supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-delete-status" resname="single@definition">
+        <source>Conditional deletes are supported, but only single resources at a time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-delete-status" resname="multiple">
+        <source>Multiple Deletes Supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-delete-status" resname="multiple@definition">
+        <source>Conditional deletes are supported, and multiple resources can be deleted in a single interaction.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,103 @@
+{
+  "id" : "CodeSystem-v3-hl7V3Conformance",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "I",
+      "source" : "ignored",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "original" : "Description: Implementers receiving this property must not raise an error if the data is received, but will not perform any useful function with the data.  This conformance level is not used in profiles or other artifacts that are specific to the \"sender\" or \"initiator\" of a communication.",
+      "source" : "**Description:** Implementers receiving this property must not raise an error if the data is received, but will not perform any useful function with the data. This conformance level is not used in profiles or other artifacts that are specific to the \"sender\" or \"initiator\" of a communication.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NP",
+      "source" : "not permitted",
+      "target" : ""
+    },
+    {
+      "id" : "NP@definition",
+      "original" : "Description: All implementers are prohibited from transmitting this content, and may raise an error if they receive it.",
+      "source" : "**Description:** All implementers are prohibited from transmitting this content, and may raise an error if they receive it.",
+      "target" : "!!"
+    },
+    {
+      "id" : "R",
+      "source" : "required",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "original" : "Description: All implementers must support this property.  I.e. they must be able to transmit, or to receive and usefully handle the concept.",
+      "source" : "**Description:** All implementers must support this property. I.e. they must be able to transmit, or to receive and usefully handle the concept.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RC",
+      "source" : "required for consumer",
+      "target" : ""
+    },
+    {
+      "id" : "RC@definition",
+      "original" : "Description: The element is considered \"required\" (i.e. must be supported) from the perspective of systems that consume  instances, but is \"undetermined\" for systems that generate instances.  Used only as part of specifications that define both initiator and consumer expectations.",
+      "source" : "**Description:** The element is considered \"required\" (i.e. must be supported) from the perspective of systems that consume instances, but is \"undetermined\" for systems that generate instances. Used only as part of specifications that define both initiator and consumer expectations.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RI",
+      "source" : "required for initiator",
+      "target" : ""
+    },
+    {
+      "id" : "RI@definition",
+      "original" : "Description: The element is considered \"required\" (i.e. must be supported) from the perspective of systems that generate instances, but is \"undetermined\" for systems that consume instances.  Used only as part of specifications that define both initiator and consumer expectations.",
+      "source" : "**Description:** The element is considered \"required\" (i.e. must be supported) from the perspective of systems that generate instances, but is \"undetermined\" for systems that consume instances. Used only as part of specifications that define both initiator and consumer expectations.",
+      "target" : "!!"
+    },
+    {
+      "id" : "U",
+      "source" : "undetermined",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "original" : "Description: The conformance expectations for this element have not yet been determined.",
+      "source" : "**Description:** The conformance expectations for this element have not yet been determined.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!I@definition",
+      "source" : "Description: Implementers receiving this property must not raise an error if the data is received, but will not perform any useful function with the data.  This conformance level is not used in profiles or other artifacts that are specific to the \"sender\" or \"initiator\" of a communication.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NP@definition",
+      "source" : "Description: All implementers are prohibited from transmitting this content, and may raise an error if they receive it.",
+      "target" : ""
+    },
+    {
+      "id" : "!!R@definition",
+      "source" : "Description: All implementers must support this property.  I.e. they must be able to transmit, or to receive and usefully handle the concept.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RC@definition",
+      "source" : "Description: The element is considered \"required\" (i.e. must be supported) from the perspective of systems that consume  instances, but is \"undetermined\" for systems that generate instances.  Used only as part of specifications that define both initiator and consumer expectations.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RI@definition",
+      "source" : "Description: The element is considered \"required\" (i.e. must be supported) from the perspective of systems that generate instances, but is \"undetermined\" for systems that consume instances.  Used only as part of specifications that define both initiator and consumer expectations.",
+      "target" : ""
+    },
+    {
+      "id" : "!!U@definition",
+      "source" : "Description: The conformance expectations for this element have not yet been determined.",
+      "target" : ""
+    }]
+  }]
+}

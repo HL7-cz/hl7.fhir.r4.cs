@@ -1,0 +1,71 @@
+{
+  "id" : "CodeSystem-v3-ActExposureLevelCode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_ActExposureLevelCode",
+      "source" : "ActExposureLevelCode",
+      "target" : ""
+    },
+    {
+      "id" : "_ActExposureLevelCode@definition",
+      "original" : "A qualitative measure of the degree of exposure to the causative agent.  This includes concepts such as \"low\", \"medium\" and \"high\".  This quantifies how the quantity that was available to be administered to the target differs from typical or background levels of the substance.",
+      "source" : "A qualitative measure of the degree of exposure to the causative agent. This includes concepts such as \"low\", \"medium\" and \"high\". This quantifies how the quantity that was available to be administered to the target differs from typical or background levels of the substance.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HIGH",
+      "source" : "high",
+      "target" : ""
+    },
+    {
+      "id" : "HIGH@definition",
+      "original" : "Description: Exposure to an agent at a relatively high level above background.",
+      "source" : "**Description:** Exposure to an agent at a relatively high level above background.",
+      "target" : "!!"
+    },
+    {
+      "id" : "LOW",
+      "source" : "low",
+      "target" : ""
+    },
+    {
+      "id" : "LOW@definition",
+      "original" : "Description: Exposure to an agent at a relatively low level above background.",
+      "source" : "**Description:** Exposure to an agent at a relatively low level above background.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MEDIUM",
+      "source" : "medium",
+      "target" : ""
+    },
+    {
+      "id" : "MEDIUM@definition",
+      "original" : "Description: Exposure to an agent at a relatively moderate level above background.A",
+      "source" : "**Description:** Exposure to an agent at a relatively moderate level above background.A",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!_ActExposureLevelCode@definition",
+      "source" : "A qualitative measure of the degree of exposure to the causative agent.  This includes concepts such as \"low\", \"medium\" and \"high\".  This quantifies how the quantity that was available to be administered to the target differs from typical or background levels of the substance.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HIGH@definition",
+      "source" : "Description: Exposure to an agent at a relatively high level above background.",
+      "target" : ""
+    },
+    {
+      "id" : "!!LOW@definition",
+      "source" : "Description: Exposure to an agent at a relatively low level above background.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MEDIUM@definition",
+      "source" : "Description: Exposure to an agent at a relatively moderate level above background.A",
+      "target" : ""
+    }]
+  }]
+}

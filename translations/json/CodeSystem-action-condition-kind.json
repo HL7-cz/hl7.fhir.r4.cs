@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-action-condition-kind",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "applicability",
+      "source" : "Applicability",
+      "target" : ""
+    },
+    {
+      "id" : "applicability@definition",
+      "source" : "The condition describes whether or not a given action is applicable.",
+      "target" : ""
+    },
+    {
+      "id" : "start",
+      "source" : "Start",
+      "target" : ""
+    },
+    {
+      "id" : "start@definition",
+      "source" : "The condition is a starting condition for the action.",
+      "target" : ""
+    },
+    {
+      "id" : "stop",
+      "source" : "Stop",
+      "target" : ""
+    },
+    {
+      "id" : "stop@definition",
+      "source" : "The condition is a stop, or exit condition for the action.",
+      "target" : ""
+    }]
+  }]
+}

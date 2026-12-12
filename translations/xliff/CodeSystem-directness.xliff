@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-directness" original="Resource CodeSystem-directness" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-directness" resname="low">
+        <source>Low quality match between observed and intended variable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="low@definition">
+        <source>Low matching quality between observed and intended variable, so very serious concern      for indirectness in evidence interpretation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="moderate">
+        <source>Moderate quality match between observed and intended variable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="moderate@definition">
+        <source>Moderate matching quality between observed and intended variable, so serious concern      for indirectness in evidence interpretation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="high">
+        <source>High quality match between observed and intended variable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="high@definition">
+        <source>High matching quality between observed and intended variable, so little concern      for indirectness in evidence interpretation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="exact">
+        <source>Exact match between observed and intended variable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-directness" resname="exact@definition">
+        <source>Exact matching quality between observed and intended variable, so no concern for      indirectness in evidence interpretation.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: registered
+msgctxt "registered"
+msgid "Registered"
+msgstr "registrovaný"
+
+#: registered@definition
+msgctxt "registered@definition"
+msgid "The existence of the report is registered, but there is nothing yet available."
+msgstr "Existence zprávy je evidována, ale její obsah zatím není k dispozici."
+
+#: partial
+msgctxt "partial"
+msgid "Partial"
+msgstr "částečný"
+
+#: partial@definition
+msgctxt "partial@definition"
+msgid "This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified."
+msgstr "Částečná zpráva (např. počáteční, průběžná nebo předběžná). Údaje ve zprávě mohou být neúplné nebo neověřené."
+
+#: preliminary
+msgctxt "preliminary"
+msgid "Preliminary"
+msgstr "předběžný"
+
+#: preliminary@definition
+msgctxt "preliminary@definition"
+msgid "Verified early results are available, but not all  results are final."
+msgstr "Jsou k dispozici ověřené počáteční výsledky, ale ne všechny výsledky jsou konečné."
+
+#: final
+msgctxt "final"
+msgid "Final"
+msgstr "konečný"
+
+#: final@definition
+msgctxt "final@definition"
+msgid "The report is complete and verified by an authorized person."
+msgstr "Zpráva je úplná a ověřená oprávněnou osobou."
+
+#: amended
+msgctxt "amended"
+msgid "Amended"
+msgstr "upravený"
+
+#: amended@definition
+msgctxt "amended@definition"
+msgid "Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued."
+msgstr "Po vydání ve stavu „konečný“ byla zpráva upravena. Tento stav zahrnuje jakoukoli změnu výsledků, diagnózy, souvislého textu nebo jiného obsahu vydané zprávy."
+
+#: corrected
+msgctxt "corrected"
+msgid "Corrected"
+msgstr "opravený"
+
+#: corrected@definition
+msgctxt "corrected@definition"
+msgid "Subsequent to being final, the report has been modified  to correct an error in the report or referenced results."
+msgstr "Po vydání ve stavu „konečný“ byla zpráva upravena za účelem opravy chyby ve zprávě nebo v odkazovaných výsledcích."
+
+#: appended
+msgctxt "appended"
+msgid "Appended"
+msgstr "doplněný"
+
+#: appended@definition
+msgctxt "appended@definition"
+msgid "Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged."
+msgstr "Po vydání ve stavu „konečný“ byla zpráva doplněna o nový obsah. Původní obsah zůstává beze změny."
+
+#: cancelled
+msgctxt "cancelled"
+msgid "Cancelled"
+msgstr "zrušený"
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The report is unavailable because the measurement was not started or not completed (also sometimes called \"aborted\")."
+msgstr "Zpráva není k dispozici, protože měření nebylo zahájeno nebo nebylo dokončeno (někdy též označováno jako „přerušené“)."
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr "zadáno chybně"
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be \"cancelled\" rather than \"entered-in-error\".)."
+msgstr "Zpráva byla po předchozím vydání ve stavu „konečný“ stažena. Tento elektronický záznam neměl vůbec vzniknout, přesto je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. (Pokud již byly související úkony skutečně provedeny, má být použit stav „zrušený“ místo „zadáno chybně“.)"
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr "neznámý"
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, but the authoring/source system does not know which."
+msgstr "Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na toto pozorování aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který."

@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EntityNamePartType" original="Resource CodeSystem-v3-EntityNamePartType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="DEL">
+        <source>delimiter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="DEL@definition">
+        <source>A delimiter has no meaning other than being literally printed in this name representation. A delimiter has no implicit leading and trailing white space.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="FAM">
+        <source>family</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="FAM@definition">
+        <source>Family name, this is the name that links to the genealogy. In some cultures (e.g. Eritrea) the family name of a son is the first name of his father.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="GIV">
+        <source>given</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="GIV@definition">
+        <source>Given name (don't call it &quot;first name&quot; since this given names do not always come first)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="PFX">
+        <source>prefix</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="PFX@definition">
+        <source>A prefix has a strong association to the immediately following name part. A prefix has no implicit trailing white space (it has implicit leading white space though). Note that prefixes can be inverted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="SFX">
+        <source>suffix</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="SFX@definition">
+        <source>**Description:**A suffix has a strong association to the immediately preceding name part. A suffix has no implicit leading white space (it has implicit trailing white space though). Suffices cannot be inverted.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="!!DEL@definition">
+        <source>A delimiter has no meaning other than being literally printed in this name representation.  A delimiter has no implicit leading and trailing white space.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartType" resname="!!SFX@definition">
+        <source>Description:A suffix has a strong association to the immediately preceding name part. A suffix has no implicit leading white space (it has implicit trailing white space though). Suffices cannot be inverted.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v2-0562",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PAPER",
+      "source" : "Paper documentation to follow",
+      "target" : ""
+    },
+    {
+      "id" : "PAPER@definition",
+      "source" : "Paper documentation to follow",
+      "target" : null
+    },
+    {
+      "id" : "EFORM",
+      "source" : "Electronic form to follow",
+      "target" : ""
+    },
+    {
+      "id" : "EFORM@definition",
+      "source" : "Electronic form to follow",
+      "target" : null
+    },
+    {
+      "id" : "FAX",
+      "source" : "Fax to follow",
+      "target" : ""
+    },
+    {
+      "id" : "FAX@definition",
+      "source" : "Fax to follow",
+      "target" : null
+    },
+    {
+      "id" : "RTADJ",
+      "source" : "Real Time Adjudication Processing",
+      "target" : ""
+    },
+    {
+      "id" : "RTADJ@definition",
+      "source" : "Real Time Adjudication Processing",
+      "target" : null
+    },
+    {
+      "id" : "DFADJ",
+      "source" : "Deferred Adjudication Processing",
+      "target" : ""
+    },
+    {
+      "id" : "DFADJ@definition",
+      "source" : "Deferred Adjudication Processing",
+      "target" : null
+    },
+    {
+      "id" : "PYRDELAY",
+      "source" : "Delayed by a Previous Payer",
+      "target" : ""
+    },
+    {
+      "id" : "PYRDELAY@definition",
+      "source" : "Delayed by a Previous Payer",
+      "target" : null
+    },
+    {
+      "id" : "!!DFADJ@codesystem-concept-comments",
+      "source" : "If permitted by Payer",
+      "target" : ""
+    },
+    {
+      "id" : "!!EFORM@codesystem-concept-comments",
+      "source" : "E30 transaction to follow",
+      "target" : ""
+    },
+    {
+      "id" : "!!PYRDELAY@codesystem-concept-comments",
+      "source" : "Allows Provider to explain lateness of Invoice to a subsequent Payer",
+      "target" : ""
+    },
+    {
+      "id" : "!!RTADJ@codesystem-concept-comments",
+      "source" : "If permitted by Payer",
+      "target" : ""
+    }]
+  }]
+}

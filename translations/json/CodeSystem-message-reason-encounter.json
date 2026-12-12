@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-message-reason-encounter",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "admit",
+      "source" : "Admit",
+      "target" : ""
+    },
+    {
+      "id" : "admit@definition",
+      "source" : "The patient has been admitted.",
+      "target" : ""
+    },
+    {
+      "id" : "discharge",
+      "source" : "Discharge",
+      "target" : ""
+    },
+    {
+      "id" : "discharge@definition",
+      "source" : "The patient has been discharged.",
+      "target" : ""
+    },
+    {
+      "id" : "absent",
+      "source" : "Absent",
+      "target" : ""
+    },
+    {
+      "id" : "absent@definition",
+      "source" : "The patient has temporarily left the institution.",
+      "target" : ""
+    },
+    {
+      "id" : "return",
+      "source" : "Returned",
+      "target" : ""
+    },
+    {
+      "id" : "return@definition",
+      "source" : "The patient has returned from a temporary absence.",
+      "target" : ""
+    },
+    {
+      "id" : "moved",
+      "source" : "Moved",
+      "target" : ""
+    },
+    {
+      "id" : "moved@definition",
+      "source" : "The patient has been moved to a new location.",
+      "target" : ""
+    },
+    {
+      "id" : "edit",
+      "source" : "Edit",
+      "target" : ""
+    },
+    {
+      "id" : "edit@definition",
+      "source" : "Encounter details have been updated (e.g. to correct a coding error).",
+      "target" : ""
+    }]
+  }]
+}

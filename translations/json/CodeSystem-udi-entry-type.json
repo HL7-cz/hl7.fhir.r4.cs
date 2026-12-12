@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-udi-entry-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "barcode",
+      "source" : "Barcode",
+      "target" : ""
+    },
+    {
+      "id" : "barcode@definition",
+      "source" : "a barcodescanner captured the data from the device label.",
+      "target" : ""
+    },
+    {
+      "id" : "rfid",
+      "source" : "RFID",
+      "target" : ""
+    },
+    {
+      "id" : "rfid@definition",
+      "source" : "An RFID chip reader captured the data from the device label.",
+      "target" : ""
+    },
+    {
+      "id" : "manual",
+      "source" : "Manual",
+      "target" : ""
+    },
+    {
+      "id" : "manual@definition",
+      "source" : "The data was read from the label by a person and manually entered. (e.g.  via a keyboard).",
+      "target" : ""
+    },
+    {
+      "id" : "card",
+      "source" : "Card",
+      "target" : ""
+    },
+    {
+      "id" : "card@definition",
+      "source" : "The data originated from a patient's implant card and was read by an operator.",
+      "target" : ""
+    },
+    {
+      "id" : "self-reported",
+      "source" : "Self Reported",
+      "target" : ""
+    },
+    {
+      "id" : "self-reported@definition",
+      "source" : "The data originated from a patient source and was not directly scanned or read from a label or card.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The method of data capture has not been determined.",
+      "target" : ""
+    }]
+  }]
+}

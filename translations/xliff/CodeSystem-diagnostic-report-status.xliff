@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-diagnostic-report-status" original="Resource CodeSystem-diagnostic-report-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="registered">
+        <source>Registered</source>
+        <target>registrovaný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="registered@definition">
+        <source>The existence of the report is registered, but there is nothing yet available.</source>
+        <target>Existence zprávy je evidována, ale její obsah zatím není k dispozici.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="partial">
+        <source>Partial</source>
+        <target>částečný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="partial@definition">
+        <source>This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified.</source>
+        <target>Částečná zpráva (např. počáteční, průběžná nebo předběžná). Údaje ve zprávě mohou být neúplné nebo neověřené.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="preliminary">
+        <source>Preliminary</source>
+        <target>předběžný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="preliminary@definition">
+        <source>Verified early results are available, but not all  results are final.</source>
+        <target>Jsou k dispozici ověřené počáteční výsledky, ale ne všechny výsledky jsou konečné.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="final">
+        <source>Final</source>
+        <target>konečný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="final@definition">
+        <source>The report is complete and verified by an authorized person.</source>
+        <target>Zpráva je úplná a ověřená oprávněnou osobou.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="amended">
+        <source>Amended</source>
+        <target>upravený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="amended@definition">
+        <source>Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued.</source>
+        <target>Po vydání ve stavu „konečný“ byla zpráva upravena. Tento stav zahrnuje jakoukoli změnu výsledků, diagnózy, souvislého textu nebo jiného obsahu vydané zprávy.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="corrected">
+        <source>Corrected</source>
+        <target>opravený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="corrected@definition">
+        <source>Subsequent to being final, the report has been modified  to correct an error in the report or referenced results.</source>
+        <target>Po vydání ve stavu „konečný“ byla zpráva upravena za účelem opravy chyby ve zprávě nebo v odkazovaných výsledcích.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="appended">
+        <source>Appended</source>
+        <target>doplněný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="appended@definition">
+        <source>Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged.</source>
+        <target>Po vydání ve stavu „konečný“ byla zpráva doplněna o nový obsah. Původní obsah zůstává beze změny.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target>zrušený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="cancelled@definition">
+        <source>The report is unavailable because the measurement was not started or not completed (also sometimes called &quot;aborted&quot;).</source>
+        <target>Zpráva není k dispozici, protože měření nebylo zahájeno nebo nebylo dokončeno (někdy též označováno jako „přerušené“).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="entered-in-error@definition">
+        <source>The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be &quot;cancelled&quot; rather than &quot;entered-in-error&quot;.).</source>
+        <target>Zpráva byla po předchozím vydání ve stavu „konečný“ stažena. Tento elektronický záznam neměl vůbec vzniknout, přesto je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. (Pokud již byly související úkony skutečně provedeny, má být použit stav „zrušený“ místo „zadáno chybně“.)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="unknown">
+        <source>Unknown</source>
+        <target>neznámý</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-diagnostic-report-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.</source>
+        <target>Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na toto pozorování aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

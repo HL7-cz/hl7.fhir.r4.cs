@@ -1,0 +1,180 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0278" original="Resource CodeSystem-v2-0278" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0278" resname="BLOCKED">
+        <source>Blocked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="BLOCKED@definition">
+        <source>The indicated time slot(s) is(are) blocked.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="BOOKED">
+        <source>Booked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="BOOKED@definition">
+        <source>The indicated appointment is booked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="CANCELLED">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="CANCELLED@definition">
+        <source>The indicated appointment was stopped from occurring (cancelled prior to starting)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="COMPLETE">
+        <source>Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="COMPLETE@definition">
+        <source>The indicated appointment has completed normally (was not discontinued, canceled, or deleted)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="DELETED">
+        <source>Deleted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="DELETED@definition">
+        <source>The indicated appointment was deleted from the filler application</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="OVERBOOK">
+        <source>Overbook</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="OVERBOOK@definition">
+        <source>The appointment has been confirmed; however it is confirmed in an overbooked state</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="PENDING">
+        <source>Pending</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="PENDING@definition">
+        <source>Appointment has not yet been confirmed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="STARTED">
+        <source>Started</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="STARTED@definition">
+        <source>The indicated appointment has begun and is currently in progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="WAITLIST">
+        <source>Waitlist</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="WAITLIST@definition">
+        <source>Appointment has been placed on a waiting list for a paricular slot, or set of slots</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Pending">
+        <source>Pending</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Pending@definition">
+        <source>Appointment has not yet been confirmed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Waitlist">
+        <source>Waitlist</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Waitlist@definition">
+        <source>Appointment has been placed on a waiting list for a particular slot, or set of slots</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Booked">
+        <source>Booked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Booked@definition">
+        <source>The indicated appointment is booked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Started">
+        <source>Started</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Started@definition">
+        <source>The indicated appointment has begun and is currently in progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Complete">
+        <source>Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Complete@definition">
+        <source>The indicated appointment has completed normally (was not discontinued, canceled, or deleted)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Cancelled@definition">
+        <source>The indicated appointment was stopped from occurring (canceled prior to starting)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="DC">
+        <source>Discontinued</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="DC@definition">
+        <source>The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Discontinued">
+        <source>Discontinued</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Discontinued@definition">
+        <source>The indicated appointment was discontinued (DC’ed while in progress, discontinued parent appointment, or discontinued child appointment)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Deleted">
+        <source>Deleted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Deleted@definition">
+        <source>The indicated appointment was deleted from the filler application</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Blocked">
+        <source>Blocked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Blocked@definition">
+        <source>The indicated time slot(s) is(are) blocked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Overbook">
+        <source>Overbook</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Overbook@definition">
+        <source>The appointment has been confirmed; however it is confirmed in an overbooked state</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Noshow">
+        <source>Noshow</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="Noshow@definition">
+        <source>The patient did not show up for the appointment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0278" resname="!!Blocked@codesystem-concept-comments">
+        <source>Not used in the AIS, AIG, AIL, AIP segments.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

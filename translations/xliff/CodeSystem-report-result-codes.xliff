@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-report-result-codes" original="Resource CodeSystem-report-result-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-report-result-codes" resname="pass">
+        <source>Pass</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-result-codes" resname="pass@definition">
+        <source>All test operations successfully passed all asserts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-result-codes" resname="fail">
+        <source>Fail</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-result-codes" resname="fail@definition">
+        <source>One or more test operations failed one or more asserts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-result-codes" resname="pending">
+        <source>Pending</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-result-codes" resname="pending@definition">
+        <source>One or more test operations is pending execution completion.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

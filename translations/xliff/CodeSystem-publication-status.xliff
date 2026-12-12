@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-publication-status" original="Resource CodeSystem-publication-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-publication-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="draft@definition">
+        <source>This resource is still under development and is not yet considered to be ready for normal use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="active@definition">
+        <source>This resource is ready for normal use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="retired">
+        <source>Retired</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="retired@definition">
+        <source>This resource has been withdrawn or superseded and should no longer be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-publication-status" resname="unknown@definition">
+        <source>The authoring system does not know which of the status values currently applies for this resource.  Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, it's just not known which one.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

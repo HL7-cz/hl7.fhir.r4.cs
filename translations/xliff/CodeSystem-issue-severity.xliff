@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-issue-severity" original="Resource CodeSystem-issue-severity" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-issue-severity" resname="fatal">
+        <source>Fatal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="fatal@definition">
+        <source>The issue caused the action to fail and no further checking could be performed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="error">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="error@definition">
+        <source>The issue is sufficiently important to cause the action to fail.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="warning">
+        <source>Warning</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="warning@definition">
+        <source>The issue is not important enough to cause the action to fail but may cause it to be performed suboptimally or in a way that is not as desired.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="information">
+        <source>Information</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-issue-severity" resname="information@definition">
+        <source>The issue has no relation to the degree of success of the action.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

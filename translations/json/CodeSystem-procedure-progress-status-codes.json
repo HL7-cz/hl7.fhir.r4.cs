@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-procedure-progress-status-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "in-operating-room",
+      "source" : "In Operating Room",
+      "target" : ""
+    },
+    {
+      "id" : "in-operating-room@definition",
+      "source" : "A patient is in the Operating Room.",
+      "target" : ""
+    },
+    {
+      "id" : "prepared",
+      "source" : "Prepared",
+      "target" : ""
+    },
+    {
+      "id" : "prepared@definition",
+      "source" : "The patient is prepared for a procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "anesthesia-induced",
+      "source" : "Anesthesia Induced",
+      "target" : ""
+    },
+    {
+      "id" : "anesthesia-induced@definition",
+      "source" : "The patient is under anesthesia.",
+      "target" : ""
+    },
+    {
+      "id" : "open-incision",
+      "source" : "Open Incision",
+      "target" : ""
+    },
+    {
+      "id" : "open-incision@definition",
+      "source" : "The patient has open incision(s).",
+      "target" : ""
+    },
+    {
+      "id" : "closed-incision",
+      "source" : "Closed Incision",
+      "target" : ""
+    },
+    {
+      "id" : "closed-incision@definition",
+      "source" : "The patient has incision(s) closed.",
+      "target" : ""
+    },
+    {
+      "id" : "in-recovery-room",
+      "source" : "In Recovery Room",
+      "target" : ""
+    },
+    {
+      "id" : "in-recovery-room@definition",
+      "source" : "The patient is in the recovery room.",
+      "target" : ""
+    }]
+  }]
+}

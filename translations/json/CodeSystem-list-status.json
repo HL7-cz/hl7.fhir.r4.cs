@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-list-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "current",
+      "source" : "Current",
+      "target" : ""
+    },
+    {
+      "id" : "current@definition",
+      "source" : "The list is considered to be an active part of the patient's record.",
+      "target" : ""
+    },
+    {
+      "id" : "retired",
+      "source" : "Retired",
+      "target" : ""
+    },
+    {
+      "id" : "retired@definition",
+      "source" : "The list is \"old\" and should no longer be considered accurate or relevant.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered In Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The list was never accurate.  It is retained for medico-legal purposes only.",
+      "target" : ""
+    }]
+  }]
+}

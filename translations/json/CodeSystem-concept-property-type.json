@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-concept-property-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "code",
+      "source" : "code (internal reference)",
+      "target" : ""
+    },
+    {
+      "id" : "code@definition",
+      "source" : "The property value is a code that identifies a concept defined in the code system.",
+      "target" : ""
+    },
+    {
+      "id" : "Coding",
+      "source" : "Coding (external reference)",
+      "target" : ""
+    },
+    {
+      "id" : "Coding@definition",
+      "source" : "The property  value is a code defined in an external code system. This may be used for translations, but is not the intent.",
+      "target" : ""
+    },
+    {
+      "id" : "string",
+      "source" : "string",
+      "target" : ""
+    },
+    {
+      "id" : "string@definition",
+      "source" : "The property value is a string.",
+      "target" : ""
+    },
+    {
+      "id" : "integer",
+      "source" : "integer",
+      "target" : ""
+    },
+    {
+      "id" : "integer@definition",
+      "source" : "The property value is a string (often used to assign ranking values to concepts for supporting score assessments).",
+      "target" : ""
+    },
+    {
+      "id" : "boolean",
+      "source" : "boolean",
+      "target" : ""
+    },
+    {
+      "id" : "boolean@definition",
+      "source" : "The property value is a boolean true | false.",
+      "target" : ""
+    },
+    {
+      "id" : "dateTime",
+      "source" : "dateTime",
+      "target" : ""
+    },
+    {
+      "id" : "dateTime@definition",
+      "source" : "The property is a date or a date + time.",
+      "target" : ""
+    },
+    {
+      "id" : "decimal",
+      "source" : "decimal",
+      "target" : ""
+    },
+    {
+      "id" : "decimal@definition",
+      "source" : "The property value is a decimal number.",
+      "target" : ""
+    }]
+  }]
+}

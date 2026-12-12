@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-fm-itemtype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "group",
+      "source" : "Group",
+      "target" : ""
+    },
+    {
+      "id" : "group@definition",
+      "source" : "A group of products and/or Services, amount ar the summary or detail level products and services.",
+      "target" : ""
+    },
+    {
+      "id" : "product",
+      "source" : "Product",
+      "target" : ""
+    },
+    {
+      "id" : "product@definition",
+      "source" : "A billed product line item.",
+      "target" : ""
+    },
+    {
+      "id" : "service",
+      "source" : "Service",
+      "target" : ""
+    },
+    {
+      "id" : "service@definition",
+      "source" : "A billed service line item.",
+      "target" : ""
+    }]
+  }]
+}

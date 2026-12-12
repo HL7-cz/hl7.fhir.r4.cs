@@ -1,0 +1,157 @@
+{
+  "id" : "CodeSystem-endpoint-connection-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "dicom-wado-rs",
+      "source" : "DICOM WADO-RS",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-wado-rs@definition",
+      "source" : "DICOMweb RESTful Image Retrieve - http://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_6.5.html",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-qido-rs",
+      "source" : "DICOM QIDO-RS",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-qido-rs@definition",
+      "source" : "DICOMweb RESTful Image query - http://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_6.7.html",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-stow-rs",
+      "source" : "DICOM STOW-RS",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-stow-rs@definition",
+      "source" : "DICOMweb RESTful image sending and storage - http://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_6.6.html",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-wado-uri",
+      "source" : "DICOM WADO-URI",
+      "target" : ""
+    },
+    {
+      "id" : "dicom-wado-uri@definition",
+      "source" : "DICOMweb Image Retrieve - http://dicom.nema.org/dicom/2013/output/chtml/part18/sect_6.3.html",
+      "target" : ""
+    },
+    {
+      "id" : "hl7-fhir-rest",
+      "source" : "HL7 FHIR",
+      "target" : ""
+    },
+    {
+      "id" : "hl7-fhir-rest@definition",
+      "source" : "Interact with the server interface using FHIR's RESTful interface. For details on its version/capabilities you should connect the value in Endpoint.address and retrieve the FHIR CapabilityStatement.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7-fhir-msg",
+      "source" : "HL7 FHIR Messaging",
+      "target" : ""
+    },
+    {
+      "id" : "hl7-fhir-msg@definition",
+      "source" : "Use the servers FHIR Messaging interface. Details can be found on the messaging.html page in the FHIR Specification. The FHIR server's base address is specified in the Endpoint.address property.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7v2-mllp",
+      "source" : "HL7 v2 MLLP",
+      "target" : ""
+    },
+    {
+      "id" : "hl7v2-mllp@definition",
+      "source" : "HL7v2 messages over an LLP TCP connection",
+      "target" : ""
+    },
+    {
+      "id" : "secure-email",
+      "source" : "Secure email",
+      "target" : ""
+    },
+    {
+      "id" : "secure-email@definition",
+      "source" : "Email delivery using a digital certificate to encrypt the content using the public key, receiver must have the private key to decrypt the content",
+      "target" : ""
+    },
+    {
+      "id" : "direct-project",
+      "source" : "Direct Project",
+      "target" : ""
+    },
+    {
+      "id" : "direct-project@definition",
+      "source" : "Direct Project information - http://wiki.directproject.org/",
+      "target" : ""
+    },
+    {
+      "id" : "cds-hooks-service",
+      "source" : "CDS Hooks Service",
+      "target" : null
+    },
+    {
+      "id" : "cds-hooks-service@definition",
+      "source" : "A CDS Hooks Service connection. The address will be the base URL of the service as described in the CDS specification https://cds-hooks.hl7.org",
+      "target" : null
+    },
+    {
+      "id" : "ihe-xcpd",
+      "source" : "IHE XCPD",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xcpd@definition",
+      "source" : "IHE Cross Community Patient Discovery Profile (XCPD) - http://wiki.ihe.net/index.php/Cross-Community_Patient_Discovery",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xca",
+      "source" : "IHE XCA",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xca@definition",
+      "source" : "IHE Cross Community Access Profile (XCA) - http://wiki.ihe.net/index.php/Cross-Community_Access",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xdr",
+      "source" : "IHE XDR",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xdr@definition",
+      "source" : "IHE Cross-Enterprise Document Reliable Exchange (XDR) - http://wiki.ihe.net/index.php/Cross-enterprise_Document_Reliable_Interchange",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xds",
+      "source" : "IHE XDS",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-xds@definition",
+      "source" : "IHE Cross-Enterprise Document Sharing (XDS) - http://wiki.ihe.net/index.php/Cross-Enterprise_Document_Sharing",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-iid",
+      "source" : "IHE IID",
+      "target" : ""
+    },
+    {
+      "id" : "ihe-iid@definition",
+      "source" : "IHE Invoke Image Display (IID) - http://wiki.ihe.net/index.php/Invoke_Image_Display",
+      "target" : ""
+    }]
+  }]
+}

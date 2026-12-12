@@ -1,0 +1,89 @@
+{
+  "id" : "CodeSystem-v3-ContainerCap",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_MedicationCap",
+      "source" : "MedicationCap",
+      "target" : ""
+    },
+    {
+      "id" : "_MedicationCap@definition",
+      "source" : "Cap types for medication containers",
+      "target" : ""
+    },
+    {
+      "id" : "CHILD",
+      "source" : "ChildProof",
+      "target" : ""
+    },
+    {
+      "id" : "CHILD@definition",
+      "original" : "A cap designed to be difficult to open for children.  Generally requires multiple simultaneous actions (e.g. squeeze and twist) to open.  Used for products that may be dangerous if ingested or overdosed by children.",
+      "source" : "A cap designed to be difficult to open for children. Generally requires multiple simultaneous actions (e.g. squeeze and twist) to open. Used for products that may be dangerous if ingested or overdosed by children.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EASY",
+      "source" : "EasyOpen",
+      "target" : ""
+    },
+    {
+      "id" : "EASY@definition",
+      "original" : "A cap designed to be easily removed.  For products intended to be opened by persons with limited strength or dexterity.",
+      "source" : "A cap designed to be easily removed. For products intended to be opened by persons with limited strength or dexterity.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FILM",
+      "source" : "Film",
+      "target" : ""
+    },
+    {
+      "id" : "FILM@definition",
+      "source" : "A non-reactive plastic film covering over the opening of a container.",
+      "target" : ""
+    },
+    {
+      "id" : "FOIL",
+      "source" : "Foil",
+      "target" : ""
+    },
+    {
+      "id" : "FOIL@definition",
+      "source" : "A foil covering (type of foil not specified) over the opening of a container",
+      "target" : ""
+    },
+    {
+      "id" : "PUSH",
+      "source" : "Push Cap",
+      "target" : ""
+    },
+    {
+      "id" : "PUSH@definition",
+      "source" : "A non-threaded cap that forms a tight-fitting closure on a container by pushing the fitted end into the conatiner opening",
+      "target" : ""
+    },
+    {
+      "id" : "SCR",
+      "source" : "Screw Cap",
+      "target" : ""
+    },
+    {
+      "id" : "SCR@definition",
+      "source" : "A threaded cap that is screwed onto the opening of a container",
+      "target" : ""
+    },
+    {
+      "id" : "!!CHILD@definition",
+      "source" : "A cap designed to be difficult to open for children.  Generally requires multiple simultaneous actions (e.g. squeeze and twist) to open.  Used for products that may be dangerous if ingested or overdosed by children.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EASY@definition",
+      "source" : "A cap designed to be easily removed.  For products intended to be opened by persons with limited strength or dexterity.",
+      "target" : ""
+    }]
+  }]
+}

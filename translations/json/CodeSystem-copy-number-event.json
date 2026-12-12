@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-copy-number-event",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "amp",
+      "source" : "amplification",
+      "target" : ""
+    },
+    {
+      "id" : "amp@definition",
+      "source" : "amplification.",
+      "target" : ""
+    },
+    {
+      "id" : "del",
+      "source" : "deletion",
+      "target" : ""
+    },
+    {
+      "id" : "del@definition",
+      "source" : "deletion.",
+      "target" : ""
+    },
+    {
+      "id" : "lof",
+      "source" : "loss of function",
+      "target" : ""
+    },
+    {
+      "id" : "lof@definition",
+      "source" : "loss of function.",
+      "target" : ""
+    }]
+  }]
+}

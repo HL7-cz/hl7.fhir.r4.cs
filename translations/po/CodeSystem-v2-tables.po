@@ -1,0 +1,6309 @@
+
+# null
+#: 0001
+msgid "Administrative Sex"
+msgstr ""
+
+# null
+#: 0001@definition
+msgid "Table of codes specifying a patient's sex."
+msgstr ""
+
+# null
+#: 0002
+msgid "Marital Status"
+msgstr ""
+
+# null
+#: 0002@definition
+msgid "Table of codes specifying a person's marital (civil/legal) status."
+msgstr ""
+
+# null
+#: 0003
+msgid "Event Type"
+msgstr ""
+
+# null
+#: 0003@definition
+msgid "HL7-defined table of codes specifying the trigger event for Version 2.x interface messages."
+msgstr ""
+
+# null
+#: 0004
+msgid "Patient Class"
+msgstr ""
+
+# null
+#: 0004@definition
+msgid "Table of codes used by systems to categorize patients by site in HL7 Version 2.x interfaces."
+msgstr ""
+
+# null
+#: 0005
+msgid "Race"
+msgstr ""
+
+# null
+#: 0005@definition
+msgid "Table of codes specifying the patient's race. These values are suggestions only, they are not required for use in HL7 messages."
+msgstr ""
+
+# null
+#: 0006
+msgid "Religion"
+msgstr ""
+
+# null
+#: 0006@definition
+msgid "Table of codes specifying a person's religion."
+msgstr ""
+
+# null
+#: 0007
+msgid "Admission Type"
+msgstr ""
+
+# null
+#: 0007@definition
+msgid "Table of codes specifying the circumstances under which the patient was or will be admitted."
+msgstr ""
+
+# null
+#: 0008
+msgid "Acknowledgment code"
+msgstr ""
+
+# null
+#: 0008@definition
+msgid "HL7-defined table of codes specifying acknowledgment codes used in Version 2.x message.  For details of usage, see message processing rules in the published Standard."
+msgstr ""
+
+# null
+#: 0009
+msgid "Ambulatory Status"
+msgstr ""
+
+# null
+#: 0009@definition
+msgid "Table of codes specifying permanent or transient handicapped conditions of a person."
+msgstr ""
+
+# null
+#: 0010
+msgid "Physician ID"
+msgstr ""
+
+# null
+#: 0010@definition
+msgid "Table of codes specifying the attending physician information.  No suggested values."
+msgstr ""
+
+# null
+#: 0011
+msgid "CHARGING SYSTEM"
+msgstr ""
+
+# null
+#: 0011@definition
+msgid "Table of codes for charging system. Not used after HL7 2.1.  No suggested values."
+msgstr ""
+
+# null
+#: 0012
+msgid "STOCK LOCATION"
+msgstr ""
+
+# null
+#: 0012@definition
+msgid "Table of codes specifying the stock location.  Table is no longer published as part of the relased standard after version 2.2."
+msgstr ""
+
+# null
+#: 0016
+msgid "ISOLATION"
+msgstr ""
+
+# null
+#: 0016@definition
+msgid "Table of codes that identify reasons for patient isolation. Not used after HL7 2.1."
+msgstr ""
+
+# null
+#: 0017
+msgid "Transaction Type"
+msgstr ""
+
+# null
+#: 0017@definition
+msgid "Table of codes specifying a type of financial transaction."
+msgstr ""
+
+# null
+#: 0018
+msgid "Patient Type"
+msgstr ""
+
+# null
+#: 0018@definition
+msgid "Table of codes specifying the patient type.  No suggested values."
+msgstr ""
+
+# null
+#: 0019
+msgid "Anesthesia Code"
+msgstr ""
+
+# null
+#: 0019@definition
+msgid "Table of codes specifying the anesthesia used during the procedure.  No suggested values."
+msgstr ""
+
+# null
+#: 0020
+msgid "UNUSED TABLE"
+msgstr ""
+
+# null
+#: 0020@definition
+msgid "Not used in HL7 Version 2.x messaging; publishing artifact."
+msgstr ""
+
+# null
+#: 0021
+msgid "Bad Debt Agency Code"
+msgstr ""
+
+# null
+#: 0021@definition
+msgid "Table of codes specifying the bad debt agency to which the account was transferred.  No suggested values."
+msgstr ""
+
+# null
+#: 0022
+msgid "Billing Status"
+msgstr ""
+
+# null
+#: 0022@definition
+msgid "Table of codes specifying whether the particular insurance has been billed and, if so, the type of bill.  No suggested values."
+msgstr ""
+
+# null
+#: 0023
+msgid "Admit Source"
+msgstr ""
+
+# null
+#: 0023@definition
+msgid "Table of codes specifying where the patient was admitted.  No suggested values."
+msgstr ""
+
+# null
+#: 0024
+msgid "Fee Schedule"
+msgstr ""
+
+# null
+#: 0024@definition
+msgid "Table of codes specifying the appropriate fee schedule to be used for this transaction posting.  No suggested values."
+msgstr ""
+
+# null
+#: 0027
+msgid "Priority"
+msgstr ""
+
+# null
+#: 0027@definition
+msgid "HL7-defined table of codes specifying the allowed priorities for obtaining the specimen."
+msgstr ""
+
+# null
+#: 0032
+msgid "Charge/Price Indicator"
+msgstr ""
+
+# null
+#: 0032@definition
+msgid "Table of codes specifying which price schedule is to be used for room and bed charges.  No suggested values."
+msgstr ""
+
+# null
+#: 0033
+msgid "ROUTE"
+msgstr ""
+
+# null
+#: 0033@definition
+msgid "Table of codes that indicate a means of administrating a medication dose. As of HL7 version 2.3, it was replaced by tables 0162 Route of Administration and table 0165 Administration Method."
+msgstr ""
+
+# null
+#: 0034
+msgid "SITE ADMINISTERED"
+msgstr ""
+
+# null
+#: 0034@definition
+msgid "Table of codes specifying a location on the body where a dose is to be administered, e.g., IV, IM, Subcutaneous.   Used in HL7 Version 2.1 messaging only in the RX1 segment; as of version 2.2 it has been replaced with table 0163 Body Site."
+msgstr ""
+
+# null
+#: 0038
+msgid "Order status"
+msgstr ""
+
+# null
+#: 0038@definition
+msgid "HL7-defined table of codes specifying the status of an order. The purpose of these values are to report the status of an order either upon request (solicited), or when the status changes (unsolicited). The values are not intended to initiate action.  It is assumed that the order status value always reflects the status as it is known to the sending application at the time that a message is sent.  Only the filler can originate these values."
+msgstr ""
+
+# null
+#: 0042
+msgid "Company Plan Code"
+msgstr ""
+
+# null
+#: 0042@definition
+msgid "Table of codes specifying an insurance company plan uniquely.  No suggested values."
+msgstr ""
+
+# null
+#: 0043
+msgid "Condition Code"
+msgstr ""
+
+# null
+#: 0043@definition
+msgid "Table of codes specifying the condition code.  These codes are defined by CMS or other regulartory agencies.  No suggested values."
+msgstr ""
+
+# null
+#: 0044
+msgid "Contract Code"
+msgstr ""
+
+# null
+#: 0044@definition
+msgid "Table of codes specifying the type of contract entered into by the healthcare facility and the guarantor for the purpose of settling outstanding account balances.  No suggested values."
+msgstr ""
+
+# null
+#: 0045
+msgid "Courtesy Code"
+msgstr ""
+
+# null
+#: 0045@definition
+msgid "Table of codes specifying whether the patient will be extended certain special courtesies.  No suggested values."
+msgstr ""
+
+# null
+#: 0046
+msgid "Credit Rating"
+msgstr ""
+
+# null
+#: 0046@definition
+msgid "Table of codes specifying past credit experience.  No suggested values."
+msgstr ""
+
+# null
+#: 0047
+msgid "DANGER CODE"
+msgstr ""
+
+# null
+#: 0047@definition
+msgid "HL7-defined table of concepts which specify actions to be taken with respect to the specimens that accompany or precede an order.  The purpose of these are to further qualify (when appropriate) the general action indicated by the order control code  (code system 2.16.840.1.133883.18.25)."
+msgstr ""
+
+# null
+#: 0048
+msgid "What subject filter"
+msgstr ""
+
+# null
+#: 0048@definition
+msgid "HL7-defined table of concepts which specify the kind of information that is required to satisfy a query request.  The values define the type of transaction inquiry."
+msgstr ""
+
+# null
+#: 0049
+msgid "Department Code"
+msgstr ""
+
+# null
+#: 0049@definition
+msgid "Table of codes specifying the department code that controls the transaction code.  No suggested values."
+msgstr ""
+
+# null
+#: 0050
+msgid "Accident Code"
+msgstr ""
+
+# null
+#: 0050@definition
+msgid "Table of codes specifying the type of accident.  No suggested values."
+msgstr ""
+
+# null
+#: 0051
+msgid "Diagnosis Code"
+msgstr ""
+
+# null
+#: 0051@definition
+msgid "Table of codes specifying the primary diagnosis code for billing purposes.  No suggested values."
+msgstr ""
+
+# null
+#: 0052
+msgid "Diagnosis Type"
+msgstr ""
+
+# null
+#: 0052@definition
+msgid "Table of codes that specify a type of diagnosis being sent."
+msgstr ""
+
+# null
+#: 0053
+msgid "Diagnosis Coding Method"
+msgstr ""
+
+# null
+#: 0053@definition
+msgid "Table of codes specifying a diagnosis coding method.  No suggested values.  Table is no longer published as part of the released standard after version 2.5.1."
+msgstr ""
+
+# null
+#: 0055
+msgid "Diagnosis Related Group"
+msgstr ""
+
+# null
+#: 0055@definition
+msgid "Table of codes specifying the diagnostic related group (DRG) for the transaction.  No suggested values."
+msgstr ""
+
+# null
+#: 0056
+msgid "DRG Grouper Review Code"
+msgstr ""
+
+# null
+#: 0056@definition
+msgid "Table of codes specifying that the grouper results have been reviewed and approved.  No suggested values."
+msgstr ""
+
+# null
+#: 0057
+msgid "DRUG CODE"
+msgstr ""
+
+# null
+#: 0057@definition
+msgid "HL7-defined table of concepts which specify a categorical assessment of an observation value (carried in HL7 V2.x field OBX.5), such as \"Normal\", \"Abnormal\", \"Positive\", \"Negative\", \"Resistant\", \"Susceptible\", etc."
+msgstr ""
+
+# null
+#: 0059
+msgid "Consent Code"
+msgstr ""
+
+# null
+#: 0059@definition
+msgid "Table of codes specifying the type of consent that was obtained for permission to treat the patient.  No suggested values."
+msgstr ""
+
+# null
+#: 0060
+msgid "ERROR CODE"
+msgstr ""
+
+# null
+#: 0060@definition
+msgid "Table of codes that identify an error.  Not used after HL7 2.2.  No suggested values."
+msgstr ""
+
+# null
+#: 0061
+msgid "Check Digit Scheme"
+msgstr ""
+
+# null
+#: 0061@definition
+msgid "HL7-defined table of codes specifying the check digit scheme employed."
+msgstr ""
+
+# null
+#: 0062
+msgid "Event Reason"
+msgstr ""
+
+# null
+#: 0062@definition
+msgid "Table of codes which specify the reason for an event."
+msgstr ""
+
+# null
+#: 0063
+msgid "Relationship"
+msgstr ""
+
+# null
+#: 0063@definition
+msgid "Table of codes specifying an actual personal relationship that the next of kin/associated party has to a patient."
+msgstr ""
+
+# null
+#: 0064
+msgid "Financial Class"
+msgstr ""
+
+# null
+#: 0064@definition
+msgid "Table of codes specifying the financial class assigned to a person.  No suggested values."
+msgstr ""
+
+# null
+#: 0065
+msgid "Specimen Action Code"
+msgstr ""
+
+# null
+#: 0065@definition
+msgid "HL7-defined table of codes which specify actions to be taken with respect to the specimens that accompany or precede an order.  The purpose of these are to further qualify (when appropriate) the general action indicated by the order control code ( table 0119)."
+msgstr ""
+
+# null
+#: 0066
+msgid "Employment Status"
+msgstr ""
+
+# null
+#: 0066@definition
+msgid "Table of codes specifying the guarantor's employment status."
+msgstr ""
+
+# null
+#: 0068
+msgid "Guarantor Type"
+msgstr ""
+
+# null
+#: 0068@definition
+msgid "Table of codes specifying the type of guarantor, e.g., individual, institution, etc.  No suggested values."
+msgstr ""
+
+# null
+#: 0069
+msgid "Hospital Service"
+msgstr ""
+
+# null
+#: 0069@definition
+msgid "Table of codes specifying the treatment or type of surgery the patient is scheduled to receive."
+msgstr ""
+
+# null
+#: 0070
+msgid "Specimen Source Codes"
+msgstr ""
+
+# null
+#: 0070@definition
+msgid "HL7-defined table of concepts which specify sources for speciments for clinical testing.  These concepts are used in HL7 Version 2.x messaging in the OBR segment prior to version 2.7, and was replaced by the concepts in table 0487 Specimen Type and table 0488 Specimen Collection Method as of version 2.5 and thereafter."
+msgstr ""
+
+# null
+#: 0072
+msgid "Insurance Plan ID"
+msgstr ""
+
+# null
+#: 0072@definition
+msgid "Table of codes specifying the identifier of an insurance plan with which a transaction should be associated.  No suggested values."
+msgstr ""
+
+# null
+#: 0073
+msgid "Interest Rate Code"
+msgstr ""
+
+# null
+#: 0073@definition
+msgid "Table of codes specifying the amount of interest that will be charged the guarantor on any outstanding amounts.  No suggested values."
+msgstr ""
+
+# null
+#: 0074
+msgid "Diagnostic Service Section ID"
+msgstr ""
+
+# null
+#: 0074@definition
+msgid "HL7-defined table of codes which specify a section of a diagnostic service where an observation may be performed."
+msgstr ""
+
+# null
+#: 0075
+msgid "REPORT TYPES"
+msgstr ""
+
+# null
+#: 0075@definition
+msgid "Table of codes for report types. Not used after HL7 2.1.  No suggested values."
+msgstr ""
+
+# null
+#: 0076
+msgid "Message Type"
+msgstr ""
+
+# null
+#: 0076@definition
+msgid "HL7-defined table of codes which specify message types."
+msgstr ""
+
+# null
+#: 0078
+msgid "Interpretation Codes"
+msgstr ""
+
+# null
+#: 0078@definition
+msgid "HL7-defined table of codes which specify a categorical assessment of an observation value."
+msgstr ""
+
+# null
+#: 0079
+msgid "Location"
+msgstr ""
+
+# null
+#: 0079@definition
+msgid "Table of codes that identify a bed location.  Not used after HL7 v2.2  No suggested values."
+msgstr ""
+
+# null
+#: 0080
+msgid "Nature of Abnormal Testing"
+msgstr ""
+
+# null
+#: 0080@definition
+msgid "HL7-defined table of codes specifying the nature of an abnormal test."
+msgstr ""
+
+# null
+#: 0081
+msgid "NOTICE OF ADMISSION"
+msgstr ""
+
+# null
+#: 0081@definition
+msgid "HL7-defined table of concepts which are used to specify the source of a comment, as used in HL7 Version 2.x messaging in the NTE segment."
+msgstr ""
+
+# null
+#: 0083
+msgid "Outlier Type"
+msgstr ""
+
+# null
+#: 0083@definition
+msgid "Table of codes specifying the type of outlier (i.e. period of care beyond DRG-standard stay in facility) that has been paid."
+msgstr ""
+
+# null
+#: 0084
+msgid "Performed by"
+msgstr ""
+
+# null
+#: 0084@definition
+msgid "Table of codes specifying a composite number/name of a person/group that performed a test/procedure/transaction, etc.  No suggested values."
+msgstr ""
+
+# null
+#: 0085
+msgid "Observation Result Status Codes Interpretation"
+msgstr ""
+
+# null
+#: 0085@definition
+msgid "HL7-defined table of codes which specify observation result status. These codes reflect the current completion status of the results for one Observation Identifier."
+msgstr ""
+
+# null
+#: 0086
+msgid "Plan ID"
+msgstr ""
+
+# null
+#: 0086@definition
+msgid "Table of codes specifying the coding structure that identifies the various plan types (i.e., Medicare, Medicaid, Blue Cross, HMO, etc.).  No suggested values."
+msgstr ""
+
+# null
+#: 0087
+msgid "Pre-Admit Test Indicator"
+msgstr ""
+
+# null
+#: 0087@definition
+msgid "Table of codes specifying whether the patient must have pre-admission testing done in order to be admitted.  No suggested values."
+msgstr ""
+
+# null
+#: 0088
+msgid "Procedure Code"
+msgstr ""
+
+# null
+#: 0088@definition
+msgid "Table of codes specifying a unique identifier assigned to a procedure, if any, associated with a charge."
+msgstr ""
+
+# null
+#: 0089
+msgid "Procedure Coding Method"
+msgstr ""
+
+# null
+#: 0089@definition
+msgid "Table of codes that specify the methodology used to assign a code to a procedure (CPT4, for example).  Used for backwards-compatibility purposes.   No suggestted values."
+msgstr ""
+
+# null
+#: 0090
+msgid "PROCEDURE TYPE"
+msgstr ""
+
+# null
+#: 0090@definition
+msgid "Table of codes that further define a type of procedure. Not used after HL7 2.2.  No suggested values."
+msgstr ""
+
+# null
+#: 0091
+msgid "Query Priority"
+msgstr ""
+
+# null
+#: 0091@definition
+msgid "HL7-defined table of codes which specify a time frame in which a querry response is expected."
+msgstr ""
+
+# null
+#: 0092
+msgid "Re-Admission Indicator"
+msgstr ""
+
+# null
+#: 0092@definition
+msgid "Table of codes which are used to specify that a patient is being re-admitted to a healthcare facility from which they were discharged, and indicates the circumstances around such re-admission."
+msgstr ""
+
+# null
+#: 0093
+msgid "Release Information"
+msgstr ""
+
+# null
+#: 0093@definition
+msgid "Table of codes specifying whether the healthcare provider can release information about a patient and what information can be released."
+msgstr ""
+
+# null
+#: 0094
+msgid "REPORT OF ELIGIBILITY"
+msgstr ""
+
+# null
+#: 0094@definition
+msgid "Table of codes that indicate if the insurance sends a report indication that the patient is eligible for benefits and identifying what those benefits are.  Replaced by table 0136 after HL7 2.2.  No suggested values."
+msgstr ""
+
+# null
+#: 0096
+msgid "FINANCIAL TRANSACTION CODE"
+msgstr ""
+
+# null
+#: 0096@definition
+msgid "HL7-defined table of concepts which, for an order, indicate the amount of information to be returned from the filler for the response to the order.  Sometimes the requested level of response may not be possible immediately, but when it is possible, the filler (receiving) application must send the information.  Used in HL7 Version 2.x messaging in the ORC segment."
+msgstr ""
+
+# null
+#: 0098
+msgid "Type of Agreement"
+msgstr ""
+
+# null
+#: 0098@definition
+msgid "Table of codes which specify codes to further identify an insurance plan."
+msgstr ""
+
+# null
+#: 0099
+msgid "VIP Indicator"
+msgstr ""
+
+# null
+#: 0099@definition
+msgid "Table of codes specifying a type of VIP.  No suggested values."
+msgstr ""
+
+# null
+#: 0100
+msgid "Invocation event"
+msgstr ""
+
+# null
+#: 0100@definition
+msgid "HL7-defined table of codes which specify codes for an event precipitating/triggering a charge activity."
+msgstr ""
+
+# null
+#: 0101
+msgid "DISPLAY LEVEL"
+msgstr ""
+
+# null
+#: 0101@definition
+msgid "HL7-defined table of concepts which specify the maximum length of a query response that can be accepted by a requesting system, and are expressed as units of mesaure of query response objects.  Used in HL7 Version 2.x query messaging."
+msgstr ""
+
+# null
+#: 0102
+msgid "Delayed acknowledgment type"
+msgstr ""
+
+# null
+#: 0102@definition
+msgid "HL7-defined table of concepts which specify a response type used in deferred processing two phase reply for delayed acknowldgement mode of the original acknowledgement mechanism defined in HL7 Version 2.x messaging."
+msgstr ""
+
+# null
+#: 0103
+msgid "Processing ID"
+msgstr ""
+
+# null
+#: 0103@definition
+msgid "HL7-defined table of codes which specify whether the message is part of a production, training or debugging system."
+msgstr ""
+
+# null
+#: 0104
+msgid "Version ID"
+msgstr ""
+
+# null
+#: 0104@definition
+msgid "HL7-defined table of codes which are used to identify an HL7 version in the Version 2.x family of published standards."
+msgstr ""
+
+# null
+#: 0105
+msgid "Source of Comment"
+msgstr ""
+
+# null
+#: 0105@definition
+msgid "HL7-defined table of codes which are used to specify the source of a comment."
+msgstr ""
+
+# null
+#: 0106
+msgid "Query/response format code"
+msgstr ""
+
+# null
+#: 0106@definition
+msgid "HL7-defined table of concepts which specify which of several types of formats for data to be returned in response to a query."
+msgstr ""
+
+# null
+#: 0107
+msgid "Deferred response type"
+msgstr ""
+
+# null
+#: 0107@definition
+msgid "HL7-defined table of concepts which specify which type of deferred query resonse is desired, as specified with the query parameters."
+msgstr ""
+
+# null
+#: 0108
+msgid "Query results level"
+msgstr ""
+
+# null
+#: 0108@definition
+msgid "HL7-defined table of concepts which are used to control level of detail in query results."
+msgstr ""
+
+# null
+#: 0109
+msgid "Report priority"
+msgstr ""
+
+# null
+#: 0109@definition
+msgid "HL7-defined table of concepts which specify the priority associated with a report or update run using a query."
+msgstr ""
+
+# null
+#: 0110
+msgid "Transfer to Bad Debt Code"
+msgstr ""
+
+# null
+#: 0110@definition
+msgid "Table of codes specifying that the account was transferred to bad debts and gives the reason.  No suggested values."
+msgstr ""
+
+# null
+#: 0111
+msgid "Delete Account Code"
+msgstr ""
+
+# null
+#: 0111@definition
+msgid "Table of codes specifying that the account was deleted from the file and gives the reason.  No suggested values."
+msgstr ""
+
+# null
+#: 0112
+msgid "Discharge Disposition"
+msgstr ""
+
+# null
+#: 0112@definition
+msgid "Table of codes which specify the disposition of the patient at time of discharge (i.e., discharged to home, expired, etc.).  No suggested values.  In the US, this field should use the Official Uniform Billing (UB) 04 2008 numeric codes found on form locator 17."
+msgstr ""
+
+# null
+#: 0113
+msgid "Discharged to Location"
+msgstr ""
+
+# null
+#: 0113@definition
+msgid "Table of codes specifying the healthcare facility to which the patient was discharged.  No suggested values."
+msgstr ""
+
+# null
+#: 0114
+msgid "Diet Type"
+msgstr ""
+
+# null
+#: 0114@definition
+msgid "Table of codes specifying a special diet type for a patient.  No suggested values."
+msgstr ""
+
+# null
+#: 0115
+msgid "Servicing Facilities"
+msgstr ""
+
+# null
+#: 0115@definition
+msgid "Table of codes specifying the healthcare facility with which this visit is associated in a multiple facility environment.  No suggested values."
+msgstr ""
+
+# null
+#: 0116
+msgid "Bed Status"
+msgstr ""
+
+# null
+#: 0116@definition
+msgid "Table of codes which specify the state of a bed in an inpatient setting, and is used to determine if a patient may be assigned to it or not."
+msgstr ""
+
+# null
+#: 0117
+msgid "Account Status"
+msgstr ""
+
+# null
+#: 0117@definition
+msgid "Table of codes specifying the account status.  No suggested values."
+msgstr ""
+
+# null
+#: 0118
+msgid "Major Diagnostic Category"
+msgstr ""
+
+# null
+#: 0118@definition
+msgid "Table of codes specifying the major diagnostic category.  No suggested values."
+msgstr ""
+
+# null
+#: 0119
+msgid "Order Control Codes"
+msgstr ""
+
+# null
+#: 0119@definition
+msgid "HL7-defined table of codes which are used to determine the function of the order segment.  Depending on the message, the action specified by one of these control codes may refer to an order or an individual service."
+msgstr ""
+
+# null
+#: 0121
+msgid "Response Flag"
+msgstr ""
+
+# null
+#: 0121@definition
+msgid "HL7-defined table of codes allowing the placer (sending) application to determine the amount of information to be returned from the filler."
+msgstr ""
+
+# null
+#: 0122
+msgid "Charge Type"
+msgstr ""
+
+# null
+#: 0122@definition
+msgid "HL7-defined table of codes which specify someone or something other than the patient to be billed for a service."
+msgstr ""
+
+# null
+#: 0123
+msgid "Result Status"
+msgstr ""
+
+# null
+#: 0123@definition
+msgid "HL7-defined table of codes which specify a status of results for an order."
+msgstr ""
+
+# null
+#: 0124
+msgid "Transportation Mode"
+msgstr ""
+
+# null
+#: 0124@definition
+msgid "HL7-defined table of codes which specify how (or whether) to transport a patient, when applicable, for an ordered service."
+msgstr ""
+
+# null
+#: 0125
+msgid "Value Type"
+msgstr ""
+
+# null
+#: 0125@definition
+msgid "HL7-defined table of codes specifying the format of the observation value in the Observation Result (OBX)."
+msgstr ""
+
+# null
+#: 0126
+msgid "Quantity Limited Request"
+msgstr ""
+
+# null
+#: 0126@definition
+msgid "HL7-defined table of codes which specify the maximum length of a query response that can be accepted by a requesting system, and are expressed as units of mesaure of query response objects."
+msgstr ""
+
+# null
+#: 0127
+msgid "Allergen Type"
+msgstr ""
+
+# null
+#: 0127@definition
+msgid "Table of codes speciying a classification of general allergy categories (drug, food, pollen, etc.)."
+msgstr ""
+
+# null
+#: 0128
+msgid "Allergy Severity"
+msgstr ""
+
+# null
+#: 0128@definition
+msgid "Table of codes which specify the general severity of an allergy."
+msgstr ""
+
+# null
+#: 0129
+msgid "Accommodation Code"
+msgstr ""
+
+# null
+#: 0129@definition
+msgid "Table of codes specifying the fiancial accommodation type of the bed or room which implies the rate to be used when occupied by a patient under specific medical conditions, which determines how it is billed.  No suggested values."
+msgstr ""
+
+# null
+#: 0130
+msgid "Visit User Code"
+msgstr ""
+
+# null
+#: 0130@definition
+msgid "Table of codes which specify categories of a patient's visit with respect to an individual institution's needs, and is expected to be different on a site-specific basis."
+msgstr ""
+
+# null
+#: 0131
+msgid "Contact Role"
+msgstr ""
+
+# null
+#: 0131@definition
+msgid "Table of codes which specify a relationship role that the next of kin/associated parties plays with regard to a patient. Also used in referrals, for example, it may be necessary to identify the contact representative at the clinic that issued a referral."
+msgstr ""
+
+# null
+#: 0132
+msgid "Transaction Code"
+msgstr ""
+
+# null
+#: 0132@definition
+msgid "Table of coded codes that are used by an institution for the purpose of uniquely identifying a transaction based on the Transaction Type.  For example, procedure, supply item, or test for charges; or to identify the payment medium for payments.  No suggested values."
+msgstr ""
+
+# null
+#: 0133
+msgid "Procedure Practitioner Identifier Code Type"
+msgstr ""
+
+# null
+#: 0133@definition
+msgid "HL7-defined table of concepts which specify the different types of practitioners associated with this procedure.   This set of codes is known to be incomplete.  Note that as of v2.6, this table and the field(s) it was used in was replaced by table 443 used in the ROL segment."
+msgstr ""
+
+# null
+#: 0135
+msgid "Assignment of Benefits"
+msgstr ""
+
+# null
+#: 0135@definition
+msgid "Table of codes which indicate whether an insured person agreed to assign the insurance benefits to a healthcare provider.  If so, the insurance will pay the provider directly."
+msgstr ""
+
+# null
+#: 0136
+msgid "Yes/no Indicator"
+msgstr ""
+
+# null
+#: 0136@definition
+msgid "HL7-defined table of codes specifying either Yes or No used in fields containing binary answers generally user-specified. The actual interpretation of Yes/No is context sensitive. Individual chapters will further refine the meaning of Yes/No in their specific context."
+msgstr ""
+
+# null
+#: 0137
+msgid "Mail Claim Party"
+msgstr ""
+
+# null
+#: 0137@definition
+msgid "Table of codes which specify a party to which a claim should be mailed when claims are sent by mail."
+msgstr ""
+
+# null
+#: 0139
+msgid "Employer Information Data"
+msgstr ""
+
+# null
+#: 0139@definition
+msgid "Table of codes specifying the required employer information data for UB82 form locator 71.  No suggested values."
+msgstr ""
+
+# null
+#: 0140
+msgid "Military Service"
+msgstr ""
+
+# null
+#: 0140@definition
+msgid "Table of codes which specify the military branch.  This field is defined by CMS or other regulatory agencies."
+msgstr ""
+
+# null
+#: 0141
+msgid "Military Rank/Grade"
+msgstr ""
+
+# null (!!when last translated was: Table of codes which specify the military rank/grade of the patient.\r\nAustralia: https://en.wikipedia.org/wiki/Australian_Defence_Force_ranks\r\nCanada: http://www.forces.gc.ca/en/honours-history-badges-insignia/rank.page\r\nUnited States: published in the Defense Travel Administrator's Manual, Appendix M: Military Rank/Civilian Pay Grade Abbreviations and Service Agency Names, http://www.defensetravel.dod.mil/Docs/Training/DTA_App_M.pdf)
+#: 0141@definition
+msgid "Table of codes which specify the military rank/grade of the patient.
+Australia: https://en.wikipedia.org/wiki/Australian_Defence_Force_ranks
+Canada: http://www.forces.gc.ca/en/honours-history-badges-insignia/rank.page
+United States: published in the Defense Travel Administrator's Manual, Appendix M: Military Rank/Civilian Pay Grade Abbreviations and Service Agency Names, http://www.defensetravel.dod.mil/Docs/Training/DTA_App_M.pdf"
+msgstr "!!"
+
+# null
+#: 0142
+msgid "Military Status"
+msgstr ""
+
+# null
+#: 0142@definition
+msgid "Table of codes which specify the military status of the patient.  This field is defined by CMS or other regulatory agencies."
+msgstr ""
+
+# null
+#: 0143
+msgid "Non-covered Insurance Code"
+msgstr ""
+
+# null
+#: 0143@definition
+msgid "Table of codes specifying the reason a service is not covered.  No suggested values."
+msgstr ""
+
+# null
+#: 0144
+msgid "Eligibility Source"
+msgstr ""
+
+# null
+#: 0144@definition
+msgid "Table of codes which specify the source of information about the insured's eligibility for benefits."
+msgstr ""
+
+# null
+#: 0145
+msgid "Room Type"
+msgstr ""
+
+# null
+#: 0145@definition
+msgid "Table of codes which specify the room type."
+msgstr ""
+
+# null
+#: 0146
+msgid "Amount Type"
+msgstr ""
+
+# null
+#: 0146@definition
+msgid "Table of codes which specify amount quantity type."
+msgstr ""
+
+# null
+#: 0147
+msgid "Policy Type"
+msgstr ""
+
+# null
+#: 0147@definition
+msgid "Table of codes which specify the policy type."
+msgstr ""
+
+# null
+#: 0148
+msgid "Money or Percentage Indicator"
+msgstr ""
+
+# null
+#: 0148@definition
+msgid "HL7-defined table of codes which specify whether the amount is currency or a percentage."
+msgstr ""
+
+# null
+#: 0149
+msgid "Day Type"
+msgstr ""
+
+# null
+#: 0149@definition
+msgid "Table of codes which specify whether the days are denied, pending or approved."
+msgstr ""
+
+# null
+#: 0150
+msgid "Certification Patient Type"
+msgstr ""
+
+# null
+#: 0150@definition
+msgid "Table of codes which specify the category or type of patient for which this certification is requested."
+msgstr ""
+
+# null
+#: 0151
+msgid "Second Opinion Status"
+msgstr ""
+
+# null
+#: 0151@definition
+msgid "Table of codes specifying the status of the second opinion.  No suggested values."
+msgstr ""
+
+# null
+#: 0152
+msgid "Second Opinion Documentation Received"
+msgstr ""
+
+# null
+#: 0152@definition
+msgid "Table of codes specifying if accompanying documentation has been received by the provider.  No suggested values."
+msgstr ""
+
+# null
+#: 0153
+msgid "Value Code"
+msgstr ""
+
+# null
+#: 0153@definition
+msgid "In the US, NUBC codes are generally used, see code system 2.16.840.1.113883.6.301.6; more information may be found at http://www.nubc.org/become.html"
+msgstr ""
+
+# null
+#: 0155
+msgid "Accept/Application Acknowledgment Conditions"
+msgstr ""
+
+# null
+#: 0155@definition
+msgid "HL7-defined table of codes which identify conditions under which accept acknowledgments are required to be returned in response to a message, and required for enhanced acknowledgment mode."
+msgstr ""
+
+# null
+#: 0156
+msgid "Which date/time qualifier"
+msgstr ""
+
+# null
+#: 0156@definition
+msgid "HL7-defined table of codes that specify the type of date referred to in the other date fields in the QRF segment."
+msgstr ""
+
+# null
+#: 0157
+msgid "Which date/time status qualifier"
+msgstr ""
+
+# null
+#: 0157@definition
+msgid "HL7-defined table of codes that specify the status type of objects selected in date range defined by QRF-2 and QRF-3."
+msgstr ""
+
+# null
+#: 0158
+msgid "Date/time selection qualifier"
+msgstr ""
+
+# null
+#: 0158@definition
+msgid "HL7-defined table of codes that allow the specification of certain types of values within the date/time range."
+msgstr ""
+
+# null
+#: 0159
+msgid "Diet Code Specification Type"
+msgstr ""
+
+# null
+#: 0159@definition
+msgid "HL7-defined table of codes which specify the type of diet."
+msgstr ""
+
+# null
+#: 0160
+msgid "Tray Type"
+msgstr ""
+
+# null
+#: 0160@definition
+msgid "HL7-defined table of codes which specify the type of dietary tray."
+msgstr ""
+
+# null
+#: 0161
+msgid "Allow Substitution"
+msgstr ""
+
+# null
+#: 0161@definition
+msgid "HL7-defined table of codes which specify whether substitutions are allowed and, if so, the type of substitutions allowed."
+msgstr ""
+
+# null
+#: 0162
+msgid "Route of Administration"
+msgstr ""
+
+# null
+#: 0162@definition
+msgid "Table of codes which specify the route of administration."
+msgstr ""
+
+# null
+#: 0163
+msgid "Body Site"
+msgstr ""
+
+# null
+#: 0163@definition
+msgid "HL7-defined table of codes that specify a body site from which a specimen is obtained."
+msgstr ""
+
+# null
+#: 0164
+msgid "Administration Device"
+msgstr ""
+
+# null
+#: 0164@definition
+msgid "Table of codes which specify the mechanical device used to aid in the administration of the drug or other treatment.  Common examples are IV-sets of different types."
+msgstr ""
+
+# null
+#: 0165
+msgid "Administration Method"
+msgstr ""
+
+# null
+#: 0165@definition
+msgid "Table of codes which specify the specific method requested for the administration of the drug or treatment to the patient."
+msgstr ""
+
+# null
+#: 0166
+msgid "RX Component Type"
+msgstr ""
+
+# null
+#: 0166@definition
+msgid "HL7-defined table of codes which specify the RX component type."
+msgstr ""
+
+# null
+#: 0167
+msgid "Substitution Status"
+msgstr ""
+
+# null
+#: 0167@definition
+msgid "HL7-defined table of codes which specify the substitution status."
+msgstr ""
+
+# null
+#: 0168
+msgid "Processing Priority"
+msgstr ""
+
+# null
+#: 0168@definition
+msgid "HL7-defined table of codes which specify one or more available priorities for performing the observation or test."
+msgstr ""
+
+# null
+#: 0169
+msgid "Reporting Priority"
+msgstr ""
+
+# null
+#: 0169@definition
+msgid "HL7-defined table of codes which specify the available priorities reporting the test results when the user is asked to specify the reporting priority independent of the processing priority."
+msgstr ""
+
+# null
+#: 0170
+msgid "Derived Specimen"
+msgstr ""
+
+# null
+#: 0170@definition
+msgid "HL7-defined table of codes which specify the parents and children for diagnostic studies, especially in microbiology, where the initial specimen (e.g., blood) is processed to produce results (e.g., the identity of the bacteria grown out of the culture).  The process also produces new \"specimens\" (e.g., pure culture of staphylococcus, and E. coli), and these are studied by a second order process (bacterial sensitivities). The parents (e.g., blood culture) and children (e.g., penicillin MIC) are identified in such cases."
+msgstr ""
+
+# null
+#: 0171
+msgid "Citizenship"
+msgstr ""
+
+# null
+#: 0171@definition
+msgid "Table of codes specifying the information related to a person's country citizenship.  No suggested values."
+msgstr ""
+
+# null
+#: 0172
+msgid "Veterans Military Status"
+msgstr ""
+
+# null
+#: 0172@definition
+msgid "Table of codes specifying the military status assigned to a veteran.  No suggested values."
+msgstr ""
+
+# null
+#: 0173
+msgid "Coordination of Benefits"
+msgstr ""
+
+# null
+#: 0173@definition
+msgid "Table of codes specifying whether this insurance works in conjunction with other insurance plans or if it provides independent coverage and payment of benefits regardless of other insurance that might be available to the patient."
+msgstr ""
+
+# null
+#: 0174
+msgid "Nature of Service/Test/Observation"
+msgstr ""
+
+# null
+#: 0174@definition
+msgid "Table of codes specifying an identification of a test battery, an entire functional procedure or study, a single test value (observation), multiple test batteries or functional procedures as an orderable unit (profile), or a single test value (observation) calculated from other independent observations, typically used as an indicator for Master Files."
+msgstr ""
+
+# null
+#: 0175
+msgid "Master File Identifier Code"
+msgstr ""
+
+# null
+#: 0175@definition
+msgid "HL7-defined table of codes which are represented by codes identifying HL7 Versions 2.x Master Files."
+msgstr ""
+
+# null
+#: 0176
+msgid "Master File Application Identifier"
+msgstr ""
+
+# null
+#: 0176@definition
+msgid "Table of codes that uniquely identify an application responsible for maintaining a master file of a particular type at a particular site. Not used after HL7 v2.2  No suggested values."
+msgstr ""
+
+# null
+#: 0177
+msgid "Confidentiality Code"
+msgstr ""
+
+# null
+#: 0177@definition
+msgid "Table of codes specifying the degree to which special confidentiality protection should be applied to the observation."
+msgstr ""
+
+# null
+#: 0178
+msgid "File Level Event Code"
+msgstr ""
+
+# null
+#: 0178@definition
+msgid "HL7-defined table of codes specifying file-level events for master files."
+msgstr ""
+
+# null
+#: 0179
+msgid "Response Level"
+msgstr ""
+
+# null
+#: 0179@definition
+msgid "HL7-defined table of codes specifying application response levels defined for a given Master File Message at the MFE segment level, and used for MFN-Master File Notification message."
+msgstr ""
+
+# null
+#: 0180
+msgid "Record-level Event Code"
+msgstr ""
+
+# null
+#: 0180@definition
+msgid "HL7-defined table of codes specifying an action for a master file record."
+msgstr ""
+
+# null
+#: 0181
+msgid "MFN Record-level Error Return"
+msgstr ""
+
+# null
+#: 0181@definition
+msgid "Table of codes specifying the status of the requested update.  Site-defined table, specific to each master file being updated via this transaction."
+msgstr ""
+
+# null
+#: 0182
+msgid "Staff type"
+msgstr ""
+
+# null
+#: 0182@definition
+msgid "Table of codes specifying the staff person's sex.  No suggested values."
+msgstr ""
+
+# null
+#: 0183
+msgid "Active/Inactive"
+msgstr ""
+
+# null
+#: 0183@definition
+msgid "HL7-defined table of codes specifying whether a person is currently a valid staff member."
+msgstr ""
+
+# null
+#: 0184
+msgid "Department"
+msgstr ""
+
+# null
+#: 0184@definition
+msgid "Table of codes specifying the institution department to which this person reports or belongs.  No suggested values."
+msgstr ""
+
+# null
+#: 0185
+msgid "Preferred Method of Contact"
+msgstr ""
+
+# null
+#: 0185@definition
+msgid "HL7-defined table of codes specifying which of a group of multiple phone numbers is the preferred method of contact for this person."
+msgstr ""
+
+# null
+#: 0186
+msgid "Practitioner Category"
+msgstr ""
+
+# null
+#: 0186@definition
+msgid "Table of codes specifying the category of practitioner.  No suggested values."
+msgstr ""
+
+# null
+#: 0187
+msgid "Provider Billing"
+msgstr ""
+
+# null
+#: 0187@definition
+msgid "HL7-defined table of codes specifying how provider services are billed."
+msgstr ""
+
+# null
+#: 0188
+msgid "Operator ID"
+msgstr ""
+
+# null
+#: 0188@definition
+msgid "Table of codes specifying the individual responsible for triggering the event.  No suggested values."
+msgstr ""
+
+# null
+#: 0189
+msgid "Ethnic Group"
+msgstr ""
+
+# null
+#: 0189@definition
+msgid "Table of codes further defining a patient's ancestry.  In the US, a current use is to use these codes to report ethnicity in line with US federal standards for Hispanic origin."
+msgstr ""
+
+# null
+#: 0190
+msgid "Address Type"
+msgstr ""
+
+# null
+#: 0190@definition
+msgid "HL7-defined table of codes specifying types or kinds of addresses."
+msgstr ""
+
+# null
+#: 0191
+msgid "Type of Referenced Data"
+msgstr ""
+
+# null
+#: 0191@definition
+msgid "HL7-defined table of codes declaring the general type of media data that is encoded."
+msgstr ""
+
+# null
+#: 0192
+msgid "Visit ID Type"
+msgstr ""
+
+# null
+#: 0192@definition
+msgid "HL7-defined table of concepts defining whether patient transportation preparations are in place."
+msgstr ""
+
+# null
+#: 0193
+msgid "Amount Class"
+msgstr ""
+
+# null
+#: 0193@definition
+msgid "Table of codes specifying the amount quantity class."
+msgstr ""
+
+# null
+#: 0200
+msgid "Name Type"
+msgstr ""
+
+# null
+#: 0200@definition
+msgid "HL7-defined table of codes for types of names for persons."
+msgstr ""
+
+# null
+#: 0201
+msgid "Telecommunication Use Code"
+msgstr ""
+
+# null
+#: 0201@definition
+msgid "HL7-defined table of codes for specifying a specific use of a telecommunication number.  Best practice is to use this concept whenever a telecommunication number or access string is specified."
+msgstr ""
+
+# null
+#: 0202
+msgid "Telecommunication Equipment Type"
+msgstr ""
+
+# null
+#: 0202@definition
+msgid "HL7-defined table of codes  for specifying a type of telecommunication equipment.  Best practice is to use this concept whenever a telecommunication number or access string for particular equipment is specified."
+msgstr ""
+
+# null
+#: 0203
+msgid "Identifier Type"
+msgstr ""
+
+# null
+#: 0203@definition
+msgid "HL7-defined table of codes specifying the type of identififier."
+msgstr ""
+
+# null
+#: 0204
+msgid "Organizational Name Type"
+msgstr ""
+
+# null
+#: 0204@definition
+msgid "Table of codes used to specify the type of name for an organization i.e., legal name, display name."
+msgstr ""
+
+# null
+#: 0205
+msgid "Price Type"
+msgstr ""
+
+# null
+#: 0205@definition
+msgid "HL7-defined table of codes used to identify the intent for the dollar amount on a pricing transaction."
+msgstr ""
+
+# null
+#: 0206
+msgid "Segment Action Code"
+msgstr ""
+
+# null
+#: 0206@definition
+msgid "HL7-defined table of codes specifying actions to be applied for segments when an HL7 version 2 interface is operating in \"action code mode\" (a kind of update mode in the Standard)."
+msgstr ""
+
+# null
+#: 0207
+msgid "Processing Mode"
+msgstr ""
+
+# null
+#: 0207@definition
+msgid "HL7-defined table of codes that indicate an archival process or an initial load process."
+msgstr ""
+
+# null
+#: 0208
+msgid "Query Response Status"
+msgstr ""
+
+# null
+#: 0208@definition
+msgid "HL7-defined table of codes defining precise response status concepts in support of HL7 Version 2 query messaging.  It is commonly used to indicate no data is found that matches the query parameters, but no error."
+msgstr ""
+
+# null
+#: 0209
+msgid "Relational Operator"
+msgstr ""
+
+# null
+#: 0209@definition
+msgid "HL7-defined table of codes used to define the relationship between HL7 segment field names identified in a query construct."
+msgstr ""
+
+# null
+#: 0210
+msgid "Relational Conjunction"
+msgstr ""
+
+# null
+#: 0210@definition
+msgid "HL7-defined table of codes used with relational operator values to group more than one segment field name."
+msgstr ""
+
+# null
+#: 0211
+msgid "Alternate Character Sets"
+msgstr ""
+
+# null
+#: 0211@definition
+msgid "Table of codes that identify one of a number of possible standard alternate character sets for a message, either single-byte or double-byte."
+msgstr ""
+
+# null
+#: 0212
+msgid "Nationality"
+msgstr ""
+
+# null
+#: 0212@definition
+msgid "Table of codes that identify the nation or national grouping to which the person belongs.  This information may be different from a person’s citizenship in countries in which multiple nationalities are recognized (for example, Spain: Basque, Catalan, etc.).  No suggested values."
+msgstr ""
+
+# null
+#: 0213
+msgid "Purge Status Code"
+msgstr ""
+
+# null
+#: 0213@definition
+msgid "Table of codes used to define the state of a visit relative to its place in a purge workflow."
+msgstr ""
+
+# null
+#: 0214
+msgid "Special Program Code"
+msgstr ""
+
+# null
+#: 0214@definition
+msgid "Table of codes used to record a health insurance program required for healthcare visit reimbursement."
+msgstr ""
+
+# null
+#: 0215
+msgid "Publicity Code"
+msgstr ""
+
+# null
+#: 0215@definition
+msgid "Table of codes specifying a level of publicity of information about a patient for a specific visit."
+msgstr ""
+
+# null
+#: 0216
+msgid "Patient Status Code"
+msgstr ""
+
+# null
+#: 0216@definition
+msgid "Table of codes used to define the state of a care episode for a patient."
+msgstr ""
+
+# null
+#: 0217
+msgid "Visit Priority Code"
+msgstr ""
+
+# null
+#: 0217@definition
+msgid "Table of codes used to define a relative level of urgency applied to a patient visit."
+msgstr ""
+
+# null
+#: 0218
+msgid "Patient Charge Adjustment"
+msgstr ""
+
+# null
+#: 0218@definition
+msgid "Table of codes used to indicate which adjustments should be made to a guarantor’s charges.  For example, when a hospital agrees to adjust a guarantor’s charges to a sliding scale.  No suggested values."
+msgstr ""
+
+# null
+#: 0219
+msgid "Recurring Service Code"
+msgstr ""
+
+# null
+#: 0219@definition
+msgid "Table of codes used to indicate whether a treatment is continuous.  No suggested values."
+msgstr ""
+
+# null
+#: 0220
+msgid "Living Arrangement"
+msgstr ""
+
+# null
+#: 0220@definition
+msgid "Table of codes characterizing the situation that patient-associated parties live in at their residential address."
+msgstr ""
+
+# null
+#: 0222
+msgid "Contact Reason"
+msgstr ""
+
+# null
+#: 0222@definition
+msgid "Table of codes used to indicate a reason for contacting a guarantor, for example, to phone a guarantor if payments are late.  No suggested values."
+msgstr ""
+
+# null
+#: 0223
+msgid "Living Dependency"
+msgstr ""
+
+# null
+#: 0223@definition
+msgid "Table of codes identifying specific living conditions (e.g., spouse dependent on patient, walk-up) that are relevant to an evaluation of the patient's healthcare needs."
+msgstr ""
+
+# null
+#: 0224
+msgid "Transport Arranged"
+msgstr ""
+
+# null
+#: 0224@definition
+msgid "HL7-defined table of codes defining whether patient transportation preparations are in place."
+msgstr ""
+
+# null
+#: 0225
+msgid "Escort Required"
+msgstr ""
+
+# null
+#: 0225@definition
+msgid "HL7-defined table of codes indicating whether a patient must be accompanied while travelling to a diagnostic service department."
+msgstr ""
+
+# null
+#: 0227
+msgid "Manufacturers of Vaccines (code=MVX)"
+msgstr ""
+
+# null
+#: 0227@definition
+msgid "Table of codes specifying the organization that manufactures a vaccine. The values are maintained by the US Centers of Disease Control.  Note that the source of truth for these code values are maintained by the CDC, and the code system may be accessed at URL: https://phinvads.cdc.gov/vads/SearchCodeSystems_search.action?searchOptions.searchText=PH_ManufacturersOfVaccinesMVX_CDC_NIP.  The value set is also maintained by the CDC, and may be accessed at URL: https://phinvads.cdc.gov/vads/SearchValueSets_search.action?searchOptions.searchText=PHVS_ManufacturersOfVaccinesMVX_CDC_NIP"
+msgstr ""
+
+# null
+#: 0228
+msgid "Diagnosis Classification"
+msgstr ""
+
+# null
+#: 0228@definition
+msgid "Table of codes used to classify whether a patient visit can be related to a diagnosis."
+msgstr ""
+
+# null
+#: 0229
+msgid "DRG Payor"
+msgstr ""
+
+# null
+#: 0229@definition
+msgid "Table of codes used to identify a Diagnostic Resource Group Payor.  US Realm.  No suggested values."
+msgstr ""
+
+# null
+#: 0230
+msgid "Procedure Functional Type"
+msgstr ""
+
+# null
+#: 0230@definition
+msgid "Table of codes used to classify a procedure."
+msgstr ""
+
+# null
+#: 0231
+msgid "Student Status"
+msgstr ""
+
+# null
+#: 0231@definition
+msgid "Table of codes used to designate whether a guarantor is a full or part time student."
+msgstr ""
+
+# null
+#: 0232
+msgid "- Insurance Company Contact Reason"
+msgstr ""
+
+# null
+#: 0232@definition
+msgid "Table of codes used to describe why an insurance company has been contacted."
+msgstr ""
+
+# null
+#: 0233
+msgid "Non-Concur Code/Description"
+msgstr ""
+
+# null
+#: 0233@definition
+msgid "Table of codes that specify a non-concur code and description for a denied request, used in insurance claims processing.  No suggested values."
+msgstr ""
+
+# null
+#: 0234
+msgid "Report Timing"
+msgstr ""
+
+# null
+#: 0234@definition
+msgid "HL7-defined table of codes used to identify the time span of a report or the reason for a report sent to a regulatory agency."
+msgstr ""
+
+# null
+#: 0235
+msgid "Report Source"
+msgstr ""
+
+# null
+#: 0235@definition
+msgid "HL7-defined table of codes used to identify where a report sender learned about an event."
+msgstr ""
+
+# null
+#: 0236
+msgid "Event Reported To"
+msgstr ""
+
+# null
+#: 0236@definition
+msgid "HL7-defined table of codes used to identify the type of entity to which the event has been reported."
+msgstr ""
+
+# null
+#: 0237
+msgid "Event Qualification"
+msgstr ""
+
+# null
+#: 0237@definition
+msgid "HL7-defined table of codes used to qualify an event related to a product experience."
+msgstr ""
+
+# null
+#: 0238
+msgid "Event Seriousness"
+msgstr ""
+
+# null
+#: 0238@definition
+msgid "HL7-defined table of codes used by a sender to designate an event as serious or significant."
+msgstr ""
+
+# null
+#: 0239
+msgid "Event Expected"
+msgstr ""
+
+# null
+#: 0239@definition
+msgid "HL7-defined table of codes used to communicate whether an event has been judged to be expected or unexpected."
+msgstr ""
+
+# null
+#: 0240
+msgid "Event Consequence"
+msgstr ""
+
+# null
+#: 0240@definition
+msgid "HL7-defined table of codes used to describe the impact of an event on a patient."
+msgstr ""
+
+# null
+#: 0241
+msgid "Patient Outcome"
+msgstr ""
+
+# null
+#: 0241@definition
+msgid "HL7-defined table of codes used to describe the overall state of a patient as a result of patient care."
+msgstr ""
+
+# null
+#: 0242
+msgid "Primary Observer's Qualification"
+msgstr ""
+
+# null
+#: 0242@definition
+msgid "HL7-defined table of codes used to provide a general description of the kind of health care professional who provided the primary observation."
+msgstr ""
+
+# null
+#: 0243
+msgid "Identity May Be Divulged"
+msgstr ""
+
+# null
+#: 0243@definition
+msgid "HL7-defined table of codes used to define whether the primary observer has given permission for their identification information to be provided to a product manufacturer."
+msgstr ""
+
+# null
+#: 0244
+msgid "Single Use Device"
+msgstr ""
+
+# null
+#: 0244@definition
+msgid "Table of codes that indicate whether a product is designed for a single use.  No suggested values."
+msgstr ""
+
+# null
+#: 0245
+msgid "Product Problem"
+msgstr ""
+
+# null
+#: 0245@definition
+msgid "Table of codes used to indicate if a product problem would exist if a product malfunction could lead to death or serious injury.  No suggested values."
+msgstr ""
+
+# null
+#: 0246
+msgid "Product Available for Inspection"
+msgstr ""
+
+# null
+#: 0246@definition
+msgid "Table of codes used to indicate that the product is available for analysis. No suggested values."
+msgstr ""
+
+# null
+#: 0247
+msgid "Status of Evaluation"
+msgstr ""
+
+# null
+#: 0247@definition
+msgid "HL7-defined table of codes that describes the status of product evaluation."
+msgstr ""
+
+# null
+#: 0248
+msgid "Product Source"
+msgstr ""
+
+# null
+#: 0248@definition
+msgid "HL7-defined table of codes used to describe the evaluation state of a product identified in an incident."
+msgstr ""
+
+# null
+#: 0249
+msgid "Generic Product"
+msgstr ""
+
+# null
+#: 0249@definition
+msgid "Table of codes used to indicate whether the product used is a generic or a branded product. No suggested values."
+msgstr ""
+
+# null
+#: 0250
+msgid "Relatedness Assessment"
+msgstr ""
+
+# null
+#: 0250@definition
+msgid "HL7-defined table of codes used to provide an estimate of whether an issue with a  product was the cause of an event."
+msgstr ""
+
+# null
+#: 0251
+msgid "Action Taken in Response to the Event"
+msgstr ""
+
+# null
+#: 0251@definition
+msgid "HL7-defined table of codes used to define the action taken as a result of an event related to a product issue."
+msgstr ""
+
+# null
+#: 0252
+msgid "Causality Observations"
+msgstr ""
+
+# null
+#: 0252@definition
+msgid "HL7-defined table of codes used to record event observations regarding what may have caused a product related event."
+msgstr ""
+
+# null
+#: 0253
+msgid "Indirect Exposure Mechanism"
+msgstr ""
+
+# null
+#: 0253@definition
+msgid "HL7-defined table of codes used to identify the mechanism of product transmission when the product has not been directly applied to the patient."
+msgstr ""
+
+# null
+#: 0254
+msgid "Kind of Quantity"
+msgstr ""
+
+# null
+#: 0254@definition
+msgid "HL7-defined table of codes that describe the underlying kind of property represented by an observation.  The categories distinguish concentrations from total amounts, molar concentrations from mass concentrations, partial pressures from colors, and so forth.  These are discussed more fully in the LOINC Users' Manual.   They are derived from the approach described in 1995 edition of the IUPAC Silver Book.  These distinctions are used in IUPAC and LOINC standard codes.  The distinctions of true quantities in this table are based primarily on dimensional analyses. The table contains a number of \"families,\" those related to simple counts (number, number concentration, etc.), to mass (mass, mass concentration, etc.), to enzyme activity (catalytic content, catalytic concentration, etc.), and molar or equivalents (substance content, substance concentration)."
+msgstr ""
+
+# null
+#: 0255
+msgid "Duration Categories"
+msgstr ""
+
+# null
+#: 0255@definition
+msgid "Table of codes used to classify an observation definition as intended to measure a patient's state at a point in time."
+msgstr ""
+
+# null
+#: 0256
+msgid "Time Delay Post Challenge"
+msgstr ""
+
+# null
+#: 0256@definition
+msgid "HL7-defined table of codes used to classify an observation definition as being a component of a challenge test."
+msgstr ""
+
+# null
+#: 0257
+msgid "Nature of Challenge"
+msgstr ""
+
+# null
+#: 0257@definition
+msgid "HL7-defined table of codes used to further describe an observation definition that is characterized as a challenge observation."
+msgstr ""
+
+# null
+#: 0258
+msgid "Relationship Modifier"
+msgstr ""
+
+# null
+#: 0258@definition
+msgid "HL7-defined table of codes used in an observation definition to describe the subject of an observation in relation to a patient."
+msgstr ""
+
+# null
+#: 0259
+msgid "Modality"
+msgstr ""
+
+# null
+#: 0259@definition
+msgid "Table of codes used to define the imaging apparatus expected to be used to acquire an observation.  This table has been removed from the standard as of 2.7 in favor of table 0910."
+msgstr ""
+
+# null
+#: 0260
+msgid "Patient Location Type"
+msgstr ""
+
+# null
+#: 0260@definition
+msgid "Table of codes used to identify the kind of location described in the location definition."
+msgstr ""
+
+# null
+#: 0261
+msgid "Location Equipment"
+msgstr ""
+
+# null
+#: 0261@definition
+msgid "Table of codes used to identify the equipment available in a location definition identified as a room or bed."
+msgstr ""
+
+# null
+#: 0262
+msgid "Privacy Level"
+msgstr ""
+
+# null
+#: 0262@definition
+msgid "Table of codes used to identify the level of privacy a patient will be afforded when assigned to this location definition."
+msgstr ""
+
+# null
+#: 0263
+msgid "Level of Care"
+msgstr ""
+
+# null
+#: 0263@definition
+msgid "Table of codes used to identify the level of care a patient may be afforded when assigned to this location definition."
+msgstr ""
+
+# null
+#: 0264
+msgid "Location Department"
+msgstr ""
+
+# null
+#: 0264@definition
+msgid "Table of codes used to specify the institution’s department to which a location belongs, or its cost center."
+msgstr ""
+
+# null
+#: 0265
+msgid "Specialty Type"
+msgstr ""
+
+# null
+#: 0265@definition
+msgid "Table of codes used to identify the specialty of the care professional who is supported when using this location definition."
+msgstr ""
+
+# null
+#: 0267
+msgid "Days of the Week"
+msgstr ""
+
+# null
+#: 0267@definition
+msgid "HL7-defined table of codes used to identify the day(s) of the week when a location may be scheduled for appointments."
+msgstr ""
+
+# null
+#: 0268
+msgid "Override"
+msgstr ""
+
+# null
+#: 0268@definition
+msgid "Table of codes used to define whether a Charge Description Master description may be overridden or if it must be overridden."
+msgstr ""
+
+# null
+#: 0269
+msgid "Charge On Indicator"
+msgstr ""
+
+# null
+#: 0269@definition
+msgid "Table of codes used to define the event upon which a charge should be generated."
+msgstr ""
+
+# null
+#: 0270
+msgid "Document Type"
+msgstr ""
+
+# null
+#: 0270@definition
+msgid "Table of codes used to identify the kind of patient document."
+msgstr ""
+
+# null
+#: 0271
+msgid "Document Completion Status"
+msgstr ""
+
+# null
+#: 0271@definition
+msgid "HL7-defined table of codes used to record the state of a document in a workflow."
+msgstr ""
+
+# null
+#: 0272
+msgid "Document Confidentiality Status"
+msgstr ""
+
+# null
+#: 0272@definition
+msgid "HL7-defined table of codes that specify the degree to which special confidentiality protection should be applied to  information.  The assignment of data elements to these categories is left to the discretion of the healthcare organization."
+msgstr ""
+
+# null
+#: 0273
+msgid "Document Availability Status"
+msgstr ""
+
+# null
+#: 0273@definition
+msgid "HL7-defined table of codes used to define whether a patient document is appropriate or available for use in patient care."
+msgstr ""
+
+# null
+#: 0275
+msgid "Document Storage Status"
+msgstr ""
+
+# null
+#: 0275@definition
+msgid "HL7-defined table of codes used to describe the availability of a document in relation to the type of storage."
+msgstr ""
+
+# null
+#: 0276
+msgid "Appointment reason codes"
+msgstr ""
+
+# null
+#: 0276@definition
+msgid "Table of codes used to describe the kind of appointment or the reason why an appointment has been scheduled."
+msgstr ""
+
+# null
+#: 0277
+msgid "Appointment Type Codes"
+msgstr ""
+
+# null
+#: 0277@definition
+msgid "Table of codes used in an appointment request to describe the kind of appointment."
+msgstr ""
+
+# null
+#: 0278
+msgid "Filler status codes"
+msgstr ""
+
+# null
+#: 0278@definition
+msgid "Table of codes used to describe an appointment status from the perspective of the entity assigned to fulfill the appointment."
+msgstr ""
+
+# null
+#: 0279
+msgid "Allow Substitution Codes"
+msgstr ""
+
+# null
+#: 0279@definition
+msgid "Table of codes used to indicate whether the appointment resource may be substituted for another by the entity assigned to fulfill the appointment."
+msgstr ""
+
+# null
+#: 0280
+msgid "Referral Priority"
+msgstr ""
+
+# null
+#: 0280@definition
+msgid "Table of codes used to designate the urgency of a  referral."
+msgstr ""
+
+# null
+#: 0281
+msgid "Referral Type"
+msgstr ""
+
+# null
+#: 0281@definition
+msgid "Table of codes used to identify the general category of healthcare professional desired to satisfy a referral."
+msgstr ""
+
+# null
+#: 0282
+msgid "Referral Disposition"
+msgstr ""
+
+# null
+#: 0282@definition
+msgid "Table of codes used to identify the expected response from the healthcare professional receiving a referral."
+msgstr ""
+
+# null
+#: 0283
+msgid "Referral Status"
+msgstr ""
+
+# null
+#: 0283@definition
+msgid "Table of codes used to define the state of a  referral."
+msgstr ""
+
+# null
+#: 0284
+msgid "Referral Category"
+msgstr ""
+
+# null
+#: 0284@definition
+msgid "Table of codes used to describe the patient care setting where a referral should take place."
+msgstr ""
+
+# null
+#: 0285
+msgid "Insurance Company ID Codes"
+msgstr ""
+
+# null
+#: 0285@definition
+msgid "Table of codes specifying the identification of the insurance company or other entity that administers the authorizing coverage plan.  No suggested values."
+msgstr ""
+
+# null
+#: 0286
+msgid "Provider Role"
+msgstr ""
+
+# null
+#: 0286@definition
+msgid "Table of codes used to define the relationship between a referral recipient and a patient or between a referral initiator and a patient."
+msgstr ""
+
+# null
+#: 0287
+msgid "Problem/Goal Action Code"
+msgstr ""
+
+# null
+#: 0287@definition
+msgid "HL7-defined table of codes used in Patient Care for the intent of a problem or goal."
+msgstr ""
+
+# null
+#: 0288
+msgid "Census Tract"
+msgstr ""
+
+# null
+#: 0288@definition
+msgid "Table of codes specifying the census tract in which the specified address resides.  No suggested values."
+msgstr ""
+
+# null
+#: 0289
+msgid "County/Parish"
+msgstr ""
+
+# null
+#: 0289@definition
+msgid "Table of codes specifying the county or parish in which the specified address resides.  No suggested values."
+msgstr ""
+
+# null
+#: 0290
+msgid "MIME base64 encoding characters"
+msgstr ""
+
+# null
+#: 0290@definition
+msgid "Table of encoding characters used for base64 MIME encoding.  Base64 is defined as follows (adapted from MIME Internet standard RFC 1521)."
+msgstr ""
+
+# null
+#: 0291
+msgid "Subtype of Referenced Data"
+msgstr ""
+
+# null
+#: 0291@definition
+msgid "Table of codes specifying a subset of the media subtypes of binary data that are encoded in an ascii structure or stream."
+msgstr ""
+
+# null
+#: 0292
+msgid "Vaccines Administered"
+msgstr ""
+
+# null (!!when last translated was: Table of codes specifying the administered vaccines.   The values are maintained by the US Centers of Disease Control.  The code system is maintained by the CDC, and may be found at URL;  https://phinvads.cdc.gov/vads/ViewCodeSystem.action?id=2.16.840.1.113883.12.292\r\nThe value set is maintained by the CDC and may be found at URL: https://phinvads.cdc.gov/vads/ViewValueSet.action?id=ABDEE003-77C3-48E7-B941-EBF92B6B81FC)
+#: 0292@definition
+msgid "Table of codes specifying the administered vaccines.   The values are maintained by the US Centers of Disease Control.  The code system is maintained by the CDC, and may be found at URL;  https://phinvads.cdc.gov/vads/ViewCodeSystem.action?id=2.16.840.1.113883.12.292
+The value set is maintained by the CDC and may be found at URL: https://phinvads.cdc.gov/vads/ViewValueSet.action?id=ABDEE003-77C3-48E7-B941-EBF92B6B81FC"
+msgstr "!!"
+
+# null
+#: 0293
+msgid "Billing Category"
+msgstr ""
+
+# null
+#: 0293@definition
+msgid "Table of codes specifying the billing category codes for any classification systems needed, for example, general ledger codes and UB92 categories.  No suggested values."
+msgstr ""
+
+# null
+#: 0294
+msgid "Time Selection Criteria Parameter Class Codes"
+msgstr ""
+
+# null
+#: 0294@definition
+msgid "Table of codes used to describe acceptable start and end times, as well as days of the week, for appointment or resource scheduling."
+msgstr ""
+
+# null
+#: 0295
+msgid "Handicap"
+msgstr ""
+
+# null
+#: 0295@definition
+msgid "Table of codes specifying an associated party's disability.  No suggested values."
+msgstr ""
+
+# null
+#: 0296
+msgid "Primary Language"
+msgstr ""
+
+# null
+#: 0296@definition
+msgid "Table of codes specifying the patient's primary language.  No suggested values."
+msgstr ""
+
+# null
+#: 0297
+msgid "CN ID Source"
+msgstr ""
+
+# null
+#: 0297@definition
+msgid "Table of codes specifying the CN identification source.  No suggested values."
+msgstr ""
+
+# null
+#: 0298
+msgid "CP Range Type"
+msgstr ""
+
+# null
+#: 0298@definition
+msgid "HL7-defined table of codes that specify whether a composite price range is experssed as a flat rate or a percentage."
+msgstr ""
+
+# null
+#: 0299
+msgid "Encoding"
+msgstr ""
+
+# null
+#: 0299@definition
+msgid "HL7-defined table of codes identifying the type of encoding used to represent successive octets of binary data as displayable ASCII characters.  These are defined by IETF; more information may be found at https://www.ietf.org/rfc/rfc1521.txt"
+msgstr ""
+
+# null
+#: 0300
+msgid "Namespace ID"
+msgstr ""
+
+# null
+#: 0300@definition
+msgid "Table of codes which specify the unique name of the system that stores the data.   It was previously named the Application ID.  No suggested values."
+msgstr ""
+
+# null
+#: 0301
+msgid "Universal ID Type"
+msgstr ""
+
+# null
+#: 0301@definition
+msgid "HL7-defined table of codes specifying the type of UID (Universal Identifier).  Open Issue:  Table 0301 has a mix of class and instance identifiers for namespaces, which is improper.  The values for instances. such as CLIA, CLIP, CAP, and NPI. These were added for pragmatic issues related to older datatypes that were universally bound tand should not be here but are needed for implementation pragmatics.   These should be annotated in Comment or Usage Notes that these are not universal ID types really."
+msgstr ""
+
+# null
+#: 0302
+msgid "Point of Care"
+msgstr ""
+
+# null
+#: 0302@definition
+msgid "Table of codes specifying the point where patient care is administered.  It is conditional on Person Location Type (e.g., nursing unit or department or clinic).   No suggested values."
+msgstr ""
+
+# null
+#: 0303
+msgid "Room"
+msgstr ""
+
+# null
+#: 0303@definition
+msgid "Table of codes specifying the patient's room.  No suggested values."
+msgstr ""
+
+# null
+#: 0304
+msgid "Bed"
+msgstr ""
+
+# null
+#: 0304@definition
+msgid "Table of codes specifying the patient's bed.  No suggested values."
+msgstr ""
+
+# null
+#: 0305
+msgid "Person Location Type"
+msgstr ""
+
+# null
+#: 0305@definition
+msgid "Table of codes specifying the categorization of the person's location."
+msgstr ""
+
+# null
+#: 0306
+msgid "Location Status"
+msgstr ""
+
+# null
+#: 0306@definition
+msgid "Table of codes specifying the status or availability of the location, such as the bed status.   No suggested values."
+msgstr ""
+
+# null
+#: 0307
+msgid "Building"
+msgstr ""
+
+# null
+#: 0307@definition
+msgid "Table of codes specifying the building where the person is located.  No suggested values."
+msgstr ""
+
+# null
+#: 0308
+msgid "Floor"
+msgstr ""
+
+# null
+#: 0308@definition
+msgid "Table of codes specifying the floor where the person is located.  No suggested values."
+msgstr ""
+
+# null
+#: 0309
+msgid "Coverage Type"
+msgstr ""
+
+# null
+#: 0309@definition
+msgid "Table of codes specifying the type of insurance coverage or what types of services are covered for the purposes of a billing system.  For example, a physician billing system will only want to receive insurance information for plans that cover physician/professional charges."
+msgstr ""
+
+# null
+#: 0311
+msgid "Job Status"
+msgstr ""
+
+# null
+#: 0311@definition
+msgid "Table of codes specifying a next of kin/associated party's job status."
+msgstr ""
+
+# null
+#: 0312
+msgid "Policy Scope"
+msgstr ""
+
+# null
+#: 0312@definition
+msgid "Table of codes specifying the extent of insurance coverage for a participating member (e.g., single, family, etc.).  No suggested values."
+msgstr ""
+
+# null
+#: 0313
+msgid "Policy Source"
+msgstr ""
+
+# null
+#: 0313@definition
+msgid "Table of codes specifying how an insurance policy is established.  No suggested values."
+msgstr ""
+
+# null
+#: 0315
+msgid "Living Will Code"
+msgstr ""
+
+# null
+#: 0315@definition
+msgid "Table of codes specifying whether or not the patient has a living will and, if so, whether a copy fo the living will is on file at the healthcare facility.  If the patient does not have a living will, the value of this field indicates whether the patient was provided information on living wills."
+msgstr ""
+
+# null
+#: 0316
+msgid "Organ Donor Code"
+msgstr ""
+
+# null
+#: 0316@definition
+msgid "Table of codes specifying whether the patient wants to donate his/her organs and whether an organ donor card or similar documentation is on file with the healthcare organization."
+msgstr ""
+
+# null
+#: 0317
+msgid "Annotations"
+msgstr ""
+
+# null
+#: 0317@definition
+msgid "Table of codes specifying the coded entry associated with a given point in time during the waveform recording.  Note codes beyond 9903 may exist; extensions to this table may be done by incrementing the code value."
+msgstr ""
+
+# null
+#: 0319
+msgid "Department Cost Center"
+msgstr ""
+
+# null
+#: 0319@definition
+msgid "Table of codes specifying the accounting code that identifies the department in order to charge for the item.  No suggested values."
+msgstr ""
+
+# null
+#: 0320
+msgid "Item Natural Account Code"
+msgstr ""
+
+# null
+#: 0320@definition
+msgid "Table of codes identifying an item in order to charge for the item.  No suggested values."
+msgstr ""
+
+# null
+#: 0321
+msgid "Dispense Method"
+msgstr ""
+
+# null
+#: 0321@definition
+msgid "HL7-defined table of codes specifying the method by which treatment is dispensed."
+msgstr ""
+
+# null
+#: 0322
+msgid "Completion Status"
+msgstr ""
+
+# null
+#: 0322@definition
+msgid "HL7-defined table of codes specifying the status of the treatment administration event."
+msgstr ""
+
+# null
+#: 0323
+msgid "Action Code"
+msgstr ""
+
+# null
+#: 0323@definition
+msgid "HL7-defined table ofstatus codes of record operation. Used in Version 2 messaging, these are used in the RXA segment in the vaccine messages, where a method of correcting vaccination information transmitted with incorrect patient identifying information is needed.  As of version 2.6, this table was replaced with table 0206, whose values are defined by code system 2.16.840.1.133883.18.111."
+msgstr ""
+
+# null
+#: 0324
+msgid "Location Characteristic ID"
+msgstr ""
+
+# null
+#: 0324@definition
+msgid "Table of codes specifying an identifier code to show which characteristic is being communicated with the segment."
+msgstr ""
+
+# null
+#: 0325
+msgid "Location Relationship ID"
+msgstr ""
+
+# null
+#: 0325@definition
+msgid "Table of codes specifying an identifier code to show which relationship is being communicated with the segment."
+msgstr ""
+
+# null
+#: 0326
+msgid "Visit Indicator"
+msgstr ""
+
+# null
+#: 0326@definition
+msgid "Table of codes specifying the level on which data are being sent.  It is the indicator used to send data at two levels, visit and account.  HL7 recommends sending an \"A\" or no value when the data in the message are at the account level or \"V\" to indicate that the data sent in the message are at the visit level."
+msgstr ""
+
+# null
+#: 0327
+msgid "Job Code"
+msgstr ""
+
+# null
+#: 0327@definition
+msgid "Table of codes that specify a person's job code.  No suggested values."
+msgstr ""
+
+# null
+#: 0328
+msgid "Employee Classification"
+msgstr ""
+
+# null
+#: 0328@definition
+msgid "Table of codes that specify a person's employee classification.  No suggested values."
+msgstr ""
+
+# null
+#: 0329
+msgid "Quantity Method"
+msgstr ""
+
+# null
+#: 0329@definition
+msgid "HL7-defined table of codes used to specify the method by which the quantity distributed is measured."
+msgstr ""
+
+# null
+#: 0330
+msgid "Marketing Basis"
+msgstr ""
+
+# null
+#: 0330@definition
+msgid "HL7-defined table of codes used to specify the basis for marketing approval."
+msgstr ""
+
+# null
+#: 0331
+msgid "Facility Type"
+msgstr ""
+
+# null
+#: 0331@definition
+msgid "HL7-defined table of codes used to specify the type of facility."
+msgstr ""
+
+# null
+#: 0332
+msgid "Source Type"
+msgstr ""
+
+# null
+#: 0332@definition
+msgid "HL7-defined table of codes used to indicate (in certain systems) whether a lower level source identifier is an initiate or accept type."
+msgstr ""
+
+# null
+#: 0333
+msgid "Driver's License Issuing Authority"
+msgstr ""
+
+# null
+#: 0333@definition
+msgid "Table of codes specifying the driver's license issuing authority.  No suggested values."
+msgstr ""
+
+# null
+#: 0334
+msgid "Disabled Person Code"
+msgstr ""
+
+# null
+#: 0334@definition
+msgid "Table of codes used to specify to which person the disability information relates in the message.  For example, if the value is PT, the disability information relates to the patient."
+msgstr ""
+
+# null
+#: 0335
+msgid "Repeat Pattern"
+msgstr ""
+
+# null
+#: 0335@definition
+msgid "Table of codes used to specify the interval between repeated services. See the Comment/Usage Note in the table below, as the table contains both precoordinated codes that may be used in an HL7 field or component and also explanatory patterns illustrating the syntax used to construct expressions using the codes and other modifiers."
+msgstr ""
+
+# null
+#: 0336
+msgid "Referral Reason"
+msgstr ""
+
+# null
+#: 0336@definition
+msgid "Table of codes used to specify the reason for which the referral will take place."
+msgstr ""
+
+# null
+#: 0337
+msgid "Certification Status"
+msgstr ""
+
+# null
+#: 0337@definition
+msgid "HL7-defined table of codes used to specify the status of the practitioner's speciality certification."
+msgstr ""
+
+# null
+#: 0338
+msgid "Practitioner ID Number Type"
+msgstr ""
+
+# null
+#: 0338@definition
+msgid "Table of codes specifying the type of number used for the practitioner identification."
+msgstr ""
+
+# null
+#: 0339
+msgid "Advanced Beneficiary Notice Code"
+msgstr ""
+
+# null
+#: 0339@definition
+msgid "Table of codes specifying the status of the patient's or the patient's representative's consent for responsibility to pay for potentially uninsured services. This element was introduced to satisfy CMS Medical Necessity requirements for outpatient services in the United States. Includes concepts such as (a) whether the associated diagnosis codes for the service are subject to medical necessity procedures, (b) whether, for this type of service, the patient has been informed that they may be responsible for payment for the service, and (c) whether the patient agrees to be billed for this service."
+msgstr ""
+
+# null
+#: 0340
+msgid "Procedure Code Modifier"
+msgstr ""
+
+# null
+#: 0340@definition
+msgid "Table of codes that specify a procedure code modifier to a procedure code.  Procedure code modifiers are defined by regulatory agencies such as CMS and the AMA.  Multiple modifiers may be reported.  The modifiers are sequenced in priority according to user entry.  This is a requirement of the UB and the 1500 claim forms.  Multiple modifiers are allowed and the order placed on the form affects reimbursement."
+msgstr ""
+
+# null
+#: 0341
+msgid "Guarantor Credit Rating Code"
+msgstr ""
+
+# null
+#: 0341@definition
+msgid "Table of codes that specify a guarantor's credit rating.  No suggested values."
+msgstr ""
+
+# null
+#: 0342
+msgid "Military Recipient"
+msgstr ""
+
+# null
+#: 0342@definition
+msgid "Table of codes that specify a designation as a military recipient.  This field is defined by CMS or other regulatory agencies.  No suggested values."
+msgstr ""
+
+# null
+#: 0343
+msgid "Military Handicapped Program Code"
+msgstr ""
+
+# null
+#: 0343@definition
+msgid "Table of codes that specify a military program for the handicapped in which a patient is enrolled.  No suggested values."
+msgstr ""
+
+# null
+#: 0344
+msgid "Patient's Relationship to Insured"
+msgstr ""
+
+# null
+#: 0344@definition
+msgid "Table of codes used to specify the relationship of the patient to the insured, as defined by CMS or other regulatory agencies."
+msgstr ""
+
+# null
+#: 0345
+msgid "Appeal Reason"
+msgstr ""
+
+# null
+#: 0345@definition
+msgid "Table of codes that specify  reasons an appeal was made on a non-concur for certification.  No suggested values."
+msgstr ""
+
+# null
+#: 0346
+msgid "Certification Agency"
+msgstr ""
+
+# null
+#: 0346@definition
+msgid "Table of codes that specify a certification agency.  No suggested values."
+msgstr ""
+
+# null
+#: 0347
+msgid "State/Province"
+msgstr ""
+
+# null
+#: 0347@definition
+msgid "Table of codes specifying the names of the principal country subdivisions (e.g., provinces or states).  The values in the table are country specific.  For example, in the US, the Federal Information Processing Standard (FIPS) alpha codes may be used by local agreement."
+msgstr ""
+
+# null
+#: 0348
+msgid "Special Program Indicator"
+msgstr ""
+
+# null
+#: 0348@definition
+msgid "Table of codes that specify the special program indicator, as described in the UB82 Field 44.  This field is defined by HCFA or other regulatory agencies in the US.  Note that The UB codes listed as examples in earlier released of the HL7 Standards are not an exhaustive or current list; refer to a UB specification for additional information"
+msgstr ""
+
+# null
+#: 0349
+msgid "PSRO/UR Approval Indicator"
+msgstr ""
+
+# null
+#: 0349@definition
+msgid "HL7-defined table of codes of PSRO/UR approval indicators, as used in the UB82 field 87.  This field is defined by HCFA (in the US) or other regulatory agencies.  Note that this form type is no longer used in the US, and the  codes listed (as examples) are not an exhaustive or current list; refer to a UB84 specification for additional information."
+msgstr ""
+
+# null
+#: 0350
+msgid "Occurrence Code"
+msgstr ""
+
+# null
+#: 0350@definition
+msgid "Table of codes that specify a National Uniform Billing Committee (NUBC) code for the event or occurrence relating to a bill that may affect payer processing.  In the US, NUBC codes generally used, see code system 2.16.840.1.113883.6.301.7; more information may be found at  http://www.nubc.org/become.html"
+msgstr ""
+
+# null
+#: 0351
+msgid "Occurrence Span"
+msgstr ""
+
+# null
+#: 0351@definition
+msgid "Externally defined table of codes specifying a National Uniform Billing Committee (NUBC) code that identifies an event that relates to the payment of a claim.  In the US, NUBC codes generally used, see code system 2.16.840.1.113883.6.301.8; more information may be found at  http://www.nubc.org/become.html.  The UB-04 Data Specifications Manual with the codes is available by subscription from NUBC at http://www.nubc.org/become.html."
+msgstr ""
+
+# null
+#: 0353
+msgid "CWE statuses"
+msgstr ""
+
+# null
+#: 0353@definition
+msgid "HL7-defined table of codes that represent an exception identifier code; that is, a code that is not defined in the value set (either model or site-extended).  These are occationsally referred to a 'flavors of null' although this set of concepts is specific to the CWE datatype used in Version 2 messaging, and the codes may be used in the 'identifier' component of the 'triplets' in that datatype."
+msgstr ""
+
+# null
+#: 0354
+msgid "Message Structure"
+msgstr ""
+
+# null
+#: 0354@definition
+msgid "HL7-defined table of abstract message structure codes. Each code identifies a specific message structure abstract syntax as published in the HL7 Version 2 standard."
+msgstr ""
+
+# null
+#: 0355
+msgid "Primary Key Value Type"
+msgstr ""
+
+# null
+#: 0355@definition
+msgid "HL7-defined table of codes used to specify the type for the master file record identifier."
+msgstr ""
+
+# null
+#: 0356
+msgid "Alternate Character Set Handling Scheme"
+msgstr ""
+
+# null
+#: 0356@definition
+msgid "HL7-defined table of codes that specify the scheme used when any alternative character sets are specified in the second or later iterations of MSH-18 Character Set, and if any special handling scheme is needed."
+msgstr ""
+
+# null
+#: 0357
+msgid "Message Error Condition Codes"
+msgstr ""
+
+# null
+#: 0357@definition
+msgid "HL7-defined table of codes specifying the HL7 (communications) error code."
+msgstr ""
+
+# null
+#: 0358
+msgid "Practitioner Group"
+msgstr ""
+
+# null
+#: 0358@definition
+msgid "Table of codes specifying the name and/or code of a group of practitioners to which this practitioner belongs.  No suggested values."
+msgstr ""
+
+# null
+#: 0359
+msgid "Diagnosis Priority"
+msgstr ""
+
+# null
+#: 0359@definition
+msgid "Table of codes that identify the significance or priority of the diagnosis code.  Note that the codes are numeric, and the number of the code represents the ordinal priority of the associated diagnosis. The predefined codes are the most common, and just a starter set, as the codes are an unbounded list; additional ranked procedures may be signified by incrementing the code value as needed."
+msgstr ""
+
+# null
+#: 0360
+msgid "Degree/License/Certificate"
+msgstr ""
+
+# null
+#: 0360@definition
+msgid "Table of codes specifying an educational degree (e.g., MD).  Used in the CNN datatype (names and identifiers of clinicians) in Version 2 messaging."
+msgstr ""
+
+# null
+#: 0361
+msgid "Application"
+msgstr ""
+
+# null
+#: 0361@definition
+msgid "Table of codes that identify a sending application among all other applications within the network enterprise.  The network enterprise consists of all those applications that participate in the exchange of HL7 messages within the enterprise.  No suggested values."
+msgstr ""
+
+# null
+#: 0362
+msgid "Facility"
+msgstr ""
+
+# null
+#: 0362@definition
+msgid "Table of codes specifying the site-specific name for the facility used by this application.  No suggested values."
+msgstr ""
+
+# null
+#: 0363
+msgid "Assigning Authority"
+msgstr ""
+
+# null
+#: 0363@definition
+msgid "Table of codes specifying a unique name of the system (or organization or agency or department) that creates the data.  No suggested values."
+msgstr ""
+
+# null
+#: 0364
+msgid "Comment Type"
+msgstr ""
+
+# null
+#: 0364@definition
+msgid "Table of codes that identify the type of comment text being sent in the specific comment record."
+msgstr ""
+
+# null
+#: 0365
+msgid "Equipment State"
+msgstr ""
+
+# null
+#: 0365@definition
+msgid "HL7-defined table of codes that identify the status the equipment was in at the time the transaction was initiated."
+msgstr ""
+
+# null
+#: 0366
+msgid "Local/Remote Control State"
+msgstr ""
+
+# null
+#: 0366@definition
+msgid "HL7-defined table of codes that identify the current state of control associated with the equipment.   Equipment can either work autonomously ('Local' control state) or it can be controlled by another system, e.g., LAS computer ('Remote' control state)."
+msgstr ""
+
+# null
+#: 0367
+msgid "Alert Level"
+msgstr ""
+
+# null
+#: 0367@definition
+msgid "HL7-defined table of codes that identify the highest level of the alert state (e.g.,highest alert severity) that is associated with the indicated equipment (e.g. processing event, inventory event, QC event)."
+msgstr ""
+
+# null
+#: 0368
+msgid "Remote Control Command"
+msgstr ""
+
+# null
+#: 0368@definition
+msgid "Table of codes that identify the comment the component is to initiate."
+msgstr ""
+
+# null
+#: 0369
+msgid "Specimen Role"
+msgstr ""
+
+# null
+#: 0369@definition
+msgid "Table of codes that identify the role of a sample."
+msgstr ""
+
+# null
+#: 0370
+msgid "Container Status"
+msgstr ""
+
+# null
+#: 0370@definition
+msgid "HL7-defined table of codes that identify the status of the unique container in which the specimen resides at the time the transaction was initiated."
+msgstr ""
+
+# null
+#: 0371
+msgid "Additive/Preservative"
+msgstr ""
+
+# null
+#: 0371@definition
+msgid "HL7-defined table of codes specifying any additive introduced to the specimen before or at the time of collection.  These additives may be introduced in order to preserve, maintain or enhance the particular nature or component of the specimen."
+msgstr ""
+
+# null
+#: 0372
+msgid "Specimen Component"
+msgstr ""
+
+# null
+#: 0372@definition
+msgid "Table of codes that identify the specimen component, e.g., supernatant, sediment, etc."
+msgstr ""
+
+# null
+#: 0373
+msgid "Treatment"
+msgstr ""
+
+# null
+#: 0373@definition
+msgid "Table of codes that identify the specimen treatment performed during lab processing."
+msgstr ""
+
+# null
+#: 0374
+msgid "System Induced Contaminants"
+msgstr ""
+
+# null
+#: 0374@definition
+msgid "Table of codes that identify the specimen contaminant identifier associated with the specimen in the container."
+msgstr ""
+
+# null
+#: 0375
+msgid "Artificial Blood"
+msgstr ""
+
+# null
+#: 0375@definition
+msgid "Table of codes that identify the artificial blood identifier associated with the specimen."
+msgstr ""
+
+# null
+#: 0376
+msgid "Special Handling Code"
+msgstr ""
+
+# null
+#: 0376@definition
+msgid "Table of codes describing how a specimen and/or container needs to be handled from the time of collection through the initiation of testing."
+msgstr ""
+
+# null
+#: 0377
+msgid "Other Environmental Factors"
+msgstr ""
+
+# null
+#: 0377@definition
+msgid "Table of codes that identify the other environmental factors associated with the specimen in a specific container, e.g., atmospheric exposure."
+msgstr ""
+
+# null
+#: 0378
+msgid "Carrier Type"
+msgstr ""
+
+# null
+#: 0378@definition
+msgid "Table of codes that identify a type of carrier.  Because the geometry can be different, the carrier type should, if possible, express the number of positions in the carrier.  The definition assumes hierarchical nesting using the following phrases: container is located in a carrier, carrier is located in a tray.  No suggested values."
+msgstr ""
+
+# null
+#: 0379
+msgid "Tray Type"
+msgstr ""
+
+# null
+#: 0379@definition
+msgid "Table of codes that identify a type of tray.  Because the geometry can be different, the tray type should, if possible, express the number of positions in the tray.  The definition assumes hierarchical nesting using the following phrases: container is located in a carrier, carrier is located in a tray.  No suggested values."
+msgstr ""
+
+# null
+#: 0380
+msgid "Separator Type"
+msgstr ""
+
+# null
+#: 0380@definition
+msgid "Table of codes that identify a type of separator being used (e.g., a gel separator in a container - not to be confused with the communication separators).  It is recommended the first table entry be \"NO\" meaning \"No Separator\".  No suggested values."
+msgstr ""
+
+# null
+#: 0381
+msgid "Cap Type"
+msgstr ""
+
+# null
+#: 0381@definition
+msgid "Table of codes that identify a type of cap that is to be used with a container for decapping, piercing or other mechanisms.  No suggested values."
+msgstr ""
+
+# null
+#: 0382
+msgid "Drug Interference"
+msgstr ""
+
+# null
+#: 0382@definition
+msgid "Table of codes that identify a drug interference  associated with a specimen.  No suggested values."
+msgstr ""
+
+# null
+#: 0383
+msgid "Substance Status"
+msgstr ""
+
+# null
+#: 0383@definition
+msgid "HL7-defined table of codes identifying the status of the inventoried item.  The status indicates the current status of the substance."
+msgstr ""
+
+# null
+#: 0384
+msgid "Substance Type"
+msgstr ""
+
+# null
+#: 0384@definition
+msgid "HL7-defined table of codes identifying the type of substance."
+msgstr ""
+
+# null
+#: 0385
+msgid "Manufacturer Identifier"
+msgstr ""
+
+# null
+#: 0385@definition
+msgid "Table of codes that identify a manufacturer of a substance.  Relevant external code systems may be used, e.g., HIBCC Manufacturers Labeler ID Code (LIC), UPC, NDC, etc.  No suggested values."
+msgstr ""
+
+# null
+#: 0386
+msgid "Supplier Identifier"
+msgstr ""
+
+# null
+#: 0386@definition
+msgid "Table of codes that identify a supplier of a substance.  No suggested values."
+msgstr ""
+
+# null
+#: 0387
+msgid "Command Response"
+msgstr ""
+
+# null
+#: 0387@definition
+msgid "Table of codes identifying the response of the previously issued command."
+msgstr ""
+
+# null
+#: 0388
+msgid "Processing Type"
+msgstr ""
+
+# null
+#: 0388@definition
+msgid "HL7-defined table of codes identifying the processing type that applies to the test code.  If this attribute is omitted, then regular production is the default."
+msgstr ""
+
+# null
+#: 0389
+msgid "Analyte Repeat Status"
+msgstr ""
+
+# null
+#: 0389@definition
+msgid "HL7-defined table of codes identifying the repeat status for the analyte/result (e.g. original, rerun, repeat, reflex).  The following are assumptions regarding the table values: Repeated without dilution — performed usually to confirm correctness of results (e.g., in case of results flagged as \"Panic\" or mechanical failures).  Repeated with dilution — performed usually in the case the original result exceeded the measurement range (technical limits).  Reflex test — this test is performed as the consequence of rules triggered based on other test result(s)."
+msgstr ""
+
+# null
+#: 0391
+msgid "Segment Group"
+msgstr ""
+
+# null
+#: 0391@definition
+msgid "HL7-defined table of codes specifying the optional segment groups which are to be included in a response."
+msgstr ""
+
+# null
+#: 0392
+msgid "Match Reason"
+msgstr ""
+
+# null
+#: 0392@definition
+msgid "Table of codes identifying what search components (e.g., name, birthdate, social security number) of the record returned matched the original query where the responding system does not assign numeric match weights or confidence levels.  It provides a method for passing a descriptive indication of the reason a particular record was found."
+msgstr ""
+
+# null
+#: 0393
+msgid "Match Algorithms"
+msgstr ""
+
+# null
+#: 0393@definition
+msgid "Table of codes identifying the name or identity of the specific search algorithm to which the RCP-5 Search Confidence Threshold and the QRI-1 Candidate Confidence refer."
+msgstr ""
+
+# null
+#: 0394
+msgid "Response Modality"
+msgstr ""
+
+# null
+#: 0394@definition
+msgid "HL7-defined table of codes identifying the timing and grouping of the response message(s)."
+msgstr ""
+
+# null
+#: 0395
+msgid "Modify Indicator"
+msgstr ""
+
+# null
+#: 0395@definition
+msgid "HL7-defined table of codes identifying whether the subscription is new or is being modified."
+msgstr ""
+
+# null
+#: 0396
+msgid "Coding System"
+msgstr ""
+
+# null
+#: 0396@definition
+msgid "HL7-defined table of specifying the coding system.  This table is maintained outside of the published Version 2 standards; the content is not listed here; the content is maintained outside of the Version 2 Product Family maintenance process.  For the list of codes in the table, see the HL7 Webpage rendering, at http://www.hl7.org/Special/committees/vocab/table_0396/index.cfm."
+msgstr ""
+
+# null
+#: 0397
+msgid "Sequencing"
+msgstr ""
+
+# null
+#: 0397@definition
+msgid "HL7-defined table of codes identifying how the field or parameter will be sorted and, if sorted, whether the sort will be case sensitive (the default) or not."
+msgstr ""
+
+# null
+#: 0398
+msgid "Continuation Style Code"
+msgstr ""
+
+# null
+#: 0398@definition
+msgid "HL7-defined table of codes identifying whether it is a fragmented message or part of an interactive continuation message."
+msgstr ""
+
+# null
+#: 0399
+msgid "Country Code"
+msgstr ""
+
+# null
+#: 0399@definition
+msgid "Table of codes that identifies a country of origin for a message.  It will be used primarily to specify default elements, such as currency denominations. The values to be used are those of ISO 3166. The ISO 3166 table has three separate forms of the country code: HL7 specifies that the 3-character (alphabetic) form be used for the country code."
+msgstr ""
+
+# null
+#: 0401
+msgid "Government Reimbursement Program"
+msgstr ""
+
+# null
+#: 0401@definition
+msgid "Table of codes which specify codes that indicate an agency that the practitioner is authorized to bill for medical services.  Existing codes only for use in the United States."
+msgstr ""
+
+# null
+#: 0402
+msgid "School Type"
+msgstr ""
+
+# null
+#: 0402@definition
+msgid "Table of codes which specify a categorization of an academic institution that grants a degree to a Staff Member."
+msgstr ""
+
+# null
+#: 0403
+msgid "Language Ability"
+msgstr ""
+
+# null
+#: 0403@definition
+msgid "Table of codes which specify codes that indicate the ability that a Staff Member possesses with respect to the language."
+msgstr ""
+
+# null
+#: 0404
+msgid "Language Proficiency"
+msgstr ""
+
+# null
+#: 0404@definition
+msgid "HL7-defined table of codes which specify the level of knowledge a person possesses with respect to a language ability identified."
+msgstr ""
+
+# null
+#: 0405
+msgid "Organization Unit"
+msgstr ""
+
+# null
+#: 0405@definition
+msgid "Table of codes which specify the hierarchical components of an organization unit, as defined by the institution.  No suggested values."
+msgstr ""
+
+# null
+#: 0406
+msgid "Participant Organization Unit Type"
+msgstr ""
+
+# null
+#: 0406@definition
+msgid "HL7-defined table of codes that specify the environment in which the provider acts in the role associated with the provider type, and inludes codes for venues outside of formal organized healthcare settings, such as Home. The provider environment is not the specialty for the provider."
+msgstr ""
+
+# null
+#: 0409
+msgid "Application Change Type"
+msgstr ""
+
+# null
+#: 0409@definition
+msgid "HL7-defined table of codes that specify a type of change being requested (if NMR query) or announced (if NMD unsolicited update)."
+msgstr ""
+
+# null
+#: 0411
+msgid "Supplemental Service Information Values"
+msgstr ""
+
+# null
+#: 0411@definition
+msgid "Table of codes that specify supplemental service information sent between a placer system and a filler system for the universal procedure code reported in OBR-4 Universal Service ID. This specifies ordering information detail that is not available in other specific tables for fields in the OBR segment.  These might be details such as whether a study is to be done on the right or left, for example, where the study is of the arm and the order master file does not distinguish right from left, or whether a study is to be done with or without contrast (when the order master file does not make such distinctions)."
+msgstr ""
+
+# null
+#: 0412
+msgid "Category Identifier"
+msgstr ""
+
+# null
+#: 0412@definition
+msgid "Table of codes that specify a category name (term given to a group of service items for the purpose of classification). Examples: Laboratory, Pharmacy, Diagnostic Imaging, etc.  No suggested values."
+msgstr ""
+
+# null
+#: 0413
+msgid "Consent Identifier"
+msgstr ""
+
+# null
+#: 0413@definition
+msgid "Table of codes that provide an identifier for the consent specified for a service item.  No suggested values."
+msgstr ""
+
+# null
+#: 0414
+msgid "Units of Time"
+msgstr ""
+
+# null
+#: 0414@definition
+msgid "Table of codes that specify a unit of time.  No suggested values."
+msgstr ""
+
+# null
+#: 0415
+msgid "Transfer Type"
+msgstr ""
+
+# null
+#: 0415@definition
+msgid "HL7-defined table of codes that specify a type of hospital receiving a transfer patient, which affects how a facility is reimbursed under diagnosis related group (DRG's), for example, exempt or non-exempt."
+msgstr ""
+
+# null
+#: 0416
+msgid "Procedure DRG Type"
+msgstr ""
+
+# null
+#: 0416@definition
+msgid "HL7-defined table of codes that specify a procedure's priority ranking relative to its DRG."
+msgstr ""
+
+# null
+#: 0417
+msgid "Tissue Type Code"
+msgstr ""
+
+# null
+#: 0417@definition
+msgid "HL7-defined table of codes that specify"
+msgstr ""
+
+# null
+#: 0418
+msgid "Procedure Priority"
+msgstr ""
+
+# null
+#: 0418@definition
+msgid "HL7-defined table of codes specifying a number that identifies the significance or priority of the procedure code."
+msgstr ""
+
+# null
+#: 0421
+msgid "Severity of Illness Code"
+msgstr ""
+
+# null
+#: 0421@definition
+msgid "Table of codes specifying the severity ranking of a patient's illness."
+msgstr ""
+
+# null
+#: 0422
+msgid "Triage Code"
+msgstr ""
+
+# null
+#: 0422@definition
+msgid "Table of codes specifying a patient's prioritization within the context of this abstract."
+msgstr ""
+
+# null
+#: 0423
+msgid "Case Category Code"
+msgstr ""
+
+# null
+#: 0423@definition
+msgid "Table of codes specifying the reason a non-urgent patient presents to the emergency room for treatment instead of a clinic or physican office."
+msgstr ""
+
+# null
+#: 0424
+msgid "Gestation Category Code"
+msgstr ""
+
+# null
+#: 0424@definition
+msgid "Table of codes specifying the status of the birth in relation to the gestation"
+msgstr ""
+
+# null
+#: 0425
+msgid "Newborn Code"
+msgstr ""
+
+# null
+#: 0425@definition
+msgid "Table of codes specifying whether the baby was born in or out of the facility."
+msgstr ""
+
+# null
+#: 0426
+msgid "Blood Product Code"
+msgstr ""
+
+# null
+#: 0426@definition
+msgid "Table of codes specifying the blood product code."
+msgstr ""
+
+# null
+#: 0427
+msgid "Risk Management Incident Code"
+msgstr ""
+
+# null
+#: 0427@definition
+msgid "Table of codes specifying the incident that occurred during a patient's stay."
+msgstr ""
+
+# null
+#: 0428
+msgid "Incident Type Code"
+msgstr ""
+
+# null
+#: 0428@definition
+msgid "Table of codes specifying a classification of the incident type."
+msgstr ""
+
+# null
+#: 0429
+msgid "Production Class Code"
+msgstr ""
+
+# null
+#: 0429@definition
+msgid "Table of codes specifying the code and/or text indicating the primary use for which the living subject was bred or grown."
+msgstr ""
+
+# null
+#: 0430
+msgid "Mode of Arrival Code"
+msgstr ""
+
+# null
+#: 0430@definition
+msgid "Table of codes specifying how the patient was brought to the healthcare facility."
+msgstr ""
+
+# null
+#: 0431
+msgid "Recreational Drug Use Code"
+msgstr ""
+
+# null
+#: 0431@definition
+msgid "Table of codes specifying what recreational drugs the patient uses."
+msgstr ""
+
+# null
+#: 0432
+msgid "Admission Level of Care Code"
+msgstr ""
+
+# null
+#: 0432@definition
+msgid "Table of codes specifying the acuity level assigned to the patient at the time of admission."
+msgstr ""
+
+# null
+#: 0433
+msgid "Precaution Code"
+msgstr ""
+
+# null
+#: 0433@definition
+msgid "Table of codes specifying non-clincal precautions that need to be taken with the patient."
+msgstr ""
+
+# null
+#: 0434
+msgid "Patient Condition Code"
+msgstr ""
+
+# null
+#: 0434@definition
+msgid "Table of codes specifying the patient's current medical condition for the purpose of communicating to non-medical outside parties, e.g. family, employer, religious minister, media, etc."
+msgstr ""
+
+# null
+#: 0435
+msgid "Advance Directive Code"
+msgstr ""
+
+# null
+#: 0435@definition
+msgid "Table of codes specifying the patient's instructions to the healthcare facility."
+msgstr ""
+
+# null
+#: 0436
+msgid "Sensitivity to Causative Agent Code"
+msgstr ""
+
+# null
+#: 0436@definition
+msgid "Table of codes specifying the reason the patient should not be exposed to a substance."
+msgstr ""
+
+# null
+#: 0437
+msgid "Alert Device Code"
+msgstr ""
+
+# null
+#: 0437@definition
+msgid "Table of codes specifying any type of allergy alert device the patient may be carrying or wearing."
+msgstr ""
+
+# null
+#: 0438
+msgid "Allergy Clinical Status"
+msgstr ""
+
+# null
+#: 0438@definition
+msgid "Table of codes specifying the verification status for the allergy."
+msgstr ""
+
+# null
+#: 0440
+msgid "Data Types"
+msgstr ""
+
+# null
+#: 0440@definition
+msgid "HL7-defined table of codes specifying the data type."
+msgstr ""
+
+# null
+#: 0441
+msgid "Immunization Registry Status"
+msgstr ""
+
+# null
+#: 0441@definition
+msgid "Table of codes specifying the immunization registry status of the patient."
+msgstr ""
+
+# null
+#: 0442
+msgid "Location Service Code"
+msgstr ""
+
+# null
+#: 0442@definition
+msgid "Table of codes specifying the types of services provided by the location."
+msgstr ""
+
+# null
+#: 0443
+msgid "Provider Role"
+msgstr ""
+
+# null
+#: 0443@definition
+msgid "Table of codes specifying the functional involvement with the activity being transmitted (e.g., Case Manager, Evaluator, Transcriber, Nurse Care Practitioner, Midwife, Physician Assistant, etc.)."
+msgstr ""
+
+# null
+#: 0444
+msgid "Name Assembly Order"
+msgstr ""
+
+# null
+#: 0444@definition
+msgid "HL7-defined table of codes specifying the preferred display order of the components of this person name."
+msgstr ""
+
+# null
+#: 0445
+msgid "Identity Reliability Code"
+msgstr ""
+
+# null
+#: 0445@definition
+msgid "Table of codes specifying the reliability of patient/person identifying data transmitted via a transaction."
+msgstr ""
+
+# null
+#: 0446
+msgid "Species Code"
+msgstr ""
+
+# null
+#: 0446@definition
+msgid "Table of codes specifying the species of living organism.  No suggested values."
+msgstr ""
+
+# null
+#: 0447
+msgid "Breed Code"
+msgstr ""
+
+# null
+#: 0447@definition
+msgid "Table of codes specifying the specific breed of animal.  No suggested values."
+msgstr ""
+
+# null
+#: 0448
+msgid "Name Context"
+msgstr ""
+
+# null
+#: 0448@definition
+msgid "Table of codes specifying the context in which a name is used.  No suggested values."
+msgstr ""
+
+# null
+#: 0449
+msgid "Conformance statements"
+msgstr ""
+
+# null
+#: 0449@definition
+msgid "HL7-defined table of reasons a specimen may be rejected for a specified observation/result/analysis.  Used in Version 2 messaging in the SPM segment."
+msgstr ""
+
+# null
+#: 0450
+msgid "Event Type"
+msgstr ""
+
+# null
+#: 0450@definition
+msgid "HL7-defined table of codes specifying the type of event of the message."
+msgstr ""
+
+# null
+#: 0451
+msgid "Substance Identifier"
+msgstr ""
+
+# null
+#: 0451@definition
+msgid "Table of codes specifying the substance that is in inventory.  No suggested values."
+msgstr ""
+
+# null
+#: 0452
+msgid "Health Care Provider Type Code"
+msgstr ""
+
+# null
+#: 0452@definition
+msgid "Table of codes specifying the major grouping of the service or occupation of the practitioner at a specific organization unit.   In the US, it is suggested to use ANSI ASC X12 Health Care Provider Taxonomy, Level 1 - Type"
+msgstr ""
+
+# null
+#: 0453
+msgid "Health Care Provider Classification"
+msgstr ""
+
+# null
+#: 0453@definition
+msgid "Table of codes specifying the more specific service or occupation within the healthcare provider type of the practitioner at a specific organization unit. Health Care Provider ClassificationIn the US, it is suggested to use ANSI ASC X12 Health Care Provider Taxonomy, Level 2 - Classification"
+msgstr ""
+
+# null
+#: 0454
+msgid "Health Care Provider Area of Specialization"
+msgstr ""
+
+# null
+#: 0454@definition
+msgid "Table of codes specifying the segment of the population that a health care provider chooses to service, a specific medical service, a specialization in treating a specific disease, or any other descriptive characteristic about the provider’s practice relating to the services rendered of the practitioner at a specific organization unit.Health Care Provider Area of Specialization.  In the US it is suggested to use ANSI ASC X12 Health Care Provider Taxonomy, Level 2 - Classification."
+msgstr ""
+
+# null
+#: 0455
+msgid "Type of Bill Code"
+msgstr ""
+
+# null
+#: 0455@definition
+msgid "Table of codes specifying the specific type of bill with digit 1 showing type of facility, digit 2 showing bill classification and digit 3 showing frequency.  No suggested values."
+msgstr ""
+
+# null
+#: 0456
+msgid "Revenue code"
+msgstr ""
+
+# null
+#: 0456@definition
+msgid "Externally defined table of codes specifying a service line revenue code.  These are claim codes indicating the identifying number for the product or service provided.  In the US, NUBC codes generally used, see code system 2.16.840.1.113883.6.301.3; more information may be found at  http://www.nubc.org/become.html. The UB-04 Data Specifications Manual with the codes is available by subscription from NUBC at http://www.nubc.org/become.html, UB form locater 42."
+msgstr ""
+
+# null
+#: 0457
+msgid "Overall Claim Disposition Code"
+msgstr ""
+
+# null
+#: 0457@definition
+msgid "Table of codes specifying the final status of the claim."
+msgstr ""
+
+# null
+#: 0458
+msgid "OCE Edit Code"
+msgstr ""
+
+# null
+#: 0458@definition
+msgid "Table of codes that specify the edits that result from processing the HCPCS/CPT procedures for a record after evaluating all the codes, revenue codes, and modifiers.  The codes listed as examples are not an exhaustive or current list, refer to OPPS Final Rule.  OCE (Outpatient Code Editor) edits also exist at the pre-procedure level.  This field is defined by CMS or other regulatory agencies."
+msgstr ""
+
+# null
+#: 0459
+msgid "Reimbursement Action Code"
+msgstr ""
+
+# null
+#: 0459@definition
+msgid "Table of codes specifying the action to be taken during reimbursement calculations."
+msgstr ""
+
+# null
+#: 0460
+msgid "Denial or Rejection Code"
+msgstr ""
+
+# null
+#: 0460@definition
+msgid "Table of codes specifying the OCE status of the line item."
+msgstr ""
+
+# null
+#: 0461
+msgid "License Number"
+msgstr ""
+
+# null
+#: 0461@definition
+msgid "Table of codes specifying the license number for the facility.  No suggested values."
+msgstr ""
+
+# null
+#: 0462
+msgid "Location Cost Center"
+msgstr ""
+
+# null
+#: 0462@definition
+msgid "Table of codes specifying the cost center to which this location belongs.  No suggested values."
+msgstr ""
+
+# null
+#: 0463
+msgid "Inventory Number"
+msgstr ""
+
+# null
+#: 0463@definition
+msgid "Table of codes specifying an identifying stock number, if any, which might be used, for example, as a cross reference for materials management.  No suggested values."
+msgstr ""
+
+# null
+#: 0464
+msgid "Facility ID"
+msgstr ""
+
+# null
+#: 0464@definition
+msgid "Table of codes specifying the facility of the institution for which this price (for the preceding CDM entry) is valid.  For use when needing multi-facility pricing. If null, assume all facilities. In a multi-facility environment, the facility associated with this chargeable item may not be the same as the sending or receiving facility identified in the MSH segment. Use only when the price is not the same for all facilities, that is, a null value indicates that this pricing is valid for all facilities.  No suggested values."
+msgstr ""
+
+# null
+#: 0465
+msgid "Name/Address Representation"
+msgstr ""
+
+# null
+#: 0465@definition
+msgid "HL7-defined table of codes specifying an indication of the representation provided by the data item."
+msgstr ""
+
+# null
+#: 0466
+msgid "Ambulatory Payment Classification Code"
+msgstr ""
+
+# null
+#: 0466@definition
+msgid "Table of codes specifying the derived Ambulatory Payment Classification (APC) code."
+msgstr ""
+
+# null
+#: 0467
+msgid "Modifier Edit Code"
+msgstr ""
+
+# null
+#: 0467@definition
+msgid "Table of codes that specify the edits of the modifiers for each line or HCPCS/CPT.  This field is defined by CMS or other regulatory agencies in the US."
+msgstr ""
+
+# null
+#: 0468
+msgid "Payment Adjustment Code"
+msgstr ""
+
+# null
+#: 0468@definition
+msgid "Table of codes specifying any payment adjustment due to drugs or medical devices."
+msgstr ""
+
+# null
+#: 0469
+msgid "Packaging Status Code"
+msgstr ""
+
+# null
+#: 0469@definition
+msgid "Table of codes specifying the packaging status of the service."
+msgstr ""
+
+# null
+#: 0470
+msgid "Reimbursement Type Code"
+msgstr ""
+
+# null
+#: 0470@definition
+msgid "Table of codes specifying the fee schedule reimbursement type applied to the line item."
+msgstr ""
+
+# null
+#: 0471
+msgid "Query Name"
+msgstr ""
+
+# null
+#: 0471@definition
+msgid "Table of codes specifying the name of the query.  No suggested values."
+msgstr ""
+
+# null
+#: 0472
+msgid "TQ Conjunction ID"
+msgstr ""
+
+# null
+#: 0472@definition
+msgid "HL7-defined table of codes specifying that a second timing specification is to follow using the repeat delimiter."
+msgstr ""
+
+# null
+#: 0473
+msgid "Formulary Status"
+msgstr ""
+
+# null
+#: 0473@definition
+msgid "Table of codes specifying whether or not the service (pharmaceutical) is in the formulary."
+msgstr ""
+
+# null
+#: 0474
+msgid "Practitioner Organization Unit Type"
+msgstr ""
+
+# null
+#: 0474@definition
+msgid "Table of codes specifying the classification of the organization unit."
+msgstr ""
+
+# null
+#: 0475
+msgid "Charge Type Reason"
+msgstr ""
+
+# null
+#: 0475@definition
+msgid "Table of codes specifying the choice of, and providing the clinical rationale for, a selected charge type."
+msgstr ""
+
+# null
+#: 0476
+msgid "Medically Necessary Duplicate Procedure Reason"
+msgstr ""
+
+# null
+#: 0476@definition
+msgid "Table of codes specifying the reason the procedure code found in OBR-44 Procedure Code is a duplicate of one ordered/charged previously for the same patient within the same date of service and has been determined to be medically necessary.  No suggested values."
+msgstr ""
+
+# null
+#: 0477
+msgid "Controlled Substance Schedule"
+msgstr ""
+
+# null
+#: 0477@definition
+msgid "Table of codes specifying the class of the drug or other substance if its usage is controlled by legislation.  In the USA, such legislation includes the federal Controlled Substance Act (CSA) or a State Uniform Controlled Substance Act. Values are drawn from the Pharmacy Law Digest July 1988.  Other countries should create their own versions of this table.  No suggested values."
+msgstr ""
+
+# null
+#: 0478
+msgid "Formulary Status"
+msgstr ""
+
+# null
+#: 0478@definition
+msgid "HL7-defined table of codes specifying whether or not the pharmaceutical substance is part of the local formulary."
+msgstr ""
+
+# null
+#: 0479
+msgid "Pharmaceutical Substances"
+msgstr ""
+
+# null
+#: 0479@definition
+msgid "Table of codes specifying the medical substance or treatment that has been ordered to be given to the patient, as encoded by the pharmacy or treatment supplier.  No suggested values."
+msgstr ""
+
+# null
+#: 0480
+msgid "Pharmacy Order Types"
+msgstr ""
+
+# null
+#: 0480@definition
+msgid "HL7-defined table of codes specifying the general category of pharmacy order which may be used to determine the processing path the order will take."
+msgstr ""
+
+# null
+#: 0482
+msgid "Order Type"
+msgstr ""
+
+# null
+#: 0482@definition
+msgid "HL7-defined table of codes specifying whether the order is to be executed in an inpatient setting or an outpatient setting."
+msgstr ""
+
+# null
+#: 0483
+msgid "Authorization Mode"
+msgstr ""
+
+# null
+#: 0483@definition
+msgid "HL7-defined table of codes of forms of authorization a recorder may receive from the responsible practitioner to create or change an order."
+msgstr ""
+
+# null
+#: 0484
+msgid "Dispense Type"
+msgstr ""
+
+# null
+#: 0484@definition
+msgid "Table of codes specifying the type of dispensing event that occurred."
+msgstr ""
+
+# null
+#: 0485
+msgid "Extended Priority Codes"
+msgstr ""
+
+# null
+#: 0485@definition
+msgid "Table of codes describing the urgency of a request carried in an order. See the Comment/Usage Note in the table below, as the table contains both precoordinated codes that may be used in an HL7 field or component and also explanatory patterns illustrating the syntax used to construct expressions using the codes and other modifiers."
+msgstr ""
+
+# null
+#: 0487
+msgid "Specimen Type"
+msgstr ""
+
+# null
+#: 0487@definition
+msgid "HL7-defined table of codes that describe the precise nature of an entity that may be used as the source material for an observation.  This is one of two code systems that are used instead of table 0070 (code system 2.16.840.1.113883.18.28) which conflated specimen types and specimen collection methods."
+msgstr ""
+
+# null
+#: 0488
+msgid "Specimen Collection Method"
+msgstr ""
+
+# null
+#: 0488@definition
+msgid "HL7-defined table of codes specifying the specimen collection method.   Used in Version 2 messaging in the SPM segment."
+msgstr ""
+
+# null
+#: 0489
+msgid "Risk Codes"
+msgstr ""
+
+# null
+#: 0489@definition
+msgid "Table of codes specifying any known or suspected specimen hazards, e.g., exceptionally infectious agent or blood from a hepatitis patient."
+msgstr ""
+
+# null
+#: 0490
+msgid "Specimen Reject Reason"
+msgstr ""
+
+# null
+#: 0490@definition
+msgid "HL7-defined table of codes specifying the reasons a specimen may be rejected for a specified observation/result/analysis."
+msgstr ""
+
+# null
+#: 0491
+msgid "Specimen Quality"
+msgstr ""
+
+# null
+#: 0491@definition
+msgid "Table of codes specifying the degree or grade of excellence of the specimen at receipt."
+msgstr ""
+
+# null
+#: 0492
+msgid "Specimen Appropriateness"
+msgstr ""
+
+# null
+#: 0492@definition
+msgid "Table of codes specifying the suitability of the specimen for the particular planned use as determined by the filler."
+msgstr ""
+
+# null
+#: 0493
+msgid "Specimen Condition"
+msgstr ""
+
+# null
+#: 0493@definition
+msgid "Table of codes specifying a mode or state of being that describes the nature of the specimen."
+msgstr ""
+
+# null
+#: 0494
+msgid "Specimen Child Role"
+msgstr ""
+
+# null
+#: 0494@definition
+msgid "HL7-defined table of codes specifying for child specimens the relationship between this specimen and the parent specimen."
+msgstr ""
+
+# null
+#: 0495
+msgid "Body Site Modifier"
+msgstr ""
+
+# null
+#: 0495@definition
+msgid "HL7-defined table of codes specifying the modifier for the body site."
+msgstr ""
+
+# null
+#: 0496
+msgid "Consent Type"
+msgstr ""
+
+# null
+#: 0496@definition
+msgid "Table of codes specifying to what the subject is consenting, i.e. what type of service, surgical procedure, information access/release or other event."
+msgstr ""
+
+# null
+#: 0497
+msgid "Consent Mode"
+msgstr ""
+
+# null
+#: 0497@definition
+msgid "HL7-defined table of codes specifying the method in which a subject provides consent."
+msgstr ""
+
+# null
+#: 0498
+msgid "Consent Status"
+msgstr ""
+
+# null
+#: 0498@definition
+msgid "HL7-defined table of codes specifying whether the consent has been sought and granted."
+msgstr ""
+
+# null
+#: 0499
+msgid "Consent Bypass Reason"
+msgstr ""
+
+# null
+#: 0499@definition
+msgid "Table of codes specifying the reason the subject's consent was not sought."
+msgstr ""
+
+# null
+#: 0500
+msgid "Consent Disclosure Level"
+msgstr ""
+
+# null
+#: 0500@definition
+msgid "HL7-defined table of codes used to specify how much information was disclosed to the subject as part of the informed consent process."
+msgstr ""
+
+# null
+#: 0501
+msgid "Consent Non-Disclosure Reason"
+msgstr ""
+
+# null
+#: 0501@definition
+msgid "Table of codes used to specify a reason the subject did not receive full disclosure."
+msgstr ""
+
+# null
+#: 0502
+msgid "Non-Subject Consenter Reason"
+msgstr ""
+
+# null
+#: 0502@definition
+msgid "HL7-defined table of codes used to specify a reason consent was granted by a person other than the subject of the consent."
+msgstr ""
+
+# null
+#: 0503
+msgid "Sequence/Results Flag"
+msgstr ""
+
+# null
+#: 0503@definition
+msgid "HL7-defined table of codes used to specify the sequencing relationship between the current service request and the related service request(s) specified in this TQ2 segment."
+msgstr ""
+
+# null
+#: 0504
+msgid "Sequence Condition Code"
+msgstr ""
+
+# null
+#: 0504@definition
+msgid "HL7-defined table of codes used to specify the relationship between the start/end of the related service request(s) (from TQ2-3, TQ2-4 or TQ2-5) and the current service request from ORC-2, 3 or 4."
+msgstr ""
+
+# null
+#: 0505
+msgid "Cyclic Entry/Exit Indicator"
+msgstr ""
+
+# null
+#: 0505@definition
+msgid "HL7-defined table of codes used to specify if this service request is the first or last service request in a cyclic series of service requests."
+msgstr ""
+
+# null
+#: 0506
+msgid "Service Request Relationship"
+msgstr ""
+
+# null
+#: 0506@definition
+msgid "HL7-defined table of codes used to specify an additional or alternate relationship between this service request and other service requests."
+msgstr ""
+
+# null
+#: 0507
+msgid "Observation Result Handling"
+msgstr ""
+
+# null
+#: 0507@definition
+msgid "Table of codes regarding the handling of a result.  For example, an order may specify that the result (e.g., an x-ray film) should be given to the patient for return to the requestor."
+msgstr ""
+
+# null
+#: 0508
+msgid "Blood Product Processing Requirements"
+msgstr ""
+
+# null
+#: 0508@definition
+msgid "Table of codes used to specify additional information about the blood component class associated with the Universal Service ID.  The placer of the order can specify any required processing of the blood product that must be completed prior to transfusion to the intended recipient."
+msgstr ""
+
+# null
+#: 0509
+msgid "Indication for Use"
+msgstr ""
+
+# null
+#: 0509@definition
+msgid "Table of codes that specify the reason the blood product was ordered.  No suggested values."
+msgstr ""
+
+# null
+#: 0510
+msgid "Blood Product Dispense Status"
+msgstr ""
+
+# null
+#: 0510@definition
+msgid "HL7-defined table of codes used to specify the current status of the specified blood product as indicated by the filler or placer.  For example, the first status change of a product that may trigger a Blood Product Dispense Status Message occurs when it first becomes linked to a patient and is ready to dispense. The placer system may use the Blood Product Dispense Status Message to request the transfusion service to dispense the product.  When the blood product is delivered or issued to a patient, the status of the blood product would be changed to indicate that it has now been \"dispensed\"."
+msgstr ""
+
+# null
+#: 0511
+msgid "BP Observation Status Codes Interpretation"
+msgstr ""
+
+# null
+#: 0511@definition
+msgid "HL7-defined table of codes used to specify the interpretation for the blood product observation status codes.  A status is considered preliminary until a blood product has reached a final disposition for the patient. For example, when the product is first cross-matched and a status message is sent, it would be considered preliminary. When the product is dispensed to the patient, that status would also be considered preliminary.  However, once the product is transfused, the status would be considered final."
+msgstr ""
+
+# null
+#: 0512
+msgid "Commercial Product"
+msgstr ""
+
+# null
+#: 0512@definition
+msgid "Table of codes that specify a commercial product.  Examples of commercial products are blood derivatives such as Rh Immune Globulin and Factor VIII concentrate, Leukoreduction filters and blood administration sets.  No suggested values."
+msgstr ""
+
+# null
+#: 0513
+msgid "Blood Product Transfusion/Disposition Status"
+msgstr ""
+
+# null
+#: 0513@definition
+msgid "HL7-defined table of codes used to specify the current status of the specified blood product as indicated by the placer.  For example, the placer may return the blood product to the transfusion service unused because an IV could not be started. The blood component may have been entered, but the line was clogged and could not be used, in which case the component must be wasted. A final status would indicate that the product has actually been \"transfused.\""
+msgstr ""
+
+# null
+#: 0514
+msgid "Transfusion Adverse Reaction"
+msgstr ""
+
+# null
+#: 0514@definition
+msgid "Table of codes used to specify the type of adverse reaction that the recipient of the blood product experienced."
+msgstr ""
+
+# null
+#: 0515
+msgid "Transfusion Interrupted Reason"
+msgstr ""
+
+# null
+#: 0515@definition
+msgid "Table of codes that specify the reason the transfusion of the blood product was interrupted.  No suggested values."
+msgstr ""
+
+# null
+#: 0516
+msgid "Error Severity"
+msgstr ""
+
+# null
+#: 0516@definition
+msgid "HL7-defined table of codes specifying the severity of an application error as reported during acknowledgment of messages. Knowing if something is Error, Warning or Information is intrinsic to how an application handles the content and the information flow."
+msgstr ""
+
+# null
+#: 0517
+msgid "Inform Person Code"
+msgstr ""
+
+# null
+#: 0517@definition
+msgid "Table of codes used to specify who (if anyone) should be informed of the error.  This field may also be used to indicate that a particular person should NOT be informed of the error (e.g. do not inform patient.)"
+msgstr ""
+
+# null
+#: 0518
+msgid "Override Type"
+msgstr ""
+
+# null
+#: 0518@definition
+msgid "Table of codes used to specify what type of override can be used to override the specific error identified."
+msgstr ""
+
+# null
+#: 0519
+msgid "Override Reason"
+msgstr ""
+
+# null
+#: 0519@definition
+msgid "Table of codes that specify the override codes that can be used to override enforcement of the application rule that generated an error.  No suggested values."
+msgstr ""
+
+# null
+#: 0520
+msgid "Message Waiting Priority"
+msgstr ""
+
+# null
+#: 0520@definition
+msgid "HL7-defined table of codes used to specify how important the most important waiting mesasge is.  For example, if there are 3 low priority messages, 1 medium priority message and 1 high priority message, the message waiting priority would be \"high\", because that is the highest priority of any new message waiting."
+msgstr ""
+
+# null
+#: 0521
+msgid "Override Code"
+msgstr ""
+
+# null
+#: 0521@definition
+msgid "Table of codes that specify the reason for the business rule override.  No suggested values."
+msgstr ""
+
+# null
+#: 0523
+msgid "Computation Type"
+msgstr ""
+
+# null
+#: 0523@definition
+msgid "HL7-defined table of codes used to specify if the change is computed as a percent change or as an absolute change."
+msgstr ""
+
+# null
+#: 0524
+msgid "Sequence condition"
+msgstr ""
+
+# null
+#: 0524@definition
+msgid "HL7-defined table of codes that identify whether sequence conditions or a repeating cycle of orders is defined.   This is part of the Order Sequence Definition."
+msgstr ""
+
+# null
+#: 0525
+msgid "Privilege"
+msgstr ""
+
+# null
+#: 0525@definition
+msgid "Table of codes that specify the institutional privilege.  No suggested values."
+msgstr ""
+
+# null
+#: 0526
+msgid "Privilege Class"
+msgstr ""
+
+# null
+#: 0526@definition
+msgid "Table of codes that specify the class category of institutional privilege.  No suggested values."
+msgstr ""
+
+# null
+#: 0527
+msgid "Calendar Alignment"
+msgstr ""
+
+# null
+#: 0527@definition
+msgid "HL7-defined table of codes used to specify an alignment of the repetition to a calendar (e.g., to distinguish every  30 days from \"the 5th of every month\")."
+msgstr ""
+
+# null
+#: 0528
+msgid "Event Related Period"
+msgstr ""
+
+# null
+#: 0528@definition
+msgid "HL7-defined table of codes used to specify a common (periodical) activity of daily living."
+msgstr ""
+
+# null
+#: 0529
+msgid "Precision"
+msgstr ""
+
+# null
+#: 0529@definition
+msgid "HL7-defined table of concepts used to specify the degree of precision of the time stamp.   Table is no longer published as part of the released Standard after version 2.5.1."
+msgstr ""
+
+# null
+#: 0530
+msgid "Organization, Agency, Department"
+msgstr ""
+
+# null
+#: 0530@definition
+msgid "Table of codes used to specify the agency or department that assigned the identifier in component 1."
+msgstr ""
+
+# null
+#: 0531
+msgid "Institution"
+msgstr ""
+
+# null
+#: 0531@definition
+msgid "Table of codes that specify the institution where a staff member is or was active.  No suggested values."
+msgstr ""
+
+# null
+#: 0532
+msgid "Expanded Yes/no Indicator"
+msgstr ""
+
+# null
+#: 0532@definition
+msgid "HL7-defined table of codes used to specify an expansion on the original Yes/No indicator table by including \"flavors of null\".  It is intended to be applied to fields where the response is not limited to \"yes\" or \"no\"."
+msgstr ""
+
+# null
+#: 0533
+msgid "Application Error Code"
+msgstr ""
+
+# null
+#: 0533@definition
+msgid "Table of codes that specify the application specific code identifying the specific error that occurred.  No suggested values."
+msgstr ""
+
+# null
+#: 0534
+msgid "Notify Clergy Code"
+msgstr ""
+
+# null
+#: 0534@definition
+msgid "Table of codes used to specify whether the clergy should be notified."
+msgstr ""
+
+# null
+#: 0535
+msgid "Signature Code"
+msgstr ""
+
+# null
+#: 0535@definition
+msgid "Table of codes that indicate how a patient/subscriber authorization signature is obtained and how it is being retained by a provider."
+msgstr ""
+
+# null
+#: 0536
+msgid "Certificate Status"
+msgstr ""
+
+# null
+#: 0536@definition
+msgid "Table of codes used to specify the status of the certificate held by the health professional."
+msgstr ""
+
+# null
+#: 0537
+msgid "Institution"
+msgstr ""
+
+# null
+#: 0537@definition
+msgid "Table of codes that specify the institution the practitioner began or intends to begin practicing at (e.g., at hospital, at physician organization, at managed care network).  No suggested values."
+msgstr ""
+
+# null
+#: 0538
+msgid "Institution Relationship Type"
+msgstr ""
+
+# null
+#: 0538@definition
+msgid "Table of codes used to specify the relationship the staff person has with the institution for whom he/she provides services."
+msgstr ""
+
+# null
+#: 0539
+msgid "Cost Center Code"
+msgstr ""
+
+# null
+#: 0539@definition
+msgid "Table of codes that specify the organization unit in the General Ledger to which the staff member is currently assigned.  No suggested values."
+msgstr ""
+
+# null
+#: 0540
+msgid "Inactive Reason Code"
+msgstr ""
+
+# null
+#: 0540@definition
+msgid "Table of codes used to specify the reason the staff member is inactive."
+msgstr ""
+
+# null
+#: 0541
+msgid "Specimen Type Modifier"
+msgstr ""
+
+# null
+#: 0541@definition
+msgid "Table of codes that specify the modifying or qualifying description(s) about the specimen type.  No suggested values."
+msgstr ""
+
+# null
+#: 0542
+msgid "Specimen Source Type Modifier"
+msgstr ""
+
+# null
+#: 0542@definition
+msgid "Table of codes that specify the modifying or qualifying description(s) about the specimen source site.  No suggested values."
+msgstr ""
+
+# null
+#: 0543
+msgid "Specimen Collection Site"
+msgstr ""
+
+# null
+#: 0543@definition
+msgid "Table of codes that specify the modifying or qualifying description(s) about the specimen collection site.  This field differs from Specimen Source Site in those cases where the source site must be approached via a particular site (e.g., anatomic location). For example, in the case where a liver biopsy is obtained via a percutaneous needle, the collection site would be the point of entry of the needle. For venous blood collected from the left radial vein, the collection site could be “antecubital fossa”.  No suggested values."
+msgstr ""
+
+# null
+#: 0544
+msgid "Container Condition"
+msgstr ""
+
+# null
+#: 0544@definition
+msgid "HL7-defined table of codes used to specify at each receipt the status of the container in which the specimen is shipped in chain of custody cases where specimens are moved from lab to lab.  If the container is compromised in any way (seal broken, container cracked or leaking, etc.), then this status needs to be recorded for legal reasons."
+msgstr ""
+
+# null
+#: 0545
+msgid "Language Translated To"
+msgstr ""
+
+# null
+#: 0545@definition
+msgid "Table of codes that specify the language to which the consent material must be translated.  Used in the Consent (CON) segment in Version 2 messaging.  Table is no longer published as part of the released Standard after version 2.5.1."
+msgstr ""
+
+# null
+#: 0547
+msgid "Jurisdictional Breadth"
+msgstr ""
+
+# null
+#: 0547@definition
+msgid "Table of codes used to specify the breadth/extent of the jurisdiction where the qualification is valid."
+msgstr ""
+
+# null
+#: 0548
+msgid "Signatory's Relationship to Subject"
+msgstr ""
+
+# null
+#: 0548@definition
+msgid "Table of codes used to specify the relationship of the consenter to the subject."
+msgstr ""
+
+# null
+#: 0549
+msgid "NDC Codes"
+msgstr ""
+
+# null
+#: 0549@definition
+msgid "Table of codes that specify the National Drug Codes (NDC) that are required by the Health Insurance Portability and Accountability Act (HIPAA) for electronic claims for pharmacy charges.  No suggested values."
+msgstr ""
+
+# null
+#: 0550
+msgid "Body Parts"
+msgstr ""
+
+# null
+#: 0550@definition
+msgid "HL7-defined table of codes used to specify the part of the body."
+msgstr ""
+
+# null
+#: 0552
+msgid "Advanced Beneficiary Notice Override Reason"
+msgstr ""
+
+# null
+#: 0552@definition
+msgid "Table of codes that specify the reason the patient did not sign an Advanced Beneficiary Notice.  No suggested values."
+msgstr ""
+
+# null
+#: 0553
+msgid "Invoice Control Code"
+msgstr ""
+
+# null
+#: 0553@definition
+msgid "Table of codes used to specify what invoice action is being performed by this message."
+msgstr ""
+
+# null
+#: 0554
+msgid "Invoice Reason Codes"
+msgstr ""
+
+# null
+#: 0554@definition
+msgid "Table of codes used to specify the reason for an invoice."
+msgstr ""
+
+# null
+#: 0555
+msgid "Invoice Type"
+msgstr ""
+
+# null
+#: 0555@definition
+msgid "Table of codes used to specify the type of invoice."
+msgstr ""
+
+# null
+#: 0556
+msgid "Benefit Group"
+msgstr ""
+
+# null
+#: 0556@definition
+msgid "Table of codes used to specify the benefit group."
+msgstr ""
+
+# null
+#: 0557
+msgid "Payee Type"
+msgstr ""
+
+# null
+#: 0557@definition
+msgid "Table of codes used to specify the type of payee (e.g., organization, person)."
+msgstr ""
+
+# null
+#: 0558
+msgid "Payee Relationship to Invoice"
+msgstr ""
+
+# null
+#: 0558@definition
+msgid "Table of codes used to specify the relationship to the invoice for Person Payee Types."
+msgstr ""
+
+# null
+#: 0559
+msgid "Product/Service Status"
+msgstr ""
+
+# null
+#: 0559@definition
+msgid "Table of codes used to specify the processing status for the Product/Service Code."
+msgstr ""
+
+# null
+#: 0560
+msgid "Quantity Units"
+msgstr ""
+
+# null
+#: 0560@definition
+msgid "Table of codes that specify the adjustment quantity."
+msgstr ""
+
+# null
+#: 0561
+msgid "Product/Services Clarification Codes"
+msgstr ""
+
+# null
+#: 0561@definition
+msgid "Table of codes used to specify the Product/Service Code."
+msgstr ""
+
+# null
+#: 0562
+msgid "Processing Consideration Codes"
+msgstr ""
+
+# null
+#: 0562@definition
+msgid "Table of codes used to specify special processing requested of Payer for this Product/Service Line Item (e.g., hold until paper supporting documentation is received by Payer)."
+msgstr ""
+
+# null
+#: 0564
+msgid "Adjustment Category Code"
+msgstr ""
+
+# null
+#: 0564@definition
+msgid "Table of codes used to specify the category of adjustment and is used to assist in determining which table is used for Adjustment Reason."
+msgstr ""
+
+# null
+#: 0565
+msgid "Provider Adjustment Reason Code"
+msgstr ""
+
+# null
+#: 0565@definition
+msgid "Table of codes used to specify the reason for this adjustment."
+msgstr ""
+
+# null
+#: 0566
+msgid "Blood Unit Type"
+msgstr ""
+
+# null
+#: 0566@definition
+msgid "HL7-defined table of codes used to specify the type of blood unit"
+msgstr ""
+
+# null
+#: 0567
+msgid "Weight Units"
+msgstr ""
+
+# null
+#: 0567@definition
+msgid "Weight Units.  Note this table has been deprecated and is replacaced by table 0929."
+msgstr ""
+
+# null
+#: 0568
+msgid "Volume Units"
+msgstr ""
+
+# null
+#: 0568@definition
+msgid "Volume Units Note this table has been deprecated and is replacaced by table 0930."
+msgstr ""
+
+# null
+#: 0569
+msgid "Adjustment Action"
+msgstr ""
+
+# null
+#: 0569@definition
+msgid "Table of codes used to specify the action requested of a party that receives an adjustment."
+msgstr ""
+
+# null
+#: 0570
+msgid "Payment Method Code"
+msgstr ""
+
+# null
+#: 0570@definition
+msgid "Table of codes used to specify the method for the movement of payment."
+msgstr ""
+
+# null
+#: 0571
+msgid "Invoice Processing Results Status"
+msgstr ""
+
+# null
+#: 0571@definition
+msgid "Table of codes used to specify the processing status for an Invoice Processing Result."
+msgstr ""
+
+# null
+#: 0572
+msgid "Tax status"
+msgstr ""
+
+# null
+#: 0572@definition
+msgid "Table of codes used to specify the tax status of a provider."
+msgstr ""
+
+# null
+#: 0615
+msgid "User Authentication Credential Type Code"
+msgstr ""
+
+# null
+#: 0615@definition
+msgid "HL7-defined table of codes specifying a type of user authentication credential."
+msgstr ""
+
+# null
+#: 0616
+msgid "Address Expiration Reason"
+msgstr ""
+
+# null
+#: 0616@definition
+msgid "Table of codes specifying the reason this address was marked as \"ended\"."
+msgstr ""
+
+# null
+#: 0617
+msgid "Address Usage"
+msgstr ""
+
+# null
+#: 0617@definition
+msgid "HL7-defined table of codes specifying how an address is intended to be used."
+msgstr ""
+
+# null
+#: 0618
+msgid "Protection Code"
+msgstr ""
+
+# null
+#: 0618@definition
+msgid "Table of codes specifying that an address needs to be treated with special care or sensitivity."
+msgstr ""
+
+# null
+#: 0625
+msgid "Item Status Codes"
+msgstr ""
+
+# null
+#: 0625@definition
+msgid "Table of codes specifying the state of an inventory item within the context of an inventory location."
+msgstr ""
+
+# null
+#: 0634
+msgid "Item Importance Codes"
+msgstr ""
+
+# null
+#: 0634@definition
+msgid "Table of codes that denote a level or importance of an inventory item within the context of an inventory location."
+msgstr ""
+
+# null
+#: 0642
+msgid "Reorder Theory Codes"
+msgstr ""
+
+# null
+#: 0642@definition
+msgid "Table of codes specifying the calculation method used to determine the resupply schedule."
+msgstr ""
+
+# null
+#: 0651
+msgid "Labor Calculation Type"
+msgstr ""
+
+# null
+#: 0651@definition
+msgid "Table of codes specifying the method used to calculate employee labor and measure employee productivity."
+msgstr ""
+
+# null
+#: 0653
+msgid "Date Format"
+msgstr ""
+
+# null
+#: 0653@definition
+msgid "Table of codes specifying the date format for a decontamination/sterilization instance."
+msgstr ""
+
+# null
+#: 0657
+msgid "Device Type"
+msgstr ""
+
+# null
+#: 0657@definition
+msgid "Table of codes specifying the kind of device as defined by the manufacturer."
+msgstr ""
+
+# null
+#: 0659
+msgid "Lot Control"
+msgstr ""
+
+# null
+#: 0659@definition
+msgid "Table of codes specifying whether the sterilization load for a device is built in the sub-sterile area adjacent to an Operating Room or the Central Processing Department."
+msgstr ""
+
+# null
+#: 0667
+msgid "Device Data State"
+msgstr ""
+
+# null
+#: 0667@definition
+msgid "Table of codes specifying the state of the data as provided from a device."
+msgstr ""
+
+# null
+#: 0669
+msgid "Load Status"
+msgstr ""
+
+# null
+#: 0669@definition
+msgid "Table of codes specifying the status of the information provided in a device sterilization or decontamination cycle."
+msgstr ""
+
+# null
+#: 0682
+msgid "Device Status"
+msgstr ""
+
+# null
+#: 0682@definition
+msgid "Table of codes specifying the state of a device."
+msgstr ""
+
+# null
+#: 0702
+msgid "Cycle Type"
+msgstr ""
+
+# null
+#: 0702@definition
+msgid "Table of codes specifying the type of cycle that is being executed.  A cycle type is a specific sterilization method used for a specific type of supply item."
+msgstr ""
+
+# null
+#: 0717
+msgid "Access Restriction Value"
+msgstr ""
+
+# null
+#: 0717@definition
+msgid "Table of codes specifying the policies governing the information to which access is controlled."
+msgstr ""
+
+# null
+#: 0719
+msgid "Access Restriction Reason Code"
+msgstr ""
+
+# null
+#: 0719@definition
+msgid "Table of codes specifying the reason for the restricted access.  Note these codes are maintained within HL7, but outside of Version 2."
+msgstr ""
+
+# null
+#: 0725
+msgid "Mood Codes"
+msgstr ""
+
+# null
+#: 0725@definition
+msgid "HL7-defined table of codes specifying the functional state of an order."
+msgstr ""
+
+# null
+#: 0728
+msgid "CCL Value"
+msgstr ""
+
+# null
+#: 0728@definition
+msgid "Table of codes specifying the clinical complexity level (CCL) value for the determined diagnosis related group (DRG) for this diagnosis.  US Realm."
+msgstr ""
+
+# null
+#: 0731
+msgid "DRG Diagnosis Determination Status"
+msgstr ""
+
+# null
+#: 0731@definition
+msgid "HL7-defined table of codes specifying the status of a diagnosis for a diagnosis related group (DRG) determination. US Realm."
+msgstr ""
+
+# null
+#: 0734
+msgid "Grouper Status"
+msgstr ""
+
+# null
+#: 0734@definition
+msgid "Table of codes specifying the status of a grouper in general. US Realm."
+msgstr ""
+
+# null
+#: 0739
+msgid "DRG Status Patient"
+msgstr ""
+
+# null
+#: 0739@definition
+msgid "Table of codes specifying whether the length of stay is normal or respectively shorter or longer than normal."
+msgstr ""
+
+# null
+#: 0742
+msgid "DRG Status Financial Calculation"
+msgstr ""
+
+# null
+#: 0742@definition
+msgid "Table of codes specifying the status of the diagnosis related group (DRG) calculation regarding the financial aspects. US Realm."
+msgstr ""
+
+# null
+#: 0749
+msgid "DRG Grouping Status"
+msgstr ""
+
+# null
+#: 0749@definition
+msgid "Table of codes specifying the status of the use of the gender information for diagnosis related group (DRG) determination. US Realm."
+msgstr ""
+
+# null
+#: 0755
+msgid "Status Weight At Birth"
+msgstr ""
+
+# null
+#: 0755@definition
+msgid "Table of codes specifying the status of the use of the weight at birth for diagnosis related group (DRG) determination.  US Realm."
+msgstr ""
+
+# null
+#: 0757
+msgid "DRG Status Respiration Minutes"
+msgstr ""
+
+# null
+#: 0757@definition
+msgid "Table of codes specifying the status of the use of the respiration minutes information for diagnosis related group (DRG) determination.  US Realm."
+msgstr ""
+
+# null
+#: 0759
+msgid "Status Admission"
+msgstr ""
+
+# null
+#: 0759@definition
+msgid "Table of codes specifying the admission status for the diagnosis related group (DRG) determination. US Realm."
+msgstr ""
+
+# null
+#: 0761
+msgid "DRG Procedure Determination Status"
+msgstr ""
+
+# null
+#: 0761@definition
+msgid "Table of codes specifying the status of the use of this particular procedure for the diagnosis related group (DRG) determination.  US Realm."
+msgstr ""
+
+# null
+#: 0763
+msgid "DRG Procedure Relevance"
+msgstr ""
+
+# null
+#: 0763@definition
+msgid "Table of codes specifying the relevance of this particular procedure for the diagnosis related group (DRG) determination. US Realm."
+msgstr ""
+
+# null
+#: 0771
+msgid "Resource Type or Category"
+msgstr ""
+
+# null
+#: 0771@definition
+msgid "Table of codes specifying a high level categorization of resources.  No suggested values."
+msgstr ""
+
+# null
+#: 0776
+msgid "Item Status"
+msgstr ""
+
+# null
+#: 0776@definition
+msgid "Table of codes specifying the status (useful for reporting and item usage purposes) that applies to an item."
+msgstr ""
+
+# null
+#: 0778
+msgid "Item Type"
+msgstr ""
+
+# null
+#: 0778@definition
+msgid "Table of codes specifying a classification of material items into like groups as defined and utilized within an operating room setting for charting procedures."
+msgstr ""
+
+# null
+#: 0790
+msgid "Approving Regulatory Agency"
+msgstr ""
+
+# null
+#: 0790@definition
+msgid "Table of codes specifying the regulatory agency by which the item has been approved, such as the FDA or AMA."
+msgstr ""
+
+# null
+#: 0793
+msgid "Ruling Act"
+msgstr ""
+
+# null
+#: 0793@definition
+msgid "Table of codes specifying an act containing a rule that the item is legally required to be included in notification reporting."
+msgstr ""
+
+# null
+#: 0806
+msgid "Sterilization Type"
+msgstr ""
+
+# null
+#: 0806@definition
+msgid "Table of codes specifying the type of sterilization used for sterilizing the inventory supply item in the ITM segment."
+msgstr ""
+
+# null
+#: 0809
+msgid "Maintenance Cycle"
+msgstr ""
+
+# null
+#: 0809@definition
+msgid "Table of codes specifying the maintenance cycle used for the inventory supply item, such as the number of times to sharpen after five uses.  No suggested values."
+msgstr ""
+
+# null
+#: 0811
+msgid "Maintenance Type"
+msgstr ""
+
+# null
+#: 0811@definition
+msgid "Table of codes specifying the type of maintenance performed on the inventory supply item.  This is different than the maintenance cycle in the sense that it can describe the number of maintenance cycles that can be performed before disposing of the inventory supply item.  No suggested values."
+msgstr ""
+
+# null
+#: 0818
+msgid "Package"
+msgstr ""
+
+# null
+#: 0818@definition
+msgid "Table of codes specifying the packaging unit in which this inventory supply item can be ordered or issued when purchased from the vendor in the related vendor segment."
+msgstr ""
+
+# null
+#: 0834
+msgid "MIME Types"
+msgstr ""
+
+# null
+#: 0834@definition
+msgid "Table of codes specifying the general type of data."
+msgstr ""
+
+# null
+#: 0836
+msgid "Problem Severity"
+msgstr ""
+
+# null
+#: 0836@definition
+msgid "Table of codes specifying the severity of the problem.  No suggested values."
+msgstr ""
+
+# null
+#: 0838
+msgid "Problem Perspective"
+msgstr ""
+
+# null
+#: 0838@definition
+msgid "Table of codes specifying from whose perspective this problem was identified.  No suggested values."
+msgstr ""
+
+# null
+#: 0865
+msgid "Referral Documentation Completion Status"
+msgstr ""
+
+# null
+#: 0865@definition
+msgid "Table of codes specifying to the receiving provider that the clinical history in the message is incomplete and that more will follow.  No suggested values."
+msgstr ""
+
+# null
+#: 0868
+msgid "Telecommunication Expiration Reason"
+msgstr ""
+
+# null
+#: 0868@definition
+msgid "Table of codes specifying the reason this contact number/email was marked as \"ended\"."
+msgstr ""
+
+# null
+#: 0871
+msgid "Supply Risk Codes"
+msgstr ""
+
+# null
+#: 0871@definition
+msgid "Table of codes specifying any known or suspected hazard associated with this material item."
+msgstr ""
+
+# null
+#: 0879
+msgid "Product/Service Code"
+msgstr ""
+
+# null
+#: 0879@definition
+msgid "Table of codes specifying what service was delivered/received.  No suggested values."
+msgstr ""
+
+# null
+#: 0880
+msgid "Product/Service Code Modifier"
+msgstr ""
+
+# null
+#: 0880@definition
+msgid "Table of codes specifying additional optional modifier(s) for the Product/Service Code (e.g., after hours - evening, after hours - weekend).  No suggested values."
+msgstr ""
+
+# null
+#: 0881
+msgid "Role Executing Physician"
+msgstr ""
+
+# null
+#: 0881@definition
+msgid "Table of codes specifying the account role of the physician, for example, only billing for the professional part, the technical part or both."
+msgstr ""
+
+# null
+#: 0882
+msgid "Medical Role Executing Physician"
+msgstr ""
+
+# null
+#: 0882@definition
+msgid "Table of codes specifying the role of the physician (\"self-employed\" or \"employed\")."
+msgstr ""
+
+# null
+#: 0894
+msgid "Side of body"
+msgstr ""
+
+# null
+#: 0894@definition
+msgid "Table of codes specifying the side of the body (\"left\" or \"right\")."
+msgstr ""
+
+# null
+#: 0895
+msgid "Present On Admission (POA) Indicator"
+msgstr ""
+
+# null
+#: 0895@definition
+msgid "Table of codes specifying the present on admission indicator for this particular diagnosis. US reimbursement formulas for some states and Medicare have mandated that each diagnosis code be flagged as to whether it was present on admission or not."
+msgstr ""
+
+# null
+#: 0904
+msgid "Security Check Scheme"
+msgstr ""
+
+# null
+#: 0904@definition
+msgid "HL7-defined table of codes specifying the scheme for the security check."
+msgstr ""
+
+# null
+#: 0905
+msgid "Shipment Status"
+msgstr ""
+
+# null
+#: 0905@definition
+msgid "HL7-defined table of codes specifying the status of the shipment."
+msgstr ""
+
+# null
+#: 0906
+msgid "ActPriority"
+msgstr ""
+
+# null
+#: 0906@definition
+msgid "HL7-defined table of codes specifying the priority for the shipment."
+msgstr ""
+
+# null
+#: 0907
+msgid "Confidentiality"
+msgstr ""
+
+# null
+#: 0907@definition
+msgid "HL7-defined table of codes specifying the confidentiality for the shipment."
+msgstr ""
+
+# null
+#: 0908
+msgid "Package Type"
+msgstr ""
+
+# null
+#: 0908@definition
+msgid "Table of codes specifying the type of package.  No suggested values."
+msgstr ""
+
+# null
+#: 0909
+msgid "Patient Results Release Categorization Scheme"
+msgstr ""
+
+# null
+#: 0909@definition
+msgid "HL7-defined table of codes specifying the scheme for the patient results release categorization."
+msgstr ""
+
+# null
+#: 0910
+msgid "Acquisition Modality"
+msgstr ""
+
+# null
+#: 0910@definition
+msgid "Table of codes specifying the modality for the acquisition. Suggest using values from DICOM."
+msgstr ""
+
+# null
+#: 0912
+msgid "Participation"
+msgstr ""
+
+# null
+#: 0912@definition
+msgid "HL7-defined table of codes that represent functional involvement of a caregiver or member of a care team with an activity being transmitted (e.g., Case Manager, Evaluator, Transcriber, Nurse Care Practitioner, Midwife, Physician Assistant, etc.)."
+msgstr ""
+
+# null
+#: 0913
+msgid "Monetary Denomination Code"
+msgstr ""
+
+# null
+#: 0913@definition
+msgid "Table of codes specifying the denomination in which the quantity is expressed. The values for the denomination component are the three-character codes specified in  ISO-4217 (1.0.4217 iso4217)."
+msgstr ""
+
+# null
+#: 0914
+msgid "Root Cause"
+msgstr ""
+
+# null
+#: 0914@definition
+msgid "Table of codes specifying the root cause."
+msgstr ""
+
+# null
+#: 0915
+msgid "Process Control Code"
+msgstr ""
+
+# null
+#: 0915@definition
+msgid "Table of codes specifying the process control code.  No suggested values."
+msgstr ""
+
+# null
+#: 0916
+msgid "Relevant Clincial Information"
+msgstr ""
+
+# null
+#: 0916@definition
+msgid "Table of codes specifying additional clinical information about the patient or specimen to report the supporting and/or suspected diagnosis and clinical findings on requests for interpreted diagnostic studies."
+msgstr ""
+
+# null
+#: 0917
+msgid "Bolus Type"
+msgstr ""
+
+# null
+#: 0917@definition
+msgid "HL7-defined table of codes specifying the type of bolus."
+msgstr ""
+
+# null
+#: 0918
+msgid "PCA Type"
+msgstr ""
+
+# null
+#: 0918@definition
+msgid "HL7-defined table of codes specifying the type of PCA."
+msgstr ""
+
+# null
+#: 0919
+msgid "Exclusive Test"
+msgstr ""
+
+# null
+#: 0919@definition
+msgid "HL7-defined table of codes that define if a test should be a specific event with no other tests to be performed with this test, or not, or other special circumstances."
+msgstr ""
+
+# null
+#: 0920
+msgid "Preferred Specimen/Attribute Status"
+msgstr ""
+
+# null
+#: 0920@definition
+msgid "HL7-defined table of codes that indicate whether a Specimen/Attribute is Preferred or Alternate for collection of a particular specimen."
+msgstr ""
+
+# null
+#: 0921
+msgid "Certification Type Code"
+msgstr ""
+
+# null
+#: 0921@definition
+msgid "Table of codes specifying the code for the certification type."
+msgstr ""
+
+# null
+#: 0922
+msgid "Certification Category Code"
+msgstr ""
+
+# null
+#: 0922@definition
+msgid "Table of codes specifying the code for the certification category."
+msgstr ""
+
+# null
+#: 0923
+msgid "Process Interruption"
+msgstr ""
+
+# null
+#: 0923@definition
+msgid "HL7-defined table of codes specifying whether the process was interrrupted and whether the needle had been inserted in the donor's arm prior to the interruption."
+msgstr ""
+
+# null
+#: 0924
+msgid "Cumulative Dosage Limit UoM"
+msgstr ""
+
+# null
+#: 0924@definition
+msgid "Table of codes specifying the unit of measure (UoM) for the cumulative dosage limit."
+msgstr ""
+
+# null
+#: 0925
+msgid "Phlebotomy Issue"
+msgstr ""
+
+# null
+#: 0925@definition
+msgid "HL7-defined table of codes specifying the phlebotomy issue."
+msgstr ""
+
+# null
+#: 0926
+msgid "Phlebotomy Status"
+msgstr ""
+
+# null
+#: 0926@definition
+msgid "HL7-defined table of codes specifying the status of the phlebotomy."
+msgstr ""
+
+# null
+#: 0927
+msgid "Arm Stick"
+msgstr ""
+
+# null
+#: 0927@definition
+msgid "HL7-defined table of codes specifying the arm(s) receiving the stick."
+msgstr ""
+
+# null
+#: 0929
+msgid "Weight Units"
+msgstr ""
+
+# null
+#: 0929@definition
+msgid "HL7-defined table of codes specifying the units of weight."
+msgstr ""
+
+# null
+#: 0930
+msgid "Volume Units"
+msgstr ""
+
+# null
+#: 0930@definition
+msgid "HL7-defined table of codes specifying the units of volume."
+msgstr ""
+
+# null
+#: 0931
+msgid "Temperature Units"
+msgstr ""
+
+# null
+#: 0931@definition
+msgid "HL7-defined table of codes specifying  the units of transport temperature."
+msgstr ""
+
+# null
+#: 0932
+msgid "Donation Duration Units"
+msgstr ""
+
+# null
+#: 0932@definition
+msgid "HL7-defined table of codes specifying the units of donation duration."
+msgstr ""
+
+# null
+#: 0933
+msgid "Intended Procedure Type"
+msgstr ""
+
+# null
+#: 0933@definition
+msgid "HL7-defined table of codes specifying the type of intended procedure."
+msgstr ""
+
+# null
+#: 0934
+msgid "Order Workflow Profile"
+msgstr ""
+
+# null
+#: 0934@definition
+msgid "Table of codes specifying the profile of the order workflow.  No suggested values."
+msgstr ""
+
+# null
+#: 0935
+msgid "Process Interruption Reason"
+msgstr ""
+
+# null
+#: 0935@definition
+msgid "HL7-defined table of codes specifying the reason for the process interruption."
+msgstr ""
+
+# null
+#: 0936
+msgid "Observation Type"
+msgstr ""
+
+# null
+#: 0936@definition
+msgid "HL7-defined table of codes specifying types of observations to enable systems to distinguish between observations sent along with an order, versus observations sent as the result to an order."
+msgstr ""
+
+# null
+#: 0937
+msgid "Observation Sub-Type"
+msgstr ""
+
+# null
+#: 0937@definition
+msgid "HL7-defined table of codes specifying the observation sub-type."
+msgstr ""
+
+# null
+#: 0938
+msgid "Collection Event/Process Step Limit"
+msgstr ""
+
+# null
+#: 0938@definition
+msgid "HL7-defined table of codes specifying the limit for the collection event or process step."
+msgstr ""
+
+# null
+#: 0939
+msgid "Communication Location"
+msgstr ""
+
+# null
+#: 0939@definition
+msgid "HL7-defined table of codes specifying the communication location."
+msgstr ""
+
+# null
+#: 0940
+msgid "Limitation Type Codes"
+msgstr ""
+
+# null
+#: 0940@definition
+msgid "HL7-defined table of codes specifying the type of limitation."
+msgstr ""
+
+# null
+#: 0941
+msgid "Procedure Code"
+msgstr ""
+
+# null
+#: 0941@definition
+msgid "Table of codes specifying procedure codes that may impact payer coverage requirements, for example procedure code 1234 is not covered by a payer ABCD or may be covered in conjunction with a specific diagnosis code which can be identifeid in DPS-1 Diagnosis Code. The procedure codes should be drawn from appropriate externally defined procedure codes, for example in the US Realm these include CPT-4 codes defined by the American Medical Association and ICD codes published by CMS.  No suggested values."
+msgstr ""
+
+# null
+#: 0942
+msgid "Equipment State Indicator Type Code"
+msgstr ""
+
+# null
+#: 0942@definition
+msgid "HL7-defined table of codes that specify the type of measurement of the state of an automated laboratory instrument."
+msgstr ""
+
+# null
+#: 0943
+msgid "Transport Destination"
+msgstr ""
+
+# null
+#: 0943@definition
+msgid "Table of codes that identify the destination for transport of a specific container.  No suggested values."
+msgstr ""
+
+# null
+#: 0944
+msgid "Transport Route"
+msgstr ""
+
+# null
+#: 0944@definition
+msgid "Table of codes that identify the route for transport of a specific container.    No suggested values."
+msgstr ""
+
+# null
+#: 0945
+msgid "Auto-Dilution Type"
+msgstr ""
+
+# null
+#: 0945@definition
+msgid "Vendor-defined codes of the pre‑configured dilution to be applied on the instrument, which can be used instead of a numeric declaration."
+msgstr ""
+
+# null
+#: 0946
+msgid "Supplier Type"
+msgstr ""
+
+# null
+#: 0946@definition
+msgid "Table of codes specifying the type of supplier that will distribute the supply items associated to a contract number."
+msgstr ""
+
+# null
+#: 0947
+msgid "Class of Trade"
+msgstr ""
+
+# null
+#: 0947@definition
+msgid "Table of codes specifying the purchasing channel with which the contract is associated  such as Hospital, Retail, etc.  No suggested values."
+msgstr ""
+
+# null
+#: 0948
+msgid "Relationship Type"
+msgstr ""
+
+# null
+#: 0948@definition
+msgid "HL7-defined table of codes specifying the type of relationship identified by Relationship Instance Identifier (REL-3) that is established between the Source Information Instance (REL-4)  and the Target Information Instance (REL-5)."
+msgstr ""
+
+# null
+#: 0949
+msgid "Order Control Code Reason"
+msgstr ""
+
+# null
+#: 0949@definition
+msgid "HL7-defined table of codes that describe reasons for the chosen order control codes – this table is extensible; while these codes are intended to be generally useful, they were developed to cover situations for replacement orders (ORC-1 = RO) and recommendations for replacement orders (ORC-1 = RP)"
+msgstr ""
+
+# null
+#: 0950
+msgid "Order Status Modifier"
+msgstr ""
+
+# null
+#: 0950@definition
+msgid "HL7-defined table of codes used to further define the status identified in ORC-5"
+msgstr ""
+
+# null
+#: 0951
+msgid "Reason for Study"
+msgstr ""
+
+# null
+#: 0951@definition
+msgid "HL7-defined table of codes that provide additional information to the universal service identifier on why a test, study or review was ordered. Current suggested values are in support of the IHE LCC LAB-7 transaction."
+msgstr ""
+
+# null
+#: 0952
+msgid "Confidentiality Classification"
+msgstr ""
+
+# null (!!when last translated was: Table of codes that specify the security classification; the codes are non-overlapping n the following  hierarchical order:\r\n Very Restricted > Restricted > Normal > Moderate > Low > Unrestricted\r\nMore information may be found the HL7 Healthcare Privacy and Security Classification System (HCS), Release 1 (see: http://www.hl7.org/implement/standards/product_brief.cfm?product_id=345)\r\nFor the list of codes in the table, see the HL7 Webpage rendering.)
+#: 0952@definition
+msgid "Table of codes that specify the security classification; the codes are non-overlapping n the following  hierarchical order:
+ Very Restricted > Restricted > Normal > Moderate > Low > Unrestricted
+More information may be found the HL7 Healthcare Privacy and Security Classification System (HCS), Release 1 (see: http://www.hl7.org/implement/standards/product_brief.cfm?product_id=345)
+For the list of codes in the table, see the HL7 Webpage rendering."
+msgstr "!!"
+
+# null
+#: 0959
+msgid "Work Classification ODH"
+msgstr ""
+
+# null
+#: 0959@definition
+msgid "A patient's employment type as defined by work classification (e.g. paid vs. unpaid, self-employed vs. not self-employed, government vs. private, etc.).For the list of codes in the table, see the FHIR rendering."
+msgstr ""
+
+# null
+#: 0960
+msgid "Data Absent Reason"
+msgstr ""
+
+# null
+#: 0960@definition
+msgid "Used to specify why the normally expected content of the data element is missing.  Note that this content is maintained in the FHIR product family."
+msgstr ""
+
+# null
+#: 0961
+msgid "Device Type"
+msgstr ""
+
+# null
+#: 0961@definition
+msgid "Contains codes used to identify medical devices."
+msgstr ""
+
+# null
+#: 0962
+msgid "Device Status"
+msgstr ""
+
+# null
+#: 0962@definition
+msgid "Contains codes describing the availability status of the device."
+msgstr ""
+
+# null
+#: 0963
+msgid "Device Safety"
+msgstr ""
+
+# null
+#: 0963@definition
+msgid "Contains codes used to identify medical devices safety characteristics."
+msgstr ""
+
+# null
+#: 0964
+msgid "Service Reason"
+msgstr ""
+
+# null
+#: 0964@definition
+msgid "Table of codes describing reasons why a service was performed.  No suggested values."
+msgstr ""
+
+# null
+#: 0965
+msgid "Contract Type"
+msgstr ""
+
+# null
+#: 0965@definition
+msgid "Values describing the scope of contracts, for example Local, Regional and Global.  No suggested values."
+msgstr ""
+
+# null
+#: 0966
+msgid "Pricing Tier Level"
+msgstr ""
+
+# null (!!when last translated was: Values the describing the declared level of pricing for a particular product under a contract, usually based on a discount for larger orders under the contract – often assigned numerically, for example: 01 = Tier 1, 02 = Tier 2, 03 = Tier 3\r\nNo suggested values.)
+#: 0966@definition
+msgid "Values the describing the declared level of pricing for a particular product under a contract, usually based on a discount for larger orders under the contract – often assigned numerically, for example: 01 = Tier 1, 02 = Tier 2, 03 = Tier 3
+No suggested values."
+msgstr "!!"
+
+# null
+#: 0967
+msgid "Container Form"
+msgstr ""
+
+# null
+#: 0967@definition
+msgid "Values describing the shape or type of the container.  No suggested values."
+msgstr ""
+
+# null
+#: 0968
+msgid "Container Material"
+msgstr ""
+
+# null
+#: 0968@definition
+msgid "Values describing the material a container is made of or indication that the container may be a virtual type.  No suggested values."
+msgstr ""
+
+# null
+#: 0969
+msgid "Container Common Name"
+msgstr ""
+
+# null
+#: 0969@definition
+msgid "Codes created by an organization as a shorthand way to express a combination of container attributes.  No suggested values."
+msgstr ""
+
+# null
+#: 0970
+msgid "Online Verification Result"
+msgstr ""
+
+# null
+#: 0970@definition
+msgid "Result Code of the online verification of insurance data"
+msgstr ""
+
+# null
+#: 0971
+msgid "Online Verification Result Error Code"
+msgstr ""
+
+# null
+#: 0971@definition
+msgid "Error Code of the online verification of insurance data"
+msgstr ""
+
+# null
+#: 4000
+msgid "Name/address representation"
+msgstr ""
+
+# null
+#: 4000@definition
+msgid "HL7-defined table of codes that provide an indication of the kind of representation provided by a name or address, but does not necessarily specify the character sets used for the data.  It is used to provides hints for a receiver, so it can make choices regarding what it has been sent and what it is capable of displaying."
+msgstr ""
+
+# null
+#: !!0141@definition
+msgid "Table of codes which specify the military rank/grade of the patient.\r\nAustralia: https://en.wikipedia.org/wiki/Australian_Defence_Force_ranks\r\nCanada: http://www.forces.gc.ca/en/honours-history-badges-insignia/rank.page\r\nUnited States: published in the Defense Travel Administrator's Manual, Appendix M: Military Rank/Civilian Pay Grade Abbreviations and Service Agency Names, http://www.defensetravel.dod.mil/Docs/Training/DTA_App_M.pdf"
+msgstr ""
+
+# null
+#: !!0292@definition
+msgid "Table of codes specifying the administered vaccines.   The values are maintained by the US Centers of Disease Control.  The code system is maintained by the CDC, and may be found at URL;  https://phinvads.cdc.gov/vads/ViewCodeSystem.action?id=2.16.840.1.113883.12.292\r\nThe value set is maintained by the CDC and may be found at URL: https://phinvads.cdc.gov/vads/ViewValueSet.action?id=ABDEE003-77C3-48E7-B941-EBF92B6B81FC"
+msgstr ""
+
+# null
+#: !!0952@definition
+msgid "Table of codes that specify the security classification; the codes are non-overlapping n the following  hierarchical order:\r\n Very Restricted > Restricted > Normal > Moderate > Low > Unrestricted\r\nMore information may be found the HL7 Healthcare Privacy and Security Classification System (HCS), Release 1 (see: http://www.hl7.org/implement/standards/product_brief.cfm?product_id=345)\r\nFor the list of codes in the table, see the HL7 Webpage rendering."
+msgstr ""
+
+# null
+#: !!0966@definition
+msgid "Values the describing the declared level of pricing for a particular product under a contract, usually based on a discount for larger orders under the contract – often assigned numerically, for example: 01 = Tier 1, 02 = Tier 2, 03 = Tier 3\r\nNo suggested values."
+msgstr ""
+

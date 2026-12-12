@@ -1,0 +1,217 @@
+{
+  "id" : "CodeSystem-medicationdispense-status-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "frr01",
+      "source" : "Order Stopped",
+      "target" : ""
+    },
+    {
+      "id" : "frr01@definition",
+      "source" : "The order has been stopped by the prescriber but this fact has not necessarily captured electronically. Example: A verbal stop, a fax, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "frr02",
+      "source" : "Stale-dated Order",
+      "target" : ""
+    },
+    {
+      "id" : "frr02@definition",
+      "source" : "Order has not been fulfilled within a reasonable amount of time, and might not be current.",
+      "target" : ""
+    },
+    {
+      "id" : "frr03",
+      "source" : "Incomplete data",
+      "target" : ""
+    },
+    {
+      "id" : "frr03@definition",
+      "source" : "Data needed to safely act on the order which was expected to become available independent of the order is not yet available. Example: Lab results, diagnostic imaging, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "frr04",
+      "source" : "Product unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "frr04@definition",
+      "source" : "Product not available or manufactured. Cannot supply.",
+      "target" : ""
+    },
+    {
+      "id" : "frr05",
+      "source" : "Ethical/religious",
+      "target" : ""
+    },
+    {
+      "id" : "frr05@definition",
+      "source" : "The dispenser has ethical, religious or moral objections to fulfilling the order/dispensing the product.",
+      "target" : ""
+    },
+    {
+      "id" : "frr06",
+      "source" : "Unable to provide care",
+      "target" : ""
+    },
+    {
+      "id" : "frr06@definition",
+      "source" : "Fulfiller not able to provide appropriate care associated with fulfilling the order. Example: Therapy requires ongoing monitoring by fulfiller and fulfiller will be ending practice, leaving town, unable to schedule necessary time, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "altchoice",
+      "source" : "Try another treatment first",
+      "target" : ""
+    },
+    {
+      "id" : "altchoice@definition",
+      "source" : "This therapy has been ordered as a backup to a preferred therapy. This order will be released when and if the preferred therapy is unsuccessful.",
+      "target" : ""
+    },
+    {
+      "id" : "clarif",
+      "source" : "Prescription/Request requires clarification",
+      "target" : ""
+    },
+    {
+      "id" : "clarif@definition",
+      "source" : "Clarification is required before the order can be acted upon.",
+      "target" : ""
+    },
+    {
+      "id" : "drughigh",
+      "source" : "Drug level too high",
+      "target" : ""
+    },
+    {
+      "id" : "drughigh@definition",
+      "source" : "The current level of the medication in the patient's system is too high. The medication is suspended to allow the level to subside to a safer level.",
+      "target" : ""
+    },
+    {
+      "id" : "hospadm",
+      "source" : "Admission to hospital",
+      "target" : ""
+    },
+    {
+      "id" : "hospadm@definition",
+      "source" : "The patient has been admitted to a care facility and their community medications are suspended until hospital discharge.",
+      "target" : ""
+    },
+    {
+      "id" : "labint",
+      "source" : "Lab interference issues",
+      "target" : ""
+    },
+    {
+      "id" : "labint@definition",
+      "source" : "The therapy would interfere with a planned lab test and the therapy is being withdrawn until the test is completed.",
+      "target" : ""
+    },
+    {
+      "id" : "non-avail",
+      "source" : "Patient not available",
+      "target" : ""
+    },
+    {
+      "id" : "non-avail@definition",
+      "source" : "Patient not available for a period of time due to a scheduled therapy, leave of absence or other reason.",
+      "target" : ""
+    },
+    {
+      "id" : "preg",
+      "source" : "Patient is pregnant or breastfeeding",
+      "target" : ""
+    },
+    {
+      "id" : "preg@definition",
+      "source" : "The patient is pregnant or breast feeding. The therapy will be resumed when the pregnancy is complete and the patient is no longer breastfeeding.",
+      "target" : ""
+    },
+    {
+      "id" : "saig",
+      "source" : "Allergy",
+      "target" : ""
+    },
+    {
+      "id" : "saig@definition",
+      "source" : "The patient is believed to be allergic to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm.",
+      "target" : ""
+    },
+    {
+      "id" : "sddi",
+      "source" : "Drug interacts with another drug",
+      "target" : ""
+    },
+    {
+      "id" : "sddi@definition",
+      "source" : "The drug interacts with a short-term treatment that is more urgently required. This order will be resumed when the short-term treatment is complete.",
+      "target" : ""
+    },
+    {
+      "id" : "sdupther",
+      "source" : "Duplicate therapy",
+      "target" : ""
+    },
+    {
+      "id" : "sdupther@definition",
+      "source" : "Another short-term co-occurring therapy fulfills the same purpose as this therapy. This therapy will be resumed when the co-occuring therapy is complete.",
+      "target" : ""
+    },
+    {
+      "id" : "sintol",
+      "source" : "Suspected intolerance",
+      "target" : ""
+    },
+    {
+      "id" : "sintol@definition",
+      "source" : "The patient is believed to have an intolerance to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm.",
+      "target" : ""
+    },
+    {
+      "id" : "surg",
+      "source" : "Patient scheduled for surgery",
+      "target" : ""
+    },
+    {
+      "id" : "surg@definition",
+      "source" : "The drug is contraindicated for patients receiving surgery and the patient is scheduled to be admitted for surgery in the near future. The drug will be resumed when the patient has sufficiently recovered from the surgery.",
+      "target" : ""
+    },
+    {
+      "id" : "washout",
+      "source" : "Washout",
+      "target" : ""
+    },
+    {
+      "id" : "washout@definition",
+      "source" : "The patient was previously receiving a medication contraindicated with the current medication. The current medication will remain on hold until the prior medication has been cleansed from their system.",
+      "target" : ""
+    },
+    {
+      "id" : "outofstock",
+      "source" : "Drug not available - out of stock",
+      "target" : ""
+    },
+    {
+      "id" : "outofstock@definition",
+      "source" : "Drug out of stock. Cannot supply.",
+      "target" : ""
+    },
+    {
+      "id" : "offmarket",
+      "source" : "Drug not available - off market",
+      "target" : ""
+    },
+    {
+      "id" : "offmarket@definition",
+      "source" : "Drug no longer marketed Cannot supply.",
+      "target" : ""
+    }]
+  }]
+}

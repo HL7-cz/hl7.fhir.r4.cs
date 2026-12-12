@@ -1,0 +1,168 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-device-availability-status" original="Resource CodeSystem-device-availability-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-device-availability-status" resname="damaged">
+        <source>Damaged</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="damaged@definition">
+        <source>The device is damaged.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="destroyed">
+        <source>Destroyed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="destroyed@definition">
+        <source>The device is destroyed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="available">
+        <source>Available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="available@definition">
+        <source>Device is fully operational, meets all safety/performance requirements, and is ready for immediate use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="in-use">
+        <source>In Use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="in-use@definition">
+        <source>Device is currently assigned to and actively being used for a patient, procedure, or task.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="reserved">
+        <source>Reserved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="reserved@definition">
+        <source>Device is allocated for a future procedure or patient but not yet in active use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="cleaning">
+        <source>Cleaning</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="cleaning@definition">
+        <source>Device is undergoing cleaning or disinfection and cannot be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="sterilizing">
+        <source>Sterilizing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="sterilizing@definition">
+        <source>Device is in a sterilization process required before reuse.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="maintenance">
+        <source>Maintenance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="maintenance@definition">
+        <source>Device is undergoing scheduled or unscheduled maintenance or repair.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="calibration">
+        <source>Calibration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="calibration@definition">
+        <source>Device is being calibrated or verified for accuracy/performance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="charging">
+        <source>Charging</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="charging@definition">
+        <source>Device is unavailable due to battery recharge cycle.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="faulty">
+        <source>Faulty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="faulty@definition">
+        <source>Device has a known malfunction or defect and is not safe for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="quarantined">
+        <source>Quarantined</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="quarantined@definition">
+        <source>Device is isolated pending investigation (e.g., contamination, adverse event).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="recalled">
+        <source>Recalled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="recalled@definition">
+        <source>Device is subject to a manufacturer or regulatory recall and must not be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="out-of-service">
+        <source>Out of Service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="out-of-service@definition">
+        <source>Device is intentionally removed from availability without a specific operational workflow.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="retired">
+        <source>Retired</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="retired@definition">
+        <source>Device has been permanently removed from service but may still exist physically.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="disposed">
+        <source>Disposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="disposed@definition">
+        <source>Device has been permanently discarded or destroyed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="lost">
+        <source>Lost</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="lost@definition">
+        <source>Device cannot be located and is not available for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="in-transit">
+        <source>In Transit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="in-transit@definition">
+        <source>Device is being transported between locations and is not available for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="received-not-ready">
+        <source>Received, Not Ready</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="received-not-ready@definition">
+        <source>Device has been received but not yet inspected, configured, or approved for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-availability-status" resname="unknown@definition">
+        <source>Device availability is not determined.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,632 @@
+{
+  "id" : "CodeSystem-data-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Address",
+      "source" : "Address",
+      "target" : ""
+    },
+    {
+      "id" : "Address@definition",
+      "source" : "An address expressed using postal conventions (as opposed to GPS or other location definition formats).  This data type may be used to convey addresses for use in delivering mail as well as for visiting locations which might not be valid for mail delivery.  There are a variety of postal address formats defined around the world.",
+      "target" : ""
+    },
+    {
+      "id" : "Age",
+      "source" : "Age",
+      "target" : ""
+    },
+    {
+      "id" : "Age@definition",
+      "source" : "A duration of time during which an organism (or a process) has existed.",
+      "target" : ""
+    },
+    {
+      "id" : "Annotation",
+      "source" : "Annotation",
+      "target" : ""
+    },
+    {
+      "id" : "Annotation@definition",
+      "source" : "A  text note which also  contains information about who made the statement and when.",
+      "target" : ""
+    },
+    {
+      "id" : "Attachment",
+      "source" : "Attachment",
+      "target" : ""
+    },
+    {
+      "id" : "Attachment@definition",
+      "source" : "For referring to data content defined in other formats.",
+      "target" : ""
+    },
+    {
+      "id" : "BackboneElement",
+      "source" : "BackboneElement",
+      "target" : ""
+    },
+    {
+      "id" : "BackboneElement@definition",
+      "source" : "Base definition for all elements that are defined inside a resource - but not those in a data type.",
+      "target" : ""
+    },
+    {
+      "id" : "CodeableConcept",
+      "source" : "CodeableConcept",
+      "target" : ""
+    },
+    {
+      "id" : "CodeableConcept@definition",
+      "source" : "A concept that may be defined by a formal reference to a terminology or ontology or may be provided by text.",
+      "target" : ""
+    },
+    {
+      "id" : "Coding",
+      "source" : "Coding",
+      "target" : ""
+    },
+    {
+      "id" : "Coding@definition",
+      "source" : "A reference to a code defined by a terminology system.",
+      "target" : ""
+    },
+    {
+      "id" : "ContactDetail",
+      "source" : "ContactDetail",
+      "target" : ""
+    },
+    {
+      "id" : "ContactDetail@definition",
+      "source" : "Specifies contact information for a person or organization.",
+      "target" : ""
+    },
+    {
+      "id" : "ContactPoint",
+      "source" : "ContactPoint",
+      "target" : ""
+    },
+    {
+      "id" : "ContactPoint@definition",
+      "source" : "Details for all kinds of technology mediated contact points for a person or organization, including telephone, email, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "Contributor",
+      "source" : "Contributor",
+      "target" : ""
+    },
+    {
+      "id" : "Contributor@definition",
+      "source" : "A contributor to the content of a knowledge asset, including authors, editors, reviewers, and endorsers.",
+      "target" : ""
+    },
+    {
+      "id" : "Count",
+      "source" : "Count",
+      "target" : ""
+    },
+    {
+      "id" : "Count@definition",
+      "source" : "A measured amount (or an amount that can potentially be measured). Note that measured amounts include amounts that are not precisely quantified, including amounts involving arbitrary units and floating currencies.",
+      "target" : ""
+    },
+    {
+      "id" : "DataRequirement",
+      "source" : "DataRequirement",
+      "target" : ""
+    },
+    {
+      "id" : "DataRequirement@definition",
+      "source" : "Describes a required data item for evaluation in terms of the type of data, and optional code or date-based filters of the data.",
+      "target" : ""
+    },
+    {
+      "id" : "Distance",
+      "source" : "Distance",
+      "target" : ""
+    },
+    {
+      "id" : "Distance@definition",
+      "source" : "A length - a value with a unit that is a physical distance.",
+      "target" : ""
+    },
+    {
+      "id" : "Dosage",
+      "source" : "Dosage",
+      "target" : ""
+    },
+    {
+      "id" : "Dosage@definition",
+      "source" : "Indicates how the medication is/was taken or should be taken by the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "Duration",
+      "source" : "Duration",
+      "target" : ""
+    },
+    {
+      "id" : "Duration@definition",
+      "source" : "A length of time.",
+      "target" : ""
+    },
+    {
+      "id" : "Element",
+      "source" : "Element",
+      "target" : ""
+    },
+    {
+      "id" : "Element@definition",
+      "source" : "Base definition for all elements in a resource.",
+      "target" : ""
+    },
+    {
+      "id" : "ElementDefinition",
+      "source" : "ElementDefinition",
+      "target" : ""
+    },
+    {
+      "id" : "ElementDefinition@definition",
+      "source" : "Captures constraints on each element within the resource, profile, or extension.",
+      "target" : ""
+    },
+    {
+      "id" : "Expression",
+      "source" : "Expression",
+      "target" : ""
+    },
+    {
+      "id" : "Expression@definition",
+      "source" : "A expression that is evaluated in a specified context and returns a value. The context of use of the expression must specify the context in which the expression is evaluated, and how the result of the expression is used.",
+      "target" : ""
+    },
+    {
+      "id" : "Extension",
+      "source" : "Extension",
+      "target" : ""
+    },
+    {
+      "id" : "Extension@definition",
+      "source" : "Optional Extension Element - found in all resources.",
+      "target" : ""
+    },
+    {
+      "id" : "HumanName",
+      "source" : "HumanName",
+      "target" : ""
+    },
+    {
+      "id" : "HumanName@definition",
+      "source" : "A human's name with the ability to identify parts and usage.",
+      "target" : ""
+    },
+    {
+      "id" : "Identifier",
+      "source" : "Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "Identifier@definition",
+      "source" : "An identifier - identifies some entity uniquely and unambiguously. Typically this is used for business identifiers.",
+      "target" : ""
+    },
+    {
+      "id" : "MarketingStatus",
+      "source" : "MarketingStatus",
+      "target" : ""
+    },
+    {
+      "id" : "MarketingStatus@definition",
+      "source" : "The marketing status describes the date when a medicinal product is actually put on the market or the date as of which it is no longer available.",
+      "target" : ""
+    },
+    {
+      "id" : "Meta",
+      "source" : "Meta",
+      "target" : ""
+    },
+    {
+      "id" : "Meta@definition",
+      "source" : "The metadata about a resource. This is content in the resource that is maintained by the infrastructure. Changes to the content might not always be associated with version changes to the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "Money",
+      "source" : "Money",
+      "target" : ""
+    },
+    {
+      "id" : "Money@definition",
+      "source" : "An amount of economic utility in some recognized currency.",
+      "target" : ""
+    },
+    {
+      "id" : "MoneyQuantity",
+      "source" : "MoneyQuantity",
+      "target" : ""
+    },
+    {
+      "id" : "Narrative",
+      "source" : "Narrative",
+      "target" : ""
+    },
+    {
+      "id" : "Narrative@definition",
+      "source" : "A human-readable summary of the resource conveying the essential clinical and business information for the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "ParameterDefinition",
+      "source" : "ParameterDefinition",
+      "target" : ""
+    },
+    {
+      "id" : "ParameterDefinition@definition",
+      "source" : "The parameters to the module. This collection specifies both the input and output parameters. Input parameters are provided by the caller as part of the $evaluate operation. Output parameters are included in the GuidanceResponse.",
+      "target" : ""
+    },
+    {
+      "id" : "Period",
+      "source" : "Period",
+      "target" : ""
+    },
+    {
+      "id" : "Period@definition",
+      "source" : "A time period defined by a start and end date and optionally time.",
+      "target" : ""
+    },
+    {
+      "id" : "Population",
+      "source" : "Population",
+      "target" : ""
+    },
+    {
+      "id" : "Population@definition",
+      "source" : "A populatioof people with some set of grouping criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "ProdCharacteristic",
+      "source" : "ProdCharacteristic",
+      "target" : ""
+    },
+    {
+      "id" : "ProdCharacteristic@definition",
+      "source" : "The marketing status describes the date when a medicinal product is actually put on the market or the date as of which it is no longer available.",
+      "target" : ""
+    },
+    {
+      "id" : "ProductShelfLife",
+      "source" : "ProductShelfLife",
+      "target" : ""
+    },
+    {
+      "id" : "ProductShelfLife@definition",
+      "source" : "The shelf-life and storage information for a medicinal product item or container can be described using this class.",
+      "target" : ""
+    },
+    {
+      "id" : "Quantity",
+      "source" : "Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "Quantity@definition",
+      "source" : "A measured amount (or an amount that can potentially be measured). Note that measured amounts include amounts that are not precisely quantified, including amounts involving arbitrary units and floating currencies.",
+      "target" : ""
+    },
+    {
+      "id" : "Range",
+      "source" : "Range",
+      "target" : ""
+    },
+    {
+      "id" : "Range@definition",
+      "source" : "A set of ordered Quantities defined by a low and high limit.",
+      "target" : ""
+    },
+    {
+      "id" : "Ratio",
+      "source" : "Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "Ratio@definition",
+      "source" : "A relationship of two Quantity values - expressed as a numerator and a denominator.",
+      "target" : ""
+    },
+    {
+      "id" : "Reference",
+      "source" : "Reference",
+      "target" : ""
+    },
+    {
+      "id" : "Reference@definition",
+      "source" : "A reference from one resource to another.",
+      "target" : ""
+    },
+    {
+      "id" : "RelatedArtifact",
+      "source" : "RelatedArtifact",
+      "target" : ""
+    },
+    {
+      "id" : "RelatedArtifact@definition",
+      "source" : "Related artifacts such as additional documentation, justification, or bibliographic references.",
+      "target" : ""
+    },
+    {
+      "id" : "SampledData",
+      "source" : "SampledData",
+      "target" : ""
+    },
+    {
+      "id" : "SampledData@definition",
+      "source" : "A series of measurements taken by a device, with upper and lower limits. There may be more than one dimension in the data.",
+      "target" : ""
+    },
+    {
+      "id" : "Signature",
+      "source" : "Signature",
+      "target" : ""
+    },
+    {
+      "id" : "Signature@definition",
+      "source" : "A signature along with supporting context. The signature may be a digital signature that is cryptographic in nature, or some other signature acceptable to the domain. This other signature may be as simple as a graphical image representing a hand-written signature, or a signature ceremony Different signature approaches have different utilities.",
+      "target" : ""
+    },
+    {
+      "id" : "SimpleQuantity",
+      "source" : "SimpleQuantity",
+      "target" : ""
+    },
+    {
+      "id" : "SubstanceAmount",
+      "source" : "SubstanceAmount",
+      "target" : ""
+    },
+    {
+      "id" : "SubstanceAmount@definition",
+      "source" : "Chemical substances are a single substance type whose primary defining element is the molecular structure. Chemical substances shall be defined on the basis of their complete covalent molecular structure; the presence of a salt (counter-ion) and/or solvates (water, alcohols) is also captured. Purity, grade, physical form or particle size are not taken into account in the definition of a chemical substance or in the assignment of a Substance ID.",
+      "target" : ""
+    },
+    {
+      "id" : "Timing",
+      "source" : "Timing",
+      "target" : ""
+    },
+    {
+      "id" : "Timing@definition",
+      "source" : "Specifies an event that may occur multiple times. Timing schedules are used to record when things are planned, expected or requested to occur. The most common usage is in dosage instructions for medications. They are also used when planning care of various kinds, and may be used for reporting the schedule to which past regular activities were carried out.",
+      "target" : ""
+    },
+    {
+      "id" : "TriggerDefinition",
+      "source" : "TriggerDefinition",
+      "target" : ""
+    },
+    {
+      "id" : "TriggerDefinition@definition",
+      "source" : "A description of a triggering event. Triggering events can be named events, data events, or periodic, as determined by the type element.",
+      "target" : ""
+    },
+    {
+      "id" : "UsageContext",
+      "source" : "UsageContext",
+      "target" : ""
+    },
+    {
+      "id" : "UsageContext@definition",
+      "source" : "Specifies clinical/business/etc. metadata that can be used to retrieve, index and/or categorize an artifact. This metadata can either be specific to the applicable population (e.g., age category, DRG) or the specific context of care (e.g., venue, care setting, provider of care).",
+      "target" : ""
+    },
+    {
+      "id" : "base64Binary",
+      "source" : "base64Binary",
+      "target" : ""
+    },
+    {
+      "id" : "base64Binary@definition",
+      "source" : "A stream of bytes",
+      "target" : ""
+    },
+    {
+      "id" : "boolean",
+      "source" : "boolean",
+      "target" : ""
+    },
+    {
+      "id" : "boolean@definition",
+      "source" : "Value of \"true\" or \"false\"",
+      "target" : ""
+    },
+    {
+      "id" : "canonical",
+      "source" : "canonical",
+      "target" : ""
+    },
+    {
+      "id" : "canonical@definition",
+      "source" : "A URI that is a reference to a canonical URL on a FHIR resource",
+      "target" : ""
+    },
+    {
+      "id" : "code",
+      "source" : "code",
+      "target" : ""
+    },
+    {
+      "id" : "code@definition",
+      "source" : "A string which has at least one character and no leading or trailing whitespace and where there is no whitespace other than single spaces in the contents",
+      "target" : ""
+    },
+    {
+      "id" : "date",
+      "source" : "date",
+      "target" : ""
+    },
+    {
+      "id" : "date@definition",
+      "source" : "A date or partial date (e.g. just year or year + month). There is no time zone. The format is a union of the schema types gYear, gYearMonth and date.  Dates SHALL be valid dates.",
+      "target" : ""
+    },
+    {
+      "id" : "dateTime",
+      "source" : "dateTime",
+      "target" : ""
+    },
+    {
+      "id" : "dateTime@definition",
+      "source" : "A date, date-time or partial date (e.g. just year or year + month).  If hours and minutes are specified, a time zone SHALL be populated. The format is a union of the schema types gYear, gYearMonth, date and dateTime. Seconds must be provided due to schema type constraints but may be zero-filled and may be ignored.                 Dates SHALL be valid dates.",
+      "target" : ""
+    },
+    {
+      "id" : "decimal",
+      "source" : "decimal",
+      "target" : ""
+    },
+    {
+      "id" : "decimal@definition",
+      "source" : "A rational number with implicit precision",
+      "target" : ""
+    },
+    {
+      "id" : "id",
+      "source" : "id",
+      "target" : ""
+    },
+    {
+      "id" : "id@definition",
+      "source" : "Any combination of letters, numerals, \"-\" and \".\", with a length limit of 64 characters.  (This might be an integer, an unprefixed OID, UUID or any other identifier pattern that meets these constraints.)  Ids are case-insensitive.",
+      "target" : ""
+    },
+    {
+      "id" : "instant",
+      "source" : "instant",
+      "target" : ""
+    },
+    {
+      "id" : "instant@definition",
+      "source" : "An instant in time - known at least to the second",
+      "target" : ""
+    },
+    {
+      "id" : "integer",
+      "source" : "integer",
+      "target" : ""
+    },
+    {
+      "id" : "integer@definition",
+      "source" : "A whole number",
+      "target" : ""
+    },
+    {
+      "id" : "markdown",
+      "source" : "markdown",
+      "target" : ""
+    },
+    {
+      "id" : "markdown@definition",
+      "source" : "A string that may contain Github Flavored Markdown syntax for optional processing by a mark down presentation engine",
+      "target" : ""
+    },
+    {
+      "id" : "oid",
+      "source" : "oid",
+      "target" : ""
+    },
+    {
+      "id" : "oid@definition",
+      "source" : "An OID represented as a URI",
+      "target" : ""
+    },
+    {
+      "id" : "positiveInt",
+      "source" : "positiveInt",
+      "target" : ""
+    },
+    {
+      "id" : "positiveInt@definition",
+      "source" : "An integer with a value that is positive (e.g. >0)",
+      "target" : ""
+    },
+    {
+      "id" : "string",
+      "source" : "string",
+      "target" : ""
+    },
+    {
+      "id" : "string@definition",
+      "source" : "A sequence of Unicode characters",
+      "target" : ""
+    },
+    {
+      "id" : "time",
+      "source" : "time",
+      "target" : ""
+    },
+    {
+      "id" : "time@definition",
+      "source" : "A time during the day, with no date specified",
+      "target" : ""
+    },
+    {
+      "id" : "unsignedInt",
+      "source" : "unsignedInt",
+      "target" : ""
+    },
+    {
+      "id" : "unsignedInt@definition",
+      "source" : "An integer with a value that is not negative (e.g. >= 0)",
+      "target" : ""
+    },
+    {
+      "id" : "uri",
+      "source" : "uri",
+      "target" : ""
+    },
+    {
+      "id" : "uri@definition",
+      "source" : "String of characters used to identify a name or a resource",
+      "target" : ""
+    },
+    {
+      "id" : "url",
+      "source" : "url",
+      "target" : ""
+    },
+    {
+      "id" : "url@definition",
+      "source" : "A URI that is a literal reference",
+      "target" : ""
+    },
+    {
+      "id" : "uuid",
+      "source" : "uuid",
+      "target" : ""
+    },
+    {
+      "id" : "uuid@definition",
+      "source" : "A UUID, represented as a URI",
+      "target" : ""
+    },
+    {
+      "id" : "xhtml",
+      "source" : "XHTML",
+      "target" : ""
+    },
+    {
+      "id" : "xhtml@definition",
+      "source" : "XHTML format, as defined by W3C, but restricted usage (mainly, no active content)",
+      "target" : ""
+    },
+    {
+      "id" : "xhtml@codesystem-concept-comments",
+      "source" : "Special case: xhtml can only be used in the narrative Data Type",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-metric-operational-status" original="Resource CodeSystem-metric-operational-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="on">
+        <source>On</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="on@definition">
+        <source>The DeviceMetric is operating and will generate DeviceObservations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="off">
+        <source>Off</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="off@definition">
+        <source>The DeviceMetric is not operating.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="standby">
+        <source>Standby</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="standby@definition">
+        <source>The DeviceMetric is operating, but will not generate any DeviceObservations.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="entered-in-error">
+        <source>Entered In Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-operational-status" resname="entered-in-error@definition">
+        <source>The DeviceMetric was entered in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

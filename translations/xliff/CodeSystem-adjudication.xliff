@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-adjudication" original="Resource CodeSystem-adjudication" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-adjudication" resname="submitted">
+        <source>Submitted Amount</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="submitted@definition">
+        <source>The total submitted amount for the claim or group or line item.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="copay">
+        <source>CoPay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="copay@definition">
+        <source>Patient Co-Payment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="eligible">
+        <source>Eligible Amount</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="eligible@definition">
+        <source>Amount of the change which is considered for adjudication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="deductible">
+        <source>Deductible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="deductible@definition">
+        <source>Amount deducted from the eligible amount prior to adjudication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="unallocdeduct">
+        <source>Unallocated Deductible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="unallocdeduct@definition">
+        <source>The amount of deductible which could not allocated to other line items.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="eligpercent">
+        <source>Eligible %</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="eligpercent@definition">
+        <source>Eligible Percentage.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="tax">
+        <source>Tax</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="tax@definition">
+        <source>The amount of tax.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="benefit">
+        <source>Benefit Amount</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adjudication" resname="benefit@definition">
+        <source>Amount payable under the coverage</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

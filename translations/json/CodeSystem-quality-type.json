@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-quality-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "indel",
+      "source" : "INDEL Comparison",
+      "target" : ""
+    },
+    {
+      "id" : "indel@definition",
+      "source" : "INDEL Comparison.",
+      "target" : ""
+    },
+    {
+      "id" : "snp",
+      "source" : "SNP Comparison",
+      "target" : ""
+    },
+    {
+      "id" : "snp@definition",
+      "source" : "SNP Comparison.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "UNKNOWN Comparison",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "UNKNOWN Comparison.",
+      "target" : ""
+    }]
+  }]
+}

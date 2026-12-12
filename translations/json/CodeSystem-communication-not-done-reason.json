@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-communication-not-done-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The communication was not done due to an unknown reason.",
+      "target" : ""
+    },
+    {
+      "id" : "system-error",
+      "source" : "System Error",
+      "target" : ""
+    },
+    {
+      "id" : "system-error@definition",
+      "source" : "The communication was not done due to a system error.",
+      "target" : ""
+    },
+    {
+      "id" : "invalid-phone-number",
+      "source" : "Invalid Phone Number",
+      "target" : ""
+    },
+    {
+      "id" : "invalid-phone-number@definition",
+      "source" : "The communication was not done due to an invalid phone number.",
+      "target" : ""
+    },
+    {
+      "id" : "recipient-unavailable",
+      "source" : "Recipient Unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "recipient-unavailable@definition",
+      "source" : "The communication was not done due to the recipient being unavailable.",
+      "target" : ""
+    },
+    {
+      "id" : "family-objection",
+      "source" : "Family Objection",
+      "target" : ""
+    },
+    {
+      "id" : "family-objection@definition",
+      "source" : "The communication was not done due to a family objection.",
+      "target" : ""
+    },
+    {
+      "id" : "patient-objection",
+      "source" : "Patient Objection",
+      "target" : ""
+    },
+    {
+      "id" : "patient-objection@definition",
+      "source" : "The communication was not done due to a patient objection.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-trigger-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "named-event",
+      "source" : "Named Event",
+      "target" : ""
+    },
+    {
+      "id" : "named-event@definition",
+      "source" : "The trigger occurs in response to a specific named event, and no other information about the trigger is specified. Named events are completely pre-coordinated, and the formal semantics of the trigger are not provided.",
+      "target" : ""
+    },
+    {
+      "id" : "periodic",
+      "source" : "Periodic",
+      "target" : ""
+    },
+    {
+      "id" : "periodic@definition",
+      "source" : "The trigger occurs at a specific time or periodically as described by a timing or schedule. A periodic event cannot have any data elements, but may have a name assigned as a shorthand for the event.",
+      "target" : ""
+    },
+    {
+      "id" : "data-changed",
+      "source" : "Data Changed",
+      "target" : ""
+    },
+    {
+      "id" : "data-changed@definition",
+      "source" : "The trigger occurs whenever data of a particular type is changed in any way, either added, modified, or removed.",
+      "target" : ""
+    },
+    {
+      "id" : "data-added",
+      "source" : "Data Added",
+      "target" : ""
+    },
+    {
+      "id" : "data-added@definition",
+      "source" : "The trigger occurs whenever data of a particular type is added.",
+      "target" : ""
+    },
+    {
+      "id" : "data-modified",
+      "source" : "Data Updated",
+      "target" : ""
+    },
+    {
+      "id" : "data-modified@definition",
+      "source" : "The trigger occurs whenever data of a particular type is modified.",
+      "target" : ""
+    },
+    {
+      "id" : "data-removed",
+      "source" : "Data Removed",
+      "target" : ""
+    },
+    {
+      "id" : "data-removed@definition",
+      "source" : "The trigger occurs whenever data of a particular type is removed.",
+      "target" : ""
+    },
+    {
+      "id" : "data-accessed",
+      "source" : "Data Accessed",
+      "target" : ""
+    },
+    {
+      "id" : "data-accessed@definition",
+      "source" : "The trigger occurs whenever data of a particular type is accessed.",
+      "target" : ""
+    },
+    {
+      "id" : "data-access-ended",
+      "source" : "Data Access Ended",
+      "target" : ""
+    },
+    {
+      "id" : "data-access-ended@definition",
+      "source" : "The trigger occurs whenever access to data of a particular type is completed.",
+      "target" : ""
+    }]
+  }]
+}

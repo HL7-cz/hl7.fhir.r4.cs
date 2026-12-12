@@ -1,0 +1,60 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-service-referral-method" original="Resource CodeSystem-service-referral-method" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-service-referral-method" resname="fax">
+        <source>Fax</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="fax@definition">
+        <source>Referrals may be accepted by fax.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="phone">
+        <source>Phone</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="phone@definition">
+        <source>Referrals may be accepted over the phone.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="elec">
+        <source>Secure Messaging</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="elec@definition">
+        <source>Referrals may be accepted via a secure messaging system. To determine the types of secure messaging systems supported, refer to the identifiers collection. Callers will need to understand the specific identifier system used to know that they are able to transmit messages.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="semail">
+        <source>Secure Email</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="semail@definition">
+        <source>Referrals may be accepted via a secure email. To send please encrypt with the services public key.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="mail">
+        <source>Mail</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="mail@definition">
+        <source>Referrals may be accepted via regular postage (or hand delivered).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="self">
+        <source>Self-referral</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="self@definition">
+        <source>Referrals may be accepted via self-referral.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-service-referral-method" resname="!!phone@definition">
+        <source>Referrals may be accepted over the phone from a practitioner.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

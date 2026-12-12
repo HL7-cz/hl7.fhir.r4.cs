@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-research-study-objective-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "primary",
+      "source" : "Primary",
+      "target" : ""
+    },
+    {
+      "id" : "primary@definition",
+      "source" : "The main question to be answered, and the one that drives any statistical planning for the study—e.g., calculation of the sample size to provide the appropriate power for statistical testing.",
+      "target" : ""
+    },
+    {
+      "id" : "secondary",
+      "source" : "Secondary",
+      "target" : ""
+    },
+    {
+      "id" : "secondary@definition",
+      "source" : "Question to be answered in the study that is of lesser importance than the primary objective.",
+      "target" : ""
+    },
+    {
+      "id" : "exploratory",
+      "source" : "Exploratory",
+      "target" : ""
+    },
+    {
+      "id" : "exploratory@definition",
+      "source" : "Exploratory questions to be answered in the study.",
+      "target" : ""
+    }]
+  }]
+}

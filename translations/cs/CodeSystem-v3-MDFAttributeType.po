@@ -1,0 +1,178 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: ADDR
+msgctxt "ADDR"
+msgid "Address"
+msgstr ""
+
+#: ADDR@definition
+msgctxt "ADDR@definition"
+msgid "For attributes representing the location at which an organization, person, or item may be found or reached."
+msgstr ""
+
+#: CD
+msgctxt "CD"
+msgid "Code"
+msgstr ""
+
+#: CD@definition
+msgctxt "CD@definition"
+msgid "For attributes representing some concept. Note that names of individual things are not considered concepts."
+msgstr ""
+
+#: COM
+msgctxt "COM"
+msgid "Communication Address"
+msgstr ""
+
+#: COM@definition
+msgctxt "COM@definition"
+msgid "For attributes representing communication addresses, such as telephones, fax, pagers, e-mail, Web-sites and other devices and their respective protocols. See also PHON."
+msgstr ""
+
+#: DESC
+msgctxt "DESC"
+msgid "Description"
+msgstr ""
+
+#: DESC@definition
+msgctxt "DESC@definition"
+msgid "For attributes representing a statement used to describe something."
+msgstr ""
+
+#: DTTM
+msgctxt "DTTM"
+msgid "Date and Time"
+msgstr ""
+
+#: DTTM@definition
+msgctxt "DTTM@definition"
+msgid "For attributes representing a point in time at which an event happened or will happen. Levels of precision and variation are part of this concept and should usually not be specified in separate attributes."
+msgstr ""
+
+#: EXPR
+msgctxt "EXPR"
+msgid "Formal Expression"
+msgstr ""
+
+#: EXPR@definition
+msgctxt "EXPR@definition"
+msgid "For attributes representing formalized text that is to be evaluated primarily by computes. An attribute named \"constraint\\_text\" is most likely such a formal expression and should be renamed to \"constraint\\_expr\"."
+msgstr ""
+
+#: FRC
+msgctxt "FRC"
+msgid "Fraction"
+msgstr ""
+
+#: FRC@definition
+msgctxt "FRC@definition"
+msgid "For attributes that represent a fraction or proportion. The former attribute type PCT for \"percentage\" is superceded by FRC and is no longer permitted. See also QTY."
+msgstr ""
+
+#: ID
+msgctxt "ID"
+msgid "Identifier"
+msgstr ""
+
+#: ID@definition
+msgctxt "ID@definition"
+msgid "For attributes that serve to identify some instance of an information model class. Note that real world Identifiers (e.g., SSN) exist not as attributes but as an association to a special information model class. The attribute type \"id\" without a prefix is reserved to be the main instance identifier of the class."
+msgstr ""
+
+#: IND
+msgctxt "IND"
+msgid "Indicator"
+msgstr ""
+
+#: IND@definition
+msgctxt "IND@definition"
+msgid "For attributes representing a specific condition as true or false."
+msgstr ""
+
+#: NBR
+msgctxt "NBR"
+msgid "Number"
+msgstr ""
+
+#: NBR@definition
+msgctxt "NBR@definition"
+msgid "For attributes representing dimensionless numbers. Note that there is a big conceptual difference between integer numbers and floating point numbers. See also QTY."
+msgstr ""
+
+#: NM
+msgctxt "NM"
+msgid "Name"
+msgstr ""
+
+#: NM@definition
+msgctxt "NM@definition"
+msgid "For attributes that represent a name by which an instance of the class is known."
+msgstr ""
+
+#: PHON
+msgctxt "PHON"
+msgid "Phone"
+msgstr ""
+
+#: PHON@definition
+msgctxt "PHON@definition"
+msgid "For attributes representing telephone number of a telecommunication device. See also COM."
+msgstr ""
+
+#: QTY
+msgctxt "QTY"
+msgid "Quantity"
+msgstr ""
+
+#: QTY@definition
+msgctxt "QTY@definition"
+msgid "For attributes representing a quantity. The nature of the quantity must be further specified through the choice of data type and through additional constraints. For physical quantities (including elapsed time) the PQ data type must be used. For monetary amounts the MO data type must be used. Parallel unit attributes are not permitted in these cases. Counted objects are not physical quantities and the count nouns are not units of measure."
+msgstr ""
+
+#: TIME
+msgctxt "TIME"
+msgid "General Timing"
+msgstr ""
+
+#: TIME@definition
+msgctxt "TIME@definition"
+msgid "A range of time between a start and an end time having a duration. The range may be infinite or undefined on either side."
+msgstr ""
+
+#: TMR
+msgctxt "TMR"
+msgid "Time Range"
+msgstr ""
+
+#: TMR@definition
+msgctxt "TMR@definition"
+msgid "A range of time between a start and an end time having a duration. The range may be infinite or undefined on either side."
+msgstr ""
+
+#: TXT
+msgctxt "TXT"
+msgid "Text"
+msgstr ""
+
+#: TXT@definition
+msgctxt "TXT@definition"
+msgid "For attributes representing non-descriptive, non-naming text not targeted to human interpretation. Formal expressions evaluated by computers should use the EXPR attribute type instead."
+msgstr ""
+
+#: VALUE
+msgctxt "VALUE"
+msgid "Value"
+msgstr ""
+
+#: VALUE@definition
+msgctxt "VALUE@definition"
+msgid "For an attribute (e.g., Observation.value) that represents a value whose data type is determined dynamically and is not predefined by the static class diagram."
+msgstr ""

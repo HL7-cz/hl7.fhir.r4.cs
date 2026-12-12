@@ -1,0 +1,157 @@
+{
+  "id" : "CodeSystem-request-resource-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Appointment",
+      "source" : "Appointment",
+      "target" : ""
+    },
+    {
+      "id" : "Appointment@definition",
+      "source" : "A booking of a healthcare event among patient(s), practitioner(s), related person(s) and/or device(s) for a specific date/time. This may result in one or more Encounter(s).",
+      "target" : ""
+    },
+    {
+      "id" : "AppointmentResponse",
+      "source" : "AppointmentResponse",
+      "target" : ""
+    },
+    {
+      "id" : "AppointmentResponse@definition",
+      "source" : "A reply to an appointment request for a patient and/or practitioner(s), such as a confirmation or rejection.",
+      "target" : ""
+    },
+    {
+      "id" : "CarePlan",
+      "source" : "CarePlan",
+      "target" : ""
+    },
+    {
+      "id" : "CarePlan@definition",
+      "source" : "Healthcare plan for patient or group.",
+      "target" : ""
+    },
+    {
+      "id" : "Claim",
+      "source" : "Claim",
+      "target" : ""
+    },
+    {
+      "id" : "Claim@definition",
+      "source" : "Claim, Pre-determination or Pre-authorization.",
+      "target" : ""
+    },
+    {
+      "id" : "CommunicationRequest",
+      "source" : "CommunicationRequest",
+      "target" : ""
+    },
+    {
+      "id" : "CommunicationRequest@definition",
+      "source" : "A request for information to be sent to a receiver.",
+      "target" : ""
+    },
+    {
+      "id" : "Contract",
+      "source" : "Contract",
+      "target" : ""
+    },
+    {
+      "id" : "Contract@definition",
+      "source" : "Legal Agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "DeviceRequest",
+      "source" : "DeviceRequest",
+      "target" : ""
+    },
+    {
+      "id" : "DeviceRequest@definition",
+      "source" : "Medical device request.",
+      "target" : ""
+    },
+    {
+      "id" : "EnrollmentRequest",
+      "source" : "EnrollmentRequest",
+      "target" : ""
+    },
+    {
+      "id" : "EnrollmentRequest@definition",
+      "source" : "Enrollment request.",
+      "target" : ""
+    },
+    {
+      "id" : "ImmunizationRecommendation",
+      "source" : "ImmunizationRecommendation",
+      "target" : ""
+    },
+    {
+      "id" : "ImmunizationRecommendation@definition",
+      "source" : "Guidance or advice relating to an immunization.",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationRequest",
+      "source" : "MedicationRequest",
+      "target" : ""
+    },
+    {
+      "id" : "MedicationRequest@definition",
+      "source" : "Ordering of medication for patient or group.",
+      "target" : ""
+    },
+    {
+      "id" : "NutritionOrder",
+      "source" : "NutritionOrder",
+      "target" : ""
+    },
+    {
+      "id" : "NutritionOrder@definition",
+      "source" : "Diet, formula or nutritional supplement request.",
+      "target" : ""
+    },
+    {
+      "id" : "ServiceRequest",
+      "source" : "ServiceRequest",
+      "target" : ""
+    },
+    {
+      "id" : "ServiceRequest@definition",
+      "source" : "A record of a request for service such as diagnostic investigations, treatments, or operations to be performed.",
+      "target" : ""
+    },
+    {
+      "id" : "SupplyRequest",
+      "source" : "SupplyRequest",
+      "target" : ""
+    },
+    {
+      "id" : "SupplyRequest@definition",
+      "source" : "Request for a medication, substance or device.",
+      "target" : ""
+    },
+    {
+      "id" : "Task",
+      "source" : "Task",
+      "target" : ""
+    },
+    {
+      "id" : "Task@definition",
+      "source" : "A task to be performed.",
+      "target" : ""
+    },
+    {
+      "id" : "VisionPrescription",
+      "source" : "VisionPrescription",
+      "target" : ""
+    },
+    {
+      "id" : "VisionPrescription@definition",
+      "source" : "Prescription for vision correction products for a patient.",
+      "target" : ""
+    }]
+  }]
+}

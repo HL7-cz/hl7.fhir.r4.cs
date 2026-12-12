@@ -1,0 +1,447 @@
+{
+  "id" : "CodeSystem-v2-0256",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BS",
+      "source" : "Baseline (time just before the challenge)",
+      "target" : ""
+    },
+    {
+      "id" : "BS@definition",
+      "source" : "Baseline (time just before the challenge)",
+      "target" : null
+    },
+    {
+      "id" : "PEAK",
+      "source" : "The time post drug dose at which the highest drug level is reached (differs by drug)",
+      "target" : ""
+    },
+    {
+      "id" : "PEAK@definition",
+      "source" : "The time post drug dose at which the highest drug level is reached (differs by drug)",
+      "target" : null
+    },
+    {
+      "id" : "TROUGH",
+      "source" : "The time post drug dose at which the lowest drug level is reached (varies with drug)",
+      "target" : ""
+    },
+    {
+      "id" : "TROUGH@definition",
+      "source" : "The time post drug dose at which the lowest drug level is reached (varies with drug)",
+      "target" : null
+    },
+    {
+      "id" : "RANDOM",
+      "source" : "Time from the challenge, or dose not specified. (random)",
+      "target" : ""
+    },
+    {
+      "id" : "RANDOM@definition",
+      "source" : "Time from the challenge, or dose not specified. (random)",
+      "target" : null
+    },
+    {
+      "id" : "1M",
+      "source" : "1 minute post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "1M@definition",
+      "source" : "1 minute post challenge",
+      "target" : null
+    },
+    {
+      "id" : "2M",
+      "source" : "2 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "2M@definition",
+      "source" : "2 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "3M",
+      "source" : "3 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "3M@definition",
+      "source" : "3 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "4M",
+      "source" : "4 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "4M@definition",
+      "source" : "4 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "5M",
+      "source" : "5 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "5M@definition",
+      "source" : "5 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "6M",
+      "source" : "6 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "6M@definition",
+      "source" : "6 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "7M",
+      "source" : "7 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "7M@definition",
+      "source" : "7 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "8M",
+      "source" : "8 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "8M@definition",
+      "source" : "8 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "9M",
+      "source" : "9 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "9M@definition",
+      "source" : "9 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "10M",
+      "source" : "10 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "10M@definition",
+      "source" : "10 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "15M",
+      "source" : "15 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "15M@definition",
+      "source" : "15 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "20M",
+      "source" : "20 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "20M@definition",
+      "source" : "20 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "25M",
+      "source" : "25 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "25M@definition",
+      "source" : "25 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "30M",
+      "source" : "30 minutes post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "30M@definition",
+      "source" : "30 minutes post challenge",
+      "target" : null
+    },
+    {
+      "id" : "1H",
+      "source" : "1 hour post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "1H@definition",
+      "source" : "1 hour post challenge",
+      "target" : null
+    },
+    {
+      "id" : "2H",
+      "source" : "2 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "2H@definition",
+      "source" : "2 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "2.5H",
+      "source" : "2 1/2 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "2.5H@definition",
+      "source" : "2 1/2 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "3H",
+      "source" : "3 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "3H@definition",
+      "source" : "3 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "4H",
+      "source" : "4 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "4H@definition",
+      "source" : "4 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "5H",
+      "source" : "5  hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "5H@definition",
+      "source" : "5  hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "6H",
+      "source" : "6 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "6H@definition",
+      "source" : "6 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "7H",
+      "source" : "7 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "7H@definition",
+      "source" : "7 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "8H",
+      "source" : "8 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "8H@definition",
+      "source" : "8 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "8H SHIFT",
+      "source" : "8 hours aligned on nursing shifts",
+      "target" : ""
+    },
+    {
+      "id" : "8H SHIFT@definition",
+      "source" : "8 hours aligned on nursing shifts",
+      "target" : null
+    },
+    {
+      "id" : "12H",
+      "source" : "12 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "12H@definition",
+      "source" : "12 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "24H",
+      "source" : "24 hours post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "24H@definition",
+      "source" : "24 hours post challenge",
+      "target" : null
+    },
+    {
+      "id" : "2D",
+      "source" : "2 days",
+      "target" : ""
+    },
+    {
+      "id" : "2D@definition",
+      "source" : "2 days",
+      "target" : null
+    },
+    {
+      "id" : "3D",
+      "source" : "3 days",
+      "target" : ""
+    },
+    {
+      "id" : "3D@definition",
+      "source" : "3 days",
+      "target" : null
+    },
+    {
+      "id" : "4D",
+      "source" : "4 days",
+      "target" : ""
+    },
+    {
+      "id" : "4D@definition",
+      "source" : "4 days",
+      "target" : null
+    },
+    {
+      "id" : "5D",
+      "source" : "5 days",
+      "target" : ""
+    },
+    {
+      "id" : "5D@definition",
+      "source" : "5 days",
+      "target" : null
+    },
+    {
+      "id" : "6D",
+      "source" : "6 days",
+      "target" : ""
+    },
+    {
+      "id" : "6D@definition",
+      "source" : "6 days",
+      "target" : null
+    },
+    {
+      "id" : "7D",
+      "source" : "7 days",
+      "target" : ""
+    },
+    {
+      "id" : "7D@definition",
+      "source" : "7 days",
+      "target" : null
+    },
+    {
+      "id" : "1W",
+      "source" : "1 week",
+      "target" : ""
+    },
+    {
+      "id" : "1W@definition",
+      "source" : "1 week",
+      "target" : null
+    },
+    {
+      "id" : "10D",
+      "source" : "10 days",
+      "target" : ""
+    },
+    {
+      "id" : "10D@definition",
+      "source" : "10 days",
+      "target" : null
+    },
+    {
+      "id" : "2W",
+      "source" : "2 weeks",
+      "target" : ""
+    },
+    {
+      "id" : "2W@definition",
+      "source" : "2 weeks",
+      "target" : null
+    },
+    {
+      "id" : "3W",
+      "source" : "3 weeks",
+      "target" : ""
+    },
+    {
+      "id" : "3W@definition",
+      "source" : "3 weeks",
+      "target" : null
+    },
+    {
+      "id" : "4W",
+      "source" : "4 weeks",
+      "target" : ""
+    },
+    {
+      "id" : "4W@definition",
+      "source" : "4 weeks",
+      "target" : null
+    },
+    {
+      "id" : "1L",
+      "source" : "1 month (30 days) post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "1L@definition",
+      "source" : "1 month (30 days) post challenge",
+      "target" : null
+    },
+    {
+      "id" : "2L",
+      "source" : "2 months (60 days) post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "2L@definition",
+      "source" : "2 months (60 days) post challenge",
+      "target" : null
+    },
+    {
+      "id" : "3L",
+      "source" : "3 months (90 days) post challenge",
+      "target" : ""
+    },
+    {
+      "id" : "3L@definition",
+      "source" : "3 months (90 days) post challenge",
+      "target" : null
+    }]
+  }]
+}

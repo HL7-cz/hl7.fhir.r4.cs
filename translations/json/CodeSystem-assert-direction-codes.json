@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-assert-direction-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "response",
+      "source" : "response",
+      "target" : ""
+    },
+    {
+      "id" : "response@definition",
+      "source" : "The assertion is evaluated on the response. This is the default value.",
+      "target" : ""
+    },
+    {
+      "id" : "request",
+      "source" : "request",
+      "target" : ""
+    },
+    {
+      "id" : "request@definition",
+      "source" : "The assertion is evaluated on the request.",
+      "target" : ""
+    }]
+  }]
+}

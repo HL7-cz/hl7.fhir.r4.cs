@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-devicealert-manifestation",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "auditory",
+      "source" : "Auditory",
+      "target" : ""
+    },
+    {
+      "id" : "auditory@definition",
+      "source" : "The signal is annunciated using sound (e.g. a chime)",
+      "target" : ""
+    },
+    {
+      "id" : "vibratory",
+      "source" : "Vibratory",
+      "target" : ""
+    },
+    {
+      "id" : "vibratory@definition",
+      "source" : "The signal is annunciated using a vibrating tactile method",
+      "target" : ""
+    },
+    {
+      "id" : "visual",
+      "source" : "Visual",
+      "target" : ""
+    },
+    {
+      "id" : "visual@definition",
+      "source" : "The signal is annunciated using light (e.g. an illuminated icon, flashing light, or text message)",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,188 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr "neznámá hodnota"
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The value is expected to exist but is not known."
+msgstr "Předpokládá se, že hodnota existuje, ale není známa."
+
+#: asked-unknown
+msgctxt "asked-unknown"
+msgid "Asked But Unknown"
+msgstr "hodnota neznámá i po dotazu"
+
+#: asked-unknown@definition
+msgctxt "asked-unknown@definition"
+msgid "The source was asked but does not know the value."
+msgstr "Zdroj byl dotázán, ale hodnotu nezná."
+
+#: temp-unknown
+msgctxt "temp-unknown"
+msgid "Temporarily Unknown"
+msgstr "dočasně neznámá hodnota"
+
+#: temp-unknown@definition
+msgctxt "temp-unknown@definition"
+msgid "There is reason to expect (from the workflow) that the value may become known."
+msgstr "Na základě pracovního postupu lze očekávat, že hodnota může být později zjištěna."
+
+#: not-asked
+msgctxt "not-asked"
+msgid "Not Asked"
+msgstr "nezjišťováno"
+
+#: not-asked@definition
+msgctxt "not-asked@definition"
+msgid "The workflow didn't lead to this value being known."
+msgstr "V rámci pracovního postupu nedošlo ke zjištění této hodnoty."
+
+#: asked-declined
+msgctxt "asked-declined"
+msgid "Asked But Declined"
+msgstr "odpověď odmítnuta"
+
+#: asked-declined@definition
+msgctxt "asked-declined@definition"
+msgid "The source was asked but declined to answer."
+msgstr "Zdroj byl dotázán, ale odmítl odpovědět."
+
+#: masked
+msgctxt "masked"
+msgid "Masked"
+msgstr "skryto"
+
+#: masked@definition
+msgctxt "masked@definition"
+msgid "The information is not available due to security, privacy or related reasons."
+msgstr "Informace není dostupná z důvodů bezpečnosti, ochrany soukromí nebo souvisejících důvodů."
+
+#: masked@codesystem-concept-comments
+msgctxt "masked@codesystem-concept-comments"
+msgid "Using \"masked\" may be breach of security or confidentiality, but there are times when its use is required to support alternate workflows for gaining access to denied information."
+msgstr "Samotné použití kódu „skryto“ může narušit bezpečnost nebo důvěrnost informací. V některých případech je však nezbytné pro podporu alternativních pracovních postupů umožňujících získat přístup k odepřeným informacím."
+
+#: not-applicable
+msgctxt "not-applicable"
+msgid "Not Applicable"
+msgstr "nelze použít"
+
+#: not-applicable@definition
+msgctxt "not-applicable@definition"
+msgid "There is no proper value for this element (e.g. last menstrual period for a male)."
+msgstr "Pro tento prvek neexistuje odpovídající hodnota (například datum poslední menstruace u muže)."
+
+#: unsupported
+msgctxt "unsupported"
+msgid "Unsupported"
+msgstr "nepodporováno"
+
+#: unsupported@definition
+msgctxt "unsupported@definition"
+msgid "The source system wasn't capable of supporting this element."
+msgstr "Zdrojový systém nebyl schopen tento prvek podporovat."
+
+#: as-text
+msgctxt "as-text"
+msgid "As Text"
+msgstr "uvedeno v textu"
+
+#: as-text@definition
+msgctxt "as-text@definition"
+msgid "The content of the data is represented in the resource narrative."
+msgstr "Údaj je uveden v textové části zdroje (narrative)."
+
+#: as-text@codesystem-concept-comments
+msgctxt "as-text@codesystem-concept-comments"
+msgid "It may be linked by internal references (e.g. xml:id). This usually implies that the value could not be represented in the correct format - this may be due to system limitations, or this particular data value."
+msgstr "Na údaj mohou odkazovat interní odkazy (například xml:id). Obvykle to znamená, že hodnotu nebylo možné vyjádřit ve správném formátu, ať už kvůli omezením systému, nebo povaze konkrétní hodnoty."
+
+#: error
+msgctxt "error"
+msgid "Error"
+msgstr "chyba"
+
+#: error@definition
+msgctxt "error@definition"
+msgid "Some system or workflow process error means that the information is not available."
+msgstr "Informace není dostupná v důsledku chyby systému nebo procesu v rámci pracovního postupu."
+
+#: not-a-number
+msgctxt "not-a-number"
+msgid "Not a Number (NaN)"
+msgstr "není číslo (NaN)"
+
+#: not-a-number@definition
+msgctxt "not-a-number@definition"
+msgid "The numeric value is undefined or unrepresentable due to a floating point processing error."
+msgstr "Číselná hodnota je nedefinovaná nebo ji nelze reprezentovat kvůli chybě při zpracování čísel s pohyblivou řádovou čárkou."
+
+#: not-a-number@codesystem-concept-comments
+msgctxt "not-a-number@codesystem-concept-comments"
+msgid "This is sometimes an output value from measuring devices."
+msgstr "Taková hodnota se někdy vyskytuje na výstupu měřicích přístrojů."
+
+#: negative-infinity
+msgctxt "negative-infinity"
+msgid "Negative Infinity (NINF)"
+msgstr "záporné nekonečno (NINF)"
+
+#: negative-infinity@definition
+msgctxt "negative-infinity@definition"
+msgid "The numeric value is excessively low and unrepresentable due to a floating point processing error."
+msgstr "Číselná hodnota je příliš nízká a nelze ji reprezentovat kvůli chybě při zpracování čísel s pohyblivou řádovou čárkou."
+
+#: negative-infinity@codesystem-concept-comments
+msgctxt "negative-infinity@codesystem-concept-comments"
+msgid "This is sometimes an output value from measuring devices."
+msgstr "Taková hodnota se někdy vyskytuje na výstupu měřicích přístrojů."
+
+#: positive-infinity
+msgctxt "positive-infinity"
+msgid "Positive Infinity (PINF)"
+msgstr "kladné nekonečno (PINF)"
+
+#: positive-infinity@definition
+msgctxt "positive-infinity@definition"
+msgid "The numeric value is excessively high and unrepresentable due to a floating point processing error."
+msgstr "Číselná hodnota je příliš vysoká a nelze ji reprezentovat kvůli chybě při zpracování čísel s pohyblivou řádovou čárkou."
+
+#: positive-infinity@codesystem-concept-comments
+msgctxt "positive-infinity@codesystem-concept-comments"
+msgid "This is sometimes an output value from measuring devices."
+msgstr "Taková hodnota se někdy vyskytuje na výstupu měřicích přístrojů."
+
+#: not-performed
+msgctxt "not-performed"
+msgid "Not Performed"
+msgstr "neprovedeno"
+
+#: not-performed@definition
+msgctxt "not-performed@definition"
+msgid "The value is not available because the observation procedure (test, etc.) was not performed."
+msgstr "Hodnota není dostupná, protože nebyl proveden postup pro její zjištění (vyšetření, test apod.)."
+
+#: not-permitted
+msgctxt "not-permitted"
+msgid "Not Permitted"
+msgstr "nepovoleno"
+
+#: not-permitted@definition
+msgctxt "not-permitted@definition"
+msgid "The value is not permitted in this context (e.g. due to profiles, or the base data types)."
+msgstr "Hodnota není v tomto kontextu povolena, například kvůli omezením profilů nebo základních datových typů."
+
+#: not-permitted@codesystem-concept-comments
+msgctxt "not-permitted@codesystem-concept-comments"
+msgid "This is most often associated with required bindings that do not include the actual code used, but may be used with other data types."
+msgstr "Nejčastěji jde o povinnou vazbu na množinu hodnot, která neobsahuje skutečně použitý kód. Tento důvod však lze použít i u jiných datových typů."

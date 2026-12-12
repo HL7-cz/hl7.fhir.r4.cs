@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0157",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ANY",
+      "source" : "Any status",
+      "target" : ""
+    },
+    {
+      "id" : "ANY@definition",
+      "source" : "Any status",
+      "target" : null
+    },
+    {
+      "id" : "CFN",
+      "source" : "Current final value, whether final or corrected",
+      "target" : ""
+    },
+    {
+      "id" : "CFN@definition",
+      "source" : "Current final value, whether final or corrected",
+      "target" : null
+    },
+    {
+      "id" : "COR",
+      "source" : "Corrected only (no final with corrections)",
+      "target" : ""
+    },
+    {
+      "id" : "COR@definition",
+      "source" : "Corrected only (no final with corrections)",
+      "target" : null
+    },
+    {
+      "id" : "FIN",
+      "source" : "Final only (no corrections)",
+      "target" : ""
+    },
+    {
+      "id" : "FIN@definition",
+      "source" : "Final only (no corrections)",
+      "target" : null
+    },
+    {
+      "id" : "PRE",
+      "source" : "Preliminary",
+      "target" : ""
+    },
+    {
+      "id" : "PRE@definition",
+      "source" : "Preliminary",
+      "target" : null
+    },
+    {
+      "id" : "REP",
+      "source" : "Report completion date/time",
+      "target" : ""
+    },
+    {
+      "id" : "REP@definition",
+      "source" : "Report completion date/time",
+      "target" : null
+    }]
+  }]
+}

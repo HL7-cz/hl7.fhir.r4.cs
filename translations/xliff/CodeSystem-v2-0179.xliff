@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0179" original="Resource CodeSystem-v2-0179" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0179" resname="NE">
+        <source>Never.  No application-level response needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="NE@definition">
+        <source>Never.  No application-level response needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="ER">
+        <source>Error/Reject conditions only.  Only MFA segments denoting errors must be returned via the application-level acknowledgment for this message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="ER@definition">
+        <source>Error/Reject conditions only.  Only MFA segments denoting errors must be returned via the application-level acknowledgment for this message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="AL">
+        <source>Always.  All MFA segments (whether denoting errors or not) must be returned via the application-level acknowledgment message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="AL@definition">
+        <source>Always.  All MFA segments (whether denoting errors or not) must be returned via the application-level acknowledgment message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="SU">
+        <source>Success.  Only MFA segments denoting success must be returned via the application-level acknowledgment for this message</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0179" resname="SU@definition">
+        <source>Success.  Only MFA segments denoting success must be returned via the application-level acknowledgment for this message</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

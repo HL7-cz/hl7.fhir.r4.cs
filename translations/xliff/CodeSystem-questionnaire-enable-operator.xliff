@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-questionnaire-enable-operator" original="Resource CodeSystem-questionnaire-enable-operator" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="exists">
+        <source>Exists</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="exists@definition">
+        <source>True if whether an answer exists is equal to the enableWhen answer (which must be a boolean).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="=">
+        <source>Equals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="=@definition">
+        <source>True if whether at least one answer has a value that is equal to the enableWhen answer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="!=">
+        <source>Not Equals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="!=@definition">
+        <source>True if whether at least no answer has a value that is equal to the enableWhen answer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname=">">
+        <source>Greater Than</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname=">@definition">
+        <source>True if whether at least no answer has a value that is greater than the enableWhen answer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="<">
+        <source>Less Than</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="<@definition">
+        <source>True if whether at least no answer has a value that is less than the enableWhen answer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname=">=">
+        <source>Greater or Equals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname=">=@definition">
+        <source>True if whether at least no answer has a value that is greater or equal to the enableWhen answer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="<=">
+        <source>Less or Equals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-enable-operator" resname="<=@definition">
+        <source>True if whether at least no answer has a value that is less or equal to the enableWhen answer.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

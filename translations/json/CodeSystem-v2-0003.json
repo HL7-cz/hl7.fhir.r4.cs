@@ -1,0 +1,4097 @@
+{
+  "id" : "CodeSystem-v2-0003",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "X01",
+      "source" : "PEX - Product experience",
+      "target" : ""
+    },
+    {
+      "id" : "X01@definition",
+      "source" : "PEX - Product experience",
+      "target" : null
+    },
+    {
+      "id" : "A01",
+      "source" : "ADT/ACK - Admit/visit notification",
+      "target" : ""
+    },
+    {
+      "id" : "A01@definition",
+      "source" : "ADT/ACK - Admit/visit notification",
+      "target" : null
+    },
+    {
+      "id" : "A02",
+      "source" : "ADT/ACK - Transfer a patient",
+      "target" : ""
+    },
+    {
+      "id" : "A02@definition",
+      "source" : "ADT/ACK - Transfer a patient",
+      "target" : null
+    },
+    {
+      "id" : "A03",
+      "source" : "ADT/ACK -  Discharge/end visit",
+      "target" : ""
+    },
+    {
+      "id" : "A03@definition",
+      "source" : "ADT/ACK -  Discharge/end visit",
+      "target" : null
+    },
+    {
+      "id" : "A04",
+      "source" : "ADT/ACK -  Register a patient",
+      "target" : ""
+    },
+    {
+      "id" : "A04@definition",
+      "source" : "ADT/ACK -  Register a patient",
+      "target" : null
+    },
+    {
+      "id" : "A05",
+      "source" : "ADT/ACK -  Pre-admit a patient",
+      "target" : ""
+    },
+    {
+      "id" : "A05@definition",
+      "source" : "ADT/ACK -  Pre-admit a patient",
+      "target" : null
+    },
+    {
+      "id" : "A06",
+      "source" : "ADT/ACK -  Change an outpatient to an inpatient",
+      "target" : ""
+    },
+    {
+      "id" : "A06@definition",
+      "source" : "ADT/ACK -  Change an outpatient to an inpatient",
+      "target" : null
+    },
+    {
+      "id" : "A07",
+      "source" : "ADT/ACK -  Change an inpatient to an outpatient",
+      "target" : ""
+    },
+    {
+      "id" : "A07@definition",
+      "source" : "ADT/ACK -  Change an inpatient to an outpatient",
+      "target" : null
+    },
+    {
+      "id" : "A08",
+      "source" : "ADT/ACK -  Update patient information",
+      "target" : ""
+    },
+    {
+      "id" : "A08@definition",
+      "source" : "ADT/ACK -  Update patient information",
+      "target" : null
+    },
+    {
+      "id" : "A09",
+      "source" : "ADT/ACK -  Patient departing - tracking",
+      "target" : ""
+    },
+    {
+      "id" : "A09@definition",
+      "source" : "ADT/ACK -  Patient departing - tracking",
+      "target" : null
+    },
+    {
+      "id" : "A10",
+      "source" : "ADT/ACK -  Patient arriving - tracking",
+      "target" : ""
+    },
+    {
+      "id" : "A10@definition",
+      "source" : "ADT/ACK -  Patient arriving - tracking",
+      "target" : null
+    },
+    {
+      "id" : "A11",
+      "source" : "ADT/ACK -  Cancel admit/visit notification",
+      "target" : ""
+    },
+    {
+      "id" : "A11@definition",
+      "source" : "ADT/ACK -  Cancel admit/visit notification",
+      "target" : null
+    },
+    {
+      "id" : "A12",
+      "source" : "ADT/ACK -  Cancel transfer",
+      "target" : ""
+    },
+    {
+      "id" : "A12@definition",
+      "source" : "ADT/ACK -  Cancel transfer",
+      "target" : null
+    },
+    {
+      "id" : "A13",
+      "source" : "ADT/ACK -  Cancel discharge/end visit",
+      "target" : ""
+    },
+    {
+      "id" : "A13@definition",
+      "source" : "ADT/ACK -  Cancel discharge/end visit",
+      "target" : null
+    },
+    {
+      "id" : "A14",
+      "source" : "ADT/ACK -  Pending admit",
+      "target" : ""
+    },
+    {
+      "id" : "A14@definition",
+      "source" : "ADT/ACK -  Pending admit",
+      "target" : null
+    },
+    {
+      "id" : "A15",
+      "source" : "ADT/ACK -  Pending transfer",
+      "target" : ""
+    },
+    {
+      "id" : "A15@definition",
+      "source" : "ADT/ACK -  Pending transfer",
+      "target" : null
+    },
+    {
+      "id" : "A16",
+      "source" : "ADT/ACK -  Pending discharge",
+      "target" : ""
+    },
+    {
+      "id" : "A16@definition",
+      "source" : "ADT/ACK -  Pending discharge",
+      "target" : null
+    },
+    {
+      "id" : "A17",
+      "source" : "ADT/ACK -  Swap patients",
+      "target" : ""
+    },
+    {
+      "id" : "A17@definition",
+      "source" : "ADT/ACK -  Swap patients",
+      "target" : null
+    },
+    {
+      "id" : "A18",
+      "source" : "ADT/ACK -  Merge patient information",
+      "target" : ""
+    },
+    {
+      "id" : "A18@definition",
+      "source" : "ADT/ACK -  Merge patient information",
+      "target" : null
+    },
+    {
+      "id" : "A19",
+      "source" : "QRY/ADR -  Patient query",
+      "target" : ""
+    },
+    {
+      "id" : "A19@definition",
+      "source" : "QRY/ADR -  Patient query",
+      "target" : null
+    },
+    {
+      "id" : "A20",
+      "source" : "ADT/ACK -  Bed status update",
+      "target" : ""
+    },
+    {
+      "id" : "A20@definition",
+      "source" : "ADT/ACK -  Bed status update",
+      "target" : null
+    },
+    {
+      "id" : "A21",
+      "source" : "ADT/ACK -  Patient goes on a \"leave of absence\"",
+      "target" : ""
+    },
+    {
+      "id" : "A21@definition",
+      "source" : "ADT/ACK -  Patient goes on a \"leave of absence\"",
+      "target" : null
+    },
+    {
+      "id" : "A22",
+      "source" : "ADT/ACK -  Patient returns from a \"leave of absence\"",
+      "target" : ""
+    },
+    {
+      "id" : "A22@definition",
+      "source" : "ADT/ACK -  Patient returns from a \"leave of absence\"",
+      "target" : null
+    },
+    {
+      "id" : "A23",
+      "source" : "ADT/ACK -  Delete a patient record",
+      "target" : ""
+    },
+    {
+      "id" : "A23@definition",
+      "source" : "ADT/ACK -  Delete a patient record",
+      "target" : null
+    },
+    {
+      "id" : "A24",
+      "source" : "ADT/ACK -  Link patient information",
+      "target" : ""
+    },
+    {
+      "id" : "A24@definition",
+      "source" : "ADT/ACK -  Link patient information",
+      "target" : null
+    },
+    {
+      "id" : "A25",
+      "source" : "ADT/ACK -  Cancel pending discharge",
+      "target" : ""
+    },
+    {
+      "id" : "A25@definition",
+      "source" : "ADT/ACK -  Cancel pending discharge",
+      "target" : null
+    },
+    {
+      "id" : "A26",
+      "source" : "ADT/ACK -  Cancel pending transfer",
+      "target" : ""
+    },
+    {
+      "id" : "A26@definition",
+      "source" : "ADT/ACK -  Cancel pending transfer",
+      "target" : null
+    },
+    {
+      "id" : "A27",
+      "source" : "ADT/ACK -  Cancel pending admit",
+      "target" : ""
+    },
+    {
+      "id" : "A27@definition",
+      "source" : "ADT/ACK -  Cancel pending admit",
+      "target" : null
+    },
+    {
+      "id" : "A28",
+      "source" : "ADT/ACK -  Add person information",
+      "target" : ""
+    },
+    {
+      "id" : "A28@definition",
+      "source" : "ADT/ACK -  Add person information",
+      "target" : null
+    },
+    {
+      "id" : "A29",
+      "source" : "ADT/ACK -  Delete person information",
+      "target" : ""
+    },
+    {
+      "id" : "A29@definition",
+      "source" : "ADT/ACK -  Delete person information",
+      "target" : null
+    },
+    {
+      "id" : "A30",
+      "source" : "ADT/ACK -  Merge person information",
+      "target" : ""
+    },
+    {
+      "id" : "A30@definition",
+      "source" : "ADT/ACK -  Merge person information",
+      "target" : null
+    },
+    {
+      "id" : "A31",
+      "source" : "ADT/ACK -  Update person information",
+      "target" : ""
+    },
+    {
+      "id" : "A31@definition",
+      "source" : "ADT/ACK -  Update person information",
+      "target" : null
+    },
+    {
+      "id" : "A32",
+      "source" : "ADT/ACK -  Cancel patient arriving - tracking",
+      "target" : ""
+    },
+    {
+      "id" : "A32@definition",
+      "source" : "ADT/ACK -  Cancel patient arriving - tracking",
+      "target" : null
+    },
+    {
+      "id" : "A33",
+      "source" : "ADT/ACK -  Cancel patient departing - tracking",
+      "target" : ""
+    },
+    {
+      "id" : "A33@definition",
+      "source" : "ADT/ACK -  Cancel patient departing - tracking",
+      "target" : null
+    },
+    {
+      "id" : "A34",
+      "source" : "ADT/ACK -  Merge patient information - patient ID only",
+      "target" : ""
+    },
+    {
+      "id" : "A34@definition",
+      "source" : "ADT/ACK -  Merge patient information - patient ID only",
+      "target" : null
+    },
+    {
+      "id" : "A35",
+      "source" : "ADT/ACK -  Merge patient information - account number only",
+      "target" : ""
+    },
+    {
+      "id" : "A35@definition",
+      "source" : "ADT/ACK -  Merge patient information - account number only",
+      "target" : null
+    },
+    {
+      "id" : "A36",
+      "source" : "ADT/ACK -  Merge patient information - patient ID and account number",
+      "target" : ""
+    },
+    {
+      "id" : "A36@definition",
+      "source" : "ADT/ACK -  Merge patient information - patient ID and account number",
+      "target" : null
+    },
+    {
+      "id" : "A37",
+      "source" : "ADT/ACK -  Unlink patient information",
+      "target" : ""
+    },
+    {
+      "id" : "A37@definition",
+      "source" : "ADT/ACK -  Unlink patient information",
+      "target" : null
+    },
+    {
+      "id" : "A38",
+      "source" : "ADT/ACK - Cancel pre-admit",
+      "target" : ""
+    },
+    {
+      "id" : "A38@definition",
+      "source" : "ADT/ACK - Cancel pre-admit",
+      "target" : null
+    },
+    {
+      "id" : "A39",
+      "source" : "ADT/ACK - Merge person - patient ID",
+      "target" : ""
+    },
+    {
+      "id" : "A39@definition",
+      "source" : "ADT/ACK - Merge person - patient ID",
+      "target" : null
+    },
+    {
+      "id" : "A40",
+      "source" : "ADT/ACK - Merge patient - patient identifier list",
+      "target" : ""
+    },
+    {
+      "id" : "A40@definition",
+      "source" : "ADT/ACK - Merge patient - patient identifier list",
+      "target" : null
+    },
+    {
+      "id" : "A41",
+      "source" : "ADT/ACK - Merge account - patient account number",
+      "target" : ""
+    },
+    {
+      "id" : "A41@definition",
+      "source" : "ADT/ACK - Merge account - patient account number",
+      "target" : null
+    },
+    {
+      "id" : "A42",
+      "source" : "ADT/ACK - Merge visit - visit number",
+      "target" : ""
+    },
+    {
+      "id" : "A42@definition",
+      "source" : "ADT/ACK - Merge visit - visit number",
+      "target" : null
+    },
+    {
+      "id" : "A43",
+      "source" : "ADT/ACK - Move patient information - patient identifier list",
+      "target" : ""
+    },
+    {
+      "id" : "A43@definition",
+      "source" : "ADT/ACK - Move patient information - patient identifier list",
+      "target" : null
+    },
+    {
+      "id" : "A44",
+      "source" : "ADT/ACK - Move account information - patient account number",
+      "target" : ""
+    },
+    {
+      "id" : "A44@definition",
+      "source" : "ADT/ACK - Move account information - patient account number",
+      "target" : null
+    },
+    {
+      "id" : "A45",
+      "source" : "ADT/ACK - Move visit information - visit number",
+      "target" : ""
+    },
+    {
+      "id" : "A45@definition",
+      "source" : "ADT/ACK - Move visit information - visit number",
+      "target" : null
+    },
+    {
+      "id" : "A46",
+      "source" : "ADT/ACK - Change patient ID",
+      "target" : ""
+    },
+    {
+      "id" : "A46@definition",
+      "source" : "ADT/ACK - Change patient ID",
+      "target" : null
+    },
+    {
+      "id" : "A47",
+      "source" : "ADT/ACK - Change patient identifier list",
+      "target" : ""
+    },
+    {
+      "id" : "A47@definition",
+      "source" : "ADT/ACK - Change patient identifier list",
+      "target" : null
+    },
+    {
+      "id" : "A48",
+      "source" : "ADT/ACK - Change alternate patient ID",
+      "target" : ""
+    },
+    {
+      "id" : "A48@definition",
+      "source" : "ADT/ACK - Change alternate patient ID",
+      "target" : null
+    },
+    {
+      "id" : "A49",
+      "source" : "ADT/ACK - Change patient account number",
+      "target" : ""
+    },
+    {
+      "id" : "A49@definition",
+      "source" : "ADT/ACK - Change patient account number",
+      "target" : null
+    },
+    {
+      "id" : "A50",
+      "source" : "ADT/ACK - Change visit number",
+      "target" : ""
+    },
+    {
+      "id" : "A50@definition",
+      "source" : "ADT/ACK - Change visit number",
+      "target" : null
+    },
+    {
+      "id" : "A51",
+      "source" : "ADT/ACK - Change alternate visit ID",
+      "target" : ""
+    },
+    {
+      "id" : "A51@definition",
+      "source" : "ADT/ACK - Change alternate visit ID",
+      "target" : null
+    },
+    {
+      "id" : "A52",
+      "source" : "ADT/ACK - Cancel leave of absence for a patient",
+      "target" : ""
+    },
+    {
+      "id" : "A52@definition",
+      "source" : "ADT/ACK - Cancel leave of absence for a patient",
+      "target" : null
+    },
+    {
+      "id" : "A53",
+      "source" : "ADT/ACK - Cancel patient returns from a leave of absence",
+      "target" : ""
+    },
+    {
+      "id" : "A53@definition",
+      "source" : "ADT/ACK - Cancel patient returns from a leave of absence",
+      "target" : null
+    },
+    {
+      "id" : "A54",
+      "source" : "ADT/ACK - Change attending doctor",
+      "target" : ""
+    },
+    {
+      "id" : "A54@definition",
+      "source" : "ADT/ACK - Change attending doctor",
+      "target" : null
+    },
+    {
+      "id" : "A55",
+      "source" : "ADT/ACK - Cancel change attending doctor",
+      "target" : ""
+    },
+    {
+      "id" : "A55@definition",
+      "source" : "ADT/ACK - Cancel change attending doctor",
+      "target" : null
+    },
+    {
+      "id" : "A60",
+      "source" : "ADT/ACK - Update allergy information",
+      "target" : ""
+    },
+    {
+      "id" : "A60@definition",
+      "source" : "ADT/ACK - Update allergy information",
+      "target" : null
+    },
+    {
+      "id" : "A61",
+      "source" : "ADT/ACK - Change consulting doctor",
+      "target" : ""
+    },
+    {
+      "id" : "A61@definition",
+      "source" : "ADT/ACK - Change consulting doctor",
+      "target" : null
+    },
+    {
+      "id" : "A62",
+      "source" : "ADT/ACK - Cancel change consulting doctor",
+      "target" : ""
+    },
+    {
+      "id" : "A62@definition",
+      "source" : "ADT/ACK - Cancel change consulting doctor",
+      "target" : null
+    },
+    {
+      "id" : "B01",
+      "source" : "PMU/ACK - Add personnel record",
+      "target" : ""
+    },
+    {
+      "id" : "B01@definition",
+      "source" : "PMU/ACK - Add personnel record",
+      "target" : null
+    },
+    {
+      "id" : "B02",
+      "source" : "PMU/ACK - Update personnel record",
+      "target" : ""
+    },
+    {
+      "id" : "B02@definition",
+      "source" : "PMU/ACK - Update personnel record",
+      "target" : null
+    },
+    {
+      "id" : "B03",
+      "source" : "PMU/ACK - Delete personnel re cord",
+      "target" : ""
+    },
+    {
+      "id" : "B03@definition",
+      "source" : "PMU/ACK - Delete personnel re cord",
+      "target" : null
+    },
+    {
+      "id" : "B04",
+      "source" : "PMU/ACK - Active practicing person",
+      "target" : ""
+    },
+    {
+      "id" : "B04@definition",
+      "source" : "PMU/ACK - Active practicing person",
+      "target" : null
+    },
+    {
+      "id" : "B05",
+      "source" : "PMU/ACK - Deactivate practicing person",
+      "target" : ""
+    },
+    {
+      "id" : "B05@definition",
+      "source" : "PMU/ACK - Deactivate practicing person",
+      "target" : null
+    },
+    {
+      "id" : "B06",
+      "source" : "PMU/ACK - Terminate practicing person",
+      "target" : ""
+    },
+    {
+      "id" : "B06@definition",
+      "source" : "PMU/ACK - Terminate practicing person",
+      "target" : null
+    },
+    {
+      "id" : "B07",
+      "source" : "PMU/ACK - Grant Certificate/Permission",
+      "target" : ""
+    },
+    {
+      "id" : "B07@definition",
+      "source" : "PMU/ACK - Grant Certificate/Permission",
+      "target" : null
+    },
+    {
+      "id" : "B08",
+      "source" : "PMU/ACK - Revoke Certificate/Permission",
+      "target" : ""
+    },
+    {
+      "id" : "B08@definition",
+      "source" : "PMU/ACK - Revoke Certificate/Permission",
+      "target" : null
+    },
+    {
+      "id" : "C01",
+      "source" : "CRM - Register a patient on a clinical trial",
+      "target" : ""
+    },
+    {
+      "id" : "C01@definition",
+      "source" : "CRM - Register a patient on a clinical trial",
+      "target" : null
+    },
+    {
+      "id" : "C02",
+      "source" : "CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)",
+      "target" : ""
+    },
+    {
+      "id" : "C02@definition",
+      "source" : "CRM - Cancel a patient registration on clinical trial (for clerical mistakes only)",
+      "target" : null
+    },
+    {
+      "id" : "C03",
+      "source" : "CRM - Correct/update registration information",
+      "target" : ""
+    },
+    {
+      "id" : "C03@definition",
+      "source" : "CRM - Correct/update registration information",
+      "target" : null
+    },
+    {
+      "id" : "C04",
+      "source" : "CRM - Patient has gone off a clinical trial",
+      "target" : ""
+    },
+    {
+      "id" : "C04@definition",
+      "source" : "CRM - Patient has gone off a clinical trial",
+      "target" : null
+    },
+    {
+      "id" : "C05",
+      "source" : "CRM - Patient enters phase of clinical trial",
+      "target" : ""
+    },
+    {
+      "id" : "C05@definition",
+      "source" : "CRM - Patient enters phase of clinical trial",
+      "target" : null
+    },
+    {
+      "id" : "C06",
+      "source" : "CRM - Cancel patient entering a phase (clerical mistake)",
+      "target" : ""
+    },
+    {
+      "id" : "C06@definition",
+      "source" : "CRM - Cancel patient entering a phase (clerical mistake)",
+      "target" : null
+    },
+    {
+      "id" : "C07",
+      "source" : "CRM - Correct/update phase information",
+      "target" : ""
+    },
+    {
+      "id" : "C07@definition",
+      "source" : "CRM - Correct/update phase information",
+      "target" : null
+    },
+    {
+      "id" : "C08",
+      "source" : "CRM - Patient has gone off phase of clinical trial",
+      "target" : ""
+    },
+    {
+      "id" : "C08@definition",
+      "source" : "CRM - Patient has gone off phase of clinical trial",
+      "target" : null
+    },
+    {
+      "id" : "C09",
+      "source" : "CSU - Automated time intervals for reporting, like monthly",
+      "target" : ""
+    },
+    {
+      "id" : "C09@definition",
+      "source" : "CSU - Automated time intervals for reporting, like monthly",
+      "target" : null
+    },
+    {
+      "id" : "C10",
+      "source" : "CSU - Patient completes the clinical trial",
+      "target" : ""
+    },
+    {
+      "id" : "C10@definition",
+      "source" : "CSU - Patient completes the clinical trial",
+      "target" : null
+    },
+    {
+      "id" : "C11",
+      "source" : "CSU - Patient completes a phase of the clinical trial",
+      "target" : ""
+    },
+    {
+      "id" : "C11@definition",
+      "source" : "CSU - Patient completes a phase of the clinical trial",
+      "target" : null
+    },
+    {
+      "id" : "C12",
+      "source" : "CSU - Update/correction of patient order/result information",
+      "target" : ""
+    },
+    {
+      "id" : "C12@definition",
+      "source" : "CSU - Update/correction of patient order/result information",
+      "target" : null
+    },
+    {
+      "id" : "CNQ",
+      "source" : "Cancel Query",
+      "target" : ""
+    },
+    {
+      "id" : "CNQ@definition",
+      "source" : "Cancel Query",
+      "target" : null
+    },
+    {
+      "id" : "E01",
+      "source" : "Submit HealthCare Services Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "E01@definition",
+      "source" : "Submit HealthCare Services Invoice",
+      "target" : null
+    },
+    {
+      "id" : "E02",
+      "source" : "Cancel HealthCare Services Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "E02@definition",
+      "source" : "Cancel HealthCare Services Invoice",
+      "target" : null
+    },
+    {
+      "id" : "E03",
+      "source" : "HealthCare Services Invoice Status",
+      "target" : ""
+    },
+    {
+      "id" : "E03@definition",
+      "source" : "HealthCare Services Invoice Status",
+      "target" : null
+    },
+    {
+      "id" : "varies",
+      "source" : "MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)",
+      "target" : null
+    },
+    {
+      "id" : "varies@definition",
+      "source" : "MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)",
+      "target" : null
+    },
+    {
+      "id" : "E04",
+      "source" : "Re-Assess HealthCare Services Invoice Request",
+      "target" : ""
+    },
+    {
+      "id" : "E04@definition",
+      "source" : "Re-Assess HealthCare Services Invoice Request",
+      "target" : null
+    },
+    {
+      "id" : "E10",
+      "source" : "Edit/Adjudication Results",
+      "target" : ""
+    },
+    {
+      "id" : "E10@definition",
+      "source" : "Edit/Adjudication Results",
+      "target" : null
+    },
+    {
+      "id" : "E12",
+      "source" : "Request Additional Information",
+      "target" : ""
+    },
+    {
+      "id" : "E12@definition",
+      "source" : "Request Additional Information",
+      "target" : null
+    },
+    {
+      "id" : "E13",
+      "source" : "Additional Information Response",
+      "target" : ""
+    },
+    {
+      "id" : "E13@definition",
+      "source" : "Additional Information Response",
+      "target" : null
+    },
+    {
+      "id" : "E15",
+      "source" : "Payment/Remittance Advice",
+      "target" : ""
+    },
+    {
+      "id" : "E15@definition",
+      "source" : "Payment/Remittance Advice",
+      "target" : null
+    },
+    {
+      "id" : "E20",
+      "source" : "Submit Authorization Request",
+      "target" : ""
+    },
+    {
+      "id" : "E20@definition",
+      "source" : "Submit Authorization Request",
+      "target" : null
+    },
+    {
+      "id" : "E21",
+      "source" : "Cancel Authorization Request",
+      "target" : ""
+    },
+    {
+      "id" : "E21@definition",
+      "source" : "Cancel Authorization Request",
+      "target" : null
+    },
+    {
+      "id" : "E22",
+      "source" : "Authorization Request Status",
+      "target" : ""
+    },
+    {
+      "id" : "E22@definition",
+      "source" : "Authorization Request Status",
+      "target" : null
+    },
+    {
+      "id" : "E24",
+      "source" : "Authorization Response",
+      "target" : ""
+    },
+    {
+      "id" : "E24@definition",
+      "source" : "Authorization Response",
+      "target" : null
+    },
+    {
+      "id" : "E30",
+      "source" : "Submit Health Document related to Authorization Request",
+      "target" : ""
+    },
+    {
+      "id" : "E30@definition",
+      "source" : "Submit Health Document related to Authorization Request",
+      "target" : null
+    },
+    {
+      "id" : "E31",
+      "source" : "Cancel Health Document related to Authorization Request",
+      "target" : ""
+    },
+    {
+      "id" : "E31@definition",
+      "source" : "Cancel Health Document related to Authorization Request",
+      "target" : null
+    },
+    {
+      "id" : "I01",
+      "source" : "RQI/RPI - Request for insurance information",
+      "target" : ""
+    },
+    {
+      "id" : "I01@definition",
+      "source" : "RQI/RPI - Request for insurance information",
+      "target" : null
+    },
+    {
+      "id" : "I02",
+      "source" : "RQI/RPL - Request/receipt of patient selection display list",
+      "target" : ""
+    },
+    {
+      "id" : "I02@definition",
+      "source" : "RQI/RPL - Request/receipt of patient selection display list",
+      "target" : null
+    },
+    {
+      "id" : "I03",
+      "source" : "RQI/RPR - Request/receipt of patient selection list",
+      "target" : ""
+    },
+    {
+      "id" : "I03@definition",
+      "source" : "RQI/RPR - Request/receipt of patient selection list",
+      "target" : null
+    },
+    {
+      "id" : "I04",
+      "source" : "RQD/RPI - Request for patient demographic data",
+      "target" : ""
+    },
+    {
+      "id" : "I04@definition",
+      "source" : "RQD/RPI - Request for patient demographic data",
+      "target" : null
+    },
+    {
+      "id" : "I05",
+      "source" : "RQC/RCI - Request for patient clinical information",
+      "target" : ""
+    },
+    {
+      "id" : "I05@definition",
+      "source" : "RQC/RCI - Request for patient clinical information",
+      "target" : null
+    },
+    {
+      "id" : "I06",
+      "source" : "RQC/RCL - Request/receipt of clinical data listing",
+      "target" : ""
+    },
+    {
+      "id" : "I06@definition",
+      "source" : "RQC/RCL - Request/receipt of clinical data listing",
+      "target" : null
+    },
+    {
+      "id" : "I07",
+      "source" : "PIN/ACK - Unsolicited insurance information",
+      "target" : ""
+    },
+    {
+      "id" : "I07@definition",
+      "source" : "PIN/ACK - Unsolicited insurance information",
+      "target" : null
+    },
+    {
+      "id" : "I08",
+      "source" : "RQA/RPA - Request for treatment authorization information",
+      "target" : ""
+    },
+    {
+      "id" : "I08@definition",
+      "source" : "RQA/RPA - Request for treatment authorization information",
+      "target" : null
+    },
+    {
+      "id" : "I09",
+      "source" : "RQA/RPA - Request for modification to an authorization",
+      "target" : ""
+    },
+    {
+      "id" : "I09@definition",
+      "source" : "RQA/RPA - Request for modification to an authorization",
+      "target" : null
+    },
+    {
+      "id" : "I10",
+      "source" : "RQA/RPA - Request for resubmission of an authorization",
+      "target" : ""
+    },
+    {
+      "id" : "I10@definition",
+      "source" : "RQA/RPA - Request for resubmission of an authorization",
+      "target" : null
+    },
+    {
+      "id" : "I11",
+      "source" : "RQA/RPA - Request for cancellation of an authorization",
+      "target" : ""
+    },
+    {
+      "id" : "I11@definition",
+      "source" : "RQA/RPA - Request for cancellation of an authorization",
+      "target" : null
+    },
+    {
+      "id" : "I12",
+      "source" : "REF/RRI - Patient referral",
+      "target" : ""
+    },
+    {
+      "id" : "I12@definition",
+      "source" : "REF/RRI - Patient referral",
+      "target" : null
+    },
+    {
+      "id" : "I13",
+      "source" : "REF/RRI - Modify patient referral",
+      "target" : ""
+    },
+    {
+      "id" : "I13@definition",
+      "source" : "REF/RRI - Modify patient referral",
+      "target" : null
+    },
+    {
+      "id" : "I14",
+      "source" : "REF/RRI - Cancel patient referral",
+      "target" : ""
+    },
+    {
+      "id" : "I14@definition",
+      "source" : "REF/RRI - Cancel patient referral",
+      "target" : null
+    },
+    {
+      "id" : "I15",
+      "source" : "REF/RRI - Request patient referral status",
+      "target" : ""
+    },
+    {
+      "id" : "I15@definition",
+      "source" : "REF/RRI - Request patient referral status",
+      "target" : null
+    },
+    {
+      "id" : "I16",
+      "source" : "Collaborative Care Referral",
+      "target" : ""
+    },
+    {
+      "id" : "I16@definition",
+      "source" : "Collaborative Care Referral",
+      "target" : null
+    },
+    {
+      "id" : "I17",
+      "source" : "Modify Collaborative Care Referral",
+      "target" : ""
+    },
+    {
+      "id" : "I17@definition",
+      "source" : "Modify Collaborative Care Referral",
+      "target" : null
+    },
+    {
+      "id" : "I18",
+      "source" : "Cancel Collaborative Care Referral",
+      "target" : ""
+    },
+    {
+      "id" : "I18@definition",
+      "source" : "Cancel Collaborative Care Referral",
+      "target" : null
+    },
+    {
+      "id" : "I19",
+      "source" : "Collaborative Care Query/Collaborative Care Query Update",
+      "target" : ""
+    },
+    {
+      "id" : "I19@definition",
+      "source" : "Collaborative Care Query/Collaborative Care Query Update",
+      "target" : null
+    },
+    {
+      "id" : "I20",
+      "source" : "Asynchronous Collaborative Care Update",
+      "target" : ""
+    },
+    {
+      "id" : "I20@definition",
+      "source" : "Asynchronous Collaborative Care Update",
+      "target" : null
+    },
+    {
+      "id" : "I21",
+      "source" : "Collaborative Care Message",
+      "target" : ""
+    },
+    {
+      "id" : "I21@definition",
+      "source" : "Collaborative Care Message",
+      "target" : null
+    },
+    {
+      "id" : "I22",
+      "source" : "Collaborative Care Fetch / Collaborative Care Information",
+      "target" : ""
+    },
+    {
+      "id" : "I22@definition",
+      "source" : "Collaborative Care Fetch / Collaborative Care Information",
+      "target" : null
+    },
+    {
+      "id" : "J01",
+      "source" : "QCN/ACK - Cancel query/acknowledge message",
+      "target" : ""
+    },
+    {
+      "id" : "J01@definition",
+      "source" : "QCN/ACK - Cancel query/acknowledge message",
+      "target" : null
+    },
+    {
+      "id" : "J02",
+      "source" : "QSX/ACK - Cancel subscription/acknowledge message",
+      "target" : ""
+    },
+    {
+      "id" : "J02@definition",
+      "source" : "QSX/ACK - Cancel subscription/acknowledge message",
+      "target" : null
+    },
+    {
+      "id" : "K11",
+      "source" : "RSP - Segment pattern response in response to QBP^Q11",
+      "target" : ""
+    },
+    {
+      "id" : "K11@definition",
+      "source" : "RSP - Segment pattern response in response to QBP^Q11",
+      "target" : null
+    },
+    {
+      "id" : "K13",
+      "source" : "RTB - Tabular response in response to QBP^Q13",
+      "target" : ""
+    },
+    {
+      "id" : "K13@definition",
+      "source" : "RTB - Tabular response in response to QBP^Q13",
+      "target" : null
+    },
+    {
+      "id" : "K15",
+      "source" : "RDY - Display response in response to QBP^Q15",
+      "target" : ""
+    },
+    {
+      "id" : "K15@definition",
+      "source" : "RDY - Display response in response to QBP^Q15",
+      "target" : null
+    },
+    {
+      "id" : "K21",
+      "source" : "RSP - Get person demographics response",
+      "target" : ""
+    },
+    {
+      "id" : "K21@definition",
+      "source" : "RSP - Get person demographics response",
+      "target" : null
+    },
+    {
+      "id" : "K22",
+      "source" : "RSP - Find candidates response",
+      "target" : ""
+    },
+    {
+      "id" : "K22@definition",
+      "source" : "RSP - Find candidates response",
+      "target" : null
+    },
+    {
+      "id" : "K23",
+      "source" : "RSP - Get corresponding identifiers response",
+      "target" : ""
+    },
+    {
+      "id" : "K23@definition",
+      "source" : "RSP - Get corresponding identifiers response",
+      "target" : null
+    },
+    {
+      "id" : "K24",
+      "source" : "RSP - Allocate identifiers response",
+      "target" : ""
+    },
+    {
+      "id" : "K24@definition",
+      "source" : "RSP - Allocate identifiers response",
+      "target" : null
+    },
+    {
+      "id" : "K25",
+      "source" : "RSP - Personnel Information by Segment Response",
+      "target" : ""
+    },
+    {
+      "id" : "K25@definition",
+      "source" : "RSP - Personnel Information by Segment Response",
+      "target" : null
+    },
+    {
+      "id" : "K31",
+      "source" : "RSP -Dispense History Response",
+      "target" : ""
+    },
+    {
+      "id" : "K31@definition",
+      "source" : "RSP -Dispense History Response",
+      "target" : null
+    },
+    {
+      "id" : "K32",
+      "source" : "Find Candidates including Visit Information Response",
+      "target" : ""
+    },
+    {
+      "id" : "K32@definition",
+      "source" : "Find Candidates including Visit Information Response",
+      "target" : null
+    },
+    {
+      "id" : "K33",
+      "source" : "Get Donor Record Candidates Response Message",
+      "target" : ""
+    },
+    {
+      "id" : "K33@definition",
+      "source" : "Get Donor Record Candidates Response Message",
+      "target" : null
+    },
+    {
+      "id" : "K34",
+      "source" : "Segment Pattern Response Message",
+      "target" : ""
+    },
+    {
+      "id" : "K34@definition",
+      "source" : "Segment Pattern Response Message",
+      "target" : null
+    },
+    {
+      "id" : "M01",
+      "source" : "MFN/MFK - Master file not otherwise specified",
+      "target" : ""
+    },
+    {
+      "id" : "M01@definition",
+      "source" : "MFN/MFK - Master file not otherwise specified",
+      "target" : null
+    },
+    {
+      "id" : "M02",
+      "source" : "MFN/MFK - Master file - staff practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "M02@definition",
+      "source" : "MFN/MFK - Master file - staff practitioner",
+      "target" : null
+    },
+    {
+      "id" : "M03",
+      "source" : "MFN/MFK - Master file - test/observation",
+      "target" : ""
+    },
+    {
+      "id" : "M03@definition",
+      "source" : "MFN/MFK - Master file - test/observation",
+      "target" : null
+    },
+    {
+      "id" : "M04",
+      "source" : "MFN/MFK - Master files charge description",
+      "target" : ""
+    },
+    {
+      "id" : "M04@definition",
+      "source" : "MFN/MFK - Master files charge description",
+      "target" : null
+    },
+    {
+      "id" : "M05",
+      "source" : "MFN/MFK - Patient location master file",
+      "target" : ""
+    },
+    {
+      "id" : "M05@definition",
+      "source" : "MFN/MFK - Patient location master file",
+      "target" : null
+    },
+    {
+      "id" : "M06",
+      "source" : "MFN/MFK - Clinical study with phases and schedules master file",
+      "target" : ""
+    },
+    {
+      "id" : "M06@definition",
+      "source" : "MFN/MFK - Clinical study with phases and schedules master file",
+      "target" : null
+    },
+    {
+      "id" : "M07",
+      "source" : "MFN/MFK - Clinical study without phases but with schedules master file",
+      "target" : ""
+    },
+    {
+      "id" : "M07@definition",
+      "source" : "MFN/MFK - Clinical study without phases but with schedules master file",
+      "target" : null
+    },
+    {
+      "id" : "M08",
+      "source" : "MFN/MFK - Test/observation (numeric) master file",
+      "target" : ""
+    },
+    {
+      "id" : "M08@definition",
+      "source" : "MFN/MFK - Test/observation (numeric) master file",
+      "target" : null
+    },
+    {
+      "id" : "M09",
+      "source" : "MFN/MFK - Test/observation (categorical) master file",
+      "target" : ""
+    },
+    {
+      "id" : "M09@definition",
+      "source" : "MFN/MFK - Test/observation (categorical) master file",
+      "target" : null
+    },
+    {
+      "id" : "M10",
+      "source" : "MFN/MFK - Test /observation batteries master file",
+      "target" : ""
+    },
+    {
+      "id" : "M10@definition",
+      "source" : "MFN/MFK - Test /observation batteries master file",
+      "target" : null
+    },
+    {
+      "id" : "M11",
+      "source" : "MFN/MFK - Test/calculated observations master file",
+      "target" : ""
+    },
+    {
+      "id" : "M11@definition",
+      "source" : "MFN/MFK - Test/calculated observations master file",
+      "target" : null
+    },
+    {
+      "id" : "M12",
+      "source" : "MFN/MFK - Master file notification message",
+      "target" : ""
+    },
+    {
+      "id" : "M12@definition",
+      "source" : "MFN/MFK - Master file notification message",
+      "target" : null
+    },
+    {
+      "id" : "M13",
+      "source" : "MFN/MFK - Master file notification - general",
+      "target" : ""
+    },
+    {
+      "id" : "M13@definition",
+      "source" : "MFN/MFK - Master file notification - general",
+      "target" : null
+    },
+    {
+      "id" : "M14",
+      "source" : "MFN/MFK - Master file notification - site defined",
+      "target" : ""
+    },
+    {
+      "id" : "M14@definition",
+      "source" : "MFN/MFK - Master file notification - site defined",
+      "target" : null
+    },
+    {
+      "id" : "M15",
+      "source" : "MFN/MFK - Inventory item master file notification",
+      "target" : ""
+    },
+    {
+      "id" : "M15@definition",
+      "source" : "MFN/MFK - Inventory item master file notification",
+      "target" : null
+    },
+    {
+      "id" : "R0R",
+      "source" : "R0R - Pharmacy prescription order query response",
+      "target" : ""
+    },
+    {
+      "id" : "R0R@definition",
+      "source" : "R0R - Pharmacy prescription order query response",
+      "target" : null
+    },
+    {
+      "id" : "M16",
+      "source" : "MFN/MFK - Master File Notification Inventory Item Enhanced",
+      "target" : ""
+    },
+    {
+      "id" : "M16@definition",
+      "source" : "MFN/MFK - Master File Notification Inventory Item Enhanced",
+      "target" : null
+    },
+    {
+      "id" : "M17",
+      "source" : "DRG Master File Message",
+      "target" : ""
+    },
+    {
+      "id" : "M17@definition",
+      "source" : "DRG Master File Message",
+      "target" : null
+    },
+    {
+      "id" : "M18",
+      "source" : "MFN/MFK - Master file notification - Test/Observation (Payer)",
+      "target" : ""
+    },
+    {
+      "id" : "M18@definition",
+      "source" : "MFN/MFK - Master file notification - Test/Observation (Payer)",
+      "target" : null
+    },
+    {
+      "id" : "N01",
+      "source" : "NMQ/NMR - Application management query message",
+      "target" : ""
+    },
+    {
+      "id" : "N01@definition",
+      "source" : "NMQ/NMR - Application management query message",
+      "target" : null
+    },
+    {
+      "id" : "N02",
+      "source" : "NMD/ACK - Application management data message (unsolicited)",
+      "target" : ""
+    },
+    {
+      "id" : "N02@definition",
+      "source" : "NMD/ACK - Application management data message (unsolicited)",
+      "target" : null
+    },
+    {
+      "id" : "O01",
+      "source" : "ORM - Order message (also RDE, RDS, RGV, RAS)",
+      "target" : ""
+    },
+    {
+      "id" : "O01@definition",
+      "source" : "ORM - Order message (also RDE, RDS, RGV, RAS)",
+      "target" : null
+    },
+    {
+      "id" : "O02",
+      "source" : "ORR - Order response (also RRE, RRD, RRG, RRA)",
+      "target" : ""
+    },
+    {
+      "id" : "O02@definition",
+      "source" : "ORR - Order response (also RRE, RRD, RRG, RRA)",
+      "target" : null
+    },
+    {
+      "id" : "O03",
+      "source" : "OMD - Diet order",
+      "target" : ""
+    },
+    {
+      "id" : "O03@definition",
+      "source" : "OMD - Diet order",
+      "target" : null
+    },
+    {
+      "id" : "O04",
+      "source" : "ORD - Diet order acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O04@definition",
+      "source" : "ORD - Diet order acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O05",
+      "source" : "OMS - Stock requisition order",
+      "target" : ""
+    },
+    {
+      "id" : "O05@definition",
+      "source" : "OMS - Stock requisition order",
+      "target" : null
+    },
+    {
+      "id" : "O06",
+      "source" : "ORS - Stock requisition acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O06@definition",
+      "source" : "ORS - Stock requisition acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O07",
+      "source" : "OMN - Non-stock requisition order",
+      "target" : ""
+    },
+    {
+      "id" : "O07@definition",
+      "source" : "OMN - Non-stock requisition order",
+      "target" : null
+    },
+    {
+      "id" : "O08",
+      "source" : "ORN - Non-stock requisition acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O08@definition",
+      "source" : "ORN - Non-stock requisition acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O09",
+      "source" : "OMP - Pharmacy/treatment order",
+      "target" : ""
+    },
+    {
+      "id" : "O09@definition",
+      "source" : "OMP - Pharmacy/treatment order",
+      "target" : null
+    },
+    {
+      "id" : "O10",
+      "source" : "ORP - Pharmacy/treatment order acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O10@definition",
+      "source" : "ORP - Pharmacy/treatment order acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O11",
+      "source" : "RDE - Pharmacy/treatment encoded order",
+      "target" : ""
+    },
+    {
+      "id" : "O11@definition",
+      "source" : "RDE - Pharmacy/treatment encoded order",
+      "target" : null
+    },
+    {
+      "id" : "O12",
+      "source" : "RRE - Pharmacy/treatment encoded order acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O12@definition",
+      "source" : "RRE - Pharmacy/treatment encoded order acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O13",
+      "source" : "RDS - Pharmacy/treatment dispense",
+      "target" : ""
+    },
+    {
+      "id" : "O13@definition",
+      "source" : "RDS - Pharmacy/treatment dispense",
+      "target" : null
+    },
+    {
+      "id" : "O14",
+      "source" : "RRD - Pharmacy/treatment dispense acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O14@definition",
+      "source" : "RRD - Pharmacy/treatment dispense acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O15",
+      "source" : "RGV - Pharmacy/treatment give",
+      "target" : ""
+    },
+    {
+      "id" : "O15@definition",
+      "source" : "RGV - Pharmacy/treatment give",
+      "target" : null
+    },
+    {
+      "id" : "O16",
+      "source" : "RRG - Pharmacy/treatment give acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O16@definition",
+      "source" : "RRG - Pharmacy/treatment give acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O17",
+      "source" : "RAS - Pharmacy/treatment administration",
+      "target" : ""
+    },
+    {
+      "id" : "O17@definition",
+      "source" : "RAS - Pharmacy/treatment administration",
+      "target" : null
+    },
+    {
+      "id" : "O18",
+      "source" : "RRA - Pharmacy/treatment administration acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O18@definition",
+      "source" : "RRA - Pharmacy/treatment administration acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O19",
+      "source" : "OMG - General clinical order",
+      "target" : ""
+    },
+    {
+      "id" : "O19@definition",
+      "source" : "OMG - General clinical order",
+      "target" : null
+    },
+    {
+      "id" : "O20",
+      "source" : "ORG/ORL - General clinical order response",
+      "target" : ""
+    },
+    {
+      "id" : "O20@definition",
+      "source" : "ORG/ORL - General clinical order response",
+      "target" : null
+    },
+    {
+      "id" : "O21",
+      "source" : "OML - Laboratory order",
+      "target" : ""
+    },
+    {
+      "id" : "O21@definition",
+      "source" : "OML - Laboratory order",
+      "target" : null
+    },
+    {
+      "id" : "O22",
+      "source" : "ORL - General laboratory order response message to any OML",
+      "target" : ""
+    },
+    {
+      "id" : "O22@definition",
+      "source" : "ORL - General laboratory order response message to any OML",
+      "target" : null
+    },
+    {
+      "id" : "O23",
+      "source" : "OMI - Imaging order",
+      "target" : ""
+    },
+    {
+      "id" : "O23@definition",
+      "source" : "OMI - Imaging order",
+      "target" : null
+    },
+    {
+      "id" : "O24",
+      "source" : "ORI - Imaging order response message to any OMI",
+      "target" : ""
+    },
+    {
+      "id" : "O24@definition",
+      "source" : "ORI - Imaging order response message to any OMI",
+      "target" : null
+    },
+    {
+      "id" : "O25",
+      "source" : "RDE - Pharmacy/treatment refill authorization request",
+      "target" : ""
+    },
+    {
+      "id" : "O25@definition",
+      "source" : "RDE - Pharmacy/treatment refill authorization request",
+      "target" : null
+    },
+    {
+      "id" : "O26",
+      "source" : "RRE - Pharmacy/Treatment Refill Authorization Acknowledgement",
+      "target" : ""
+    },
+    {
+      "id" : "O26@definition",
+      "source" : "RRE - Pharmacy/Treatment Refill Authorization Acknowledgement",
+      "target" : null
+    },
+    {
+      "id" : "O27",
+      "source" : "OMB - Blood product order",
+      "target" : ""
+    },
+    {
+      "id" : "O27@definition",
+      "source" : "OMB - Blood product order",
+      "target" : null
+    },
+    {
+      "id" : "O28",
+      "source" : "ORB - Blood product order acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O28@definition",
+      "source" : "ORB - Blood product order acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O29",
+      "source" : "BPS - Blood product dispense status",
+      "target" : ""
+    },
+    {
+      "id" : "O29@definition",
+      "source" : "BPS - Blood product dispense status",
+      "target" : null
+    },
+    {
+      "id" : "O30",
+      "source" : "BRP - Blood product dispense status acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O30@definition",
+      "source" : "BRP - Blood product dispense status acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O31",
+      "source" : "BTS - Blood product transfusion/disposition",
+      "target" : ""
+    },
+    {
+      "id" : "O31@definition",
+      "source" : "BTS - Blood product transfusion/disposition",
+      "target" : null
+    },
+    {
+      "id" : "O32",
+      "source" : "BRT - Blood product transfusion/disposition acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O32@definition",
+      "source" : "BRT - Blood product transfusion/disposition acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O33",
+      "source" : "OML - Laboratory order for multiple orders related to a single specimen",
+      "target" : ""
+    },
+    {
+      "id" : "O33@definition",
+      "source" : "OML - Laboratory order for multiple orders related to a single specimen",
+      "target" : null
+    },
+    {
+      "id" : "O34",
+      "source" : "ORL - Laboratory order response message to a multiple order related to single specimen OML",
+      "target" : ""
+    },
+    {
+      "id" : "O34@definition",
+      "source" : "ORL - Laboratory order response message to a multiple order related to single specimen OML",
+      "target" : null
+    },
+    {
+      "id" : "O35",
+      "source" : "OML - Laboratory order for multiple orders related to a single container of a specimen",
+      "target" : ""
+    },
+    {
+      "id" : "O35@definition",
+      "source" : "OML - Laboratory order for multiple orders related to a single container of a specimen",
+      "target" : null
+    },
+    {
+      "id" : "R05",
+      "source" : "QRY/DSR - query for display results (See Q01)",
+      "target" : ""
+    },
+    {
+      "id" : "R05@definition",
+      "source" : "QRY/DSR - query for display results (See Q01)",
+      "target" : null
+    },
+    {
+      "id" : "O36",
+      "source" : "ORL - Laboratory order response message to a single container of a specimen OML",
+      "target" : ""
+    },
+    {
+      "id" : "O36@definition",
+      "source" : "ORL - Laboratory order response message to a single container of a specimen OML",
+      "target" : null
+    },
+    {
+      "id" : "R06",
+      "source" : "UDM - unsolicited update/display results (See Q05)",
+      "target" : ""
+    },
+    {
+      "id" : "R06@definition",
+      "source" : "UDM - unsolicited update/display results (See Q05)",
+      "target" : null
+    },
+    {
+      "id" : "O37",
+      "source" : "OPL - Population/Location-Based Laboratory Order Message",
+      "target" : ""
+    },
+    {
+      "id" : "O37@definition",
+      "source" : "OPL - Population/Location-Based Laboratory Order Message",
+      "target" : null
+    },
+    {
+      "id" : "O38",
+      "source" : "OPR - Population/Location-Based Laboratory Order Acknowledgment Message",
+      "target" : ""
+    },
+    {
+      "id" : "O38@definition",
+      "source" : "OPR - Population/Location-Based Laboratory Order Acknowledgment Message",
+      "target" : null
+    },
+    {
+      "id" : "O39",
+      "source" : "Specimen shipment centric laboratory order",
+      "target" : ""
+    },
+    {
+      "id" : "O39@definition",
+      "source" : "Specimen shipment centric laboratory order",
+      "target" : null
+    },
+    {
+      "id" : "O40",
+      "source" : "Specimen Shipment Centric Laboratory Order Acknowledgment Message",
+      "target" : ""
+    },
+    {
+      "id" : "O40@definition",
+      "source" : "Specimen Shipment Centric Laboratory Order Acknowledgment Message",
+      "target" : null
+    },
+    {
+      "id" : "O41",
+      "source" : "DBC - Create Donor Record Message",
+      "target" : ""
+    },
+    {
+      "id" : "O41@definition",
+      "source" : "DBC - Create Donor Record Message",
+      "target" : null
+    },
+    {
+      "id" : "O42",
+      "source" : "DBU - Update Donor Record Message",
+      "target" : ""
+    },
+    {
+      "id" : "O42@definition",
+      "source" : "DBU - Update Donor Record Message",
+      "target" : null
+    },
+    {
+      "id" : "RAR",
+      "source" : "RAR - Pharmacy administration information query response",
+      "target" : ""
+    },
+    {
+      "id" : "RAR@definition",
+      "source" : "RAR - Pharmacy administration information query response",
+      "target" : null
+    },
+    {
+      "id" : "O43",
+      "source" : "General Order Message with Document Payload Acknowledgement Message",
+      "target" : ""
+    },
+    {
+      "id" : "O43@definition",
+      "source" : "General Order Message with Document Payload Acknowledgement Message",
+      "target" : null
+    },
+    {
+      "id" : "RDR",
+      "source" : "RDR - Pharmacy dispense information query response",
+      "target" : ""
+    },
+    {
+      "id" : "RDR@definition",
+      "source" : "RDR - Pharmacy dispense information query response",
+      "target" : null
+    },
+    {
+      "id" : "Q04",
+      "source" : "EQQ - Embedded query language query",
+      "target" : ""
+    },
+    {
+      "id" : "Q04@definition",
+      "source" : "EQQ - Embedded query language query",
+      "target" : null
+    },
+    {
+      "id" : "O44",
+      "source" : "Donor Registration - Minimal Message",
+      "target" : ""
+    },
+    {
+      "id" : "O44@definition",
+      "source" : "Donor Registration - Minimal Message",
+      "target" : null
+    },
+    {
+      "id" : "RER",
+      "source" : "RER - Pharmacy encoded order information query response",
+      "target" : ""
+    },
+    {
+      "id" : "RER@definition",
+      "source" : "RER - Pharmacy encoded order information query response",
+      "target" : null
+    },
+    {
+      "id" : "O45",
+      "source" : "Donor Eligibility Observations Message",
+      "target" : ""
+    },
+    {
+      "id" : "O45@definition",
+      "source" : "Donor Eligibility Observations Message",
+      "target" : null
+    },
+    {
+      "id" : "RGR",
+      "source" : "RGR - Pharmacy dose information query response",
+      "target" : ""
+    },
+    {
+      "id" : "RGR@definition",
+      "source" : "RGR - Pharmacy dose information query response",
+      "target" : null
+    },
+    {
+      "id" : "O46",
+      "source" : "Donor Eligiblity Message",
+      "target" : ""
+    },
+    {
+      "id" : "O46@definition",
+      "source" : "Donor Eligiblity Message",
+      "target" : null
+    },
+    {
+      "id" : "Q07",
+      "source" : "VQQ - Virtual table query",
+      "target" : ""
+    },
+    {
+      "id" : "Q07@definition",
+      "source" : "VQQ - Virtual table query",
+      "target" : null
+    },
+    {
+      "id" : "O47",
+      "source" : "Donor Request to Collect Message",
+      "target" : ""
+    },
+    {
+      "id" : "O47@definition",
+      "source" : "Donor Request to Collect Message",
+      "target" : null
+    },
+    {
+      "id" : "Q08",
+      "source" : "SPQ - Stored procedure request",
+      "target" : ""
+    },
+    {
+      "id" : "Q08@definition",
+      "source" : "SPQ - Stored procedure request",
+      "target" : null
+    },
+    {
+      "id" : "O48",
+      "source" : "Donation Procedure Message",
+      "target" : ""
+    },
+    {
+      "id" : "O48@definition",
+      "source" : "Donation Procedure Message",
+      "target" : null
+    },
+    {
+      "id" : "Q09",
+      "source" : "RQQ - event replay query",
+      "target" : ""
+    },
+    {
+      "id" : "Q09@definition",
+      "source" : "RQQ - event replay query",
+      "target" : null
+    },
+    {
+      "id" : "O49",
+      "source" : "Pharmacy/Treatment Dispense Request Message",
+      "target" : ""
+    },
+    {
+      "id" : "O49@definition",
+      "source" : "Pharmacy/Treatment Dispense Request Message",
+      "target" : null
+    },
+    {
+      "id" : "O50",
+      "source" : "Pharmacy/Treatment Encoded Order Acknowledgment",
+      "target" : ""
+    },
+    {
+      "id" : "O50@definition",
+      "source" : "Pharmacy/Treatment Encoded Order Acknowledgment",
+      "target" : null
+    },
+    {
+      "id" : "O51",
+      "source" : "OSU – Order Status Update",
+      "target" : ""
+    },
+    {
+      "id" : "O51@definition",
+      "source" : "OSU – Order Status Update",
+      "target" : null
+    },
+    {
+      "id" : "O52",
+      "source" : "OSU – Order Status Update Acknowledgement",
+      "target" : ""
+    },
+    {
+      "id" : "O52@definition",
+      "source" : "OSU – Order Status Update Acknowledgement",
+      "target" : null
+    },
+    {
+      "id" : "O53",
+      "source" : "ORL - General Laboratory Order Acknowledgment Message (Patient Optional)",
+      "target" : ""
+    },
+    {
+      "id" : "O53@definition",
+      "source" : "ORL - General Laboratory Order Acknowledgment Message (Patient Optional)",
+      "target" : null
+    },
+    {
+      "id" : "O54",
+      "source" : "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)",
+      "target" : ""
+    },
+    {
+      "id" : "O54@definition",
+      "source" : "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Specimen (Patient Optional)",
+      "target" : null
+    },
+    {
+      "id" : "O55",
+      "source" : "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)",
+      "target" : ""
+    },
+    {
+      "id" : "O55@definition",
+      "source" : "ORL - Laboratory Order Acknowledgment Message  – Multiple Order Per Container of Specimen (Patient Optional)",
+      "target" : null
+    },
+    {
+      "id" : "O56",
+      "source" : "ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)",
+      "target" : ""
+    },
+    {
+      "id" : "O56@definition",
+      "source" : "ORL - Specimen Shipment Centric Laboratory Order Acknowledgment Message (Patient Optional)",
+      "target" : null
+    },
+    {
+      "id" : "O57",
+      "source" : "OMQ- General Order Message with Document Payload",
+      "target" : ""
+    },
+    {
+      "id" : "O57@definition",
+      "source" : "OMQ- General Order Message with Document Payload",
+      "target" : null
+    },
+    {
+      "id" : "O58",
+      "source" : "ORX - General Order Message with Document Payload Acknowledgement Message",
+      "target" : ""
+    },
+    {
+      "id" : "O58@definition",
+      "source" : "ORX - General Order Message with Document Payload Acknowledgement Message",
+      "target" : null
+    },
+    {
+      "id" : "O59",
+      "source" : "OML - Laboratory order for additional work up",
+      "target" : ""
+    },
+    {
+      "id" : "O59@definition",
+      "source" : "Fulfillment order for work up on a previously communicated result or submitted specimen",
+      "target" : null
+    },
+    {
+      "id" : "P01",
+      "source" : "BAR/ACK - Add patient accounts",
+      "target" : ""
+    },
+    {
+      "id" : "P01@definition",
+      "source" : "BAR/ACK - Add patient accounts",
+      "target" : null
+    },
+    {
+      "id" : "P02",
+      "source" : "BAR/ACK - Purge patient accounts",
+      "target" : ""
+    },
+    {
+      "id" : "P02@definition",
+      "source" : "BAR/ACK - Purge patient accounts",
+      "target" : null
+    },
+    {
+      "id" : "P03",
+      "source" : "DFT/ACK - Post detail financial transaction",
+      "target" : ""
+    },
+    {
+      "id" : "P03@definition",
+      "source" : "DFT/ACK - Post detail financial transaction",
+      "target" : null
+    },
+    {
+      "id" : "P04",
+      "source" : "QRY/DSP - Generate bill and A/R statements",
+      "target" : ""
+    },
+    {
+      "id" : "P04@definition",
+      "source" : "QRY/DSP - Generate bill and A/R statements",
+      "target" : null
+    },
+    {
+      "id" : "P05",
+      "source" : "BAR/ACK - Update account",
+      "target" : ""
+    },
+    {
+      "id" : "P05@definition",
+      "source" : "BAR/ACK - Update account",
+      "target" : null
+    },
+    {
+      "id" : "P06",
+      "source" : "BAR/ACK - End account",
+      "target" : ""
+    },
+    {
+      "id" : "P06@definition",
+      "source" : "BAR/ACK - End account",
+      "target" : null
+    },
+    {
+      "id" : "P07",
+      "source" : "PEX - Unsolicited initial individual product experience report",
+      "target" : ""
+    },
+    {
+      "id" : "P07@definition",
+      "source" : "PEX - Unsolicited initial individual product experience report",
+      "target" : null
+    },
+    {
+      "id" : "R03",
+      "source" : "QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)",
+      "target" : ""
+    },
+    {
+      "id" : "R03@definition",
+      "source" : "QRY/DSR Display-oriented results, query/unsol. update (for backward compatibility only) (Replaced by Q05)",
+      "target" : null
+    },
+    {
+      "id" : "P08",
+      "source" : "PEX - Unsolicited update individual product experience report",
+      "target" : ""
+    },
+    {
+      "id" : "P08@definition",
+      "source" : "PEX - Unsolicited update individual product experience report",
+      "target" : null
+    },
+    {
+      "id" : "P09",
+      "source" : "SUR - Summary product experience report",
+      "target" : ""
+    },
+    {
+      "id" : "P09@definition",
+      "source" : "SUR - Summary product experience report",
+      "target" : null
+    },
+    {
+      "id" : "P10",
+      "source" : "BAR/ACK -Transmit Ambulatory Payment  Classification(APC)",
+      "target" : ""
+    },
+    {
+      "id" : "P10@definition",
+      "source" : "BAR/ACK -Transmit Ambulatory Payment  Classification(APC)",
+      "target" : null
+    },
+    {
+      "id" : "R07",
+      "source" : "EDR - Enhanced Display Response",
+      "target" : ""
+    },
+    {
+      "id" : "R07@definition",
+      "source" : "EDR - Enhanced Display Response",
+      "target" : null
+    },
+    {
+      "id" : "P11",
+      "source" : "DFT/ACK - Post Detail Financial Transactions - New",
+      "target" : ""
+    },
+    {
+      "id" : "P11@definition",
+      "source" : "DFT/ACK - Post Detail Financial Transactions - New",
+      "target" : null
+    },
+    {
+      "id" : "R08",
+      "source" : "TBR - Tabular Data Response",
+      "target" : ""
+    },
+    {
+      "id" : "R08@definition",
+      "source" : "TBR - Tabular Data Response",
+      "target" : null
+    },
+    {
+      "id" : "P12",
+      "source" : "BAR/ACK - Update Diagnosis/Procedure",
+      "target" : ""
+    },
+    {
+      "id" : "P12@definition",
+      "source" : "BAR/ACK - Update Diagnosis/Procedure",
+      "target" : null
+    },
+    {
+      "id" : "PC1",
+      "source" : "PPR - PC/ problem add",
+      "target" : ""
+    },
+    {
+      "id" : "PC1@definition",
+      "source" : "PPR - PC/ problem add",
+      "target" : null
+    },
+    {
+      "id" : "R09",
+      "source" : "ERP - Event Replay Response",
+      "target" : ""
+    },
+    {
+      "id" : "R09@definition",
+      "source" : "ERP - Event Replay Response",
+      "target" : null
+    },
+    {
+      "id" : "PC2",
+      "source" : "PPR - PC/ problem update",
+      "target" : ""
+    },
+    {
+      "id" : "PC2@definition",
+      "source" : "PPR - PC/ problem update",
+      "target" : null
+    },
+    {
+      "id" : "PC3",
+      "source" : "PPR - PC/ problem delete",
+      "target" : ""
+    },
+    {
+      "id" : "PC3@definition",
+      "source" : "PPR - PC/ problem delete",
+      "target" : null
+    },
+    {
+      "id" : "PC4",
+      "source" : "QRY - PC/ problem query",
+      "target" : ""
+    },
+    {
+      "id" : "PC4@definition",
+      "source" : "QRY - PC/ problem query",
+      "target" : null
+    },
+    {
+      "id" : "PC5",
+      "source" : "PRR - PC/ problem response",
+      "target" : ""
+    },
+    {
+      "id" : "PC5@definition",
+      "source" : "PRR - PC/ problem response",
+      "target" : null
+    },
+    {
+      "id" : "PC6",
+      "source" : "PGL - PC/ goal add",
+      "target" : ""
+    },
+    {
+      "id" : "PC6@definition",
+      "source" : "PGL - PC/ goal add",
+      "target" : null
+    },
+    {
+      "id" : "PC7",
+      "source" : "PGL - PC/ goal update",
+      "target" : ""
+    },
+    {
+      "id" : "PC7@definition",
+      "source" : "PGL - PC/ goal update",
+      "target" : null
+    },
+    {
+      "id" : "PC8",
+      "source" : "PGL - PC/ goal delete",
+      "target" : ""
+    },
+    {
+      "id" : "PC8@definition",
+      "source" : "PGL - PC/ goal delete",
+      "target" : null
+    },
+    {
+      "id" : "PC9",
+      "source" : "QRY - PC/ goal query",
+      "target" : ""
+    },
+    {
+      "id" : "PC9@definition",
+      "source" : "QRY - PC/ goal query",
+      "target" : null
+    },
+    {
+      "id" : "PCA",
+      "source" : "PPV - PC/ goal response",
+      "target" : ""
+    },
+    {
+      "id" : "PCA@definition",
+      "source" : "PPV - PC/ goal response",
+      "target" : null
+    },
+    {
+      "id" : "PCB",
+      "source" : "PPP - PC/ pathway (problem-oriented) add",
+      "target" : ""
+    },
+    {
+      "id" : "PCB@definition",
+      "source" : "PPP - PC/ pathway (problem-oriented) add",
+      "target" : null
+    },
+    {
+      "id" : "PCC",
+      "source" : "PPP - PC/ pathway (problem-oriented) update",
+      "target" : ""
+    },
+    {
+      "id" : "PCC@definition",
+      "source" : "PPP - PC/ pathway (problem-oriented) update",
+      "target" : null
+    },
+    {
+      "id" : "PCD",
+      "source" : "PPP - PC/ pathway (problem-oriented) delete",
+      "target" : ""
+    },
+    {
+      "id" : "PCD@definition",
+      "source" : "PPP - PC/ pathway (problem-oriented) delete",
+      "target" : null
+    },
+    {
+      "id" : "PCE",
+      "source" : "QRY - PC/ pathway (problem-oriented) query",
+      "target" : ""
+    },
+    {
+      "id" : "PCE@definition",
+      "source" : "QRY - PC/ pathway (problem-oriented) query",
+      "target" : null
+    },
+    {
+      "id" : "PCF",
+      "source" : "PTR - PC/ pathway (problem-oriented) query response",
+      "target" : ""
+    },
+    {
+      "id" : "PCF@definition",
+      "source" : "PTR - PC/ pathway (problem-oriented) query response",
+      "target" : null
+    },
+    {
+      "id" : "PCG",
+      "source" : "PPG - PC/ pathway (goal-oriented) add",
+      "target" : ""
+    },
+    {
+      "id" : "PCG@definition",
+      "source" : "PPG - PC/ pathway (goal-oriented) add",
+      "target" : null
+    },
+    {
+      "id" : "PCH",
+      "source" : "PPG - PC/ pathway (goal-oriented) update",
+      "target" : ""
+    },
+    {
+      "id" : "PCH@definition",
+      "source" : "PPG - PC/ pathway (goal-oriented) update",
+      "target" : null
+    },
+    {
+      "id" : "PCJ",
+      "source" : "PPG - PC/ pathway (goal-oriented) delete",
+      "target" : ""
+    },
+    {
+      "id" : "PCJ@definition",
+      "source" : "PPG - PC/ pathway (goal-oriented) delete",
+      "target" : null
+    },
+    {
+      "id" : "PCK",
+      "source" : "QRY - PC/ pathway (goal-oriented) query",
+      "target" : ""
+    },
+    {
+      "id" : "PCK@definition",
+      "source" : "QRY - PC/ pathway (goal-oriented) query",
+      "target" : null
+    },
+    {
+      "id" : "PCL",
+      "source" : "PPT - PC/ pathway (goal-oriented) query response",
+      "target" : ""
+    },
+    {
+      "id" : "PCL@definition",
+      "source" : "PPT - PC/ pathway (goal-oriented) query response",
+      "target" : null
+    },
+    {
+      "id" : "Q01",
+      "source" : "QRY/DSR - Query sent for immediate response",
+      "target" : ""
+    },
+    {
+      "id" : "Q01@definition",
+      "source" : "QRY/DSR - Query sent for immediate response",
+      "target" : null
+    },
+    {
+      "id" : "Q02",
+      "source" : "QRY/QCK - Query sent for deferred response",
+      "target" : ""
+    },
+    {
+      "id" : "Q02@definition",
+      "source" : "QRY/QCK - Query sent for deferred response",
+      "target" : null
+    },
+    {
+      "id" : "Q03",
+      "source" : "DSR/ACK - Deferred response to a query",
+      "target" : ""
+    },
+    {
+      "id" : "Q03@definition",
+      "source" : "DSR/ACK - Deferred response to a query",
+      "target" : null
+    },
+    {
+      "id" : "Q05",
+      "source" : "UDM/ACK - Unsolicited display update message",
+      "target" : ""
+    },
+    {
+      "id" : "Q05@definition",
+      "source" : "UDM/ACK - Unsolicited display update message",
+      "target" : null
+    },
+    {
+      "id" : "Q06",
+      "source" : "OSQ/OSR - Query for order status",
+      "target" : ""
+    },
+    {
+      "id" : "Q06@definition",
+      "source" : "OSQ/OSR - Query for order status",
+      "target" : null
+    },
+    {
+      "id" : "Q11",
+      "source" : "QBP - Query by parameter requesting an RSP segment pattern response",
+      "target" : ""
+    },
+    {
+      "id" : "Q11@definition",
+      "source" : "QBP - Query by parameter requesting an RSP segment pattern response",
+      "target" : null
+    },
+    {
+      "id" : "Q13",
+      "source" : "QBP - Query by parameter requesting an  RTB - tabular response",
+      "target" : ""
+    },
+    {
+      "id" : "Q13@definition",
+      "source" : "QBP - Query by parameter requesting an  RTB - tabular response",
+      "target" : null
+    },
+    {
+      "id" : "Q15",
+      "source" : "QBP - Query by parameter requesting an RDY display response",
+      "target" : ""
+    },
+    {
+      "id" : "Q15@definition",
+      "source" : "QBP - Query by parameter requesting an RDY display response",
+      "target" : null
+    },
+    {
+      "id" : "Q16",
+      "source" : "QSB - Create subscription",
+      "target" : ""
+    },
+    {
+      "id" : "Q16@definition",
+      "source" : "QSB - Create subscription",
+      "target" : null
+    },
+    {
+      "id" : "Q17",
+      "source" : "QVR - Query for previous events",
+      "target" : ""
+    },
+    {
+      "id" : "Q17@definition",
+      "source" : "QVR - Query for previous events",
+      "target" : null
+    },
+    {
+      "id" : "Q21",
+      "source" : "QBP - Get person demographics",
+      "target" : ""
+    },
+    {
+      "id" : "Q21@definition",
+      "source" : "QBP - Get person demographics",
+      "target" : null
+    },
+    {
+      "id" : "Q22",
+      "source" : "QBP - Find candidates",
+      "target" : ""
+    },
+    {
+      "id" : "Q22@definition",
+      "source" : "QBP - Find candidates",
+      "target" : null
+    },
+    {
+      "id" : "Q23",
+      "source" : "QBP - Get corresponding identifiers",
+      "target" : ""
+    },
+    {
+      "id" : "Q23@definition",
+      "source" : "QBP - Get corresponding identifiers",
+      "target" : null
+    },
+    {
+      "id" : "Q24",
+      "source" : "QBP - Allocate identifiers",
+      "target" : ""
+    },
+    {
+      "id" : "Q24@definition",
+      "source" : "QBP - Allocate identifiers",
+      "target" : null
+    },
+    {
+      "id" : "Q25",
+      "source" : "QBP - Personnel Information by Segment Query",
+      "target" : ""
+    },
+    {
+      "id" : "Q25@definition",
+      "source" : "QBP - Personnel Information by Segment Query",
+      "target" : null
+    },
+    {
+      "id" : "Q26",
+      "source" : "ROR - Pharmacy/treatment order response",
+      "target" : ""
+    },
+    {
+      "id" : "Q26@definition",
+      "source" : "ROR - Pharmacy/treatment order response",
+      "target" : null
+    },
+    {
+      "id" : "Q27",
+      "source" : "RAR - Pharmacy/treatment administration information",
+      "target" : ""
+    },
+    {
+      "id" : "Q27@definition",
+      "source" : "RAR - Pharmacy/treatment administration information",
+      "target" : null
+    },
+    {
+      "id" : "Q28",
+      "source" : "RDR - Pharmacy/treatment dispense information",
+      "target" : ""
+    },
+    {
+      "id" : "Q28@definition",
+      "source" : "RDR - Pharmacy/treatment dispense information",
+      "target" : null
+    },
+    {
+      "id" : "Q29",
+      "source" : "RER - Pharmacy/treatment encoded order information",
+      "target" : ""
+    },
+    {
+      "id" : "Q29@definition",
+      "source" : "RER - Pharmacy/treatment encoded order information",
+      "target" : null
+    },
+    {
+      "id" : "Q30",
+      "source" : "RGR - Pharmacy/treatment dose information",
+      "target" : ""
+    },
+    {
+      "id" : "Q30@definition",
+      "source" : "RGR - Pharmacy/treatment dose information",
+      "target" : null
+    },
+    {
+      "id" : "Q31",
+      "source" : "QBP Query Dispense history",
+      "target" : ""
+    },
+    {
+      "id" : "Q31@definition",
+      "source" : "QBP Query Dispense history",
+      "target" : null
+    },
+    {
+      "id" : "Q32",
+      "source" : "Find Candidates including Visit Information",
+      "target" : ""
+    },
+    {
+      "id" : "Q32@definition",
+      "source" : "Find Candidates including Visit Information",
+      "target" : null
+    },
+    {
+      "id" : "Q33",
+      "source" : "QBP - Get Donor Record Candidates",
+      "target" : ""
+    },
+    {
+      "id" : "Q33@definition",
+      "source" : "QBP - Get Donor Record Candidates",
+      "target" : null
+    },
+    {
+      "id" : "Q34",
+      "source" : "QBP - Get Donor Record",
+      "target" : ""
+    },
+    {
+      "id" : "Q34@definition",
+      "source" : "QBP - Get Donor Record",
+      "target" : null
+    },
+    {
+      "id" : "R01",
+      "source" : "ORU/ACK - Unsolicited transmission of an observation message",
+      "target" : ""
+    },
+    {
+      "id" : "R01@definition",
+      "source" : "ORU/ACK - Unsolicited transmission of an observation message",
+      "target" : null
+    },
+    {
+      "id" : "R02",
+      "source" : "QRY - Query for results of observation",
+      "target" : ""
+    },
+    {
+      "id" : "R02@definition",
+      "source" : "QRY - Query for results of observation",
+      "target" : null
+    },
+    {
+      "id" : "R04",
+      "source" : "ORF - Response to query; transmission of requested observation",
+      "target" : ""
+    },
+    {
+      "id" : "R04@definition",
+      "source" : "ORF - Response to query; transmission of requested observation",
+      "target" : null
+    },
+    {
+      "id" : "R21",
+      "source" : "OUL - Unsolicited laboratory observation",
+      "target" : ""
+    },
+    {
+      "id" : "R21@definition",
+      "source" : "OUL - Unsolicited laboratory observation",
+      "target" : null
+    },
+    {
+      "id" : "R22",
+      "source" : "OUL - Unsolicited Specimen Oriented Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "R22@definition",
+      "source" : "OUL - Unsolicited Specimen Oriented Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "R23",
+      "source" : "OUL - Unsolicited Specimen Container Oriented Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "R23@definition",
+      "source" : "OUL - Unsolicited Specimen Container Oriented Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "R24",
+      "source" : "OUL - Unsolicited Order Oriented Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "R24@definition",
+      "source" : "OUL - Unsolicited Order Oriented Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "R25",
+      "source" : "OPU - Unsolicited Population/Location-Based Laboratory Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "R25@definition",
+      "source" : "OPU - Unsolicited Population/Location-Based Laboratory Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "R26",
+      "source" : "OSM - Unsolicited Specimen Shipment Manifest Message",
+      "target" : ""
+    },
+    {
+      "id" : "R26@definition",
+      "source" : "OSM - Unsolicited Specimen Shipment Manifest Message",
+      "target" : null
+    },
+    {
+      "id" : "R30",
+      "source" : "ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order",
+      "target" : ""
+    },
+    {
+      "id" : "R30@definition",
+      "source" : "ORU - Unsolicited Point-Of-Care Observation Message Without Existing Order - Place An Order",
+      "target" : null
+    },
+    {
+      "id" : "R31",
+      "source" : "ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order",
+      "target" : ""
+    },
+    {
+      "id" : "R31@definition",
+      "source" : "ORU - Unsolicited New Point-Of-Care Observation Message - Search For An Order",
+      "target" : null
+    },
+    {
+      "id" : "R32",
+      "source" : "ORU - Unsolicited Pre-Ordered Point-Of-Care Observation",
+      "target" : ""
+    },
+    {
+      "id" : "R32@definition",
+      "source" : "ORU - Unsolicited Pre-Ordered Point-Of-Care Observation",
+      "target" : null
+    },
+    {
+      "id" : "R33",
+      "source" : "ORA - Observation Report Acknowledgement",
+      "target" : ""
+    },
+    {
+      "id" : "R33@definition",
+      "source" : "ORA - Observation Report Acknowledgement",
+      "target" : null
+    },
+    {
+      "id" : "R40",
+      "source" : "ORU - Unsolicited Report Alarm",
+      "target" : ""
+    },
+    {
+      "id" : "R40@definition",
+      "source" : "ORU - Unsolicited Report Alarm",
+      "target" : null
+    },
+    {
+      "id" : "R41",
+      "source" : "Observation Report Alert Acknowledgement",
+      "target" : ""
+    },
+    {
+      "id" : "R41@definition",
+      "source" : "Observation Report Alert Acknowledgement",
+      "target" : null
+    },
+    {
+      "id" : "R42",
+      "source" : "ORU – Unsolicited Device Event Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "R42@definition",
+      "source" : "ORU – Unsolicited Device Event Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "R43",
+      "source" : "ORU – Unsolicited Patient-Device Association Observation Message",
+      "target" : ""
+    },
+    {
+      "id" : "R43@definition",
+      "source" : "ORU – Unsolicited Patient-Device Association Observation Message",
+      "target" : null
+    },
+    {
+      "id" : "ROR",
+      "source" : "ROR - Pharmacy prescription order query response",
+      "target" : ""
+    },
+    {
+      "id" : "ROR@definition",
+      "source" : "ROR - Pharmacy prescription order query response",
+      "target" : null
+    },
+    {
+      "id" : "S01",
+      "source" : "SRM/SRR - Request new appointment booking",
+      "target" : ""
+    },
+    {
+      "id" : "S01@definition",
+      "source" : "SRM/SRR - Request new appointment booking",
+      "target" : null
+    },
+    {
+      "id" : "S02",
+      "source" : "SRM/SRR - Request appointment rescheduling",
+      "target" : ""
+    },
+    {
+      "id" : "S02@definition",
+      "source" : "SRM/SRR - Request appointment rescheduling",
+      "target" : null
+    },
+    {
+      "id" : "S03",
+      "source" : "SRM/SRR - Request appointment modification",
+      "target" : ""
+    },
+    {
+      "id" : "S03@definition",
+      "source" : "SRM/SRR - Request appointment modification",
+      "target" : null
+    },
+    {
+      "id" : "S04",
+      "source" : "SRM/SRR - Request appointment cancellation",
+      "target" : ""
+    },
+    {
+      "id" : "S04@definition",
+      "source" : "SRM/SRR - Request appointment cancellation",
+      "target" : null
+    },
+    {
+      "id" : "S05",
+      "source" : "SRM/SRR - Request appointment discontinuation",
+      "target" : ""
+    },
+    {
+      "id" : "S05@definition",
+      "source" : "SRM/SRR - Request appointment discontinuation",
+      "target" : null
+    },
+    {
+      "id" : "S06",
+      "source" : "SRM/SRR - Request appointment deletion",
+      "target" : ""
+    },
+    {
+      "id" : "S06@definition",
+      "source" : "SRM/SRR - Request appointment deletion",
+      "target" : null
+    },
+    {
+      "id" : "S07",
+      "source" : "SRM/SRR - Request addition of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S07@definition",
+      "source" : "SRM/SRR - Request addition of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S08",
+      "source" : "SRM/SRR - Request modification of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S08@definition",
+      "source" : "SRM/SRR - Request modification of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S09",
+      "source" : "SRM/SRR - Request cancellation of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S09@definition",
+      "source" : "SRM/SRR - Request cancellation of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S10",
+      "source" : "SRM/SRR - Request discontinuation of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S10@definition",
+      "source" : "SRM/SRR - Request discontinuation of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S11",
+      "source" : "SRM/SRR - Request deletion of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S11@definition",
+      "source" : "SRM/SRR - Request deletion of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S12",
+      "source" : "SIU/ACK - Notification of new appointment booking",
+      "target" : ""
+    },
+    {
+      "id" : "S12@definition",
+      "source" : "SIU/ACK - Notification of new appointment booking",
+      "target" : null
+    },
+    {
+      "id" : "S13",
+      "source" : "SIU/ACK - Notification of appointment rescheduling",
+      "target" : ""
+    },
+    {
+      "id" : "S13@definition",
+      "source" : "SIU/ACK - Notification of appointment rescheduling",
+      "target" : null
+    },
+    {
+      "id" : "S14",
+      "source" : "SIU/ACK - Notification of appointment modification",
+      "target" : ""
+    },
+    {
+      "id" : "S14@definition",
+      "source" : "SIU/ACK - Notification of appointment modification",
+      "target" : null
+    },
+    {
+      "id" : "S15",
+      "source" : "SIU/ACK - Notification of appointment cancellation",
+      "target" : ""
+    },
+    {
+      "id" : "S15@definition",
+      "source" : "SIU/ACK - Notification of appointment cancellation",
+      "target" : null
+    },
+    {
+      "id" : "S16",
+      "source" : "SIU/ACK - Notification of appointment discontinuation",
+      "target" : ""
+    },
+    {
+      "id" : "S16@definition",
+      "source" : "SIU/ACK - Notification of appointment discontinuation",
+      "target" : null
+    },
+    {
+      "id" : "S17",
+      "source" : "SIU/ACK - Notification of appointment deletion",
+      "target" : ""
+    },
+    {
+      "id" : "S17@definition",
+      "source" : "SIU/ACK - Notification of appointment deletion",
+      "target" : null
+    },
+    {
+      "id" : "S18",
+      "source" : "SIU/ACK - Notification of addition of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S18@definition",
+      "source" : "SIU/ACK - Notification of addition of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S19",
+      "source" : "SIU/ACK - Notification of modification of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S19@definition",
+      "source" : "SIU/ACK - Notification of modification of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S20",
+      "source" : "SIU/ACK - Notification of cancellation of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S20@definition",
+      "source" : "SIU/ACK - Notification of cancellation of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S21",
+      "source" : "SIU/ACK - Notification of discontinuation of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S21@definition",
+      "source" : "SIU/ACK - Notification of discontinuation of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S22",
+      "source" : "SIU/ACK - Notification of deletion of service/resource on appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S22@definition",
+      "source" : "SIU/ACK - Notification of deletion of service/resource on appointment",
+      "target" : null
+    },
+    {
+      "id" : "S23",
+      "source" : "SIU/ACK - Notification of blocked schedule time slot(s)",
+      "target" : ""
+    },
+    {
+      "id" : "S23@definition",
+      "source" : "SIU/ACK - Notification of blocked schedule time slot(s)",
+      "target" : null
+    },
+    {
+      "id" : "S24",
+      "source" : "SIU/ACK - Notification of opened (\"unblocked\") schedule time slot(s)",
+      "target" : ""
+    },
+    {
+      "id" : "S24@definition",
+      "source" : "SIU/ACK - Notification of opened (\"unblocked\") schedule time slot(s)",
+      "target" : null
+    },
+    {
+      "id" : "S25",
+      "source" : "SQM/SQR - Schedule query message and response",
+      "target" : ""
+    },
+    {
+      "id" : "S25@definition",
+      "source" : "SQM/SQR - Schedule query message and response",
+      "target" : null
+    },
+    {
+      "id" : "S26",
+      "source" : "SIU/ACK Notification that patient did not show up for schedule appointment",
+      "target" : ""
+    },
+    {
+      "id" : "S26@definition",
+      "source" : "SIU/ACK Notification that patient did not show up for schedule appointment",
+      "target" : null
+    },
+    {
+      "id" : "S27",
+      "source" : "SIU/ACK - Broadcast Notification of Scheduled Appointments",
+      "target" : ""
+    },
+    {
+      "id" : "S27@definition",
+      "source" : "SIU/ACK - Broadcast Notification of Scheduled Appointments",
+      "target" : null
+    },
+    {
+      "id" : "S28",
+      "source" : "SLR/SLS - Request new sterilization lot",
+      "target" : ""
+    },
+    {
+      "id" : "S28@definition",
+      "source" : "SLR/SLS - Request new sterilization lot",
+      "target" : null
+    },
+    {
+      "id" : "S29",
+      "source" : "SLR/SLS - Request Sterilization lot deletion",
+      "target" : ""
+    },
+    {
+      "id" : "S29@definition",
+      "source" : "SLR/SLS - Request Sterilization lot deletion",
+      "target" : null
+    },
+    {
+      "id" : "S30",
+      "source" : "STI/STS - Request item",
+      "target" : ""
+    },
+    {
+      "id" : "S30@definition",
+      "source" : "STI/STS - Request item",
+      "target" : null
+    },
+    {
+      "id" : "S31",
+      "source" : "SDR/SDS - Request anti-microbial device data",
+      "target" : ""
+    },
+    {
+      "id" : "S31@definition",
+      "source" : "SDR/SDS - Request anti-microbial device data",
+      "target" : null
+    },
+    {
+      "id" : "S32",
+      "source" : "SMD/SMS - Request anti-microbial device cycle data",
+      "target" : ""
+    },
+    {
+      "id" : "S32@definition",
+      "source" : "SMD/SMS - Request anti-microbial device cycle data",
+      "target" : null
+    },
+    {
+      "id" : "S33",
+      "source" : "STC/ACK - Notification of sterilization configuration",
+      "target" : ""
+    },
+    {
+      "id" : "S33@definition",
+      "source" : "STC/ACK - Notification of sterilization configuration",
+      "target" : null
+    },
+    {
+      "id" : "S34",
+      "source" : "SLN/ACK - Notification of sterilization lot",
+      "target" : ""
+    },
+    {
+      "id" : "S34@definition",
+      "source" : "SLN/ACK - Notification of sterilization lot",
+      "target" : null
+    },
+    {
+      "id" : "S35",
+      "source" : "SLN/ACK - Notification of sterilization lot deletion",
+      "target" : ""
+    },
+    {
+      "id" : "S35@definition",
+      "source" : "SLN/ACK - Notification of sterilization lot deletion",
+      "target" : null
+    },
+    {
+      "id" : "S36",
+      "source" : "SDN/ACK - Notification of anti-microbial device data",
+      "target" : ""
+    },
+    {
+      "id" : "S36@definition",
+      "source" : "SDN/ACK - Notification of anti-microbial device data",
+      "target" : null
+    },
+    {
+      "id" : "S37",
+      "source" : "SCN/ACK - Notification of anti-microbial device cycle data",
+      "target" : ""
+    },
+    {
+      "id" : "S37@definition",
+      "source" : "SCN/ACK - Notification of anti-microbial device cycle data",
+      "target" : null
+    },
+    {
+      "id" : "S38",
+      "source" : "Containers Prepared for Specimen Collection",
+      "target" : null
+    },
+    {
+      "id" : "S38@definition",
+      "source" : "Describes the event before specimen collection, when containers have been prepared",
+      "target" : null
+    },
+    {
+      "id" : "S39",
+      "source" : "Specimen Collection Successful",
+      "target" : null
+    },
+    {
+      "id" : "S39@definition",
+      "source" : "Describes the event when specimen collection was successful",
+      "target" : null
+    },
+    {
+      "id" : "S40",
+      "source" : "Specimen Collection Unsuccessful",
+      "target" : null
+    },
+    {
+      "id" : "S40@definition",
+      "source" : "Describes the event when specimen collection was not successful and provides a means to document the reason",
+      "target" : null
+    },
+    {
+      "id" : "S41",
+      "source" : "Specimen Departed",
+      "target" : null
+    },
+    {
+      "id" : "S41@definition",
+      "source" : "Describes the event when a specimen has been moved from a location",
+      "target" : null
+    },
+    {
+      "id" : "S42",
+      "source" : "Specimen Arrived",
+      "target" : null
+    },
+    {
+      "id" : "S42@definition",
+      "source" : "Describes the event when a specimen has been moved to a location",
+      "target" : null
+    },
+    {
+      "id" : "S43",
+      "source" : "Specimen Accepted",
+      "target" : null
+    },
+    {
+      "id" : "S43@definition",
+      "source" : "Describes the event when a specimen has been accepted on the receiver side of a specimen movement",
+      "target" : null
+    },
+    {
+      "id" : "S44",
+      "source" : "Specimen Rejected",
+      "target" : null
+    },
+    {
+      "id" : "S44@definition",
+      "source" : "Describes the event when a specimen has been rejected by the receiver side of a specimen movement",
+      "target" : null
+    },
+    {
+      "id" : "S45",
+      "source" : "Specimen Re-identified",
+      "target" : null
+    },
+    {
+      "id" : "S45@definition",
+      "source" : "Describes the event when a specimen has been assigned an identifier",
+      "target" : null
+    },
+    {
+      "id" : "S46",
+      "source" : "Specimen De-identified",
+      "target" : null
+    },
+    {
+      "id" : "S46@definition",
+      "source" : "Describes the event when a specimen identifier has been removed to anonymize it",
+      "target" : null
+    },
+    {
+      "id" : "S47",
+      "source" : "Specimen Sent to Archive",
+      "target" : null
+    },
+    {
+      "id" : "S47@definition",
+      "source" : "Describes the event when a specimen has been moved into storage",
+      "target" : null
+    },
+    {
+      "id" : "S48",
+      "source" : "Specimen Retrieved from Archive",
+      "target" : null
+    },
+    {
+      "id" : "S48@definition",
+      "source" : "Describes the event when a specimen has been moved out of storage",
+      "target" : null
+    },
+    {
+      "id" : "S49",
+      "source" : "Specimen Disposed of",
+      "target" : null
+    },
+    {
+      "id" : "S49@definition",
+      "source" : "Describes the event when a specimen has been permanently disposed of",
+      "target" : null
+    },
+    {
+      "id" : "S50",
+      "source" : "Specimen Procedure Step Successful , with Derived Specimen(s)",
+      "target" : null
+    },
+    {
+      "id" : "S50@definition",
+      "source" : "Describes the event when one or more specimen(s) has(ve) been created from one or more specimen(s)",
+      "target" : null
+    },
+    {
+      "id" : "S51",
+      "source" : "Specimen Procedure Step Successful, no Derived Specimen(s)",
+      "target" : null
+    },
+    {
+      "id" : "S51@definition",
+      "source" : "Describes the event when a specimen has been successfully processed without producing any child specimen(s)",
+      "target" : null
+    },
+    {
+      "id" : "S52",
+      "source" : "Specimen Procedure Step Unsuccessful",
+      "target" : null
+    },
+    {
+      "id" : "S52@definition",
+      "source" : "Describes the event when a specimen could not be successfully processed and provides a means to document the reason",
+      "target" : null
+    },
+    {
+      "id" : "T01",
+      "source" : "MDM/ACK - Original document notification",
+      "target" : ""
+    },
+    {
+      "id" : "T01@definition",
+      "source" : "MDM/ACK - Original document notification",
+      "target" : null
+    },
+    {
+      "id" : "T02",
+      "source" : "MDM/ACK - Original document notification and content",
+      "target" : ""
+    },
+    {
+      "id" : "T02@definition",
+      "source" : "MDM/ACK - Original document notification and content",
+      "target" : null
+    },
+    {
+      "id" : "T03",
+      "source" : "MDM/ACK - Document status change notification",
+      "target" : ""
+    },
+    {
+      "id" : "T03@definition",
+      "source" : "MDM/ACK - Document status change notification",
+      "target" : null
+    },
+    {
+      "id" : "T04",
+      "source" : "MDM/ACK - Document status change notification and content",
+      "target" : ""
+    },
+    {
+      "id" : "T04@definition",
+      "source" : "MDM/ACK - Document status change notification and content",
+      "target" : null
+    },
+    {
+      "id" : "T05",
+      "source" : "MDM/ACK - Document addendum notification",
+      "target" : ""
+    },
+    {
+      "id" : "T05@definition",
+      "source" : "MDM/ACK - Document addendum notification",
+      "target" : null
+    },
+    {
+      "id" : "T06",
+      "source" : "MDM/ACK - Document addendum notification and content",
+      "target" : ""
+    },
+    {
+      "id" : "T06@definition",
+      "source" : "MDM/ACK - Document addendum notification and content",
+      "target" : null
+    },
+    {
+      "id" : "T07",
+      "source" : "MDM/ACK - Document edit notification",
+      "target" : ""
+    },
+    {
+      "id" : "T07@definition",
+      "source" : "MDM/ACK - Document edit notification",
+      "target" : null
+    },
+    {
+      "id" : "T08",
+      "source" : "MDM/ACK - Document edit notification and content",
+      "target" : ""
+    },
+    {
+      "id" : "T08@definition",
+      "source" : "MDM/ACK - Document edit notification and content",
+      "target" : null
+    },
+    {
+      "id" : "T09",
+      "source" : "MDM/ACK - Document replacement notification",
+      "target" : ""
+    },
+    {
+      "id" : "T09@definition",
+      "source" : "MDM/ACK - Document replacement notification",
+      "target" : null
+    },
+    {
+      "id" : "T10",
+      "source" : "MDM/ACK - Document replacement notification and content",
+      "target" : ""
+    },
+    {
+      "id" : "T10@definition",
+      "source" : "MDM/ACK - Document replacement notification and content",
+      "target" : null
+    },
+    {
+      "id" : "T11",
+      "source" : "MDM/ACK - Document cancel notification",
+      "target" : ""
+    },
+    {
+      "id" : "T11@definition",
+      "source" : "MDM/ACK - Document cancel notification",
+      "target" : null
+    },
+    {
+      "id" : "T12",
+      "source" : "QRY/DOC - Document query",
+      "target" : ""
+    },
+    {
+      "id" : "T12@definition",
+      "source" : "QRY/DOC - Document query",
+      "target" : null
+    },
+    {
+      "id" : "U01",
+      "source" : "ESU/ACK - Automated equipment status update",
+      "target" : ""
+    },
+    {
+      "id" : "U01@definition",
+      "source" : "ESU/ACK - Automated equipment status update",
+      "target" : null
+    },
+    {
+      "id" : "U02",
+      "source" : "ESR/ACK - Automated equipment status request",
+      "target" : ""
+    },
+    {
+      "id" : "U02@definition",
+      "source" : "ESR/ACK - Automated equipment status request",
+      "target" : null
+    },
+    {
+      "id" : "U03",
+      "source" : "SSU/ACK - Specimen status update",
+      "target" : ""
+    },
+    {
+      "id" : "U03@definition",
+      "source" : "SSU/ACK - Specimen status update",
+      "target" : null
+    },
+    {
+      "id" : "U04",
+      "source" : "SSR/ACK - specimen status request",
+      "target" : ""
+    },
+    {
+      "id" : "U04@definition",
+      "source" : "SSR/ACK - specimen status request",
+      "target" : null
+    },
+    {
+      "id" : "U05",
+      "source" : "INU/ACK  - Automated equipment inventory update",
+      "target" : ""
+    },
+    {
+      "id" : "U05@definition",
+      "source" : "INU/ACK  - Automated equipment inventory update",
+      "target" : null
+    },
+    {
+      "id" : "U06",
+      "source" : "INR/ACK - Automated equipment inventory request",
+      "target" : ""
+    },
+    {
+      "id" : "U06@definition",
+      "source" : "INR/ACK - Automated equipment inventory request",
+      "target" : null
+    },
+    {
+      "id" : "U07",
+      "source" : "EAC/ACK - Automated equipment command",
+      "target" : ""
+    },
+    {
+      "id" : "U07@definition",
+      "source" : "EAC/ACK - Automated equipment command",
+      "target" : null
+    },
+    {
+      "id" : "U08",
+      "source" : "EAR/ACK - Automated equipment response",
+      "target" : ""
+    },
+    {
+      "id" : "U08@definition",
+      "source" : "EAR/ACK - Automated equipment response",
+      "target" : null
+    },
+    {
+      "id" : "U09",
+      "source" : "EAN/ACK - Automated equipment notification",
+      "target" : ""
+    },
+    {
+      "id" : "U09@definition",
+      "source" : "EAN/ACK - Automated equipment notification",
+      "target" : null
+    },
+    {
+      "id" : "U10",
+      "source" : "TCU/ACK - Automated equipment test code settings update",
+      "target" : ""
+    },
+    {
+      "id" : "U10@definition",
+      "source" : "TCU/ACK - Automated equipment test code settings update",
+      "target" : null
+    },
+    {
+      "id" : "U11",
+      "source" : "TCR/ACK - Automated equipment test code settings request",
+      "target" : ""
+    },
+    {
+      "id" : "U11@definition",
+      "source" : "TCR/ACK - Automated equipment test code settings request",
+      "target" : null
+    },
+    {
+      "id" : "U12",
+      "source" : "LSU/ACK - Automated equipment log/service update",
+      "target" : ""
+    },
+    {
+      "id" : "U12@definition",
+      "source" : "LSU/ACK - Automated equipment log/service update",
+      "target" : null
+    },
+    {
+      "id" : "U13",
+      "source" : "LSR/ACK - Automated equipment log/service request",
+      "target" : ""
+    },
+    {
+      "id" : "U13@definition",
+      "source" : "LSR/ACK - Automated equipment log/service request",
+      "target" : null
+    },
+    {
+      "id" : "U14",
+      "source" : "INR/ACK – Automated Equipment Inventory Request",
+      "target" : ""
+    },
+    {
+      "id" : "U14@definition",
+      "source" : "INR/ACK – Automated Equipment Inventory Request",
+      "target" : null
+    },
+    {
+      "id" : "V01",
+      "source" : "VXQ - Query for vaccination record",
+      "target" : ""
+    },
+    {
+      "id" : "V01@definition",
+      "source" : "VXQ - Query for vaccination record",
+      "target" : null
+    },
+    {
+      "id" : "V02",
+      "source" : "VXX - Response to vaccination query returning multiple PID matches",
+      "target" : ""
+    },
+    {
+      "id" : "V02@definition",
+      "source" : "VXX - Response to vaccination query returning multiple PID matches",
+      "target" : null
+    },
+    {
+      "id" : "V03",
+      "source" : "VXR - Vaccination record response",
+      "target" : ""
+    },
+    {
+      "id" : "V03@definition",
+      "source" : "VXR - Vaccination record response",
+      "target" : null
+    },
+    {
+      "id" : "V04",
+      "source" : "VXU - Unsolicited vaccination record update",
+      "target" : ""
+    },
+    {
+      "id" : "V04@definition",
+      "source" : "VXU - Unsolicited vaccination record update",
+      "target" : null
+    },
+    {
+      "id" : "Varies",
+      "source" : "MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)",
+      "target" : ""
+    },
+    {
+      "id" : "Varies@definition",
+      "source" : "MFQ/MFR - Master files query (use event same as asking for e.g., M05 - location)",
+      "target" : null
+    },
+    {
+      "id" : "W01",
+      "source" : "ORU - Waveform result, unsolicited transmission of requested information",
+      "target" : ""
+    },
+    {
+      "id" : "W01@definition",
+      "source" : "ORU - Waveform result, unsolicited transmission of requested information",
+      "target" : null
+    },
+    {
+      "id" : "W02",
+      "source" : "QRF - Waveform result, response to query",
+      "target" : ""
+    },
+    {
+      "id" : "W02@definition",
+      "source" : "QRF - Waveform result, response to query",
+      "target" : null
+    },
+    {
+      "id" : "!!A18@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A19@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A30@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A34@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A35@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A36@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A39@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A46@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!A48@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!E30@codesystem-concept-comments",
+      "source" : "reserved for future/not yet defined",
+      "target" : ""
+    },
+    {
+      "id" : "!!E31@codesystem-concept-comments",
+      "source" : "reserved for future/not yet defined",
+      "target" : ""
+    },
+    {
+      "id" : "!!I05@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!I06@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!I17@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!I18@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!M01@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!M03@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!N01@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!O01@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!O02@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!P04@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!P09@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PC4@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PC5@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PC9@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCA@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCE@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCF@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCK@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!PCL@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q01@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q02@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q03@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q06@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q26@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q27@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q28@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q29@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!Q30@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!R02@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!R04@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!R21@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!ROR@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!S25@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!T12@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!V01@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!V02@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!V03@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!W01@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "!!W02@codesystem-concept-comments",
+      "source" : "Deprecated",
+      "target" : ""
+    }]
+  }]
+}

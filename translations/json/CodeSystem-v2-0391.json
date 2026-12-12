@@ -1,0 +1,782 @@
+{
+  "id" : "CodeSystem-v2-0391",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PIDG",
+      "source" : "PID group",
+      "target" : ""
+    },
+    {
+      "id" : "PIDG@definition",
+      "source" : "PID group",
+      "target" : ""
+    },
+    {
+      "id" : "ADMINISTRATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "OBRG",
+      "source" : "OBR group",
+      "target" : ""
+    },
+    {
+      "id" : "OBRG@definition",
+      "source" : "OBR group",
+      "target" : ""
+    },
+    {
+      "id" : "ALLERGY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORCG",
+      "source" : "ORC group",
+      "target" : ""
+    },
+    {
+      "id" : "ORCG@definition",
+      "source" : "ORC group",
+      "target" : ""
+    },
+    {
+      "id" : "APP_STATS",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RXAG",
+      "source" : "RXA group",
+      "target" : ""
+    },
+    {
+      "id" : "RXAG@definition",
+      "source" : "RXA group",
+      "target" : ""
+    },
+    {
+      "id" : "APP_STATUS",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RXDG",
+      "source" : "RXD group",
+      "target" : ""
+    },
+    {
+      "id" : "RXDG@definition",
+      "source" : "RXD group",
+      "target" : ""
+    },
+    {
+      "id" : "ASSOCIATED_PERSON",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RXEG",
+      "source" : "RXE group",
+      "target" : ""
+    },
+    {
+      "id" : "RXEG@definition",
+      "source" : "RXE group",
+      "target" : ""
+    },
+    {
+      "id" : "ASSOCIATED_RX_ADMIN",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RXOG",
+      "source" : "RXO group",
+      "target" : ""
+    },
+    {
+      "id" : "RXOG@definition",
+      "source" : "RXO group",
+      "target" : ""
+    },
+    {
+      "id" : "ASSOCIATED_RX_ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "etc",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "AUTHORIZATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "AUTHORIZATION_CONTACT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CERTIFICATE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CLOCK",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CLOCK_AND_STATISTICS",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CLOCK_AND_STATS_WITH_NOTE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CLOCK_AND_STATS_WITH_NOTES",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CLOCK_AND_STATS_WITH_NOTES_ALT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "COMMAND",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "COMMAND_RESPONSE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "COMMON_ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "COMPONENT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "COMPONENTS",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "CONTAINER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "DEFINITION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "DIET",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "DISPENSE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ENCODED ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ENCODED_ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ENCODING",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "EXPERIENCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_COMMON_ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_COMMON ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_INSURANCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_PROCEDURE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_TIMING_QUANTITY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "FINANCIAL_TIMING QUANTITY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GENERAL_RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GIVE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GENERAL RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GOAL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GOAL_OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GOAL_PATHWAY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GOAL_ROLE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GUARANTOR_INSURANCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "INSURANCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "LOCATION_RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MERGE_INFO",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "LOCATION RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_CDM",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_CLIN_STUDY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_CLIN_STUDY_SCHED",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_INV_ITEM",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_LOC_DEPT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_LOCATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_OBS_ATTRIBUTES",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_PHASE_SCHED_DETAIL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_QUERY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_SITE_DEFINED",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_STAFF",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_BATT_DETAIL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_BATTERIES",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_CALC_DETAIL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_CALCULATED",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_CAT_DETAIL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_CATEGORICAL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MF_TEST_NUMERIC",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "NK1_TIMING_QTY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "NOTIFICATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "OBSERVATION_PRIOR",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "OBSERVATION_REQUEST",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "OMSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_CHOICE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_DETAIL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_DETAIL_SUPPLEMENT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_DIET",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_ENCODED",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_PRIOR",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ORDER_TRAY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATHWAY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATHWAY_ROLE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATIENT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATIENT_PRIOR",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATIENT_RESULT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATIENT_VISIT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATIENT_VISIT_PRIOR",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PATIENT VISIT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PERSONNEL_RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PEX_CAUSE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PEX_OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PRIOR_RESULT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROBLEM",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PERSONNEL RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROBLEM_OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROBLEM_PATHWAY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROBLEM_ROLE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROCEDURE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PRODUCT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PRODUCT_STATUS",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROVIDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "PROVIDER_CONTACT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "QBP",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "QRY_WITH_DETAIL",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "QUERY_RESPONSE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "QUERY_RESULT_CLUSTER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "REQUEST",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RESOURCE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RESOURCES",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RESPONSE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RESULT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RESULTS",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RESULTS_NOTES",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ROW_DEFINITION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RX_ADMINISTRATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "RX_ORDER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "SCHEDULE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "SERVICE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "SPECIMEN",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "SPECIMEN_CONTAINER",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "STAFF",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "STUDY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "STUDY_OBSERVATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "STUDY_PHASE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "STUDY_SCHEDULE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TEST_CONFIGURATION",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_DIET",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_ENCODED",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_GIVE",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_PRIOR",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_QTY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_QUANTITY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TIMING_TRAY",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "TREATMENT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "VISIT",
+      "source" : null,
+      "target" : null
+    }]
+  }]
+}

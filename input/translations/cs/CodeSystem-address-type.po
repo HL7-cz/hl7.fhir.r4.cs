@@ -1,41 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 # en -> cs
 
-#: "home"
-msgid "Home"
-msgstr "domů"
+#: postal
+msgctxt "postal"
+msgid "Postal"
+msgstr "poštovní"
 
-#: "home@definition"
-msgid "A communication address at a home."
-msgstr "Komunikační adresa v místě bydliště."
+#: postal@definition
+msgctxt "postal@definition"
+msgid "Mailing addresses - PO Boxes and care-of addresses."
+msgstr "Adresa pro doručování pošty – poštovní přihrádka nebo adresa pro doručování prostřednictvím jiné osoby (c/o)."
 
-#: "work"
-msgid "Work"
-msgstr "práce"
+#: physical
+msgctxt "physical"
+msgid "Physical"
+msgstr "fyzická"
 
-#: "work@definition"
-msgid "An office address. First choice for business related contacts during business hours."
-msgstr "Adresa pracoviště. První volba pro obchodní kontakty v pracovní době."
+#: physical@definition
+msgctxt "physical@definition"
+msgid "A physical address that can be visited."
+msgstr "Fyzická adresa místa, které lze osobně navštívit."
 
-#: "temp"
-msgid "Temporary"
-msgstr "dočasná"
+#: both
+msgctxt "both"
+msgid "Postal & Physical"
+msgstr "poštovní i fyzická"
 
-#: "temp@definition"
-msgid "A temporary address. The period can provide more detailed information."
-msgstr "Přechodná adresa. Období může poskytnout podrobnější informace."
-
-#: "old"
-msgid "Old / Incorrect"
-msgstr "předchozí/neaktuální"
-
-#: "old@definition"
-msgid "This address is no longer in use (or was never correct but retained for records)."
-msgstr "Tato adresa se již nepoužívá (nebo nikdy nebyla správná, ale byla ponechána pro evidenci)."
-
-#: "billing"
-msgid "Billing"
-msgstr "fakturace"
-
-#: "billing@definition"
-msgid "An address to be used to send bills, invoices, receipts etc."
-msgstr "Adresa pro zasílání účtů, faktur, stvrzenek atd."
+#: both@definition
+msgctxt "both@definition"
+msgid "An address that is both physical and postal."
+msgstr "Adresa, která slouží současně jako fyzická i poštovní adresa."

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-conditional-read-status" original="Resource CodeSystem-conditional-read-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="not-supported">
+        <source>Not Supported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="not-supported@definition">
+        <source>No support for conditional reads.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="modified-since">
+        <source>If-Modified-Since</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="modified-since@definition">
+        <source>Conditional reads are supported, but only with the If-Modified-Since HTTP Header.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="not-match">
+        <source>If-None-Match</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="not-match@definition">
+        <source>Conditional reads are supported, but only with the If-None-Match HTTP Header.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="full-support">
+        <source>Full Support</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-conditional-read-status" resname="full-support@definition">
+        <source>Conditional reads are supported, with both If-Modified-Since and If-None-Match HTTP Headers.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

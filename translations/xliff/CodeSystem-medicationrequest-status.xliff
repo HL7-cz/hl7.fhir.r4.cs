@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medicationrequest-status" original="Resource CodeSystem-medicationrequest-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="active@definition">
+        <source>The prescription is 'actionable', but not all actions that are implied by it have occurred yet.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="on-hold@definition">
+        <source>Actions implied by the prescription are to be temporarily halted, but are expected to continue later.  May also be called 'suspended'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="cancelled@definition">
+        <source>The prescription has been withdrawn before any administrations have occurred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="completed@definition">
+        <source>All actions that are implied by the prescription have occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="entered-in-error@definition">
+        <source>Some of the actions that are implied by the medication request may have occurred.  For example, the medication may have been dispensed and the patient may have taken some of the medication.  Clinical decision support systems should take this status into account</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="stopped">
+        <source>Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="stopped@definition">
+        <source>Actions implied by the prescription are to be permanently halted, before all of the administrations occurred. This should not be used if the original order was entered in error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="draft@definition">
+        <source>The prescription is not yet 'actionable', e.g. it is a work in progress, requires sign-off, verification or needs to be run through decision support process.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationrequest-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,364 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EntityNamePartQualifier" original="Resource CodeSystem-v3-EntityNamePartQualifier" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="_OrganizationNamePartQualifier">
+        <source>OrganizationNamePartQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="PharmaceuticalEntityNamePartQualifiers">
+        <source>PharmaceuticalEntityNamePartQualifiers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="PharmaceuticalEntityNamePartQualifiers@definition">
+        <source>**Description:** Medication Name Parts are a means of specifying a range of acceptable &quot;official&quot; forms of the name of a product. They are used as patterns against which input name strings may be matched for automatic identification of products from input text reports. While they cover the concepts held under &quot;doseForm&quot; or &quot;route&quot; or &quot;strength&quot; the name parts are not the same and do not fit into a controlled vocabulary in the same way. By specifying up to 8 name parts a much larger range of possible names can be generated.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="_PersonNamePartQualifier">
+        <source>PersonNamePartQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="AC">
+        <source>academic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="AC@definition">
+        <source>Indicates that a prefix like &quot;Dr.&quot; or a suffix like &quot;M.D.&quot; or &quot;Ph.D.&quot; is an academic title.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="AD">
+        <source>adopted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="AD@definition">
+        <source>The name the person was given at the time of adoption.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="BR">
+        <source>birth</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="BR@definition">
+        <source>A name that a person had shortly after being born. Usually for family names but may be used to mark given names at birth that may have changed later.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="CL">
+        <source>callme</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="CL@definition">
+        <source>A callme name is (usually a given name) that is preferred when a person is directly addressed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="IN">
+        <source>initial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="IN@definition">
+        <source>Indicates that a name part is just an initial. Initials do not imply a trailing period since this would not work with non-Latin scripts. Initials may consist of more than one letter, e.g., &quot;Ph.&quot; could stand for &quot;Philippe&quot; or &quot;Th.&quot; for &quot;Thomas&quot;.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="LS">
+        <source>Legal status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="LS@definition">
+        <source>For organizations a suffix indicating the legal status, e.g., &quot;Inc.&quot;, &quot;Co.&quot;, &quot;AG&quot;, &quot;GmbH&quot;, &quot;B.V.&quot; &quot;S.A.&quot;, &quot;Ltd.&quot; etc.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="NB">
+        <source>nobility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="NB@definition">
+        <source>In Europe and Asia, there are still people with nobility titles (aristocrats). German &quot;von&quot; is generally a nobility title, not a mere voorvoegsel. Others are &quot;Earl of&quot; or &quot;His Majesty King of...&quot; etc. Rarely used nowadays, but some systems do keep track of this.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="PR">
+        <source>professional</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="PR@definition">
+        <source>Primarily in the British Imperial culture people tend to have an abbreviation of their professional organization as part of their credential suffices.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="SP">
+        <source>spouse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="SP@definition">
+        <source>The name assumed from the partner in a marital relationship (hence the &quot;SP&quot;). Usually the spouse's family name. Note that no inference about gender can be made from the existence of spouse names.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="TITLE">
+        <source>title</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="TITLE@definition">
+        <source>Indicates that a prefix or a suffix is a title that applies to the whole name, not just the adjacent name part.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="VV">
+        <source>voorvoegsel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="VV@definition">
+        <source>A Dutch &quot;voorvoegsel&quot; is something like &quot;van&quot; or &quot;de&quot; that might have indicated nobility in the past but no longer so. Similar prefixes exist in other languages such as Spanish, French or Portugese.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="_PersonNamePartAffixTypes">
+        <source>PersonNamePartAffixTypes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="_PersonNamePartChangeQualifier">
+        <source>PersonNamePartChangeQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="_PersonNamePartMiscQualifier">
+        <source>PersonNamePartMiscQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="CON">
+        <source>container name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="CON@definition">
+        <source>**Description:** This refers to the container if present in the medicinal product name.
+
+EXAMPLES:
+
+ *  For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): pre-filled syringe</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="DEV">
+        <source>device name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="DEV@definition">
+        <source>**Description:** This refers to the qualifiers in the name for devices and is at the moment mainly applicable to insulins and inhalation products.
+
+EXAMPLES:
+
+ *  For the medicinal product Actrapid FlexPen 100 IU/ml Solution for injection Subcutaneous use: FlexPen.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="FLAV">
+        <source>FlavorName</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="FLAV@definition">
+        <source>**Description:** This refers to a flavor of the medicinal product if present in the medicinal product name.
+
+**Examples:**
+
+ *  For 'CoughCure Linctus Orange Flavor', the flavor part is &quot;Orange&quot;
+ *  For 'Wonderdrug Syrup Cherry Flavor', the flavor part is &quot;Cherry&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="FORMUL">
+        <source>FormulationPartName</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="FORMUL@definition">
+        <source>**Description:** This refers to the formulation of the medicinal product if present in the medicinal product name.
+
+**Examples:**
+
+ *  For 'SpecialMed Sugar Free Cough Syrup', the formulation name part is &quot;Sugar Free&quot;
+ *  For 'QuickCure Gluten-free Bulk Fibre', the formulation name part is &quot;gluten-free&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="FRM">
+        <source>form name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="FRM@definition">
+        <source>**Description:** This refers to the pharmaceutical form/ if present in the medicinal product name.
+
+EXAMPLES:
+
+ *  For Agenerase 50 mg soft capsules: Soft Capsules
+ *  For Ludiomil 25mg-Filmtabletten: Filmtabletten
+ *  For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): suspension for injection</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="INV">
+        <source>invented name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="INV@definition">
+        <source>**Description:** This refers to the product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name and, if appropriate, whether it is intended e.g. for babies, children or adults.
+
+EXAMPLES:
+
+ *  Agenerase
+ *  Optaflu
+ *  Ludiomil</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="POPUL">
+        <source>TargetPopulationName</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="POPUL@definition">
+        <source>**Description:** This refers to the target population for the medicinal product if present in the medicinal product name
+
+**Examples:**
+
+ *  For 'Broncho-Drug 3.5 mg-capsules for children', the target population part is &quot;children&quot;
+ *  For 'Adult Chesty Cough Syrup', the target population part is &quot;adult&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="SCI">
+        <source>scientific name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="SCI@definition">
+        <source>**Description:** This refers to the product common or scientific name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.
+
+EXAMPLES:
+
+ *  For Agenerase: N/A
+ *  For Optaflu: Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season)
+ *  For Ludiomil: N/A</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="STR">
+        <source>strength name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="STR@definition">
+        <source>**Description:** This refers to the strength if present in the medicinal product name. The use of decimal points should be accommodated if required.
+
+EXAMPLES:
+
+ *  For Agenerase 50 mg soft capsules: 50mg
+ *  For Ludiomil 25mg-Filmtabletten: 25 mg
+ *  For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): N/A</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="TIME">
+        <source>TimeOrPeriodName</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="TIME@definition">
+        <source>**Description:** This refers to a time or time period that may be specified in the text of the medicinal product name
+
+**Example:**
+
+ *  For an influenza vaccine 'Drug-FLU season 2008/2009', the time/period part is &quot;2008/2009 season&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="TMK">
+        <source>trademark name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="TMK@definition">
+        <source>**Description:** This refers to trademark/company element if present in the medicinal product name.
+
+EXAMPLES:
+
+ *  for Insulin Human Winthrop Comb 15: Winthrop</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="USE">
+        <source>intended use name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="USE@definition">
+        <source>**Description:** This refers to the intended use if present in the medicinal product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.
+
+**Examples:**
+
+ *  For 'Drug-BI Caplets - Heartburn Relief', the intended use part is: &quot;Heartburn Relief&quot;
+ *  For 'Medicine Honey Syrup for Soothing Coughs' the intended use part is &quot;Soothing Coughs&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!_OrganizationNamePartQualifier@definition">
+        <source>OrganizationNamePartQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!IN@definition">
+        <source>Indicates that a name part is just an initial. Initials do not imply a trailing period since this would not work with non-Latin scripts.  Initials may consist of more than one letter, e.g., &quot;Ph.&quot; could stand for &quot;Philippe&quot; or &quot;Th.&quot; for &quot;Thomas&quot;.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!LS@definition">
+        <source>For organizations a suffix indicating the legal status, e.g., &quot;Inc.&quot;, &quot;Co.&quot;, &quot;AG&quot;, &quot;GmbH&quot;, &quot;B.V.&quot; &quot;S.A.&quot;,  &quot;Ltd.&quot; etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!NB@definition">
+        <source>In Europe and Asia, there are still people with nobility titles (aristocrats).  German &quot;von&quot; is generally a nobility title, not a mere voorvoegsel.  Others are &quot;Earl of&quot; or &quot;His Majesty King of...&quot; etc.  Rarely used nowadays, but some systems do keep track of this.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!PharmaceuticalEntityNamePartQualifiers@definition">
+        <source>Description: Medication Name Parts are a means of specifying a range of acceptable &quot;official&quot; forms of the name of a product.  They are used as patterns against which input name strings may be matched for automatic identification of products from input text reports.   While they cover the concepts held under &quot;doseForm&quot; or &quot;route&quot; or &quot;strength&quot; the name parts are not the same and do not fit into a controlled vocabulary in the same way. By specifying up to 8 name parts a much larger range of possible names can be generated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!CON@definition">
+        <source>Description: This refers to the container if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): pre-filled syringe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!DEV@definition">
+        <source>Description: This refers to the qualifiers in the name for devices and is at the moment mainly applicable to insulins and inhalation products.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For the medicinal product Actrapid FlexPen 100 IU/ml Solution for injection Subcutaneous use: FlexPen.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!FLAV@definition">
+        <source>Description: This refers to a flavor of the medicinal product if present in the medicinal product name.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'CoughCure Linctus Orange Flavor', the flavor part is &quot;Orange&quot;\n                           For 'Wonderdrug Syrup Cherry Flavor', the flavor part is &quot;Cherry&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!FORMUL@definition">
+        <source>Description: This refers to the formulation of the medicinal product if present in the medicinal product name.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'SpecialMed Sugar Free Cough Syrup', the formulation name part is &quot;Sugar Free&quot;\n                           For 'QuickCure Gluten-free Bulk Fibre', the formulation name part is &quot;gluten-free&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!FRM@definition">
+        <source>Description: This refers to the pharmaceutical form/ if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Agenerase 50 mg soft capsules: Soft Capsules\r\n\n                           \n                           \n                              For Ludiomil 25mg-Filmtabletten: Filmtabletten\r\n\n                           \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): suspension for injection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!INV@definition">
+        <source>Description: This refers to the product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name and, if appropriate, whether it is intended e.g. for babies, children or adults. \r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              Agenerase\r\n\n                           \n                           \n                              Optaflu\r\n\n                           \n                           \n                              Ludiomil</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!POPUL@definition">
+        <source>Description: This refers to the target population for the medicinal product if present in the medicinal product name\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'Broncho-Drug 3.5 mg-capsules for children', the target population part is &quot;children&quot;\n                           For 'Adult Chesty Cough Syrup', the target population part is &quot;adult&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!SCI@definition">
+        <source>Description: This refers to the product common or scientific name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Agenerase: N/A\r\n\n                           \n                           \n                              For Optaflu: Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season)\r\n\n                           \n                           \n                              For Ludiomil: N/A</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!STR@definition">
+        <source>Description: This refers to the strength if present in the medicinal product name. The use of decimal points should be accommodated if required.\r\n\n                        EXAMPLES:\r\n\n                        \n                           \n                              For Agenerase 50 mg soft capsules: 50mg\r\n\n                           \n                           \n                              For Ludiomil 25mg-Filmtabletten: 25 mg\r\n\n                           \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): N/A</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!TIME@definition">
+        <source>Description: This refers to a time or time period that may be specified in the text of the medicinal product name\r\n\n                        \n                           Example:\n                        \r\n\n                        \n                           For an influenza vaccine 'Drug-FLU season 2008/2009', the time/period part is &quot;2008/2009 season&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!TMK@definition">
+        <source>Description: This refers to trademark/company element if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              for Insulin Human Winthrop Comb 15: Winthrop</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!USE@definition">
+        <source>Description: This refers to the intended use if present in the medicinal product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.\n\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'Drug-BI Caplets - Heartburn Relief', the intended use part is: &quot;Heartburn Relief&quot;\n                           For 'Medicine Honey Syrup for Soothing Coughs' the intended use part is &quot;Soothing Coughs&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!_PersonNamePartQualifier@definition">
+        <source>PersonNamePartQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!_PersonNamePartAffixTypes@definition">
+        <source>PersonNamePartAffixTypes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!_PersonNamePartChangeQualifier@definition">
+        <source>PersonNamePartChangeQualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNamePartQualifier" resname="!!_PersonNamePartMiscQualifier@definition">
+        <source>PersonNamePartMiscQualifier</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

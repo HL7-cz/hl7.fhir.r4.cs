@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-v2-0909",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "STBD",
+      "source" : "Share To Be Determined -<p>Category to be determined",
+      "target" : ""
+    },
+    {
+      "id" : "STBD@definition",
+      "source" : "Share To Be Determined -<p>Category to be determined",
+      "target" : null
+    },
+    {
+      "id" : "SIMM",
+      "source" : "Share Immediately -<p>Share result with patient immediately",
+      "target" : ""
+    },
+    {
+      "id" : "SIMM@definition",
+      "source" : "Share Immediately -<p>Share result with patient immediately",
+      "target" : null
+    },
+    {
+      "id" : "SWNL",
+      "source" : "Share Within Normal Limits -<p>Share result in reference/therapeutic range with patient immediately<p>Share result out of reference/therapeutic ranges with patient after 1 or more business day as agreed to by the systems in play.",
+      "target" : ""
+    },
+    {
+      "id" : "SWNL@definition",
+      "source" : "Share Within Normal Limits -<p>Share result in reference/therapeutic range with patient immediately<p>Share result out of reference/therapeutic ranges with patient after 1 or more business day as agreed to by the systems in play.",
+      "target" : null
+    },
+    {
+      "id" : "SID",
+      "source" : "Share In1 Day -<p>Share result regardless of reference/therapeutic range after 1 or more business day as agreed to by the systems in play.",
+      "target" : ""
+    },
+    {
+      "id" : "SID@definition",
+      "source" : "Share In1 Day -<p>Share result regardless of reference/therapeutic range after 1 or more business day as agreed to by the systems in play.",
+      "target" : null
+    },
+    {
+      "id" : "SIDC",
+      "source" : "Share in 1 Day Conditionally -<p>Share result in reference ranges/therapeutic with patient after 1 or more business day as agreed to by the systems in play.<p>Withhold result out of reference/therapeutic range until physician release",
+      "target" : ""
+    },
+    {
+      "id" : "SIDC@definition",
+      "source" : "Share in 1 Day Conditionally -<p>Share result in reference ranges/therapeutic with patient after 1 or more business day as agreed to by the systems in play.<p>Withhold result out of reference/therapeutic range until physician release",
+      "target" : null
+    },
+    {
+      "id" : "SWTH",
+      "source" : "Share Withhold -<p>Withhold result regardless of reference/therapeutic ranges",
+      "target" : ""
+    },
+    {
+      "id" : "SWTH@definition",
+      "source" : "Share Withhold -<p>Withhold result regardless of reference/therapeutic ranges",
+      "target" : null
+    },
+    {
+      "id" : "!!SID@codesystem-concept-comments",
+      "source" : "1 day",
+      "target" : ""
+    },
+    {
+      "id" : "!!SIDC@codesystem-concept-comments",
+      "source" : "1 day\\r\\nWithhold",
+      "target" : ""
+    },
+    {
+      "id" : "!!SIMM@codesystem-concept-comments",
+      "source" : "Immediate",
+      "target" : ""
+    },
+    {
+      "id" : "!!STBD@codesystem-concept-comments",
+      "source" : "NA",
+      "target" : ""
+    },
+    {
+      "id" : "!!SWNL@codesystem-concept-comments",
+      "source" : "immediate\\r\\n1 day",
+      "target" : ""
+    },
+    {
+      "id" : "!!SWTH@codesystem-concept-comments",
+      "source" : "Withhold",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-AcknowledgementCondition",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AL",
+      "source" : "Always",
+      "target" : ""
+    },
+    {
+      "id" : "AL@definition",
+      "source" : "Always send an acknowledgement.",
+      "target" : ""
+    },
+    {
+      "id" : "ER",
+      "source" : "Error/reject only",
+      "target" : ""
+    },
+    {
+      "id" : "ER@definition",
+      "source" : "Send an acknowledgement for error/reject conditions only.",
+      "target" : ""
+    },
+    {
+      "id" : "NE",
+      "source" : "Never",
+      "target" : ""
+    },
+    {
+      "id" : "NE@definition",
+      "source" : "Never send an acknowledgement.",
+      "target" : ""
+    },
+    {
+      "id" : "SU",
+      "source" : "Successful only",
+      "target" : ""
+    },
+    {
+      "id" : "SU@definition",
+      "source" : "Send an acknowledgement for successful completions only.",
+      "target" : ""
+    }]
+  }]
+}

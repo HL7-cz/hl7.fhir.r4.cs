@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-contract-actorrole",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "practitioner",
+      "source" : "Practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "practitioner@definition",
+      "source" : "Someone who provides health care related services to people or animals including both clinical and support services.",
+      "target" : ""
+    },
+    {
+      "id" : "patient",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "patient@definition",
+      "source" : "A receiver, human or animal, of health care related goods and services.",
+      "target" : ""
+    }]
+  }]
+}

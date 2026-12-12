@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-virtual-healthcare-delivery-method",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "phone",
+      "source" : "Phone",
+      "target" : ""
+    },
+    {
+      "id" : "phone@definition",
+      "source" : "Voice Telephone",
+      "target" : ""
+    },
+    {
+      "id" : "video",
+      "source" : "Video Chat",
+      "target" : ""
+    },
+    {
+      "id" : "video@definition",
+      "source" : "Video Chat",
+      "target" : ""
+    },
+    {
+      "id" : "tdd",
+      "source" : "TDD",
+      "target" : ""
+    },
+    {
+      "id" : "tdd@definition",
+      "source" : "Telecommunications Device for the Deaf",
+      "target" : ""
+    },
+    {
+      "id" : "sms",
+      "source" : "SMS",
+      "target" : ""
+    },
+    {
+      "id" : "sms@definition",
+      "source" : "Short Message Service Text Messaging",
+      "target" : ""
+    },
+    {
+      "id" : "app",
+      "source" : "App",
+      "target" : ""
+    },
+    {
+      "id" : "app@definition",
+      "source" : "Mobile Application",
+      "target" : ""
+    },
+    {
+      "id" : "web",
+      "source" : "Website",
+      "target" : ""
+    },
+    {
+      "id" : "web@definition",
+      "source" : "Website accessed through browser",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-variant-state",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "positive",
+      "source" : "positive",
+      "target" : ""
+    },
+    {
+      "id" : "positive@definition",
+      "source" : "the variant is detected.",
+      "target" : ""
+    },
+    {
+      "id" : "negative",
+      "source" : "negative",
+      "target" : ""
+    },
+    {
+      "id" : "negative@definition",
+      "source" : "no variant is detected.",
+      "target" : ""
+    },
+    {
+      "id" : "absent",
+      "source" : "absent",
+      "target" : ""
+    },
+    {
+      "id" : "absent@definition",
+      "source" : "result of the variant is missing.",
+      "target" : ""
+    }]
+  }]
+}

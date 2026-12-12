@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0557",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ORG",
+      "source" : "Payee Organization",
+      "target" : ""
+    },
+    {
+      "id" : "ORG@definition",
+      "source" : "Payee Organization",
+      "target" : null
+    },
+    {
+      "id" : "PERS",
+      "source" : "Person",
+      "target" : ""
+    },
+    {
+      "id" : "PERS@definition",
+      "source" : "Person",
+      "target" : null
+    },
+    {
+      "id" : "PPER",
+      "source" : "Pay Person",
+      "target" : ""
+    },
+    {
+      "id" : "PPER@definition",
+      "source" : "Pay Person",
+      "target" : null
+    },
+    {
+      "id" : "EMPL",
+      "source" : "Employer",
+      "target" : ""
+    },
+    {
+      "id" : "EMPL@definition",
+      "source" : "Employer",
+      "target" : null
+    },
+    {
+      "id" : "!!EMPL@codesystem-concept-comments",
+      "source" : "A legal entity that controls and directs a worker under an express or implied contract of employment and a salary or wages in compensation.\\r\\n\\r\\nIn worker’s compensation cases, the Employer may be the “organization” responsible for paying the healthcare charges for employment related illness or injury.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORG@codesystem-concept-comments",
+      "source" : "The payee is not a person/individual/being, but an entity commonly identified as an organization.  Examples could be a country healthcare payer, or an insurance company responsible for payment.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PERS@codesystem-concept-comments",
+      "source" : "A person/individual/being.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPER@codesystem-concept-comments",
+      "source" : "Person/individual/being responsible for payment.",
+      "target" : ""
+    }]
+  }]
+}

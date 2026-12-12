@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-insuranceplan-applicability",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "in-network",
+      "source" : "In Network",
+      "target" : ""
+    },
+    {
+      "id" : "in-network@definition",
+      "source" : "Provider is contracted with the health insurance company to provide services to plan members for specific pre-negotiated rates",
+      "target" : ""
+    },
+    {
+      "id" : "out-of-network",
+      "source" : "Out of Network",
+      "target" : ""
+    },
+    {
+      "id" : "out-of-network@definition",
+      "source" : "Provider is  not contracted with the health insurance company to provide services to plan members for specific pre-negotiated rates",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Other applicability",
+      "target" : ""
+    }]
+  }]
+}

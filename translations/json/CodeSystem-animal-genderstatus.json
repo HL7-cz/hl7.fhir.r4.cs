@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-animal-genderstatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "neutered",
+      "source" : "Neutered",
+      "target" : ""
+    },
+    {
+      "id" : "neutered@definition",
+      "source" : "The animal has been sterilized, castrated or otherwise made infertile.",
+      "target" : ""
+    },
+    {
+      "id" : "intact",
+      "source" : "Intact",
+      "target" : ""
+    },
+    {
+      "id" : "intact@definition",
+      "source" : "The animal's reproductive organs are intact.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "Unable to determine whether the animal has been neutered.",
+      "target" : ""
+    }]
+  }]
+}

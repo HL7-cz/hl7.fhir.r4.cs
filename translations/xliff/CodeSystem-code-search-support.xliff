@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-code-search-support" original="Resource CodeSystem-code-search-support" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-code-search-support" resname="explicit">
+        <source>Explicit Codes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-code-search-support" resname="explicit@definition">
+        <source>The search for code on ValueSet only includes codes explicitly detailed on includes or expansions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-code-search-support" resname="all">
+        <source>Implicit Codes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-code-search-support" resname="all@definition">
+        <source>The search for code on ValueSet only includes all codes based on the expansion of the value set.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-report-action-result-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "pass",
+      "source" : "Pass",
+      "target" : ""
+    },
+    {
+      "id" : "pass@definition",
+      "source" : "The action was successful.",
+      "target" : ""
+    },
+    {
+      "id" : "skip",
+      "source" : "Skip",
+      "target" : ""
+    },
+    {
+      "id" : "skip@definition",
+      "source" : "The action was skipped.",
+      "target" : ""
+    },
+    {
+      "id" : "fail",
+      "source" : "Fail",
+      "target" : ""
+    },
+    {
+      "id" : "fail@definition",
+      "source" : "The action failed.",
+      "target" : ""
+    },
+    {
+      "id" : "warning",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "warning@definition",
+      "source" : "The action passed but with warnings.",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "The action encountered a fatal error and the engine was unable to process.",
+      "target" : ""
+    }]
+  }]
+}

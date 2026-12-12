@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-MessageWaitingPriority",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "H",
+      "source" : "High",
+      "target" : ""
+    },
+    {
+      "id" : "H@definition",
+      "source" : "High priority messages are available",
+      "target" : ""
+    },
+    {
+      "id" : "L",
+      "source" : "Low",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "Low priority messages are available",
+      "target" : ""
+    },
+    {
+      "id" : "M",
+      "source" : "Medium",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Medium priority messages are available",
+      "target" : ""
+    }]
+  }]
+}

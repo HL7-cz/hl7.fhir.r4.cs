@@ -1,0 +1,387 @@
+{
+  "id" : "CodeSystem-hl7TermMaintInfra",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "synonymCode",
+      "source" : "synonymCode",
+      "target" : ""
+    },
+    {
+      "id" : "synonymCode@definition",
+      "source" : "Notes a different identifying concept representation (code) which is the same concept and thus considered a synonym. Used in UTG CodeSystem extensions.",
+      "target" : ""
+    },
+    {
+      "id" : "preferredForLanguage",
+      "source" : "Preferred For Language",
+      "target" : ""
+    },
+    {
+      "id" : "preferredForLanguage@definition",
+      "source" : "Denotes a code designation which is preferred for the identified language among more than one for that language. Used in value set designation-use in FHIR.",
+      "target" : ""
+    },
+    {
+      "id" : "consumer",
+      "source" : "Consumer-friendly",
+      "target" : ""
+    },
+    {
+      "id" : "consumer@definition",
+      "source" : "Designation for use in display to non-clinicians and those not in healthcare professions as a more friendly term for coommunication.",
+      "target" : ""
+    },
+    {
+      "id" : "sponsor",
+      "source" : "sponsor",
+      "target" : ""
+    },
+    {
+      "id" : "sponsor@definition",
+      "source" : "Sponsor of the terminology object, as defined in the MIF using legacy tooling, and held in the codeSystem.header.contributor.role element.",
+      "target" : ""
+    },
+    {
+      "id" : "Publisher",
+      "source" : "Publisher of the terminology object",
+      "target" : ""
+    },
+    {
+      "id" : "Publisher@definition",
+      "source" : "Publisher of the terminology object, as defined in the MIF using legacy tooling, and held in the codeSystem.header.contributor.role element. Typically used only where the developer and steward is different than the organization publishing the code system.",
+      "target" : ""
+    },
+    {
+      "id" : "HL7REALM",
+      "source" : "Context Binding Realm for codes HL7 v3",
+      "target" : ""
+    },
+    {
+      "id" : "HL7REALM@definition",
+      "source" : "Abstract root node for the realm codes.",
+      "target" : ""
+    },
+    {
+      "id" : "UV",
+      "source" : "Universal Realm",
+      "target" : ""
+    },
+    {
+      "id" : "UV@definition",
+      "source" : "Universal realm or context, used in every instance",
+      "target" : ""
+    },
+    {
+      "id" : "X1",
+      "source" : "Example Realm",
+      "target" : ""
+    },
+    {
+      "id" : "X1@definition",
+      "source" : "Example Realm",
+      "target" : ""
+    },
+    {
+      "id" : "C1",
+      "source" : "Unclassified Realm",
+      "target" : ""
+    },
+    {
+      "id" : "C1@definition",
+      "source" : "Unclassified Realm",
+      "target" : ""
+    },
+    {
+      "id" : "R1",
+      "source" : "Representative Realm",
+      "target" : ""
+    },
+    {
+      "id" : "R1@definition",
+      "source" : "Representative Realm",
+      "target" : ""
+    },
+    {
+      "id" : "US",
+      "source" : "United States of America",
+      "target" : ""
+    },
+    {
+      "id" : "US@definition",
+      "source" : "United States of America",
+      "target" : ""
+    },
+    {
+      "id" : "UTGLISTUSE",
+      "source" : "UTG List Usage Codes",
+      "target" : ""
+    },
+    {
+      "id" : "UTGLISTUSE@definition",
+      "source" : "Abstract root for usage codes in the List resources.",
+      "target" : ""
+    },
+    {
+      "id" : "UTGCTGManifest",
+      "source" : "UTG Control Manifest",
+      "target" : ""
+    },
+    {
+      "id" : "UTGCTGManifest@definition",
+      "source" : "Identifies LIst resouce used as a Manifest for control of publishing and releases in UTG.",
+      "target" : ""
+    },
+    {
+      "id" : "UTGRELManifest",
+      "source" : "UTG Release Instance Manifest",
+      "target" : ""
+    },
+    {
+      "id" : "UTGRELManifest@definition",
+      "source" : "Identifies List resourrce instance used as a Manifest of a release of the HL7 Vocabulary through UTG.",
+      "target" : ""
+    },
+    {
+      "id" : "MIF",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MIF@definition",
+      "source" : "Frouper code for MIF-related terminology",
+      "target" : ""
+    },
+    {
+      "id" : "MIF-ConceptRelationshipKind",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MIF-ConceptRelationshipKind@definition",
+      "source" : "Grouper code for MIF SupportedConceptRelationship.relationshipKind codes",
+      "target" : ""
+    },
+    {
+      "id" : "Specializes",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "Specializes@definition",
+      "source" : "The child code is a more narrow version of concept represented by the parent code.  I.e. Every child concept is also a valid parent concept.  Used to allow determination of subsumption.  Must be transitive, irreflexive, antisymetric.",
+      "target" : ""
+    },
+    {
+      "id" : "ComponentOf",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "ComponentOf@definition",
+      "source" : "The child code is a part of the concept represented by the parent code.  Used to determine allowed nesting, for example of address components.  Must be transitive, irreflexive, antisymetric.",
+      "target" : ""
+    },
+    {
+      "id" : "GroupedBy",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GroupedBy@definition",
+      "source" : "The child code is a part of a grouping represented by the parent code.  Used to determine navigational hierarchy not based on a specializes or component relationship.  E.g. ICD9 hierarchy.  Is transitive, irreflexive and antisymetric",
+      "target" : ""
+    },
+    {
+      "id" : "LessThan",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "LessThan@definition",
+      "source" : "For coded ordeinal code systems, indicates that the specified code is considered less than the related code.  Used to determine relationships for coded ordinals.  Must be transitive, irreflexive, antisymetric.",
+      "target" : ""
+    },
+    {
+      "id" : "DefinitionallyQualifies",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "DefinitionallyQualifies@definition",
+      "source" : "Identifies a code that can act as a qualifier for the referenced code, both as part of concept definition within the code system and as part of run-time concept definition to determine concepts allowed for use as qualifiers for a concept within a CD datatype.  Must be non-transitive, irreflexive.",
+      "target" : ""
+    },
+    {
+      "id" : "NonDefinitionallyQualifies",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "NonDefinitionallyQualifies@definition",
+      "source" : "Same as definitionally qualifies, but restricted to only being used at run-time.  Must be non-transitive, irreflexive.",
+      "target" : ""
+    },
+    {
+      "id" : "Generalizes",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "Generalizes@definition",
+      "source" : "Inverse of Specializes.  Only included as a derived relationship",
+      "target" : ""
+    },
+    {
+      "id" : "Component",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "Component@definition",
+      "source" : "Inverse of ComponentOf.  Only included as a derived relationship",
+      "target" : ""
+    },
+    {
+      "id" : "InGroup",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "InGroup@definition",
+      "source" : "Inverse of GroupedBy.  Only included as a derived relationship",
+      "target" : ""
+    },
+    {
+      "id" : "GreaterThan",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "GreaterThan@definition",
+      "source" : "Inverse of LessThan.  Only included as a derived relationship",
+      "target" : ""
+    },
+    {
+      "id" : "DefinitionallyQualifiedBy",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "DefinitionallyQualifiedBy@definition",
+      "source" : "Inverse of DefinitionallyQualifies.  Only included as a derived relationship",
+      "target" : ""
+    },
+    {
+      "id" : "NonDefinitionallyQualifiedBy",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "NonDefinitionallyQualifiedBy@definition",
+      "source" : "Inverse of NonDefinitionallyQualifies.  Only included as a derived relationship",
+      "target" : ""
+    },
+    {
+      "id" : "Other",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "Other@definition",
+      "source" : "The child code has a relationship with the parent that does not follow one of the pre-defined stereotypical patterns.  Any application behavior based on the relationship must be custom-coded.  Transitivity, Reflexivity and Symmetry must be asserted",
+      "target" : ""
+    },
+    {
+      "id" : "MIF-ConceptRelationshipReflexivity",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MIF-ConceptRelationshipReflexivity@definition",
+      "source" : "Grouper code for MIF SupportedConceptRelationship.reflexivity codes",
+      "target" : ""
+    },
+    {
+      "id" : "reflexive",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "reflexive@definition",
+      "source" : "Relationship always holds from a code to itself",
+      "target" : ""
+    },
+    {
+      "id" : "irreflexive",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "irreflexive@definition",
+      "source" : "Relationship never holds from a code to itself",
+      "target" : ""
+    },
+    {
+      "id" : "MIF-ConceptRelationshipSymmetry",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MIF-ConceptRelationshipSymmetry@definition",
+      "source" : "Grouper code for MIF SupportedConceptRelationship.symmetry codes",
+      "target" : ""
+    },
+    {
+      "id" : "symmetric",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "symmetric@definition",
+      "source" : "Relationship always holds from target to source if it holds from source to target",
+      "target" : ""
+    },
+    {
+      "id" : "antisymmetric",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "antisymmetric@definition",
+      "source" : "Relationship never holds from target to source if it holds from source to target",
+      "target" : ""
+    },
+    {
+      "id" : "MIF-ConceptRelationshipTransitivity",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "MIF-ConceptRelationshipTransitivity@definition",
+      "source" : "Grouper code for MIF SupportedConceptRelationship.transitivity codes",
+      "target" : ""
+    },
+    {
+      "id" : "transitive",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "transitive@definition",
+      "source" : "If a relationship exists from A to B and B to C, it always holds from A to C as well",
+      "target" : ""
+    },
+    {
+      "id" : "antitransitive",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "antitransitive@definition",
+      "source" : "If a relationship exists from A to B and B to C, it never holds from A to C as well",
+      "target" : ""
+    }]
+  }]
+}

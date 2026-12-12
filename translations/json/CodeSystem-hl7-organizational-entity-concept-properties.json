@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-hl7-organizational-entity-concept-properties",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "type",
+      "source" : "Organizational Entity Type",
+      "target" : ""
+    },
+    {
+      "id" : "type@definition",
+      "source" : "A string property for the type of an HL7 organisational entity. Values are 'Work Group', 'Management Group', 'Council', 'Governance Group', 'Affiliate', 'Affiliate Work Group', 'Affiliate Governance Group', 'Product Director', 'Executive'.",
+      "target" : ""
+    },
+    {
+      "id" : "status",
+      "source" : "Organizational Entity Status",
+      "target" : ""
+    },
+    {
+      "id" : "status@definition",
+      "source" : "A string property for the status of an organizational entity. Values are 'active' and 'inactive'.",
+      "target" : ""
+    },
+    {
+      "id" : "affiliate",
+      "source" : "HL7 Affiliate concept property",
+      "target" : ""
+    },
+    {
+      "id" : "affiliate@definition",
+      "source" : "A code property for the HL7 Affiliate an organization entity may be associated with.",
+      "target" : ""
+    }]
+  }]
+}

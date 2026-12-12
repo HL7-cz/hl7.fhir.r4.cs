@@ -1,0 +1,137 @@
+{
+  "id" : "CodeSystem-v2-0123",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "O",
+      "source" : "Order received; specimen not yet received",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Order received; specimen not yet received",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "No results available; specimen received, procedure incomplete",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "No results available; specimen received, procedure incomplete",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "No results available; procedure scheduled, but not done",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "No results available; procedure scheduled, but not done",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Some, but not all, results available",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Some, but not all, results available",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Preliminary",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "A verified early result is available, final results not yet obtained",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Corrected, final",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "A result under an order, that has been finalized has been corrected",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Results stored; not yet verified",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Results stored; not yet verified",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Final results",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Final results; results stored and verified.",
+      "target" : null
+    },
+    {
+      "id" : "X",
+      "source" : "No results available; Order canceled",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "No results available; Order canceled.",
+      "target" : null
+    },
+    {
+      "id" : "Y",
+      "source" : "No order on record for this test",
+      "target" : ""
+    },
+    {
+      "id" : "Y@definition",
+      "source" : "No order on record for this test.",
+      "target" : null
+    },
+    {
+      "id" : "Z",
+      "source" : "No record of this patient",
+      "target" : ""
+    },
+    {
+      "id" : "Z@definition",
+      "source" : "No record of this patient.",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "Corrected, not final",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "A result under an order, that has not yet been finalized has been corrected",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Procedure completed, results pending",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No result available; requested procedure done.  To indicate that a requested test is performed but results are pending/not yet available.",
+      "target" : null
+    }]
+  }]
+}

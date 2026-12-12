@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-certainty-subcomponent-rating",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "no-change",
+      "source" : "no change to rating",
+      "target" : ""
+    },
+    {
+      "id" : "no-change@definition",
+      "source" : "no change to quality rating.",
+      "target" : ""
+    },
+    {
+      "id" : "downcode1",
+      "source" : "reduce rating: -1",
+      "target" : ""
+    },
+    {
+      "id" : "downcode1@definition",
+      "source" : "reduce quality rating by 1.",
+      "target" : ""
+    },
+    {
+      "id" : "downcode2",
+      "source" : "reduce rating: -2",
+      "target" : ""
+    },
+    {
+      "id" : "downcode2@definition",
+      "source" : "reduce quality rating by 2.",
+      "target" : ""
+    },
+    {
+      "id" : "downcode3",
+      "source" : "reduce rating: -3",
+      "target" : ""
+    },
+    {
+      "id" : "downcode3@definition",
+      "source" : "reduce quality rating by 3.",
+      "target" : ""
+    },
+    {
+      "id" : "upcode1",
+      "source" : "increase rating: +1",
+      "target" : ""
+    },
+    {
+      "id" : "upcode1@definition",
+      "source" : "increase quality rating by 1.",
+      "target" : ""
+    },
+    {
+      "id" : "upcode2",
+      "source" : "increase rating: +2",
+      "target" : ""
+    },
+    {
+      "id" : "upcode2@definition",
+      "source" : "increase quality rating by 2.",
+      "target" : ""
+    },
+    {
+      "id" : "no-concern",
+      "source" : "no serious concern",
+      "target" : ""
+    },
+    {
+      "id" : "no-concern@definition",
+      "source" : "no serious concern.",
+      "target" : ""
+    },
+    {
+      "id" : "serious-concern",
+      "source" : "serious concern",
+      "target" : ""
+    },
+    {
+      "id" : "serious-concern@definition",
+      "source" : "serious concern.",
+      "target" : ""
+    },
+    {
+      "id" : "critical-concern",
+      "source" : "critical concern",
+      "target" : ""
+    },
+    {
+      "id" : "critical-concern@definition",
+      "source" : "critical concern.",
+      "target" : ""
+    },
+    {
+      "id" : "present",
+      "source" : "present",
+      "target" : ""
+    },
+    {
+      "id" : "present@definition",
+      "source" : "possible reason for increasing quality rating was checked and found to bepresent.",
+      "target" : ""
+    },
+    {
+      "id" : "absent",
+      "source" : "absent",
+      "target" : ""
+    },
+    {
+      "id" : "absent@definition",
+      "source" : "possible reason for increasing quality rating was checked and found to be absent.",
+      "target" : ""
+    }]
+  }]
+}

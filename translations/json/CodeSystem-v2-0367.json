@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v2-0367",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "N",
+      "source" : "Normal",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Normal",
+      "target" : null
+    },
+    {
+      "id" : "W",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "Warning",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "Serious",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Serious",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Critical",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Critical",
+      "target" : null
+    },
+    {
+      "id" : "...",
+      "source" : "(null) No level change",
+      "target" : ""
+    },
+    {
+      "id" : "...@definition",
+      "source" : "(null) No level change",
+      "target" : null
+    },
+    {
+      "id" : "…",
+      "source" : "(null) No level change",
+      "target" : ""
+    },
+    {
+      "id" : "…@definition",
+      "source" : "(null) No level change",
+      "target" : null
+    },
+    {
+      "id" : "!!C@codesystem-concept-comments",
+      "source" : "Shut Down, Fix Problem and Re-init",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@codesystem-concept-comments",
+      "source" : "No Corrective Action Needed",
+      "target" : ""
+    },
+    {
+      "id" : "!!S@codesystem-concept-comments",
+      "source" : "Corrective Action Required",
+      "target" : ""
+    },
+    {
+      "id" : "!!W@codesystem-concept-comments",
+      "source" : "Corrective Action Anticipated",
+      "target" : ""
+    }]
+  }]
+}

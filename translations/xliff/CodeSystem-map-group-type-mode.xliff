@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-map-group-type-mode" original="Resource CodeSystem-map-group-type-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-map-group-type-mode" resname="none">
+        <source>Not a Default</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-group-type-mode" resname="none@definition">
+        <source>This group is not a default group for the types.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-group-type-mode" resname="types">
+        <source>Default for Type Combination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-group-type-mode" resname="types@definition">
+        <source>This group is a default mapping group for the specified types and for the primary source type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-group-type-mode" resname="type-and-types">
+        <source>Default for type + combination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-group-type-mode" resname="type-and-types@definition">
+        <source>This group is a default mapping group for the specified types.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

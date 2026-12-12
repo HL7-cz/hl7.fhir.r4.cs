@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-risk-probability" original="Resource CodeSystem-risk-probability" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-risk-probability" resname="negligible">
+        <source>Negligible likelihood</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="negligible@definition">
+        <source>The specified outcome is exceptionally unlikely.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="low">
+        <source>Low likelihood</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="low@definition">
+        <source>The specified outcome is possible but unlikely.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="moderate">
+        <source>Moderate likelihood</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="moderate@definition">
+        <source>The specified outcome has a reasonable likelihood of occurrence.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="high">
+        <source>High likelihood</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="high@definition">
+        <source>The specified outcome is more likely to occur than not.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="certain">
+        <source>Certain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-probability" resname="certain@definition">
+        <source>The specified outcome is effectively guaranteed.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,207 @@
+{
+  "id" : "CodeSystem-v2-0365",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "IN",
+      "source" : "Initializing",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "source" : "Software is ready, hardware not yet",
+      "target" : null
+    },
+    {
+      "id" : "CO",
+      "source" : "Configuring",
+      "target" : ""
+    },
+    {
+      "id" : "CO@definition",
+      "source" : "Configuring",
+      "target" : null
+    },
+    {
+      "id" : "PU",
+      "source" : "Powered Up",
+      "target" : ""
+    },
+    {
+      "id" : "PU@definition",
+      "source" : "Software and hardware are not yet ready",
+      "target" : null
+    },
+    {
+      "id" : "RS",
+      "source" : "Ready to start",
+      "target" : ""
+    },
+    {
+      "id" : "RS@definition",
+      "source" : "Software and hardware are ready, but user action is required to start",
+      "target" : null
+    },
+    {
+      "id" : "ID",
+      "source" : "Idle",
+      "target" : ""
+    },
+    {
+      "id" : "ID@definition",
+      "source" : "Successfully started, new orders can be accepted, currently no orders are present",
+      "target" : null
+    },
+    {
+      "id" : "OP",
+      "source" : "Normal Operation",
+      "target" : ""
+    },
+    {
+      "id" : "OP@definition",
+      "source" : "Successfully started, new orders can be accepted",
+      "target" : null
+    },
+    {
+      "id" : "CL",
+      "source" : "Clearing",
+      "target" : ""
+    },
+    {
+      "id" : "CL@definition",
+      "source" : "Clearing",
+      "target" : null
+    },
+    {
+      "id" : "PA",
+      "source" : "Pausing",
+      "target" : ""
+    },
+    {
+      "id" : "PA@definition",
+      "source" : "Pausing",
+      "target" : null
+    },
+    {
+      "id" : "PD",
+      "source" : "Paused",
+      "target" : ""
+    },
+    {
+      "id" : "PD@definition",
+      "source" : "User action is required to continue",
+      "target" : null
+    },
+    {
+      "id" : "ES",
+      "source" : "E-stopped",
+      "target" : ""
+    },
+    {
+      "id" : "ES@definition",
+      "source" : "Error, remaining orders can be finished, new orders cannot be accepted",
+      "target" : null
+    },
+    {
+      "id" : "…",
+      "source" : "(null) No state change",
+      "target" : ""
+    },
+    {
+      "id" : "…@definition",
+      "source" : "(null) No state change",
+      "target" : null
+    },
+    {
+      "id" : "TS",
+      "source" : "Transport stopped",
+      "target" : ""
+    },
+    {
+      "id" : "TS@definition",
+      "source" : "Transport stopped",
+      "target" : null
+    },
+    {
+      "id" : "SS",
+      "source" : "Sampling stopped",
+      "target" : ""
+    },
+    {
+      "id" : "SS@definition",
+      "source" : "Sampling stopped",
+      "target" : null
+    },
+    {
+      "id" : "SD",
+      "source" : "Shutting down",
+      "target" : ""
+    },
+    {
+      "id" : "SD@definition",
+      "source" : "Shutting down",
+      "target" : null
+    },
+    {
+      "id" : "DI",
+      "source" : "Diagnose",
+      "target" : ""
+    },
+    {
+      "id" : "DI@definition",
+      "source" : "Diagnose",
+      "target" : null
+    },
+    {
+      "id" : "...",
+      "source" : "(null) No state change",
+      "target" : ""
+    },
+    {
+      "id" : "...@definition",
+      "source" : "(null) No state change",
+      "target" : null
+    },
+    {
+      "id" : "MA",
+      "source" : "Maintenance",
+      "target" : ""
+    },
+    {
+      "id" : "MA@definition",
+      "source" : "Maintenance",
+      "target" : null
+    },
+    {
+      "id" : "FL",
+      "source" : "Failure",
+      "target" : ""
+    },
+    {
+      "id" : "FL@definition",
+      "source" : "Failure, remaining orders are aborted, new orders cannot be accepted",
+      "target" : null
+    },
+    {
+      "id" : "UNK",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "UNK@definition",
+      "source" : "Unknown",
+      "target" : null
+    },
+    {
+      "id" : "LT",
+      "source" : "Limited test menu",
+      "target" : ""
+    },
+    {
+      "id" : "LT@definition",
+      "source" : "For diagnostic instruments: some test types are unavailable",
+      "target" : null
+    }]
+  }]
+}

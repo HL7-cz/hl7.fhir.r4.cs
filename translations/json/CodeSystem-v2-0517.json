@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0517",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "PAT",
+      "source" : "Inform patient",
+      "target" : ""
+    },
+    {
+      "id" : "PAT@definition",
+      "source" : "Inform patient",
+      "target" : null
+    },
+    {
+      "id" : "NPAT",
+      "source" : "Do NOT inform patient",
+      "target" : ""
+    },
+    {
+      "id" : "NPAT@definition",
+      "source" : "Do NOT inform patient",
+      "target" : null
+    },
+    {
+      "id" : "USR",
+      "source" : "Inform User",
+      "target" : ""
+    },
+    {
+      "id" : "USR@definition",
+      "source" : "Inform User",
+      "target" : null
+    },
+    {
+      "id" : "HD",
+      "source" : "Inform help desk",
+      "target" : ""
+    },
+    {
+      "id" : "HD@definition",
+      "source" : "Inform help desk",
+      "target" : null
+    }]
+  }]
+}

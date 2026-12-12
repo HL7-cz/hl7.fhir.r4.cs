@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-ResponseMode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "D",
+      "source" : "deferred",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "The receiver may respond in a non-immediate manner. Note: this will be the default value.",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "immediate",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "The receiver is required to assume that the sender is blocking and behave appropriately by sending an immediate response.",
+      "target" : ""
+    },
+    {
+      "id" : "Q",
+      "source" : "queue",
+      "target" : ""
+    },
+    {
+      "id" : "Q@definition",
+      "source" : "The receiver shall keep any application responses in a queue until such time as the queue is polled.",
+      "target" : ""
+    }]
+  }]
+}

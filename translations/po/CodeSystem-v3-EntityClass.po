@@ -1,0 +1,283 @@
+
+# null
+#: ENT
+msgid "entity"
+msgstr ""
+
+# null
+#: ENT@definition
+msgid "Corresponds to the Entity class"
+msgstr ""
+
+# null
+#: HCE
+msgid "health chart entity"
+msgstr ""
+
+# null
+#: HCE@definition
+msgid "A health chart included to serve as a document receiving entity in the management of medical records."
+msgstr ""
+
+# null
+#: LIV
+msgid "living subject"
+msgstr ""
+
+# null
+#: LIV@definition
+msgid "Anything that essentially has the property of life, independent of current state (a dead human corpse is still essentially a living subject)."
+msgstr ""
+
+# null
+#: NLIV
+msgid "non-person living subject"
+msgstr ""
+
+# null
+#: NLIV@definition
+msgid "A subtype of living subject that includes all living things except the species Homo Sapiens."
+msgstr ""
+
+# null
+#: ANM
+msgid "animal"
+msgstr ""
+
+# null
+#: ANM@definition
+msgid "A living subject from the animal kingdom."
+msgstr ""
+
+# null
+#: MIC
+msgid "microorganism"
+msgstr ""
+
+# null
+#: MIC@definition
+msgid "All single celled living organisms including protozoa, bacteria, yeast, viruses, etc."
+msgstr ""
+
+# null
+#: PLNT
+msgid "plant"
+msgstr ""
+
+# null
+#: PLNT@definition
+msgid "A living subject from the order of plants."
+msgstr ""
+
+# null
+#: PSN
+msgid "person"
+msgstr ""
+
+# null
+#: PSN@definition
+msgid "A living subject of the species homo sapiens."
+msgstr ""
+
+# null
+#: MAT
+msgid "material"
+msgstr ""
+
+# null
+#: MAT@definition
+msgid "Any thing that has extension in space and mass, may be of living or non-living origin."
+msgstr ""
+
+# null
+#: CHEM
+msgid "chemical substance"
+msgstr ""
+
+# null
+#: CHEM@definition
+msgid "A substance that is fully defined by an organic or inorganic chemical formula, includes mixtures of other chemical substances. Refine using, e.g., IUPAC codes."
+msgstr ""
+
+# null
+#: FOOD
+msgid "food"
+msgstr ""
+
+# null
+#: FOOD@definition
+msgid "Naturally occurring, processed or manufactured entities that are primarily used as food for humans and animals."
+msgstr ""
+
+# null
+#: MMAT
+msgid "manufactured material"
+msgstr ""
+
+# null
+#: MMAT@definition
+msgid "Corresponds to the ManufacturedMaterial class"
+msgstr ""
+
+# null
+#: CONT
+msgid "container"
+msgstr ""
+
+# null
+#: CONT@definition
+msgid "A container of other entities."
+msgstr ""
+
+# null
+#: HOLD
+msgid "holder"
+msgstr ""
+
+# null
+#: HOLD@definition
+msgid "A type of container that can hold other containers or other holders."
+msgstr ""
+
+# null
+#: DEV
+msgid "device"
+msgstr ""
+
+# null (!!when last translated was: A subtype of ManufacturedMaterial used in an activity, without being substantially changed through that activity.  The kind of device is identified by the code attribute inherited from Entity.\r\n\n                        \n                           Usage: This includes durable (reusable) medical equipment as well as disposable equipment.)
+#: DEV@definition
+msgid "A subtype of ManufacturedMaterial used in an activity, without being substantially changed through that activity. The kind of device is identified by the code attribute inherited from Entity.
+
+*Usage:* This includes durable (reusable) medical equipment as well as disposable equipment."
+msgstr "!!"
+
+# null
+#: CER
+msgid "certificate representation"
+msgstr ""
+
+# null
+#: CER@definition
+msgid "A physical artifact that stores information about the granting of authorization."
+msgstr ""
+
+# null
+#: MODDV
+msgid "imaging modality"
+msgstr ""
+
+# null
+#: MODDV@definition
+msgid "Class to contain unique attributes of diagnostic imaging equipment."
+msgstr ""
+
+# null
+#: ORG
+msgid "organization"
+msgstr ""
+
+# null
+#: ORG@definition
+msgid "A social or legal structure formed by human beings."
+msgstr ""
+
+# null
+#: PUB
+msgid "public institution"
+msgstr ""
+
+# null
+#: PUB@definition
+msgid "An agency of the people of a state often assuming some authority over a certain matter. Includes government, governmental agencies, associations."
+msgstr ""
+
+# null
+#: STATE
+msgid "state"
+msgstr ""
+
+# null
+#: STATE@definition
+msgid "A politically organized body of people bonded by territory, culture, or ethnicity, having sovereignty (to a certain extent) granted by other states (enclosing or neighboring states). This includes countries (nations), provinces (e.g., one of the United States of America or a French departement), counties or municipalities. Refine using, e.g., ISO country codes, FIPS-PUB state codes, etc."
+msgstr ""
+
+# null
+#: NAT
+msgid "Nation"
+msgstr ""
+
+# null
+#: NAT@definition
+msgid "A politically organized body of people bonded by territory and known as a nation."
+msgstr ""
+
+# null
+#: PLC
+msgid "place"
+msgstr ""
+
+# null
+#: PLC@definition
+msgid "A physical place or site with its containing structure. May be natural or man-made. The geographic position of a place may or may not be constant."
+msgstr ""
+
+# null
+#: CITY
+msgid "city or town"
+msgstr ""
+
+# null
+#: CITY@definition
+msgid "The territory of a city, town or other municipality."
+msgstr ""
+
+# null
+#: COUNTRY
+msgid "country"
+msgstr ""
+
+# null
+#: COUNTRY@definition
+msgid "The territory of a sovereign nation."
+msgstr ""
+
+# null
+#: COUNTY
+msgid "county or parish"
+msgstr ""
+
+# null
+#: COUNTY@definition
+msgid "The territory of a county, parish or other division of a state or province."
+msgstr ""
+
+# null
+#: PROVINCE
+msgid "state or province"
+msgstr ""
+
+# null
+#: PROVINCE@definition
+msgid "The territory of a state, province, department or other division of a sovereign country."
+msgstr ""
+
+# null
+#: RGRP
+msgid "group"
+msgstr ""
+
+# null (!!when last translated was: A grouping of resources (personnel, material, or places) to be used for scheduling purposes.  May be a pool of like-type resources, a team, or combination of personnel, material and places.)
+#: RGRP@definition
+msgid "A grouping of resources (personnel, material, or places) to be used for scheduling purposes. May be a pool of like-type resources, a team, or combination of personnel, material and places."
+msgstr "!!"
+
+# null
+#: !!DEV@definition
+msgid "A subtype of ManufacturedMaterial used in an activity, without being substantially changed through that activity.  The kind of device is identified by the code attribute inherited from Entity.\r\n\n                        \n                           Usage: This includes durable (reusable) medical equipment as well as disposable equipment."
+msgstr ""
+
+# null
+#: !!RGRP@definition
+msgid "A grouping of resources (personnel, material, or places) to be used for scheduling purposes.  May be a pool of like-type resources, a team, or combination of personnel, material and places."
+msgstr ""
+

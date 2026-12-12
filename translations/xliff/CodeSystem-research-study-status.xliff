@@ -1,0 +1,264 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-research-study-status" original="Resource CodeSystem-research-study-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-research-study-status" resname="overall-study">
+        <source>Overall study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="overall-study@definition">
+        <source>Used for documenting the start and end of the overall study, distinct from progress states.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="active@definition">
+        <source>Study is opened for accrual.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="active-but-not-recruiting">
+        <source>Active, not recruiting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="active-but-not-recruiting@definition">
+        <source>The study is ongoing, and participants are receiving an intervention or being examined, but potential participants are not currently being recruited or enrolled.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="administratively-completed">
+        <source>Administratively Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="administratively-completed@definition">
+        <source>Study is completed prematurely and will not resume; patients are no longer examined nor treated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="approved">
+        <source>Approved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="approved@definition">
+        <source>Protocol is approved by the review board.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="closed-to-accrual">
+        <source>Closed to Accrual</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="closed-to-accrual@definition">
+        <source>Study is closed for accrual; patients can be examined and treated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="closed-to-accrual-and-intervention">
+        <source>Closed to Accrual and Intervention</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="closed-to-accrual-and-intervention@definition">
+        <source>Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment or intervention but are still being      followed according to the primary objective of the study.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="completed@definition">
+        <source>The study closed according to the study plan. There will be no further treatments,      interventions or data collection.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disapproved">
+        <source>Disapproved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disapproved@definition">
+        <source>Protocol was disapproved by the review board.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="enrolling-by-invitation">
+        <source>Enrolling by invitation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="enrolling-by-invitation@definition">
+        <source>The study is selecting its participants from a population, or group of people,      decided on by the researchers in advance. These studies are not open to everyone      who meets the eligibility criteria but only to people in that particular population,      who are specifically invited to participate.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="in-review">
+        <source>In Review</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="in-review@definition">
+        <source>Protocol is submitted to the review board for approval.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="not-yet-recruiting">
+        <source>Not yet recruiting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="not-yet-recruiting@definition">
+        <source>The study has not started recruiting participants.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="recruiting">
+        <source>Recruiting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="recruiting@definition">
+        <source>The study is currently recruiting participants.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="temporarily-closed-to-accrual">
+        <source>Temporarily Closed to Accrual</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="temporarily-closed-to-accrual@definition">
+        <source>Study is temporarily closed for accrual; can be potentially resumed in the future; patients can be examined and treated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="temporarily-closed-to-accrual-and-intervention">
+        <source>Temporarily Closed to Accrual and Intervention</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="temporarily-closed-to-accrual-and-intervention@definition">
+        <source>Study is temporarily closed for accrual and intervention and potentially can be resumed in the future.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="terminated">
+        <source>Terminated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="terminated@definition">
+        <source>The study has stopped early and will not start again. Participants are no longer being examined or treated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="withdrawn">
+        <source>Withdrawn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="withdrawn@definition">
+        <source>Protocol was withdrawn by the lead organization.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="record-verification">
+        <source>Record Verification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="record-verification@definition">
+        <source>Record has been verified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="primary-outcome-data-collection">
+        <source>Primary outcome data collection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="primary-outcome-data-collection@definition">
+        <source>The data has been obtained for the primary outcomes from all participants.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="registration-submission">
+        <source>Registration submission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="registration-submission@definition">
+        <source>The initial record has been submitted for registration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="registration-submission-qc">
+        <source>Registration submission Quality Check</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="registration-submission-qc@definition">
+        <source>The initial record submission has been confirmed to meet acceptance criteria for registration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="registration-posting">
+        <source>Registration posting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="registration-posting@definition">
+        <source>The initial record has been registered and published.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="results-submission">
+        <source>Results submission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="results-submission@definition">
+        <source>Study results have been submitted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="results-submission-qc">
+        <source>Results submission Quality Check</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="results-submission-qc@definition">
+        <source>The submitted study results have been confirmed to meet acceptance criteria for publication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="results-posting">
+        <source>Results posting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="results-posting@definition">
+        <source>Study results have been published in the registry.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disposition-submission">
+        <source>Disposition submission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disposition-submission@definition">
+        <source>A request for deferral of study submission requirements has been submitted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disposition-submission-qc">
+        <source>Disposition submission Quality Check</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disposition-submission-qc@definition">
+        <source>The submitted request for deferral of study submission requirements has been confirmed for acceptance for publication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disposition-posting">
+        <source>Disposition posting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="disposition-posting@definition">
+        <source>The request for deferral of study submission requirements has been published in the registry.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="update-submission">
+        <source>Update submission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="update-submission@definition">
+        <source>An update to the record has been submitted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="update-posting">
+        <source>Update posting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="update-posting@definition">
+        <source>An update to the record has been published in the registry.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="update-submission-qc">
+        <source>Update Submission Quality Check</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="update-submission-qc@definition">
+        <source>The submitted record has been confirmed to meet acceptance criteria for publication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="!!closed-to-accrual-and-intervention@definition">
+        <source>Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment or intervention but are still being followed according to the primary objective of the study.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-research-study-status" resname="!!completed@definition">
+        <source>Study is closed to accrual and intervention, i.e. the study is closed to enrollment, all study subjects have completed treatment\nor intervention but are still being followed according to the primary objective of the study.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

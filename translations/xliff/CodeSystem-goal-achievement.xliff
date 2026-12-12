@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-goal-achievement" original="Resource CodeSystem-goal-achievement" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-goal-achievement" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="in-progress@definition">
+        <source>The goal is being sought but has not yet been reached. (Also applies if the goal was reached in the past but there has been regression and the goal is again being sought).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="improving">
+        <source>Improving</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="improving@definition">
+        <source>The goal is being sought, and is progressing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="worsening">
+        <source>Worsening</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="worsening@definition">
+        <source>The goal is being sought, but is regressing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="no-change">
+        <source>No Change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="no-change@definition">
+        <source>The goal is being sought, but the trend is flat.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="achieved">
+        <source>Achieved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="achieved@definition">
+        <source>The goal has been met.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="sustaining">
+        <source>Sustaining</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="sustaining@definition">
+        <source>The goal has been met, but ongoing activity is needed to sustain the goal objective.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="not-achieved">
+        <source>Not Achieved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="not-achieved@definition">
+        <source>The goal has not been met and there might or might not have been progress towards target.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="no-progress">
+        <source>No Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="no-progress@definition">
+        <source>The goal has not been met and little to no progress towards target.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="not-attainable">
+        <source>Not Attainable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-achievement" resname="not-attainable@definition">
+        <source>The goal is not possible to be met.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

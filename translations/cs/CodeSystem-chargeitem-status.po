@@ -1,0 +1,78 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: planned
+msgctxt "planned"
+msgid "Planned"
+msgstr ""
+
+#: planned@definition
+msgctxt "planned@definition"
+msgid "The charge item has been entered, but the charged service is not  yet complete, so it shall not be billed yet but might be used in the context of pre-authorization."
+msgstr ""
+
+#: billable
+msgctxt "billable"
+msgid "Billable"
+msgstr ""
+
+#: billable@definition
+msgctxt "billable@definition"
+msgid "The charge item is ready for billing."
+msgstr ""
+
+#: not-billable
+msgctxt "not-billable"
+msgid "Not billable"
+msgstr ""
+
+#: not-billable@definition
+msgctxt "not-billable@definition"
+msgid "The charge item has been determined to be not billable (e.g. due to rules associated with the billing code)."
+msgstr ""
+
+#: aborted
+msgctxt "aborted"
+msgid "Aborted"
+msgstr ""
+
+#: aborted@definition
+msgctxt "aborted@definition"
+msgid "The processing of the charge was aborted."
+msgstr ""
+
+#: billed
+msgctxt "billed"
+msgid "Billed"
+msgstr ""
+
+#: billed@definition
+msgctxt "billed@definition"
+msgid "The charge item has been billed (e.g. a billing engine has generated financial transactions by applying the associated ruled for the charge item to the context of the Encounter, and placed them into Claims/Invoices."
+msgstr ""
+
+#: entered-in-error
+msgctxt "entered-in-error"
+msgid "Entered in Error"
+msgstr ""
+
+#: entered-in-error@definition
+msgctxt "entered-in-error@definition"
+msgid "The charge item has been entered in error and should not be processed for billing."
+msgstr ""
+
+#: unknown
+msgctxt "unknown"
+msgid "Unknown"
+msgstr ""
+
+#: unknown@definition
+msgctxt "unknown@definition"
+msgid "The authoring system does not know which of the status values currently applies for this charge item  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, it's just not known which one."
+msgstr ""

@@ -1,0 +1,81 @@
+{
+  "id" : "CodeSystem-v3-ExposureMode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_ExposureMode",
+      "source" : "ExposureMode",
+      "target" : ""
+    },
+    {
+      "id" : "_ExposureMode@definition",
+      "source" : "Code for the mechanism by which the exposure agent was exchanged or potentially exchanged by the participants involved in the exposure.",
+      "target" : ""
+    },
+    {
+      "id" : "AIRBORNE",
+      "source" : "airborne",
+      "target" : ""
+    },
+    {
+      "id" : "AIRBORNE@definition",
+      "original" : "Description: Communication of an agent from a living subject or environmental source to a living subject through indirect contact via oral or nasal inhalation.",
+      "source" : "**Description:** Communication of an agent from a living subject or environmental source to a living subject through indirect contact via oral or nasal inhalation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CONTACT",
+      "source" : "contact",
+      "target" : ""
+    },
+    {
+      "id" : "CONTACT@definition",
+      "original" : "Description: Communication of an agent from a living subject or environmental source to a living subject through direct physical contact.",
+      "source" : "**Description:** Communication of an agent from a living subject or environmental source to a living subject through direct physical contact.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FOODBORNE",
+      "source" : "foodborne",
+      "target" : ""
+    },
+    {
+      "id" : "FOODBORNE@definition",
+      "original" : "Description: Communication of an agent from a food source to a living subject via oral consumption.",
+      "source" : "**Description:** Communication of an agent from a food source to a living subject via oral consumption.",
+      "target" : "!!"
+    },
+    {
+      "id" : "WATERBORNE",
+      "source" : "waterborne",
+      "target" : ""
+    },
+    {
+      "id" : "WATERBORNE@definition",
+      "original" : "Description: Communication of an agent to a living subject by contact and/or consumption via an aqueous medium",
+      "source" : "**Description:** Communication of an agent to a living subject by contact and/or consumption via an aqueous medium",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!AIRBORNE@definition",
+      "source" : "Description: Communication of an agent from a living subject or environmental source to a living subject through indirect contact via oral or nasal inhalation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONTACT@definition",
+      "source" : "Description: Communication of an agent from a living subject or environmental source to a living subject through direct physical contact.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FOODBORNE@definition",
+      "source" : "Description: Communication of an agent from a food source to a living subject via oral consumption.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WATERBORNE@definition",
+      "source" : "Description: Communication of an agent to a living subject by contact and/or consumption via an aqueous medium",
+      "target" : ""
+    }]
+  }]
+}

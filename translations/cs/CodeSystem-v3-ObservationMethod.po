@@ -1,0 +1,3048 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _DecisionObservationMethod
+msgctxt "_DecisionObservationMethod"
+msgid "DecisionObservationMethod"
+msgstr ""
+
+#: _DecisionObservationMethod@definition
+msgctxt "_DecisionObservationMethod@definition"
+msgid "Provides codes for decision methods, initially for assessing the causality of events."
+msgstr ""
+
+#: ALGM
+msgctxt "ALGM"
+msgid "algorithm"
+msgstr ""
+
+#: ALGM@definition
+msgctxt "ALGM@definition"
+msgid "Reaching a decision through the application of an algorithm designed to weigh the different factors involved."
+msgstr ""
+
+#: BYCL
+msgctxt "BYCL"
+msgid "bayesian calculation"
+msgstr ""
+
+#: BYCL@definition
+msgctxt "BYCL@definition"
+msgid "Reaching a decision through the use of Bayesian statistical analysis."
+msgstr ""
+
+#: GINT
+msgctxt "GINT"
+msgid "global introspection"
+msgstr ""
+
+#: GINT@definition
+msgctxt "GINT@definition"
+msgid "Reaching a decision by consideration of the totality of factors involved in order to reach a judgement."
+msgstr ""
+
+#: _GeneticObservationMethod
+msgctxt "_GeneticObservationMethod"
+msgid "GeneticObservationMethod"
+msgstr ""
+
+#: _GeneticObservationMethod@definition
+msgctxt "_GeneticObservationMethod@definition"
+msgid "A code that provides additional detail about the means or technique used to ascertain the genetic analysis. Example, PCR, Micro Array"
+msgstr ""
+
+#: PCR
+msgctxt "PCR"
+msgid "PCR"
+msgstr ""
+
+#: PCR@definition
+msgctxt "PCR@definition"
+msgid "Description: Polymerase Chain Reaction"
+msgstr ""
+
+#: _ObservationMethodAggregate
+msgctxt "_ObservationMethodAggregate"
+msgid "observation method aggregate"
+msgstr ""
+
+#: _ObservationMethodAggregate@definition
+msgctxt "_ObservationMethodAggregate@definition"
+msgid "Provides additional detail about the aggregation methods used to compute the aggregated values for an observation. This is an abstract code."
+msgstr ""
+
+#: AVERAGE
+msgctxt "AVERAGE"
+msgid "average"
+msgstr ""
+
+#: AVERAGE@definition
+msgctxt "AVERAGE@definition"
+msgid "Average of non-null values in the referenced set of values"
+msgstr ""
+
+#: COUNT
+msgctxt "COUNT"
+msgid "count"
+msgstr ""
+
+#: COUNT@definition
+msgctxt "COUNT@definition"
+msgid "Count of non-null values in the referenced set of values"
+msgstr ""
+
+#: MAX
+msgctxt "MAX"
+msgid "maxima"
+msgstr ""
+
+#: MAX@definition
+msgctxt "MAX@definition"
+msgid "Largest of all non-null values in the referenced set of values."
+msgstr ""
+
+#: MEDIAN
+msgctxt "MEDIAN"
+msgid "median"
+msgstr ""
+
+#: MEDIAN@definition
+msgctxt "MEDIAN@definition"
+msgid "The median of all non-null values in the referenced set of values."
+msgstr ""
+
+#: MIN
+msgctxt "MIN"
+msgid "minima"
+msgstr ""
+
+#: MIN@definition
+msgctxt "MIN@definition"
+msgid "Smallest of all non-null values in the referenced set of values."
+msgstr ""
+
+#: MODE
+msgctxt "MODE"
+msgid "mode"
+msgstr ""
+
+#: MODE@definition
+msgctxt "MODE@definition"
+msgid "The most common value of all non-null values in the referenced set of values."
+msgstr ""
+
+#: STDEV.P
+msgctxt "STDEV.P"
+msgid "population standard deviation"
+msgstr ""
+
+#: STDEV.P@definition
+msgctxt "STDEV.P@definition"
+msgid "Standard Deviation of the values in the referenced set of values, computed over the population."
+msgstr ""
+
+#: STDEV.S
+msgctxt "STDEV.S"
+msgid "sample standard deviation"
+msgstr ""
+
+#: STDEV.S@definition
+msgctxt "STDEV.S@definition"
+msgid "Standard Deviation of the values in the referenced set of values, computed over a sample of the population."
+msgstr ""
+
+#: SUM
+msgctxt "SUM"
+msgid "sum"
+msgstr ""
+
+#: SUM@definition
+msgctxt "SUM@definition"
+msgid "Sum of non-null values in the referenced set of values"
+msgstr ""
+
+#: VARIANCE.P
+msgctxt "VARIANCE.P"
+msgid "population variance"
+msgstr ""
+
+#: VARIANCE.P@definition
+msgctxt "VARIANCE.P@definition"
+msgid "Variance of the values in the referenced set of values, computed over the population."
+msgstr ""
+
+#: VARIANCE.S
+msgctxt "VARIANCE.S"
+msgid "sample variance"
+msgstr ""
+
+#: VARIANCE.S@definition
+msgctxt "VARIANCE.S@definition"
+msgid "Variance of the values in the referenced set of values, computed over a sample of the population."
+msgstr ""
+
+#: _VerificationMethod
+msgctxt "_VerificationMethod"
+msgid "VerificationMethod"
+msgstr ""
+
+#: _VerificationMethod@definition
+msgctxt "_VerificationMethod@definition"
+msgid "VerificationMethod"
+msgstr ""
+
+#: VDOC
+msgctxt "VDOC"
+msgid "document verification"
+msgstr ""
+
+#: VDOC@definition
+msgctxt "VDOC@definition"
+msgid "Verification by means of document.\r\n\n                        \n                           Example: Fax, letter, attachment to e-mail."
+msgstr ""
+
+#: VREG
+msgctxt "VREG"
+msgid "registry verification"
+msgstr ""
+
+#: VREG@definition
+msgctxt "VREG@definition"
+msgid "verification by means of  a response to an electronic query\r\n\n                        \n                           Example: query message to a Covered Party registry application or Coverage Administrator."
+msgstr ""
+
+#: VTOKEN
+msgctxt "VTOKEN"
+msgid "electronic token verification"
+msgstr ""
+
+#: VTOKEN@definition
+msgctxt "VTOKEN@definition"
+msgid "Verification by means of electronic token.\r\n\n                        \n                           Example: smartcard, magnetic swipe card, RFID device."
+msgstr ""
+
+#: VVOICE
+msgctxt "VVOICE"
+msgid "voice-based verification"
+msgstr ""
+
+#: VVOICE@definition
+msgctxt "VVOICE@definition"
+msgid "Verification by means of voice.\r\n\n                        \n                           Example: By speaking with or calling the Coverage Administrator or Covered Party"
+msgstr ""
+
+#: 0001
+msgctxt "0001"
+msgid "Complement fixation"
+msgstr ""
+
+#: 0001@definition
+msgctxt "0001@definition"
+msgid "Complement fixation"
+msgstr ""
+
+#: 0002
+msgctxt "0002"
+msgid "Computed axial tomography"
+msgstr ""
+
+#: 0002@definition
+msgctxt "0002@definition"
+msgid "Computed axial tomography"
+msgstr ""
+
+#: 0003
+msgctxt "0003"
+msgid "HLAR agar test"
+msgstr ""
+
+#: 0003@definition
+msgctxt "0003@definition"
+msgid "Susceptibility, High Level Aminoglycoside Resistance agar test"
+msgstr ""
+
+#: 0004
+msgctxt "0004"
+msgid "Macroscopic observation"
+msgstr ""
+
+#: 0004@definition
+msgctxt "0004@definition"
+msgid "Visual, Macroscopic observation"
+msgstr ""
+
+#: 0005
+msgctxt "0005"
+msgid "Magnetic resonance"
+msgstr ""
+
+#: 0005@definition
+msgctxt "0005@definition"
+msgid "Computed, Magnetic resonance"
+msgstr ""
+
+#: 0006
+msgctxt "0006"
+msgid "Morphometry"
+msgstr ""
+
+#: 0006@definition
+msgctxt "0006@definition"
+msgid "Computed, Morphometry"
+msgstr ""
+
+#: 0007
+msgctxt "0007"
+msgid "Positron emission tomography"
+msgstr ""
+
+#: 0007@definition
+msgctxt "0007@definition"
+msgid "Computed, Positron emission tomography"
+msgstr ""
+
+#: 0008
+msgctxt "0008"
+msgid "SAMHSA confirmation"
+msgstr ""
+
+#: 0008@definition
+msgctxt "0008@definition"
+msgid "SAMHSA drug assay confirmation"
+msgstr ""
+
+#: 0009
+msgctxt "0009"
+msgid "SAMHSA screening"
+msgstr ""
+
+#: 0009@definition
+msgctxt "0009@definition"
+msgid "SAMHSA drug assay screening"
+msgstr ""
+
+#: 0010
+msgctxt "0010"
+msgid "Serum Neutralization"
+msgstr ""
+
+#: 0010@definition
+msgctxt "0010@definition"
+msgid "Serum Neutralization"
+msgstr ""
+
+#: 0011
+msgctxt "0011"
+msgid "Titration"
+msgstr ""
+
+#: 0011@definition
+msgctxt "0011@definition"
+msgid "Titration"
+msgstr ""
+
+#: 0012
+msgctxt "0012"
+msgid "Ultrasound"
+msgstr ""
+
+#: 0012@definition
+msgctxt "0012@definition"
+msgid "Ultrasound"
+msgstr ""
+
+#: 0013
+msgctxt "0013"
+msgid "X-ray crystallography"
+msgstr ""
+
+#: 0013@definition
+msgctxt "0013@definition"
+msgid "X-ray crystallography"
+msgstr ""
+
+#: 0014
+msgctxt "0014"
+msgid "Agglutination"
+msgstr ""
+
+#: 0014@definition
+msgctxt "0014@definition"
+msgid "Agglutination"
+msgstr ""
+
+#: 0015
+msgctxt "0015"
+msgid "Buffered acidified plate agglutination"
+msgstr ""
+
+#: 0015@definition
+msgctxt "0015@definition"
+msgid "Agglutination, Buffered acidified plate"
+msgstr ""
+
+#: 0016
+msgctxt "0016"
+msgid "Card agglutination"
+msgstr ""
+
+#: 0016@definition
+msgctxt "0016@definition"
+msgid "Agglutination, Card"
+msgstr ""
+
+#: 0017
+msgctxt "0017"
+msgid "Hemagglutination"
+msgstr ""
+
+#: 0017@definition
+msgctxt "0017@definition"
+msgid "Agglutination, Hemagglutination"
+msgstr ""
+
+#: 0018
+msgctxt "0018"
+msgid "Hemagglutination inhibition"
+msgstr ""
+
+#: 0018@definition
+msgctxt "0018@definition"
+msgid "Agglutination, Hemagglutination inhibition"
+msgstr ""
+
+#: 0019
+msgctxt "0019"
+msgid "Latex agglutination"
+msgstr ""
+
+#: 0019@definition
+msgctxt "0019@definition"
+msgid "Agglutination, Latex"
+msgstr ""
+
+#: 0020
+msgctxt "0020"
+msgid "Plate agglutination"
+msgstr ""
+
+#: 0020@definition
+msgctxt "0020@definition"
+msgid "Agglutination, Plate"
+msgstr ""
+
+#: 0021
+msgctxt "0021"
+msgid "Rapid agglutination"
+msgstr ""
+
+#: 0021@definition
+msgctxt "0021@definition"
+msgid "Agglutination, Rapid Plate"
+msgstr ""
+
+#: 0022
+msgctxt "0022"
+msgid "RBC agglutination"
+msgstr ""
+
+#: 0022@definition
+msgctxt "0022@definition"
+msgid "Agglutination, RBC"
+msgstr ""
+
+#: 0023
+msgctxt "0023"
+msgid "Rivanol agglutination"
+msgstr ""
+
+#: 0023@definition
+msgctxt "0023@definition"
+msgid "Agglutination, Rivanol"
+msgstr ""
+
+#: 0024
+msgctxt "0024"
+msgid "Tube agglutination"
+msgstr ""
+
+#: 0024@definition
+msgctxt "0024@definition"
+msgid "Agglutination, Tube"
+msgstr ""
+
+#: 0025
+msgctxt "0025"
+msgid "Bioassay"
+msgstr ""
+
+#: 0025@definition
+msgctxt "0025@definition"
+msgid "Bioassay"
+msgstr ""
+
+#: 0026
+msgctxt "0026"
+msgid "Animal Inoculation"
+msgstr ""
+
+#: 0026@definition
+msgctxt "0026@definition"
+msgid "Bioassay, Animal Inoculation"
+msgstr ""
+
+#: 0027
+msgctxt "0027"
+msgid "Cytotoxicity"
+msgstr ""
+
+#: 0027@definition
+msgctxt "0027@definition"
+msgid "Bioassay, Cytotoxicity"
+msgstr ""
+
+#: 0028
+msgctxt "0028"
+msgid "Embryo infective dose 50"
+msgstr ""
+
+#: 0028@definition
+msgctxt "0028@definition"
+msgid "Bioassay, Embryo Infective Dose 50"
+msgstr ""
+
+#: 0029
+msgctxt "0029"
+msgid "Embryo lethal dose 50"
+msgstr ""
+
+#: 0029@definition
+msgctxt "0029@definition"
+msgid "Bioassay, Embryo Lethal Dose 50"
+msgstr ""
+
+#: 0030
+msgctxt "0030"
+msgid "Mouse intercerebral inoculation"
+msgstr ""
+
+#: 0030@definition
+msgctxt "0030@definition"
+msgid "Bioassay, Mouse intercerebral inoculation"
+msgstr ""
+
+#: 0031
+msgctxt "0031"
+msgid "Bioassay, qualitative"
+msgstr ""
+
+#: 0031@definition
+msgctxt "0031@definition"
+msgid "Bioassay, qualitative"
+msgstr ""
+
+#: 0032
+msgctxt "0032"
+msgid "Bioassay, quantitative"
+msgstr ""
+
+#: 0032@definition
+msgctxt "0032@definition"
+msgid "Bioassay, quantitative"
+msgstr ""
+
+#: 0033
+msgctxt "0033"
+msgid "Chemical method"
+msgstr ""
+
+#: 0033@definition
+msgctxt "0033@definition"
+msgid "Chemical"
+msgstr ""
+
+#: 0034
+msgctxt "0034"
+msgid "Differential light absorption chemical test"
+msgstr ""
+
+#: 0034@definition
+msgctxt "0034@definition"
+msgid "Chemical, Differential light absorption"
+msgstr ""
+
+#: 0035
+msgctxt "0035"
+msgid "Dipstick"
+msgstr ""
+
+#: 0035@definition
+msgctxt "0035@definition"
+msgid "Chemical, Dipstick"
+msgstr ""
+
+#: 0036
+msgctxt "0036"
+msgid "Dipstick colorimetric laboratory test"
+msgstr ""
+
+#: 0036@definition
+msgctxt "0036@definition"
+msgid "Chemical, Dipstick colorimetric laboratory test"
+msgstr ""
+
+#: 0037
+msgctxt "0037"
+msgid "Test strip"
+msgstr ""
+
+#: 0037@definition
+msgctxt "0037@definition"
+msgid "Chemical, Test strip"
+msgstr ""
+
+#: 0038
+msgctxt "0038"
+msgid "Chromatography"
+msgstr ""
+
+#: 0038@definition
+msgctxt "0038@definition"
+msgid "Chromatography"
+msgstr ""
+
+#: 0039
+msgctxt "0039"
+msgid "Affinity chromatography"
+msgstr ""
+
+#: 0039@definition
+msgctxt "0039@definition"
+msgid "Chromatography, Affinity"
+msgstr ""
+
+#: 0040
+msgctxt "0040"
+msgid "Gas liquid chromatography"
+msgstr ""
+
+#: 0040@definition
+msgctxt "0040@definition"
+msgid "Chromatography, Gas liquid"
+msgstr ""
+
+#: 0041
+msgctxt "0041"
+msgid "High performance liquid chromatography"
+msgstr ""
+
+#: 0041@definition
+msgctxt "0041@definition"
+msgid "Chromatography, High performance liquid"
+msgstr ""
+
+#: 0042
+msgctxt "0042"
+msgid "Liquid Chromatography"
+msgstr ""
+
+#: 0042@definition
+msgctxt "0042@definition"
+msgid "Chromatography, Liquid"
+msgstr ""
+
+#: 0043
+msgctxt "0043"
+msgid "Protein A affinity chromatography"
+msgstr ""
+
+#: 0043@definition
+msgctxt "0043@definition"
+msgid "Chromatography, Protein A affinity"
+msgstr ""
+
+#: 0044
+msgctxt "0044"
+msgid "Coagulation"
+msgstr ""
+
+#: 0044@definition
+msgctxt "0044@definition"
+msgid "Coagulation"
+msgstr ""
+
+#: 0045
+msgctxt "0045"
+msgid "Tilt tube coagulation time"
+msgstr ""
+
+#: 0045@definition
+msgctxt "0045@definition"
+msgid "Coagulation, Tilt tube"
+msgstr ""
+
+#: 0046
+msgctxt "0046"
+msgid "Tilt tube reptilase induced coagulation"
+msgstr ""
+
+#: 0046@definition
+msgctxt "0046@definition"
+msgid "Coagulation, Tilt tube reptilase induced"
+msgstr ""
+
+#: 0047
+msgctxt "0047"
+msgid "Automated count"
+msgstr ""
+
+#: 0047@definition
+msgctxt "0047@definition"
+msgid "Count, Automated"
+msgstr ""
+
+#: 0048
+msgctxt "0048"
+msgid "Manual cell count"
+msgstr ""
+
+#: 0048@definition
+msgctxt "0048@definition"
+msgid "Count, Manual"
+msgstr ""
+
+#: 0049
+msgctxt "0049"
+msgid "Platelet count, Rees-Ecker"
+msgstr ""
+
+#: 0049@definition
+msgctxt "0049@definition"
+msgid "Count, Platelet, Rees-Ecker"
+msgstr ""
+
+#: 0050
+msgctxt "0050"
+msgid "Aerobic Culture"
+msgstr ""
+
+#: 0050@definition
+msgctxt "0050@definition"
+msgid "Culture, Aerobic"
+msgstr ""
+
+#: 0051
+msgctxt "0051"
+msgid "Anaerobic Culture"
+msgstr ""
+
+#: 0051@definition
+msgctxt "0051@definition"
+msgid "Culture, Anaerobic"
+msgstr ""
+
+#: 0052
+msgctxt "0052"
+msgid "Chicken embryo culture"
+msgstr ""
+
+#: 0052@definition
+msgctxt "0052@definition"
+msgid "Culture, Chicken Embryo"
+msgstr ""
+
+#: 0053
+msgctxt "0053"
+msgid "Delayed secondary enrichment"
+msgstr ""
+
+#: 0053@definition
+msgctxt "0053@definition"
+msgid "Culture, Delayed secondary enrichment"
+msgstr ""
+
+#: 0054
+msgctxt "0054"
+msgid "Microaerophilic Culture"
+msgstr ""
+
+#: 0054@definition
+msgctxt "0054@definition"
+msgid "Culture, Microaerophilic"
+msgstr ""
+
+#: 0055
+msgctxt "0055"
+msgid "Quantitative microbial culture, cup"
+msgstr ""
+
+#: 0055@definition
+msgctxt "0055@definition"
+msgid "Culture, Quantitative microbial, cup"
+msgstr ""
+
+#: 0056
+msgctxt "0056"
+msgid "Quantitative microbial culture, droplet"
+msgstr ""
+
+#: 0056@definition
+msgctxt "0056@definition"
+msgid "Culture, Quantitative microbial, droplet"
+msgstr ""
+
+#: 0057
+msgctxt "0057"
+msgid "Quantitative microbial culture, filter paper"
+msgstr ""
+
+#: 0057@definition
+msgctxt "0057@definition"
+msgid "Culture, Quantitative microbial, filter paper"
+msgstr ""
+
+#: 0058
+msgctxt "0058"
+msgid "Quantitative microbial culture, pad culture"
+msgstr ""
+
+#: 0058@definition
+msgctxt "0058@definition"
+msgid "Culture, Quantitative microbial, pad"
+msgstr ""
+
+#: 0059
+msgctxt "0059"
+msgid "Quantitative microbial culture, pour plate"
+msgstr ""
+
+#: 0059@definition
+msgctxt "0059@definition"
+msgid "Culture, Quantitative microbial, pour plate"
+msgstr ""
+
+#: 0060
+msgctxt "0060"
+msgid "Quantitative microbial culture, surface streak"
+msgstr ""
+
+#: 0060@definition
+msgctxt "0060@definition"
+msgid "Culture, Quantitative microbial, surface streak"
+msgstr ""
+
+#: 0061
+msgctxt "0061"
+msgid "Somatic Cell culture"
+msgstr ""
+
+#: 0061@definition
+msgctxt "0061@definition"
+msgid "Culture, Somatic Cell"
+msgstr ""
+
+#: 0062
+msgctxt "0062"
+msgid "Agar diffusion"
+msgstr ""
+
+#: 0062@definition
+msgctxt "0062@definition"
+msgid "Diffusion, Agar"
+msgstr ""
+
+#: 0063
+msgctxt "0063"
+msgid "Agar Gel Immunodiffusion"
+msgstr ""
+
+#: 0063@definition
+msgctxt "0063@definition"
+msgid "Diffusion, Agar Gel Immunodiffusion"
+msgstr ""
+
+#: 0064
+msgctxt "0064"
+msgid "Electrophoresis"
+msgstr ""
+
+#: 0064@definition
+msgctxt "0064@definition"
+msgid "Electrophoresis"
+msgstr ""
+
+#: 0065
+msgctxt "0065"
+msgid "Agaorse gel electrophoresis"
+msgstr ""
+
+#: 0065@definition
+msgctxt "0065@definition"
+msgid "Electrophoresis, Agaorse gel"
+msgstr ""
+
+#: 0066
+msgctxt "0066"
+msgid "Electrophoresis, citrate agar"
+msgstr ""
+
+#: 0066@definition
+msgctxt "0066@definition"
+msgid "Electrophoresis, citrate agar"
+msgstr ""
+
+#: 0067
+msgctxt "0067"
+msgid "Immunoelectrophoresis"
+msgstr ""
+
+#: 0067@definition
+msgctxt "0067@definition"
+msgid "Electrophoresis, Immuno"
+msgstr ""
+
+#: 0068
+msgctxt "0068"
+msgid "Polyacrylamide gel electrophoresis"
+msgstr ""
+
+#: 0068@definition
+msgctxt "0068@definition"
+msgid "Electrophoresis, Polyacrylamide gel"
+msgstr ""
+
+#: 0069
+msgctxt "0069"
+msgid "Starch gel electrophoresis"
+msgstr ""
+
+#: 0069@definition
+msgctxt "0069@definition"
+msgid "Electrophoresis, Starch gel"
+msgstr ""
+
+#: 0070
+msgctxt "0070"
+msgid "ELISA"
+msgstr ""
+
+#: 0070@definition
+msgctxt "0070@definition"
+msgid "ELISA"
+msgstr ""
+
+#: 0071
+msgctxt "0071"
+msgid "ELISA, antigen capture"
+msgstr ""
+
+#: 0071@definition
+msgctxt "0071@definition"
+msgid "ELISA, antigen capture"
+msgstr ""
+
+#: 0072
+msgctxt "0072"
+msgid "ELISA, avidin biotin peroxidase complex"
+msgstr ""
+
+#: 0072@definition
+msgctxt "0072@definition"
+msgid "ELISA, avidin biotin peroxidase complex"
+msgstr ""
+
+#: 0073
+msgctxt "0073"
+msgid "Kinetic ELISA"
+msgstr ""
+
+#: 0073@definition
+msgctxt "0073@definition"
+msgid "ELISA, Kinetic"
+msgstr ""
+
+#: 0074
+msgctxt "0074"
+msgid "ELISA, peroxidase-antiperoxidase"
+msgstr ""
+
+#: 0074@definition
+msgctxt "0074@definition"
+msgid "ELISA, peroxidase-antiperoxidase"
+msgstr ""
+
+#: 0075
+msgctxt "0075"
+msgid "API 20 Strep"
+msgstr ""
+
+#: 0075@definition
+msgctxt "0075@definition"
+msgid "Identification, API 20 Strep"
+msgstr ""
+
+#: 0076
+msgctxt "0076"
+msgid "API 20A"
+msgstr ""
+
+#: 0076@definition
+msgctxt "0076@definition"
+msgid "Identification, API 20A"
+msgstr ""
+
+#: 0077
+msgctxt "0077"
+msgid "API 20C AUX"
+msgstr ""
+
+#: 0077@definition
+msgctxt "0077@definition"
+msgid "Identification, API 20C AUX"
+msgstr ""
+
+#: 0078
+msgctxt "0078"
+msgid "API 20E"
+msgstr ""
+
+#: 0078@definition
+msgctxt "0078@definition"
+msgid "Identification, API 20E"
+msgstr ""
+
+#: 0079
+msgctxt "0079"
+msgid "API 20NE"
+msgstr ""
+
+#: 0079@definition
+msgctxt "0079@definition"
+msgid "Identification, API 20NE"
+msgstr ""
+
+#: 0080
+msgctxt "0080"
+msgid "API 50 CH"
+msgstr ""
+
+#: 0080@definition
+msgctxt "0080@definition"
+msgid "Identification, API 50 CH"
+msgstr ""
+
+#: 0081
+msgctxt "0081"
+msgid "API An-IDENT"
+msgstr ""
+
+#: 0081@definition
+msgctxt "0081@definition"
+msgid "Identification, API An-IDENT"
+msgstr ""
+
+#: 0082
+msgctxt "0082"
+msgid "API Coryne"
+msgstr ""
+
+#: 0082@definition
+msgctxt "0082@definition"
+msgid "Identification, API Coryne"
+msgstr ""
+
+#: 0083
+msgctxt "0083"
+msgid "API Rapid 20E"
+msgstr ""
+
+#: 0083@definition
+msgctxt "0083@definition"
+msgid "Identification, API Rapid 20E"
+msgstr ""
+
+#: 0084
+msgctxt "0084"
+msgid "API Staph"
+msgstr ""
+
+#: 0084@definition
+msgctxt "0084@definition"
+msgid "Identification, API Staph"
+msgstr ""
+
+#: 0085
+msgctxt "0085"
+msgid "API ZYM"
+msgstr ""
+
+#: 0085@definition
+msgctxt "0085@definition"
+msgid "Identification, API ZYM"
+msgstr ""
+
+#: 0086
+msgctxt "0086"
+msgid "Bacterial identification"
+msgstr ""
+
+#: 0086@definition
+msgctxt "0086@definition"
+msgid "Identification, Bacterial"
+msgstr ""
+
+#: 0087
+msgctxt "0087"
+msgid "mini VIDAS"
+msgstr ""
+
+#: 0087@definition
+msgctxt "0087@definition"
+msgid "Identification, mini VIDAS"
+msgstr ""
+
+#: 0088
+msgctxt "0088"
+msgid "Phage susceptibility typing"
+msgstr ""
+
+#: 0088@definition
+msgctxt "0088@definition"
+msgid "Identification, Phage susceptibility typing"
+msgstr ""
+
+#: 0089
+msgctxt "0089"
+msgid "Quad-FERM+"
+msgstr ""
+
+#: 0089@definition
+msgctxt "0089@definition"
+msgid "Identification, Quad-FERM+"
+msgstr ""
+
+#: 0090
+msgctxt "0090"
+msgid "RAPIDEC Staph"
+msgstr ""
+
+#: 0090@definition
+msgctxt "0090@definition"
+msgid "Identification, RAPIDEC Staph"
+msgstr ""
+
+#: 0091
+msgctxt "0091"
+msgid "Staphaurex"
+msgstr ""
+
+#: 0091@definition
+msgctxt "0091@definition"
+msgid "Identification, Staphaurex"
+msgstr ""
+
+#: 0092
+msgctxt "0092"
+msgid "VIDAS"
+msgstr ""
+
+#: 0092@definition
+msgctxt "0092@definition"
+msgid "Identification, VIDAS"
+msgstr ""
+
+#: 0093
+msgctxt "0093"
+msgid "Vitek"
+msgstr ""
+
+#: 0093@definition
+msgctxt "0093@definition"
+msgid "Identification, Vitek"
+msgstr ""
+
+#: 0094
+msgctxt "0094"
+msgid "VITEK 2"
+msgstr ""
+
+#: 0094@definition
+msgctxt "0094@definition"
+msgid "Identification, VITEK 2"
+msgstr ""
+
+#: 0095
+msgctxt "0095"
+msgid "Immune stain"
+msgstr ""
+
+#: 0095@definition
+msgctxt "0095@definition"
+msgid "Immune stain"
+msgstr ""
+
+#: 0096
+msgctxt "0096"
+msgid "Immunofluorescent antibody, direct"
+msgstr ""
+
+#: 0096@definition
+msgctxt "0096@definition"
+msgid "Immune stain, Immunofluorescent antibody, direct"
+msgstr ""
+
+#: 0097
+msgctxt "0097"
+msgid "Immunofluorescent antibody, indirect"
+msgstr ""
+
+#: 0097@definition
+msgctxt "0097@definition"
+msgid "Immune stain, Immunofluorescent antibody, indirect"
+msgstr ""
+
+#: 0098
+msgctxt "0098"
+msgid "Immunoperoxidase, Avidin-Biotin Complex"
+msgstr ""
+
+#: 0098@definition
+msgctxt "0098@definition"
+msgid "Immune stain, Immunoperoxidase, Avidin-Biotin Complex"
+msgstr ""
+
+#: 0099
+msgctxt "0099"
+msgid "Immunoperoxidase, Peroxidase anti-peroxidase complex"
+msgstr ""
+
+#: 0099@definition
+msgctxt "0099@definition"
+msgid "Immune stain, Immunoperoxidase, Peroxidase anti-peroxidase complex"
+msgstr ""
+
+#: 0100
+msgctxt "0100"
+msgid "Immunoperoxidase, Protein A-peroxidase complex"
+msgstr ""
+
+#: 0100@definition
+msgctxt "0100@definition"
+msgid "Immune stain, Immunoperoxidase, Protein A-peroxidase complex"
+msgstr ""
+
+#: 0101
+msgctxt "0101"
+msgid "Immunoassay"
+msgstr ""
+
+#: 0101@definition
+msgctxt "0101@definition"
+msgid "Immunoassay"
+msgstr ""
+
+#: 0102
+msgctxt "0102"
+msgid "Immunoassay, qualitative, multiple step"
+msgstr ""
+
+#: 0102@definition
+msgctxt "0102@definition"
+msgid "Immunoassay, qualitative, multiple step"
+msgstr ""
+
+#: 0103
+msgctxt "0103"
+msgid "Immunoassay, qualitative, single step"
+msgstr ""
+
+#: 0103@definition
+msgctxt "0103@definition"
+msgid "Immunoassay, qualitative, single step"
+msgstr ""
+
+#: 0104
+msgctxt "0104"
+msgid "Radioimmunoassay"
+msgstr ""
+
+#: 0104@definition
+msgctxt "0104@definition"
+msgid "Immunoassay, Radioimmunoassay"
+msgstr ""
+
+#: 0105
+msgctxt "0105"
+msgid "Immunoassay, semi-quantitative, multiple step"
+msgstr ""
+
+#: 0105@definition
+msgctxt "0105@definition"
+msgid "Immunoassay, semi-quantitative, multiple step"
+msgstr ""
+
+#: 0106
+msgctxt "0106"
+msgid "Immunoassay, semi-quantitative, single step"
+msgstr ""
+
+#: 0106@definition
+msgctxt "0106@definition"
+msgid "Immunoassay, semi-quantitative, single step"
+msgstr ""
+
+#: 0107
+msgctxt "0107"
+msgid "Microscopy"
+msgstr ""
+
+#: 0107@definition
+msgctxt "0107@definition"
+msgid "Microscopy"
+msgstr ""
+
+#: 0108
+msgctxt "0108"
+msgid "Darkfield microscopy"
+msgstr ""
+
+#: 0108@definition
+msgctxt "0108@definition"
+msgid "Microscopy, Darkfield"
+msgstr ""
+
+#: 0109
+msgctxt "0109"
+msgid "Electron microscopy"
+msgstr ""
+
+#: 0109@definition
+msgctxt "0109@definition"
+msgid "Microscopy, Electron"
+msgstr ""
+
+#: 0110
+msgctxt "0110"
+msgid "Electron microscopy tomography"
+msgstr ""
+
+#: 0110@definition
+msgctxt "0110@definition"
+msgid "Microscopy, Electron microscopy tomography"
+msgstr ""
+
+#: 0111
+msgctxt "0111"
+msgid "Electron microscopy, negative stain"
+msgstr ""
+
+#: 0111@definition
+msgctxt "0111@definition"
+msgid "Microscopy, Electron, negative stain"
+msgstr ""
+
+#: 0112
+msgctxt "0112"
+msgid "Electron microscopy, thick section"
+msgstr ""
+
+#: 0112@definition
+msgctxt "0112@definition"
+msgid "Microscopy, Electron, thick section transmission"
+msgstr ""
+
+#: 0113
+msgctxt "0113"
+msgid "Electron microscopy, thin section"
+msgstr ""
+
+#: 0113@definition
+msgctxt "0113@definition"
+msgid "Microscopy, Electron, thin section transmission"
+msgstr ""
+
+#: 0114
+msgctxt "0114"
+msgid "Microscopy, Light"
+msgstr ""
+
+#: 0114@definition
+msgctxt "0114@definition"
+msgid "Microscopy, Light"
+msgstr ""
+
+#: 0115
+msgctxt "0115"
+msgid "Polarizing light microscopy"
+msgstr ""
+
+#: 0115@definition
+msgctxt "0115@definition"
+msgid "Microscopy, Polarized light"
+msgstr ""
+
+#: 0116
+msgctxt "0116"
+msgid "Scanning electron microscopy"
+msgstr ""
+
+#: 0116@definition
+msgctxt "0116@definition"
+msgid "Microscopy, Scanning electron"
+msgstr ""
+
+#: 0117
+msgctxt "0117"
+msgid "Transmission electron microscopy"
+msgstr ""
+
+#: 0117@definition
+msgctxt "0117@definition"
+msgid "Microscopy, Transmission electron"
+msgstr ""
+
+#: 0118
+msgctxt "0118"
+msgid "Transparent tape direct examination"
+msgstr ""
+
+#: 0118@definition
+msgctxt "0118@definition"
+msgid "Microscopy, Transparent tape direct examination"
+msgstr ""
+
+#: 0119
+msgctxt "0119"
+msgid "3 Self-Sustaining Sequence Replication"
+msgstr ""
+
+#: 0119@definition
+msgctxt "0119@definition"
+msgid "Molecular, 3 Self-Sustaining Sequence Replication"
+msgstr ""
+
+#: 0120
+msgctxt "0120"
+msgid "Branched Chain DNA"
+msgstr ""
+
+#: 0120@definition
+msgctxt "0120@definition"
+msgid "Molecular, Branched Chain DNA"
+msgstr ""
+
+#: 0121
+msgctxt "0121"
+msgid "Hybridization Protection Assay"
+msgstr ""
+
+#: 0121@definition
+msgctxt "0121@definition"
+msgid "Molecular, Hybridization Protection Assay"
+msgstr ""
+
+#: 0122
+msgctxt "0122"
+msgid "Immune blot"
+msgstr ""
+
+#: 0122@definition
+msgctxt "0122@definition"
+msgid "Molecular, Immune blot"
+msgstr ""
+
+#: 0123
+msgctxt "0123"
+msgid "In-situ hybridization"
+msgstr ""
+
+#: 0123@definition
+msgctxt "0123@definition"
+msgid "Molecular, In-situ hybridization"
+msgstr ""
+
+#: 0124
+msgctxt "0124"
+msgid "Ligase Chain Reaction"
+msgstr ""
+
+#: 0124@definition
+msgctxt "0124@definition"
+msgid "Molecular, Ligase Chain Reaction"
+msgstr ""
+
+#: 0125
+msgctxt "0125"
+msgid "Ligation Activated Transcription"
+msgstr ""
+
+#: 0125@definition
+msgctxt "0125@definition"
+msgid "Molecular, Ligation Activated Transcription"
+msgstr ""
+
+#: 0126
+msgctxt "0126"
+msgid "Nucleic Acid Probe"
+msgstr ""
+
+#: 0126@definition
+msgctxt "0126@definition"
+msgid "Molecular, Nucleic Acid Probe"
+msgstr ""
+
+#: 0128
+msgctxt "0128"
+msgid "Nucleic acid probe with amplification"
+msgstr ""
+
+#: 0128@definition
+msgctxt "0128@definition"
+msgid "Molecular, Nucleic acid probe with amplification\r\n\n                        \r\n\n                        Rationale: Duplicate of code 0126. Use code 0126 instead."
+msgstr ""
+
+#: 0129
+msgctxt "0129"
+msgid "Nucleic acid probe with target amplification"
+msgstr ""
+
+#: 0129@definition
+msgctxt "0129@definition"
+msgid "Molecular, Nucleic acid probe with target amplification"
+msgstr ""
+
+#: 0130
+msgctxt "0130"
+msgid "Nucleic acid reverse transcription"
+msgstr ""
+
+#: 0130@definition
+msgctxt "0130@definition"
+msgid "Molecular, Nucleic acid reverse transcription"
+msgstr ""
+
+#: 0131
+msgctxt "0131"
+msgid "Nucleic Acid Sequence Based Analysis"
+msgstr ""
+
+#: 0131@definition
+msgctxt "0131@definition"
+msgid "Molecular, Nucleic Acid Sequence Based Analysis"
+msgstr ""
+
+#: 0132
+msgctxt "0132"
+msgid "Polymerase chain reaction"
+msgstr ""
+
+#: 0132@definition
+msgctxt "0132@definition"
+msgid "Molecular, Polymerase chain reaction"
+msgstr ""
+
+#: 0133
+msgctxt "0133"
+msgid "Q-Beta Replicase or probe amplification category method"
+msgstr ""
+
+#: 0133@definition
+msgctxt "0133@definition"
+msgid "Molecular, Q-Beta Replicase or probe amplification category method"
+msgstr ""
+
+#: 0134
+msgctxt "0134"
+msgid "Restriction Fragment Length Polymorphism"
+msgstr ""
+
+#: 0134@definition
+msgctxt "0134@definition"
+msgid "Molecular, Restriction Fragment Length Polymorphism"
+msgstr ""
+
+#: 0135
+msgctxt "0135"
+msgid "Southern Blot"
+msgstr ""
+
+#: 0135@definition
+msgctxt "0135@definition"
+msgid "Molecular, Southern Blot"
+msgstr ""
+
+#: 0136
+msgctxt "0136"
+msgid "Strand Displacement Amplification"
+msgstr ""
+
+#: 0136@definition
+msgctxt "0136@definition"
+msgid "Molecular, Strand Displacement Amplification"
+msgstr ""
+
+#: 0137
+msgctxt "0137"
+msgid "Transcription Mediated Amplification"
+msgstr ""
+
+#: 0137@definition
+msgctxt "0137@definition"
+msgid "Molecular, Transcription Mediated Amplification"
+msgstr ""
+
+#: 0138
+msgctxt "0138"
+msgid "Western Blot"
+msgstr ""
+
+#: 0138@definition
+msgctxt "0138@definition"
+msgid "Molecular, Western Blot"
+msgstr ""
+
+#: 0139
+msgctxt "0139"
+msgid "Flocculation"
+msgstr ""
+
+#: 0139@definition
+msgctxt "0139@definition"
+msgid "Precipitation, Flocculation"
+msgstr ""
+
+#: 0140
+msgctxt "0140"
+msgid "Immune precipitation"
+msgstr ""
+
+#: 0140@definition
+msgctxt "0140@definition"
+msgid "Precipitation, Immune precipitation"
+msgstr ""
+
+#: 0141
+msgctxt "0141"
+msgid "Milk ring test"
+msgstr ""
+
+#: 0141@definition
+msgctxt "0141@definition"
+msgid "Precipitation, Milk ring test"
+msgstr ""
+
+#: 0142
+msgctxt "0142"
+msgid "Precipitin"
+msgstr ""
+
+#: 0142@definition
+msgctxt "0142@definition"
+msgid "Precipitation, Precipitin"
+msgstr ""
+
+#: 0143
+msgctxt "0143"
+msgid "Acid fast stain"
+msgstr ""
+
+#: 0143@definition
+msgctxt "0143@definition"
+msgid "Stain, Acid fast"
+msgstr ""
+
+#: 0144
+msgctxt "0144"
+msgid "Acid fast stain, fluorochrome"
+msgstr ""
+
+#: 0144@definition
+msgctxt "0144@definition"
+msgid "Stain, Acid fast, fluorochrome"
+msgstr ""
+
+#: 0145
+msgctxt "0145"
+msgid "Acid fast stain, Kinyoun's cold carbolfuchsin"
+msgstr ""
+
+#: 0145@definition
+msgctxt "0145@definition"
+msgid "Stain, Acid fast, Kinyoun's cold carbolfuchsin"
+msgstr ""
+
+#: 0146
+msgctxt "0146"
+msgid "Acid fast stain, Ziehl-Neelsen"
+msgstr ""
+
+#: 0146@definition
+msgctxt "0146@definition"
+msgid "Stain, Acid fast, Ziehl-Neelsen"
+msgstr ""
+
+#: 0147
+msgctxt "0147"
+msgid "Acid phosphatase stain"
+msgstr ""
+
+#: 0147@definition
+msgctxt "0147@definition"
+msgid "Stain, Acid phosphatase"
+msgstr ""
+
+#: 0148
+msgctxt "0148"
+msgid "Acridine orange stain"
+msgstr ""
+
+#: 0148@definition
+msgctxt "0148@definition"
+msgid "Stain, Acridine orange"
+msgstr ""
+
+#: 0149
+msgctxt "0149"
+msgid "Active brilliant orange KH stain"
+msgstr ""
+
+#: 0149@definition
+msgctxt "0149@definition"
+msgid "Stain, Active brilliant orange KH"
+msgstr ""
+
+#: 0150
+msgctxt "0150"
+msgid "Alazarin red S stain"
+msgstr ""
+
+#: 0150@definition
+msgctxt "0150@definition"
+msgid "Stain, Alazarin red S"
+msgstr ""
+
+#: 0151
+msgctxt "0151"
+msgid "Alcian blue stain"
+msgstr ""
+
+#: 0151@definition
+msgctxt "0151@definition"
+msgid "Stain, Alcian blue"
+msgstr ""
+
+#: 0152
+msgctxt "0152"
+msgid "Alcian blue with Periodic acid Schiff stain"
+msgstr ""
+
+#: 0152@definition
+msgctxt "0152@definition"
+msgid "Stain, Alcian blue with Periodic acid Schiff"
+msgstr ""
+
+#: 0153
+msgctxt "0153"
+msgid "Argentaffin stain"
+msgstr ""
+
+#: 0153@definition
+msgctxt "0153@definition"
+msgid "Stain, Argentaffin"
+msgstr ""
+
+#: 0154
+msgctxt "0154"
+msgid "Argentaffin silver stain"
+msgstr ""
+
+#: 0154@definition
+msgctxt "0154@definition"
+msgid "Stain, Argentaffin silver"
+msgstr ""
+
+#: 0155
+msgctxt "0155"
+msgid "Azure-eosin stain"
+msgstr ""
+
+#: 0155@definition
+msgctxt "0155@definition"
+msgid "Stain, Azure-eosin"
+msgstr ""
+
+#: 0156
+msgctxt "0156"
+msgid "Basic Fuschin stain"
+msgstr ""
+
+#: 0156@definition
+msgctxt "0156@definition"
+msgid "Stain, Basic Fuschin"
+msgstr ""
+
+#: 0157
+msgctxt "0157"
+msgid "Bennhold stain"
+msgstr ""
+
+#: 0157@definition
+msgctxt "0157@definition"
+msgid "Stain, Bennhold"
+msgstr ""
+
+#: 0158
+msgctxt "0158"
+msgid "Bennhold's Congo red stain"
+msgstr ""
+
+#: 0158@definition
+msgctxt "0158@definition"
+msgid "Stain, Bennhold's Congo red"
+msgstr ""
+
+#: 0159
+msgctxt "0159"
+msgid "Bielschowsky stain"
+msgstr ""
+
+#: 0159@definition
+msgctxt "0159@definition"
+msgid "Stain, Bielschowsky"
+msgstr ""
+
+#: 0160
+msgctxt "0160"
+msgid "Bielschowsky's silver stain"
+msgstr ""
+
+#: 0160@definition
+msgctxt "0160@definition"
+msgid "Stain, Bielschowsky's silver"
+msgstr ""
+
+#: 0161
+msgctxt "0161"
+msgid "Bleach stain"
+msgstr ""
+
+#: 0161@definition
+msgctxt "0161@definition"
+msgid "Stain, Bleach"
+msgstr ""
+
+#: 0162
+msgctxt "0162"
+msgid "Bodian stain"
+msgstr ""
+
+#: 0162@definition
+msgctxt "0162@definition"
+msgid "Stain, Bodian"
+msgstr ""
+
+#: 0163
+msgctxt "0163"
+msgid "Brown-Brenn stain"
+msgstr ""
+
+#: 0163@definition
+msgctxt "0163@definition"
+msgid "Stain, Brown-Brenn"
+msgstr ""
+
+#: 0164
+msgctxt "0164"
+msgid "Butyrate-esterase stain"
+msgstr ""
+
+#: 0164@definition
+msgctxt "0164@definition"
+msgid "Stain, Butyrate-esterase"
+msgstr ""
+
+#: 0165
+msgctxt "0165"
+msgid "Calcofluor white fluorescent stain"
+msgstr ""
+
+#: 0165@definition
+msgctxt "0165@definition"
+msgid "Stain, Calcofluor white fluorescent"
+msgstr ""
+
+#: 0166
+msgctxt "0166"
+msgid "Carbol-fuchsin stain"
+msgstr ""
+
+#: 0166@definition
+msgctxt "0166@definition"
+msgid "Stain, Carbol-fuchsin"
+msgstr ""
+
+#: 0167
+msgctxt "0167"
+msgid "Carmine stain"
+msgstr ""
+
+#: 0167@definition
+msgctxt "0167@definition"
+msgid "Stain, Carmine"
+msgstr ""
+
+#: 0168
+msgctxt "0168"
+msgid "Churukian-Schenk stain"
+msgstr ""
+
+#: 0168@definition
+msgctxt "0168@definition"
+msgid "Stain, Churukian-Schenk"
+msgstr ""
+
+#: 0169
+msgctxt "0169"
+msgid "Congo red stain"
+msgstr ""
+
+#: 0169@definition
+msgctxt "0169@definition"
+msgid "Stain, Congo red"
+msgstr ""
+
+#: 0170
+msgctxt "0170"
+msgid "Cresyl echt violet stain"
+msgstr ""
+
+#: 0170@definition
+msgctxt "0170@definition"
+msgid "Stain, Cresyl echt violet"
+msgstr ""
+
+#: 0171
+msgctxt "0171"
+msgid "Crystal violet stain"
+msgstr ""
+
+#: 0171@definition
+msgctxt "0171@definition"
+msgid "Stain, Crystal violet"
+msgstr ""
+
+#: 0172
+msgctxt "0172"
+msgid "De Galantha stain"
+msgstr ""
+
+#: 0172@definition
+msgctxt "0172@definition"
+msgid "Stain, De Galantha"
+msgstr ""
+
+#: 0173
+msgctxt "0173"
+msgid "Dieterle silver impregnation stain"
+msgstr ""
+
+#: 0173@definition
+msgctxt "0173@definition"
+msgid "Stain, Dieterle silver impregnation"
+msgstr ""
+
+#: 0174
+msgctxt "0174"
+msgid "Fite-Farco stain"
+msgstr ""
+
+#: 0174@definition
+msgctxt "0174@definition"
+msgid "Stain, Fite-Farco"
+msgstr ""
+
+#: 0175
+msgctxt "0175"
+msgid "Fontana-Masson silver stain"
+msgstr ""
+
+#: 0175@definition
+msgctxt "0175@definition"
+msgid "Stain, Fontana-Masson silver"
+msgstr ""
+
+#: 0176
+msgctxt "0176"
+msgid "Fouchet stain"
+msgstr ""
+
+#: 0176@definition
+msgctxt "0176@definition"
+msgid "Stain, Fouchet"
+msgstr ""
+
+#: 0177
+msgctxt "0177"
+msgid "Gomori stain"
+msgstr ""
+
+#: 0177@definition
+msgctxt "0177@definition"
+msgid "Stain, Gomori"
+msgstr ""
+
+#: 0178
+msgctxt "0178"
+msgid "Gomori methenamine silver stain"
+msgstr ""
+
+#: 0178@definition
+msgctxt "0178@definition"
+msgid "Stain, Gomori methenamine silver"
+msgstr ""
+
+#: 0179
+msgctxt "0179"
+msgid "Gomori-Wheatly trichrome stain"
+msgstr ""
+
+#: 0179@definition
+msgctxt "0179@definition"
+msgid "Stain, Gomori-Wheatly trichrome"
+msgstr ""
+
+#: 0180
+msgctxt "0180"
+msgid "Gridley stain"
+msgstr ""
+
+#: 0180@definition
+msgctxt "0180@definition"
+msgid "Stain, Gridley"
+msgstr ""
+
+#: 0181
+msgctxt "0181"
+msgid "Grimelius silver stain"
+msgstr ""
+
+#: 0181@definition
+msgctxt "0181@definition"
+msgid "Stain, Grimelius silver"
+msgstr ""
+
+#: 0182
+msgctxt "0182"
+msgid "Grocott stain"
+msgstr ""
+
+#: 0182@definition
+msgctxt "0182@definition"
+msgid "Stain, Grocott"
+msgstr ""
+
+#: 0183
+msgctxt "0183"
+msgid "Grocott methenamine silver stain"
+msgstr ""
+
+#: 0183@definition
+msgctxt "0183@definition"
+msgid "Stain, Grocott methenamine silver"
+msgstr ""
+
+#: 0184
+msgctxt "0184"
+msgid "Hale's colloidal ferric oxide stain"
+msgstr ""
+
+#: 0184@definition
+msgctxt "0184@definition"
+msgid "Stain, Hale's colloidal ferric oxide"
+msgstr ""
+
+#: 0185
+msgctxt "0185"
+msgid "Hale's colloidal iron stain"
+msgstr ""
+
+#: 0185@definition
+msgctxt "0185@definition"
+msgid "Stain, Hale's colloidal iron"
+msgstr ""
+
+#: 0186
+msgctxt "0186"
+msgid "Hansel stain"
+msgstr ""
+
+#: 0186@definition
+msgctxt "0186@definition"
+msgid "Stain, Hansel"
+msgstr ""
+
+#: 0187
+msgctxt "0187"
+msgid "Harris regressive hematoxylin and eosin stain"
+msgstr ""
+
+#: 0187@definition
+msgctxt "0187@definition"
+msgid "Stain, Harris regressive hematoxylin and eosin"
+msgstr ""
+
+#: 0188
+msgctxt "0188"
+msgid "Hematoxylin and eosin stain"
+msgstr ""
+
+#: 0188@definition
+msgctxt "0188@definition"
+msgid "Stain, Hematoxylin and eosin"
+msgstr ""
+
+#: 0189
+msgctxt "0189"
+msgid "Highman stain"
+msgstr ""
+
+#: 0189@definition
+msgctxt "0189@definition"
+msgid "Stain, Highman"
+msgstr ""
+
+#: 0190
+msgctxt "0190"
+msgid "Holzer stain"
+msgstr ""
+
+#: 0190@definition
+msgctxt "0190@definition"
+msgid "Stain, Holzer"
+msgstr ""
+
+#: 0191
+msgctxt "0191"
+msgid "Iron hematoxylin stain"
+msgstr ""
+
+#: 0191@definition
+msgctxt "0191@definition"
+msgid "Stain, Iron hematoxylin"
+msgstr ""
+
+#: 0192
+msgctxt "0192"
+msgid "Jones stain"
+msgstr ""
+
+#: 0192@definition
+msgctxt "0192@definition"
+msgid "Stain, Jones"
+msgstr ""
+
+#: 0193
+msgctxt "0193"
+msgid "Jones methenamine silver stain"
+msgstr ""
+
+#: 0193@definition
+msgctxt "0193@definition"
+msgid "Stain, Jones methenamine silver"
+msgstr ""
+
+#: 0194
+msgctxt "0194"
+msgid "Kossa stain"
+msgstr ""
+
+#: 0194@definition
+msgctxt "0194@definition"
+msgid "Stain, Kossa"
+msgstr ""
+
+#: 0195
+msgctxt "0195"
+msgid "Lawson-Van Gieson stain"
+msgstr ""
+
+#: 0195@definition
+msgctxt "0195@definition"
+msgid "Stain, Lawson-Van Gieson"
+msgstr ""
+
+#: 0196
+msgctxt "0196"
+msgid "Loeffler methylene blue stain"
+msgstr ""
+
+#: 0196@definition
+msgctxt "0196@definition"
+msgid "Stain, Loeffler methylene blue"
+msgstr ""
+
+#: 0197
+msgctxt "0197"
+msgid "Luxol fast blue with cresyl violet stain"
+msgstr ""
+
+#: 0197@definition
+msgctxt "0197@definition"
+msgid "Stain, Luxol fast blue with cresyl violet"
+msgstr ""
+
+#: 0198
+msgctxt "0198"
+msgid "Luxol fast blue with Periodic acid-Schiff stain"
+msgstr ""
+
+#: 0198@definition
+msgctxt "0198@definition"
+msgid "Stain, Luxol fast blue with Periodic acid-Schiff"
+msgstr ""
+
+#: 0199
+msgctxt "0199"
+msgid "MacNeal's tetrachrome blood stain"
+msgstr ""
+
+#: 0199@definition
+msgctxt "0199@definition"
+msgid "Stain, MacNeal's tetrachrome blood"
+msgstr ""
+
+#: 0200
+msgctxt "0200"
+msgid "Mallory-Heidenhain stain"
+msgstr ""
+
+#: 0200@definition
+msgctxt "0200@definition"
+msgid "Stain, Mallory-Heidenhain"
+msgstr ""
+
+#: 0201
+msgctxt "0201"
+msgid "Masson trichrome stain"
+msgstr ""
+
+#: 0201@definition
+msgctxt "0201@definition"
+msgid "Stain, Masson trichrome"
+msgstr ""
+
+#: 0202
+msgctxt "0202"
+msgid "Mayer mucicarmine stain"
+msgstr ""
+
+#: 0202@definition
+msgctxt "0202@definition"
+msgid "Stain, Mayer mucicarmine"
+msgstr ""
+
+#: 0203
+msgctxt "0203"
+msgid "Mayers progressive hematoxylin and eosin stain"
+msgstr ""
+
+#: 0203@definition
+msgctxt "0203@definition"
+msgid "Stain, Mayers progressive hematoxylin and eosin"
+msgstr ""
+
+#: 0204
+msgctxt "0204"
+msgid "May-Grunwald Giemsa stain"
+msgstr ""
+
+#: 0204@definition
+msgctxt "0204@definition"
+msgid "Stain, May-Grunwald Giemsa"
+msgstr ""
+
+#: 0205
+msgctxt "0205"
+msgid "Methyl green stain"
+msgstr ""
+
+#: 0205@definition
+msgctxt "0205@definition"
+msgid "Stain, Methyl green"
+msgstr ""
+
+#: 0206
+msgctxt "0206"
+msgid "Methyl green pyronin stain"
+msgstr ""
+
+#: 0206@definition
+msgctxt "0206@definition"
+msgid "Stain, Methyl green pyronin"
+msgstr ""
+
+#: 0207
+msgctxt "0207"
+msgid "Modified Gomori-Wheatly trichrome stain"
+msgstr ""
+
+#: 0207@definition
+msgctxt "0207@definition"
+msgid "Stain, Modified Gomori-Wheatly trichrome"
+msgstr ""
+
+#: 0208
+msgctxt "0208"
+msgid "Modified Masson trichrome stain"
+msgstr ""
+
+#: 0208@definition
+msgctxt "0208@definition"
+msgid "Stain, Modified Masson trichrome"
+msgstr ""
+
+#: 0209
+msgctxt "0209"
+msgid "Modified trichrome stain"
+msgstr ""
+
+#: 0209@definition
+msgctxt "0209@definition"
+msgid "Stain, Modified trichrome"
+msgstr ""
+
+#: 0210
+msgctxt "0210"
+msgid "Movat pentachrome stain"
+msgstr ""
+
+#: 0210@definition
+msgctxt "0210@definition"
+msgid "Stain, Movat pentachrome"
+msgstr ""
+
+#: 0211
+msgctxt "0211"
+msgid "Mucicarmine stain"
+msgstr ""
+
+#: 0211@definition
+msgctxt "0211@definition"
+msgid "Stain, Mucicarmine"
+msgstr ""
+
+#: 0212
+msgctxt "0212"
+msgid "Neutral red stain"
+msgstr ""
+
+#: 0212@definition
+msgctxt "0212@definition"
+msgid "Stain, Neutral red"
+msgstr ""
+
+#: 0213
+msgctxt "0213"
+msgid "Night blue stain"
+msgstr ""
+
+#: 0213@definition
+msgctxt "0213@definition"
+msgid "Stain, Night blue"
+msgstr ""
+
+#: 0214
+msgctxt "0214"
+msgid "Non-specific esterase stain"
+msgstr ""
+
+#: 0214@definition
+msgctxt "0214@definition"
+msgid "Stain, Non-specific esterase"
+msgstr ""
+
+#: 0215
+msgctxt "0215"
+msgid "Oil red-O stain"
+msgstr ""
+
+#: 0215@definition
+msgctxt "0215@definition"
+msgid "Stain, Oil red-O"
+msgstr ""
+
+#: 0216
+msgctxt "0216"
+msgid "Orcein stain"
+msgstr ""
+
+#: 0216@definition
+msgctxt "0216@definition"
+msgid "Stain, Orcein"
+msgstr ""
+
+#: 0217
+msgctxt "0217"
+msgid "Perls' stain"
+msgstr ""
+
+#: 0217@definition
+msgctxt "0217@definition"
+msgid "Stain, Perls'"
+msgstr ""
+
+#: 0218
+msgctxt "0218"
+msgid "Phosphotungstic acid-hematoxylin stain"
+msgstr ""
+
+#: 0218@definition
+msgctxt "0218@definition"
+msgid "Stain, Phosphotungstic acid-hematoxylin"
+msgstr ""
+
+#: 0219
+msgctxt "0219"
+msgid "Potassium ferrocyanide stain"
+msgstr ""
+
+#: 0219@definition
+msgctxt "0219@definition"
+msgid "Stain, Potassium ferrocyanide"
+msgstr ""
+
+#: 0220
+msgctxt "0220"
+msgid "Prussian blue stain"
+msgstr ""
+
+#: 0220@definition
+msgctxt "0220@definition"
+msgid "Stain, Prussian blue"
+msgstr ""
+
+#: 0221
+msgctxt "0221"
+msgid "Putchler modified Bennhold stain"
+msgstr ""
+
+#: 0221@definition
+msgctxt "0221@definition"
+msgid "Stain, Putchler modified Bennhold"
+msgstr ""
+
+#: 0222
+msgctxt "0222"
+msgid "Quinacrine fluorescent stain"
+msgstr ""
+
+#: 0222@definition
+msgctxt "0222@definition"
+msgid "Stain, Quinacrine fluorescent"
+msgstr ""
+
+#: 0223
+msgctxt "0223"
+msgid "Reticulin stain"
+msgstr ""
+
+#: 0223@definition
+msgctxt "0223@definition"
+msgid "Stain, Reticulin"
+msgstr ""
+
+#: 0224
+msgctxt "0224"
+msgid "Rhodamine stain"
+msgstr ""
+
+#: 0224@definition
+msgctxt "0224@definition"
+msgid "Stain, Rhodamine"
+msgstr ""
+
+#: 0225
+msgctxt "0225"
+msgid "Safranin stain"
+msgstr ""
+
+#: 0225@definition
+msgctxt "0225@definition"
+msgid "Stain, Safranin"
+msgstr ""
+
+#: 0226
+msgctxt "0226"
+msgid "Schmorl stain"
+msgstr ""
+
+#: 0226@definition
+msgctxt "0226@definition"
+msgid "Stain, Schmorl"
+msgstr ""
+
+#: 0227
+msgctxt "0227"
+msgid "Seiver-Munger stain"
+msgstr ""
+
+#: 0227@definition
+msgctxt "0227@definition"
+msgid "Stain, Seiver-Munger"
+msgstr ""
+
+#: 0228
+msgctxt "0228"
+msgid "Silver stain"
+msgstr ""
+
+#: 0228@definition
+msgctxt "0228@definition"
+msgid "Stain, Silver"
+msgstr ""
+
+#: 0229
+msgctxt "0229"
+msgid "Specific esterase stain"
+msgstr ""
+
+#: 0229@definition
+msgctxt "0229@definition"
+msgid "Stain, Specific esterase"
+msgstr ""
+
+#: 0230
+msgctxt "0230"
+msgid "Steiner silver stain"
+msgstr ""
+
+#: 0230@definition
+msgctxt "0230@definition"
+msgid "Stain, Steiner silver"
+msgstr ""
+
+#: 0231
+msgctxt "0231"
+msgid "Sudan III stain"
+msgstr ""
+
+#: 0231@definition
+msgctxt "0231@definition"
+msgid "Stain, Sudan III"
+msgstr ""
+
+#: 0232
+msgctxt "0232"
+msgid "Sudan IVI stain"
+msgstr ""
+
+#: 0232@definition
+msgctxt "0232@definition"
+msgid "Stain, Sudan IVI"
+msgstr ""
+
+#: 0233
+msgctxt "0233"
+msgid "Sulfated alcian blue stain"
+msgstr ""
+
+#: 0233@definition
+msgctxt "0233@definition"
+msgid "Stain, Sulfated alcian blue"
+msgstr ""
+
+#: 0234
+msgctxt "0234"
+msgid "Supravital stain"
+msgstr ""
+
+#: 0234@definition
+msgctxt "0234@definition"
+msgid "Stain, Supravital"
+msgstr ""
+
+#: 0235
+msgctxt "0235"
+msgid "Thioflavine-S stain"
+msgstr ""
+
+#: 0235@definition
+msgctxt "0235@definition"
+msgid "Stain, Thioflavine-S"
+msgstr ""
+
+#: 0236
+msgctxt "0236"
+msgid "Three micron Giemsa stain"
+msgstr ""
+
+#: 0236@definition
+msgctxt "0236@definition"
+msgid "Stain, Three micron Giemsa"
+msgstr ""
+
+#: 0237
+msgctxt "0237"
+msgid "Vassar-Culling stain"
+msgstr ""
+
+#: 0237@definition
+msgctxt "0237@definition"
+msgid "Stain, Vassar-Culling"
+msgstr ""
+
+#: 0238
+msgctxt "0238"
+msgid "Vital Stain"
+msgstr ""
+
+#: 0238@definition
+msgctxt "0238@definition"
+msgid "Stain, Vital"
+msgstr ""
+
+#: 0239
+msgctxt "0239"
+msgid "von Kossa stain"
+msgstr ""
+
+#: 0239@definition
+msgctxt "0239@definition"
+msgid "Stain, von Kossa"
+msgstr ""
+
+#: 0243
+msgctxt "0243"
+msgid "Minimum bactericidal concentration test, macrodilution"
+msgstr ""
+
+#: 0243@definition
+msgctxt "0243@definition"
+msgid "Susceptibility, Minimum bactericidal concentration, macrodilution"
+msgstr ""
+
+#: 0244
+msgctxt "0244"
+msgid "Minimum bactericidal concentration test, microdilution"
+msgstr ""
+
+#: 0244@definition
+msgctxt "0244@definition"
+msgid "Susceptibility, Minimum bactericidal concentration, microdilution"
+msgstr ""
+
+#: 0247
+msgctxt "0247"
+msgid "Turbidometric"
+msgstr ""
+
+#: 0247@definition
+msgctxt "0247@definition"
+msgid "Turbidometric"
+msgstr ""
+
+#: 0248
+msgctxt "0248"
+msgid "Refractometric"
+msgstr ""
+
+#: 0248@definition
+msgctxt "0248@definition"
+msgid "Turbidometric, Refractometric"
+msgstr ""
+
+#: 0249
+msgctxt "0249"
+msgid "Thin layer chromatography (TLC)"
+msgstr ""
+
+#: 0249@definition
+msgctxt "0249@definition"
+msgid "Chromatography, Thin Layer"
+msgstr ""
+
+#: 0250
+msgctxt "0250"
+msgid "EMIT"
+msgstr ""
+
+#: 0250@definition
+msgctxt "0250@definition"
+msgid "Immunoassay, enzyme-multiplied technique (EMIT)"
+msgstr ""
+
+#: 0251
+msgctxt "0251"
+msgid "Flow cytometry (FC)"
+msgstr ""
+
+#: 0251@definition
+msgctxt "0251@definition"
+msgid "Flow Cytometry"
+msgstr ""
+
+#: 0252
+msgctxt "0252"
+msgid "Radial immunodiffusion (RID)"
+msgstr ""
+
+#: 0252@definition
+msgctxt "0252@definition"
+msgid "Radial Immunodiffusion"
+msgstr ""
+
+#: 0253
+msgctxt "0253"
+msgid "Fluorescence polarization immunoassay (FPIA)"
+msgstr ""
+
+#: 0253@definition
+msgctxt "0253@definition"
+msgid "Immunoassay, Fluorescence Polarization"
+msgstr ""
+
+#: 0254
+msgctxt "0254"
+msgid "Immunofixation electrophoresis (IFE)"
+msgstr ""
+
+#: 0254@definition
+msgctxt "0254@definition"
+msgid "Electrophoresis, Immunofixation"
+msgstr ""
+
+#: 0255
+msgctxt "0255"
+msgid "Equilibrium dialysis"
+msgstr ""
+
+#: 0255@definition
+msgctxt "0255@definition"
+msgid "Dialysis, Direct Equilibrium"
+msgstr ""
+
+#: 0256
+msgctxt "0256"
+msgid "Kleihauer-Betke acid elution"
+msgstr ""
+
+#: 0256@definition
+msgctxt "0256@definition"
+msgid "Acid Elution, Kleihauer-Betke Method"
+msgstr ""
+
+#: 0257
+msgctxt "0257"
+msgid "Anti-complement immunofluorescence (ACIF)"
+msgstr ""
+
+#: 0257@definition
+msgctxt "0257@definition"
+msgid "Immunofluorescence, Anti-Complement"
+msgstr ""
+
+#: 0258
+msgctxt "0258"
+msgid "GC/MS"
+msgstr ""
+
+#: 0258@definition
+msgctxt "0258@definition"
+msgid "Gas Chromatography/Mass Spectroscopy"
+msgstr ""
+
+#: 0259
+msgctxt "0259"
+msgid "Nephelometry"
+msgstr ""
+
+#: 0259@definition
+msgctxt "0259@definition"
+msgid "Light Scatter, Nephelometry"
+msgstr ""
+
+#: 0260
+msgctxt "0260"
+msgid "IgE immunoassay antibody"
+msgstr ""
+
+#: 0260@definition
+msgctxt "0260@definition"
+msgid "Immunoassay, IgE Antibody Test"
+msgstr ""
+
+#: 0261
+msgctxt "0261"
+msgid "Lymphocyte Microcytotoxicity Assay"
+msgstr ""
+
+#: 0261@definition
+msgctxt "0261@definition"
+msgid "Lymphocyte Microcytotoxicity Assay"
+msgstr ""
+
+#: 0262
+msgctxt "0262"
+msgid "Spectrophotometry"
+msgstr ""
+
+#: 0262@definition
+msgctxt "0262@definition"
+msgid "Spectrophotometry"
+msgstr ""
+
+#: 0263
+msgctxt "0263"
+msgid "Atomic absorption spectrophotometry (AAS)"
+msgstr ""
+
+#: 0263@definition
+msgctxt "0263@definition"
+msgid "Spectrophotometry, Atomic Absorption"
+msgstr ""
+
+#: 0264
+msgctxt "0264"
+msgid "Ion selective electrode (ISE)"
+msgstr ""
+
+#: 0264@definition
+msgctxt "0264@definition"
+msgid "Electrochemical, Ion Selective Electrode"
+msgstr ""
+
+#: 0265
+msgctxt "0265"
+msgid "Gas chromatography (GC)"
+msgstr ""
+
+#: 0265@definition
+msgctxt "0265@definition"
+msgid "Chromatography, Gas"
+msgstr ""
+
+#: 0266
+msgctxt "0266"
+msgid "Isoelectric focusing (IEF)"
+msgstr ""
+
+#: 0266@definition
+msgctxt "0266@definition"
+msgid "Isoelectric Focusing"
+msgstr ""
+
+#: 0267
+msgctxt "0267"
+msgid "Immunochemiluminescence"
+msgstr ""
+
+#: 0267@definition
+msgctxt "0267@definition"
+msgid "Immunoassay, Chemiluminescent"
+msgstr ""
+
+#: 0268
+msgctxt "0268"
+msgid "Microparticle enzyme immunoassay (MEIA)"
+msgstr ""
+
+#: 0268@definition
+msgctxt "0268@definition"
+msgid "Immunoassay, Microparticle Enzyme"
+msgstr ""
+
+#: 0269
+msgctxt "0269"
+msgid "ICP/MS"
+msgstr ""
+
+#: 0269@definition
+msgctxt "0269@definition"
+msgid "Inductively-Coupled Plasma/Mass Spectrometry"
+msgstr ""
+
+#: 0270
+msgctxt "0270"
+msgid "Immunoradiometric assay (IRMA)"
+msgstr ""
+
+#: 0270@definition
+msgctxt "0270@definition"
+msgid "Immunoassay, Immunoradiometric Assay"
+msgstr ""
+
+#: 0271
+msgctxt "0271"
+msgid "Photo optical clot detection"
+msgstr ""
+
+#: 0271@definition
+msgctxt "0271@definition"
+msgid "Coagulation, Photo Optical Clot Detection"
+msgstr ""
+
+#: 0280
+msgctxt "0280"
+msgid "Susceptibility Testing"
+msgstr ""
+
+#: 0280@definition
+msgctxt "0280@definition"
+msgid "Test methods designed to determine a microorganismaTMs susceptibility to being killed by an antibiotic."
+msgstr ""
+
+#: 0240
+msgctxt "0240"
+msgid "Antibiotic sensitivity, disk"
+msgstr ""
+
+#: 0240@definition
+msgctxt "0240@definition"
+msgid "Susceptibility, Antibiotic sensitivity, disk"
+msgstr ""
+
+#: 0241
+msgctxt "0241"
+msgid "BACTEC susceptibility test"
+msgstr ""
+
+#: 0241@definition
+msgctxt "0241@definition"
+msgid "Susceptibility, BACTEC susceptibility test"
+msgstr ""
+
+#: 0242
+msgctxt "0242"
+msgid "Disk dilution"
+msgstr ""
+
+#: 0242@definition
+msgctxt "0242@definition"
+msgid "Susceptibility, Disk dilution"
+msgstr ""
+
+#: 0272
+msgctxt "0272"
+msgid "Minimum Inhibitory Concentration"
+msgstr ""
+
+#: 0272@definition
+msgctxt "0272@definition"
+msgid "Testing to measure the minimum concentration of the antibacterial agent in a given culture medium below which bacterial growth is not inhibited."
+msgstr ""
+
+#: 0245
+msgctxt "0245"
+msgid "Minimum Inhibitory Concentration, macrodilution"
+msgstr ""
+
+#: 0245@definition
+msgctxt "0245@definition"
+msgid "Susceptibility, Minimum Inhibitory concentration, macrodilution"
+msgstr ""
+
+#: 0246
+msgctxt "0246"
+msgid "Minimum Inhibitory Concentration, microdilution"
+msgstr ""
+
+#: 0246@definition
+msgctxt "0246@definition"
+msgid "Susceptibility, Minimum Inhibitory concentration, microdilution"
+msgstr ""
+
+#: 0273
+msgctxt "0273"
+msgid "Viral Genotype Susceptibility"
+msgstr ""
+
+#: 0273@definition
+msgctxt "0273@definition"
+msgid "Viral Genotype Susceptibility"
+msgstr ""
+
+#: 0274
+msgctxt "0274"
+msgid "Viral Phenotype Susceptibility"
+msgstr ""
+
+#: 0274@definition
+msgctxt "0274@definition"
+msgid "Viral Phenotype Susceptibility"
+msgstr ""
+
+#: 0275
+msgctxt "0275"
+msgid "Gradient Strip"
+msgstr ""
+
+#: 0275@definition
+msgctxt "0275@definition"
+msgid "Gradient Strip"
+msgstr ""
+
+#: 0275a
+msgctxt "0275a"
+msgid "Minimum Lethal Concentration (MLC)"
+msgstr ""
+
+#: 0275a@definition
+msgctxt "0275a@definition"
+msgid "Minimum Lethal Concentration (MLC)"
+msgstr ""
+
+#: 0276
+msgctxt "0276"
+msgid "Slow Mycobacteria Susceptibility"
+msgstr ""
+
+#: 0276@definition
+msgctxt "0276@definition"
+msgid "Testing to measure the minimum concentration of the antibacterial agent in a given culture medium below which bacterial growth is not inhibited."
+msgstr ""
+
+#: 0277
+msgctxt "0277"
+msgid "Serum bactericidal titer"
+msgstr ""
+
+#: 0277@definition
+msgctxt "0277@definition"
+msgid "Serum bactericidal titer"
+msgstr ""
+
+#: 0278
+msgctxt "0278"
+msgid "Agar screen"
+msgstr ""
+
+#: 0278@definition
+msgctxt "0278@definition"
+msgid "Agar screen"
+msgstr ""
+
+#: 0279
+msgctxt "0279"
+msgid "Disk induction"
+msgstr ""
+
+#: 0279@definition
+msgctxt "0279@definition"
+msgid "Disk induction"
+msgstr ""
+
+#: 0127
+msgctxt "0127"
+msgid "Nucleic acid probe"
+msgstr ""
+
+#: 0127@definition
+msgctxt "0127@definition"
+msgid "Molecular, Nucleic acid probe"
+msgstr ""

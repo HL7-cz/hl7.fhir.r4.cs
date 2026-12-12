@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-testscript-profile-destination-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "FHIR-Server",
+      "source" : "FHIR Server",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-Server@definition",
+      "source" : "General FHIR server used to respond to operations sent from a FHIR client.",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormManager",
+      "source" : "FHIR SDC FormManager",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormManager@definition",
+      "source" : "A FHIR server acting as a Structured Data Capture Form Manager.",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormProcessor",
+      "source" : "FHIR SDC FormProcessor",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormProcessor@definition",
+      "source" : "A FHIR server acting as a Structured Data Capture Form Processor.",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormReceiver",
+      "source" : "FHIR SDC FormReceiver",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormReceiver@definition",
+      "source" : "A FHIR server acting as a Structured Data Capture Form Receiver.",
+      "target" : ""
+    }]
+  }]
+}

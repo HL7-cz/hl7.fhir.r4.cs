@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-library-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "logic-library",
+      "source" : "Logic Library",
+      "target" : ""
+    },
+    {
+      "id" : "logic-library@definition",
+      "source" : "The resource is a shareable library of formalized knowledge.",
+      "target" : ""
+    },
+    {
+      "id" : "model-definition",
+      "source" : "Model Definition",
+      "target" : ""
+    },
+    {
+      "id" : "model-definition@definition",
+      "source" : "The resource is a definition of an information model.",
+      "target" : ""
+    },
+    {
+      "id" : "asset-collection",
+      "source" : "Asset Collection",
+      "target" : ""
+    },
+    {
+      "id" : "asset-collection@definition",
+      "source" : "The resource is a collection of knowledge assets.",
+      "target" : ""
+    },
+    {
+      "id" : "module-definition",
+      "source" : "Module Definition",
+      "target" : ""
+    },
+    {
+      "id" : "module-definition@definition",
+      "source" : "The resource defines the dependencies, parameters, and data requirements for a particular module or evaluation context.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-us-claim-information-category" original="Resource CodeSystem-us-claim-information-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="place-of-service">
+        <source>Place of Service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="place-of-service@definition">
+        <source>Place of service codes placed on health care claims to indicate the setting in which a service was provided.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="type-of-bill">
+        <source>Type of Bill</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="type-of-bill@definition">
+        <source>Categorization of the type of bill.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="service-facility">
+        <source>Service Facility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="service-facility@definition">
+        <source>The facility where the service occurred.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="drg">
+        <source>DRG</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="drg@definition">
+        <source>Identifies the Diagnosis Related Group (DRG) assigned to an inpatient stay, representing the clinical classification used for reimbursement and resource grouping.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="point-of-origin">
+        <source>Point of Origin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="point-of-origin@definition">
+        <source>Institutional claim Point of origin for the patient's admission or visit.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="adm-type">
+        <source>Admission Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="adm-type@definition">
+        <source>Institutional Type of admission.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="claim-frequency">
+        <source>Claim Frequency</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="claim-frequency@definition">
+        <source>Indicates the billing frequency or submission type of the claim, such as original, replacement, or void.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="discharge-status">
+        <source>Discharge Status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-us-claim-information-category" resname="discharge-status@definition">
+        <source>Indicates the patient's status as of the discharge date for a facility stay.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

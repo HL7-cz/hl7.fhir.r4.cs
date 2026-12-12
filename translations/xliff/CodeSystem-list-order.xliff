@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-list-order" original="Resource CodeSystem-list-order" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-list-order" resname="user">
+        <source>Sorted by User</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="user@definition">
+        <source>The list was sorted by a user. The criteria the user used are not specified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="system">
+        <source>Sorted by System</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="system@definition">
+        <source>The list was sorted by the system. The criteria the user used are not specified; define additional codes to specify a particular order (or use other defined codes).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="event-date">
+        <source>Sorted by Event Date</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="event-date@definition">
+        <source>The list is sorted by the data of the event. This can be used when the list has items which are dates with past or future events.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="entry-date">
+        <source>Sorted by Item Date</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="entry-date@definition">
+        <source>The list is sorted by the date the item was added to the list. Note that the date added to the list is not explicit in the list itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="priority">
+        <source>Sorted by Priority</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="priority@definition">
+        <source>The list is sorted by priority. The exact method in which priority has been determined is not specified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="alphabetic">
+        <source>Sorted Alphabetically</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="alphabetic@definition">
+        <source>The list is sorted alphabetically by an unspecified property of the items in the list.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="category">
+        <source>Sorted by Category</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="category@definition">
+        <source>The list is sorted categorically by an unspecified property of the items in the list.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="patient">
+        <source>Sorted by Patient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="patient@definition">
+        <source>The list is sorted by patient, with items for each patient grouped together.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="publication-date">
+        <source>Sorted by Publication Date</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-order" resname="publication-date@definition">
+        <source>The list is sorted by the date the item was published or made publicly available. This is distinct from when an event occurred (event-date) or when the item was added to the list (entry-date).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,168 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0365" original="Resource CodeSystem-v2-0365" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0365" resname="IN">
+        <source>Initializing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="IN@definition">
+        <source>Software is ready, hardware not yet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="CO">
+        <source>Configuring</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="CO@definition">
+        <source>Configuring</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="PU">
+        <source>Powered Up</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="PU@definition">
+        <source>Software and hardware are not yet ready</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="RS">
+        <source>Ready to start</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="RS@definition">
+        <source>Software and hardware are ready, but user action is required to start</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="ID">
+        <source>Idle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="ID@definition">
+        <source>Successfully started, new orders can be accepted, currently no orders are present</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="OP">
+        <source>Normal Operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="OP@definition">
+        <source>Successfully started, new orders can be accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="CL">
+        <source>Clearing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="CL@definition">
+        <source>Clearing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="PA">
+        <source>Pausing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="PA@definition">
+        <source>Pausing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="PD">
+        <source>Paused</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="PD@definition">
+        <source>User action is required to continue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="ES">
+        <source>E-stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="ES@definition">
+        <source>Error, remaining orders can be finished, new orders cannot be accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="…">
+        <source>(null) No state change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="…@definition">
+        <source>(null) No state change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="TS">
+        <source>Transport stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="TS@definition">
+        <source>Transport stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="SS">
+        <source>Sampling stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="SS@definition">
+        <source>Sampling stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="SD">
+        <source>Shutting down</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="SD@definition">
+        <source>Shutting down</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="DI">
+        <source>Diagnose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="DI@definition">
+        <source>Diagnose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="...">
+        <source>(null) No state change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="...@definition">
+        <source>(null) No state change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="MA">
+        <source>Maintenance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="MA@definition">
+        <source>Maintenance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="FL">
+        <source>Failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="FL@definition">
+        <source>Failure, remaining orders are aborted, new orders cannot be accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="UNK">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="UNK@definition">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="LT">
+        <source>Limited test menu</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0365" resname="LT@definition">
+        <source>For diagnostic instruments: some test types are unavailable</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

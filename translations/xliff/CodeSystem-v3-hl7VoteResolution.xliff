@@ -1,0 +1,164 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-hl7VoteResolution" original="Resource CodeSystem-v3-hl7VoteResolution" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affirmativeResolution">
+        <source>affirmative resolution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affirmativeResolution@definition">
+        <source>**Description:** An abstract concept grouping resolutions that can be applied to affirmative ballot comments.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affdef">
+        <source>affirmative-deferred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affdef@definition">
+        <source>**Description:** The recommended change has been deferred to consideration for a future release.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affi">
+        <source>affirmative-incorporated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affi@definition">
+        <source>**Description:** The recommended change has been incorporated or identified issue has been answered.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affr">
+        <source>affirmative-rejected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="affr@definition">
+        <source>**Description:** The recommended change has been refused and is not expected to be incorporated.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="negativeResolution">
+        <source>negative resolution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="negativeResolution@definition">
+        <source>**Description:** An abstract concept grouping resolutions that can be applied to negative ballot comments.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="nonsubp">
+        <source>non-substantive proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="nonsubp@definition">
+        <source>**Description:** Responsible group has recommended that the negative vote be considered non-substantive. (Issue raised does not provide sufficiently convincing reason to make changes to the item under ballot, or otherwise impede its adoption.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="nonsubv">
+        <source>non-substantive voted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="nonsubv@definition">
+        <source>**Description:** Ballot group has voted and declared the negative vote non-substantive.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="notrelp">
+        <source>not related proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="notrelp@definition">
+        <source>**Description:** Responsible group has recommended that the negative vote be considered not-related. (Issue raised is not related to the current scope of the item under ballot, or does not prevent the item under ballot for being used for its defined intent. Recommended changes may be considered as part of future versions.) (Perhaps after further reading or explanation).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="notrelv">
+        <source>not related voted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="notrelv@definition">
+        <source>**Description:** Ballot group has voted and declared the negative vote non-related.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="prevcons">
+        <source>previously considered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="prevcons@definition">
+        <source>**Description:** Committee identifies that the same issue has been raised as part of a previous ballot on the same element version and was found by the ballot group to be non-substantive or not related.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="retract">
+        <source>retracted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="retract@definition">
+        <source>**Description:** Voter has formally withdrawn their vote or comment as having been in error. (Perhaps after further reading or explanation).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="unresolved">
+        <source>unresolved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="unresolved@definition">
+        <source>**Description:** Vote has not yet gone through resolution.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="withdraw">
+        <source>withdrawn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="withdraw@definition">
+        <source>**Description:** Voter has formally withdrawn their vote or comment on the basis of agreed changes or proposed future changes.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!affirmativeResolution@definition">
+        <source>Description: An abstract concept grouping resolutions that can be applied to affirmative ballot comments.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!affdef@definition">
+        <source>Description: The recommended change has been deferred to consideration for a future release.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!affi@definition">
+        <source>Description: The recommended change has been incorporated or identified issue has been answered.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!affr@definition">
+        <source>Description: The recommended change has been refused and is not expected to be incorporated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!negativeResolution@definition">
+        <source>Description: An abstract concept grouping resolutions that can be applied to negative ballot comments.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!nonsubp@definition">
+        <source>Description: Responsible group has recommended that the negative vote be considered non-substantive.  (Issue raised does not provide sufficiently convincing reason to make changes to the item under ballot, or otherwise impede its adoption.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!nonsubv@definition">
+        <source>Description: Ballot group has voted and declared the negative vote non-substantive.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!notrelp@definition">
+        <source>Description: Responsible group has recommended that the negative vote be considered not-related.  (Issue raised is not related to the current scope of the item under ballot, or does not prevent the item under ballot for being used for its defined intent.  Recommended changes may be considered as part of future versions.)  (Perhaps after further reading or explanation).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!notrelv@definition">
+        <source>Description: Ballot group has voted and declared the negative vote non-related.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!prevcons@definition">
+        <source>Description: Committee identifies that the same issue has been raised as part of a previous ballot on the same element version and was found by the ballot group to be non-substantive or not related.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!retract@definition">
+        <source>Description: Voter has formally withdrawn their vote or comment as having been in error.  (Perhaps after further reading or explanation).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!unresolved@definition">
+        <source>Description: Vote has not yet gone through resolution.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-hl7VoteResolution" resname="!!withdraw@definition">
+        <source>Description: Voter has formally withdrawn their vote or comment on the basis of agreed changes or proposed future changes.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

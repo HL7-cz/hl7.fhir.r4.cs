@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-v2-0776",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Active",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Pending Inactive",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Pending Inactive",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Inactive",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Inactive",
+      "target" : null
+    },
+    {
+      "id" : "!!A@codesystem-concept-comments",
+      "source" : "Item is available to be purchased or issued.",
+      "target" : ""
+    },
+    {
+      "id" : "!!I@codesystem-concept-comments",
+      "source" : "Item is not available to be purchased or issued.",
+      "target" : ""
+    },
+    {
+      "id" : "!!P@codesystem-concept-comments",
+      "source" : "Item is not available to be purchased, but is available to be issued.",
+      "target" : ""
+    }]
+  }]
+}

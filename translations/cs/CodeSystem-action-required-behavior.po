@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: must
+msgctxt "must"
+msgid "Must"
+msgstr "povinná"
+
+#: must@definition
+msgctxt "must@definition"
+msgid "An action with this behavior must be included in the actions processed by the end user; the end user SHALL NOT choose not to include this action."
+msgstr "Akce s tímto chováním musí být zařazena mezi akce zpracovávané koncovým uživatelem. Koncový uživatel NESMÍ tuto akci vynechat."
+
+#: could
+msgctxt "could"
+msgid "Could"
+msgstr "volitelná"
+
+#: could@definition
+msgctxt "could@definition"
+msgid "An action with this behavior may be included in the set of actions processed by the end user."
+msgstr "Akce s tímto chováním může být zařazena do souboru akcí zpracovávaných koncovým uživatelem."
+
+#: must-unless-documented
+msgctxt "must-unless-documented"
+msgid "Must Unless Documented"
+msgstr "povinná, není-li vynechání zdokumentováno"
+
+#: must-unless-documented@definition
+msgctxt "must-unless-documented@definition"
+msgid "An action with this behavior must be included in the set of actions processed by the end user, unless the end user provides documentation as to why the action was not included."
+msgstr "Akce s tímto chováním musí být zařazena do souboru akcí zpracovávaných koncovým uživatelem, pokud koncový uživatel nezdokumentuje důvod jejího vynechání."

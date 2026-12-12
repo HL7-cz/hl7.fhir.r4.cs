@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-claim-adjudication-basis-categories",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "billing-network-status",
+      "source" : "Billing Provider Network Status",
+      "target" : ""
+    },
+    {
+      "id" : "billing-network-status@definition",
+      "source" : "Indicates the billing provider's participation status with the payer's network or contractual arrangements used in the adjudication of the claim, including determination of applicable pricing, coverage, or payment rules.",
+      "target" : ""
+    },
+    {
+      "id" : "rendering-network-status",
+      "source" : "Rendering Provider Network Status",
+      "target" : ""
+    },
+    {
+      "id" : "rendering-network-status@definition",
+      "source" : "Indicates the rendering provider's participation status with the payer's network or contractual arrangements used in the adjudication of the claim, including determination of applicable pricing, coverage, or payment rules.",
+      "target" : ""
+    },
+    {
+      "id" : "benefit-payment-status",
+      "source" : "Benefit Payment Status",
+      "target" : ""
+    },
+    {
+      "id" : "benefit-payment-status@definition",
+      "source" : "Indicates the network or contractual status of the service or product (in or out of network) in context to its provisioning used in the adjudication of the claim, including determination of applicable pricing, coverage, or payment rules",
+      "target" : ""
+    },
+    {
+      "id" : "adjustment-reason",
+      "source" : "Adjustment Reason",
+      "target" : ""
+    },
+    {
+      "id" : "adjustment-reason@definition",
+      "source" : "Indicates that a policy, contract, or administratively defined adjustment rationale was applied during claim adjudication, affecting the allowed amount, payment amount, or member liability.",
+      "target" : ""
+    },
+    {
+      "id" : "medical-management-requirement",
+      "source" : "Medical Management Requirements",
+      "target" : ""
+    },
+    {
+      "id" : "medical-management-requirement@definition",
+      "source" : "Indicates that compliance with a medical management requirement (such as prior authorization, referral, step therapy, or utilization review) was a factor in the adjudication of the claim.",
+      "target" : ""
+    }]
+  }]
+}

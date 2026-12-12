@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-endpoint-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "This endpoint is expected to be active and can be used.",
+      "target" : ""
+    },
+    {
+      "id" : "suspended",
+      "source" : "Suspended",
+      "target" : ""
+    },
+    {
+      "id" : "suspended@definition",
+      "source" : "This endpoint is temporarily unavailable.",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "This endpoint has exceeded connectivity thresholds and is considered in an error state and should no longer be attempted to connect to until corrective action is taken.",
+      "target" : ""
+    },
+    {
+      "id" : "off",
+      "source" : "Off",
+      "target" : ""
+    },
+    {
+      "id" : "off@definition",
+      "source" : "This endpoint is no longer to be used.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This instance should not have been part of this patient's medical record.",
+      "target" : ""
+    },
+    {
+      "id" : "test",
+      "source" : "Test",
+      "target" : ""
+    },
+    {
+      "id" : "test@definition",
+      "source" : "This endpoint is not intended for production usage.",
+      "target" : ""
+    }]
+  }]
+}

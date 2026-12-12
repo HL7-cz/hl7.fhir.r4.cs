@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-invoice-priceComponentType" original="Resource CodeSystem-invoice-priceComponentType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="base">
+        <source>base price</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="base@definition">
+        <source>the amount is the base price used for calculating the total price before applying surcharges, discount or taxes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="surcharge">
+        <source>surcharge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="surcharge@definition">
+        <source>the amount is a surcharge applied on the base price.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="deduction">
+        <source>deduction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="deduction@definition">
+        <source>the amount is a deduction applied on the base price.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="discount">
+        <source>discount</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="discount@definition">
+        <source>the amount is a discount applied on the base price.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="tax">
+        <source>tax</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="tax@definition">
+        <source>the amount is the tax component of the total price.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="informational">
+        <source>informational</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-priceComponentType" resname="informational@definition">
+        <source>the amount is of informational character, it has not been applied in the calculation of the total price.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

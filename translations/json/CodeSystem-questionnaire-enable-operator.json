@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-questionnaire-enable-operator",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "exists",
+      "source" : "Exists",
+      "target" : ""
+    },
+    {
+      "id" : "exists@definition",
+      "source" : "True if whether an answer exists is equal to the enableWhen answer (which must be a boolean).",
+      "target" : ""
+    },
+    {
+      "id" : "=",
+      "source" : "Equals",
+      "target" : ""
+    },
+    {
+      "id" : "=@definition",
+      "source" : "True if whether at least one answer has a value that is equal to the enableWhen answer.",
+      "target" : ""
+    },
+    {
+      "id" : "!=",
+      "source" : "Not Equals",
+      "target" : ""
+    },
+    {
+      "id" : "!=@definition",
+      "source" : "True if whether at least no answer has a value that is equal to the enableWhen answer.",
+      "target" : ""
+    },
+    {
+      "id" : ">",
+      "source" : "Greater Than",
+      "target" : ""
+    },
+    {
+      "id" : ">@definition",
+      "source" : "True if whether at least no answer has a value that is greater than the enableWhen answer.",
+      "target" : ""
+    },
+    {
+      "id" : "<",
+      "source" : "Less Than",
+      "target" : ""
+    },
+    {
+      "id" : "<@definition",
+      "source" : "True if whether at least no answer has a value that is less than the enableWhen answer.",
+      "target" : ""
+    },
+    {
+      "id" : ">=",
+      "source" : "Greater or Equals",
+      "target" : ""
+    },
+    {
+      "id" : ">=@definition",
+      "source" : "True if whether at least no answer has a value that is greater or equal to the enableWhen answer.",
+      "target" : ""
+    },
+    {
+      "id" : "<=",
+      "source" : "Less or Equals",
+      "target" : ""
+    },
+    {
+      "id" : "<=@definition",
+      "source" : "True if whether at least no answer has a value that is less or equal to the enableWhen answer.",
+      "target" : ""
+    }]
+  }]
+}

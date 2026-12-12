@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-immunization-evaluation-dose-status-reason" original="Resource CodeSystem-immunization-evaluation-dose-status-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="partialdose">
+        <source>Partial Dose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="partialdose@definition">
+        <source>The full volume of the dose was not administered to the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="coldchainbreak">
+        <source>Cold Chain Break</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="coldchainbreak@definition">
+        <source>The vaccine experienced a cold chain break.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="recall">
+        <source>Manufacturer Recall</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="recall@definition">
+        <source>The vaccine was recalled by the manufacturer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="adversestorage">
+        <source>Adverse Storage</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="adversestorage@definition">
+        <source>The vaccine experienced adverse storage conditions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="expired">
+        <source>Expired Product</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="expired@definition">
+        <source>The vaccine was expired at the time of administration.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="outsideschedule">
+        <source>Outside Schedule</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="outsideschedule@definition">
+        <source>The vaccine was administered in a manner that is inconsistent with the evaluated schedule.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!advstorage">
+        <source>Adverse storage condition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!advstorage@definition">
+        <source>The product was stored in a manner inconsistent with manufacturer guidelines potentially reducing the effectiveness of the product.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!coldchbrk">
+        <source>Cold chain break</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!coldchbrk@definition">
+        <source>The product was stored at a temperature inconsistent with manufacturer guidelines potentially reducing the effectiveness of the product.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!explot">
+        <source>Expired lot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!explot@definition">
+        <source>The product was administered after the expiration date associated with lot of vaccine.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!outsidesched">
+        <source>Administered outside recommended schedule</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!outsidesched@definition">
+        <source>The product was administered at a time inconsistent with the documented schedule.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!prodrecall">
+        <source>Product recall</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-evaluation-dose-status-reason" resname="!!prodrecall@definition">
+        <source>The product administered has been recalled by the manufacturer.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

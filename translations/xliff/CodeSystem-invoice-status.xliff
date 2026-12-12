@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-invoice-status" original="Resource CodeSystem-invoice-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-invoice-status" resname="draft">
+        <source>draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="draft@definition">
+        <source>the invoice has been prepared but not yet finalized.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="issued">
+        <source>issued</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="issued@definition">
+        <source>the invoice has been finalized and sent to the recipient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="balanced">
+        <source>balanced</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="balanced@definition">
+        <source>the invoice has been balaced / completely paid.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="cancelled">
+        <source>cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="cancelled@definition">
+        <source>the invoice was cancelled.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="entered-in-error">
+        <source>entered in error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-invoice-status" resname="entered-in-error@definition">
+        <source>the invoice was determined as entered in error before it was issued.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

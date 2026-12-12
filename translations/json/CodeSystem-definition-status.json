@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-definition-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "The definition is in the design stage and is not yet considered to be \"ready for use\".",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The definition is considered ready for use.",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn",
+      "source" : "Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn@definition",
+      "source" : "The definition should no longer be used.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The authoring/source system does not know which of the status values currently applies for this resource.  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply,  but the authoring/source system does not know which.",
+      "target" : ""
+    }]
+  }]
+}

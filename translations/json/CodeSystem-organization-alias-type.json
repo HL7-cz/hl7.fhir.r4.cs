@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-organization-alias-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "legalalternative",
+      "source" : "Legal Alternative",
+      "target" : ""
+    },
+    {
+      "id" : "legalalternative@definition",
+      "source" : "A pseudonym used by an organization to perform their business under a name that differs from the registered, legal name of the business, also known as a trade name, business name, or 'doing business as' (d.b.a.).",
+      "target" : ""
+    },
+    {
+      "id" : "DBA",
+      "source" : "Doing Business As",
+      "target" : ""
+    },
+    {
+      "id" : "DBA@definition",
+      "source" : "A DBA, or 'doing business as' is a trade name that allows a business to operate under a name different from its legal name, without creating a separate legal entity.",
+      "target" : ""
+    },
+    {
+      "id" : "Trademark",
+      "source" : "Owned Trademark",
+      "target" : ""
+    },
+    {
+      "id" : "Trademark@definition",
+      "source" : "The owner of a trademark is the person who applies the mark to goods that they produce, or uses the mark in the sale or advertising of services that they perform.",
+      "target" : ""
+    },
+    {
+      "id" : "legal",
+      "source" : "Legal Business Name",
+      "target" : ""
+    },
+    {
+      "id" : "legal@definition",
+      "source" : "The official name recorded on government documents, tax filings, and contracts. For a sole proprietor, it's the owner's full legal name.",
+      "target" : ""
+    },
+    {
+      "id" : "historical",
+      "source" : "Historical",
+      "target" : ""
+    },
+    {
+      "id" : "historical@definition",
+      "source" : "Any previously used legal or trade names used by an organization since the creation of the business. Could include names used by independent organizations before a merger or other reorganization.",
+      "target" : ""
+    },
+    {
+      "id" : "common",
+      "source" : "Common",
+      "target" : ""
+    },
+    {
+      "id" : "common@definition",
+      "source" : "Common name, i.e. SNAF, Rehab, etc.",
+      "target" : ""
+    }]
+  }]
+}

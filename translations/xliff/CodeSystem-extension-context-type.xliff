@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-extension-context-type" original="Resource CodeSystem-extension-context-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-extension-context-type" resname="fhirpath">
+        <source>FHIRPath</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extension-context-type" resname="fhirpath@definition">
+        <source>The context is all elements that match the FHIRPath query found in the expression.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extension-context-type" resname="element">
+        <source>Element ID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extension-context-type" resname="element@definition">
+        <source>The context is any element that has an ElementDefinition.id that matches that found in the expression. This includes ElementDefinition Ids that have slicing identifiers. The full path for the element is [url]#[elementid]. If there is no #, the Element id is one defined in the base specification.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extension-context-type" resname="extension">
+        <source>Extension URL</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extension-context-type" resname="extension@definition">
+        <source>The context is a particular extension from a particular StructureDefinition, and the expression is just a uri that identifies the extension.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

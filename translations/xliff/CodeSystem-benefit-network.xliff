@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-benefit-network" original="Resource CodeSystem-benefit-network" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-benefit-network" resname="in">
+        <source>In Network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-benefit-network" resname="in@definition">
+        <source>Services rendered by a Network provider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-benefit-network" resname="out">
+        <source>Out of Network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-benefit-network" resname="out@definition">
+        <source>Services rendered by a provider who is not in the Network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-benefit-network" resname="negotiated">
+        <source>Negotiated Service or Product</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-benefit-network" resname="negotiated@definition">
+        <source>Special negotiated status for a service or product in relation to a patient's coverage that is established outside of a formal network contract</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

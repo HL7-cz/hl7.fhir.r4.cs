@@ -1,0 +1,1623 @@
+{
+  "id" : "CodeSystem-v3-orderableDrugForm",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_AdministrableDrugForm",
+      "source" : "AdministrableDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "_DispensableDrugForm",
+      "source" : "DispensableDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "APPFUL",
+      "source" : "Applicatorful",
+      "target" : ""
+    },
+    {
+      "id" : "DROP",
+      "source" : "Drops",
+      "target" : ""
+    },
+    {
+      "id" : "PUFF",
+      "source" : "Puff",
+      "target" : ""
+    },
+    {
+      "id" : "SCOOP",
+      "source" : "Scoops",
+      "target" : ""
+    },
+    {
+      "id" : "SPRY",
+      "source" : "Sprays",
+      "target" : ""
+    },
+    {
+      "id" : "_GasDrugForm",
+      "source" : "GasDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "_GasDrugForm@definition",
+      "source" : "Any elastic aeriform fluid in which the molecules are separated from one another and have free paths.",
+      "target" : ""
+    },
+    {
+      "id" : "_GasLiquidMixture",
+      "source" : "GasLiquidMixture",
+      "target" : ""
+    },
+    {
+      "id" : "_GasSolidSpray",
+      "source" : "GasSolidSpray",
+      "target" : ""
+    },
+    {
+      "id" : "_Liquid",
+      "source" : "Liquid",
+      "target" : ""
+    },
+    {
+      "id" : "_Liquid@definition",
+      "source" : "A state of substance that is an intermediate one entered into as matter goes from solid to gas; liquids are also intermediate in that they have neither the orderliness of a crystal nor the randomness of a gas. (Note: This term should not be used to describe solutions, only pure chemicals in their liquid state.)",
+      "target" : ""
+    },
+    {
+      "id" : "_LiquidLiquidEmulsion",
+      "source" : "LiquidLiquidEmulsion",
+      "target" : ""
+    },
+    {
+      "id" : "_LiquidLiquidEmulsion@definition",
+      "source" : "A two-phase system in which one liquid is dispersed throughout another liquid in the form of small droplets.",
+      "target" : ""
+    },
+    {
+      "id" : "_LiquidSolidSuspension",
+      "source" : "LiquidSolidSuspension",
+      "target" : ""
+    },
+    {
+      "id" : "_LiquidSolidSuspension@definition",
+      "source" : "A liquid preparation which consists of solid particles dispersed throughout a liquid phase in which the particles are not soluble.",
+      "target" : ""
+    },
+    {
+      "id" : "_SolidDrugForm",
+      "source" : "SolidDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "GASINHL",
+      "source" : "Gas for Inhalation",
+      "target" : ""
+    },
+    {
+      "id" : "AER",
+      "source" : "Aerosol",
+      "target" : ""
+    },
+    {
+      "id" : "DERMSPRY",
+      "source" : "Dermal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "FOAM",
+      "source" : "Foam",
+      "target" : ""
+    },
+    {
+      "id" : "RECSPRY",
+      "source" : "Rectal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "VAGSPRY",
+      "source" : "Vaginal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "INHL",
+      "source" : "Inhalant",
+      "target" : ""
+    },
+    {
+      "id" : "PWDSPRY",
+      "source" : "Powder Spray",
+      "target" : ""
+    },
+    {
+      "id" : "SPRYADAPT",
+      "source" : "Spray with Adaptor",
+      "target" : ""
+    },
+    {
+      "id" : "LIQCLN",
+      "source" : "Liquid Cleanser",
+      "target" : ""
+    },
+    {
+      "id" : "OIL",
+      "source" : "Oil",
+      "target" : ""
+    },
+    {
+      "id" : "OIL@definition",
+      "source" : "An unctuous, combustible substance which is liquid, or easily liquefiable, on warming, and is soluble in ether but insoluble in water. Such substances, depending on their origin, are classified as animal, mineral, or vegetable oils.",
+      "target" : ""
+    },
+    {
+      "id" : "SOL",
+      "source" : "Solution",
+      "target" : ""
+    },
+    {
+      "id" : "SOL@definition",
+      "source" : "A liquid preparation that contains one or more chemical substances dissolved, i.e., molecularly dispersed, in a suitable solvent or mixture of mutually miscible solvents.",
+      "target" : ""
+    },
+    {
+      "id" : "CRM",
+      "source" : "Cream",
+      "target" : ""
+    },
+    {
+      "id" : "CRM@definition",
+      "source" : "A semisolid dosage form containing one or more drug substances dissolved or dispersed in a suitable base; more recently, the term has been restricted to products consisting of oil-in-water emulsions or aqueous microcrystalline dispersions of long chain fatty acids or alcohols that are water washable and more cosmetically and aesthetically acceptable.",
+      "target" : ""
+    },
+    {
+      "id" : "LTN",
+      "source" : "Lotion",
+      "target" : ""
+    },
+    {
+      "id" : "LTN@definition",
+      "source" : "The term \"lotion\" has been used to categorize many topical suspensions, solutions and emulsions intended for application to the skin.",
+      "target" : ""
+    },
+    {
+      "id" : "OINT",
+      "source" : "Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "OINT@definition",
+      "source" : "A semisolid preparation intended for external application to the skin or mucous membranes.",
+      "target" : ""
+    },
+    {
+      "id" : "GEL",
+      "source" : "Gel",
+      "target" : ""
+    },
+    {
+      "id" : "GEL@definition",
+      "source" : "A semisolid system consisting of either suspensions made up of small inorganic particles or large organic molecules interpenetrated by a liquid.",
+      "target" : ""
+    },
+    {
+      "id" : "PASTE",
+      "source" : "Paste",
+      "target" : ""
+    },
+    {
+      "id" : "PASTE@definition",
+      "source" : "A semisolid dosage form that contains one or more drug substances intended for topical application.",
+      "target" : ""
+    },
+    {
+      "id" : "SUSP",
+      "source" : "Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "BAR",
+      "source" : "Bar",
+      "target" : ""
+    },
+    {
+      "id" : "BEAD",
+      "source" : "Beads",
+      "target" : ""
+    },
+    {
+      "id" : "BEAD@definition",
+      "source" : "A solid dosage form in the shape of a small ball.",
+      "target" : ""
+    },
+    {
+      "id" : "CAKE",
+      "source" : "Cake",
+      "target" : ""
+    },
+    {
+      "id" : "CEMENT",
+      "source" : "Cement",
+      "target" : ""
+    },
+    {
+      "id" : "CEMENT@definition",
+      "source" : "A substance that serves to produce solid union between two surfaces.",
+      "target" : ""
+    },
+    {
+      "id" : "CRYS",
+      "source" : "Crystals",
+      "target" : ""
+    },
+    {
+      "id" : "CRYS@definition",
+      "source" : "A naturally produced angular solid of definite form in which the ultimate units from which it is built up are systematically arranged; they are usually evenly spaced on a regular space lattice.",
+      "target" : ""
+    },
+    {
+      "id" : "DISK",
+      "source" : "Disk",
+      "target" : ""
+    },
+    {
+      "id" : "DISK@definition",
+      "source" : "A circular plate-like organ or structure.",
+      "target" : ""
+    },
+    {
+      "id" : "FLAKE",
+      "source" : "Flakes",
+      "target" : ""
+    },
+    {
+      "id" : "GRAN",
+      "source" : "Granules",
+      "target" : ""
+    },
+    {
+      "id" : "GRAN@definition",
+      "source" : "A small particle or grain.",
+      "target" : ""
+    },
+    {
+      "id" : "GUM",
+      "source" : "ChewingGum",
+      "target" : ""
+    },
+    {
+      "id" : "GUM@definition",
+      "source" : "A sweetened and flavored insoluble plastic material of various shapes which when chewed, releases a drug substance into the oral cavity.",
+      "target" : ""
+    },
+    {
+      "id" : "PAD",
+      "source" : "Pad",
+      "target" : ""
+    },
+    {
+      "id" : "PATCH",
+      "source" : "Patch",
+      "target" : ""
+    },
+    {
+      "id" : "PATCH@definition",
+      "source" : "A drug delivery system that contains an adhesived backing and that permits its ingredients to diffuse from some portion of it (e.g., the backing itself, a reservoir, the adhesive, or some other component) into the body from the external site where it is applied.",
+      "target" : ""
+    },
+    {
+      "id" : "PELLET",
+      "source" : "Pellet",
+      "target" : ""
+    },
+    {
+      "id" : "PELLET@definition",
+      "source" : "A small sterile solid mass consisting of a highly purified drug (with or without excipients) made by the formation of granules, or by compression and molding.",
+      "target" : ""
+    },
+    {
+      "id" : "PILL",
+      "source" : "Pill",
+      "target" : ""
+    },
+    {
+      "id" : "PILL@definition",
+      "source" : "A small, round solid dosage form containing a medicinal agent intended for oral administration.",
+      "target" : ""
+    },
+    {
+      "id" : "POWD",
+      "source" : "Powder",
+      "target" : ""
+    },
+    {
+      "id" : "POWD@definition",
+      "source" : "An intimate mixture of dry, finely divided drugs and/or chemicals that may be intended for internal or external use.",
+      "target" : ""
+    },
+    {
+      "id" : "SUPP",
+      "source" : "Suppository",
+      "target" : ""
+    },
+    {
+      "id" : "SUPP@definition",
+      "source" : "A solid body of various weights and shapes, adapted for introduction into the rectal, vaginal, or urethral orifice of the human body; they usually melt, soften, or dissolve at body temperature.",
+      "target" : ""
+    },
+    {
+      "id" : "SWAB",
+      "source" : "Swab",
+      "target" : ""
+    },
+    {
+      "id" : "SWAB@definition",
+      "source" : "A wad of absorbent material usually wound around one end of a small stick and used for applying medication or for removing material from an area.",
+      "target" : ""
+    },
+    {
+      "id" : "WAFER",
+      "source" : "Wafer",
+      "target" : ""
+    },
+    {
+      "id" : "WAFER@definition",
+      "source" : "A thin slice of material containing a medicinal agent.",
+      "target" : ""
+    },
+    {
+      "id" : "BAINHL",
+      "source" : "Breath Activated Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "INHLSOL",
+      "source" : "Inhalant Solution",
+      "target" : ""
+    },
+    {
+      "id" : "MDINHL",
+      "source" : "Metered Dose Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "NASSPRY",
+      "source" : "Nasal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "BARSOAP",
+      "source" : "Bar Soap",
+      "target" : ""
+    },
+    {
+      "id" : "CHEWBAR",
+      "source" : "Chewable Bar",
+      "target" : ""
+    },
+    {
+      "id" : "CHEWBAR@definition",
+      "source" : "A solid dosage form usually in the form of a rectangle that is meant to be chewed.",
+      "target" : ""
+    },
+    {
+      "id" : "MEDBAR",
+      "source" : "Medicated Bar Soap",
+      "target" : ""
+    },
+    {
+      "id" : "SRBUCTAB",
+      "source" : "Sustained Release Buccal Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "ORCAP",
+      "source" : "Oral Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "NASCRM",
+      "source" : "Nasal Cream",
+      "target" : ""
+    },
+    {
+      "id" : "OPCRM",
+      "source" : "Ophthalmic Cream",
+      "target" : ""
+    },
+    {
+      "id" : "ORCRM",
+      "source" : "Oral Cream",
+      "target" : ""
+    },
+    {
+      "id" : "OTCRM",
+      "source" : "Otic Cream",
+      "target" : ""
+    },
+    {
+      "id" : "RECCRM",
+      "source" : "Rectal Cream",
+      "target" : ""
+    },
+    {
+      "id" : "TOPCRM",
+      "source" : "Topical Cream",
+      "target" : ""
+    },
+    {
+      "id" : "VAGCRM",
+      "source" : "Vaginal Cream",
+      "target" : ""
+    },
+    {
+      "id" : "NDROP",
+      "source" : "Nasal Drops",
+      "target" : ""
+    },
+    {
+      "id" : "OPDROP",
+      "source" : "Ophthalmic Drops",
+      "target" : ""
+    },
+    {
+      "id" : "ORDROP",
+      "source" : "Oral Drops",
+      "target" : ""
+    },
+    {
+      "id" : "OTDROP",
+      "source" : "Otic Drops",
+      "target" : ""
+    },
+    {
+      "id" : "ERECTAB",
+      "source" : "Extended Release Enteric Coated Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "ERENTCAP",
+      "source" : "Extended Release Enteric Coated Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "ERCAP12",
+      "source" : "12 Hour Extended Release Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "ERCAP24",
+      "source" : "24 Hour Extended Release Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "ERECCAP",
+      "source" : "Extended Release Enteric Coated Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "ERECCAP@definition",
+      "original" : "Rationale: Duplicate of code ERENTCAP. Use code ERENTCAP instead.",
+      "source" : "*Rationale:* Duplicate of code ERENTCAP. Use code ERENTCAP instead.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ERSUSP12",
+      "source" : "12 Hour Extended-Release Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "ERSUSP24",
+      "source" : "24 Hour Extended Release Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "ERTAB12",
+      "source" : "12 Hour Extended Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "ERTAB24",
+      "source" : "24 Hour Extended Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "FOAMAPL",
+      "source" : "Foam with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "RECFORM",
+      "source" : "Rectal foam",
+      "target" : ""
+    },
+    {
+      "id" : "VAGFOAM",
+      "source" : "Vaginal foam",
+      "target" : ""
+    },
+    {
+      "id" : "GELAPL",
+      "source" : "Gel with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "NASGEL",
+      "source" : "Nasal Gel",
+      "target" : ""
+    },
+    {
+      "id" : "OPGEL",
+      "source" : "Ophthalmic Gel",
+      "target" : ""
+    },
+    {
+      "id" : "OTGEL",
+      "source" : "Otic Gel",
+      "target" : ""
+    },
+    {
+      "id" : "TOPGEL",
+      "source" : "Topical Gel",
+      "target" : ""
+    },
+    {
+      "id" : "URETHGEL",
+      "source" : "Urethral Gel",
+      "target" : ""
+    },
+    {
+      "id" : "VAGGEL",
+      "source" : "Vaginal Gel",
+      "target" : ""
+    },
+    {
+      "id" : "BAINHLPWD",
+      "source" : "Breath Activated Powder Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "INHLPWD",
+      "source" : "Inhalant Powder",
+      "target" : ""
+    },
+    {
+      "id" : "MDINHLPWD",
+      "source" : "Metered Dose Powder Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "NASINHL",
+      "source" : "Nasal Inhalant",
+      "target" : ""
+    },
+    {
+      "id" : "ORINHL",
+      "source" : "Oral Inhalant",
+      "target" : ""
+    },
+    {
+      "id" : "DOUCHE",
+      "source" : "Douche",
+      "target" : ""
+    },
+    {
+      "id" : "DOUCHE@definition",
+      "source" : "A liquid preparation, intended for the irrigative cleansing of the vagina, that is prepared from powders, liquid solutions, or liquid concentrates and contains one or more chemical substances dissolved in a suitable solvent or mutually miscible solvents.",
+      "target" : ""
+    },
+    {
+      "id" : "ENEMA",
+      "source" : "Enema",
+      "target" : ""
+    },
+    {
+      "id" : "ENEMA@definition",
+      "source" : "A rectal preparation for therapeutic, diagnostic, or nutritive purposes.",
+      "target" : ""
+    },
+    {
+      "id" : "OPIRSOL",
+      "source" : "Ophthalmic Irrigation Solution",
+      "target" : ""
+    },
+    {
+      "id" : "LIQSOAP",
+      "source" : "Medicated Liquid Soap",
+      "target" : ""
+    },
+    {
+      "id" : "SHMP",
+      "source" : "Shampoo",
+      "target" : ""
+    },
+    {
+      "id" : "SHMP@definition",
+      "source" : "A liquid soap or detergent used to clean the hair and scalp and is often used as a vehicle for dermatologic agents.",
+      "target" : ""
+    },
+    {
+      "id" : "TOPLTN",
+      "source" : "Topical Lotion",
+      "target" : ""
+    },
+    {
+      "id" : "TOPOIL",
+      "source" : "Topical Oil",
+      "target" : ""
+    },
+    {
+      "id" : "NASOINT",
+      "source" : "Nasal Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "OINTAPL",
+      "source" : "Ointment with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "OPOINT",
+      "source" : "Ophthalmic Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "OTOINT",
+      "source" : "Otic Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "RECOINT",
+      "source" : "Rectal Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "TOPOINT",
+      "source" : "Topical Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "VAGOINT",
+      "source" : "Vaginal Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "ELIXIR",
+      "source" : "Elixir",
+      "target" : ""
+    },
+    {
+      "id" : "ELIXIR@definition",
+      "source" : "A clear, pleasantly flavored, sweetened hydroalcoholic liquid containing dissolved medicinal agents; it is intended for oral use.",
+      "target" : ""
+    },
+    {
+      "id" : "RINSE",
+      "source" : "Mouthwash/Rinse",
+      "target" : ""
+    },
+    {
+      "id" : "RINSE@definition",
+      "source" : "An aqueous solution which is most often used for its deodorant, refreshing, or antiseptic effect.",
+      "target" : ""
+    },
+    {
+      "id" : "SYRUP",
+      "source" : "Syrup",
+      "target" : ""
+    },
+    {
+      "id" : "SYRUP@definition",
+      "source" : "An oral solution containing high concentrations of sucrose or other sugars; the term has also been used to include any other liquid dosage form prepared in a sweet and viscid vehicle, including oral suspensions.",
+      "target" : ""
+    },
+    {
+      "id" : "ENTCAP",
+      "source" : "Enteric Coated Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "ERCAP",
+      "source" : "Extended Release Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "ERCAP@definition",
+      "source" : "A solid dosage form in which the drug is enclosed within either a hard or soft soluble container made from a suitable form of gelatin, and which releases a drug (or drugs) in such a manner to allow a reduction in dosing frequency as compared to that drug (or drugs) presented as a conventional dosage form.",
+      "target" : ""
+    },
+    {
+      "id" : "ERSUSP",
+      "source" : "Extended-Release Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "BUCTAB",
+      "source" : "Buccal Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "CAPLET",
+      "source" : "Caplet",
+      "target" : ""
+    },
+    {
+      "id" : "CHEWTAB",
+      "source" : "Chewable Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "CHEWTAB@definition",
+      "source" : "A solid dosage form containing medicinal substances with or without suitable diluents that is intended to be chewed, producing a pleasant tasting residue in the oral cavity that is easily swallowed and does not leave a bitter or unpleasant after-taste.",
+      "target" : ""
+    },
+    {
+      "id" : "CPTAB",
+      "source" : "Coated Particles Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "DISINTAB",
+      "source" : "Disintegrating Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "DISINTAB@definition",
+      "source" : "A solid dosage form containing medicinal substances which disintegrates rapidly, usually within a matter of seconds, when placed upon the tongue.",
+      "target" : ""
+    },
+    {
+      "id" : "DRTAB",
+      "source" : "Delayed Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "ECTAB",
+      "source" : "Enteric Coated Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "ERTAB",
+      "source" : "Extended Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "ERTAB@definition",
+      "source" : "A solid dosage form containing a drug which allows at least a reduction in dosing frequency as compared to that drug presented in conventional dosage form.",
+      "target" : ""
+    },
+    {
+      "id" : "ORTROCHE",
+      "source" : "Lozenge/Oral Troche",
+      "target" : ""
+    },
+    {
+      "id" : "ORTROCHE@definition",
+      "source" : "A solid preparation containing one or more medicaments, usually in a flavored, sweetened base which is intended to dissolve or disintegrate slowly in the mouth.",
+      "target" : ""
+    },
+    {
+      "id" : "SLTAB",
+      "source" : "Sublingual Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "MEDPAD",
+      "source" : "Medicated Pad",
+      "target" : ""
+    },
+    {
+      "id" : "PUD",
+      "source" : "Pudding",
+      "target" : ""
+    },
+    {
+      "id" : "TPASTE",
+      "source" : "Toothpaste",
+      "target" : ""
+    },
+    {
+      "id" : "TPASTE@definition",
+      "source" : "A paste formulation intended to clean and/or polish the teeth, and which may contain certain additional agents.",
+      "target" : ""
+    },
+    {
+      "id" : "TPATCH",
+      "source" : "Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "CAP",
+      "source" : "Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "CAP@definition",
+      "source" : "A solid dosage form in which the drug is enclosed within either a hard or soft soluble container or \"shell\" made from a suitable form of gelatin.",
+      "target" : ""
+    },
+    {
+      "id" : "TAB",
+      "source" : "Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "TAB@definition",
+      "source" : "A solid dosage form containing medicinal substances with or without suitable diluents.",
+      "target" : ""
+    },
+    {
+      "id" : "TOPPWD",
+      "source" : "Topical Powder",
+      "target" : ""
+    },
+    {
+      "id" : "IPSOL",
+      "source" : "Intraperitoneal Solution",
+      "target" : ""
+    },
+    {
+      "id" : "IRSOL",
+      "source" : "Irrigation Solution",
+      "target" : ""
+    },
+    {
+      "id" : "IRSOL@definition",
+      "source" : "A sterile solution intended to bathe or flush open wounds or body cavities; they're used topically, never parenterally.",
+      "target" : ""
+    },
+    {
+      "id" : "IVSOL",
+      "source" : "Intravenous Solution",
+      "target" : ""
+    },
+    {
+      "id" : "ORALSOL",
+      "source" : "Oral Solution",
+      "target" : ""
+    },
+    {
+      "id" : "RECSOL",
+      "source" : "Rectal Solution",
+      "target" : ""
+    },
+    {
+      "id" : "TOPSOL",
+      "source" : "Topical Solution",
+      "target" : ""
+    },
+    {
+      "id" : "RECSUPP",
+      "source" : "Rectal Suppository",
+      "target" : ""
+    },
+    {
+      "id" : "URETHSUPP",
+      "source" : "Urethral suppository",
+      "target" : ""
+    },
+    {
+      "id" : "VAGSUPP",
+      "source" : "Vaginal Suppository",
+      "target" : ""
+    },
+    {
+      "id" : "ITSUSP",
+      "source" : "Intrathecal Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "OPSUSP",
+      "source" : "Ophthalmic Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "ORSUSP",
+      "source" : "Oral Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "OTSUSP",
+      "source" : "Otic Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "RECSUSP",
+      "source" : "Rectal Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "MEDSWAB",
+      "source" : "Medicated swab",
+      "target" : ""
+    },
+    {
+      "id" : "ORTAB",
+      "source" : "Oral Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "VAGTAB",
+      "source" : "Vaginal Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "RECPWD",
+      "source" : "Rectal Powder",
+      "target" : ""
+    },
+    {
+      "id" : "VAGPWD",
+      "source" : "Vaginal Powder",
+      "target" : ""
+    },
+    {
+      "id" : "LIN",
+      "source" : "Liniment",
+      "target" : ""
+    },
+    {
+      "id" : "LIN@definition",
+      "source" : "A solution or mixture of various substances in oil, alcoholic solutions of soap, or emulsions intended for external application.",
+      "target" : ""
+    },
+    {
+      "id" : "MUCTOPSOL",
+      "source" : "Mucous Membrane Topical Solution",
+      "target" : ""
+    },
+    {
+      "id" : "TINC",
+      "source" : "Tincture",
+      "target" : ""
+    },
+    {
+      "id" : "TPATH16",
+      "source" : "16 Hour Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "TPATH24",
+      "source" : "24 Hour Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "TPATH2WK",
+      "source" : "Biweekly Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "TPATH72",
+      "source" : "72 Hour Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "TPATHWK",
+      "source" : "Weekly Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "VAGCRMAPL",
+      "source" : "Vaginal Cream with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "VAGFOAMAPL",
+      "source" : "Vaginal foam with applicator",
+      "target" : ""
+    },
+    {
+      "id" : "VGELAPL",
+      "source" : "Vaginal Gel with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "VAGOINTAPL",
+      "source" : "Vaginal Ointment with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!_AdministrableDrugForm@definition",
+      "source" : "AdministrableDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "!!APPFUL@definition",
+      "source" : "Applicatorful",
+      "target" : ""
+    },
+    {
+      "id" : "!!DROP@definition",
+      "source" : "Drops",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDROP@definition",
+      "source" : "Nasal Drops",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPDROP@definition",
+      "source" : "Ophthalmic Drops",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORDROP@definition",
+      "source" : "Oral Drops",
+      "target" : ""
+    },
+    {
+      "id" : "!!OTDROP@definition",
+      "source" : "Otic Drops",
+      "target" : ""
+    },
+    {
+      "id" : "!!PUFF@definition",
+      "source" : "Puff",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCOOP@definition",
+      "source" : "Scoops",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPRY@definition",
+      "source" : "Sprays",
+      "target" : ""
+    },
+    {
+      "id" : "!!_DispensableDrugForm@definition",
+      "source" : "DispensableDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "!!GASINHL@definition",
+      "source" : "Gas for Inhalation",
+      "target" : ""
+    },
+    {
+      "id" : "!!_GasLiquidMixture@definition",
+      "source" : "GasLiquidMixture",
+      "target" : ""
+    },
+    {
+      "id" : "!!AER@definition",
+      "source" : "Aerosol",
+      "target" : ""
+    },
+    {
+      "id" : "!!BAINHL@definition",
+      "source" : "Breath Activated Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "!!INHLSOL@definition",
+      "source" : "Inhalant Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!MDINHL@definition",
+      "source" : "Metered Dose Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "!!NASSPRY@definition",
+      "source" : "Nasal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "!!DERMSPRY@definition",
+      "source" : "Dermal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "!!FOAM@definition",
+      "source" : "Foam",
+      "target" : ""
+    },
+    {
+      "id" : "!!FOAMAPL@definition",
+      "source" : "Foam with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECFORM@definition",
+      "source" : "Rectal foam",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGFOAM@definition",
+      "source" : "Vaginal foam",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGFOAMAPL@definition",
+      "source" : "Vaginal foam with applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECSPRY@definition",
+      "source" : "Rectal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGSPRY@definition",
+      "source" : "Vaginal Spray",
+      "target" : ""
+    },
+    {
+      "id" : "!!_GasSolidSpray@definition",
+      "source" : "GasSolidSpray",
+      "target" : ""
+    },
+    {
+      "id" : "!!INHL@definition",
+      "source" : "Inhalant",
+      "target" : ""
+    },
+    {
+      "id" : "!!BAINHLPWD@definition",
+      "source" : "Breath Activated Powder Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "!!INHLPWD@definition",
+      "source" : "Inhalant Powder",
+      "target" : ""
+    },
+    {
+      "id" : "!!MDINHLPWD@definition",
+      "source" : "Metered Dose Powder Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "!!NASINHL@definition",
+      "source" : "Nasal Inhalant",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORINHL@definition",
+      "source" : "Oral Inhalant",
+      "target" : ""
+    },
+    {
+      "id" : "!!PWDSPRY@definition",
+      "source" : "Powder Spray",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPRYADAPT@definition",
+      "source" : "Spray with Adaptor",
+      "target" : ""
+    },
+    {
+      "id" : "!!LIQCLN@definition",
+      "source" : "Liquid Cleanser",
+      "target" : ""
+    },
+    {
+      "id" : "!!LIQSOAP@definition",
+      "source" : "Medicated Liquid Soap",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPOIL@definition",
+      "source" : "Topical Oil",
+      "target" : ""
+    },
+    {
+      "id" : "!!IPSOL@definition",
+      "source" : "Intraperitoneal Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPIRSOL@definition",
+      "source" : "Ophthalmic Irrigation Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!IVSOL@definition",
+      "source" : "Intravenous Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORALSOL@definition",
+      "source" : "Oral Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECSOL@definition",
+      "source" : "Rectal Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPSOL@definition",
+      "source" : "Topical Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!MUCTOPSOL@definition",
+      "source" : "Mucous Membrane Topical Solution",
+      "target" : ""
+    },
+    {
+      "id" : "!!TINC@definition",
+      "source" : "Tincture",
+      "target" : ""
+    },
+    {
+      "id" : "!!NASCRM@definition",
+      "source" : "Nasal Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPCRM@definition",
+      "source" : "Ophthalmic Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORCRM@definition",
+      "source" : "Oral Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!OTCRM@definition",
+      "source" : "Otic Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECCRM@definition",
+      "source" : "Rectal Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPCRM@definition",
+      "source" : "Topical Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGCRM@definition",
+      "source" : "Vaginal Cream",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGCRMAPL@definition",
+      "source" : "Vaginal Cream with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPLTN@definition",
+      "source" : "Topical Lotion",
+      "target" : ""
+    },
+    {
+      "id" : "!!NASOINT@definition",
+      "source" : "Nasal Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "!!OINTAPL@definition",
+      "source" : "Ointment with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPOINT@definition",
+      "source" : "Ophthalmic Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "!!OTOINT@definition",
+      "source" : "Otic Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECOINT@definition",
+      "source" : "Rectal Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPOINT@definition",
+      "source" : "Topical Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGOINT@definition",
+      "source" : "Vaginal Ointment",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGOINTAPL@definition",
+      "source" : "Vaginal Ointment with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!GELAPL@definition",
+      "source" : "Gel with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!NASGEL@definition",
+      "source" : "Nasal Gel",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPGEL@definition",
+      "source" : "Ophthalmic Gel",
+      "target" : ""
+    },
+    {
+      "id" : "!!OTGEL@definition",
+      "source" : "Otic Gel",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPGEL@definition",
+      "source" : "Topical Gel",
+      "target" : ""
+    },
+    {
+      "id" : "!!URETHGEL@definition",
+      "source" : "Urethral Gel",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGGEL@definition",
+      "source" : "Vaginal Gel",
+      "target" : ""
+    },
+    {
+      "id" : "!!VGELAPL@definition",
+      "source" : "Vaginal Gel with Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "!!PUD@definition",
+      "source" : "Pudding",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUSP@definition",
+      "source" : "Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!ITSUSP@definition",
+      "source" : "Intrathecal Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPSUSP@definition",
+      "source" : "Ophthalmic Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORSUSP@definition",
+      "source" : "Oral Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERSUSP@definition",
+      "source" : "Extended-Release Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERSUSP12@definition",
+      "source" : "12 Hour Extended-Release Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERSUSP24@definition",
+      "source" : "24 Hour Extended Release Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!OTSUSP@definition",
+      "source" : "Otic Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECSUSP@definition",
+      "source" : "Rectal Suspension",
+      "target" : ""
+    },
+    {
+      "id" : "!!_SolidDrugForm@definition",
+      "source" : "SolidDrugForm",
+      "target" : ""
+    },
+    {
+      "id" : "!!BAR@definition",
+      "source" : "Bar",
+      "target" : ""
+    },
+    {
+      "id" : "!!BARSOAP@definition",
+      "source" : "Bar Soap",
+      "target" : ""
+    },
+    {
+      "id" : "!!MEDBAR@definition",
+      "source" : "Medicated Bar Soap",
+      "target" : ""
+    },
+    {
+      "id" : "!!CAKE@definition",
+      "source" : "Cake",
+      "target" : ""
+    },
+    {
+      "id" : "!!FLAKE@definition",
+      "source" : "Flakes",
+      "target" : ""
+    },
+    {
+      "id" : "!!PAD@definition",
+      "source" : "Pad",
+      "target" : ""
+    },
+    {
+      "id" : "!!MEDPAD@definition",
+      "source" : "Medicated Pad",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPATCH@definition",
+      "source" : "Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPATH16@definition",
+      "source" : "16 Hour Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPATH24@definition",
+      "source" : "24 Hour Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPATH2WK@definition",
+      "source" : "Biweekly Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPATH72@definition",
+      "source" : "72 Hour Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "!!TPATHWK@definition",
+      "source" : "Weekly Transdermal Patch",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORCAP@definition",
+      "source" : "Oral Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENTCAP@definition",
+      "source" : "Enteric Coated Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERENTCAP@definition",
+      "source" : "Extended Release Enteric Coated Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERCAP12@definition",
+      "source" : "12 Hour Extended Release Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERCAP24@definition",
+      "source" : "24 Hour Extended Release Capsule",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERECCAP@definition",
+      "source" : "Rationale: Duplicate of code ERENTCAP. Use code ERENTCAP instead.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ORTAB@definition",
+      "source" : "Oral Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!BUCTAB@definition",
+      "source" : "Buccal Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!SRBUCTAB@definition",
+      "source" : "Sustained Release Buccal Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!CAPLET@definition",
+      "source" : "Caplet",
+      "target" : ""
+    },
+    {
+      "id" : "!!CPTAB@definition",
+      "source" : "Coated Particles Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!DRTAB@definition",
+      "source" : "Delayed Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!ECTAB@definition",
+      "source" : "Enteric Coated Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERECTAB@definition",
+      "source" : "Extended Release Enteric Coated Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERTAB12@definition",
+      "source" : "12 Hour Extended Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!ERTAB24@definition",
+      "source" : "24 Hour Extended Release Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!SLTAB@definition",
+      "source" : "Sublingual Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGTAB@definition",
+      "source" : "Vaginal Tablet",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOPPWD@definition",
+      "source" : "Topical Powder",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECPWD@definition",
+      "source" : "Rectal Powder",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGPWD@definition",
+      "source" : "Vaginal Powder",
+      "target" : ""
+    },
+    {
+      "id" : "!!RECSUPP@definition",
+      "source" : "Rectal Suppository",
+      "target" : ""
+    },
+    {
+      "id" : "!!URETHSUPP@definition",
+      "source" : "Urethral suppository",
+      "target" : ""
+    },
+    {
+      "id" : "!!VAGSUPP@definition",
+      "source" : "Vaginal Suppository",
+      "target" : ""
+    },
+    {
+      "id" : "!!MEDSWAB@definition",
+      "source" : "Medicated swab",
+      "target" : ""
+    }]
+  }]
+}

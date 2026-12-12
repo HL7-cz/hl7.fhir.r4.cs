@@ -1,0 +1,69 @@
+{
+  "id" : "CodeSystem-v3-EntityNamePartType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "DEL",
+      "source" : "delimiter",
+      "target" : ""
+    },
+    {
+      "id" : "DEL@definition",
+      "original" : "A delimiter has no meaning other than being literally printed in this name representation.  A delimiter has no implicit leading and trailing white space.",
+      "source" : "A delimiter has no meaning other than being literally printed in this name representation. A delimiter has no implicit leading and trailing white space.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FAM",
+      "source" : "family",
+      "target" : ""
+    },
+    {
+      "id" : "FAM@definition",
+      "source" : "Family name, this is the name that links to the genealogy. In some cultures (e.g. Eritrea) the family name of a son is the first name of his father.",
+      "target" : ""
+    },
+    {
+      "id" : "GIV",
+      "source" : "given",
+      "target" : ""
+    },
+    {
+      "id" : "GIV@definition",
+      "source" : "Given name (don't call it \"first name\" since this given names do not always come first)",
+      "target" : ""
+    },
+    {
+      "id" : "PFX",
+      "source" : "prefix",
+      "target" : ""
+    },
+    {
+      "id" : "PFX@definition",
+      "source" : "A prefix has a strong association to the immediately following name part. A prefix has no implicit trailing white space (it has implicit leading white space though). Note that prefixes can be inverted.",
+      "target" : ""
+    },
+    {
+      "id" : "SFX",
+      "source" : "suffix",
+      "target" : ""
+    },
+    {
+      "id" : "SFX@definition",
+      "original" : "Description:A suffix has a strong association to the immediately preceding name part. A suffix has no implicit leading white space (it has implicit trailing white space though). Suffices cannot be inverted.",
+      "source" : "**Description:**A suffix has a strong association to the immediately preceding name part. A suffix has no implicit leading white space (it has implicit trailing white space though). Suffices cannot be inverted.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!DEL@definition",
+      "source" : "A delimiter has no meaning other than being literally printed in this name representation.  A delimiter has no implicit leading and trailing white space.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SFX@definition",
+      "source" : "Description:A suffix has a strong association to the immediately preceding name part. A suffix has no implicit leading white space (it has implicit trailing white space though). Suffices cannot be inverted.",
+      "target" : ""
+    }]
+  }]
+}

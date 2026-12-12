@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-map-model-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "source",
+      "source" : "Source Structure Definition",
+      "target" : ""
+    },
+    {
+      "id" : "source@definition",
+      "source" : "This structure describes an instance passed to the mapping engine that is used a source of data.",
+      "target" : ""
+    },
+    {
+      "id" : "queried",
+      "source" : "Queried Structure Definition",
+      "target" : ""
+    },
+    {
+      "id" : "queried@definition",
+      "source" : "This structure describes an instance that the mapping engine may ask for that is used a source of data.",
+      "target" : ""
+    },
+    {
+      "id" : "target",
+      "source" : "Target Structure Definition",
+      "target" : ""
+    },
+    {
+      "id" : "target@definition",
+      "source" : "This structure describes an instance passed to the mapping engine that is used a target of data.",
+      "target" : ""
+    },
+    {
+      "id" : "produced",
+      "source" : "Produced Structure Definition",
+      "target" : ""
+    },
+    {
+      "id" : "produced@definition",
+      "source" : "This structure describes an instance that the mapping engine may ask to create that is used a target of data.",
+      "target" : ""
+    }]
+  }]
+}

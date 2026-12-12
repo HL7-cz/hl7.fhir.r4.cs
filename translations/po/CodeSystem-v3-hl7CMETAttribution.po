@@ -1,0 +1,106 @@
+
+# null
+#: contact
+msgid "contact"
+msgstr ""
+
+# null (!!when last translated was: Description: Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number.)
+#: contact@definition
+msgid "**Description:** Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number."
+msgstr "!!"
+
+# null
+#: identified
+msgid "identified"
+msgstr ""
+
+# null (!!when last translated was: Description: This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime.)
+#: identified@definition
+msgid "**Description:** This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime."
+msgstr "!!"
+
+# null
+#: identified-confirmable
+msgid "identified-confirmable"
+msgstr ""
+
+# null (!!when last translated was: Description: This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information.)
+#: identified-confirmable@definition
+msgid "**Description:** This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information."
+msgstr "!!"
+
+# null
+#: identified-informational
+msgid "identified-informational"
+msgstr ""
+
+# null (!!when last translated was: Description: Generally the same information content as "contactable" but using new "informational" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known.)
+#: identified-informational@definition
+msgid "**Description:** Generally the same information content as \"contactable\" but using new \"informational\" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known."
+msgstr "!!"
+
+# null
+#: informational
+msgid "informational"
+msgstr ""
+
+# null (!!when last translated was: Description: Generally the same information content as "contactable", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known.)
+#: informational@definition
+msgid "**Description:** Generally the same information content as \"contactable\", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known."
+msgstr "!!"
+
+# null
+#: minimal
+msgid "minimal"
+msgstr ""
+
+# null (!!when last translated was: Description: Provides more than identified, but not as much as universal. There are not expected to be many of these.)
+#: minimal@definition
+msgid "**Description:** Provides more than identified, but not as much as universal. There are not expected to be many of these."
+msgstr "!!"
+
+# null
+#: universal
+msgid "universal"
+msgstr ""
+
+# null (!!when last translated was: Description: This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints.)
+#: universal@definition
+msgid "**Description:** This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints."
+msgstr "!!"
+
+# null
+#: !!contact@definition
+msgid "Description: Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number."
+msgstr ""
+
+# null
+#: !!identified@definition
+msgid "Description: This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime."
+msgstr ""
+
+# null
+#: !!identified-confirmable@definition
+msgid "Description: This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information."
+msgstr ""
+
+# null
+#: !!identified-informational@definition
+msgid "Description: Generally the same information content as \"contactable\" but using new \"informational\" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known."
+msgstr ""
+
+# null
+#: !!informational@definition
+msgid "Description: Generally the same information content as \"contactable\", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known."
+msgstr ""
+
+# null
+#: !!minimal@definition
+msgid "Description: Provides more than identified, but not as much as universal. There are not expected to be many of these."
+msgstr ""
+
+# null
+#: !!universal@definition
+msgid "Description: This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints."
+msgstr ""
+

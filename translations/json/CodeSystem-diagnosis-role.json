@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-diagnosis-role",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AD",
+      "source" : "Admission diagnosis",
+      "target" : ""
+    },
+    {
+      "id" : "AD@definition",
+      "source" : "The diagnoses documented for administrative purposes as the basis for a hospital or other institutional admission",
+      "target" : null
+    },
+    {
+      "id" : "DD",
+      "source" : "Discharge diagnosis",
+      "target" : ""
+    },
+    {
+      "id" : "DD@definition",
+      "source" : "The diagnoses documented for administrative purposes at the time of hospital or other institutional discharge",
+      "target" : null
+    },
+    {
+      "id" : "CC",
+      "source" : "Chief complaint",
+      "target" : ""
+    },
+    {
+      "id" : "CM",
+      "source" : "Comorbidity diagnosis",
+      "target" : ""
+    },
+    {
+      "id" : "pre-op",
+      "source" : "pre-op diagnosis",
+      "target" : ""
+    },
+    {
+      "id" : "post-op",
+      "source" : "post-op diagnosis",
+      "target" : ""
+    },
+    {
+      "id" : "billing",
+      "source" : "Billing",
+      "target" : ""
+    },
+    {
+      "id" : "billing@definition",
+      "source" : "The diagnosis documented for billing purposes",
+      "target" : null
+    }]
+  }]
+}

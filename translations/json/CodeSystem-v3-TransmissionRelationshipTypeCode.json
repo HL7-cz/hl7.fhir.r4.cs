@@ -1,0 +1,23 @@
+{
+  "id" : "CodeSystem-v3-TransmissionRelationshipTypeCode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SEQL",
+      "source" : "sequence",
+      "target" : ""
+    },
+    {
+      "id" : "SEQL@definition",
+      "original" : "Description:A transmission relationship indicating that the source transmission follows the target transmission.",
+      "source" : "**Description:**A transmission relationship indicating that the source transmission follows the target transmission.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!SEQL@definition",
+      "source" : "Description:A transmission relationship indicating that the source transmission follows the target transmission.",
+      "target" : ""
+    }]
+  }]
+}

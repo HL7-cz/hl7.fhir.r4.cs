@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-medicationrequest-intent",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "proposal",
+      "source" : "Proposal",
+      "target" : ""
+    },
+    {
+      "id" : "proposal@definition",
+      "source" : "The request is a suggestion made by someone/something that doesn't have an intention to ensure it occurs and without providing an authorization to act",
+      "target" : ""
+    },
+    {
+      "id" : "plan",
+      "source" : "Plan",
+      "target" : ""
+    },
+    {
+      "id" : "plan@definition",
+      "source" : "The request represents an intention to ensure something occurs without providing an authorization for others to act.",
+      "target" : ""
+    },
+    {
+      "id" : "order",
+      "source" : "Order",
+      "target" : ""
+    },
+    {
+      "id" : "order@definition",
+      "source" : "The request represents a request/demand and authorization for action",
+      "target" : ""
+    },
+    {
+      "id" : "original-order",
+      "source" : "Original Order",
+      "target" : ""
+    },
+    {
+      "id" : "original-order@definition",
+      "source" : "The request represents the original authorization for the medication request.",
+      "target" : ""
+    },
+    {
+      "id" : "reflex-order",
+      "source" : "Reflex Order",
+      "target" : ""
+    },
+    {
+      "id" : "reflex-order@definition",
+      "source" : "The request represents an automatically generated supplemental authorization for action based on a parent authorization together with initial results of the action taken against that parent authorization..",
+      "target" : ""
+    },
+    {
+      "id" : "filler-order",
+      "source" : "Filler Order",
+      "target" : ""
+    },
+    {
+      "id" : "filler-order@definition",
+      "source" : "The request represents the view of an authorization instantiated by a fulfilling system representing the details of the fulfiller's intention to act upon a submitted order.",
+      "target" : ""
+    },
+    {
+      "id" : "instance-order",
+      "source" : "Instance Order",
+      "target" : ""
+    },
+    {
+      "id" : "instance-order@definition",
+      "source" : "The request represents an instance for the particular order, for example a medication administration record.",
+      "target" : ""
+    },
+    {
+      "id" : "option",
+      "source" : "Option",
+      "target" : ""
+    },
+    {
+      "id" : "option@definition",
+      "source" : "The request represents a component or option for a RequestGroup that establishes timing, conditionality and/or  other constraints among a set of requests.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,83 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _Extensibility
+msgctxt "_Extensibility"
+msgid "Extensibility"
+msgstr ""
+
+#: _Extensibility@definition
+msgctxt "_Extensibility@definition"
+msgid "The extensibility of coding determines whether or not extensions are allowed in the domain of a coded attribute."
+msgstr ""
+
+#: CNE
+msgctxt "CNE"
+msgid "Coded No Extensions"
+msgstr ""
+
+#: CNE@definition
+msgctxt "CNE@definition"
+msgid "The coded attribute allows only concepts from the defined value set. No extensions are allowed."
+msgstr ""
+
+#: CWE
+msgctxt "CWE"
+msgid "Coded With Extensions"
+msgstr ""
+
+#: CWE@definition
+msgctxt "CWE@definition"
+msgid "The coded attribute allows local codes or user entered text to be sent when the concept that the user would like to express is not a member of the defined value set. If the concept that the user wants to express is represented by a code in the standard value set, the standard code must be sent. The local code can be sent in addition to the standard code if desired. Only if the concept that the user wants to express is NOT represented by a standard code, can a solitary local code be sent."
+msgstr ""
+
+#: _RealmOfUse
+msgctxt "_RealmOfUse"
+msgid "RealmOfUse"
+msgstr ""
+
+#: _RealmOfUse@definition
+msgctxt "_RealmOfUse@definition"
+msgid "The jurisdiction or realm within which the domain will be used. A realm might be a country, a group of countries, a region of the world, or an organization."
+msgstr ""
+
+#: Canada
+msgctxt "Canada"
+msgid "Canada"
+msgstr ""
+
+#: NorthAmerica
+msgctxt "NorthAmerica"
+msgid "North America"
+msgstr ""
+
+#: USA
+msgctxt "USA"
+msgid "United States"
+msgstr ""
+
+#: UV
+msgctxt "UV"
+msgid "Universal"
+msgstr ""
+
+#: UV@definition
+msgctxt "UV@definition"
+msgid "The root or universal HL7 jurisdiction or realm from which all subsequent specializations are derived."
+msgstr ""
+
+#: U
+msgctxt "U"
+msgid "Universal"
+msgstr ""
+
+#: U@definition
+msgctxt "U@definition"
+msgid "The root or universal HL7 jurisdiction or realm from which all subsequent specializations are derived."
+msgstr ""

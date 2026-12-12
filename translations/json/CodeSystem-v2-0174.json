@@ -1,0 +1,82 @@
+{
+  "id" : "CodeSystem-v2-0174",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "P",
+      "source" : "Profile or battery consisting of many independent atomic observations (e.g., SMA12, electrolytes), usually done at one instrument on one specimen",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Profile or battery consisting of many independent atomic observations (e.g., SMA12, electrolytes), usually done at one instrument on one specimen",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Functional procedure that may consist of one or more interrelated measures (e.g., glucose tolerance test, creatinine clearance), usually done at different times and/or on different specimens",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Functional procedure that may consist of one or more interrelated measures (e.g., glucose tolerance test, creatinine clearance), usually done at different times and/or on different specimens",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Atomic service/test/observation (test code or treatment code)",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Atomic service/test/observation (test code or treatment code)",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "Superset-a set of batteries or procedures ordered under a single code unit but processed as separate batteries (e.g., routines = CBC, UA, electrolytes)<p>This set indicates that the code being described is used to order multiple service/test/observation b",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Superset—a set of batteries or procedures ordered under a single code unit but processed as separate batteries (e.g., routines = CBC, UA, electrolytes)\r\nThis set indicates that the code being described is used to order multiple service/test/observation batteries.  For example, a client who routinely orders a CBC, a differential, and a thyroxine as an outpatient profile might use a single, special code to order all three test batteries, instead of having to submit three separate order codes.",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Single observation calculated via a rule or formula from other independent observations (e.g., Alveolar-arterial ratio, cardiac output)",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Single observation calculated via a rule or formula from other independent observations (e.g., Alveolar-arterial ratio, cardiac output)",
+      "target" : null
+    },
+    {
+      "id" : "!!A@codesystem-concept-comments",
+      "source" : "can be associated with one or more OM4 (specimen) segments\\r\\na single direct observation and would usually be associated with an OM2 and/or OM3 segments",
+      "target" : ""
+    },
+    {
+      "id" : "!!C@codesystem-concept-comments",
+      "source" : "can be associated with one or more OM4 (specimen) segments\\r\\na derived quantity and would usually be associated with an OM6 segment",
+      "target" : ""
+    },
+    {
+      "id" : "!!F@codesystem-concept-comments",
+      "source" : "can be associated with one or more OM4 (specimen) segments\\r\\nSee comment for value S",
+      "target" : ""
+    },
+    {
+      "id" : "!!P@codesystem-concept-comments",
+      "source" : "can be associated with one or more OM4 (specimen) segments\\r\\nSee comment for value S",
+      "target" : ""
+    },
+    {
+      "id" : "!!S@codesystem-concept-comments",
+      "source" : "can be associated with one or more OM4 (specimen) segments\\r\\nCodes P, F, and S identify sets (batteries) and should be associated with an OM5 segment that defines the list of elements.  The definitions for the contained elements would have to be sent in other independent OMx segments, one for each contained element.  In the ASTM context, most text reports – such as discharge summaries, admission H&Ps, and chest X-ray reports – are considered as sets, in which each section of the report (e.g., description, impression, and recommendation of an X-ray report) is considered a separate observation",
+      "target" : ""
+    }]
+  }]
+}

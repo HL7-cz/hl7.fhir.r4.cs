@@ -1,0 +1,144 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-item-type" original="Resource CodeSystem-item-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-item-type" resname="group">
+        <source>Group</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="group@definition">
+        <source>An item with no direct answer but should have at least one child item.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="display">
+        <source>Display</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="display@definition">
+        <source>Text for display that will not capture an answer or have child items.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="question">
+        <source>Question</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="question@definition">
+        <source>An item that defines a specific answer to be captured, and which may have child items. (the answer provided in the QuestionnaireResponse should be of the defined datatype).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="boolean">
+        <source>Boolean</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="boolean@definition">
+        <source>Question with a yes/no answer (valueBoolean).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="decimal">
+        <source>Decimal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="decimal@definition">
+        <source>Question with is a real number answer (valueDecimal).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="integer">
+        <source>Integer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="integer@definition">
+        <source>Question with an integer answer (valueInteger).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="date">
+        <source>Date</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="date@definition">
+        <source>Question with a date answer (valueDate).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="dateTime">
+        <source>Date Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="dateTime@definition">
+        <source>Question with a date and time answer (valueDateTime).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="time">
+        <source>Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="time@definition">
+        <source>Question with a time (hour:minute:second) answer independent of date. (valueTime).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="string">
+        <source>String</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="string@definition">
+        <source>Question with a short (few words to short sentence) free-text entry answer (valueString).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="text">
+        <source>Text</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="text@definition">
+        <source>Question with a long (potentially multi-paragraph) free-text entry answer (valueString).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="url">
+        <source>Url</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="url@definition">
+        <source>Question with a URL (website, FTP site, etc.) answer (valueUri).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="choice">
+        <source>Choice</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="choice@definition">
+        <source>Question with a Coding drawn from a list of possible answers (specified in either the answerOption property, or via the valueset referenced in the answerValueSet property) as an answer (valueCoding).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="open-choice">
+        <source>Open Choice</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="open-choice@definition">
+        <source>Answer is a Coding drawn from a list of possible answers (as with the choice type) or a free-text entry in a string (valueCoding or valueString).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="attachment">
+        <source>Attachment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="attachment@definition">
+        <source>Question with binary content such as an image, PDF, etc. as an answer (valueAttachment).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="reference">
+        <source>Reference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="reference@definition">
+        <source>Question with a reference to another resource (practitioner, organization, etc.) as an answer (valueReference).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="quantity">
+        <source>Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-item-type" resname="quantity@definition">
+        <source>Question with a combination of a numeric value and unit, potentially with a comparator (&lt;, &gt;, etc.) as an answer. (valueQuantity) There is an extension 'http://hl7.org/fhir/StructureDefinition/questionnaire-unit' that can be used to define what unit should be captured (or the unit that has a ucum conversion from the provided unit).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

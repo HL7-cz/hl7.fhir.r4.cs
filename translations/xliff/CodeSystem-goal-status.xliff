@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-goal-status" original="Resource CodeSystem-goal-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-goal-status" resname="proposed">
+        <source>Proposed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="proposed@definition">
+        <source>A goal is proposed for this patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="planned">
+        <source>Planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="planned@definition">
+        <source>A goal is planned for this patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="accepted">
+        <source>Accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="accepted@definition">
+        <source>A proposed goal was accepted or acknowledged.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="active@definition">
+        <source>The goal is being sought actively.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="on-hold@definition">
+        <source>The goal remains a long term objective but is no longer being actively pursued for a temporary period of time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="completed@definition">
+        <source>The goal is no longer being sought.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="cancelled@definition">
+        <source>The goal has been abandoned.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="entered-in-error@definition">
+        <source>The goal was entered in error and voided.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="rejected">
+        <source>Rejected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-status" resname="rejected@definition">
+        <source>A proposed goal was rejected.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

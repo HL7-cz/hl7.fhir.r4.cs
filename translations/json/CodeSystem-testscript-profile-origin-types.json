@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-testscript-profile-origin-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "FHIR-Client",
+      "source" : "FHIR Client",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-Client@definition",
+      "source" : "General FHIR client used to initiate operations against a FHIR server.",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormFiller",
+      "source" : "FHIR SDC FormFiller",
+      "target" : ""
+    },
+    {
+      "id" : "FHIR-SDC-FormFiller@definition",
+      "source" : "A FHIR client acting as a Structured Data Capture Form Filler.",
+      "target" : ""
+    }]
+  }]
+}

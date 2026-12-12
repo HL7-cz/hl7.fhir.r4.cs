@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-provenance-agent-role" original="Resource CodeSystem-provenance-agent-role" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="enterer">
+        <source>Enterer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="enterer@definition">
+        <source>A person entering the data into the originating system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="performer">
+        <source>Performer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="performer@definition">
+        <source>A person, animal, organization or device that who actually and principally carries out the activity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="author">
+        <source>Author</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="author@definition">
+        <source>A party that originates the resource and therefore has responsibility for the information given in the resource and ownership of this resource</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="verifier">
+        <source>Verifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="verifier@definition">
+        <source>A person who verifies the correctness and appropriateness of activity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="legal">
+        <source>Legal Authenticator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="legal@definition">
+        <source>The person authenticated the content and accepted legal responsibility for its content</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="attester">
+        <source>Attester</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="attester@definition">
+        <source>A verifier who attests to the accuracy of the resource</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="informant">
+        <source>Informant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="informant@definition">
+        <source>A person who reported information that contributed to the resource</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="custodian">
+        <source>Custodian</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="custodian@definition">
+        <source>The entity that is accountable for maintaining a true an accurate copy of the original record</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="assembler">
+        <source>Assembler</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="assembler@definition">
+        <source>A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="composer">
+        <source>Composer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-role" resname="composer@definition">
+        <source>A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

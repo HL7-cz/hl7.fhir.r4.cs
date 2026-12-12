@@ -1,0 +1,1676 @@
+{
+  "id" : "CodeSystem-v3-EntityCode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_MaterialEntityAdditive",
+      "source" : "_MaterialEntityAdditive",
+      "target" : null
+    },
+    {
+      "id" : "_MaterialEntityClassType",
+      "source" : "MaterialEntityClassType",
+      "target" : ""
+    },
+    {
+      "id" : "_MaterialEntityClassType@definition",
+      "source" : "Types of Material for EntityClass \"MAT\"",
+      "target" : ""
+    },
+    {
+      "id" : "_NonDrugAgentEntity",
+      "source" : "NonDrugAgentEntity",
+      "target" : ""
+    },
+    {
+      "id" : "_NonDrugAgentEntity@definition",
+      "original" : "Indicates types of allergy and intolerance agents which are non-drugs.  (E.g. foods, latex, etc.)",
+      "source" : "Indicates types of allergy and intolerance agents which are non-drugs. (E.g. foods, latex, etc.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "_OrganizationEntityType",
+      "source" : "OrganizationEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_OrganizationEntityType@definition",
+      "source" : "Further classifies entities of classCode ORG.",
+      "target" : ""
+    },
+    {
+      "id" : "_PlaceEntityType",
+      "source" : "PlaceEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_PlaceEntityType@definition",
+      "source" : "Types of places for EntityClass \"PLC\"",
+      "target" : ""
+    },
+    {
+      "id" : "_ResourceGroupEntityType",
+      "source" : "ResourceGroupEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_ResourceGroupEntityType@definition",
+      "original" : "Codes to characterize a Resource Group using categories that typify its membership and/or function\\r\\n\\n                        .\\r\\n\\n                        \\n                           Example: PractitionerGroup",
+      "source" : "Codes to characterize a Resource Group using categories that typify its membership and/or function\r\n\r\n.\r\n\r\n*Example:* PractitionerGroup",
+      "target" : "!!"
+    },
+    {
+      "id" : "_NonPersonLivingSubjectEntityType",
+      "source" : "NonPersonLivingSubjectEntityType",
+      "target" : null
+    },
+    {
+      "id" : "_NonPersonLivingSubjectEntityType@definition",
+      "source" : "**Description:**Types of NonPersonLivingSubjects for the EntityClass 'NLIV'",
+      "target" : null
+    },
+    {
+      "id" : "LINE",
+      "source" : "Line",
+      "target" : ""
+    },
+    {
+      "id" : "LINE@definition",
+      "source" : "A hollow tube used to administer a substance into a vein, artery or body cavity",
+      "target" : ""
+    },
+    {
+      "id" : "_InjectionMedicalDevice",
+      "source" : "InjectionMedicalDevice",
+      "target" : ""
+    },
+    {
+      "id" : "_InjectionMedicalDevice@definition",
+      "source" : "A device intended to administer liquid into a subject via a",
+      "target" : ""
+    },
+    {
+      "id" : "APLCTR",
+      "source" : "Applicator",
+      "target" : ""
+    },
+    {
+      "id" : "APLCTR@definition",
+      "source" : "A device used to apply a liquid or powder to a surface.",
+      "target" : ""
+    },
+    {
+      "id" : "INH",
+      "source" : "Inhaler",
+      "target" : ""
+    },
+    {
+      "id" : "INH@definition",
+      "source" : "A small device used for inhaling medicine in the form of a vapour or gas in order to ease a respiratory condition such as asthma or to relieve nasal congestion.",
+      "target" : ""
+    },
+    {
+      "id" : "PMP",
+      "source" : "Pump",
+      "target" : ""
+    },
+    {
+      "id" : "PMP@definition",
+      "source" : "A device that is used to raise, compress, or transfer liquids or gases and is operated by a piston or similar mechanism.",
+      "target" : ""
+    },
+    {
+      "id" : "_ActiveIngredientDrugEntityType",
+      "source" : "ActiveIngredientDrugEntityType",
+      "target" : null
+    },
+    {
+      "id" : "_ActiveIngredientDrugEntityType@definition",
+      "source" : "Any substance which, when combined with other ingredients, delivers all or part of the therapeutic benefit associated with a medication.",
+      "target" : null
+    },
+    {
+      "id" : "_ManufacturedDrug",
+      "source" : "ManufacturedDrug",
+      "target" : null
+    },
+    {
+      "id" : "_ManufacturedDrug@definition",
+      "source" : "Identifies a drug or the use of a drug as produced by a specific manufacturer",
+      "target" : null
+    },
+    {
+      "id" : "PKG",
+      "source" : "Package",
+      "target" : ""
+    },
+    {
+      "id" : "PKG@definition",
+      "source" : "A material intended to hold other materials for purposes of storage or transportation",
+      "target" : ""
+    },
+    {
+      "id" : "_ClinicalDrug",
+      "source" : "ClinicalDrug",
+      "target" : ""
+    },
+    {
+      "id" : "_ClinicalDrug@definition",
+      "source" : "Any substance or mixture of substances manufactured, sold or represented for use in: (a) the diagnosis, treatment, mitigation or prevention of a disease, disorder, abnormal physical state, or its symptoms, in human beings or animals; (b) restoring, correcting or modifying organic functions in human beings or animals.",
+      "target" : ""
+    },
+    {
+      "id" : "AMP",
+      "source" : "Ampule",
+      "target" : ""
+    },
+    {
+      "id" : "AMP@definition",
+      "source" : "A small sealed glass container that holds a measured amount of a medicinal substance.",
+      "target" : ""
+    },
+    {
+      "id" : "MINIM",
+      "source" : "Minim",
+      "target" : ""
+    },
+    {
+      "id" : "MINIM@definition",
+      "original" : "Individually dosed ophthalmic solution.  One time eye dropper dispenser.",
+      "source" : "Individually dosed ophthalmic solution. One time eye dropper dispenser.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NEBAMP",
+      "source" : "Nebuamp",
+      "target" : ""
+    },
+    {
+      "id" : "NEBAMP@definition",
+      "source" : "Individually dosed inhalation solution.",
+      "target" : ""
+    },
+    {
+      "id" : "OVUL",
+      "source" : "Ovule",
+      "target" : ""
+    },
+    {
+      "id" : "OVUL@definition",
+      "source" : "A container either glass or plastic and a narrow neck, for storing liquid.",
+      "target" : ""
+    },
+    {
+      "id" : "AINJ",
+      "source" : "AutoInjector",
+      "target" : ""
+    },
+    {
+      "id" : "AINJ@definition",
+      "source" : "Automatically injects medication.",
+      "target" : ""
+    },
+    {
+      "id" : "PEN",
+      "source" : "Pen",
+      "target" : ""
+    },
+    {
+      "id" : "PEN@definition",
+      "original" : "A device which can contain a cartridge for injection purposes.  Eg. Insulin pen.",
+      "source" : "A device which can contain a cartridge for injection purposes. Eg. Insulin pen.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SYR",
+      "source" : "Syringe",
+      "target" : ""
+    },
+    {
+      "id" : "SYR@definition",
+      "source" : "A barrel with a plunger.",
+      "target" : ""
+    },
+    {
+      "id" : "_ContainerEntityType",
+      "source" : "ContainerEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_ContainerEntityType@definition",
+      "source" : "Material intended to hold another material for purpose of storage or transport.",
+      "target" : ""
+    },
+    {
+      "id" : "_MedicalDevice",
+      "source" : "MedicalDevice",
+      "target" : ""
+    },
+    {
+      "id" : "_MedicalDevice@definition",
+      "original" : "A device with direct or indirect therapeutic purpose.  Values for EntityCode when EntityClass = \"DEV\"",
+      "source" : "A device with direct or indirect therapeutic purpose. Values for EntityCode when EntityClass = \"DEV\"",
+      "target" : "!!"
+    },
+    {
+      "id" : "_SpecimenAdditiveEntity",
+      "source" : "SpecimenAdditiveEntity",
+      "target" : ""
+    },
+    {
+      "id" : "_SpecimenAdditiveEntity@definition",
+      "source" : "Set of codes related to specimen additives",
+      "target" : ""
+    },
+    {
+      "id" : "BLDPRD",
+      "source" : "Blood Product",
+      "target" : ""
+    },
+    {
+      "id" : "BLDPRD@definition",
+      "source" : "A manufactured product that is produced from the raw blood oi a donor with the intention of using it in a recipient transfusion.",
+      "target" : ""
+    },
+    {
+      "id" : "VCCNE",
+      "source" : "Vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "VCCNE@definition",
+      "source" : "A Type of medicine that creates an immune protection without the recipient experiencing the disease.",
+      "target" : ""
+    },
+    {
+      "id" : "_DeviceGenericType",
+      "source" : "Device Generic Type",
+      "target" : null
+    },
+    {
+      "id" : "_DeviceGenericType@definition",
+      "source" : "Includes the set of codes used to identify a device that may be referred to in an ICSR report. Example code set reference is the FDA Center for Devices and Radiological Health product code list.\r\n\r\nExample product codes include: FOZ = Catheter, Intravascular, Therapeutic, short-term less than 30 days, MOP = Rotator, Prosthetic Heart Valve.",
+      "target" : null
+    },
+    {
+      "id" : "_DrugEntity",
+      "source" : "DrugEntity",
+      "target" : ""
+    },
+    {
+      "id" : "_DrugEntity@definition",
+      "source" : "A substance whose therapeutic effect is produced by chemical action within the body.",
+      "target" : ""
+    },
+    {
+      "id" : "_ExposureAgentEntityType",
+      "source" : "ExposureAgentEntityType",
+      "target" : null
+    },
+    {
+      "id" : "_ExposureAgentEntityType@definition",
+      "source" : "Indicates the material to which the patient was exposed which is believed to be related to the adverse reaction",
+      "target" : null
+    },
+    {
+      "id" : "_x_BillableProduct",
+      "source" : "x_BillableProduct",
+      "target" : null
+    },
+    {
+      "id" : "_x_BillableProduct@definition",
+      "source" : "**Description:**The billable codes selected for Clinical Product Invoices. Steward is Financial Management.",
+      "target" : null
+    },
+    {
+      "id" : "_AccessMedicalDevice",
+      "source" : "AccessMedicalDevice",
+      "target" : ""
+    },
+    {
+      "id" : "_AccessMedicalDevice@definition",
+      "source" : "A device used to allow access to a part of a body",
+      "target" : ""
+    },
+    {
+      "id" : "_AdministrationMedicalDevice",
+      "source" : "AdministrationMedicalDevice",
+      "target" : ""
+    },
+    {
+      "id" : "_AdministrationMedicalDevice@definition",
+      "source" : "A device intended to administer a substance to a subject",
+      "target" : ""
+    },
+    {
+      "id" : "BOT",
+      "source" : "Bottle",
+      "target" : ""
+    },
+    {
+      "id" : "BOT@definition",
+      "source" : "A container, typically rounded, either glass or plastic with a narrow neck and capable of storing liquid.",
+      "target" : ""
+    },
+    {
+      "id" : "BOX",
+      "source" : "Box",
+      "target" : ""
+    },
+    {
+      "id" : "BOX@definition",
+      "source" : "A 6-sided container commonly made from paper or cardboard used for solid forms.",
+      "target" : ""
+    },
+    {
+      "id" : "CAN",
+      "source" : "Can",
+      "target" : ""
+    },
+    {
+      "id" : "CAN@definition",
+      "source" : "A metal container in which a material is hermetically sealed to enable storage over long periods.",
+      "target" : ""
+    },
+    {
+      "id" : "CART",
+      "source" : "Cartridge",
+      "target" : ""
+    },
+    {
+      "id" : "CART@definition",
+      "source" : "A sealed container of liquid or powder intended to be loaded into a device.",
+      "target" : ""
+    },
+    {
+      "id" : "CNSTR",
+      "source" : "Canister",
+      "target" : ""
+    },
+    {
+      "id" : "CNSTR@definition",
+      "source" : "A pressurized metal container holding a substance released as a spray or aerosol.",
+      "target" : ""
+    },
+    {
+      "id" : "JAR",
+      "source" : "Jar",
+      "target" : ""
+    },
+    {
+      "id" : "JAR@definition",
+      "original" : "A container of glass, earthenware, plastic, etc.  Top of the container has a diameter of similar size to the diameter of the container as a whole",
+      "source" : "A container of glass, earthenware, plastic, etc. Top of the container has a diameter of similar size to the diameter of the container as a whole",
+      "target" : "!!"
+    },
+    {
+      "id" : "JUG",
+      "source" : "Jug",
+      "target" : ""
+    },
+    {
+      "id" : "JUG@definition",
+      "original" : "A deep vessel  for holding liquids, with a handle and often with a spout or lip shape for pouring.",
+      "source" : "A deep vessel for holding liquids, with a handle and often with a spout or lip shape for pouring.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TIN",
+      "source" : "Tin",
+      "target" : ""
+    },
+    {
+      "id" : "TIN@definition",
+      "source" : "A lidded container made of thin sheet metal.",
+      "target" : ""
+    },
+    {
+      "id" : "TUB",
+      "source" : "Tub",
+      "target" : ""
+    },
+    {
+      "id" : "TUB@definition",
+      "source" : "An open flat bottomed round container.",
+      "target" : ""
+    },
+    {
+      "id" : "TUBE",
+      "source" : "Tube",
+      "target" : ""
+    },
+    {
+      "id" : "TUBE@definition",
+      "original" : "A long hollow rigid or flexible cylinder.  Material is extruded by squeezing the container.",
+      "source" : "A long hollow rigid or flexible cylinder. Material is extruded by squeezing the container.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VIAL",
+      "source" : "Vial",
+      "target" : ""
+    },
+    {
+      "id" : "VIAL@definition",
+      "source" : "A small cylindrical glass for holding liquid medicines.",
+      "target" : ""
+    },
+    {
+      "id" : "NDA01",
+      "source" : "egg",
+      "target" : ""
+    },
+    {
+      "id" : "NDA02",
+      "source" : "fish",
+      "target" : ""
+    },
+    {
+      "id" : "NDA03",
+      "source" : "lactose",
+      "target" : ""
+    },
+    {
+      "id" : "NDA04",
+      "source" : "peanut",
+      "target" : ""
+    },
+    {
+      "id" : "NDA05",
+      "source" : "soy",
+      "target" : ""
+    },
+    {
+      "id" : "NDA06",
+      "source" : "sulfites",
+      "target" : ""
+    },
+    {
+      "id" : "NDA07",
+      "source" : "wheat or gluten",
+      "target" : ""
+    },
+    {
+      "id" : "NDA08",
+      "source" : "isocyanates",
+      "target" : ""
+    },
+    {
+      "id" : "NDA09",
+      "source" : "solvents",
+      "target" : ""
+    },
+    {
+      "id" : "NDA10",
+      "source" : "oils",
+      "target" : ""
+    },
+    {
+      "id" : "NDA11",
+      "source" : "venoms",
+      "target" : ""
+    },
+    {
+      "id" : "NDA12",
+      "source" : "latex",
+      "target" : ""
+    },
+    {
+      "id" : "NDA13",
+      "source" : "shellfish",
+      "target" : ""
+    },
+    {
+      "id" : "NDA14",
+      "source" : "strawberries",
+      "target" : ""
+    },
+    {
+      "id" : "NDA15",
+      "source" : "tomatoes",
+      "target" : ""
+    },
+    {
+      "id" : "NDA16",
+      "source" : "dust",
+      "target" : ""
+    },
+    {
+      "id" : "NDA17",
+      "source" : "dust mites",
+      "target" : ""
+    },
+    {
+      "id" : "BAG",
+      "source" : "Bag",
+      "target" : ""
+    },
+    {
+      "id" : "BAG@definition",
+      "source" : "A pouched or pendulous container.",
+      "target" : ""
+    },
+    {
+      "id" : "PACKT",
+      "source" : "Packet",
+      "target" : ""
+    },
+    {
+      "id" : "PACKT@definition",
+      "source" : "A paper",
+      "target" : ""
+    },
+    {
+      "id" : "PCH",
+      "source" : "Pouch",
+      "target" : ""
+    },
+    {
+      "id" : "PCH@definition",
+      "source" : "A small bag or container made of a soft material.",
+      "target" : ""
+    },
+    {
+      "id" : "SACH",
+      "source" : "Sachet",
+      "target" : ""
+    },
+    {
+      "id" : "SACH@definition",
+      "source" : "A small bag or packet containing a small portion of a substance.",
+      "target" : ""
+    },
+    {
+      "id" : "HHOLD",
+      "source" : "household",
+      "target" : ""
+    },
+    {
+      "id" : "HHOLD@definition",
+      "source" : "The group of persons who occupy a single housing unit.",
+      "target" : ""
+    },
+    {
+      "id" : "NAT",
+      "source" : "NationEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "NAT@definition",
+      "original" : "Codes identifying nation states.  Allows for finer grained specification of Entity with classcode <= NAT\\r\\n\\n                        \\n                           Example:ISO3166 country codes.",
+      "source" : "Codes identifying nation states. Allows for finer grained specification of Entity with classcode <= NAT\r\n\r\n*Example:*ISO3166 country codes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RELIG",
+      "source" : "religious institution",
+      "target" : ""
+    },
+    {
+      "id" : "RELIG@definition",
+      "source" : "An organization that provides religious rites of worship.",
+      "target" : ""
+    },
+    {
+      "id" : "_IndividualCaseSafetyReportSenderType",
+      "source" : "Individual Case Safety Report Sender Type",
+      "target" : null
+    },
+    {
+      "id" : "_IndividualCaseSafetyReportSenderType@definition",
+      "source" : "A code that is used to indicate the type of organization which is originating and sending the ICSR. The current code example reference is from the International Conference on Harmonisation (ICH) Expert Workgroup guideline on Clinical Safety Data Management: Data Elements for Transmission of Individual Case Safety Reports.\r\n\r\nExample concepts are: Pharmaceutical Company, Regulatory Authority, Health Professional, Regional Pharmacovigilence Center, World Health Organization Collaborating Center for International Drug Monitoring.",
+      "target" : null
+    },
+    {
+      "id" : "BED",
+      "source" : "Bed Location",
+      "target" : ""
+    },
+    {
+      "id" : "BED@definition",
+      "source" : "The location of a bed",
+      "target" : ""
+    },
+    {
+      "id" : "BLDG",
+      "source" : "Building Location",
+      "target" : ""
+    },
+    {
+      "id" : "BLDG@definition",
+      "source" : "The location of a building",
+      "target" : ""
+    },
+    {
+      "id" : "FLOOR",
+      "source" : "Floor Location",
+      "target" : ""
+    },
+    {
+      "id" : "FLOOR@definition",
+      "source" : "The location of a floor of a building",
+      "target" : ""
+    },
+    {
+      "id" : "ROOM",
+      "source" : "Room Location",
+      "target" : ""
+    },
+    {
+      "id" : "ROOM@definition",
+      "source" : "The location of a room",
+      "target" : ""
+    },
+    {
+      "id" : "WING",
+      "source" : "Wing Location",
+      "target" : ""
+    },
+    {
+      "id" : "WING@definition",
+      "original" : "The location of a wing of a building (e.g. East Wing).  The same room number for the same floor number can be distinguished by wing number in some situations",
+      "source" : "The location of a wing of a building (e.g. East Wing). The same room number for the same floor number can be distinguished by wing number in some situations",
+      "target" : "!!"
+    },
+    {
+      "id" : "PRAC",
+      "source" : "PractitionerGroup",
+      "target" : ""
+    },
+    {
+      "id" : "_IndividualPackageEntityType",
+      "source" : "IndividualPackageEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_IndividualPackageEntityType@definition",
+      "source" : "Container intended to contain sufficient material for only one use.",
+      "target" : ""
+    },
+    {
+      "id" : "_MultiUseContainerEntityType",
+      "source" : "MultiUseContainerEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_MultiUseContainerEntityType@definition",
+      "original" : "A container intended to contain sufficient material for more than one use.  (I.e. Material is intended to be removed from the container at more than one discrete time period.)",
+      "source" : "A container intended to contain sufficient material for more than one use. (I.e. Material is intended to be removed from the container at more than one discrete time period.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "BLSTRPK",
+      "source" : "Blister Pack",
+      "target" : ""
+    },
+    {
+      "id" : "BLSTRPK@definition",
+      "original" : "A bubblepack.  Medications sealed individually, separated into doses.",
+      "source" : "A bubblepack. Medications sealed individually, separated into doses.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACDA",
+      "source" : "ACD Solution A",
+      "target" : ""
+    },
+    {
+      "id" : "ACDA@definition",
+      "source" : "ACD Solution A of trisodium citrate, 22.0g/L; citric acid, 8.0 g/L; and dextrose 24.5 g/L. Used in Blood banking and histocompatibilty testing",
+      "target" : ""
+    },
+    {
+      "id" : "ACDB",
+      "source" : "ACD Solution B",
+      "target" : ""
+    },
+    {
+      "id" : "ACDB@definition",
+      "source" : "ACD Solution B of trisodium citrate, 13.2g/L; citric acid, 4.8 g/L; and dextrose 14.7 g/L. Used in Blood banking and histocompatibilty testing.",
+      "target" : ""
+    },
+    {
+      "id" : "ACET",
+      "source" : "Acetic Acid",
+      "target" : ""
+    },
+    {
+      "id" : "ACET@definition",
+      "original" : "50% V/V acetic acid in water.  Used as  a urine preservative",
+      "source" : "50% V/V acetic acid in water. Used as a urine preservative",
+      "target" : "!!"
+    },
+    {
+      "id" : "AMIES",
+      "source" : "Amies transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "AMIES@definition",
+      "source" : "Sodium Chloride 3.0g, Potassium Chloride 0.2g, Calcium Chloride 0.1g, Magnesium Chloride 0.1g, Monopotassium Phosphate 0.2g, Disodium Phosphate 1.15g, Sodium Thiogly collate 1.0g, Distilled Water 1 liter",
+      "target" : ""
+    },
+    {
+      "id" : "BACTM",
+      "source" : "Bacterial Transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "BACTM@definition",
+      "source" : "Any medium used to maintain bacterial viability (e.g. Stuart's, Cary-Blair, Amies)",
+      "target" : ""
+    },
+    {
+      "id" : "BF10",
+      "source" : "Buffered 10% formalin",
+      "target" : ""
+    },
+    {
+      "id" : "BF10@definition",
+      "source" : "Formaldehyde 4% w/v; methyl alcohol 1% w/v; phosphate buffering salts. Tissue preservative",
+      "target" : ""
+    },
+    {
+      "id" : "BOR",
+      "source" : "Boric Acid",
+      "target" : ""
+    },
+    {
+      "id" : "BOR@definition",
+      "source" : "Powdered boric acid (usually 10 g) added to 24-hour urine collections as a preservative.",
+      "target" : ""
+    },
+    {
+      "id" : "BOUIN",
+      "source" : "Bouin's solution",
+      "target" : ""
+    },
+    {
+      "id" : "BOUIN@definition",
+      "source" : "Picric acid, saturated aqueous solution (750.0 ml), 37-40% formalin (250.0 ml), glacial acetic acid (50.0 ml). Tissue preservative.",
+      "target" : ""
+    },
+    {
+      "id" : "BSKM",
+      "source" : "Buffered skim milk",
+      "target" : ""
+    },
+    {
+      "id" : "BSKM@definition",
+      "original" : "50% skim milk in 0.01 M phosphate-buffered saline.  Maintain virus viability",
+      "source" : "50% skim milk in 0.01 M phosphate-buffered saline. Maintain virus viability",
+      "target" : "!!"
+    },
+    {
+      "id" : "C32",
+      "source" : "3.2% Citrate",
+      "target" : ""
+    },
+    {
+      "id" : "C32@definition",
+      "original" : "A 3.2% solution of Sodium Citrate in water.  Used as a blood preservative",
+      "source" : "A 3.2% solution of Sodium Citrate in water. Used as a blood preservative",
+      "target" : "!!"
+    },
+    {
+      "id" : "C38",
+      "source" : "3.8% Citrate",
+      "target" : ""
+    },
+    {
+      "id" : "C38@definition",
+      "source" : "A 3.8% solution of Sodium Citrate in water. Used as a blood preservative",
+      "target" : ""
+    },
+    {
+      "id" : "CARS",
+      "source" : "Carson's Modified 10% formalin",
+      "target" : ""
+    },
+    {
+      "id" : "CARS@definition",
+      "source" : "A modification of buffered 10% formalin used as a general tissue preservative.",
+      "target" : ""
+    },
+    {
+      "id" : "CARY",
+      "source" : "Cary Blair Medium",
+      "target" : ""
+    },
+    {
+      "id" : "CARY@definition",
+      "source" : "Sodium Thioglycollate 1.5 g, Disodium Hydrogen Phosphate 1.1 g, Sodium Chloride 5.0 g, Calcium Chloride 0.09 g, Agar 5.0 g, per Liter of Water",
+      "target" : ""
+    },
+    {
+      "id" : "CHLTM",
+      "source" : "Chlamydia transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "CHLTM@definition",
+      "source" : "Any of a number of non-nutritive buffered media used to maintain Chlamydia viability during transportation to the laboratory",
+      "target" : ""
+    },
+    {
+      "id" : "CTAD",
+      "source" : "CTAD",
+      "target" : ""
+    },
+    {
+      "id" : "CTAD@definition",
+      "source" : "Buffered tri-sodium citrate solution with theophylline, adenosine and dipyridamole",
+      "target" : ""
+    },
+    {
+      "id" : "EDTK15",
+      "source" : "Potassium/K EDTA 15%",
+      "target" : ""
+    },
+    {
+      "id" : "EDTK15@definition",
+      "source" : "Potassium EDTA 15% solution in water",
+      "target" : ""
+    },
+    {
+      "id" : "EDTK75",
+      "source" : "Potassium/K EDTA 7.5%",
+      "target" : ""
+    },
+    {
+      "id" : "EDTK75@definition",
+      "source" : "Potassium EDTA 7.5% solution in water",
+      "target" : ""
+    },
+    {
+      "id" : "EDTN",
+      "source" : "Sodium/Na EDTA",
+      "target" : ""
+    },
+    {
+      "id" : "EDTN@definition",
+      "source" : "Sodium fluoride and Disodium EDTA",
+      "target" : ""
+    },
+    {
+      "id" : "ENT",
+      "source" : "Enteric bacteria transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "ENT@definition",
+      "source" : "Any of a number of non-nutritive buffered media used to maintain enteric bacterial viability during transportation to the laboratory",
+      "target" : ""
+    },
+    {
+      "id" : "F10",
+      "source" : "10% Formalin",
+      "target" : ""
+    },
+    {
+      "id" : "F10@definition",
+      "original" : "A 10% v/v solution in water of formalin( a 37% solution of formaldehyde and water).  Used for tissue preservation.",
+      "source" : "A 10% v/v solution in water of formalin( a 37% solution of formaldehyde and water). Used for tissue preservation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FDP",
+      "source" : "Thrombin NIH; soybean trypsin inhibitor",
+      "target" : ""
+    },
+    {
+      "id" : "FDP@definition",
+      "original" : "Thrombin plus soybean trypsin inhibitor.  For use in identifying fibrn degredation products.",
+      "source" : "Thrombin plus soybean trypsin inhibitor. For use in identifying fibrn degredation products.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FL10",
+      "source" : "Sodium Fluoride, 10mg",
+      "target" : ""
+    },
+    {
+      "id" : "FL10@definition",
+      "source" : "Sodium fluoride, 10mg added as a urine preservative.",
+      "target" : ""
+    },
+    {
+      "id" : "FL100",
+      "source" : "Sodium Fluoride, 100mg",
+      "target" : ""
+    },
+    {
+      "id" : "FL100@definition",
+      "source" : "Sodium fluoride, 100mg added as a urine preservative.",
+      "target" : ""
+    },
+    {
+      "id" : "HCL6",
+      "source" : "6N HCL",
+      "target" : ""
+    },
+    {
+      "id" : "HCL6@definition",
+      "source" : "A solution of HCl containing 6moles of hydrogen ion/L. Used as a Urine Preservative.",
+      "target" : ""
+    },
+    {
+      "id" : "HEPA",
+      "source" : "Ammonium heparin",
+      "target" : ""
+    },
+    {
+      "id" : "HEPA@definition",
+      "source" : "Ammonium heparin",
+      "target" : ""
+    },
+    {
+      "id" : "HEPL",
+      "source" : "Lithium/Li Heparin",
+      "target" : ""
+    },
+    {
+      "id" : "HEPL@definition",
+      "source" : "Lithium heparin salt",
+      "target" : ""
+    },
+    {
+      "id" : "HEPN",
+      "source" : "Sodium/Na Heparin",
+      "target" : ""
+    },
+    {
+      "id" : "HEPN@definition",
+      "source" : "Sodium heparin salt",
+      "target" : ""
+    },
+    {
+      "id" : "HNO3",
+      "source" : "Nitric Acid",
+      "target" : ""
+    },
+    {
+      "id" : "HNO3@definition",
+      "source" : "6N Nitric acid used to preserve urine for heavy metal analysis.",
+      "target" : ""
+    },
+    {
+      "id" : "JKM",
+      "source" : "Jones Kendrick Medium",
+      "target" : ""
+    },
+    {
+      "id" : "JKM@definition",
+      "source" : "A transport medium formulated to maintain Bordetella pertussis viability.",
+      "target" : ""
+    },
+    {
+      "id" : "KARN",
+      "source" : "Karnovsky's fixative",
+      "target" : ""
+    },
+    {
+      "id" : "KARN@definition",
+      "source" : "5% Glutaraldehyde, 4% Formaldehyde in 0.08M buffer. Tissue preservation",
+      "target" : ""
+    },
+    {
+      "id" : "KOX",
+      "source" : "Potassium Oxalate",
+      "target" : ""
+    },
+    {
+      "id" : "KOX@definition",
+      "source" : "Potassium oxalate and sodium fluoride in a 1.25:1 ratio",
+      "target" : ""
+    },
+    {
+      "id" : "LIA",
+      "source" : "Lithium iodoacetate",
+      "target" : ""
+    },
+    {
+      "id" : "LIA@definition",
+      "source" : "Iodoacetate lithium salt",
+      "target" : ""
+    },
+    {
+      "id" : "M4",
+      "source" : "M4",
+      "target" : ""
+    },
+    {
+      "id" : "M4@definition",
+      "source" : "Modified Hank's balanced salt solution supplemented with bovine serum albumin, gelatin, sucrose and glutamic acid. It is buffered to pH 7.3+ or - 0.2 with HEPES buffer. Phenol red is used to indicate pH. Vancomycin, Amphotericin B and Colistin are used to",
+      "target" : ""
+    },
+    {
+      "id" : "M4RT",
+      "source" : "M4-RT",
+      "target" : ""
+    },
+    {
+      "id" : "M4RT@definition",
+      "source" : "Modified Hank's balanced salt solution supplemented with bovine serum albumin, gelatin, sucrose and glutamic acid. It is buffered to pH 7.3+ or - 0.2 with Hepes buffer. Phenol red is used to indicate pH. Gentamicin and amphotericin B are used to inhibit c",
+      "target" : ""
+    },
+    {
+      "id" : "M5",
+      "source" : "M5",
+      "target" : ""
+    },
+    {
+      "id" : "M5@definition",
+      "source" : "Modified Hank's balanced salt solution supplemented with protein stabilizers, sucrose and glutamic acid. It is buffered to pH 7.3+ or - 0.2 with Hepes buffer. Phenol red is used to indicate pH. Vancomycin, Amphotericin B and Colistin are used to inhibit c",
+      "target" : ""
+    },
+    {
+      "id" : "MICHTM",
+      "source" : "Michel's transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "MICHTM@definition",
+      "original" : "1M potassium citrate, pH 7.0 2.5 ml, 0.1M magnesium sulfate 5.0 ml, 0.1M N-ethyl malemide  5.0 ml, dH2O 87.5 ml, ammonium sulfate 55gm. Preserve antigens for Immunofluorescence procedures",
+      "source" : "1M potassium citrate, pH 7.0 2.5 ml, 0.1M magnesium sulfate 5.0 ml, 0.1M N-ethyl malemide 5.0 ml, dH2O 87.5 ml, ammonium sulfate 55gm. Preserve antigens for Immunofluorescence procedures",
+      "target" : "!!"
+    },
+    {
+      "id" : "MMDTM",
+      "source" : "MMD transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "MMDTM@definition",
+      "source" : "A buffered medium with ammonium sulfate added to preserve antigens for Immunofluorescence procedures",
+      "target" : ""
+    },
+    {
+      "id" : "NAF",
+      "source" : "Sodium Fluoride",
+      "target" : ""
+    },
+    {
+      "id" : "NAF@definition",
+      "source" : "Sodium fluoride",
+      "target" : ""
+    },
+    {
+      "id" : "NONE",
+      "source" : "None",
+      "target" : ""
+    },
+    {
+      "id" : "NONE@definition",
+      "source" : "No additive. Specifically identifes the specimen as having no additives.",
+      "target" : ""
+    },
+    {
+      "id" : "PAGE",
+      "source" : "Page's Saline",
+      "target" : ""
+    },
+    {
+      "id" : "PAGE@definition",
+      "source" : "0.12 g NaCl, 0.004 g MgSO, 0.004 g, CaCl, 0.142 g Na2HPO4 and 0.136 g KH2PO4 per liter of distilled water. Maintain Acanthaoemba viability.",
+      "target" : ""
+    },
+    {
+      "id" : "PHENOL",
+      "source" : "Phenol",
+      "target" : ""
+    },
+    {
+      "id" : "PHENOL@definition",
+      "source" : "Phenol. Urine preservative",
+      "target" : ""
+    },
+    {
+      "id" : "PVA",
+      "source" : "Polyvinylalcohol",
+      "target" : ""
+    },
+    {
+      "id" : "PVA@definition",
+      "source" : "Polyvinyl alcohol",
+      "target" : ""
+    },
+    {
+      "id" : "RLM",
+      "source" : "Reagan Lowe Medium",
+      "target" : ""
+    },
+    {
+      "id" : "RLM@definition",
+      "source" : "A transport medium formulated to maintain Bordetella pertussis viability.",
+      "target" : ""
+    },
+    {
+      "id" : "SILICA",
+      "source" : "Siliceous earth",
+      "target" : ""
+    },
+    {
+      "id" : "SILICA@definition",
+      "source" : "Diatomaceous earth. For glucose determination blood samples",
+      "target" : ""
+    },
+    {
+      "id" : "SPS",
+      "source" : "Sodium polyanethol sulfonate 0.35% in 0.85% sodium chloride",
+      "target" : ""
+    },
+    {
+      "id" : "SPS@definition",
+      "source" : "Sodium polyanethol sulfonate in saline. Anticomplementary and antiphagocytic properties. Used in blood culture collection.",
+      "target" : ""
+    },
+    {
+      "id" : "SST",
+      "source" : "Serum Separator Tube",
+      "target" : ""
+    },
+    {
+      "id" : "SST@definition",
+      "source" : "Polymer separator gel with clot activator",
+      "target" : ""
+    },
+    {
+      "id" : "STUTM",
+      "source" : "Stuart transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "STUTM@definition",
+      "source" : "Sodium Glycerophosphate 10.0g, Calcium Chloride 0.1g, Mercaptoacetic Acid 1.0ml, Distilled Water 1 liter",
+      "target" : ""
+    },
+    {
+      "id" : "THROM",
+      "source" : "Thrombin",
+      "target" : ""
+    },
+    {
+      "id" : "THROM@definition",
+      "source" : "Thrombin. Accelerates clotting.",
+      "target" : ""
+    },
+    {
+      "id" : "THYMOL",
+      "source" : "Thymol",
+      "target" : ""
+    },
+    {
+      "id" : "THYMOL@definition",
+      "source" : "2-Isopropyl-5-methyl phenol. A preservative for 24 Hr Urine samples",
+      "target" : ""
+    },
+    {
+      "id" : "THYO",
+      "source" : "Thyoglycolate broth",
+      "target" : ""
+    },
+    {
+      "id" : "THYO@definition",
+      "original" : "A nutritive medium with a reducing agent  (sodium thioglycolate) which, due to a chemical reaction, removes oxygen from the broth.",
+      "source" : "A nutritive medium with a reducing agent (sodium thioglycolate) which, due to a chemical reaction, removes oxygen from the broth.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TOLU",
+      "source" : "Toluene",
+      "target" : ""
+    },
+    {
+      "id" : "TOLU@definition",
+      "source" : "Also known as Methylbenzene; Toluol; Phenylmethane. A preservative for 24 Hr Urine samples",
+      "target" : ""
+    },
+    {
+      "id" : "URETM",
+      "source" : "Ureaplasma transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "URETM@definition",
+      "source" : "A buffered salt solution with antifungal agents added for the collection and transport of Ureaplasma specimens.",
+      "target" : ""
+    },
+    {
+      "id" : "VIRTM",
+      "source" : "Viral Transport medium",
+      "target" : ""
+    },
+    {
+      "id" : "VIRTM@definition",
+      "source" : "Sucrose 74.6g, Potassium hydrogenphosphate 0.52g, L-glutamic acid 0.72g, Bovine serum albumin 5.0g, Gentamicin 50mg, Potassium dihydrogenphosphate 1.25g, L-15 medium 9.9L, Water to 10L. Maintain Virus viability.",
+      "target" : ""
+    },
+    {
+      "id" : "WEST",
+      "source" : "Buffered Citrate",
+      "target" : ""
+    },
+    {
+      "id" : "WEST@definition",
+      "source" : "3.8% Citrate buffered to a pH of 5.5 for Westergren Sedimentation Rate",
+      "target" : ""
+    },
+    {
+      "id" : "CARD",
+      "source" : "Card",
+      "target" : ""
+    },
+    {
+      "id" : "CARD@definition",
+      "original" : "A bubble pack card.  Multiple individual/separated doses.",
+      "source" : "A bubble pack card. Multiple individual/separated doses.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BOTA",
+      "source" : "Amber Bottle",
+      "target" : ""
+    },
+    {
+      "id" : "BOTA@definition",
+      "original" : "A bottle of yellow to brown color.  Used to store light-sensitive materials",
+      "source" : "A bottle of yellow to brown color. Used to store light-sensitive materials",
+      "target" : "!!"
+    },
+    {
+      "id" : "BOTD",
+      "source" : "Dropper Bottle",
+      "target" : ""
+    },
+    {
+      "id" : "BOTD@definition",
+      "source" : "A bottle with a cap designed to release the contained liquid in droplets of a specific size.",
+      "target" : ""
+    },
+    {
+      "id" : "BOTG",
+      "source" : "Glass Bottle",
+      "target" : ""
+    },
+    {
+      "id" : "BOTG@definition",
+      "source" : "A bottle made of glass",
+      "target" : ""
+    },
+    {
+      "id" : "BOTP",
+      "source" : "Plastic Bottle",
+      "target" : ""
+    },
+    {
+      "id" : "BOTP@definition",
+      "source" : "A bottle made of plastic",
+      "target" : ""
+    },
+    {
+      "id" : "BOTPLY",
+      "source" : "Polyethylene Bottle",
+      "target" : ""
+    },
+    {
+      "id" : "BOTPLY@definition",
+      "source" : "A bottle made of polyethylene",
+      "target" : ""
+    },
+    {
+      "id" : "DIALPK",
+      "source" : "Dial Pack",
+      "target" : ""
+    },
+    {
+      "id" : "DIALPK@definition",
+      "original" : "Rotatable dispenser.  Eg. Birth control package.",
+      "source" : "Rotatable dispenser. Eg. Birth control package.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DISK",
+      "source" : "Disk",
+      "target" : ""
+    },
+    {
+      "id" : "DISK@definition",
+      "original" : "Object that is thin, flat, and circular.  Doses of medication often contained in bubbles on the disk.",
+      "source" : "Object that is thin, flat, and circular. Doses of medication often contained in bubbles on the disk.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DOSET",
+      "source" : "Dosette",
+      "target" : ""
+    },
+    {
+      "id" : "DOSET@definition",
+      "source" : "Special packaging that will help patients take their medications on a regular basis.",
+      "target" : ""
+    },
+    {
+      "id" : "STRIP",
+      "source" : "Strip",
+      "target" : ""
+    },
+    {
+      "id" : "STRIP@definition",
+      "source" : "A continuous strip of plastic sectioned into individual pouches, each one containing the quantity of 1 or more medications intended to be administered at a specific time",
+      "target" : ""
+    },
+    {
+      "id" : "DSKS",
+      "source" : "Diskus",
+      "target" : ""
+    },
+    {
+      "id" : "DSKS@definition",
+      "source" : "The device used to inhale the doses of medication contained in the disk form.",
+      "target" : ""
+    },
+    {
+      "id" : "DSKUNH",
+      "source" : "Diskhaler",
+      "target" : ""
+    },
+    {
+      "id" : "DSKUNH@definition",
+      "source" : "The device used to inhale the doses of medication contained in the disk form.",
+      "target" : ""
+    },
+    {
+      "id" : "TRBINH",
+      "source" : "Turbuhaler",
+      "target" : ""
+    },
+    {
+      "id" : "TRBINH@definition",
+      "source" : "Asthma medication delivery device.",
+      "target" : ""
+    },
+    {
+      "id" : "SYSTM",
+      "source" : "System",
+      "target" : ""
+    },
+    {
+      "id" : "SYSTM@definition",
+      "source" : "A kit in which the components are interconnected.",
+      "target" : ""
+    },
+    {
+      "id" : "IALINE",
+      "source" : "Intra-arterial Line",
+      "target" : ""
+    },
+    {
+      "id" : "IALINE@definition",
+      "source" : "A line used to administer a substance into an artery",
+      "target" : ""
+    },
+    {
+      "id" : "IVLINE",
+      "source" : "Intraveneous Line",
+      "target" : ""
+    },
+    {
+      "id" : "IVLINE@definition",
+      "source" : "A line used to administer a substance into a vein",
+      "target" : ""
+    },
+    {
+      "id" : "_NonRigidContainerEntityType",
+      "source" : "NonRigidContainerEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_NonRigidContainerEntityType@definition",
+      "source" : "A container having dimensions that adjust somewhat based on the amount and shape of the material placed within it.",
+      "target" : ""
+    },
+    {
+      "id" : "_RigidContainerEntityType",
+      "source" : "RigidContainerEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "_RigidContainerEntityType@definition",
+      "source" : "A container having a fixed and inflexible dimensions and volume",
+      "target" : ""
+    },
+    {
+      "id" : "COMPPKG",
+      "source" : "Compliance Package",
+      "target" : ""
+    },
+    {
+      "id" : "COMPPKG@definition",
+      "original" : "A container intended to contain sufficient material for more than one use, but grouped or organized to provide individual access to sufficient material for a single use.  Often used to ensure that the proper type and amount of material is consumed/expended for each use.",
+      "source" : "A container intended to contain sufficient material for more than one use, but grouped or organized to provide individual access to sufficient material for a single use. Often used to ensure that the proper type and amount of material is consumed/expended for each use.",
+      "target" : "!!"
+    },
+    {
+      "id" : "KIT",
+      "source" : "Kit",
+      "target" : ""
+    },
+    {
+      "id" : "KIT@definition",
+      "source" : "A container for a diverse collection of products intended to be used together for some purpose (e.g. Medicinal kits often contain a syringe, a needle and the injectable medication).",
+      "target" : ""
+    },
+    {
+      "id" : "!!MINIM@definition",
+      "source" : "Individually dosed ophthalmic solution.  One time eye dropper dispenser.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_MultiUseContainerEntityType@definition",
+      "source" : "A container intended to contain sufficient material for more than one use.  (I.e. Material is intended to be removed from the container at more than one discrete time period.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!BOTA@definition",
+      "source" : "A bottle of yellow to brown color.  Used to store light-sensitive materials",
+      "target" : ""
+    },
+    {
+      "id" : "!!JAR@definition",
+      "source" : "A container of glass, earthenware, plastic, etc.  Top of the container has a diameter of similar size to the diameter of the container as a whole",
+      "target" : ""
+    },
+    {
+      "id" : "!!JUG@definition",
+      "source" : "A deep vessel  for holding liquids, with a handle and often with a spout or lip shape for pouring.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TUBE@definition",
+      "source" : "A long hollow rigid or flexible cylinder.  Material is extruded by squeezing the container.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLSTRPK@definition",
+      "source" : "A bubblepack.  Medications sealed individually, separated into doses.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CARD@definition",
+      "source" : "A bubble pack card.  Multiple individual/separated doses.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COMPPKG@definition",
+      "source" : "A container intended to contain sufficient material for more than one use, but grouped or organized to provide individual access to sufficient material for a single use.  Often used to ensure that the proper type and amount of material is consumed/expended for each use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DIALPK@definition",
+      "source" : "Rotatable dispenser.  Eg. Birth control package.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DISK@definition",
+      "source" : "Object that is thin, flat, and circular.  Doses of medication often contained in bubbles on the disk.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_MedicalDevice@definition",
+      "source" : "A device with direct or indirect therapeutic purpose.  Values for EntityCode when EntityClass = \"DEV\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!PEN@definition",
+      "source" : "A device which can contain a cartridge for injection purposes.  Eg. Insulin pen.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACET@definition",
+      "source" : "50% V/V acetic acid in water.  Used as  a urine preservative",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSKM@definition",
+      "source" : "50% skim milk in 0.01 M phosphate-buffered saline.  Maintain virus viability",
+      "target" : ""
+    },
+    {
+      "id" : "!!C32@definition",
+      "source" : "A 3.2% solution of Sodium Citrate in water.  Used as a blood preservative",
+      "target" : ""
+    },
+    {
+      "id" : "!!F10@definition",
+      "source" : "A 10% v/v solution in water of formalin( a 37% solution of formaldehyde and water).  Used for tissue preservation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FDP@definition",
+      "source" : "Thrombin plus soybean trypsin inhibitor.  For use in identifying fibrn degredation products.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MICHTM@definition",
+      "source" : "1M potassium citrate, pH 7.0 2.5 ml, 0.1M magnesium sulfate 5.0 ml, 0.1M N-ethyl malemide  5.0 ml, dH2O 87.5 ml, ammonium sulfate 55gm. Preserve antigens for Immunofluorescence procedures",
+      "target" : ""
+    },
+    {
+      "id" : "!!THYO@definition",
+      "source" : "A nutritive medium with a reducing agent  (sodium thioglycolate) which, due to a chemical reaction, removes oxygen from the broth.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_NonDrugAgentEntity@definition",
+      "source" : "Indicates types of allergy and intolerance agents which are non-drugs.  (E.g. foods, latex, etc.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA01@definition",
+      "source" : "egg",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA02@definition",
+      "source" : "fish",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA03@definition",
+      "source" : "lactose",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA04@definition",
+      "source" : "peanut",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA05@definition",
+      "source" : "soy",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA06@definition",
+      "source" : "sulfites",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA07@definition",
+      "source" : "wheat or gluten",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA08@definition",
+      "source" : "isocyanates",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA09@definition",
+      "source" : "solvents",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA10@definition",
+      "source" : "oils",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA11@definition",
+      "source" : "venoms",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA12@definition",
+      "source" : "latex",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA13@definition",
+      "source" : "shellfish",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA14@definition",
+      "source" : "strawberries",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA15@definition",
+      "source" : "tomatoes",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA16@definition",
+      "source" : "dust",
+      "target" : ""
+    },
+    {
+      "id" : "!!NDA17@definition",
+      "source" : "dust mites",
+      "target" : ""
+    },
+    {
+      "id" : "!!NAT@definition",
+      "source" : "Codes identifying nation states.  Allows for finer grained specification of Entity with classcode <= NAT\\r\\n\\n                        \\n                           Example:ISO3166 country codes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!WING@definition",
+      "source" : "The location of a wing of a building (e.g. East Wing).  The same room number for the same floor number can be distinguished by wing number in some situations",
+      "target" : ""
+    },
+    {
+      "id" : "!!_ResourceGroupEntityType@definition",
+      "source" : "Codes to characterize a Resource Group using categories that typify its membership and/or function\\r\\n\\n                        .\\r\\n\\n                        \\n                           Example: PractitionerGroup",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRAC@definition",
+      "source" : "PractitionerGroup",
+      "target" : ""
+    }]
+  }]
+}

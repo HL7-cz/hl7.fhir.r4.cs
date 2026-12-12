@@ -1,0 +1,199 @@
+{
+  "id" : "CodeSystem-v3-EntityHandling",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AMB",
+      "source" : "Ambient Temperature",
+      "target" : ""
+    },
+    {
+      "id" : "AMB@definition",
+      "source" : "Keep at ambient temperature, 22 +/- 2C",
+      "target" : ""
+    },
+    {
+      "id" : "C37",
+      "source" : "Body Temperature",
+      "target" : ""
+    },
+    {
+      "id" : "C37@definition",
+      "source" : "Critical to keep at body temperature 36-38C",
+      "target" : ""
+    },
+    {
+      "id" : "CAMB",
+      "source" : "Critical Ambient temperature",
+      "target" : ""
+    },
+    {
+      "id" : "CAMB@definition",
+      "source" : "Critical ambient - must not be refrigerated or frozen.",
+      "target" : ""
+    },
+    {
+      "id" : "CATM",
+      "source" : "Protect from Air",
+      "target" : ""
+    },
+    {
+      "id" : "CATM@definition",
+      "original" : "Critical. Do not expose to atmosphere.  Do not uncap.",
+      "source" : "Critical. Do not expose to atmosphere. Do not uncap.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CFRZ",
+      "source" : "Critical frozen",
+      "target" : ""
+    },
+    {
+      "id" : "CFRZ@definition",
+      "source" : "Critical frozen. Specimen must not be allowed to thaw until immediately prior to testing.",
+      "target" : ""
+    },
+    {
+      "id" : "CREF",
+      "source" : "Critical refrigerated temperature",
+      "target" : ""
+    },
+    {
+      "id" : "CREF@definition",
+      "source" : "Critical refrigerated - must not be allowed to freeze or warm until imediately prior to testing.",
+      "target" : ""
+    },
+    {
+      "id" : "DFRZ",
+      "source" : "Deep Frozen",
+      "target" : ""
+    },
+    {
+      "id" : "DFRZ@definition",
+      "source" : "Deep Frozen -16 to -20C.",
+      "target" : ""
+    },
+    {
+      "id" : "DRY",
+      "source" : "dry",
+      "target" : ""
+    },
+    {
+      "id" : "DRY@definition",
+      "source" : "Keep in a dry environment",
+      "target" : ""
+    },
+    {
+      "id" : "FRZ",
+      "source" : "frozen",
+      "target" : ""
+    },
+    {
+      "id" : "FRZ@definition",
+      "source" : "Keep frozen below 0 ?C",
+      "target" : ""
+    },
+    {
+      "id" : "MTLF",
+      "source" : "Metal Free",
+      "target" : ""
+    },
+    {
+      "id" : "MTLF@definition",
+      "source" : "Container is free of heavy metals, including lead.",
+      "target" : ""
+    },
+    {
+      "id" : "NTR",
+      "source" : "nitrogen",
+      "target" : ""
+    },
+    {
+      "id" : "NTR@definition",
+      "source" : "Keep in liquid nitrogen",
+      "target" : ""
+    },
+    {
+      "id" : "PRTL",
+      "source" : "Protect from Light",
+      "target" : ""
+    },
+    {
+      "id" : "PRTL@definition",
+      "source" : "Protect from light (eg. Wrap in aluminum foil).",
+      "target" : ""
+    },
+    {
+      "id" : "PSA",
+      "source" : "do not shake",
+      "target" : ""
+    },
+    {
+      "id" : "PSA@definition",
+      "source" : "Do not shake",
+      "target" : ""
+    },
+    {
+      "id" : "PSO",
+      "source" : "no shock",
+      "target" : ""
+    },
+    {
+      "id" : "PSO@definition",
+      "source" : "Protect against shock",
+      "target" : ""
+    },
+    {
+      "id" : "REF",
+      "source" : "Refrigerated temperature",
+      "target" : ""
+    },
+    {
+      "id" : "REF@definition",
+      "source" : "Keep at refrigerated temperature:4-8C Accidental warming or freezing is of little consequence.",
+      "target" : ""
+    },
+    {
+      "id" : "SBU",
+      "source" : "Shake before use",
+      "target" : ""
+    },
+    {
+      "id" : "SBU@definition",
+      "source" : "Shake thoroughly before using",
+      "target" : ""
+    },
+    {
+      "id" : "UFRZ",
+      "source" : "Ultra frozen",
+      "target" : ""
+    },
+    {
+      "id" : "UFRZ@definition",
+      "original" : "Ultra cold frozen -75 to -85C.  Ultra cold freezer is typically at temperature of dry ice.",
+      "source" : "Ultra cold frozen -75 to -85C. Ultra cold freezer is typically at temperature of dry ice.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UPR",
+      "source" : "upright",
+      "target" : ""
+    },
+    {
+      "id" : "UPR@definition",
+      "source" : "Keep upright, do not turn upside down",
+      "target" : ""
+    },
+    {
+      "id" : "!!CATM@definition",
+      "source" : "Critical. Do not expose to atmosphere.  Do not uncap.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UFRZ@definition",
+      "source" : "Ultra cold frozen -75 to -85C.  Ultra cold freezer is typically at temperature of dry ice.",
+      "target" : ""
+    }]
+  }]
+}

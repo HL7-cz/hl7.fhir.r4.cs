@@ -1,0 +1,217 @@
+{
+  "id" : "CodeSystem-research-study-purpose-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "treatment",
+      "source" : "Treatment Study",
+      "target" : ""
+    },
+    {
+      "id" : "treatment@definition",
+      "source" : "One or more interventions are being evaluated for treating a disease, syndrome, or condition.",
+      "target" : ""
+    },
+    {
+      "id" : "prevention",
+      "source" : "Prevention Study",
+      "target" : ""
+    },
+    {
+      "id" : "prevention@definition",
+      "source" : "One or more interventions are being evaluated for preventing the development of a disease or condition.",
+      "target" : ""
+    },
+    {
+      "id" : "diagnostic",
+      "source" : "Diagnostic Study",
+      "target" : ""
+    },
+    {
+      "id" : "diagnostic@definition",
+      "source" : "One or more methods are being evaluated for use in detecting a disease or condition, typically in persons who have symptoms or signs of the condition. For example, a mammography to evaluate a palpable mass.",
+      "target" : ""
+    },
+    {
+      "id" : "screening",
+      "source" : "Screening Study",
+      "target" : ""
+    },
+    {
+      "id" : "screening@definition",
+      "source" : "One or more methods are being evaluated for use in detecting a disease or condition, in people who do not yet show symptoms or signs of the condition. For example, a mammography every 2 years in a woman with no current breast concerns.",
+      "target" : ""
+    },
+    {
+      "id" : "supportive-care",
+      "source" : "Supportive Care Study",
+      "target" : ""
+    },
+    {
+      "id" : "supportive-care@definition",
+      "source" : "One or more interventions are being evaluated for maximizing comfort, minimizing side effects, or mitigating against a decline in the participant's health or function.",
+      "target" : ""
+    },
+    {
+      "id" : "health-services-research",
+      "source" : "Health Services Research",
+      "target" : ""
+    },
+    {
+      "id" : "health-services-research@definition",
+      "source" : "An investigation for evaluating the delivery, processes, management, organization, or financing of health care.",
+      "target" : ""
+    },
+    {
+      "id" : "basic-science",
+      "source" : "Basic Science",
+      "target" : ""
+    },
+    {
+      "id" : "basic-science@definition",
+      "source" : "An investigation to increase general scientific knowledge, such as examining the mechanism of action (for example, physiology or biomechanics) of a disease process or intervention.",
+      "target" : ""
+    },
+    {
+      "id" : "device-feasibility",
+      "source" : "Device Feasibility Study",
+      "target" : ""
+    },
+    {
+      "id" : "device-feasibility@definition",
+      "source" : "An intervention of a device product is being evaluated to determine the feasibility of the product or to test a prototype device and not health outcomes. Such studies are conducted to confirm the design and operating specifications of a device before beginning a full clinical trial.",
+      "target" : ""
+    },
+    {
+      "id" : "safety",
+      "source" : "Safety Study",
+      "target" : ""
+    },
+    {
+      "id" : "safety@definition",
+      "source" : "One or more interventions are being evaluated for associated risks or adverse events. (Note: Risks associated with interventions are evaluated in Safety Studies, whereas risks associated with conditions or non-interventional exposures are evaluated in Risk Association Studies.)",
+      "target" : ""
+    },
+    {
+      "id" : "risk-association",
+      "source" : "Risk Association Study",
+      "target" : ""
+    },
+    {
+      "id" : "risk-association@definition",
+      "source" : "One or more conditions or non-interventional exposures are being evaluated for associated risks or adverse events. (Note: Risks associated with interventions are evaluated in Safety Studies, whereas risks associated with conditions or non-interventional exposures are evaluated in Risk Association Studies.)",
+      "target" : ""
+    },
+    {
+      "id" : "efficacy",
+      "source" : "Efficacy Study",
+      "target" : ""
+    },
+    {
+      "id" : "efficacy@definition",
+      "source" : "One or more interventions are being evaluated for how well they achieve their intended purpose, such as the ability to treat or prevent a disease, syndrome, or condition.",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacokinetic",
+      "source" : "Pharmacokinetic Study",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacokinetic@definition",
+      "source" : "A study of the process or processes by which a drug is absorbed, distributed, metabolized, or eliminated by the body.",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacodynamic",
+      "source" : "Pharmacodynamic Study",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacodynamic@definition",
+      "source" : "A study of the mechanism of drug action, biochemical effect, or physiological effect of a drug.",
+      "target" : ""
+    },
+    {
+      "id" : "bioequivalence",
+      "source" : "Bioequivalence Study",
+      "target" : ""
+    },
+    {
+      "id" : "bioequivalence@definition",
+      "source" : "A study comparing two drug formulations to evaluate similarity in pharmacokinetic effects to determine if they are therapeutically interchangeable.",
+      "target" : ""
+    },
+    {
+      "id" : "dose-response",
+      "source" : "Dose-Response Study",
+      "target" : ""
+    },
+    {
+      "id" : "dose-response@definition",
+      "source" : "A study evaluating the relationship between the amount of a substance or degree of exposure and the resulting effect or biological response.",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacogenetic",
+      "source" : "Pharmacogenetic Study",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacogenetic@definition",
+      "source" : "A study evaluating how specific gene variations affect individual drug responses.",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacogenomic",
+      "source" : "Pharmacogenomic Study",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacogenomic@definition",
+      "source" : "A study evaluating how multiple gene variations affect individual drug responses.",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacoeconomic",
+      "source" : "Pharmacoeconomic Study",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacoeconomic@definition",
+      "source" : "A study evaluating the economic costs and value of a drug. This may include cost-effectiveness, cost-benefit, and cost-utility analyses.",
+      "target" : ""
+    },
+    {
+      "id" : "incidence",
+      "source" : "Incidence Study",
+      "target" : ""
+    },
+    {
+      "id" : "incidence@definition",
+      "source" : "A study that assesses the occurrence of new cases of disease, condition, or injury in a defined population over a specified period of time.",
+      "target" : ""
+    },
+    {
+      "id" : "prevalence",
+      "source" : "Prevalence Study",
+      "target" : ""
+    },
+    {
+      "id" : "prevalence@definition",
+      "source" : "A study that assesses the proportion of members of a population who have a particular disease, condition, or injury at a specified point in time or over a specified period of time.",
+      "target" : ""
+    },
+    {
+      "id" : "prediction",
+      "source" : "Prediction Study",
+      "target" : ""
+    },
+    {
+      "id" : "prediction@definition",
+      "source" : "One or more methods are being evaluated for use in predicting the risk of a disease or condition.",
+      "target" : ""
+    }]
+  }]
+}

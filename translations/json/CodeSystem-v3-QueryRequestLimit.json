@@ -1,0 +1,39 @@
+{
+  "id" : "CodeSystem-v3-QueryRequestLimit",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_QueryRequestLimit",
+      "source" : "QueryRequestLimit",
+      "target" : ""
+    },
+    {
+      "id" : "_QueryRequestLimit@definition",
+      "original" : "Definition: The number of matching instances (number of focal classes). The document header class is the focal class of a document, a record would therefore be equal to a document.",
+      "source" : "**Definition:** The number of matching instances (number of focal classes). The document header class is the focal class of a document, a record would therefore be equal to a document.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RD",
+      "source" : "record",
+      "target" : ""
+    },
+    {
+      "id" : "RD@definition",
+      "original" : "Definition: The number of matching instances (number of focal classes). The document header class is the focal class of a document, a record would therefore be equal to a document.",
+      "source" : "**Definition:** The number of matching instances (number of focal classes). The document header class is the focal class of a document, a record would therefore be equal to a document.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!_QueryRequestLimit@definition",
+      "source" : "Definition: The number of matching instances (number of focal classes). The document header class is the focal class of a document, a record would therefore be equal to a document.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RD@definition",
+      "source" : "Definition: The number of matching instances (number of focal classes). The document header class is the focal class of a document, a record would therefore be equal to a document.",
+      "target" : ""
+    }]
+  }]
+}

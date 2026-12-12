@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ConceptProperty" original="Resource CodeSystem-v3-ConceptProperty" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="_ValueSetPropertyId">
+        <source>ValueSetPropertyId</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="_ValueSetPropertyId@definition">
+        <source>Property identifiers for a value sets</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="appliesTo">
+        <source>applies to</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="appliesTo@definition">
+        <source>Entity to which a given value set or concept code applies</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="howApplies">
+        <source>how applies</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="howApplies@definition">
+        <source>Description of how set or code applies</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="openIssue">
+        <source>open issue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="openIssue@definition">
+        <source>Outstanding issue that still needs resolution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="conceptStatusQualifier">
+        <source>concept status qualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="conceptStatusQualifier@definition">
+        <source>**Description:** Qualifier value for concept status.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="inverseRelationship">
+        <source>inverted relationship name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="inverseRelationship@definition">
+        <source>Name that should be used when the relationship is used in the reverse (target to source) direction. Example: The inverse relationship of hasPart is isPartOf</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="OID">
+        <source>ISO Object Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="OID@definition">
+        <source>Object identifier assigned to a concept</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="specializedByDomain">
+        <source>specialized by domain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptProperty" resname="specializedByDomain@definition">
+        <source>**Description:**specialized by domain</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

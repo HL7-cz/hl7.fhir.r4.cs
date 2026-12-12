@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-consent-action" original="Resource CodeSystem-consent-action" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consent-action" resname="collect">
+        <source>Collect</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="collect@definition">
+        <source>Gather retrieved information for storage</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="access">
+        <source>Access</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="access@definition">
+        <source>Retrieval without permitting collection, use or disclosure. e.g., no screen-scraping for collection, use or disclosure (view-only access)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="use">
+        <source>Use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="use@definition">
+        <source>Utilize the retrieved information</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="disclose">
+        <source>Disclose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="disclose@definition">
+        <source>Transfer retrieved information</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="correct">
+        <source>Access and Correct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="correct@definition">
+        <source>Allow retrieval of a patient's information for the purpose of update or rectify</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

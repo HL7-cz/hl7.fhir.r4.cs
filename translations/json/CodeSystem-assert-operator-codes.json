@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-assert-operator-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "equals",
+      "source" : "equals",
+      "target" : ""
+    },
+    {
+      "id" : "equals@definition",
+      "source" : "Default value. Equals comparison.",
+      "target" : ""
+    },
+    {
+      "id" : "notEquals",
+      "source" : "notEquals",
+      "target" : ""
+    },
+    {
+      "id" : "notEquals@definition",
+      "source" : "Not equals comparison.",
+      "target" : ""
+    },
+    {
+      "id" : "in",
+      "source" : "in",
+      "target" : ""
+    },
+    {
+      "id" : "in@definition",
+      "source" : "Compare value within a known set of values.",
+      "target" : ""
+    },
+    {
+      "id" : "notIn",
+      "source" : "notIn",
+      "target" : ""
+    },
+    {
+      "id" : "notIn@definition",
+      "source" : "Compare value not within a known set of values.",
+      "target" : ""
+    },
+    {
+      "id" : "greaterThan",
+      "source" : "greaterThan",
+      "target" : ""
+    },
+    {
+      "id" : "greaterThan@definition",
+      "source" : "Compare value to be greater than a known value.",
+      "target" : ""
+    },
+    {
+      "id" : "lessThan",
+      "source" : "lessThan",
+      "target" : ""
+    },
+    {
+      "id" : "lessThan@definition",
+      "source" : "Compare value to be less than a known value.",
+      "target" : ""
+    },
+    {
+      "id" : "empty",
+      "source" : "empty",
+      "target" : ""
+    },
+    {
+      "id" : "empty@definition",
+      "source" : "Compare value is empty.",
+      "target" : ""
+    },
+    {
+      "id" : "notEmpty",
+      "source" : "notEmpty",
+      "target" : ""
+    },
+    {
+      "id" : "notEmpty@definition",
+      "source" : "Compare value is not empty.",
+      "target" : ""
+    },
+    {
+      "id" : "contains",
+      "source" : "contains",
+      "target" : ""
+    },
+    {
+      "id" : "contains@definition",
+      "source" : "Compare value string contains a known value.",
+      "target" : ""
+    },
+    {
+      "id" : "notContains",
+      "source" : "notContains",
+      "target" : ""
+    },
+    {
+      "id" : "notContains@definition",
+      "source" : "Compare value string does not contain a known value.",
+      "target" : ""
+    },
+    {
+      "id" : "eval",
+      "source" : "evaluate",
+      "target" : ""
+    },
+    {
+      "id" : "eval@definition",
+      "source" : "Evaluate the FHIRPath expression as a boolean condition.",
+      "target" : ""
+    }]
+  }]
+}

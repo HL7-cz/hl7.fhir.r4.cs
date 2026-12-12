@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v2-0315",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Y",
+      "source" : "Yes, patient has a living will",
+      "target" : ""
+    },
+    {
+      "id" : "Y@definition",
+      "source" : "Yes, patient has a living will",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Yes, patient has a living will but it is not on file",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Yes, patient has a living will but it is not on file",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "No, patient does not have a living will and no information was provided",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No, patient does not have a living will and no information was provided",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "No, patient does not have a living will but information was provided",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "No, patient does not have a living will but information was provided",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Unknown",
+      "target" : null
+    }]
+  }]
+}

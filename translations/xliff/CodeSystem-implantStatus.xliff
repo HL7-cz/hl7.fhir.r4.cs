@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-implantStatus" original="Resource CodeSystem-implantStatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-implantStatus" resname="functional">
+        <source>Functional</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="functional@definition">
+        <source>The implanted device is working normally.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="non-functional">
+        <source>Non-Functional</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="non-functional@definition">
+        <source>The implanted device is not working.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="disabled">
+        <source>Disabled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="disabled@definition">
+        <source>The implanted device has been turned off.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-implantStatus" resname="unknown@definition">
+        <source>the functional status of the implant has not been determined.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-payment-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "paid",
+      "source" : "Paid",
+      "target" : ""
+    },
+    {
+      "id" : "paid@definition",
+      "source" : "The payment has been sent physically or electronically.",
+      "target" : ""
+    },
+    {
+      "id" : "cleared",
+      "source" : "Cleared",
+      "target" : ""
+    },
+    {
+      "id" : "cleared@definition",
+      "source" : "The payment has been received by the payee.",
+      "target" : ""
+    }]
+  }]
+}

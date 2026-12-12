@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-PostalAddressUse" original="Resource CodeSystem-v3-PostalAddressUse" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="_AddressUse">
+        <source>AddressUse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="BAD">
+        <source>bad address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="BAD@definition">
+        <source>A flag indicating that the address is bad, in fact, useless.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="H">
+        <source>home address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="H@definition">
+        <source>A communication address at a home, attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="HP">
+        <source>primary home</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="HP@definition">
+        <source>The primary home, to reach a person after business hours.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="HV">
+        <source>vacation home</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="HV@definition">
+        <source>A vacation home, to reach a person while on vacation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="TMP">
+        <source>temporary address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="TMP@definition">
+        <source>A temporary address, may be good for visit or mailing. Note that an address history can provide more detailed information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="WP">
+        <source>work place</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="WP@definition">
+        <source>An office address. First choice for business related contacts during business hours.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="DIR">
+        <source>Direct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="DIR@definition">
+        <source>Indicates a work place address or telecommunication address that reaches the individual or organization directly without intermediaries. For phones, often referred to as a 'private line'.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="PUB">
+        <source>Public</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="PUB@definition">
+        <source>Indicates a work place address or telecommunication address that is a 'standard' address which may reach a reception service, mail-room, or other intermediary prior to the target entity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="BIR">
+        <source>birthplace</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="PHYS">
+        <source>physical visit address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="PHYS@definition">
+        <source>Used primarily to visit an address.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="PST">
+        <source>postal address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-PostalAddressUse" resname="PST@definition">
+        <source>Used to send mail.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

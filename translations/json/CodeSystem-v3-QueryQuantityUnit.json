@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-QueryQuantityUnit",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CH",
+      "source" : "Characters",
+      "target" : ""
+    },
+    {
+      "id" : "CH@definition",
+      "source" : "Used where size of input buffer has limitations.",
+      "target" : ""
+    },
+    {
+      "id" : "LI",
+      "source" : "Lines",
+      "target" : ""
+    },
+    {
+      "id" : "LI@definition",
+      "source" : "Used where lines of respone has limitations.",
+      "target" : ""
+    },
+    {
+      "id" : "PG",
+      "source" : "Pages",
+      "target" : ""
+    },
+    {
+      "id" : "PG@definition",
+      "source" : "Used where pages of response has limitations.",
+      "target" : ""
+    },
+    {
+      "id" : "RD",
+      "source" : "Records",
+      "target" : ""
+    },
+    {
+      "id" : "RD@definition",
+      "source" : "Used where number of records or instances of items in the query response result set has limitations.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,431 @@
+
+# null
+#: _OrganizationNamePartQualifier
+msgid "OrganizationNamePartQualifier"
+msgstr ""
+
+# null
+#: PharmaceuticalEntityNamePartQualifiers
+msgid "PharmaceuticalEntityNamePartQualifiers"
+msgstr ""
+
+# null (!!when last translated was: Description: Medication Name Parts are a means of specifying a range of acceptable "official" forms of the name of a product.  They are used as patterns against which input name strings may be matched for automatic identification of products from input text reports.   While they cover the concepts held under "doseForm" or "route" or "strength" the name parts are not the same and do not fit into a controlled vocabulary in the same way. By specifying up to 8 name parts a much larger range of possible names can be generated.)
+#: PharmaceuticalEntityNamePartQualifiers@definition
+msgid "**Description:** Medication Name Parts are a means of specifying a range of acceptable \"official\" forms of the name of a product. They are used as patterns against which input name strings may be matched for automatic identification of products from input text reports. While they cover the concepts held under \"doseForm\" or \"route\" or \"strength\" the name parts are not the same and do not fit into a controlled vocabulary in the same way. By specifying up to 8 name parts a much larger range of possible names can be generated."
+msgstr "!!"
+
+# null
+#: _PersonNamePartQualifier
+msgid "PersonNamePartQualifier"
+msgstr ""
+
+# null
+#: AC
+msgid "academic"
+msgstr ""
+
+# null
+#: AC@definition
+msgid "Indicates that a prefix like \"Dr.\" or a suffix like \"M.D.\" or \"Ph.D.\" is an academic title."
+msgstr ""
+
+# null
+#: AD
+msgid "adopted"
+msgstr ""
+
+# null
+#: AD@definition
+msgid "The name the person was given at the time of adoption."
+msgstr ""
+
+# null
+#: BR
+msgid "birth"
+msgstr ""
+
+# null
+#: BR@definition
+msgid "A name that a person had shortly after being born. Usually for family names but may be used to mark given names at birth that may have changed later."
+msgstr ""
+
+# null
+#: CL
+msgid "callme"
+msgstr ""
+
+# null
+#: CL@definition
+msgid "A callme name is (usually a given name) that is preferred when a person is directly addressed."
+msgstr ""
+
+# null
+#: IN
+msgid "initial"
+msgstr ""
+
+# null (!!when last translated was: Indicates that a name part is just an initial. Initials do not imply a trailing period since this would not work with non-Latin scripts.  Initials may consist of more than one letter, e.g., "Ph." could stand for "Philippe" or "Th." for "Thomas".)
+#: IN@definition
+msgid "Indicates that a name part is just an initial. Initials do not imply a trailing period since this would not work with non-Latin scripts. Initials may consist of more than one letter, e.g., \"Ph.\" could stand for \"Philippe\" or \"Th.\" for \"Thomas\"."
+msgstr "!!"
+
+# null
+#: LS
+msgid "Legal status"
+msgstr ""
+
+# null (!!when last translated was: For organizations a suffix indicating the legal status, e.g., "Inc.", "Co.", "AG", "GmbH", "B.V." "S.A.",  "Ltd." etc.)
+#: LS@definition
+msgid "For organizations a suffix indicating the legal status, e.g., \"Inc.\", \"Co.\", \"AG\", \"GmbH\", \"B.V.\" \"S.A.\", \"Ltd.\" etc."
+msgstr "!!"
+
+# null
+#: NB
+msgid "nobility"
+msgstr ""
+
+# null (!!when last translated was: In Europe and Asia, there are still people with nobility titles (aristocrats).  German "von" is generally a nobility title, not a mere voorvoegsel.  Others are "Earl of" or "His Majesty King of..." etc.  Rarely used nowadays, but some systems do keep track of this.)
+#: NB@definition
+msgid "In Europe and Asia, there are still people with nobility titles (aristocrats). German \"von\" is generally a nobility title, not a mere voorvoegsel. Others are \"Earl of\" or \"His Majesty King of...\" etc. Rarely used nowadays, but some systems do keep track of this."
+msgstr "!!"
+
+# null
+#: PR
+msgid "professional"
+msgstr ""
+
+# null
+#: PR@definition
+msgid "Primarily in the British Imperial culture people tend to have an abbreviation of their professional organization as part of their credential suffices."
+msgstr ""
+
+# null
+#: SP
+msgid "spouse"
+msgstr ""
+
+# null
+#: SP@definition
+msgid "The name assumed from the partner in a marital relationship (hence the \"SP\"). Usually the spouse's family name. Note that no inference about gender can be made from the existence of spouse names."
+msgstr ""
+
+# null
+#: TITLE
+msgid "title"
+msgstr ""
+
+# null
+#: TITLE@definition
+msgid "Indicates that a prefix or a suffix is a title that applies to the whole name, not just the adjacent name part."
+msgstr ""
+
+# null
+#: VV
+msgid "voorvoegsel"
+msgstr ""
+
+# null
+#: VV@definition
+msgid "A Dutch \"voorvoegsel\" is something like \"van\" or \"de\" that might have indicated nobility in the past but no longer so. Similar prefixes exist in other languages such as Spanish, French or Portugese."
+msgstr ""
+
+# null
+#: _PersonNamePartAffixTypes
+msgid "PersonNamePartAffixTypes"
+msgstr ""
+
+# null
+#: _PersonNamePartChangeQualifier
+msgid "PersonNamePartChangeQualifier"
+msgstr ""
+
+# null
+#: _PersonNamePartMiscQualifier
+msgid "PersonNamePartMiscQualifier"
+msgstr ""
+
+# null
+#: CON
+msgid "container name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the container if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): pre-filled syringe)
+#: CON@definition
+msgid "**Description:** This refers to the container if present in the medicinal product name.
+
+EXAMPLES:
+
+ *  For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): pre-filled syringe"
+msgstr "!!"
+
+# null
+#: DEV
+msgid "device name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the qualifiers in the name for devices and is at the moment mainly applicable to insulins and inhalation products.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For the medicinal product Actrapid FlexPen 100 IU/ml Solution for injection Subcutaneous use: FlexPen.)
+#: DEV@definition
+msgid "**Description:** This refers to the qualifiers in the name for devices and is at the moment mainly applicable to insulins and inhalation products.
+
+EXAMPLES:
+
+ *  For the medicinal product Actrapid FlexPen 100 IU/ml Solution for injection Subcutaneous use: FlexPen."
+msgstr "!!"
+
+# null
+#: FLAV
+msgid "FlavorName"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to a flavor of the medicinal product if present in the medicinal product name.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'CoughCure Linctus Orange Flavor', the flavor part is "Orange"\n                           For 'Wonderdrug Syrup Cherry Flavor', the flavor part is "Cherry")
+#: FLAV@definition
+msgid "**Description:** This refers to a flavor of the medicinal product if present in the medicinal product name.
+
+**Examples:**
+
+ *  For 'CoughCure Linctus Orange Flavor', the flavor part is \"Orange\"
+ *  For 'Wonderdrug Syrup Cherry Flavor', the flavor part is \"Cherry\""
+msgstr "!!"
+
+# null
+#: FORMUL
+msgid "FormulationPartName"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the formulation of the medicinal product if present in the medicinal product name.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'SpecialMed Sugar Free Cough Syrup', the formulation name part is "Sugar Free"\n                           For 'QuickCure Gluten-free Bulk Fibre', the formulation name part is "gluten-free")
+#: FORMUL@definition
+msgid "**Description:** This refers to the formulation of the medicinal product if present in the medicinal product name.
+
+**Examples:**
+
+ *  For 'SpecialMed Sugar Free Cough Syrup', the formulation name part is \"Sugar Free\"
+ *  For 'QuickCure Gluten-free Bulk Fibre', the formulation name part is \"gluten-free\""
+msgstr "!!"
+
+# null
+#: FRM
+msgid "form name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the pharmaceutical form/ if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Agenerase 50 mg soft capsules: Soft Capsules\r\n\n                           \n                           \n                              For Ludiomil 25mg-Filmtabletten: Filmtabletten\r\n\n                           \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): suspension for injection)
+#: FRM@definition
+msgid "**Description:** This refers to the pharmaceutical form/ if present in the medicinal product name.
+
+EXAMPLES:
+
+ *  For Agenerase 50 mg soft capsules: Soft Capsules
+ *  For Ludiomil 25mg-Filmtabletten: Filmtabletten
+ *  For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): suspension for injection"
+msgstr "!!"
+
+# null
+#: INV
+msgid "invented name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name and, if appropriate, whether it is intended e.g. for babies, children or adults. \r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              Agenerase\r\n\n                           \n                           \n                              Optaflu\r\n\n                           \n                           \n                              Ludiomil)
+#: INV@definition
+msgid "**Description:** This refers to the product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name and, if appropriate, whether it is intended e.g. for babies, children or adults.
+
+EXAMPLES:
+
+ *  Agenerase
+ *  Optaflu
+ *  Ludiomil"
+msgstr "!!"
+
+# null
+#: POPUL
+msgid "TargetPopulationName"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the target population for the medicinal product if present in the medicinal product name\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'Broncho-Drug 3.5 mg-capsules for children', the target population part is "children"\n                           For 'Adult Chesty Cough Syrup', the target population part is "adult")
+#: POPUL@definition
+msgid "**Description:** This refers to the target population for the medicinal product if present in the medicinal product name
+
+**Examples:**
+
+ *  For 'Broncho-Drug 3.5 mg-capsules for children', the target population part is \"children\"
+ *  For 'Adult Chesty Cough Syrup', the target population part is \"adult\""
+msgstr "!!"
+
+# null
+#: SCI
+msgid "scientific name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the product common or scientific name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Agenerase: N/A\r\n\n                           \n                           \n                              For Optaflu: Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season)\r\n\n                           \n                           \n                              For Ludiomil: N/A)
+#: SCI@definition
+msgid "**Description:** This refers to the product common or scientific name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.
+
+EXAMPLES:
+
+ *  For Agenerase: N/A
+ *  For Optaflu: Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season)
+ *  For Ludiomil: N/A"
+msgstr "!!"
+
+# null
+#: STR
+msgid "strength name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the strength if present in the medicinal product name. The use of decimal points should be accommodated if required.\r\n\n                        EXAMPLES:\r\n\n                        \n                           \n                              For Agenerase 50 mg soft capsules: 50mg\r\n\n                           \n                           \n                              For Ludiomil 25mg-Filmtabletten: 25 mg\r\n\n                           \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): N/A)
+#: STR@definition
+msgid "**Description:** This refers to the strength if present in the medicinal product name. The use of decimal points should be accommodated if required.
+
+EXAMPLES:
+
+ *  For Agenerase 50 mg soft capsules: 50mg
+ *  For Ludiomil 25mg-Filmtabletten: 25 mg
+ *  For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): N/A"
+msgstr "!!"
+
+# null
+#: TIME
+msgid "TimeOrPeriodName"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to a time or time period that may be specified in the text of the medicinal product name\r\n\n                        \n                           Example:\n                        \r\n\n                        \n                           For an influenza vaccine 'Drug-FLU season 2008/2009', the time/period part is "2008/2009 season")
+#: TIME@definition
+msgid "**Description:** This refers to a time or time period that may be specified in the text of the medicinal product name
+
+**Example:**
+
+ *  For an influenza vaccine 'Drug-FLU season 2008/2009', the time/period part is \"2008/2009 season\""
+msgstr "!!"
+
+# null
+#: TMK
+msgid "trademark name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to trademark/company element if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              for Insulin Human Winthrop Comb 15: Winthrop)
+#: TMK@definition
+msgid "**Description:** This refers to trademark/company element if present in the medicinal product name.
+
+EXAMPLES:
+
+ *  for Insulin Human Winthrop Comb 15: Winthrop"
+msgstr "!!"
+
+# null
+#: USE
+msgid "intended use name"
+msgstr ""
+
+# null (!!when last translated was: Description: This refers to the intended use if present in the medicinal product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.\n\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'Drug-BI Caplets - Heartburn Relief', the intended use part is: "Heartburn Relief"\n                           For 'Medicine Honey Syrup for Soothing Coughs' the intended use part is "Soothing Coughs")
+#: USE@definition
+msgid "**Description:** This refers to the intended use if present in the medicinal product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.
+
+**Examples:**
+
+ *  For 'Drug-BI Caplets - Heartburn Relief', the intended use part is: \"Heartburn Relief\"
+ *  For 'Medicine Honey Syrup for Soothing Coughs' the intended use part is \"Soothing Coughs\""
+msgstr "!!"
+
+# null
+#: !!_OrganizationNamePartQualifier@definition
+msgid "OrganizationNamePartQualifier"
+msgstr ""
+
+# null
+#: !!IN@definition
+msgid "Indicates that a name part is just an initial. Initials do not imply a trailing period since this would not work with non-Latin scripts.  Initials may consist of more than one letter, e.g., \"Ph.\" could stand for \"Philippe\" or \"Th.\" for \"Thomas\"."
+msgstr ""
+
+# null
+#: !!LS@definition
+msgid "For organizations a suffix indicating the legal status, e.g., \"Inc.\", \"Co.\", \"AG\", \"GmbH\", \"B.V.\" \"S.A.\",  \"Ltd.\" etc."
+msgstr ""
+
+# null
+#: !!NB@definition
+msgid "In Europe and Asia, there are still people with nobility titles (aristocrats).  German \"von\" is generally a nobility title, not a mere voorvoegsel.  Others are \"Earl of\" or \"His Majesty King of...\" etc.  Rarely used nowadays, but some systems do keep track of this."
+msgstr ""
+
+# null
+#: !!PharmaceuticalEntityNamePartQualifiers@definition
+msgid "Description: Medication Name Parts are a means of specifying a range of acceptable \"official\" forms of the name of a product.  They are used as patterns against which input name strings may be matched for automatic identification of products from input text reports.   While they cover the concepts held under \"doseForm\" or \"route\" or \"strength\" the name parts are not the same and do not fit into a controlled vocabulary in the same way. By specifying up to 8 name parts a much larger range of possible names can be generated."
+msgstr ""
+
+# null
+#: !!CON@definition
+msgid "Description: This refers to the container if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): pre-filled syringe"
+msgstr ""
+
+# null
+#: !!DEV@definition
+msgid "Description: This refers to the qualifiers in the name for devices and is at the moment mainly applicable to insulins and inhalation products.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For the medicinal product Actrapid FlexPen 100 IU/ml Solution for injection Subcutaneous use: FlexPen."
+msgstr ""
+
+# null
+#: !!FLAV@definition
+msgid "Description: This refers to a flavor of the medicinal product if present in the medicinal product name.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'CoughCure Linctus Orange Flavor', the flavor part is \"Orange\"\n                           For 'Wonderdrug Syrup Cherry Flavor', the flavor part is \"Cherry\""
+msgstr ""
+
+# null
+#: !!FORMUL@definition
+msgid "Description: This refers to the formulation of the medicinal product if present in the medicinal product name.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'SpecialMed Sugar Free Cough Syrup', the formulation name part is \"Sugar Free\"\n                           For 'QuickCure Gluten-free Bulk Fibre', the formulation name part is \"gluten-free\""
+msgstr ""
+
+# null
+#: !!FRM@definition
+msgid "Description: This refers to the pharmaceutical form/ if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Agenerase 50 mg soft capsules: Soft Capsules\r\n\n                           \n                           \n                              For Ludiomil 25mg-Filmtabletten: Filmtabletten\r\n\n                           \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): suspension for injection"
+msgstr ""
+
+# null
+#: !!INV@definition
+msgid "Description: This refers to the product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name and, if appropriate, whether it is intended e.g. for babies, children or adults. \r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              Agenerase\r\n\n                           \n                           \n                              Optaflu\r\n\n                           \n                           \n                              Ludiomil"
+msgstr ""
+
+# null
+#: !!POPUL@definition
+msgid "Description: This refers to the target population for the medicinal product if present in the medicinal product name\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'Broncho-Drug 3.5 mg-capsules for children', the target population part is \"children\"\n                           For 'Adult Chesty Cough Syrup', the target population part is \"adult\""
+msgstr ""
+
+# null
+#: !!SCI@definition
+msgid "Description: This refers to the product common or scientific name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              For Agenerase: N/A\r\n\n                           \n                           \n                              For Optaflu: Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season)\r\n\n                           \n                           \n                              For Ludiomil: N/A"
+msgstr ""
+
+# null
+#: !!STR@definition
+msgid "Description: This refers to the strength if present in the medicinal product name. The use of decimal points should be accommodated if required.\r\n\n                        EXAMPLES:\r\n\n                        \n                           \n                              For Agenerase 50 mg soft capsules: 50mg\r\n\n                           \n                           \n                              For Ludiomil 25mg-Filmtabletten: 25 mg\r\n\n                           \n                           \n                              For Optaflu suspension for injection in pre-filled syringe Influenza vaccine (surface antigen, inactivated, prepared in cell culture) (2007/2008 season): N/A"
+msgstr ""
+
+# null
+#: !!TIME@definition
+msgid "Description: This refers to a time or time period that may be specified in the text of the medicinal product name\r\n\n                        \n                           Example:\n                        \r\n\n                        \n                           For an influenza vaccine 'Drug-FLU season 2008/2009', the time/period part is \"2008/2009 season\""
+msgstr ""
+
+# null
+#: !!TMK@definition
+msgid "Description: This refers to trademark/company element if present in the medicinal product name.\r\n\n                        EXAMPLES: \r\n\n                        \n                           \n                              for Insulin Human Winthrop Comb 15: Winthrop"
+msgstr ""
+
+# null
+#: !!USE@definition
+msgid "Description: This refers to the intended use if present in the medicinal product name without the trademark or the name of the marketing authorization holder or any other descriptor reflected in the product name.\n\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           For 'Drug-BI Caplets - Heartburn Relief', the intended use part is: \"Heartburn Relief\"\n                           For 'Medicine Honey Syrup for Soothing Coughs' the intended use part is \"Soothing Coughs\""
+msgstr ""
+
+# null
+#: !!_PersonNamePartQualifier@definition
+msgid "PersonNamePartQualifier"
+msgstr ""
+
+# null
+#: !!_PersonNamePartAffixTypes@definition
+msgid "PersonNamePartAffixTypes"
+msgstr ""
+
+# null
+#: !!_PersonNamePartChangeQualifier@definition
+msgid "PersonNamePartChangeQualifier"
+msgstr ""
+
+# null
+#: !!_PersonNamePartMiscQualifier@definition
+msgid "PersonNamePartMiscQualifier"
+msgstr ""
+

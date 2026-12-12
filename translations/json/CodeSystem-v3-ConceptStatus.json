@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-ConceptStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Concept code is active and in use",
+      "target" : ""
+    },
+    {
+      "id" : "D",
+      "source" : "Deleted",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Concept code is not longer in use anywhere.",
+      "target" : ""
+    },
+    {
+      "id" : "P",
+      "source" : "Proposed",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Proposed but not yet in general use",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Retired",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Concept code has been used previously, but is no longer value for new use.",
+      "target" : ""
+    }]
+  }]
+}

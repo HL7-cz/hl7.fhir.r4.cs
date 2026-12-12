@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-financial-taskinputtype" original="Resource CodeSystem-financial-taskinputtype" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="include">
+        <source>Include</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="include@definition">
+        <source>The name of a resource to include in a selection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="exclude">
+        <source>Exclude</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="exclude@definition">
+        <source>The name of a resource to not include in a selection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="origresponse">
+        <source>Original Response</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="origresponse@definition">
+        <source>A reference to the response resource to the original processing of a resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="reference">
+        <source>Reference Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="reference@definition">
+        <source>A reference value which must be quoted to authorize an action.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="item">
+        <source>Item Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="item@definition">
+        <source>The sequence number associated with an item for reprocessing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="period">
+        <source>Period</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="period@definition">
+        <source>The reference period for the action being requested.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="status">
+        <source>Status code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-financial-taskinputtype" resname="status@definition">
+        <source>The processing status from a check on the processing status of a resource such as the adjudication of a claim.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

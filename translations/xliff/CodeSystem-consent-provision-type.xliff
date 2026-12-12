@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-consent-provision-type" original="Resource CodeSystem-consent-provision-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consent-provision-type" resname="deny">
+        <source>Opt Out</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-provision-type" resname="deny@definition">
+        <source>Consent is denied for actions meeting these rules.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-provision-type" resname="permit">
+        <source>Opt In</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-provision-type" resname="permit@definition">
+        <source>Consent is provided for actions meeting these rules.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

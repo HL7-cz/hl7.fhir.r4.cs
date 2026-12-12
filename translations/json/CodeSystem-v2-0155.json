@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0155",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AL",
+      "source" : "Always",
+      "target" : ""
+    },
+    {
+      "id" : "AL@definition",
+      "source" : "Always",
+      "target" : null
+    },
+    {
+      "id" : "NE",
+      "source" : "Never",
+      "target" : ""
+    },
+    {
+      "id" : "NE@definition",
+      "source" : "Never",
+      "target" : null
+    },
+    {
+      "id" : "ER",
+      "source" : "Error/reject conditions only",
+      "target" : ""
+    },
+    {
+      "id" : "ER@definition",
+      "source" : "Error/reject conditions only",
+      "target" : null
+    },
+    {
+      "id" : "SU",
+      "source" : "Successful completion only",
+      "target" : ""
+    },
+    {
+      "id" : "SU@definition",
+      "source" : "Successful completion only",
+      "target" : null
+    }]
+  }]
+}

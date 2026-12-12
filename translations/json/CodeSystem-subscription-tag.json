@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-subscription-tag",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "queued",
+      "source" : "Queued",
+      "target" : ""
+    },
+    {
+      "id" : "queued@definition",
+      "source" : "The message has been queued for processing on a destination systems.",
+      "target" : ""
+    },
+    {
+      "id" : "delivered",
+      "source" : "Delivered",
+      "target" : ""
+    },
+    {
+      "id" : "delivered@definition",
+      "source" : "The message has been delivered to its intended recipient.",
+      "target" : ""
+    }]
+  }]
+}

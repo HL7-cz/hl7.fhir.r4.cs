@@ -1,0 +1,127 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-measure-population" original="Resource CodeSystem-measure-population" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-measure-population" resname="initial-population">
+        <source>Initial Population</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="initial-population@definition">
+        <source>The initial population criteria refers to all patients, subjects, or events to be evaluated by a quality measure involving patients or subjects who share a common set of specified characterstics. All patients, subjects, or events counted (for example, as numerator, as denominator) are drawn from the initial population.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="numerator">
+        <source>Numerator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="numerator@definition">
+        <source>The numerator inclusion statement describes the process, condition, event, or outcome that satisfies the measure’s focus or intent. The numerator inclusion statement includes parameters such as: 
+
+ * the Event or events that will satisfy the numerator inclusion criteria 
+ * the Performance period or time interval in which the numerator event must occur, if it is different from that used for identifying the denominator. 
+
+ Note that this code is used to identify the starting inclusion criteria for the numerator. The final calculated numerator must be determined by considering all relevant criteria for the scoring type, including numerator inclusion and exclusion criteria. 
+
+ Source: https://mmshub.cms.gov/measure-lifecycle/measure-specification/develop-specification/numerator</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="numerator-exclusion">
+        <source>Numerator Exclusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="numerator-exclusion@definition">
+        <source>Numerator exclusion criteria define patients, subjects, or events to be excluded from the numerator. Numerator exclusions are used in proportion and ratio measures to help narrow the numerator (for inverted measures).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="denominator">
+        <source>Denominator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="denominator@definition">
+        <source>Denominator inclusion criteria define the patients, subjects, or events that should be included in the lower portion of a fraction used to calculate a rate, proportion, or ratio. 
+
+ Note that this code is used to identify the starting inclusion criteria for the denominator. The final calculated denominator must be determined by considering all relevant criteria for the scoring type, including denominator inclusion, exclusion, and exception criteria. The final calculated denominator can be the same as the initial population, or a subset of the initial population to further constrain the population for the purpose of the measure.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="denominator-exclusion">
+        <source>Denominator Exclusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="denominator-exclusion@definition">
+        <source>Denominator exclusion criteria define patients, subjects, or events that should be excluded from the denominator. Denominator exclusions are used in proportion and ratio measures to help narrow the denominator. For example, patients with bilateral lower extremity amputations would be listed as a denominator exclusion for a measure requiring foot exams.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="denominator-exception">
+        <source>Denominator Exception</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="denominator-exception@definition">
+        <source>Denominator exceptions are conditions that should remove a patient, subject, or event from the denominator of a measure only if the numerator criteria are not met. Denominator exception allows for adjustment of the calculated score for those providers with higher risk populations. Denominator exception criteria are only used in proportion measures.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="measure-population">
+        <source>Measure Population</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="measure-population@definition">
+        <source>Measure population inclusion criteria define the patients, subjects, or events for which the measure observation should be taken. Measure populations are used for continuous variable measures rather than numerator and denominator criteria. 
+
+ Note that this code is used to identify the starting inclusion criteria for the measure population. The final calculated measure population must be determined by considering all relevant criteria for the scoring type, including measure population inclusion and exclusion criteria.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="measure-population-exclusion">
+        <source>Measure Population Exclusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="measure-population-exclusion@definition">
+        <source>Measure population exclusion criteria define the patients or events that should be excluded from the measure population before determining the outcome of one or more continuous variables defined for the measure observation. Measure population exclusion criteria are used within continuous variable measures to help narrow the measure population.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="measure-observation">
+        <source>Measure Observation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="measure-observation@definition">
+        <source>Measure observation criteria are used to define an individual observation to be performed for each patient, subject, or event in the measure population. Measure observations for each case in the population are aggregated to determine the overall measure score for the population.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!initial-population@definition">
+        <source>The initial population refers to all patients or events to be evaluated by a quality measure involving patients who share a common set of specified characterstics. All patients or events counted (for example, as numerator, as denominator) are drawn from the initial population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!numerator@definition">
+        <source>The upper portion of a fraction used to calculate a rate, proportion, or ratio. Also called the measure focus, it is the target process, condition, event, or outcome. Numerator criteria are the processes or outcomes expected for each patient, or event defined in the denominator. A numerator statement describes the clinical action that satisfies the conditions of the measure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!numerator-exclusion@definition">
+        <source>Numerator exclusion criteria define patients or events to be removed from the numerator. Numerator exclusions are used in proportion and ratio measures to help narrow the numerator (for inverted measures).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!denominator@definition">
+        <source>The lower portion of a fraction used to calculate a rate, proportion, or ratio. The denominator can be the same as the initial population, or a subset of the initial population to further constrain the population for the purpose of the measure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!denominator-exclusion@definition">
+        <source>Denominator exclusion criteria define patients or events that should be removed from the denominator before determining if numerator criteria are met. Denominator exclusions are used in proportion and ratio measures to help narrow the denominator. For example, patients with bilateral lower extremity amputations would be listed as a denominator exclusion for a measure requiring foot exams.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!denominator-exception@definition">
+        <source>Denominator exceptions are conditions that should remove a patient or event from the denominator of a measure only if the numerator criteria are not met. Denominator exception allows for adjustment of the calculated score for those providers with higher risk populations. Denominator exception criteria are only used in proportion measures.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!measure-population@definition">
+        <source>Measure population criteria define the patients or events for which the individual observation for the measure should be taken. Measure populations are used for continuous variable measures rather than numerator and denominator criteria.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!measure-population-exclusion@definition">
+        <source>Measure population criteria define the patients or events that should be removed from the measure population before determining the outcome of one or more continuous variables defined for the measure observation. Measure population exclusion criteria are used within continuous variable measures to help narrow the measure population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-population" resname="!!measure-observation@definition">
+        <source>Defines the individual observation to be performed for each patient or event in the measure population. Measure observations for each case in the population are aggregated to determine the overall measure score for the population.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

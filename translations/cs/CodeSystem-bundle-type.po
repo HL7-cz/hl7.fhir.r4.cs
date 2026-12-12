@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: document
+msgctxt "document"
+msgid "Document"
+msgstr ""
+
+#: document@definition
+msgctxt "document@definition"
+msgid "The bundle is a document. The first resource is a Composition."
+msgstr ""
+
+#: message
+msgctxt "message"
+msgid "Message"
+msgstr ""
+
+#: message@definition
+msgctxt "message@definition"
+msgid "The bundle is a message. The first resource is a MessageHeader."
+msgstr ""
+
+#: transaction
+msgctxt "transaction"
+msgid "Transaction"
+msgstr ""
+
+#: transaction@definition
+msgctxt "transaction@definition"
+msgid "The bundle is a transaction - intended to be processed by a server as an atomic commit."
+msgstr ""
+
+#: transaction-response
+msgctxt "transaction-response"
+msgid "Transaction Response"
+msgstr ""
+
+#: transaction-response@definition
+msgctxt "transaction-response@definition"
+msgid "The bundle is a transaction response. Because the response is a transaction response, the transaction has succeeded, and all responses are error free."
+msgstr ""
+
+#: batch
+msgctxt "batch"
+msgid "Batch"
+msgstr ""
+
+#: batch@definition
+msgctxt "batch@definition"
+msgid "The bundle is a set of actions - intended to be processed by a server as a group of independent actions."
+msgstr ""
+
+#: batch-response
+msgctxt "batch-response"
+msgid "Batch Response"
+msgstr ""
+
+#: batch-response@definition
+msgctxt "batch-response@definition"
+msgid "The bundle is a batch response. Note that as a batch, some responses may indicate failure and others success."
+msgstr ""
+
+#: history
+msgctxt "history"
+msgid "History List"
+msgstr ""
+
+#: history@definition
+msgctxt "history@definition"
+msgid "The bundle is a list of resources from a history interaction on a server."
+msgstr ""
+
+#: searchset
+msgctxt "searchset"
+msgid "Search Results"
+msgstr ""
+
+#: searchset@definition
+msgctxt "searchset@definition"
+msgid "The bundle is a list of resources returned as a result of a search/query interaction, operation, or message."
+msgstr ""
+
+#: collection
+msgctxt "collection"
+msgid "Collection"
+msgstr ""
+
+#: collection@definition
+msgctxt "collection@definition"
+msgid "The bundle is a set of resources collected into a single package for ease of distribution that imposes no processing obligations or behavioral rules beyond persistence."
+msgstr ""

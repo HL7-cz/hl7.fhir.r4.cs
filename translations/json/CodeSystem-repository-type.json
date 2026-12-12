@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-repository-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "directlink",
+      "source" : "Click and see",
+      "target" : ""
+    },
+    {
+      "id" : "directlink@definition",
+      "source" : "When URL is clicked, the resource can be seen directly (by webpage or by download link format).",
+      "target" : ""
+    },
+    {
+      "id" : "openapi",
+      "source" : "The URL is the RESTful or other kind of API that can access to the result.",
+      "target" : ""
+    },
+    {
+      "id" : "openapi@definition",
+      "source" : "When the API method (e.g. [base_url]/[parameter]) related with the URL of the website is executed, the resource can be seen directly (usually in JSON or XML format).",
+      "target" : ""
+    },
+    {
+      "id" : "login",
+      "source" : "Result cannot be access unless an account is logged in",
+      "target" : ""
+    },
+    {
+      "id" : "login@definition",
+      "source" : "When logged into the website, the resource can be seen.",
+      "target" : ""
+    },
+    {
+      "id" : "oauth",
+      "source" : "Result need to be fetched with API and need LOGIN( or cookies are required when visiting the link of resource)",
+      "target" : ""
+    },
+    {
+      "id" : "oauth@definition",
+      "source" : "When logged in and  follow the API in the website related with URL, the resource can be seen.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Some other complicated or particular way to get resource from URL.",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Some other complicated or particular way to get resource from URL.",
+      "target" : ""
+    }]
+  }]
+}

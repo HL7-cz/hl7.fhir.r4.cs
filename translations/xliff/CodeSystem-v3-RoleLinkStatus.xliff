@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-RoleLinkStatus" original="Resource CodeSystem-v3-RoleLinkStatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="NORMAL">
+        <source>normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="NORMAL@definition">
+        <source>**Description:** The 'typical' state. Excludes &quot;nullified&quot; which represents the termination state of a RoleLink instance that was created in error.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="ACTIVE">
+        <source>active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="ACTIVE@definition">
+        <source>**Description:** The state indicates the RoleLink is in progress.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="CANCELLED">
+        <source>cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="CANCELLED@definition">
+        <source>**Description:** The terminal state resulting from abandoning the RoleLink prior to or after activation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="COMPLETED">
+        <source>completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="COMPLETED@definition">
+        <source>**Description:** The terminal state representing the successful completion of the RoleLink.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="PENDING">
+        <source>pending</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="PENDING@definition">
+        <source>**Description:** The state indicates the RoleLink has not yet become active.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="NULLIFIED">
+        <source>nullified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="NULLIFIED@definition">
+        <source>**Description:** The state representing the termination of a RoleLink instance that was created in error.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="!!NORMAL@definition">
+        <source>Description: The 'typical' state. Excludes &quot;nullified&quot; which represents the termination state of a RoleLink instance that was created in error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="!!ACTIVE@definition">
+        <source>Description: The state indicates the RoleLink is in progress.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="!!CANCELLED@definition">
+        <source>Description: The terminal state resulting from abandoning the RoleLink prior to or after activation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="!!COMPLETED@definition">
+        <source>Description: The terminal state representing the successful completion of the RoleLink.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="!!PENDING@definition">
+        <source>Description: The state indicates the RoleLink has not yet become active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-RoleLinkStatus" resname="!!NULLIFIED@definition">
+        <source>Description: The state representing the termination of a RoleLink instance that was created in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

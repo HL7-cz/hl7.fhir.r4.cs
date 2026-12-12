@@ -1,0 +1,161 @@
+{
+  "id" : "CodeSystem-v3-substanceAdminSubstitution",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_ActSubstanceAdminSubstitutionCode",
+      "source" : "ActSubstanceAdminSubstitutionCode",
+      "target" : ""
+    },
+    {
+      "id" : "_ActSubstanceAdminSubstitutionCode@definition",
+      "original" : "Description: Substitution occurred or is permitted with another product that may potentially have different ingredients, but having the same biological and therapeutic effects.",
+      "source" : "Substitution occurred or is permitted with another product that may potentially have different ingredients, but having the same biological and therapeutic effects.",
+      "target" : "!!"
+    },
+    {
+      "id" : "E",
+      "source" : "equivalent",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "original" : "Description: Substitution occurred or is permitted with another bioequivalent and therapeutically equivalent product.",
+      "source" : "Substitution occurred or is permitted with another bioequivalent and therapeutically equivalent product.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EC",
+      "source" : "equivalent composition",
+      "target" : ""
+    },
+    {
+      "id" : "EC@definition",
+      "original" : "Description: \\n                        \\r\\n\\n                        Substitution occurred or is permitted with another product that is a:\\r\\n\\n                        \\n                           pharmaceutical alternative containing the same active ingredient but is formulated with different salt, ester\\n                           pharmaceutical equivalent that has the same active ingredient, strength, dosage form and route of administration\\n                        \\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           \\n                              Pharmaceutical alternative: Erythromycin Ethylsuccinate for Erythromycin Stearate\\n                           \\n                              Pharmaceutical equivalent: Lisonpril for Zestril",
+      "source" : "Substitution occurred or is permitted with another product that is a:\r\n\r\n *  pharmaceutical alternative containing the same active ingredient but is formulated with different salt, ester\r\n *  pharmaceutical equivalent that has the same active ingredient, strength, dosage form and route of administration\r\n\r\n*Examples:* \r\n\r\n *  *Pharmaceutical alternative:* Erythromycin Ethylsuccinate for Erythromycin Stearate\r\n *  *Pharmaceutical equivalent:* Lisonpril for Zestril",
+      "target" : "!!"
+    },
+    {
+      "id" : "BC",
+      "source" : "brand composition",
+      "target" : ""
+    },
+    {
+      "id" : "BC@definition",
+      "original" : "Description: \\n                        \\r\\n\\n                        Substitution occurred or is permitted between equivalent Brands but not Generics\\r\\n\\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Zestril  for Prinivil\\n                           Coumadin for Jantoven",
+      "source" : "Substitution occurred or is permitted between equivalent Brands but not Generics\r\n\r\n*Examples:* \r\n\r\n *  Zestril for Prinivil\r\n *  Coumadin for Jantoven",
+      "target" : "!!"
+    },
+    {
+      "id" : "G",
+      "source" : "generic composition",
+      "target" : ""
+    },
+    {
+      "id" : "G@definition",
+      "original" : "Description: Substitution occurred or is permitted between equivalent Generics but not Brands\\r\\n\\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Lisnopril (Lupin Corp) for Lisnopril (Wockhardt Corp)",
+      "source" : "Substitution occurred or is permitted between equivalent Generics but not Brands\r\n\r\n*Examples:* \r\n\r\n *  Lisnopril (Lupin Corp) for Lisnopril (Wockhardt Corp)",
+      "target" : "!!"
+    },
+    {
+      "id" : "TE",
+      "source" : "therapeutic alternative",
+      "target" : ""
+    },
+    {
+      "id" : "TE@definition",
+      "original" : "Description: Substitution occurred or is permitted with another product having the same therapeutic objective and safety profile.\\r\\n\\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           ranitidine for Tagamet",
+      "source" : "Substitution occurred or is permitted with another product having the same therapeutic objective and safety profile.\r\n\r\n*Examples:* \r\n\r\n *  ranitidine for Tagamet",
+      "target" : "!!"
+    },
+    {
+      "id" : "TB",
+      "source" : "therapeutic brand",
+      "target" : ""
+    },
+    {
+      "id" : "TB@definition",
+      "original" : "Description: Substitution occurred or is permitted between therapeutically equivalent Brands but not Generics\\r\\n>\\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Zantac for Tagamet",
+      "source" : "Substitution occurred or is permitted between therapeutically equivalent Brands but not Generics\r\n\r\n>\r\n\r\n*Examples:* \r\n\r\n *  Zantac for Tagamet",
+      "target" : "!!"
+    },
+    {
+      "id" : "TG",
+      "source" : "therapeutic generic",
+      "target" : ""
+    },
+    {
+      "id" : "TG@definition",
+      "original" : "Description: Substitution occurred or is permitted between therapeutically equivalent Generics but not Brands\\r\\n>\\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Ranitidine  for cimetidine",
+      "source" : "Substitution occurred or is permitted between therapeutically equivalent Generics but not Brands\r\n\r\n>\r\n\r\n*Examples:* \r\n\r\n *  Ranitidine for cimetidine",
+      "target" : "!!"
+    },
+    {
+      "id" : "F",
+      "source" : "formulary",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "original" : "Description: This substitution was performed or is permitted based on formulary guidelines.",
+      "source" : "This substitution was performed or is permitted based on formulary guidelines.",
+      "target" : "!!"
+    },
+    {
+      "id" : "N",
+      "source" : "none",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No substitution occurred or is permitted.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_ActSubstanceAdminSubstitutionCode@definition",
+      "source" : "Description: Substitution occurred or is permitted with another product that may potentially have different ingredients, but having the same biological and therapeutic effects.",
+      "target" : ""
+    },
+    {
+      "id" : "!!E@definition",
+      "source" : "Description: Substitution occurred or is permitted with another bioequivalent and therapeutically equivalent product.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EC@definition",
+      "source" : "Description: \\n                        \\r\\n\\n                        Substitution occurred or is permitted with another product that is a:\\r\\n\\n                        \\n                           pharmaceutical alternative containing the same active ingredient but is formulated with different salt, ester\\n                           pharmaceutical equivalent that has the same active ingredient, strength, dosage form and route of administration\\n                        \\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           \\n                              Pharmaceutical alternative: Erythromycin Ethylsuccinate for Erythromycin Stearate\\n                           \\n                              Pharmaceutical equivalent: Lisonpril for Zestril",
+      "target" : ""
+    },
+    {
+      "id" : "!!BC@definition",
+      "source" : "Description: \\n                        \\r\\n\\n                        Substitution occurred or is permitted between equivalent Brands but not Generics\\r\\n\\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Zestril  for Prinivil\\n                           Coumadin for Jantoven",
+      "target" : ""
+    },
+    {
+      "id" : "!!G@definition",
+      "source" : "Description: Substitution occurred or is permitted between equivalent Generics but not Brands\\r\\n\\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Lisnopril (Lupin Corp) for Lisnopril (Wockhardt Corp)",
+      "target" : ""
+    },
+    {
+      "id" : "!!TE@definition",
+      "source" : "Description: Substitution occurred or is permitted with another product having the same therapeutic objective and safety profile.\\r\\n\\n                        \\n                           Examples: \\n                        \\r\\n\\n                        \\n                           ranitidine for Tagamet",
+      "target" : ""
+    },
+    {
+      "id" : "!!TB@definition",
+      "source" : "Description: Substitution occurred or is permitted between therapeutically equivalent Brands but not Generics\\r\\n>\\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Zantac for Tagamet",
+      "target" : ""
+    },
+    {
+      "id" : "!!TG@definition",
+      "source" : "Description: Substitution occurred or is permitted between therapeutically equivalent Generics but not Brands\\r\\n>\\n                           Examples: \\n                        \\r\\n\\n                        \\n                           Ranitidine  for cimetidine",
+      "target" : ""
+    },
+    {
+      "id" : "!!F@definition",
+      "source" : "Description: This substitution was performed or is permitted based on formulary guidelines.",
+      "target" : ""
+    }]
+  }]
+}

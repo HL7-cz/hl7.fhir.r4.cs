@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-ex-paymenttype",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "complete",
+      "source" : "Complete",
+      "target" : ""
+    },
+    {
+      "id" : "complete@definition",
+      "source" : "Complete (final) payment of the benefit under the Claim less any adjustments.",
+      "target" : ""
+    },
+    {
+      "id" : "partial",
+      "source" : "Partial",
+      "target" : ""
+    },
+    {
+      "id" : "partial@definition",
+      "source" : "Partial payment of the benefit under the Claim less any adjustments.",
+      "target" : ""
+    }]
+  }]
+}

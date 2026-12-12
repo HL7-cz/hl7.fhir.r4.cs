@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-consent-scope",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "adr",
+      "source" : "Advanced Care Directive",
+      "target" : ""
+    },
+    {
+      "id" : "adr@definition",
+      "source" : "Actions to be taken if they are no longer able to make decisions for themselves",
+      "target" : ""
+    },
+    {
+      "id" : "research",
+      "source" : "Research",
+      "target" : ""
+    },
+    {
+      "id" : "research@definition",
+      "source" : "Consent to participate in research protocol and information sharing required",
+      "target" : ""
+    },
+    {
+      "id" : "patient-privacy",
+      "source" : "Privacy Consent",
+      "target" : ""
+    },
+    {
+      "id" : "patient-privacy@definition",
+      "source" : "Agreement to collect, access, use or disclose (share) information",
+      "target" : ""
+    },
+    {
+      "id" : "treatment",
+      "source" : "Treatment",
+      "target" : ""
+    },
+    {
+      "id" : "treatment@definition",
+      "source" : "Consent to undergo a specific treatment",
+      "target" : ""
+    }]
+  }]
+}

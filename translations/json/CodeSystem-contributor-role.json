@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-contributor-role",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "publisher",
+      "source" : "Publisher",
+      "target" : ""
+    },
+    {
+      "id" : "publisher@definition",
+      "source" : "Entity that makes the content available for public use",
+      "target" : ""
+    },
+    {
+      "id" : "author",
+      "source" : "Author/Creator",
+      "target" : ""
+    },
+    {
+      "id" : "author@definition",
+      "source" : "An entity primarily responsible for making the resource, often called author or creator",
+      "target" : ""
+    },
+    {
+      "id" : "reviewer",
+      "source" : "Reviewer",
+      "target" : ""
+    },
+    {
+      "id" : "reviewer@definition",
+      "source" : "Entity that examines the content, formally or informally, and suggests revisions or comments",
+      "target" : ""
+    },
+    {
+      "id" : "endorser",
+      "source" : "Endorser",
+      "target" : ""
+    },
+    {
+      "id" : "endorser@definition",
+      "source" : "Entity that supports, approves, or advocates for the content",
+      "target" : ""
+    },
+    {
+      "id" : "editor",
+      "source" : "Editor",
+      "target" : ""
+    },
+    {
+      "id" : "editor@definition",
+      "source" : "Entity that revises or has authority to control the content",
+      "target" : ""
+    },
+    {
+      "id" : "informant",
+      "source" : "Informant",
+      "target" : ""
+    },
+    {
+      "id" : "informant@definition",
+      "source" : "Entity that supplies information",
+      "target" : ""
+    },
+    {
+      "id" : "funder",
+      "source" : "Funder",
+      "target" : ""
+    },
+    {
+      "id" : "funder@definition",
+      "source" : "Entity that supplies financial support",
+      "target" : ""
+    },
+    {
+      "id" : "recorder",
+      "source" : "Recorder",
+      "target" : ""
+    },
+    {
+      "id" : "recorder@definition",
+      "source" : "Entity that entered the data into the Resource instance, if different than the author or creator of the intellectual property contained within the Resource instance",
+      "target" : ""
+    }]
+  }]
+}

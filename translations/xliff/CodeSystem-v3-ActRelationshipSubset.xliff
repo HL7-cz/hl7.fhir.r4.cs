@@ -1,0 +1,126 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ActRelationshipSubset" original="Resource CodeSystem-v3-ActRelationshipSubset" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="_ParticipationSubset">
+        <source>ParticipationSubset</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="_ParticipationSubset@definition">
+        <source>Used to indicate that the participation is a filtered subset of the total participations of the same type owned by the Act.
+
+Used when there is a need to limit the participations to the first, the last, the next or some other filtered subset.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="FUTURE">
+        <source>expected future</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="FUTURE@definition">
+        <source>An occurrence that is scheduled to occur in the future. An Act whose effective time is greater than 'now', where 'now' is the time the instance is authored.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="FUTSUM">
+        <source>future summary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="FUTSUM@definition">
+        <source>Represents a 'summary' of all acts that are scheduled to occur in the future (whose effective time is greater than 'now' where is the time the instance is authored.). The effectiveTime represents the outer boundary of all occurrences, repeatNumber represents the total number of repetitions, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="LAST">
+        <source>expected last</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="LAST@definition">
+        <source>Restricted to the latest known occurrence that is scheduled to occur. The Act with the highest known effective time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="NEXT">
+        <source>expected next</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="NEXT@definition">
+        <source>Restricted to the nearest recent known occurrence scheduled to occur in the future. The Act with the lowest effective time, still greater than 'now'. ('now' is the time the instance is authored.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="PAST">
+        <source>previous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="PAST@definition">
+        <source>An occurrence that occurred or was scheduled to occur in the past. An Act whose effective time is less than 'now'. ('now' is the time the instance is authored.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="FIRST">
+        <source>first known</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="FIRST@definition">
+        <source>Restricted to the earliest known occurrence that occurred or was scheduled to occur in the past. The Act with the lowest effective time. ('now' is the time the instance is authored.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="PREVSUM">
+        <source>previous summary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="PREVSUM@definition">
+        <source>Represents a 'summary' of all acts that previously occurred or were scheduled to occur. The effectiveTime represents the outer boundary of all occurrences, repeatNumber represents the total number of repetitions, etc. ('now' is the time the instance is authored.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="RECENT">
+        <source>most recent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="RECENT@definition">
+        <source>Restricted to the most recent known occurrence that occurred or was scheduled to occur in the past. The Act with the most recent effective time, still less than 'now'. ('now' is the time the instance is authored.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="SUM">
+        <source>summary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="SUM@definition">
+        <source>Represents a 'summary' of all acts that have occurred or were scheduled to occur and which are scheduled to occur in the future. The effectiveTime represents the outer boundary of all occurrences, repeatNumber represents the total number of repetitions, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="ActRelationshipExpectedSubset">
+        <source>ActRelationshipExpectedSubset</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="ActRelationshipPastSubset">
+        <source>ActRelationshipPastSubset</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="MAX">
+        <source>maximum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="MAX@definition">
+        <source>The occurrence whose value attribute is greater than all other occurrences at the time the instance is created.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="MIN">
+        <source>minimum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="MIN@definition">
+        <source>The occurrence whose value attribute is less than all other occurrences at the time the instance is created.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="!!_ParticipationSubset@definition">
+        <source>Used to indicate that the participation is a filtered subset of the total participations of the same type owned by the Act. \r\n\n                        Used when there is a need to limit the participations to the first, the last, the next or some other filtered subset.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="!!ActRelationshipExpectedSubset@definition">
+        <source>ActRelationshipExpectedSubset</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipSubset" resname="!!ActRelationshipPastSubset@definition">
+        <source>ActRelationshipPastSubset</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

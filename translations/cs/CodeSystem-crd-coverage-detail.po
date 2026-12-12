@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _limitation
+msgctxt "_limitation"
+msgid "Limitation details"
+msgstr ""
+
+#: _limitation@definition
+msgctxt "_limitation@definition"
+msgid "Identifies detail codes that define limitations of coverage.  (Category should be 'cat-limitation')"
+msgstr ""
+
+#: allowed-quantity
+msgctxt "allowed-quantity"
+msgid "Maximum quantity"
+msgstr ""
+
+#: allowed-quantity@definition
+msgctxt "allowed-quantity@definition"
+msgid "Indicates limitations on the number of services/products allowed (possibly per time period).  Value should be a Quantity"
+msgstr ""
+
+#: allowed-period
+msgctxt "allowed-period"
+msgid "Maximum allowed period"
+msgstr ""
+
+#: allowed-period@definition
+msgctxt "allowed-period@definition"
+msgid "Indicates the maximum period of time that can be covered in a single order.  Value should be a Period"
+msgstr ""
+
+#: _decisional
+msgctxt "_decisional"
+msgid "Decisional details"
+msgstr ""
+
+#: _decisional@definition
+msgctxt "_decisional@definition"
+msgid "Identifies detail codes that may impact patient and clinician decision making  (Category should be 'cat-decisional')"
+msgstr ""
+
+#: in-network-copay
+msgctxt "in-network-copay"
+msgid "Copay for in-network"
+msgstr ""
+
+#: in-network-copay@definition
+msgctxt "in-network-copay@definition"
+msgid "Indicates a percentage co-pay to expect if delivered in-network.  Value should be a Quantity."
+msgstr ""
+
+#: out-network-copay
+msgctxt "out-network-copay"
+msgid "Copay for out-of-network"
+msgstr ""
+
+#: out-network-copay@definition
+msgctxt "out-network-copay@definition"
+msgid "Indicates a percentage co-pay to expect if delivered out-of-network.  Value should be a Quantity."
+msgstr ""
+
+#: concurrent-review
+msgctxt "concurrent-review"
+msgid "Concurrent review"
+msgstr ""
+
+#: concurrent-review@definition
+msgctxt "concurrent-review@definition"
+msgid "Additional payer-defined documentation will be required prior to claim payment.  Value should be a boolean."
+msgstr ""
+
+#: appropriate-use-needed
+msgctxt "appropriate-use-needed"
+msgid "Appropriate use"
+msgstr ""
+
+#: appropriate-use-needed@definition
+msgctxt "appropriate-use-needed@definition"
+msgid "Payer-defined appropriate use process must be invoked to determine coverage.  Value should be a boolean."
+msgstr ""
+
+#: _other
+msgctxt "_other"
+msgid "Other details"
+msgstr ""
+
+#: _other@definition
+msgctxt "_other@definition"
+msgid "Identifies detail codes that are generally not relevant to clinicians/patients  (Category should be 'cat-other')"
+msgstr ""
+
+#: policy-link
+msgctxt "policy-link"
+msgid "Policy Link"
+msgstr ""
+
+#: policy-link@definition
+msgctxt "policy-link@definition"
+msgid "A URL pointing to the specific portion of a payer policy, coverage agreement or similar authoritative document that provides a portion of the basis for the decision documented in the coverage-information.  Value should be a url."
+msgstr ""
+
+#: instructions
+msgctxt "instructions"
+msgid "Instructions"
+msgstr ""
+
+#: instructions@definition
+msgctxt "instructions@definition"
+msgid "Information to display to the user that gives guidance about what steps to take in achieving the recommended actions identified by this coverage-information (e.g. special instructions about requesting authorization, details about information needed, details about data retention, etc.).  Value should be a string.  (Category may vary.)"
+msgstr ""

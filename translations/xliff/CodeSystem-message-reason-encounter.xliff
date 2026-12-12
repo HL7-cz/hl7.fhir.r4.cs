@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-message-reason-encounter" original="Resource CodeSystem-message-reason-encounter" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="admit">
+        <source>Admit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="admit@definition">
+        <source>The patient has been admitted.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="discharge">
+        <source>Discharge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="discharge@definition">
+        <source>The patient has been discharged.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="absent">
+        <source>Absent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="absent@definition">
+        <source>The patient has temporarily left the institution.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="return">
+        <source>Returned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="return@definition">
+        <source>The patient has returned from a temporary absence.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="moved">
+        <source>Moved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="moved@definition">
+        <source>The patient has been moved to a new location.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="edit">
+        <source>Edit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-reason-encounter" resname="edit@definition">
+        <source>Encounter details have been updated (e.g. to correct a coding error).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

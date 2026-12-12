@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-document-reference-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "current",
+      "source" : "Current",
+      "target" : ""
+    },
+    {
+      "id" : "current@definition",
+      "source" : "This is the current reference for this document.",
+      "target" : ""
+    },
+    {
+      "id" : "superseded",
+      "source" : "Superseded",
+      "target" : ""
+    },
+    {
+      "id" : "superseded@definition",
+      "source" : "This reference has been superseded by another reference.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This reference was created in error.",
+      "target" : ""
+    }]
+  }]
+}

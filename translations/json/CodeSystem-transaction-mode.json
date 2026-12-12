@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-transaction-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "not-supported",
+      "source" : "None",
+      "target" : ""
+    },
+    {
+      "id" : "not-supported@definition",
+      "source" : "Neither batch or transaction is supported.",
+      "target" : ""
+    },
+    {
+      "id" : "batch",
+      "source" : "Batches supported",
+      "target" : ""
+    },
+    {
+      "id" : "batch@definition",
+      "source" : "Batches are  supported.",
+      "target" : ""
+    },
+    {
+      "id" : "transaction",
+      "source" : "Transactions Supported",
+      "target" : ""
+    },
+    {
+      "id" : "transaction@definition",
+      "source" : "Transactions are supported.",
+      "target" : ""
+    },
+    {
+      "id" : "both",
+      "source" : "Batches & Transactions",
+      "target" : ""
+    },
+    {
+      "id" : "both@definition",
+      "source" : "Both batches and transactions are supported.",
+      "target" : ""
+    }]
+  }]
+}

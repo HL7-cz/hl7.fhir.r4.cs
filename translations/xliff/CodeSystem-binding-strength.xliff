@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-binding-strength" original="Resource CodeSystem-binding-strength" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-binding-strength" resname="required">
+        <source>Required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="required@definition">
+        <source>To be conformant, the concept in this element SHALL be from the specified value set.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="extensible">
+        <source>Extensible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="extensible@definition">
+        <source>To be conformant, the concept in this element SHALL be from the specified value set if any of the codes within the value set can apply to the concept being communicated.  If the value set does not cover the concept (based on human review), alternate codings (or, data type allowing, text) may be included instead.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="preferred">
+        <source>Preferred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="preferred@definition">
+        <source>Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="example">
+        <source>Example</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-binding-strength" resname="example@definition">
+        <source>Instances are not expected or even encouraged to draw from the specified value set.  The value set merely provides examples of the types of concepts intended to be included.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

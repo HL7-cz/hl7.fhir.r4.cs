@@ -1,0 +1,128 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-endpoint-connection-type" original="Resource CodeSystem-endpoint-connection-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-wado-rs">
+        <source>DICOM WADO-RS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-wado-rs@definition">
+        <source>DICOMweb RESTful Image Retrieve - http://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_6.5.html</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-qido-rs">
+        <source>DICOM QIDO-RS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-qido-rs@definition">
+        <source>DICOMweb RESTful Image query - http://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_6.7.html</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-stow-rs">
+        <source>DICOM STOW-RS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-stow-rs@definition">
+        <source>DICOMweb RESTful image sending and storage - http://dicom.nema.org/medical/dicom/current/output/chtml/part18/sect_6.6.html</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-wado-uri">
+        <source>DICOM WADO-URI</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="dicom-wado-uri@definition">
+        <source>DICOMweb Image Retrieve - http://dicom.nema.org/dicom/2013/output/chtml/part18/sect_6.3.html</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="hl7-fhir-rest">
+        <source>HL7 FHIR</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="hl7-fhir-rest@definition">
+        <source>Interact with the server interface using FHIR's RESTful interface. For details on its version/capabilities you should connect the value in Endpoint.address and retrieve the FHIR CapabilityStatement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="hl7-fhir-msg">
+        <source>HL7 FHIR Messaging</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="hl7-fhir-msg@definition">
+        <source>Use the servers FHIR Messaging interface. Details can be found on the messaging.html page in the FHIR Specification. The FHIR server's base address is specified in the Endpoint.address property.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="hl7v2-mllp">
+        <source>HL7 v2 MLLP</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="hl7v2-mllp@definition">
+        <source>HL7v2 messages over an LLP TCP connection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="secure-email">
+        <source>Secure email</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="secure-email@definition">
+        <source>Email delivery using a digital certificate to encrypt the content using the public key, receiver must have the private key to decrypt the content</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="direct-project">
+        <source>Direct Project</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="direct-project@definition">
+        <source>Direct Project information - http://wiki.directproject.org/</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="cds-hooks-service">
+        <source>CDS Hooks Service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="cds-hooks-service@definition">
+        <source>A CDS Hooks Service connection. The address will be the base URL of the service as described in the CDS specification https://cds-hooks.hl7.org</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xcpd">
+        <source>IHE XCPD</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xcpd@definition">
+        <source>IHE Cross Community Patient Discovery Profile (XCPD) - http://wiki.ihe.net/index.php/Cross-Community_Patient_Discovery</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xca">
+        <source>IHE XCA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xca@definition">
+        <source>IHE Cross Community Access Profile (XCA) - http://wiki.ihe.net/index.php/Cross-Community_Access</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xdr">
+        <source>IHE XDR</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xdr@definition">
+        <source>IHE Cross-Enterprise Document Reliable Exchange (XDR) - http://wiki.ihe.net/index.php/Cross-enterprise_Document_Reliable_Interchange</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xds">
+        <source>IHE XDS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-xds@definition">
+        <source>IHE Cross-Enterprise Document Sharing (XDS) - http://wiki.ihe.net/index.php/Cross-Enterprise_Document_Sharing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-iid">
+        <source>IHE IID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-connection-type" resname="ihe-iid@definition">
+        <source>IHE Invoke Image Display (IID) - http://wiki.ihe.net/index.php/Invoke_Image_Display</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

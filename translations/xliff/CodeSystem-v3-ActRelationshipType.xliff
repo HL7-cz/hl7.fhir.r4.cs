@@ -1,0 +1,1681 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ActRelationshipType" original="Resource CodeSystem-v3-ActRelationshipType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ART">
+        <source>act relationship type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ART@definition">
+        <source>**Description:** A directed association between a source Act and a target Act.
+
+**Usage Note:** This code should never be transmitted in an instance as the value of ActRelationship.typeCode (attribute)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CURE">
+        <source>curative indication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CURE.ADJ">
+        <source>adjunct curative indication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MTGT.ADJ">
+        <source>adjunct mitigation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RACT">
+        <source></source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUGG">
+        <source></source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertainsEnd">
+        <source>ActRelationshipTemporallyPertainsEnd</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertainsEnd@definition">
+        <source>A relationship that defines the relative time of the end source act based on the time of the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertainsStart">
+        <source>ActRelationshipTemporallyPertainsStart</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertainsStart@definition">
+        <source>A relationship that defines the relative time of the start source act based on the time of the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipCostTracking">
+        <source>ActRelationshipCostTracking</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipCostTracking@definition">
+        <source>Expresses values for describing the relationship relationship between an InvoiceElement or InvoiceElementGroup and a billable act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipPosting">
+        <source>ActRelationshipPosting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipPosting@definition">
+        <source>Expresses values for describing the relationship between a FinancialTransaction and an Account.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CIND">
+        <source>has contra-indication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CIND@definition">
+        <source>A contraindication is just a negation of a reason, i.e. it gives a condition under which the action is not to be done. Both, source and target can be any kind of service; target service is in criterion mood. How the strength of a contraindication is expressed (e.g., relative, absolute) is left as an open issue. The priorityNumber attribute could be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PRCN">
+        <source>has pre-condition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PRCN@definition">
+        <source>A requirement to be true before a service is performed. The target can be any service in criterion mood. For multiple pre-conditions a conjunction attribute (AND, OR, XOR) is applicable.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RSON">
+        <source>has reason</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RSON@definition">
+        <source>**Description:** The reason or rationale for a service. A reason link is weaker than a trigger, it only suggests that some service may be or might have been a reason for some action, but not that this reason requires/required the action to be taken. Also, as opposed to the trigger, there is no strong timely relation between the reason and the action. As well as providing various types of information about the rationale for a service, the RSON act relationship is routinely used between a SBADM act and an OBS act to describe the indication for use of a medication. Child concepts may be used to describe types of indication.
+
+*Discussion:* In prior releases, the code &quot;SUGG&quot; (suggests) was expressed as &quot;an inversion of the reason link.&quot; That code has been retired in favor of the inversion indicator that is an attribute of ActRelationship.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="TRIG">
+        <source>has trigger</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="TRIG@definition">
+        <source>A pre-condition that if true should result in the source Act being executed. The target is in typically in criterion mood. When reported after the fact (i.e. the criterion has been met) it may be in Event mood. A delay between the trigger and the triggered action can be specified.
+
+*Discussion:* This includes the concept of a required act for a service or financial instrument such as an insurance plan or policy. In such cases, the trigger is the occurrence of a specific condition such as coverage limits being exceeded.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CHRG">
+        <source>has charge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CHRG@definition">
+        <source>A relationship that provides an ability to associate a financial transaction (target) as a charge to a clinical act (source). A clinical act may have a charge associated with the execution or delivery of the service.
+
+The financial transaction will define the charge (bill) for delivery or performance of the service.
+
+Charges and costs are distinct terms. A charge defines what is charged or billed to another organization or entity within an organization. The cost defines what it costs an organization to perform or deliver a service or product.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COST">
+        <source>has cost</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COST@definition">
+        <source>A relationship that provides an ability to associate a financial transaction (target) as a cost to a clinical act (source). A clinical act may have an inherit cost associated with the execution or delivery of the service.
+
+The financial transaction will define the cost of delivery or performance of the service.
+
+Charges and costs are distinct terms. A charge defines what is charged or billed to another organization or entity within an organization. The cost defines what it costs an organization to perform or deliver a service or product.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CREDIT">
+        <source>has credit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CREDIT@definition">
+        <source>A credit relationship ties a financial transaction (target) to an account (source). A credit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account. An asset account credit will decrease the account balance. A non-asset account credit will decrease the account balance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DEBIT">
+        <source>has debit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DEBIT@definition">
+        <source>A debit relationship ties a financial transaction (target) to an account (source). A debit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account. An asset account debit will increase the account balance. A non-asset account debit will decrease the account balance.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertainsApproximates">
+        <source>ActRelationshipTemporallyPertainsApproximates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertainsApproximates@definition">
+        <source>Abstract collector for ActRelationship types that relate two acts by their approximate timing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EAS">
+        <source>ends after start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EAS@definition">
+        <source>A relationship in which the source act ends after the target act starts.
+
+*UsageNote:* Inverse code is **SBE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EASORECWS">
+        <source>ends after or concurrent with start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EASORECWS@definition">
+        <source>A relationship in which the source act's effective time ends after or concurrent with the start of the target act's effective time.
+
+*Usage Note:* Inverse code is EBSORECWS</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="INDEPENDENT">
+        <source>independent of time of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="INDEPENDENT@definition">
+        <source>The source Act is independent of the time of the target Act.
+
+*UsageNote:* This code is reflexive. Therefore its inverse code is itself.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SAEORSCWE">
+        <source>starts after or concurrent with end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SAEORSCWE@definition">
+        <source>A relationship in which the source act's effective time starts after or concurrent with the end of the target act's effective time.
+
+*Usage Note:* Inverse code is SBEORSCWE</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASORSCW">
+        <source>starts after or concurrent with start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASORSCW@definition">
+        <source>A relationship in which the source act's effective time starts after or concurrent with the start of the target act's effective time.
+
+*Usage Note:* Inverse code is SBSORSCW</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBEORSCWE">
+        <source>starts before or concurrent with end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBEORSCWE@definition">
+        <source>A relationship in which the source act's effective time starts before or concurrent with the end of the target act's effective time.
+
+*Usage Note:* Inverse code is SAEORSCWE</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ENE">
+        <source>ends near end</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ENE@definition">
+        <source>A relationship in which the source act's effective time ends near the end of the target act's effective time. Near is defined separately as a time interval.
+
+*Usage Note:* Inverse code is ENS</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ENS">
+        <source>ends near start</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ENS@definition">
+        <source>A relationship in which the source act's effective time ends near the start of the target act's effective time. Near is defined separately as a time interval.
+
+*Usage Note:* Inverse code is ENE</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SNE">
+        <source>starts near end</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SNE@definition">
+        <source>A relationship in which the source act's effective time starts near the end of the target act's effective time. Near is defined separately as a time interval.
+
+*Usage Note:* Inverse code is SNS</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SNS">
+        <source>starts near start</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SNS@definition">
+        <source>A relationship in which the source act's effective time starts near the start of the target act's effective time. Near is defined separately as a time interval.
+
+*Usage Note:* Inverse code is SNE</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OBJC">
+        <source>has continuing objective</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OBJC@definition">
+        <source>A desired state that a service action aims to maintain. E.g., keep systolic blood pressure between 90 and 110 mm Hg. Source is an intervention service. Target must be an observation in criterion mood.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OBJF">
+        <source>has final objective</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OBJF@definition">
+        <source>A desired outcome that a service action aims to meet finally. Source is any service (typically an intervention). Target must be an observation in criterion mood.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActClassTemporallyPertains">
+        <source>ActClassTemporallyPertains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="TemporallyPertains">
+        <source>ActClassTemporallyPertains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipAccounting">
+        <source>ActRelationshipAccounting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipAccounting@definition">
+        <source>Codes that describe the relationship between an Act and a financial instrument such as a financial transaction, account or invoice element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipPosts">
+        <source>ActRelationshipAccounting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipPosts@definition">
+        <source>Codes that describe the relationship between an Act and a financial instrument such as a financial transaction, account or invoice element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipConditional">
+        <source>ActRelationshipConditional</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipConditional@definition">
+        <source>Specifies under what circumstances (target Act) the source-Act may, must, must not or has occurred</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertains">
+        <source>ActRelationshipTemporallyPertains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationshipTemporallyPertains@definition">
+        <source>Abstract collector for ActRelationhsip types that relate two acts by their timing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="AUTH">
+        <source>authorized by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="AUTH@definition">
+        <source>A relationship in which the target act authorizes or certifies the source act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CAUS">
+        <source>is etiology for</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CAUS@definition">
+        <source>**Description:** An assertion that an act was the cause of another act.This is stronger and more specific than the support link. The source (cause) is typically an observation, but may be any act, while the target may be any act.
+
+**Examples:**
+
+ *  a growth of Staphylococcus aureus may be considered the cause of an abscess
+ *  contamination of the infusion bag was deemed to be the cause of the infection that the patient experienced
+ *  lack of staff on the shift was deemed to be a supporting factor (proximal factor) causing the patient safety incident where the patient fell out of bed because the bed-sides had not been put up which caused the night patient to fall out of bed</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COMP">
+        <source>has component</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COMP@definition">
+        <source>The target act is a component of the source act, with no semantics regarding composition or aggregation implied.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COVBY">
+        <source>covered by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COVBY@definition">
+        <source>A relationship in which the source act is covered by or is under the authority of a target act. A financial instrument such as an Invoice Element is covered by one or more specific instances of an Insurance Policy.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DRIV">
+        <source>is derived from</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DRIV@definition">
+        <source>Associates a derived Act with its input parameters. E.G., an anion-gap observation can be associated as being derived from given sodium-, (potassium-,), chloride-, and bicarbonate-observations. The narrative content (Act.text) of a source act is wholly machine-derived from the collection of target acts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ELNK">
+        <source>episodeLink</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ELNK@definition">
+        <source>Expresses an association that links two instances of the same act over time, indicating that the instance are part of the same episode, e.g. linking two condition nodes for episode of illness; linking two encounters for episode of encounter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EVID">
+        <source>provides evidence for</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EVID@definition">
+        <source>Indicates that the target Act provides evidence in support of the action represented by the source Act. The target is not a 'reason' for the source act, but rather gives supporting information on why the source act is an appropriate course of action. Possible targets might be clinical trial results, journal articles, similar successful therapies, etc.
+
+*Rationale:* Provides a mechanism for conveying clinical justification for non-approved or otherwise non-traditional therapies.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EXACBY">
+        <source>exacerbated by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EXACBY@definition">
+        <source>**Description:**The source act is aggravated by the target act. (Example &quot;chest pain&quot; EXACBY &quot;exercise&quot;)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EXPL">
+        <source>has explanation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EXPL@definition">
+        <source>This is the inversion of support. Used to indicate that a given observation is explained by another observation or condition.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="INTF">
+        <source>interfered by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="INTF@definition">
+        <source>the target act documents a set of circumstances (events, risks) which prevent successful completion, or degradation of quality of, the source Act.
+
+*UsageNote:* This provides the semantics to document barriers to care</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ITEMSLOC">
+        <source>items located</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ITEMSLOC@definition">
+        <source>Items located</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="LIMIT">
+        <source>limited by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="LIMIT@definition">
+        <source>A relationship that limits or restricts the source act by the elements of the target act. For example, an authorization may be limited by a financial amount (up to $500). Target Act must be in EVN.CRIT mood.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="META">
+        <source>has metadata</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="META@definition">
+        <source>**Definition:** Indicates that the attributes and associations of the target act provide metadata (for example, identifiers, authorship, etc.) for the source act.
+
+**Constraint:**  Source act must have either a mood code that is not &quot;EVN&quot; (event) or its &quot;isCriterion&quot; attribute must set to &quot;true&quot;. Target act must be an Act with a mood code of EVN and with isCriterionInd attribute set to &quot;true&quot;.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MFST">
+        <source>is manifestation of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MFST@definition">
+        <source>An assertion that a new observation may be the manifestation of another existing observation or action. This assumption is attributed to the same actor who asserts the manifestation. This is stronger and more specific than an inverted support link. For example, an agitated appearance can be asserted to be the manifestation (effect) of a known hyperthyroxia. This expresses that one might not have realized a symptom if it would not be a common manifestation of a known condition. The target (cause) may be any service, while the source (manifestation) must be an observation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="NAME">
+        <source>assigns name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="NAME@definition">
+        <source>Used to assign a &quot;name&quot; to a condition thread. Source is a condition node, target can be any service.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OUTC">
+        <source>has outcome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OUTC@definition">
+        <source>An observation that should follow or does actually follow as a result or consequence of a condition or action (sometimes called &quot;post-conditional&quot;.) Target must be an observation as a goal, risk or any criterion. For complex outcomes a conjunction attribute (AND, OR, XOR) can be used. An outcome link is often inverted to describe an outcome assessment.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PERT">
+        <source>has pertinent information</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PERT@definition">
+        <source>This is a very unspecific relationship from one item of clinical information to another. It does not judge about the role the pertinent information plays.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PREV">
+        <source>has previous instance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PREV@definition">
+        <source>A relationship in which the target act is a predecessor instance to the source act. Generally each of these instances is similar, but no identical. In healthcare coverage it is used to link a claim item to a previous claim item that might have claimed for the same set of services.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="REFR">
+        <source>refers to</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="REFR@definition">
+        <source>A relationship in which the target act is referred to by the source act. This permits a simple reference relationship that distinguishes between the referent and the referee.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="REFV">
+        <source>has reference values</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="REFV@definition">
+        <source>Reference ranges are essentially descriptors of a class of result values assumed to be &quot;normal&quot;, &quot;abnormal&quot;, or &quot;critical.&quot; Those can vary by sex, age, or any other criterion. Source and target are observations, the target is in criterion mood. This link type can act as a trigger in case of alarms being triggered by critical results.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RELVBY">
+        <source>relieved by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RELVBY@definition">
+        <source>**Description:**The source act is wholly or partially alleviated by the target act. (Example &quot;chest pain&quot; RELVBY &quot;sublingual nitroglycerin administration&quot;)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SEQL">
+        <source>is sequel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SEQL@definition">
+        <source>An act relationship indicating that the source act follows the target act. The source act should in principle represent the same kind of act as the target. Source and target need not have the same mood code (mood will often differ). The target of a sequel is called antecedent. Examples for sequel relationships are: revision, transformation, derivation from a prototype (as a specialization is a derivation of a generalization), followup, realization, instantiation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SPRT">
+        <source>has support</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SPRT@definition">
+        <source>Used to indicate that an existing service is suggesting evidence for a new observation. The assumption of support is attributed to the same actor who asserts the observation. Source must be an observation, target may be any service (e.g., to indicate a status post).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUBJ">
+        <source>has subject</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUBJ@definition">
+        <source>Relates an Act to its subject Act that the first Act is primarily concerned with.
+
+Examples
+
+1.  The first Act may be a ControlAct manipulating the subject Act
+2.  The first act is a region of interest (ROI) that defines a region within the subject Act.
+3.  The first act is a reporting or notification Act, that echos the subject Act for a specific new purpose.
+
+Constraints
+
+An Act may have multiple subject acts.
+
+Rationale
+
+The ActRelationshipType &quot;has subject&quot; is similar to the ParticipationType &quot;subject&quot;, Acts that primarily operate on physical subjects use the Participation, those Acts that primarily operate on other Acts (other information) use the ActRelationship.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUMM">
+        <source>summarized by</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUMM@definition">
+        <source>An act that contains summary values for a list or set of subordinate acts. For example, a summary of transactions for a particular accounting period.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="VALUE">
+        <source>has value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="VALUE@definition">
+        <source>**Description:**Indicates that the target Act represents the result of the source observation Act.
+
+**FormalConstraint:** Source Act must be an Observation or specialization there-of. Source Act must not have the value attribute specified
+
+**UsageNote:** This relationship allows the result of an observation to be fully expressed as RIM acts as opposed to being embedded in the value attribute. For example, sending a Document act as the result of an imaging observation, sending a list of Procedures and/or other acts as the result of a medical history observation.
+
+The valueNegationInd attribute on the source Act has the same semantics of &quot;negated finding&quot; when it applies to the target of a VALUE ActRelationship as it does to the value attribute. On the other hand, if the ActRelationship.negationInd is true for a VALUE ActRelationship, that means the specified observation does not have the indicated value but does not imply a negated finding. Because the semantics are extremely close, it is recommended that Observation.valueNegationInd be used, not ActRelationship.negationInd.
+
+**OpenIssue:** The implications of negationInd on ActRelationship and the valueNegationind on Observation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CTRLV">
+        <source>has control variable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CTRLV@definition">
+        <source>A relationship from an Act to a Control Variable. For example, if a Device makes an Observation, this relates the Observation to its Control Variables documenting the device's settings that influenced the observation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MBR">
+        <source>has member</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MBR@definition">
+        <source>The target Acts are aggregated by the source Act. Target Acts may have independent existence, participate in multiple ActRelationships, and do not contribute to the meaning of the source.
+
+**UsageNotes:** This explicitly represents the conventional notion of aggregation. The target Act is part of a collection of Acts (no implication is made of cardinality, a source of Acts may contain zero, one, or more member target Acts).
+
+It is expected that this will be primarily used with \_ActClassRecordOrganizer, BATTERY, and LIST</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PART">
+        <source>has part</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PART@definition">
+        <source>The source Act is a composite of the target Acts. The target Acts do not have an existence independent of the source Act.
+
+*UsageNote:* In UML 1.1, this is a &quot;composition&quot; defined as:  
+*&quot;A form of aggregation with strong ownership and coincident lifetime as part of the whole. Parts with non-fixed multiplicity may be created after the composite itself, but once created they live and die with it (i.e., they share lifetimes). Such parts can also be explicitly removed before the death of the composite. Composition may be recursive.&quot;*</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASEAE">
+        <source>starts after start of, ends after end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASEAE@definition">
+        <source>The source Act starts after start of the target Act and ends after end of the target Act.
+
+*UsageNote:* Inverse code is **SBSEBE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EAE">
+        <source>ends after end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EAE@definition">
+        <source>A relationship in which the source act ends after the target act ends.
+
+*UsageNote:* Inverse code is **EBE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ECW">
+        <source>ends concurrent with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ECW@definition">
+        <source>A relationship in which the source act's effective time ends with the end of the target act's effective time.
+
+*UsageNote:* This code is reflexive. Therefore its inverse code is itself.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SAS">
+        <source>starts after start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SAS@definition">
+        <source>The source Act starts after the start of the target Act (i.e. if we say &quot;ActOne SAS ActTwo&quot;, it means that ActOne starts after the start of ActTwo, therefore ActOne is the source and ActTwo is the target).
+
+*UsageNote:* Inverse code is **SBS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EAEORECW">
+        <source>ends after or concurrent with end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EAEORECW@definition">
+        <source>A relationship in which the source act's effective time ends after or concurrent with the end of the target act's effective time.
+
+*Usage Note:* Inverse code is EBEORECW</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ECWS">
+        <source>ends concurrent with start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ECWS@definition">
+        <source>The source Act ends when the target act starts (i.e. if we say &quot;ActOne ECWS ActTwo&quot;, it means that ActOne ends when ActTwo starts, therefore ActOne is the source and ActTwo is the target).
+
+*UsageNote:* Inverse code is **SCWE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEBE">
+        <source>starts before start of, ends before end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEBE@definition">
+        <source>The source Act starts before the start of the target Act, and ends before the end of the target Act.
+
+*UsageNote:* Inverse code is **SASEAE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBE">
+        <source>ends before end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBE@definition">
+        <source>The source Act ends before the end of the target Act (i.e. if we say &quot;ActOne EBE ActTwo&quot;, it means that ActOne ends before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).
+
+*UsageNote:* Inverse code is **EAE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBS">
+        <source>ends before start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBS@definition">
+        <source>A relationship in which the source act ends before the target act starts.
+
+*UsageNote:* Inverse code is **SAE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CONCURRENT">
+        <source>concurrent with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="CONCURRENT@definition">
+        <source>A relationship in which the source act's effective time is the same as the target act's effective time.
+
+*UsageNote:* This code is reflexive. Therefore its inverse code is itself.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSECWE">
+        <source>starts before start of, ends with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSECWE@definition">
+        <source>The source Act starts before the start of the target Act, and ends with the target Act.
+
+*UsageNote:* Inverse code is **SASECWE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEASEBE">
+        <source>contains start of, ends before end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEASEBE@definition">
+        <source>The source Act contains the start of the target Act, and ends before the end of the target Act.
+
+*UsageNote:* Inverse code is **SASSBEEAS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCWSEBE">
+        <source>starts with. ends before end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCWSEBE@definition">
+        <source>The source Act starts with.the target Act and ends before the end of the target Act.
+
+*UsageNote:* Inverse code is **SCWSEAE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OCCR">
+        <source>occurrence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OCCR@definition">
+        <source>The source act is a single occurrence of a repeatable target act. The source and target act can be in any mood on the &quot;completion track&quot; but the source act must be as far as or further along the track than the target act (i.e., the occurrence of an intent can be an event but not vice versa).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OREF">
+        <source>references order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OREF@definition">
+        <source>Relates either an appointment request or an appointment to the order for the service being scheduled.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCH">
+        <source>schedules request</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCH@definition">
+        <source>Associates a specific time (and associated resources) with a scheduling request or other intent.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ACTIMM">
+        <source>active immunization against</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ACTIMM@definition">
+        <source>**Description:** The source act is intended to provide active immunity against the effects of the target act (the target act describes an infectious disease)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PASSIMM">
+        <source>passive immunization against</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PASSIMM@definition">
+        <source>**Description:** The source act is intended to provide passive immunity against the effects of the target act (the target act describes an infectious disease).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="STEP">
+        <source>has step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="STEP@definition">
+        <source>A collection of sub-services as steps or subtasks performed for the source service. Services may be performed sequentially or concurrently.
+
+*UsageNotes:* Sequence of steps may be indicated by use of \_ActRelationshipTemporallyPertains, as well as via ActRelationship.sequenceNumber, ActRelationship.pauseQuantity, Target.priorityCode.
+
+*OpenIssue:* Need Additional guidelines on when each approach should be used.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RCVY">
+        <source>recovers</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RCVY@definition">
+        <source>**Definition:** The source act is performed to recover from the effects of the target act.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationsipObjective">
+        <source>Act Relationsip Objective</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="_ActRelationsipObjective@definition">
+        <source>The target act is a desired outcome of the source act. Source is any act (typically an intervention). Target must be an observation in criterion mood.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="GOAL">
+        <source>has goal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="GOAL@definition">
+        <source>A goal that one defines given a patient's health condition. Subsequently planned actions aim to meet that goal. Source is an observation or condition node, target must be an observation in goal mood.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RISK">
+        <source>has risk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RISK@definition">
+        <source>A noteworthy undesired outcome of a patient's condition that is either likely enough to become an issue or is less likely but dangerous enough to be addressed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EDU">
+        <source>ends during</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EDU@definition">
+        <source>A relationship in which the source act ends within the target act's effective time (including end points, as defined in the act's effective times)
+
+*UsageNote:* Inverse code is **SBEEAE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBEEAE">
+        <source>contains end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBEEAE@definition">
+        <source>The source Act contains the end of the target Act.
+
+*UsageNote:* Inverse code is **EDU**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEAS">
+        <source>contains start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEAS@definition">
+        <source>The source Act contains the start of the target Act.
+
+*UsageNote:* Inverse code is **SDU**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCW">
+        <source>starts concurrent with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCW@definition">
+        <source>A relationship in which the source act's effective time starts with the start of the target act's effective time.
+
+*UsageNote:* This code is reflexive. Therefore its inverse code is itself.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCWE">
+        <source>starts concurrent with end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCWE@definition">
+        <source>The source Act starts when the target act ends (i.e. if we say &quot;ActOne SCWE ActTwo&quot;, it means that ActOne starts when ActTwo ends, therefore ActOne is the source and ActTwo is the target).
+
+*UsageNote:* Inverse code is **SBSECWS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SDU">
+        <source>starts during</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SDU@definition">
+        <source>A relationship in which the source act starts within the target act's effective time (including end points, as defined in the act's effective times)
+
+*UsageNote:* Inverse code is **SBSEAS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="USE">
+        <source>uses</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="USE@definition">
+        <source>Indicates that the source act makes use of (or will make use of) the information content of the target act.
+
+*UsageNotes:* A usage relationship only makes sense if the target act is authored and occurs independently of the source act. Otherwise a simpler relationship such as COMP would be appropriate.
+
+*Rationale:* There is a need when defining a clinical trial protocol to indicate that the protocol makes use of other protocol or treatment specifications. This is stronger than the assertion of &quot;references&quot;. References may exist without usage, and in a clinical trial protocol is common to assert both: what other specifications does this trial use and what other specifications does it merely reference.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="BLOCK">
+        <source>blocks</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="BLOCK@definition">
+        <source>**Definition:** The source act is performed to block the effects of the target act. This act relationship should be used when describing near miss type incidents where potential harm could have occurred, but the action described in the source act blocked the potential harmful effects of the incident actually occurring.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DIAG">
+        <source>diagnoses</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DIAG@definition">
+        <source>**Description:** The source act is intended to help establish the presence of a (an adverse) situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="IMM">
+        <source>immunization against</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="IMM@definition">
+        <source>**Description:** The source act is intented to provide immunity against the effects of the target act (the target act describes an infectious disease)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MITGT">
+        <source>mitigates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MITGT@definition">
+        <source>The source act removes or lessens the occurrence or effect of the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PRYLX">
+        <source>prophylaxis of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PRYLX@definition">
+        <source>**Description:** The source act is intended to reduce the risk of of an adverse situation to emerge as described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="TREAT">
+        <source>treats</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="TREAT@definition">
+        <source>**Description:** The source act is intended to improve a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SAE">
+        <source>starts after end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SAE@definition">
+        <source>A relationship in which the source act starts after the target act ends.
+
+*UsageNote:* Inverse code is **EBS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DURING">
+        <source>occurs during</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DURING@definition">
+        <source>A relationship in which the source act's effective time is wholly within the target act's effective time (including end points, as defined in the act's effective times)
+
+*UsageNote:* Inverse code is **SBSEAE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASECWE">
+        <source>starts after start of, ends with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASECWE@definition">
+        <source>The source Act starts after start of the target Act, and ends with the target Act.
+
+*UsageNote:* Inverse code is **SBSECWE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASSBEEAS">
+        <source>start after start of, contains end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SASSBEEAS@definition">
+        <source>The source Act start after the start of the target Act, and contains the end of the target Act.
+
+*UsageNote:* Inverse code is **SBSEASEBE**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBEORECW">
+        <source>ends before or concurrent with end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBEORECW@definition">
+        <source>A relationship in which the source act's effective time ends before or concurrent with the end of the target act's effective time.
+
+*Usage Note:* Inverse code is EAEORECW</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSORSCW">
+        <source>starts before or concurrent with start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSORSCW@definition">
+        <source>A relationship in which the source act's effective time starts before or concurrent with the start of the target act's effective time.
+
+*Usage Note:* Inverse code is SASORSCW</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEAE">
+        <source>contains time of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBSEAE@definition">
+        <source>The source Act contains the time of the target Act.
+
+*UsageNote:* Inverse code is **DURING**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCWSEAE">
+        <source>starts with, ends after end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SCWSEAE@definition">
+        <source>The source Act starts with the target Act, and ends after the end of the target Act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OVERLAP">
+        <source>overlaps with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OVERLAP@definition">
+        <source>A relationship in which the source act's effective time overlaps the target act's effective time in any way.
+
+*UsageNote:* This code is reflexive. Therefore its inverse code is itself.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBE">
+        <source>starts before end of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBE@definition">
+        <source>The source Act starts before the end of the target Act (i.e. if we say &quot;ActOne SBE ActTwo&quot;, it means that ActOne starts before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).
+
+*UsageNote:* Inverse code is **EAS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBSORECWS">
+        <source>ends before or concurrent with start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="EBSORECWS@definition">
+        <source>A relationship in which the source act's effective time ends before or concurrent with the start of the target act's effective time.
+
+*Usage Note:* Inverse code is EASORECWS</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBS">
+        <source>starts before start of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SBS@definition">
+        <source>A relationship in which the source act begins before the target act begins.
+
+*UsageNote:* Inverse code is **SAS**</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="APND">
+        <source>is appendage</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="APND@definition">
+        <source>An addendum (source) to an existing service object (target), containing supplemental information. The addendum is itself an original service object linked to the supplemented service object. The supplemented service object remains in place and its content and status are unaltered.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="BSLN">
+        <source>has baseline</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="BSLN@definition">
+        <source>Indicates that the target observation(s) provide an initial reference for the source observation or observation group.
+
+*UsageConstraints:* Both source and target must be Observations or specializations thereof.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COMPLY">
+        <source>complies with</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="COMPLY@definition">
+        <source>**Description:**The source act complies with, adheres to, conforms to, or is permissible under (in whole or in part) the policy, contract, agreement, law, conformance criteria, certification guidelines or requirement conveyed by the target act.
+
+Examples for compliance relationships are: audits of adherence with a security policy, certificate of conformance to system certification requirements, or consent directive in compliance with or permissible under a privacy policy.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DOC">
+        <source>documents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DOC@definition">
+        <source>The source act documents the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="FLFS">
+        <source>fulfills</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="FLFS@definition">
+        <source>The source act fulfills (in whole or in part) the target act. Source act must be in a mood equal or more actual than the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="GEN">
+        <source>has generalization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="GEN@definition">
+        <source>The generalization relationship can be used to express categorical knowledge about services (e.g., amilorid, triamterene, and spironolactone have the common generalization potassium sparing diuretic).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="GEVL">
+        <source>evaluates (goal)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="GEVL@definition">
+        <source>A goal-evaluation links an observation (intent or actual) to a goal to indicate that the observation evaluates the goal. Given the goal and the observation, a &quot;goal distance&quot; (e.g., goal to observation) can be &quot;calculated&quot; and need not be sent explicitly.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="INST">
+        <source>instantiates (master)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="INST@definition">
+        <source>Used to capture the link between a potential service (&quot;master&quot; or plan) and an actual service, where the actual service instantiates the potential service. The instantiation may override the master's defaults.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MOD">
+        <source>modifies</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MOD@definition">
+        <source>Definition: Used to link a newer version or 'snapshot' of a business object (source) to an older version or 'snapshot' of the same business object (target).
+
+*Usage:*The identifier of the Act should be the same for both source and target. If the identifiers are distinct, RPLC should be used instead.
+
+Name from source to target = &quot;modifiesPrior&quot;
+
+Name from target to source = &quot;modifiesByNew&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MTCH">
+        <source>matches (trigger)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MTCH@definition">
+        <source>A trigger-match links an actual service (e.g., an observation or procedure that took place) with a service in criterion mood. For example if the trigger is &quot;observation of pain&quot; and pain is actually observed, and if that pain-observation caused the trigger to fire, that pain-observation can be linked with the trigger.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OPTN">
+        <source>has option</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="OPTN@definition">
+        <source>A relationship between a source Act that provides more detailed properties to the target Act.
+
+The source act thus is a specialization of the target act, but instead of mentioning all the inherited properties it only mentions new property bindings or refinements.
+
+The typical use case is to specify certain alternative variants of one kind of Act. The priorityNumber attribute is used to weigh refinements as preferred over other alternative refinements.
+
+Example: several routing options for a drug are specified as one SubstanceAdministration for the general treatment with attached refinements for the various routing options.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RCHAL">
+        <source>re-challenge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RCHAL@definition">
+        <source>**Description:**A relationship in which the target act is carried out to determine whether an effect attributed to the source act can be recreated.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="REV">
+        <source>reverses</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="REV@definition">
+        <source>A relationship between a source Act that seeks to reverse or undo the action of the prior target Act.
+
+Example: A posted financial transaction (e.g., a debit transaction) was applied in error and must be reversed (e.g., by a credit transaction) the credit transaction is identified as an undo (or reversal) of the prior target transaction.
+
+Constraints: the &quot;completion track&quot; mood of the target Act must be equally or more &quot;actual&quot; than the source act. I.e., when the target act is EVN the source act can be EVN, or any INT. If the target act is INT, the source act can be INT.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RPLC">
+        <source>replaces</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="RPLC@definition">
+        <source>A replacement source act replaces an existing target act. The state of the target act being replaced becomes obselete, but the act is typically still retained in the system for historical reference. The source and target must be of the same type.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUCC">
+        <source>succeeds</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SUCC@definition">
+        <source>**Definition:** A new act that carries forward the intention of the original act, but does not completely replace it. The status of the predecessor act must be 'completed'. The original act is the target act and the successor is the source act.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="UPDT">
+        <source>updates (condition)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="UPDT@definition">
+        <source>A condition thread relationship specifically links condition nodes together to form a condition thread. The source is the new condition node and the target links to the most recent node of the existing condition thread.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="XCRPT">
+        <source>Excerpts</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="XCRPT@definition">
+        <source>The source is an excerpt from the target.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="XFRM">
+        <source>transformation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="XFRM@definition">
+        <source>Used when the target Act is a transformation of the source Act. (For instance, used to show that a CDA document is a transformation of a DICOM SR document.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SPRTBND">
+        <source>has bounded support</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SPRTBND@definition">
+        <source>A specialization of &quot;has support&quot; (SPRT), used to relate a secondary observation to a Region of Interest on a multidimensional observation, if the ROI specifies the true boundaries of the secondary observation as opposed to only marking the approximate area. For example, if the start and end of an ST elevation episode is visible in an EKG, this relation would indicate the ROI bounds the &quot;ST elevation&quot; observation -- the ROI defines the true beginning and ending of the episode. Conversely, if a ROI simply contains ST elevation, but it does not define the bounds (start and end) of the episode, the more general &quot;has support&quot; relation is used. Likewise, if a ROI on an image defines the true bounds of a &quot;1st degree burn&quot;, the relation &quot;has bounded support&quot; is used; but if the ROI only points to the approximate area of the burn, the general &quot;has support&quot; relation is used.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ARR">
+        <source>arrival</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ARR@definition">
+        <source>The relationship that links to a Transportation Act (target) from another Act (source) indicating that the subject of the source Act entered into the source Act by means of the target Transportation act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DEP">
+        <source>departure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="DEP@definition">
+        <source>The relationship that links to a Transportation Act (target) from another Act (source) indicating that the subject of the source Act departed from the source Act by means of the target Transportation act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="QUALF">
+        <source>has qualifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="QUALF@definition">
+        <source>The target observation qualifies (refines) the semantics of the source observation.
+
+*UsageNote:* This is not intended to replace concept refinement and qualification via vocabulary. It is used when there are multiple components which together provide the complete understanding of the source Act.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ADJUNCT">
+        <source>adjunctive treatment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="ADJUNCT@definition">
+        <source>**Description:** The source act is intended to offer an additional treatment for the management or cure of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature. It is not a requirement that the non-adjunctive treatment is explicitly specified.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MTREAT">
+        <source>maintenance treatment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="MTREAT@definition">
+        <source>**Description:** The source act is intended to provide long term maintenance improvement or management of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PALLTREAT">
+        <source>palliates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="PALLTREAT@definition">
+        <source>**Description:** The source act is intended to provide palliation for the effects of the target act.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SYMP">
+        <source>symptomatic relief</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="SYMP@definition">
+        <source>**Description:** The source act is intented to provide symptomatic relief for the effects of the target act.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="VRXCRPT">
+        <source>Excerpt verbatim</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="VRXCRPT@definition">
+        <source>The source is a direct quote from the target.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ART@definition">
+        <source>Description: A directed association between a source Act and a target Act.\r\n\n                        \n                           Usage Note: This code should never be transmitted in an instance as the value of ActRelationship.typeCode (attribute)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!_ActClassTemporallyPertains@definition">
+        <source>ActClassTemporallyPertains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!CHRG@definition">
+        <source>A relationship that provides an ability to associate a financial transaction (target) as a charge to a clinical act (source).  A clinical act may have a charge associated with the execution or delivery of the service.\r\n\n                        The financial transaction will define the charge (bill) for delivery or performance of the service.\r\n\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!COST@definition">
+        <source>A relationship that provides an ability to associate a financial transaction (target) as a cost to a clinical act (source).  A clinical act may have an inherit cost associated with the execution or delivery of the service.\r\n\n                        The financial transaction will define the cost of delivery or performance of the service.\r\n\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!DEBIT@definition">
+        <source>A debit relationship ties a financial transaction (target) to an account (source).  A debit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account.  An asset account debit will increase the account balance.  A non-asset account debit will decrease the account balance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PRCN@definition">
+        <source>A requirement to be true before a service is performed. The target can be any service in criterion mood.  For multiple pre-conditions a conjunction attribute (AND, OR, XOR) is applicable.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!RSON@definition">
+        <source>Description: The reason or rationale for a service. A reason link is weaker than a trigger, it only suggests that some service may be or might have been a reason for some action, but not that this reason requires/required the action to be taken. Also, as opposed to the trigger, there is no strong timely relation between the reason and the action.  As well as providing various types of information about the rationale for a service, the RSON act relationship is routinely used between a SBADM act and an OBS act to describe the indication for use of a medication.  Child concepts may be used to describe types of indication. \r\n\n                        \n                           Discussion: In prior releases, the code &quot;SUGG&quot; (suggests) was expressed as &quot;an inversion of the reason link.&quot; That code has been retired in favor of the inversion indicator that is an attribute of ActRelationship.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!BLOCK@definition">
+        <source>Definition: The source act is performed to block the effects of the target act.  This act relationship should be used when describing near miss type incidents where potential harm could have occurred, but the action described in the source act blocked the potential harmful effects of the incident actually occurring.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!DIAG@definition">
+        <source>Description: The source act is intended to help establish the presence of a (an adverse) situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!IMM@definition">
+        <source>Description: The source act is intented to provide immunity against the effects of the target act (the target act describes an infectious disease)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ACTIMM@definition">
+        <source>Description: The source act is intended to provide active immunity against the effects of the target act (the target act describes an infectious disease)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PASSIMM@definition">
+        <source>Description: The source act is intended to provide passive immunity against the effects of the target act (the target act describes an infectious disease).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!RCVY@definition">
+        <source>Definition: The source act is performed to recover from the effects of the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PRYLX@definition">
+        <source>Description: The source act is intended to reduce the risk of of an adverse situation to emerge as described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!TREAT@definition">
+        <source>Description: The source act is intended to improve a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ADJUNCT@definition">
+        <source>Description: The source act is intended to offer an additional treatment for the management or cure of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.  It is not a requirement that the non-adjunctive treatment is explicitly specified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!MTREAT@definition">
+        <source>Description: The source act is intended to provide long term maintenance improvement or management of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PALLTREAT@definition">
+        <source>Description: The source act is intended to provide palliation for the effects of the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SYMP@definition">
+        <source>Description: The source act is intented to provide symptomatic relief for the effects of the target act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!TRIG@definition">
+        <source>A pre-condition that if true should result in the source Act being executed.  The target is in typically in criterion mood.  When reported after the fact (i.e. the criterion has been met) it may be in Event mood.  A delay between the trigger and the triggered action can be specified.\r\n\n                        \n                           Discussion: This includes the concept of a  required act for a service or financial instrument such as an insurance plan or policy. In such cases, the trigger is the occurrence of a specific condition such as coverage limits being exceeded.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ENE@definition">
+        <source>A relationship in which the source act's effective time ends near the end of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is ENS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ECW@definition">
+        <source>A relationship in which the source act's effective time ends with the end of the target act's effective time.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!CONCURRENT@definition">
+        <source>A relationship in which the source act's effective time is the same as the target act's effective time.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBSECWE@definition">
+        <source>The source Act starts before the start of the target Act, and ends with the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SASECWE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ENS@definition">
+        <source>A relationship in which the source act's effective time ends near the start of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is ENE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!ECWS@definition">
+        <source>The source Act ends when the target act starts (i.e. if we say &quot;ActOne ECWS ActTwo&quot;, it means that ActOne ends when ActTwo starts, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is SCWE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SNE@definition">
+        <source>A relationship in which the source act's effective time starts near the end of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is SNS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SCWE@definition">
+        <source>The source Act starts when the target act ends (i.e. if we say &quot;ActOne SCWE ActTwo&quot;, it means that ActOne starts when ActTwo ends, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is SBSECWS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SNS@definition">
+        <source>A relationship in which the source act's effective time starts near the start of the target act's effective time. Near is defined separately as a time interval.\r\n\n                        \n                           Usage Note: Inverse code is SNE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SCW@definition">
+        <source>A relationship in which the source act's effective time starts with the start of the target act's effective time.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SCWSEBE@definition">
+        <source>The source Act starts with.the target Act and ends before the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SCWSEAE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EAS@definition">
+        <source>A relationship in which the source act ends after the target act starts.\r\n\n                        \n                           UsageNote: Inverse code is SBE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EAE@definition">
+        <source>A relationship in which the source act ends after the target act ends.\r\n\n                        \n                           UsageNote: Inverse code is EBE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SASEAE@definition">
+        <source>The source Act starts after start of the target Act and ends after end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SBSEBE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBEEAE@definition">
+        <source>The source Act contains the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is EDU</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SASSBEEAS@definition">
+        <source>The source Act start after the start of the target Act, and contains the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SBSEASEBE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBSEAE@definition">
+        <source>The source Act contains the time of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is DURING</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SAS@definition">
+        <source>The source Act starts after the start of the target Act (i.e. if we say &quot;ActOne SAS ActTwo&quot;, it means that ActOne starts after the start of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is SBS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SAE@definition">
+        <source>A relationship in which the source act starts after the target act ends.\r\n\n                        \n                           UsageNote: Inverse code is EBS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!DURING@definition">
+        <source>A relationship in which the source act's effective time is wholly within the target act's effective time (including end points, as defined in the act's effective times)\r\n\n                        \n                           UsageNote: Inverse code is SBSEAE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SASECWE@definition">
+        <source>The source Act starts after start of the target Act, and ends with the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SBSECWE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EASORECWS@definition">
+        <source>A relationship in which the source act's effective time ends after or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EBSORECWS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EAEORECW@definition">
+        <source>A relationship in which the source act's effective time ends after or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EBEORECW</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!INDEPENDENT@definition">
+        <source>The source Act is independent of the time of the target Act.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SAEORSCWE@definition">
+        <source>A relationship in which the source act's effective time starts after or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SBEORSCWE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SASORSCW@definition">
+        <source>A relationship in which the source act's effective time starts after or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SBSORSCW</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBEORSCWE@definition">
+        <source>A relationship in which the source act's effective time starts before or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SAEORSCWE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!OVERLAP@definition">
+        <source>A relationship in which the source act's effective time overlaps the target act's effective time in any way.\r\n\n                        \n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EDU@definition">
+        <source>A relationship in which the source act ends within the target act's effective time (including end points, as defined in the act's effective times)\r\n\n                        \n                           UsageNote: Inverse code is SBEEAE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBSEASEBE@definition">
+        <source>The source Act contains the start of the target Act,  and ends before the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SASSBEEAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBSEAS@definition">
+        <source>The source Act contains the start of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SDU</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SDU@definition">
+        <source>A relationship in which the source act starts within the target act's effective time (including end points, as defined in the act's effective times)\r\n\n                        \n                           UsageNote: Inverse code is SBSEAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBE@definition">
+        <source>The source Act starts before the end of the target Act (i.e. if we say &quot;ActOne SBE ActTwo&quot;, it means that ActOne starts before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is EAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EBE@definition">
+        <source>The source Act ends before the end of the target Act (i.e. if we say &quot;ActOne EBE ActTwo&quot;, it means that ActOne ends before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\n                        \n                           UsageNote: Inverse code is EAE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBSEBE@definition">
+        <source>The source Act starts before the start of the target Act, and ends before the end of the target Act.\r\n\n                        \n                           UsageNote: Inverse code is SASEAE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EBSORECWS@definition">
+        <source>A relationship in which the source act's effective time ends before or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EASORECWS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EBS@definition">
+        <source>A relationship in which the source act ends before the target act starts.\r\n\n                        \n                           UsageNote: Inverse code is SAE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EBEORECW@definition">
+        <source>A relationship in which the source act's effective time ends before or concurrent with the end of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is EAEORECW</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBSORSCW@definition">
+        <source>A relationship in which the source act's effective time starts before or concurrent with the start of the target act's effective time.\r\n\n                        \n                           Usage Note: Inverse code is SASORSCW</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SBS@definition">
+        <source>A relationship in which the source act begins before the target act begins.\r\n\n                        \n                           UsageNote: Inverse code is SAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!CAUS@definition">
+        <source>Description: An assertion that an act was the cause of another act.This is stronger and more specific than the support link. The source (cause) is typically an observation, but may be any act, while the target may be any act.\r\n\n                        \n                           Examples:\n                        \r\n\n                        \n                           a growth of Staphylococcus aureus may be considered the cause of an abscess\n                           contamination of the infusion bag was deemed to be the cause of the infection that the patient experienced\n                           lack of staff on the shift was deemed to be a supporting factor (proximal factor) causing the patient safety incident where the patient fell out of bed because the  bed-sides had not been put up which caused the night patient to fall out of bed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!CTRLV@definition">
+        <source>A relationship from an Act to a Control Variable.  For example, if a Device makes an Observation, this relates the Observation to its Control Variables documenting  the device's settings that influenced the observation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!MBR@definition">
+        <source>The target Acts are aggregated by the source Act.  Target Acts may have independent existence, participate in multiple ActRelationships, and do not contribute to the meaning of the source.\r\n\n                        \n                           UsageNotes: This explicitly represents the conventional notion of aggregation.  The target Act is part of a collection of Acts (no implication is made of cardinality, a source of Acts may contain zero, one, or more member target Acts).\r\n\n                        It is expected that this will be primarily used with _ActClassRecordOrganizer, BATTERY, and LIST</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!STEP@definition">
+        <source>A collection of sub-services as steps or subtasks performed for the source service. Services may be performed sequentially or concurrently.\r\n\n                        \n                           UsageNotes: Sequence of steps may be indicated by use of _ActRelationshipTemporallyPertains, as well as via  ActRelationship.sequenceNumber, ActRelationship.pauseQuantity, Target.priorityCode.\r\n\n                        \n                           OpenIssue: Need Additional guidelines on when each approach should be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PART@definition">
+        <source>The source Act is a composite of the target Acts. The target Acts do not have an existence independent of the source Act.\r\n\n                        \n                           UsageNote: In UML 1.1, this is a &quot;composition&quot; defined as: \n                           &quot;A form of aggregation with strong ownership and coincident lifetime as part of the whole. Parts with non-fixed multiplicity may be created after the composite itself, but once created they live and die with it (i.e., they share lifetimes). Such parts can also be explicitly removed before the death of the composite. Composition may be recursive.&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!COVBY@definition">
+        <source>A relationship in which the source act is covered by or is under the authority of a target act.  A financial instrument such as an Invoice Element is covered by one or more specific instances of an Insurance Policy.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EVID@definition">
+        <source>Indicates that the target Act provides evidence in support of the action represented by the source Act. The target is not a 'reason' for the source act, but rather gives supporting information on why the source act is an appropriate course of action. Possible targets might be clinical trial results, journal articles, similar successful therapies, etc.\r\n\n                        \n                           Rationale: Provides a mechanism for conveying clinical justification for non-approved or otherwise non-traditional therapies.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EXACBY@definition">
+        <source>Description:The source act is aggravated by the target act. (Example &quot;chest pain&quot; EXACBY &quot;exercise&quot;)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!EXPL@definition">
+        <source>This is the inversion of support.  Used to indicate that a given observation is explained by another observation or condition.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!INTF@definition">
+        <source>the target act documents a set of circumstances (events, risks) which prevent successful completion, or degradation of quality of, the source Act.\r\n\n                        \n                           UsageNote: This provides the semantics to document barriers to care</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!LIMIT@definition">
+        <source>A relationship that limits or restricts the source act by the elements of the target act.  For example, an authorization may be limited by a financial amount (up to $500). Target Act must be in EVN.CRIT mood.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!META@definition">
+        <source>Definition: Indicates that the attributes and associations of the target act provide metadata (for example, identifiers, authorship, etc.) for the source act.\r\n\n                        \n                           Constraint:  Source act must have either a mood code that is not &quot;EVN&quot; (event) or its &quot;isCriterion&quot; attribute must set to &quot;true&quot;.  Target act must be an Act with a mood code of EVN and with isCriterionInd attribute set to &quot;true&quot;.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!MFST@definition">
+        <source>An assertion that a new observation may be the manifestation of another existing observation or action.  This assumption is attributed to the same actor who asserts the manifestation.  This is stronger and more specific than an inverted support link.  For example, an agitated appearance can be asserted to be the manifestation (effect) of a known hyperthyroxia.  This expresses that one might not have realized a symptom if it would not be a common manifestation of a known condition.  The target (cause) may be any service, while the source (manifestation) must be an observation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!OUTC@definition">
+        <source>An observation that should follow or does actually follow as a result or consequence of a condition or action (sometimes called &quot;post-conditional&quot;.) Target must be an observation as a goal, risk or any criterion. For complex outcomes a conjunction attribute (AND, OR, XOR) can be used.  An outcome link is often inverted to describe an outcome assessment.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!OBJC@definition">
+        <source>A desired state that a service action aims to maintain.  E.g., keep systolic blood pressure between 90 and 110 mm Hg.  Source is an intervention service.  Target must be an observation in criterion mood.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!OBJF@definition">
+        <source>A desired outcome that a service action aims to meet finally.  Source is any service (typically an intervention).  Target must be an observation in criterion mood.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!GOAL@definition">
+        <source>A goal that one defines given a patient's health condition.  Subsequently planned actions aim to meet that goal.  Source is an observation or condition node, target must be an observation in goal mood.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PERT@definition">
+        <source>This is a very unspecific relationship from one item of clinical information to another.  It does not judge about the role the pertinent information plays.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!PREV@definition">
+        <source>A relationship in which the target act is a predecessor instance to the source act.  Generally each of these instances is similar, but no identical.  In healthcare coverage it is used to link a claim item to a previous claim item that might have claimed for the same set of services.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!REFR@definition">
+        <source>A relationship in which the target act is referred to by the source act.  This permits a simple reference relationship that distinguishes between the referent and the referee.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!USE@definition">
+        <source>Indicates that the source act makes use of (or will make use of) the information content of the target act.\r\n\n                        \n                           UsageNotes: A usage relationship only makes sense if the target act is authored and occurs independently of the source act.  Otherwise a simpler relationship such as COMP would be appropriate.\r\n\n                        \n                           Rationale: There is a need when defining a clinical trial protocol to indicate that the protocol makes use of other protocol or treatment specifications.  This is stronger than the assertion of &quot;references&quot;.  References may exist without usage, and in a clinical trial protocol is common to assert both: what other specifications does this trial use and what other specifications does it merely reference.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!REFV@definition">
+        <source>Reference ranges are essentially descriptors of a class of result values assumed to be &quot;normal&quot;, &quot;abnormal&quot;, or &quot;critical.&quot;  Those can vary by sex, age, or any other criterion. Source and target are observations, the target is in criterion mood.  This link type can act as a trigger in case of alarms being triggered by critical results.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!RELVBY@definition">
+        <source>Description:The source act is wholly or partially alleviated by the target act. (Example &quot;chest pain&quot; RELVBY &quot;sublingual nitroglycerin administration&quot;)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!APND@definition">
+        <source>An addendum (source) to an existing service object (target), containing supplemental information.  The addendum is itself an original service object linked to the supplemented service object.  The supplemented service object remains in place and its content and status are unaltered.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!BSLN@definition">
+        <source>Indicates that the target observation(s) provide an initial reference for the source observation or observation group.\r\n\n                        \n                           UsageConstraints: Both source and target must be Observations or specializations thereof.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!COMPLY@definition">
+        <source>Description:The source act complies with, adheres to, conforms to, or is permissible under (in whole or in part) the policy, contract, agreement, law, conformance criteria, certification guidelines or requirement conveyed by the target act.\r\n\n                        Examples for compliance relationships are: audits of adherence with a security policy, certificate of conformance to system certification requirements, or consent directive in compliance with or permissible under a privacy policy.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!MOD@definition">
+        <source>Definition: Used to link a newer version or 'snapshot' of a business object (source) to an older version or 'snapshot' of the same business object (target).\r\n\n                        \n                           Usage:The identifier of the Act should be the same for both source and target. If the identifiers are distinct, RPLC should be used instead.\r\n\n                        Name from source to target = &quot;modifiesPrior&quot;\r\n\n                        Name from target to source = &quot;modifiesByNew&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!MTCH@definition">
+        <source>A trigger-match links an actual service (e.g., an observation or procedure that took place) with a service in criterion mood.  For example if the trigger is &quot;observation of pain&quot; and pain is actually observed, and if that pain-observation caused the trigger to fire, that pain-observation can be linked with the trigger.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!OPTN@definition">
+        <source>A relationship between a source Act that provides more detailed properties to the target Act.\r\n\n                        The source act thus is a specialization of the target act, but instead of mentioning all the inherited properties it only mentions new property bindings or refinements.\r\n\n                        The typical use case is to specify certain alternative variants of one kind of Act. The priorityNumber attribute is used to weigh refinements as preferred over other alternative refinements.\r\n\n                        Example: several routing options for a drug are specified as one SubstanceAdministration for the general treatment with attached refinements for the various routing options.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!RCHAL@definition">
+        <source>Description:A relationship in which the target act is carried out to determine whether an effect attributed to the source act can be recreated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!REV@definition">
+        <source>A relationship between a source Act that seeks to reverse or undo the action of the prior target Act.\r\n\n                        Example: A posted financial transaction (e.g., a debit transaction) was applied in error and must be reversed (e.g., by a credit transaction) the credit transaction is identified as an undo (or reversal) of the prior target transaction.\r\n\n                        Constraints: the &quot;completion track&quot; mood of the target Act must be equally or more &quot;actual&quot; than the source act. I.e., when the target act is EVN the source act can be EVN, or any INT. If the target act is INT, the source act can be INT.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!RPLC@definition">
+        <source>A replacement source act replaces an existing target act. The state of the target act being replaced becomes obselete, but the act is typically still retained in the system for historical reference.  The source and target must be of the same type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SUCC@definition">
+        <source>Definition:  A new act that carries forward the intention of the original act, but does not completely replace it.  The status of the predecessor act must be 'completed'.  The original act is the target act and the successor is the source act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SPRT@definition">
+        <source>Used to indicate that an existing service is suggesting evidence for a new observation. The assumption of support is attributed to the same actor who asserts the observation. Source must be an observation, target may be any service  (e.g., to indicate a status post).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SPRTBND@definition">
+        <source>A specialization of &quot;has support&quot; (SPRT), used to relate a secondary observation to a Region of Interest on a multidimensional observation, if the ROI specifies the true boundaries of the secondary observation as opposed to only marking the approximate area.  For example, if the start and end of an ST elevation episode is visible in an EKG, this relation would indicate the ROI bounds the  &quot;ST elevation&quot; observation -- the ROI defines the true beginning and ending of the episode.  Conversely, if a ROI simply contains ST elevation, but it does not define the bounds (start and end) of the episode, the more general &quot;has support&quot; relation is used.  Likewise, if a ROI on an image defines the true bounds of a &quot;1st degree burn&quot;, the relation &quot;has bounded support&quot; is used; but if the ROI only points to the approximate area of the burn, the general &quot;has support&quot; relation is used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SUBJ@definition">
+        <source>Relates an Act to its subject Act that the first Act is primarily concerned with.\r\n\n                        Examples\r\n\n                        \n                           \n                              The first Act may be a ControlAct manipulating the subject Act \r\n\n                           \n                           \n                              The first act is a region of interest (ROI) that defines a region within the subject Act.\r\n\n                           \n                           \n                              The first act is a reporting or notification Act, that echos the subject Act for a specific new purpose.\r\n\n                           \n                        \n                        Constraints\r\n\n                        An Act may have multiple subject acts.\r\n\n                        Rationale\r\n\n                        The ActRelationshipType &quot;has subject&quot; is similar to the ParticipationType &quot;subject&quot;, Acts that primarily operate on physical subjects use the Participation, those Acts that primarily operate on other Acts (other information) use the ActRelationship.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!QUALF@definition">
+        <source>The target observation qualifies (refines) the semantics of the source observation.\r\n\n                        \n                           UsageNote: This is not intended to replace concept refinement and qualification via vocabulary.  It is used when there are multiple components which together provide the complete understanding of the source Act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!SUMM@definition">
+        <source>An act that contains summary values for a list or set of subordinate acts.  For example, a summary of transactions for a particular accounting period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!VALUE@definition">
+        <source>Description:Indicates that the target Act represents the result of the source observation Act.\r\n\n                        \n                           FormalConstraint: Source Act must be an Observation or specialization there-of. Source Act must not have the value attribute specified\r\n\n                        \n                           UsageNote: This relationship allows the result of an observation to be fully expressed as RIM acts as opposed to being embedded in the value attribute.  For example, sending a Document act as the result of an imaging observation, sending a list of Procedures and/or other acts as the result of a medical history observation.\r\n\n                        The valueNegationInd attribute on the source Act has the same semantics of &quot;negated finding&quot; when it applies to the target of a VALUE ActRelationship as it does to the value attribute.  On the other hand, if the ActRelationship.negationInd is true for a VALUE ActRelationship, that means the specified observation does not have the indicated value but does not imply a negated finding.  Because the semantics are extremely close, it is recommended that Observation.valueNegationInd be used, not ActRelationship.negationInd.\r\n\n                        \n                           OpenIssue: The implications of negationInd on ActRelationship and the valueNegationind on Observation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!CURE@definition">
+        <source>curative indication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!CURE.ADJ@definition">
+        <source>adjunct curative indication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ActRelationshipType" resname="!!MTGT.ADJ@definition">
+        <source>adjunct mitigation</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

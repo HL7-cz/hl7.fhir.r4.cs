@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-v3-ResponseLevel",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "C",
+      "source" : "completion",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Respond with exceptions and a notification of completion",
+      "target" : ""
+    },
+    {
+      "id" : "D",
+      "source" : "detail",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Respond with exceptions, completion, modifications and include more detail information (if applicable)",
+      "target" : ""
+    },
+    {
+      "id" : "E",
+      "source" : "exception",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Respond with exceptions only",
+      "target" : ""
+    },
+    {
+      "id" : "F",
+      "source" : "confirmation",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Respond with exceptions, completion, and modification with detail (as above), and send positive confirmations even if no modifications are being made.",
+      "target" : ""
+    },
+    {
+      "id" : "N",
+      "source" : "message-control",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Respond only with message level acknowledgements, i.e., only notify acceptance or rejection of the message, do not include any application-level detail",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "modification",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Respond with exceptions, completions and modifications or revisions done before completion",
+      "target" : ""
+    },
+    {
+      "id" : "X",
+      "source" : "none",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Do not send any kind of response",
+      "target" : ""
+    }]
+  }]
+}

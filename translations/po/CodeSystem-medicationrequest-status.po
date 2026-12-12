@@ -1,0 +1,81 @@
+
+# null
+#: active
+msgid "Active"
+msgstr ""
+
+# null
+#: active@definition
+msgid "The prescription is 'actionable', but not all actions that are implied by it have occurred yet."
+msgstr ""
+
+# null
+#: on-hold
+msgid "On Hold"
+msgstr ""
+
+# null
+#: on-hold@definition
+msgid "Actions implied by the prescription are to be temporarily halted, but are expected to continue later.  May also be called 'suspended'."
+msgstr ""
+
+# null
+#: cancelled
+msgid "Cancelled"
+msgstr ""
+
+# null
+#: cancelled@definition
+msgid "The prescription has been withdrawn before any administrations have occurred"
+msgstr ""
+
+# null
+#: completed
+msgid "Completed"
+msgstr ""
+
+# null
+#: completed@definition
+msgid "All actions that are implied by the prescription have occurred."
+msgstr ""
+
+# null
+#: entered-in-error
+msgid "Entered in Error"
+msgstr ""
+
+# null
+#: entered-in-error@definition
+msgid "Some of the actions that are implied by the medication request may have occurred.  For example, the medication may have been dispensed and the patient may have taken some of the medication.  Clinical decision support systems should take this status into account"
+msgstr ""
+
+# null
+#: stopped
+msgid "Stopped"
+msgstr ""
+
+# null
+#: stopped@definition
+msgid "Actions implied by the prescription are to be permanently halted, before all of the administrations occurred. This should not be used if the original order was entered in error"
+msgstr ""
+
+# null
+#: draft
+msgid "Draft"
+msgstr ""
+
+# null
+#: draft@definition
+msgid "The prescription is not yet 'actionable', e.g. it is a work in progress, requires sign-off, verification or needs to be run through decision support process."
+msgstr ""
+
+# null
+#: unknown
+msgid "Unknown"
+msgstr ""
+
+# null
+#: unknown@definition
+msgid "The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, but the authoring/source system does not know which."
+msgstr ""
+

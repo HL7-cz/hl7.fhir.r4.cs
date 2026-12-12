@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-action-cardinality-behavior",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "single",
+      "source" : "Single",
+      "target" : ""
+    },
+    {
+      "id" : "single@definition",
+      "source" : "The action may only be selected one time.",
+      "target" : ""
+    },
+    {
+      "id" : "multiple",
+      "source" : "Multiple",
+      "target" : ""
+    },
+    {
+      "id" : "multiple@definition",
+      "source" : "The action may be selected multiple times.",
+      "target" : ""
+    }]
+  }]
+}

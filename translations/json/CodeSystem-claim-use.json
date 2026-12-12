@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-claim-use",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "claim",
+      "source" : "Claim",
+      "target" : ""
+    },
+    {
+      "id" : "claim@definition",
+      "source" : "The treatment is complete and this represents a Claim for the services.",
+      "target" : ""
+    },
+    {
+      "id" : "preauthorization",
+      "source" : "Preauthorization",
+      "target" : ""
+    },
+    {
+      "id" : "preauthorization@definition",
+      "source" : "The treatment is proposed and this represents a Pre-authorization for the services.",
+      "target" : ""
+    },
+    {
+      "id" : "predetermination",
+      "source" : "Predetermination",
+      "target" : ""
+    },
+    {
+      "id" : "predetermination@definition",
+      "source" : "The treatment is proposed and this represents a Pre-determination for the services.",
+      "target" : ""
+    }]
+  }]
+}

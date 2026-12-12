@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: required
+msgctxt "required"
+msgid "Required"
+msgstr ""
+
+#: required@definition
+msgctxt "required@definition"
+msgid "To be conformant, the concept in this element SHALL be from the specified value set."
+msgstr ""
+
+#: extensible
+msgctxt "extensible"
+msgid "Extensible"
+msgstr ""
+
+#: extensible@definition
+msgctxt "extensible@definition"
+msgid "To be conformant, the concept in this element SHALL be from the specified value set if any of the codes within the value set can apply to the concept being communicated.  If the value set does not cover the concept (based on human review), alternate codings (or, data type allowing, text) may be included instead."
+msgstr ""
+
+#: preferred
+msgctxt "preferred"
+msgid "Preferred"
+msgstr ""
+
+#: preferred@definition
+msgctxt "preferred@definition"
+msgid "Instances are encouraged to draw from the specified codes for interoperability purposes but are not required to do so to be considered conformant."
+msgstr ""
+
+#: example
+msgctxt "example"
+msgid "Example"
+msgstr ""
+
+#: example@definition
+msgctxt "example@definition"
+msgid "Instances are not expected or even encouraged to draw from the specified value set.  The value set merely provides examples of the types of concepts intended to be included."
+msgstr ""

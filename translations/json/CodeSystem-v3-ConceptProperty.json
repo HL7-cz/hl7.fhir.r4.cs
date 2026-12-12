@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v3-ConceptProperty",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_ValueSetPropertyId",
+      "source" : "ValueSetPropertyId",
+      "target" : ""
+    },
+    {
+      "id" : "_ValueSetPropertyId@definition",
+      "source" : "Property identifiers for a value sets",
+      "target" : ""
+    },
+    {
+      "id" : "appliesTo",
+      "source" : "applies to",
+      "target" : ""
+    },
+    {
+      "id" : "appliesTo@definition",
+      "source" : "Entity to which a given value set or concept code applies",
+      "target" : ""
+    },
+    {
+      "id" : "howApplies",
+      "source" : "how applies",
+      "target" : ""
+    },
+    {
+      "id" : "howApplies@definition",
+      "source" : "Description of how set or code applies",
+      "target" : ""
+    },
+    {
+      "id" : "openIssue",
+      "source" : "open issue",
+      "target" : ""
+    },
+    {
+      "id" : "openIssue@definition",
+      "source" : "Outstanding issue that still needs resolution",
+      "target" : ""
+    },
+    {
+      "id" : "conceptStatusQualifier",
+      "source" : "concept status qualifier",
+      "target" : ""
+    },
+    {
+      "id" : "conceptStatusQualifier@definition",
+      "source" : "**Description:** Qualifier value for concept status.",
+      "target" : ""
+    },
+    {
+      "id" : "inverseRelationship",
+      "source" : "inverted relationship name",
+      "target" : ""
+    },
+    {
+      "id" : "inverseRelationship@definition",
+      "source" : "Name that should be used when the relationship is used in the reverse (target to source) direction. Example: The inverse relationship of hasPart is isPartOf",
+      "target" : ""
+    },
+    {
+      "id" : "OID",
+      "source" : "ISO Object Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "OID@definition",
+      "source" : "Object identifier assigned to a concept",
+      "target" : ""
+    },
+    {
+      "id" : "specializedByDomain",
+      "source" : "specialized by domain",
+      "target" : ""
+    },
+    {
+      "id" : "specializedByDomain@definition",
+      "source" : "**Description:**specialized by domain",
+      "target" : ""
+    }]
+  }]
+}

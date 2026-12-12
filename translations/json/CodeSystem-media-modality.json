@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-media-modality",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "diagram",
+      "source" : "Diagram",
+      "target" : ""
+    },
+    {
+      "id" : "diagram@definition",
+      "source" : "A diagram. Often used in diagnostic reports",
+      "target" : ""
+    },
+    {
+      "id" : "fax",
+      "source" : "Fax",
+      "target" : ""
+    },
+    {
+      "id" : "fax@definition",
+      "source" : "A digital record of a fax document",
+      "target" : ""
+    },
+    {
+      "id" : "scan",
+      "source" : "Scanned Document",
+      "target" : ""
+    },
+    {
+      "id" : "scan@definition",
+      "source" : "A digital scan of a document. This is reserved for when there is not enough metadata to create a document reference",
+      "target" : ""
+    },
+    {
+      "id" : "retina",
+      "source" : "Retina Scan",
+      "target" : ""
+    },
+    {
+      "id" : "retina@definition",
+      "source" : "A retinal image used for identification purposes",
+      "target" : ""
+    },
+    {
+      "id" : "fingerprint",
+      "source" : "Fingerprint",
+      "target" : ""
+    },
+    {
+      "id" : "fingerprint@definition",
+      "source" : "A finger print scan used for identification purposes",
+      "target" : ""
+    },
+    {
+      "id" : "iris",
+      "source" : "Iris Scan",
+      "target" : ""
+    },
+    {
+      "id" : "iris@definition",
+      "source" : "An iris scan used for identification purposes",
+      "target" : ""
+    },
+    {
+      "id" : "palm",
+      "source" : "Palm Scan",
+      "target" : ""
+    },
+    {
+      "id" : "palm@definition",
+      "source" : "A palm scan used for identification purposes",
+      "target" : ""
+    },
+    {
+      "id" : "face",
+      "source" : "Face Scan",
+      "target" : ""
+    },
+    {
+      "id" : "face@definition",
+      "source" : "A face scan used for identification purposes",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-flag-status" original="Resource CodeSystem-flag-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-flag-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-flag-status" resname="active@definition">
+        <source>A current flag that should be displayed to a user. A system may use the category to determine which user roles should view the flag.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-flag-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-flag-status" resname="inactive@definition">
+        <source>The flag no longer needs to be displayed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-flag-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-flag-status" resname="entered-in-error@definition">
+        <source>The flag was added in error and should no longer be displayed.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

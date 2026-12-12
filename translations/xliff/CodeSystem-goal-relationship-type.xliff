@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-goal-relationship-type" original="Resource CodeSystem-goal-relationship-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="predecessor">
+        <source>Predecessor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="predecessor@definition">
+        <source>Indicates that the target goal is one which must be met before striving for the current goal.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="successor">
+        <source>Successor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="successor@definition">
+        <source>Indicates that the target goal is a desired objective once the current goal is met.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="replacement">
+        <source>Replacement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="replacement@definition">
+        <source>Indicates that this goal has been replaced by the target goal.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="milestone">
+        <source>Milestone</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="milestone@definition">
+        <source>Indicates that the target goal is considered to be a &quot;piece&quot; of attaining this goal.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-goal-relationship-type" resname="other@definition">
+        <source>Indicates that the relationship is not covered by one of the pre-defined codes.  (An extension may convey more information about the meaning of the relationship.).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

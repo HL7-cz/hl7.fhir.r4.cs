@@ -1,0 +1,640 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-statistic-model-code" original="Resource CodeSystem-statistic-model-code" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="oneTailedTest">
+        <source>one-tailed test (1 threshold)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="oneTailedTest@definition">
+        <source>Used for one-tailed test (1 threshold), no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="twoTailedTest">
+        <source>two-tailed test (2 thresholds)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="twoTailedTest@definition">
+        <source>Used for two-tailed test (2 threshold), no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="zTest">
+        <source>z-test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="zTest@definition">
+        <source>Used for z-test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="oneSampleTTest">
+        <source>1-sample t-test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="oneSampleTTest@definition">
+        <source>Used for 1-sample t-test, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="twoSampleTTest">
+        <source>2-sample t-test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="twoSampleTTest@definition">
+        <source>Used for 2-sample t-test, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="pairedTTest">
+        <source>paired t-test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="pairedTTest@definition">
+        <source>Used for paired t-test, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="chiSquareTest">
+        <source>Chi-square test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="chiSquareTest@definition">
+        <source>Used for Chi-square test, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="chiSquareTestTrend">
+        <source>Chi-square test for trend</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="chiSquareTestTrend@definition">
+        <source>Used for Chi-square test for trend, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="pearsonCorrelation">
+        <source>Pearson correlation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="pearsonCorrelation@definition">
+        <source>Used for Pearson correlation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anova">
+        <source>ANOVA (ANalysis Of VAriance)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anova@definition">
+        <source>Used for ANOVA method of analysis, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaOneWay">
+        <source>one-way ANOVA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaOneWay@definition">
+        <source>Used for one-way ANOVA method of analysis, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaTwoWay">
+        <source>2-way ANOVA without replication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaTwoWay@definition">
+        <source>Used for 2-way ANOVA without replication method of analysis, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaTwoWayReplication">
+        <source>2-way ANOVA with replication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaTwoWayReplication@definition">
+        <source>Used for 2-way ANOVA with replication method of analysis, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="manova">
+        <source>multivariate ANOVA (MANOVA)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="manova@definition">
+        <source>Used for multivariate ANOVA (MANOVA) method of analysis, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaThreeWay">
+        <source>3-way ANOVA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="anovaThreeWay@definition">
+        <source>Used for 3-way ANOVA method of analysis, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="signTest">
+        <source>sign test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="signTest@definition">
+        <source>Used for sign test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="wilcoxonSignedRankTest">
+        <source>Wilcoxon signed-rank test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="wilcoxonSignedRankTest@definition">
+        <source>Used for Wilcoxon signed-rank test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="wilcoxonRankSumTest">
+        <source>Wilcoxon rank-sum test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="wilcoxonRankSumTest@definition">
+        <source>Used for Wilcoxon rank-sum test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="mannWhitneyUTest">
+        <source>Mann-Whitney U test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="mannWhitneyUTest@definition">
+        <source>Used for Mann-Whitney U test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="fishersExactTest">
+        <source>Fisher’s exact test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="fishersExactTest@definition">
+        <source>Used for Fisher's exact test, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="mcnemarsTest">
+        <source>McNemar’s test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="mcnemarsTest@definition">
+        <source>Used for McNemar's test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="kruskalWallisTest">
+        <source>Kruskal Wallis test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="kruskalWallisTest@definition">
+        <source>Used for Kruskal Wallis test, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="spearmanCorrelation">
+        <source>Spearman correlation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="spearmanCorrelation@definition">
+        <source>Used for Spearman correlation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="kendallCorrelation">
+        <source>Kendall correlation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="kendallCorrelation@definition">
+        <source>Used for Kendall correlation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="friedmanTest">
+        <source>Friedman test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="friedmanTest@definition">
+        <source>Used for Friedman test, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="goodmanKruskasGamma">
+        <source>Goodman Kruska’s Gamma</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="goodmanKruskasGamma@definition">
+        <source>Used for Goodman Kruska’s Gamma, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glm">
+        <source>GLM (Generalized Linear Model)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glm@definition">
+        <source>Used for GLM (Generalized Linear Model), no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmProbit">
+        <source>GLM with probit link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmProbit@definition">
+        <source>Used for GLM with probit link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmLogit">
+        <source>GLM with logit link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmLogit@definition">
+        <source>Used for GLM with logit link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmIdentity">
+        <source>GLM with identity link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmIdentity@definition">
+        <source>Used for GLM with identity link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmLog">
+        <source>GLM with log link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmLog@definition">
+        <source>Used for GLM with log link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmGeneralizedLogit">
+        <source>GLM with generalized logit link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmGeneralizedLogit@definition">
+        <source>Used for GLM with generalized logit link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmm">
+        <source>Generalized linear mixed model (GLMM)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmm@definition">
+        <source>Used for Generalized linear mixed model (GLMM), no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmProbit">
+        <source>GLMM with probit link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmProbit@definition">
+        <source>Used for GLMM with probit link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmLogit">
+        <source>GLMM with logit link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmLogit@definition">
+        <source>Used for GLMM with logit link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmIdentity">
+        <source>GLMM with identity link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmIdentity@definition">
+        <source>Used for GLMM with identity link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmLog">
+        <source>GLMM with log link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmLog@definition">
+        <source>Used for GLMM with log link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmGeneralizedLogit">
+        <source>GLMM with generalized logit link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="glmmGeneralizedLogit@definition">
+        <source>Used for GLMM with generalized logit link, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="linearRegression">
+        <source>Linear Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="linearRegression@definition">
+        <source>Used for linear regression method of analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="logisticRegression">
+        <source>Logistic Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="logisticRegression@definition">
+        <source>Used for logistic regression method of analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="polynomialRegression">
+        <source>Polynomial Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="polynomialRegression@definition">
+        <source>Used for Polynomial regression method of analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="coxProportionalHazards">
+        <source>Cox Proportional Hazards</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="coxProportionalHazards@definition">
+        <source>Used for Cox proportional hazards method of analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="binomialDistributionRegression">
+        <source>Binomial Distribution for Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="binomialDistributionRegression@definition">
+        <source>Used for Binomial Distribution for Regression, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="multinomialDistributionRegression">
+        <source>Multinomial Distribution for Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="multinomialDistributionRegression@definition">
+        <source>Used for Multinomial Distribution for Regression, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poissonRegression">
+        <source>Poisson Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poissonRegression@definition">
+        <source>Used for Poisson Regression, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="negativeBinomialRegression">
+        <source>Negative Binomial Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="negativeBinomialRegression@definition">
+        <source>Used for Negative Binomial Regression, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="zeroCellConstant">
+        <source>Zero-cell adjustment with constant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="zeroCellConstant@definition">
+        <source>Zero-cell adjustment done by adding a constant to all cells of affected studies, paired with &quot;value&quot; to define the constant</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="zeroCellContinuityCorrection">
+        <source>Zero-cell adjustment with continuity correction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="zeroCellContinuityCorrection@definition">
+        <source>Zero-cell adjustment done by treatment arm continuity correction, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="adjusted">
+        <source>Adjusted analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="adjusted@definition">
+        <source>Used for adjusted analysis, paired with variable element(s)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="interactionTerm">
+        <source>Interaction term</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="interactionTerm@definition">
+        <source>Used for interaction term, paired with &quot;value&quot; and two or more variable elements</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="manteHaenszelMethod">
+        <source>Mantel-Haenszel method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="manteHaenszelMethod@definition">
+        <source>Used for Mantel-Haenszel method, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="metaAnalysis">
+        <source>Meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="metaAnalysis@definition">
+        <source>Used for meta-analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="inverseVariance">
+        <source>Inverse variance method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="inverseVariance@definition">
+        <source>Used for inverse variance method of meta-analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="petoMethod">
+        <source>Peto method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="petoMethod@definition">
+        <source>Used for Peto method of meta-analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="hartungKnapp">
+        <source>Hartung-Knapp adjustment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="hartungKnapp@definition">
+        <source>Hartung-Knapp/Hartung-Knapp-Sidik-Jonkman adjustment used in meta-analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="modifiedHartungKnapp">
+        <source>Modified Hartung-Knapp adjustment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="modifiedHartungKnapp@definition">
+        <source>Modified Hartung-Knapp/Hartung-Knapp-Sidik-Jonkman adjustment used in meta-analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="effectsFixed">
+        <source>Fixed-effects</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="effectsFixed@definition">
+        <source>From a fixed-effects analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="effectsRandom">
+        <source>Random-effects</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="effectsRandom@definition">
+        <source>From a random-effects analysis, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="chiSquareTestHomogeneity">
+        <source>Chi-square test for homogeneity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="chiSquareTestHomogeneity@definition">
+        <source>Used for Chi-square test for homogeneity, may be paired with &quot;value&quot; to express degrees of freedom</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="dersimonianLairdMethod">
+        <source>Dersimonian-Laird method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="dersimonianLairdMethod@definition">
+        <source>Used for Dersimonian-Laird method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="pauleMandelMethod">
+        <source>Paule-Mandel method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="pauleMandelMethod@definition">
+        <source>Used for Paule-Mandel method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="restrictedLikelihood">
+        <source>Restricted Maximum Likelihood method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="restrictedLikelihood@definition">
+        <source>Used for Restricted Maximum Likelihood method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="maximumLikelihood">
+        <source>Maximum Likelihood method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="maximumLikelihood@definition">
+        <source>Used for Maximum Likelihood method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="empiricalBayes">
+        <source>Empirical Bayes method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="empiricalBayes@definition">
+        <source>Used for Empirical Bayes method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="hunterSchmidt">
+        <source>Hunter-Schmidt method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="hunterSchmidt@definition">
+        <source>Used for Hunter-Schmidt method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="sidikJonkman">
+        <source>Sidik-Jonkman method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="sidikJonkman@definition">
+        <source>Used for Sidik-Jonkman method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="hedgesMethod">
+        <source>Hedges method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="hedgesMethod@definition">
+        <source>Used for Hedges method of tau estimation, no additional elements needed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauDersimonianLaird">
+        <source>Dersimonian-Laird method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauDersimonianLaird@definition">
+        <source>Dersimonian-Laird method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauPauleMandel">
+        <source>Paule-Mandel method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauPauleMandel@definition">
+        <source>Paule-Mandel method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauRestrictedMaximumLikelihood">
+        <source>Restricted Maximum Likelihood method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauRestrictedMaximumLikelihood@definition">
+        <source>Restricted Maximum Likelihood method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauMaximumLikelihood">
+        <source>Maximum Likelihood method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauMaximumLikelihood@definition">
+        <source>Maximum Likelihood method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauEmpiricalBayes">
+        <source>Empirical Bayes method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauEmpiricalBayes@definition">
+        <source>Empirical Bayes method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauHunterSchmidt">
+        <source>Hunter-Schmidt method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauHunterSchmidt@definition">
+        <source>Hunter-Schmidt method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauSidikJonkman">
+        <source>Sidik-Jonkman method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauSidikJonkman@definition">
+        <source>Sidik-Jonkman method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauHedges">
+        <source>Hedges method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="tauHedges@definition">
+        <source>Hedges method for tau squared</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolMantelHaenzsel">
+        <source>Mantel-Haenszel method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolMantelHaenzsel@definition">
+        <source>Mantel-Haenszel method for pooling in meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolInverseVariance">
+        <source>Inverse variance method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolInverseVariance@definition">
+        <source>Inverse variance method for pooling in meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolPeto">
+        <source>Peto method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolPeto@definition">
+        <source>Peto method for pooling in meta-analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolGeneralizedLinearMixedModel">
+        <source>Generalized linear mixed model (GLMM)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-statistic-model-code" resname="poolGeneralizedLinearMixedModel@definition">
+        <source>Generalized linear mixed model (GLMM) method for pooling in meta-analysis</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

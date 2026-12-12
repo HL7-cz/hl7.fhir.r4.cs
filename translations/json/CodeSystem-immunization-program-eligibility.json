@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-immunization-program-eligibility",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ineligible",
+      "source" : "Not Eligible",
+      "target" : ""
+    },
+    {
+      "id" : "ineligible@definition",
+      "source" : "The patient is not eligible for the funding program.",
+      "target" : ""
+    },
+    {
+      "id" : "uninsured",
+      "source" : "Uninsured",
+      "target" : ""
+    },
+    {
+      "id" : "uninsured@definition",
+      "source" : "The patient is eligible for the funding program because they are uninsured.",
+      "target" : ""
+    }]
+  }]
+}

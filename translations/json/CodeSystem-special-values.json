@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-special-values",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "true",
+      "source" : "true",
+      "target" : ""
+    },
+    {
+      "id" : "true@definition",
+      "source" : "Boolean true.",
+      "target" : ""
+    },
+    {
+      "id" : "false",
+      "source" : "false",
+      "target" : ""
+    },
+    {
+      "id" : "false@definition",
+      "source" : "Boolean false.",
+      "target" : ""
+    },
+    {
+      "id" : "trace",
+      "source" : "Trace Amount Detected",
+      "target" : ""
+    },
+    {
+      "id" : "trace@definition",
+      "source" : "The content is greater than zero, but too small to be quantified.",
+      "target" : ""
+    },
+    {
+      "id" : "sufficient",
+      "source" : "Sufficient Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "sufficient@definition",
+      "source" : "The specific quantity is not known, but is known to be non-zero and is not specified because it makes up the bulk of the material.",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn",
+      "source" : "Value Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn@definition",
+      "source" : "The value is no longer available.",
+      "target" : ""
+    },
+    {
+      "id" : "nil-known",
+      "source" : "Nil Known",
+      "target" : ""
+    },
+    {
+      "id" : "nil-known@definition",
+      "source" : "The are no known applicable values in this context.",
+      "target" : ""
+    },
+    {
+      "id" : "!!sufficient@codesystem-concept-comments",
+      "source" : "used in formulations (e.g. 'Add 10mg of ingredient X, 50mg of ingredient Y, and sufficient quantity of water to 100mL.' This code would be used to express the quantity of water. )",
+      "target" : ""
+    },
+    {
+      "id" : "!!nil-known@codesystem-concept-comments",
+      "source" : "The existence of this subject to review",
+      "target" : ""
+    }]
+  }]
+}

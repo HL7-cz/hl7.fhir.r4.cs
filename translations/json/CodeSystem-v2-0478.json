@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0478",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Y",
+      "source" : "Pharmaceutical substance is in the formulary",
+      "target" : ""
+    },
+    {
+      "id" : "Y@definition",
+      "source" : "Pharmaceutical substance is in the formulary",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Pharmaceutical substance is NOT in the formulary",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Pharmaceutical substance is NOT in the formulary",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Pharmaceutical substance is in the formulary, but restrictions apply",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Pharmaceutical substance is in the formulary, but restrictions apply",
+      "target" : null
+    },
+    {
+      "id" : "G",
+      "source" : "Pharmaceutical substance is in the formulary, but guidelines apply",
+      "target" : ""
+    },
+    {
+      "id" : "G@definition",
+      "source" : "Pharmaceutical substance is in the formulary, but guidelines apply",
+      "target" : null
+    }]
+  }]
+}

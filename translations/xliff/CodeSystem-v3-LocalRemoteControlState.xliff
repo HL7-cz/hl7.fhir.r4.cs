@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-LocalRemoteControlState" original="Resource CodeSystem-v3-LocalRemoteControlState" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-LocalRemoteControlState" resname="L">
+        <source>Local</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-LocalRemoteControlState" resname="L@definition">
+        <source>An equipment can either work autonomously ('Local' control state).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-LocalRemoteControlState" resname="R">
+        <source>Remote</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-LocalRemoteControlState" resname="R@definition">
+        <source>An equipment can be controlled by another system, e.g., LAS computer ('Remote' control state).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

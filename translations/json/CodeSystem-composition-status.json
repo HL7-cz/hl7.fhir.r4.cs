@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-composition-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "preliminary",
+      "source" : "Preliminary",
+      "target" : "předběžný"
+    },
+    {
+      "id" : "preliminary@definition",
+      "source" : "This is a preliminary composition or document (also known as initial or interim). The content may be incomplete or unverified.",
+      "target" : "Předběžná kompozice nebo dokument (též počáteční či průběžný). Obsah může být neúplný nebo neověřený."
+    },
+    {
+      "id" : "final",
+      "source" : "Final",
+      "target" : "konečný"
+    },
+    {
+      "id" : "final@definition",
+      "source" : "This version of the composition is complete and verified by an appropriate person and no further work is planned. Any subsequent updates would be on a new version of the composition.",
+      "target" : "Tato verze kompozice je úplná a ověřená příslušnou osobou. Další úpravy této verze se nepředpokládají. Jakékoli následné změny budou součástí nové verze kompozice."
+    },
+    {
+      "id" : "amended",
+      "source" : "Amended",
+      "target" : "upravený"
+    },
+    {
+      "id" : "amended@definition",
+      "source" : "The composition content or the referenced resources have been modified (edited or added to) subsequent to being released as \"final\" and the composition is complete and verified by an authorized person.",
+      "target" : "Obsah kompozice nebo odkazované zdroje byly po vydání ve stavu „konečný“ upraveny či doplněny. Kompozice je úplná a ověřená oprávněnou osobou."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The composition or document was originally created/issued in error, and this is an amendment that marks that the entire series should not be considered as valid.",
+      "target" : "Kompozice nebo dokument byly původně vytvořeny či vydány omylem. Tato změna označuje celou řadu jejich verzí za neplatnou."
+    }]
+  }]
+}

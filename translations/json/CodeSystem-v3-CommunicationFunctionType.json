@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-CommunicationFunctionType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "RCV",
+      "source" : "receiver",
+      "target" : ""
+    },
+    {
+      "id" : "RCV@definition",
+      "source" : "The entity is the receiver of the transmission.",
+      "target" : ""
+    },
+    {
+      "id" : "RSP",
+      "source" : "respond to",
+      "target" : ""
+    },
+    {
+      "id" : "RSP@definition",
+      "source" : "The entity is the one to which the response or reply to the transmission should be sent.",
+      "target" : ""
+    },
+    {
+      "id" : "SND",
+      "source" : "sender",
+      "target" : ""
+    },
+    {
+      "id" : "SND@definition",
+      "source" : "The entity is the sender of the transmission.",
+      "target" : ""
+    }]
+  }]
+}

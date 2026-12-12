@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-search-xpath-usage",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "normal",
+      "source" : "Normal",
+      "target" : ""
+    },
+    {
+      "id" : "normal@definition",
+      "source" : "The search parameter is derived directly from the selected nodes based on the type definitions.",
+      "target" : ""
+    },
+    {
+      "id" : "phonetic",
+      "source" : "Phonetic",
+      "target" : ""
+    },
+    {
+      "id" : "phonetic@definition",
+      "source" : "The search parameter is derived by a phonetic transform from the selected nodes.",
+      "target" : ""
+    },
+    {
+      "id" : "nearby",
+      "source" : "Nearby",
+      "target" : ""
+    },
+    {
+      "id" : "nearby@definition",
+      "source" : "The search parameter is based on a spatial transform of the selected nodes.",
+      "target" : ""
+    },
+    {
+      "id" : "distance",
+      "source" : "Distance",
+      "target" : ""
+    },
+    {
+      "id" : "distance@definition",
+      "source" : "The search parameter is based on a spatial transform of the selected nodes, using physical distance from the middle.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "The interpretation of the xpath statement is unknown (and can't be automated).",
+      "target" : ""
+    }]
+  }]
+}

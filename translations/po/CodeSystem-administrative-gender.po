@@ -1,0 +1,61 @@
+
+# null
+#: male
+msgid "Male"
+msgstr "muž"
+
+# null
+#: male@definition
+msgid "Male."
+msgstr "Muž."
+
+# null
+#: male@codesystem-concept-comments
+msgid "Male"
+msgstr "Muž"
+
+# null
+#: female
+msgid "Female"
+msgstr "žena"
+
+# null
+#: female@definition
+msgid "Female."
+msgstr "Žena."
+
+# null
+#: female@codesystem-concept-comments
+msgid "Female"
+msgstr "Žena"
+
+# null
+#: other
+msgid "Other"
+msgstr "jiné"
+
+# null
+#: other@definition
+msgid "Other."
+msgstr "Jiné."
+
+# null
+#: other@codesystem-concept-comments
+msgid "The administrative gender is a value other than male/female/unknown. Where this value is selected, systems may often choose to include an extension with the localized more specific value."
+msgstr "Administrativní pohlaví jiné než mužské/ženské/neznámé. Pokud je zvolena tato hodnota, systémy se mohou rozhodnout přidat extenzi s lokalizovanou specifičtější hodnotou."
+
+# null
+#: unknown
+msgid "Unknown"
+msgstr "neznámé"
+
+# null
+#: unknown@definition
+msgid "Unknown."
+msgstr "Neznámé."
+
+# null
+#: unknown@codesystem-concept-comments
+msgid "A proper value is applicable, but not known.  Usage Notes: This means the actual value is not known. If the only thing that is unknown is how to properly express the value in the necessary constraints (value set, datatype, etc.), then the OTH or UNC flavor should be used. No properties should be included for a datatype with this property unless:  Those properties themselves directly translate to a semantic of \"unknown\". (E.g. a local code sent as a translation that conveys 'unknown') Those properties further qualify the nature of what is unknown. (E.g. specifying a use code of \"H\" and a URL prefix of \"tel:\" to convey that it is the home phone number that is unknown.)"
+msgstr "Správná hodnota je použitelná, ale není známa.  Poznámky k použití: To znamená, že skutečná hodnota není známa. Pokud není známo pouze to, jak správně vyjádřit hodnotu v daných omezeních (množina hodnot, datový typ atd.), pak by se měl použít příznak typu OTH nebo UNC. Pro datový typ s touto vlastností by neměly být zahrnuty žádné další vlastnosti, ledaže:  tyto vlastnosti samy o sobě přímo převádějí na význam „neznámý“. (Např. místní kód zaslaný jako překlad, který vyjadřuje „neznámý“) Tyto vlastnosti dále kvalifikují povahu toho, co je neznámé. (Např. zadání kódu použití „H“ a předpony URL „tel:“ vyjadřuje, že se jedná o neznámé domácí telefonní číslo)."
+

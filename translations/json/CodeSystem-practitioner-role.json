@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-practitioner-role",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "doctor",
+      "source" : "Doctor",
+      "target" : ""
+    },
+    {
+      "id" : "doctor@definition",
+      "source" : "A qualified/registered medical practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "nurse",
+      "source" : "Nurse",
+      "target" : ""
+    },
+    {
+      "id" : "nurse@definition",
+      "source" : "A practitioner with nursing experience that may be qualified/registered",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacist",
+      "source" : "Pharmacist",
+      "target" : ""
+    },
+    {
+      "id" : "pharmacist@definition",
+      "source" : "A qualified/registered/licensed pharmacist",
+      "target" : ""
+    },
+    {
+      "id" : "researcher",
+      "source" : "Researcher",
+      "target" : ""
+    },
+    {
+      "id" : "researcher@definition",
+      "source" : "A practitioner that may perform research",
+      "target" : ""
+    },
+    {
+      "id" : "teacher",
+      "source" : "Teacher/educator",
+      "target" : ""
+    },
+    {
+      "id" : "teacher@definition",
+      "source" : "Someone who is able to provide educational services",
+      "target" : ""
+    },
+    {
+      "id" : "ict",
+      "source" : "ICT professional",
+      "target" : ""
+    },
+    {
+      "id" : "ict@definition",
+      "source" : "Someone who is qualified in Information and Communication Technologies",
+      "target" : ""
+    }]
+  }]
+}

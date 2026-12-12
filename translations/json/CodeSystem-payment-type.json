@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-payment-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "payment",
+      "source" : "Payment",
+      "target" : ""
+    },
+    {
+      "id" : "payment@definition",
+      "source" : "The amount is partial or complete settlement of the amounts due.",
+      "target" : ""
+    },
+    {
+      "id" : "adjustment",
+      "source" : "Adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "adjustment@definition",
+      "source" : "The amount is an adjustment regarding claims already paid.",
+      "target" : ""
+    },
+    {
+      "id" : "advance",
+      "source" : "Advance",
+      "target" : ""
+    },
+    {
+      "id" : "advance@definition",
+      "source" : "The amount is an advance against future claims.",
+      "target" : ""
+    }]
+  }]
+}

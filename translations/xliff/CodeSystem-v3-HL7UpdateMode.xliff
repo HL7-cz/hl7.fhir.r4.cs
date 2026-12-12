@@ -1,0 +1,172 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-HL7UpdateMode" original="Resource CodeSystem-v3-HL7UpdateMode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="A">
+        <source>Add</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="A@definition">
+        <source>**Description:**The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="AR">
+        <source>Add or Replace</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="AR@definition">
+        <source>**Description:**The item was (or is to be) either added or replaced.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="D">
+        <source>Remove</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="D@definition">
+        <source>**Description:**The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="K">
+        <source>Key</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="K@definition">
+        <source>**Description:**This item is part of the identifying information for this object.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="N">
+        <source>No Change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="N@definition">
+        <source>**Description:**There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="R">
+        <source>Replace</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="R@definition">
+        <source>**Description:**The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="REF">
+        <source>Reference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="REF@definition">
+        <source>**Description:**This item provides enough information to allow a processing system to locate the full applicable record by identifying the object.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="U">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="U@definition">
+        <source>**Description:**Description:&lt;/b&gt;It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="_SetUpdateMode">
+        <source>SetUpdateMode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="_SetUpdateMode@definition">
+        <source>These concepts apply when the element and/or message is updating a set of items.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESA">
+        <source>Set Add</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESA@definition">
+        <source>Add the message element to the collection of items on the receiving system that correspond to the message element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESAC">
+        <source>Set Add or Change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESAC@definition">
+        <source>Change the item on the receiving system that corresponds to this message element; if a matching element does not exist, add a new one created with the values in the message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESC">
+        <source>Set Change</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESC@definition">
+        <source>Change the item on the receiving system that corresponds to this message element; do not process if a matching element does not exist.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESD">
+        <source>Set Delete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="ESD@definition">
+        <source>Delete the item on the receiving system that corresponds to this message element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="AU">
+        <source>Add or Update</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="AU@definition">
+        <source>**Description:** AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="I">
+        <source>Ignore</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="I@definition">
+        <source>Ignore this role, it is not relevant to the update.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="V">
+        <source>Verify</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="V@definition">
+        <source>Verify - this message element must match a value already in the receiving systems database in order to process the message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!A@definition">
+        <source>Description:The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!AR@definition">
+        <source>Description:The item was (or is to be) either added or replaced.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!D@definition">
+        <source>Description:The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!K@definition">
+        <source>Description:This item is part of the identifying information for this object.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!N@definition">
+        <source>Description:There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!R@definition">
+        <source>Description:The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!REF@definition">
+        <source>Description:This item provides enough information to allow a processing system to locate the full applicable record by identifying the object.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!U@definition">
+        <source>Description:Description:&lt;/b&gt;It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HL7UpdateMode" resname="!!AU@definition">
+        <source>Description: AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

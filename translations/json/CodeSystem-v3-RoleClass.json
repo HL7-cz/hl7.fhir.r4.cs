@@ -1,0 +1,1427 @@
+{
+  "id" : "CodeSystem-v3-RoleClass",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ROL",
+      "source" : "role",
+      "target" : ""
+    },
+    {
+      "id" : "ROL@definition",
+      "source" : "Corresponds to the Role class",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassAssociative",
+      "source" : "RoleClassAssociative",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassAssociative@definition",
+      "source" : "A general association between two entities that is neither partitive nor ontological.",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassMutualRelationship",
+      "source" : "RoleClassMutualRelationship",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassMutualRelationship@definition",
+      "original" : "A relationship that is based on mutual behavior of the two Entities as being related. The basis of such relationship may be agreements (e.g., spouses, contract parties) or they may be de facto behavior (e.g. friends) or may be an incidental involvement with each other (e.g. parties over a dispute, siblings, children).",
+      "source" : "A relationship that is based on mutual behavior of the two Entities as being related. The basis of such relationship may be agreements (e.g., spouses, contract parties) or they may be *de facto* behavior (e.g. friends) or may be an incidental involvement with each other (e.g. parties over a dispute, siblings, children).",
+      "target" : "!!"
+    },
+    {
+      "id" : "_RoleClassRelationshipFormal",
+      "source" : "RoleClassRelationshipFormal",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassRelationshipFormal@definition",
+      "source" : "A relationship between two entities that is formally recognized, frequently by a contract or similar agreement.",
+      "target" : ""
+    },
+    {
+      "id" : "AFFL",
+      "source" : "affiliate",
+      "target" : ""
+    },
+    {
+      "id" : "AFFL@definition",
+      "original" : "Player of the Affiliate role has a business/professional relationship with scoper.  Player and scoper may be persons or organization.  The Affiliate relationship does not imply membership in a group, nor does it exist for resource scheduling purposes.\\r\\n\\n                        \\n                           Example: A healthcare provider is affiliated with another provider as a business associate.",
+      "source" : "Player of the Affiliate role has a business/professional relationship with scoper. Player and scoper may be persons or organization. The Affiliate relationship does not imply membership in a group, nor does it exist for resource scheduling purposes.\r\n\r\n*Example:* A healthcare provider is affiliated with another provider as a business associate.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AGNT",
+      "source" : "agent",
+      "target" : ""
+    },
+    {
+      "id" : "AGNT@definition",
+      "source" : "An entity (player) that acts or is authorized to act on behalf of another entity (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "ASSIGNED",
+      "source" : "assigned entity",
+      "target" : ""
+    },
+    {
+      "id" : "ASSIGNED@definition",
+      "original" : "An agent role in which the agent is an Entity acting in the employ of an organization.  The focus is on functional role on behalf of the organization, unlike the Employee role where the focus is on the 'Human Resources' relationship between the employee and the organization.",
+      "source" : "An agent role in which the agent is an Entity acting in the employ of an organization. The focus is on functional role on behalf of the organization, unlike the Employee role where the focus is on the 'Human Resources' relationship between the employee and the organization.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COMPAR",
+      "source" : "commissioning party",
+      "target" : ""
+    },
+    {
+      "id" : "COMPAR@definition",
+      "source" : "An Entity that is authorized to issue or instantiate permissions, privileges, credentials or other formal/legal authorizations.",
+      "target" : ""
+    },
+    {
+      "id" : "SGNOFF",
+      "source" : "signing authority or officer",
+      "target" : ""
+    },
+    {
+      "id" : "SGNOFF@definition",
+      "source" : "The role of a person (player) who is the officer or signature authority for of a scoping entity, usually an organization (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "CON",
+      "source" : "contact",
+      "target" : ""
+    },
+    {
+      "id" : "CON@definition",
+      "original" : "A person or an organization (player) which provides or receives information regarding another entity (scoper).  Examples; patient NOK and emergency contacts; guarantor contact; employer contact.",
+      "source" : "A person or an organization (player) which provides or receives information regarding another entity (scoper). Examples; patient NOK and emergency contacts; guarantor contact; employer contact.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ECON",
+      "source" : "emergency contact",
+      "target" : ""
+    },
+    {
+      "id" : "ECON@definition",
+      "source" : "An entity to be contacted in the event of an emergency.",
+      "target" : ""
+    },
+    {
+      "id" : "NOK",
+      "source" : "next of kin",
+      "target" : ""
+    },
+    {
+      "id" : "NOK@definition",
+      "source" : "An individual designated for notification as the next of kin for a given entity.",
+      "target" : ""
+    },
+    {
+      "id" : "GUARD",
+      "source" : "guardian",
+      "target" : ""
+    },
+    {
+      "id" : "GUARD@definition",
+      "source" : "Guardian of a ward",
+      "target" : ""
+    },
+    {
+      "id" : "CIT",
+      "source" : "citizen",
+      "target" : ""
+    },
+    {
+      "id" : "CIT@definition",
+      "source" : "Citizen of apolitical entity",
+      "target" : ""
+    },
+    {
+      "id" : "COVPTY",
+      "source" : "covered party",
+      "target" : ""
+    },
+    {
+      "id" : "COVPTY@definition",
+      "original" : "A role class played by a person who receives benefit coverage under the terms of a particular insurance policy.  The underwriter of that policy is the scoping entity.  The covered party receives coverage because of some contractual or other relationship with the holder of that policy.\\r\\n\\n                        \\n                           Discussion:This reason for coverage is captured in 'Role.code' and a relationship link with type code of indirect authority should be included using the policy holder role as the source, and the covered party role as the target.\\r\\n\\n                        Note that a particular policy may cover several individuals one of whom may be, but need not be, the policy holder.  Thus the notion of covered party is a role that is distinct from that of the policy holder.",
+      "source" : "A role class played by a person who receives benefit coverage under the terms of a particular insurance policy. The underwriter of that policy is the scoping entity. The covered party receives coverage because of some contractual or other relationship with the holder of that policy.\r\n\r\n*Discussion:*This reason for coverage is captured in 'Role.code' and a relationship link with type code of indirect authority should be included using the policy holder role as the source, and the covered party role as the target.\r\n\r\nNote that a particular policy may cover several individuals one of whom may be, but need not be, the policy holder. Thus the notion of covered party is a role that is distinct from that of the policy holder.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CLAIM",
+      "source" : "claimant",
+      "target" : ""
+    },
+    {
+      "id" : "CLAIM@definition",
+      "original" : "Description: A role played by a party making a claim for coverage under a policy or program.  A claimant must be either a person or organization, or a group of persons or organizations.  A claimant is not a named insured or a program eligible.\\r\\n\\n                        \\n                           Discussion: With respect to liability insurance such as property and casualty insurance, a claimant must file a claim requesting indemnification for a loss that the claimant considers covered under the policy of a named insured.  The claims adjuster for the policy underwriter will review the claim to determine whether the loss meets the benefit coverage criteria under a policy, and base any indemnification or coverage payment on that review.  If a third party is liable in whole or part for the loss, the underwriter may pursue third party liability recovery.  A claimant may be involved in civil or criminal legal proceedings involving claims against a defendant party that is indemnified by an insurance policy or to protest the finding of a claims adjustor. With respect to life insurance, a beneficiary designated by a named insured becomes a claimant of the proceeds of coverage, as in the case of a life insurance policy.  However, a claimant for coverage under life insurance is not necessarily a designated beneficiary.\\r\\n\\n                        \\n                           Note: A claimant is not a named insured.  However, a named insured may make a claim under a policy, e.g., an insured driver may make a claim for an injury under his or her comprehensive automobile insurance policy.  Similarly, a program eligible may make a claim under program, e.g., an unemployed worker may claim benefits under an unemployment insurance program, but parties playing these covered party role classes are not, for purposes of this vocabulary and in an effort to clearly distinguish role classes, considered claimants.\\r\\n\\n                        In the case of a named insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that either a named insured or an individual insured has filed a claim for a loss.  In the case of a program eligible, a role type code INJWKR (injured worker) subtypes the class to indicate that the covered party in a workers compensation program is an injured worker, and as such, has filed a \"claim\" under the program for benefits.  Likewise, a covered role type code UNEMP (unemployed worker) subtypes the program eligible class to indicate that the covered party in an unemployment insurance program has filed a claim for unemployment benefits.\\r\\n\\n                        \\n                           Example: A claimant under automobile policy that is not the named insured.",
+      "source" : "**Description:** A role played by a party making a claim for coverage under a policy or program. A claimant must be either a person or organization, or a group of persons or organizations. A claimant is not a named insured or a program eligible.\r\n\r\n**Discussion:** With respect to liability insurance such as property and casualty insurance, a claimant must file a claim requesting indemnification for a loss that the claimant considers covered under the policy of a named insured. The claims adjuster for the policy underwriter will review the claim to determine whether the loss meets the benefit coverage criteria under a policy, and base any indemnification or coverage payment on that review. If a third party is liable in whole or part for the loss, the underwriter may pursue third party liability recovery. A claimant may be involved in civil or criminal legal proceedings involving claims against a defendant party that is indemnified by an insurance policy or to protest the finding of a claims adjustor. With respect to life insurance, a beneficiary designated by a named insured becomes a claimant of the proceeds of coverage, as in the case of a life insurance policy. However, a claimant for coverage under life insurance is not necessarily a designated beneficiary.\r\n\r\n**Note:** A claimant is not a named insured. However, a named insured may make a claim under a policy, e.g., an insured driver may make a claim for an injury under his or her comprehensive automobile insurance policy. Similarly, a program eligible may make a claim under program, e.g., an unemployed worker may claim benefits under an unemployment insurance program, but parties playing these covered party role classes are not, for purposes of this vocabulary and in an effort to clearly distinguish role classes, considered claimants.\r\n\r\nIn the case of a named insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that either a named insured or an individual insured has filed a claim for a loss. In the case of a program eligible, a role type code INJWKR (injured worker) subtypes the class to indicate that the covered party in a workers compensation program is an injured worker, and as such, has filed a \"claim\" under the program for benefits. Likewise, a covered role type code UNEMP (unemployed worker) subtypes the program eligible class to indicate that the covered party in an unemployment insurance program has filed a claim for unemployment benefits.\r\n\r\n**Example:** A claimant under automobile policy that is not the named insured.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NAMED",
+      "source" : "named insured",
+      "target" : ""
+    },
+    {
+      "id" : "NAMED@definition",
+      "original" : "Description: A role played by a party to an insurance policy to which the insurer agrees to indemnify for losses, provides benefits for, or renders services.  A named insured may be either a person, non-person living subject, or an organization, or a group of persons, non-person living subjects, or organizations.\\r\\n\\n                        \\n                           Discussion: The coded concept NAMED should not be used where a more specific child concept in this Specializable value set applies.  In some cases, the named insured may not be the policy holder, e.g., where a policy holder purchases life insurance policy in which another party is the named insured and the policy holder is the beneficiary of the policy.\\r\\n\\n                        \\n                           Note: The party playing the role of a named insured is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a named insured may make a claim under a policy, e.g., e.g., a party that is the named insured and policy holder under a comprehensive automobile insurance policy may become the claimant for coverage under that policy e.g., if injured in an automobile accident and there is no liable third party.  In the case of a named insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that a named insured has filed a claim for a loss.\\r\\n\\n                        \\n                           Example: The named insured under a comprehensive automobile, disability, or property and casualty policy that is the named insured and may or may not be the policy holder.",
+      "source" : "**Description:** A role played by a party to an insurance policy to which the insurer agrees to indemnify for losses, provides benefits for, or renders services. A named insured may be either a person, non-person living subject, or an organization, or a group of persons, non-person living subjects, or organizations.\r\n\r\n**Discussion:** The coded concept NAMED should not be used where a more specific child concept in this Specializable value set applies. In some cases, the named insured may not be the policy holder, e.g., where a policy holder purchases life insurance policy in which another party is the named insured and the policy holder is the beneficiary of the policy.\r\n\r\n**Note:** The party playing the role of a named insured is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant). However, a named insured may make a claim under a policy, e.g., e.g., a party that is the named insured and policy holder under a comprehensive automobile insurance policy may become the claimant for coverage under that policy e.g., if injured in an automobile accident and there is no liable third party. In the case of a named insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that a named insured has filed a claim for a loss.\r\n\r\n**Example:** The named insured under a comprehensive automobile, disability, or property and casualty policy that is the named insured and may or may not be the policy holder.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DEPEN",
+      "source" : "dependent",
+      "target" : ""
+    },
+    {
+      "id" : "DEPEN@definition",
+      "original" : "Description: A role played by a person covered under a policy or program based on an association with a subscriber, which is recognized by the policy holder.\\r\\n\\n                        \\n                           Note:  The party playing the role of a dependent is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a dependent may make a claim under a policy, e.g., a dependent under a health insurance policy may become the claimant for coverage under that policy for wellness examines or if injured and there is no liable third party.  In the case of a dependent making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that the dependent has filed a claim for services covered under the health insurance policy.\\r\\n\\n                        \\n                           Example: The dependent has an association with the subscriber such as a financial dependency or personal relationship such as that of a spouse, or a natural or adopted child.  The policy holder may be required by law to recognize certain associations or may have discretion about the associations.  For example, a policy holder may dictate the criteria for the dependent status of adult children who are students, such as requiring full time enrollment, or may recognize domestic partners as dependents.  Under certain circumstances, the dependent may be under the indirect authority of a responsible party acting as a surrogate for the subscriber, for example, if the subscriber is differently abled or deceased, a guardian ad Lidem or estate executor may be appointed to assume the subscriberaTMs legal standing in the relationship with the dependent.",
+      "source" : "**Description:** A role played by a person covered under a policy or program based on an association with a subscriber, which is recognized by the policy holder.\r\n\r\n**Note:** The party playing the role of a dependent is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant). However, a dependent may make a claim under a policy, e.g., a dependent under a health insurance policy may become the claimant for coverage under that policy for wellness examines or if injured and there is no liable third party. In the case of a dependent making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that the dependent has filed a claim for services covered under the health insurance policy.\r\n\r\n**Example:** The dependent has an association with the subscriber such as a financial dependency or personal relationship such as that of a spouse, or a natural or adopted child. The policy holder may be required by law to recognize certain associations or may have discretion about the associations. For example, a policy holder may dictate the criteria for the dependent status of adult children who are students, such as requiring full time enrollment, or may recognize domestic partners as dependents. Under certain circumstances, the dependent may be under the indirect authority of a responsible party acting as a surrogate for the subscriber, for example, if the subscriber is differently abled or deceased, a guardian ad Lidem or estate executor may be appointed to assume the subscriberaTMs legal standing in the relationship with the dependent.",
+      "target" : "!!"
+    },
+    {
+      "id" : "INDIV",
+      "source" : "individual",
+      "target" : ""
+    },
+    {
+      "id" : "INDIV@definition",
+      "original" : "Description: A role played by a party covered under a policy as the policy holder.  An individual may be either a person or an organization.\\r\\n\\n                        \\n                           Note: The party playing the role of an individual insured is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a named insured may make a claim under a policy, e.g., a party that is the named insured and policy holder under a comprehensive automobile insurance policy may become the claimant for coverage under that policy if injured in an automobile accident and there is no liable third party.  In the case of an individual insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that an individual insured has filed a claim for a loss.\\r\\n\\n                        \\n                           Example: The individual insured under a comprehensive automobile, disability, or property and casualty policy that is the policy holder.",
+      "source" : "**Description:** A role played by a party covered under a policy as the policy holder. An individual may be either a person or an organization.\r\n\r\n**Note:** The party playing the role of an individual insured is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant). However, a named insured may make a claim under a policy, e.g., a party that is the named insured and policy holder under a comprehensive automobile insurance policy may become the claimant for coverage under that policy if injured in an automobile accident and there is no liable third party. In the case of an individual insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that an individual insured has filed a claim for a loss.\r\n\r\n**Example:** The individual insured under a comprehensive automobile, disability, or property and casualty policy that is the policy holder.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUBSCR",
+      "source" : "subscriber",
+      "target" : ""
+    },
+    {
+      "id" : "SUBSCR@definition",
+      "original" : "Description: A role played by a person covered under a policy based on association with a sponsor who is the policy holder, and whose association may provide for the eligibility of dependents for coverage.\\r\\n\\n                        \\n                           Discussion: The policy holder holds the contract with the policy or program underwriter.  The subscriber holds a certificate of coverage under the contract.  In legal proceedings concerning the policy or program, the terms of the contract takes precedence over the terms of the certificate of coverage if there are any inconsistencies.\\r\\n\\n                        \\n                           Note: The party playing the role of a subscriber is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a subscriber may make a claim under a policy, e.g., a subscriber under a health insurance policy may become the claimant for coverage under that policy for wellness examines or if injured and there is no liable third party.  In the case of a subscriber making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that the subscriber has filed a claim for services covered under the health insurance policy.\\r\\n\\n                        \\n                           Example: An employee or a member of an association.",
+      "source" : "**Description:** A role played by a person covered under a policy based on association with a sponsor who is the policy holder, and whose association may provide for the eligibility of dependents for coverage.\r\n\r\n**Discussion:** The policy holder holds the contract with the policy or program underwriter. The subscriber holds a certificate of coverage under the contract. In legal proceedings concerning the policy or program, the terms of the contract takes precedence over the terms of the certificate of coverage if there are any inconsistencies.\r\n\r\n**Note:** The party playing the role of a subscriber is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant). However, a subscriber may make a claim under a policy, e.g., a subscriber under a health insurance policy may become the claimant for coverage under that policy for wellness examines or if injured and there is no liable third party. In the case of a subscriber making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that the subscriber has filed a claim for services covered under the health insurance policy.\r\n\r\n**Example:** An employee or a member of an association.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PROG",
+      "source" : "program eligible",
+      "target" : ""
+    },
+    {
+      "id" : "PROG@definition",
+      "original" : "Description: A role played by a party that meets the eligibility criteria for coverage under a program.  A program eligible may be either a person, non-person living subject, or an organization, or a group of persons, non-person living subjects, or organizations.\\r\\n\\n                        \\n                           Discussion: A program as typically government administered coverage for parties determined eligible under the terms of the program.\\r\\n\\n                        \\n                           Note: The party playing a program eligible is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However a program eligible may make a claim under program, e.g., an unemployed worker may claim benefits under an unemployment insurance program, but parties playing these covered party role classes are not, for purposes of this vocabulary and in an effort to clearly distinguish role classes, considered claimants.\\r\\n\\n                        In the case of a program eligible, a role type code INJWKR (injured worker) subtypes the class to indicate that the covered party in a workers compensation program is an injured worker, and as such, has filed a \"claim\" under the program for benefits.  Likewise, a covered role type code UNEMP (unemployed worker) subtypes the program eligible class to indicate that the covered party in an unemployment insurance program has filed a claim for unemployment benefits.\\r\\n\\n                        \\n                           Example: A party meeting eligibility criteria related to health or financial status, e.g., in the U.S., persons meeting health, demographic, or financial criteria established by state and federal law are eligible for Medicaid.",
+      "source" : "**Description:** A role played by a party that meets the eligibility criteria for coverage under a program. A program eligible may be either a person, non-person living subject, or an organization, or a group of persons, non-person living subjects, or organizations.\r\n\r\n**Discussion:** A program as typically government administered coverage for parties determined eligible under the terms of the program.\r\n\r\n**Note:** The party playing a program eligible is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant). However a program eligible may make a claim under program, e.g., an unemployed worker may claim benefits under an unemployment insurance program, but parties playing these covered party role classes are not, for purposes of this vocabulary and in an effort to clearly distinguish role classes, considered claimants.\r\n\r\nIn the case of a program eligible, a role type code INJWKR (injured worker) subtypes the class to indicate that the covered party in a workers compensation program is an injured worker, and as such, has filed a \"claim\" under the program for benefits. Likewise, a covered role type code UNEMP (unemployed worker) subtypes the program eligible class to indicate that the covered party in an unemployment insurance program has filed a claim for unemployment benefits.\r\n\r\n**Example:** A party meeting eligibility criteria related to health or financial status, e.g., in the U.S., persons meeting health, demographic, or financial criteria established by state and federal law are eligible for Medicaid.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CRINV",
+      "source" : "clinical research investigator",
+      "target" : ""
+    },
+    {
+      "id" : "CRINV@definition",
+      "source" : "A role played by a provider, always a person, who has agency authority from a Clinical Research Sponsor to direct the conduct of a clinical research trial or study on behalf of the sponsor.",
+      "target" : ""
+    },
+    {
+      "id" : "CRSPNSR",
+      "source" : "clinical research sponsor",
+      "target" : ""
+    },
+    {
+      "id" : "CRSPNSR@definition",
+      "original" : "A role played by an entity, usually an organization, that is the sponsor of a clinical research trial or study.  The sponsor commissions the study, bears the expenses, is responsible for satisfying all legal requirements concerning subject safety and privacy, and is generally responsible for collection, storage and analysis of the data generated during the trial.  No scoper is necessary, as a clinical research sponsor undertakes the role on its own authority and declaration. Clinical research sponsors are usually educational or other research organizations, government agencies or biopharmaceutical companies.",
+      "source" : "A role played by an entity, usually an organization, that is the sponsor of a clinical research trial or study. The sponsor commissions the study, bears the expenses, is responsible for satisfying all legal requirements concerning subject safety and privacy, and is generally responsible for collection, storage and analysis of the data generated during the trial. No scoper is necessary, as a clinical research sponsor undertakes the role on its own authority and declaration. Clinical research sponsors are usually educational or other research organizations, government agencies or biopharmaceutical companies.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EMP",
+      "source" : "employee",
+      "target" : ""
+    },
+    {
+      "id" : "EMP@definition",
+      "original" : "A relationship between a person or organization and a person or organization formed for the purpose of exchanging work for compensation.  The purpose of the role is to identify the type of relationship the employee has to the employer, rather than the nature of the work actually performed.  (Contrast with AssignedEntity.)",
+      "source" : "A relationship between a person or organization and a person or organization formed for the purpose of exchanging work for compensation. The purpose of the role is to identify the type of relationship the employee has to the employer, rather than the nature of the work actually performed. (Contrast with AssignedEntity.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "MIL",
+      "source" : "military person",
+      "target" : ""
+    },
+    {
+      "id" : "MIL@definition",
+      "source" : "A role played by a member of a military service. Scoper is the military service (e.g. Army, Navy, Air Force, etc.) or, more specifically, the unit (e.g. Company C, 3rd Battalion, 4th Division, etc.)",
+      "target" : ""
+    },
+    {
+      "id" : "GUAR",
+      "source" : "guarantor",
+      "target" : ""
+    },
+    {
+      "id" : "GUAR@definition",
+      "source" : "A person or organization (player) that serves as a financial guarantor for another person or organization (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "INVSBJ",
+      "source" : "Investigation Subject",
+      "target" : ""
+    },
+    {
+      "id" : "INVSBJ@definition",
+      "source" : "An entity that is the subject of an investigation. This role is scoped by the party responsible for the investigation.",
+      "target" : ""
+    },
+    {
+      "id" : "CASEBJ",
+      "source" : "Case Subject",
+      "target" : ""
+    },
+    {
+      "id" : "CASEBJ@definition",
+      "source" : "A person, non-person living subject, or place that is the subject of an investigation related to a notifiable condition (health circumstance that is reportable within the applicable public health jurisdiction)",
+      "target" : ""
+    },
+    {
+      "id" : "RESBJ",
+      "source" : "research subject",
+      "target" : ""
+    },
+    {
+      "id" : "RESBJ@definition",
+      "original" : "Definition:Specifies the administrative functionality within a formal experimental design for which the ResearchSubject role was established.\\r\\n\\n                        \\n                           Examples: Screening - role is used for pre-enrollment evaluation portion of the design; enrolled - role is used for subjects admitted to the experimental portion of the design.",
+      "source" : "**Definition:**Specifies the administrative functionality within a formal experimental design for which the ResearchSubject role was established.\r\n\r\n**Examples:** Screening - role is used for pre-enrollment evaluation portion of the design; enrolled - role is used for subjects admitted to the experimental portion of the design.",
+      "target" : "!!"
+    },
+    {
+      "id" : "LIC",
+      "source" : "licensed entity",
+      "target" : ""
+    },
+    {
+      "id" : "LIC@definition",
+      "source" : "A relationship in which the scoper certifies the player ( e. g. a medical care giver, a medical device or a provider organization) to perform certain activities that fall under the jurisdiction of the scoper (e.g., a health authority licensing healthcare providers, a medical quality authority certifying healthcare professionals).",
+      "target" : ""
+    },
+    {
+      "id" : "NOT",
+      "source" : "notary public",
+      "target" : ""
+    },
+    {
+      "id" : "PROV",
+      "source" : "healthcare provider",
+      "target" : ""
+    },
+    {
+      "id" : "PROV@definition",
+      "source" : "An Entity (player) that is authorized to provide health care services by some authorizing agency (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "PAT",
+      "source" : "patient",
+      "target" : ""
+    },
+    {
+      "id" : "PAT@definition",
+      "original" : "A Role of a LivingSubject (player) as an actual or potential recipient of health care services from a healthcare provider organization (scoper).\\r\\n\\n                        \\n                           Usage Note: Communication about relationships between patients and specific healthcare practitioners (people) is not done via scoper.  Instead this is generally done using the CareProvision act.  This allows linkage between patient and a particular healthcare practitioner role and also allows description of the type of care involved in the relationship.",
+      "source" : "A Role of a LivingSubject (player) as an actual or potential recipient of health care services from a healthcare provider organization (scoper).\r\n\r\n*Usage Note:* Communication about relationships between patients and specific healthcare practitioners (people) is not done via scoper. Instead this is generally done using the CareProvision act. This allows linkage between patient and a particular healthcare practitioner role and also allows description of the type of care involved in the relationship.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PAYEE",
+      "source" : "payee",
+      "target" : ""
+    },
+    {
+      "id" : "PAYEE@definition",
+      "source" : "The role of an organization or individual designated to receive payment for a claim against a particular coverage. The scoping entity is the organization that is the submitter of the invoice in question.",
+      "target" : ""
+    },
+    {
+      "id" : "PAYOR",
+      "source" : "invoice payor",
+      "target" : ""
+    },
+    {
+      "id" : "PAYOR@definition",
+      "original" : "The role of an organization that undertakes to accept claims invoices, assess the coverage or payments due for those invoices and pay to the designated payees for those invoices.  This role may be either the underwriter or a third-party organization authorized by the underwriter.  The scoping entity is the organization that underwrites the claimed coverage.",
+      "source" : "The role of an organization that undertakes to accept claims invoices, assess the coverage or payments due for those invoices and pay to the designated payees for those invoices. This role may be either the underwriter or a third-party organization authorized by the underwriter. The scoping entity is the organization that underwrites the claimed coverage.",
+      "target" : "!!"
+    },
+    {
+      "id" : "POLHOLD",
+      "source" : "policy holder",
+      "target" : ""
+    },
+    {
+      "id" : "POLHOLD@definition",
+      "original" : "A role played by a person or organization that holds an insurance policy.  The underwriter of that policy is the scoping entity.\\r\\n\\n                        \\n                           Discussion:The identifier of the policy is captured in 'Role.id' when the Role is a policy holder.\\r\\n\\n                        A particular policy may cover several individuals one of whom may be, but need not be, the policy holder.  Thus the notion of covered party is a role that is distinct from that of the policy holder.",
+      "source" : "A role played by a person or organization that holds an insurance policy. The underwriter of that policy is the scoping entity.\r\n\r\n*Discussion:*The identifier of the policy is captured in 'Role.id' when the Role is a policy holder.\r\n\r\nA particular policy may cover several individuals one of whom may be, but need not be, the policy holder. Thus the notion of covered party is a role that is distinct from that of the policy holder.",
+      "target" : "!!"
+    },
+    {
+      "id" : "QUAL",
+      "source" : "qualified entity",
+      "target" : ""
+    },
+    {
+      "id" : "QUAL@definition",
+      "source" : "An entity (player) that has been recognized as having certain training/experience or other characteristics that would make said entity an appropriate performer for a certain activity. The scoper is an organization that educates or qualifies entities.",
+      "target" : ""
+    },
+    {
+      "id" : "SPNSR",
+      "source" : "coverage sponsor",
+      "target" : ""
+    },
+    {
+      "id" : "SPNSR@definition",
+      "original" : "A role played by an entity, usually an organization that is the sponsor of an insurance plan or a health program. A sponsor is the party that is ultimately accountable for the coverage by employment contract or by law.  A sponsor can be an employer, union, government agency, or association.  Fully insured sponsors establish the terms of the plan and contract with health insurance plans to assume the risk and to administer the plan.  Self-insured sponsors delegate coverage administration, but not risk, to third-party administrators.  Program sponsors designate services to be covered in accordance with statute.   Program sponsors may administer the coverage themselves, delegate coverage administration, but not risk to third-party administrators, or contract with health insurance plans to assume the risk and administrator a program. Sponsors qualify individuals who may become \\r\\n\\n                        \\n                           \\n                              a policy holder of the plan;\\r\\n\\n                           \\n                           \\n                              where the sponsor is the policy holder, who may become a subscriber or a dependent to a policy under the plan; or\\r\\n\\n                           \\n                           \\n                              where the sponsor is a government agency, who may become program eligibles under a program. \\r\\n\\n                           \\n                        \\n                        The sponsor role may be further qualified by the SponsorRole.code.  Entities playing the sponsor role may also play the role of a Coverage Administrator.\\r\\n\\n                        \\n                           Example: An employer, union, government agency, or association.",
+      "source" : "A role played by an entity, usually an organization that is the sponsor of an insurance plan or a health program. A sponsor is the party that is ultimately accountable for the coverage by employment contract or by law. A sponsor can be an employer, union, government agency, or association. Fully insured sponsors establish the terms of the plan and contract with health insurance plans to assume the risk and to administer the plan. Self-insured sponsors delegate coverage administration, but not risk, to third-party administrators. Program sponsors designate services to be covered in accordance with statute. Program sponsors may administer the coverage themselves, delegate coverage administration, but not risk to third-party administrators, or contract with health insurance plans to assume the risk and administrator a program. Sponsors qualify individuals who may become\r\n\r\n1.  a policy holder of the plan;\r\n2.  where the sponsor is the policy holder, who may become a subscriber or a dependent to a policy under the plan; or\r\n3.  where the sponsor is a government agency, who may become program eligibles under a program.\r\n\r\nThe sponsor role may be further qualified by the SponsorRole.code. Entities playing the sponsor role may also play the role of a Coverage Administrator.\r\n\r\n*Example:* An employer, union, government agency, or association.",
+      "target" : "!!"
+    },
+    {
+      "id" : "STD",
+      "source" : "student",
+      "target" : ""
+    },
+    {
+      "id" : "STD@definition",
+      "source" : "A role played by an individual who is a student of a school, which is the scoping entity.",
+      "target" : ""
+    },
+    {
+      "id" : "UNDWRT",
+      "source" : "underwriter",
+      "target" : ""
+    },
+    {
+      "id" : "UNDWRT@definition",
+      "original" : "A role played by a person or an organization.  It is the party that \\r\\n\\n                        \\n                           \\n                              accepts fiscal responsibility for insurance plans and the policies created under those plans;\\r\\n\\n                           \\n                           \\n                              administers and accepts fiscal responsibility for a program that provides coverage for services to eligible individuals; and/or\\r\\n\\n                           \\n                           \\n                              has the responsibility to assess the merits of each risk and decide a suitable premium for accepting all or part of the risk.  If played by an organization, this role may be further specified by an appropriate RoleCode.\\r\\n\\n                           \\n                        \\n                        \\n                           Example:\\n                        \\r\\n\\n                        \\n                           \\n                              A health insurer; \\r\\n\\n                           \\n                           \\n                              Medicaid Program;\\r\\n\\n                           \\n                           \\n                              Lloyd's of London",
+      "source" : "A role played by a person or an organization. It is the party that\r\n\r\n1.  accepts fiscal responsibility for insurance plans and the policies created under those plans;\r\n2.  administers and accepts fiscal responsibility for a program that provides coverage for services to eligible individuals; and/or\r\n3.  has the responsibility to assess the merits of each risk and decide a suitable premium for accepting all or part of the risk. If played by an organization, this role may be further specified by an appropriate RoleCode.\r\n\r\n*Example:*\r\n\r\n1.  A health insurer;\r\n2.  Medicaid Program;\r\n3.  Lloyd's of London",
+      "target" : "!!"
+    },
+    {
+      "id" : "CAREGIVER",
+      "source" : "caregiver",
+      "target" : ""
+    },
+    {
+      "id" : "CAREGIVER@definition",
+      "source" : "A person responsible for the primary care of a patient at home.",
+      "target" : ""
+    },
+    {
+      "id" : "PRS",
+      "source" : "personal relationship",
+      "target" : ""
+    },
+    {
+      "id" : "PRS@definition",
+      "source" : "Links two entities with classCode PSN (person) in a personal relationship. The character of the relationship must be defined by a PersonalRelationshipRoleType code. The player and scoper are determined by PersonalRelationshipRoleType code as well.",
+      "target" : ""
+    },
+    {
+      "id" : "SELF",
+      "source" : "self",
+      "target" : ""
+    },
+    {
+      "id" : "SELF@definition",
+      "original" : "The \"same\" roleclass asserts an identity between playing and scoping entities: that they are in fact instances of the same entity and, in the case of discrepancies (e.g different DOB, gender), that one or both are in error.\\r\\n\\n                        \\n                           Usage:\\n                        \\r\\n\\n                        playing and scoping entities must have same classcode, but need not have identical attributes or values. \\r\\n\\n                        \\n                           Example: \\n                        \\r\\n\\n                        a provider registry maintains sets of conflicting demographic data for what is reported to be the same individual.",
+      "source" : "The \"same\" roleclass asserts an identity between playing and scoping entities: that they are in fact instances of the same entity and, in the case of discrepancies (e.g different DOB, gender), that one or both are in error.\r\n\r\n*Usage:*\r\n\r\nplaying and scoping entities must have same classcode, but need not have identical attributes or values.\r\n\r\n*Example:* \r\n\r\na provider registry maintains sets of conflicting demographic data for what is reported to be the same individual.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_RoleClassPassive",
+      "source" : "RoleClassPassive",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassPassive@definition",
+      "source" : "An association for a playing Entity that is used, known, treated, handled, built, or destroyed, etc. under the auspices of the scoping Entity. The playing Entity is passive in these roles (even though it may be active in other roles), in the sense that the kinds of things done to it in this role happen without an agreement from the playing Entity.",
+      "target" : ""
+    },
+    {
+      "id" : "ACCESS",
+      "source" : "access",
+      "target" : ""
+    },
+    {
+      "id" : "ACCESS@definition",
+      "source" : "A role in which the playing entity (material) provides access to another entity. The principal use case is intravenous (or other bodily) access lines that preexist and need to be referred to for medication routing instructions.",
+      "target" : ""
+    },
+    {
+      "id" : "ADJY",
+      "source" : "adjacency",
+      "target" : ""
+    },
+    {
+      "id" : "ADJY@definition",
+      "original" : "A physical association whereby two Entities are in some (even lose) spatial relationship with each other such that they touch each other in some way.\\r\\n\\n                        \\n                           Examples: the colon is connected (and therefore adjacent) to the jejunum; the colon is adjacent to the liver (even if not actually connected.)\\r\\n\\n                        \\n                           UsageConstraints: Adjacency is in principle a symmetrical connection, but scoper and player of the role should, where applicable, be assigned to have scoper be the larger, more central Entity and player the smaller, more distant, appendage.",
+      "source" : "A physical association whereby two Entities are in some (even lose) spatial relationship with each other such that they touch each other in some way.\r\n\r\n*Examples:* the colon is connected (and therefore adjacent) to the jejunum; the colon is adjacent to the liver (even if not actually connected.)\r\n\r\n*UsageConstraints:* Adjacency is in principle a symmetrical connection, but scoper and player of the role should, where applicable, be assigned to have scoper be the larger, more central Entity and player the smaller, more distant, appendage.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CONC",
+      "source" : "connection",
+      "target" : ""
+    },
+    {
+      "id" : "CONC@definition",
+      "original" : "An adjacency of two Entities held together by a bond which attaches to each of the two entities. \\r\\n\\n                        \\n                           Examples: biceps brachii muscle connected to the radius bone, port 3 on a network switch connected to port 5 on a patch panel.\\r\\n\\n                        \\n                           UsageConstraints: See Adjacency for the assignment of scoper (larger, more central) and player (smaller, more distant).",
+      "source" : "An adjacency of two Entities held together by a bond which attaches to each of the two entities.\r\n\r\n*Examples:* biceps brachii muscle connected to the radius bone, port 3 on a network switch connected to port 5 on a patch panel.\r\n\r\n*UsageConstraints:* See Adjacency for the assignment of scoper (larger, more central) and player (smaller, more distant).",
+      "target" : "!!"
+    },
+    {
+      "id" : "BOND",
+      "source" : "molecular bond",
+      "target" : ""
+    },
+    {
+      "id" : "BOND@definition",
+      "original" : "A connection between two atoms of a molecule.\\r\\n\\n                        \\n                           Examples: double bond between first and second C in ethane, peptide bond between two amino-acid, disulfide bridge between two proteins, chelate and ion associations, even the much weaker van-der-Waals bonds can be considered molecular bonds.\\r\\n\\n                        \\n                           UsageConstraints: See connection and adjacency for the assignment of player and scoper.",
+      "source" : "A connection between two atoms of a molecule.\r\n\r\n*Examples:* double bond between first and second C in ethane, peptide bond between two amino-acid, disulfide bridge between two proteins, chelate and ion associations, even the much weaker van-der-Waals bonds can be considered molecular bonds.\r\n\r\n*UsageConstraints:* See connection and adjacency for the assignment of player and scoper.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CONY",
+      "source" : "continuity",
+      "target" : ""
+    },
+    {
+      "id" : "CONY@definition",
+      "original" : "A connection between two regional parts.\\r\\n\\n                        \\n                           Examples:  the connection between ascending aorta and the aortic arc, connection between descending colon and sigmoid.\\r\\n\\n                        \\n                           UsageConstraints: See connection and adjacency for the assignment of player and scoper.",
+      "source" : "A connection between two regional parts.\r\n\r\n*Examples:*  the connection between ascending aorta and the aortic arc, connection between descending colon and sigmoid.\r\n\r\n*UsageConstraints:* See connection and adjacency for the assignment of player and scoper.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ADMM",
+      "source" : "Administerable Material",
+      "target" : ""
+    },
+    {
+      "id" : "ADMM@definition",
+      "source" : "A material (player) that can be administered to an Entity (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "BIRTHPL",
+      "source" : "birthplace",
+      "target" : ""
+    },
+    {
+      "id" : "BIRTHPL@definition",
+      "source" : "Relates a place (playing Entity) as the location where a living subject (scoping Entity) was born.",
+      "target" : ""
+    },
+    {
+      "id" : "DEATHPLC",
+      "source" : "place of death",
+      "target" : ""
+    },
+    {
+      "id" : "DEATHPLC@definition",
+      "source" : "Definition: Relates a place (playing Entity) as the location where a living subject (scoping Entity) died.",
+      "target" : ""
+    },
+    {
+      "id" : "DST",
+      "source" : "distributed material",
+      "target" : ""
+    },
+    {
+      "id" : "DST@definition",
+      "source" : "A material (player) distributed by a distributor (scoper) who functions between a manufacturer and a buyer or retailer.",
+      "target" : ""
+    },
+    {
+      "id" : "RET",
+      "source" : "retailed material",
+      "target" : ""
+    },
+    {
+      "id" : "RET@definition",
+      "source" : "Material (player) sold by a retailer (scoper), who also give advice to prospective buyers.",
+      "target" : ""
+    },
+    {
+      "id" : "EXLOC",
+      "source" : "event location",
+      "target" : ""
+    },
+    {
+      "id" : "EXLOC@definition",
+      "source" : "A role played by a place at which the location of an event may be recorded.",
+      "target" : ""
+    },
+    {
+      "id" : "SDLOC",
+      "source" : "service delivery location",
+      "target" : ""
+    },
+    {
+      "id" : "SDLOC@definition",
+      "source" : "A role played by a place at which services may be provided.",
+      "target" : ""
+    },
+    {
+      "id" : "DSDLOC",
+      "source" : "dedicated service delivery location",
+      "target" : ""
+    },
+    {
+      "id" : "DSDLOC@definition",
+      "source" : "A role of a place (player) that is intended to house the provision of services. Scoper is the Entity (typically Organization) that provides these services. This is not synonymous with \"ownership.\"",
+      "target" : ""
+    },
+    {
+      "id" : "ISDLOC",
+      "source" : "incidental service delivery location",
+      "target" : ""
+    },
+    {
+      "id" : "ISDLOC@definition",
+      "source" : "A role played by a place at which health care services may be provided without prior designation or authorization.",
+      "target" : ""
+    },
+    {
+      "id" : "EXPR",
+      "source" : "exposed entity",
+      "target" : ""
+    },
+    {
+      "id" : "EXPR@definition",
+      "original" : "A role played by an entity that has been exposed to a person or animal suffering a contagious disease, or with a location from which a toxin has been distributed.  The player of the role is normally a person or animal, but it is possible that other entity types could become exposed.  The role is scoped by the source of the exposure, and it is quite possible for a person playing the role of exposed party to also become the scoper a role played by another person.  That is to say, once a person has become infected, it is possible, perhaps likely, for that person to infect others.\\r\\n\\n                        Management of exposures and tracking exposed parties is a key function within public health, and within most public health contexts - exposed parties are known as \"contacts.\"",
+      "source" : "A role played by an entity that has been exposed to a person or animal suffering a contagious disease, or with a location from which a toxin has been distributed. The player of the role is normally a person or animal, but it is possible that other entity types could become exposed. The role is scoped by the source of the exposure, and it is quite possible for a person playing the role of exposed party to also become the scoper a role played by another person. That is to say, once a person has become infected, it is possible, perhaps likely, for that person to infect others.\r\n\r\nManagement of exposures and tracking exposed parties is a key function within public health, and within most public health contexts - exposed parties are known as \"contacts.\"",
+      "target" : "!!"
+    },
+    {
+      "id" : "HLD",
+      "source" : "held entity",
+      "target" : ""
+    },
+    {
+      "id" : "HLD@definition",
+      "source" : "Entity that is currently in the possession of a holder (scoper), who holds, or uses it, usually based on some agreement with the owner.",
+      "target" : ""
+    },
+    {
+      "id" : "HLTHCHRT",
+      "source" : "health chart",
+      "target" : ""
+    },
+    {
+      "id" : "HLTHCHRT@definition",
+      "source" : "The role of a material (player) that is the physical health chart belonging to an organization (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "IDENT",
+      "source" : "identified entity",
+      "target" : ""
+    },
+    {
+      "id" : "IDENT@definition",
+      "source" : "A role in which the scoping entity designates an identifier for a playing entity.",
+      "target" : ""
+    },
+    {
+      "id" : "MANU",
+      "source" : "manufactured product",
+      "target" : ""
+    },
+    {
+      "id" : "MANU@definition",
+      "source" : "Scoped by the manufacturer",
+      "target" : ""
+    },
+    {
+      "id" : "THER",
+      "source" : "therapeutic agent",
+      "target" : ""
+    },
+    {
+      "id" : "THER@definition",
+      "original" : "A manufactured material (player) that is used for its therapeutic properties.  The manufacturer is the scoper.",
+      "source" : "A manufactured material (player) that is used for its therapeutic properties. The manufacturer is the scoper.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MNT",
+      "source" : "maintained entity",
+      "target" : ""
+    },
+    {
+      "id" : "MNT@definition",
+      "original" : "An entity (player) that is maintained by another entity (scoper).  This is typical role held by durable equipment. The scoper assumes responsibility for proper operation, quality, and safety.",
+      "source" : "An entity (player) that is maintained by another entity (scoper). This is typical role held by durable equipment. The scoper assumes responsibility for proper operation, quality, and safety.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OWN",
+      "source" : "owned entity",
+      "target" : ""
+    },
+    {
+      "id" : "OWN@definition",
+      "original" : "An Entity (player) for which someone (scoper) is granted by law the right to call the material (player) his own.  This entitles the scoper to make decisions about the disposition of that material.",
+      "source" : "An Entity (player) for which someone (scoper) is granted by law the right to call the material (player) his own. This entitles the scoper to make decisions about the disposition of that material.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RGPR",
+      "source" : "regulated product",
+      "target" : ""
+    },
+    {
+      "id" : "RGPR@definition",
+      "original" : "A product regulated by some governmentatl orgnization.  The role is played by Material and scoped by Organization.\\r\\n\\n                        Rationale: To support an entity clone used to identify the NDC number for a drug product.",
+      "source" : "A product regulated by some governmentatl orgnization. The role is played by Material and scoped by Organization.\r\n\r\nRationale: To support an entity clone used to identify the NDC number for a drug product.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TERR",
+      "source" : "territory of authority",
+      "target" : ""
+    },
+    {
+      "id" : "TERR@definition",
+      "source" : "Relates a place entity (player) as the region over which the scoper (typically an Organization) has certain authority (jurisdiction). For example, the Calgary Regional Health Authority (scoper) has authority over the territory \"Region 4 of Alberta\" (player) in matters of health.",
+      "target" : ""
+    },
+    {
+      "id" : "USED",
+      "source" : "used entity",
+      "target" : ""
+    },
+    {
+      "id" : "USED@definition",
+      "original" : "Description:An entity (player) that is used by another entity (scoper)",
+      "source" : "**Description:**An entity (player) that is used by another entity (scoper)",
+      "target" : "!!"
+    },
+    {
+      "id" : "WRTE",
+      "source" : "warranted product",
+      "target" : ""
+    },
+    {
+      "id" : "WRTE@definition",
+      "source" : "A role a product plays when a guarantee is given to the purchaser by the seller (scoping entity) stating that the product is reliable and free from known defects and that the seller will repair or replace defective parts within a given time limit and under certain conditions.",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassOntological",
+      "source" : "RoleClassOntological",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassOntological@definition",
+      "original" : "A relationship in which the scoping Entity defines or specifies what the playing Entity is.  Thus, the player's \"being\" (Greek: ontos) is specified.",
+      "source" : "A relationship in which the scoping Entity defines or specifies what the playing Entity is. Thus, the player's \"being\" (Greek: ontos) is specified.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EQUIV",
+      "source" : "equivalent entity",
+      "target" : ""
+    },
+    {
+      "id" : "EQUIV@definition",
+      "original" : "Description: Specifies the player Entity (the equivalent Entity) as an Entity that is considered to be equivalent to a reference Entity (scoper).  The equivalence is in principle a symmetric relationship, however, it is expected that the scoper is a reference entity which serves as reference entity for multiple different equivalent entities. \\r\\n\\n                        \\n                           Examples: An innovator's medicine formulation is the reference for \"generics\", i.e., formulations manufactured differently but having been proven to be biologically equivalent to the reference medicine. Another example is a reference ingredient that serves as basis for quantity specifications (basis of strength, e.g., metoprolol succinate specified in terms of metoprolol tartrate.)",
+      "source" : "**Description:** Specifies the player Entity (the equivalent Entity) as an Entity that is considered to be equivalent to a reference Entity (scoper). The equivalence is in principle a symmetric relationship, however, it is expected that the scoper is a reference entity which serves as reference entity for multiple different equivalent entities.\r\n\r\n**Examples:** An innovator's medicine formulation is the reference for \"generics\", i.e., formulations manufactured differently but having been proven to be biologically equivalent to the reference medicine. Another example is a reference ingredient that serves as basis for quantity specifications (basis of strength, e.g., metoprolol succinate specified in terms of metoprolol tartrate.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "SAME",
+      "source" : "same",
+      "target" : ""
+    },
+    {
+      "id" : "SAME@definition",
+      "original" : "The \"same\" role asserts an identity between playing and scoping entities, i.e., that they are in fact two records of the same entity instance, and, in the case of discrepancies (e.g different DOB, gender), that one or both are in error.\\r\\n\\n                        \\n                           Usage:\\n                        \\r\\n\\n                        playing and scoping entities must have same classCode, but need not have identical attributes or values.\\r\\n\\n                        \\n                           Example: \\n                        \\r\\n\\n                        a provider registry maintains sets of conflicting demographic data for what is reported to be the same individual.",
+      "source" : "The \"same\" role asserts an identity between playing and scoping entities, i.e., that they are in fact two records of the same entity instance, and, in the case of discrepancies (e.g different DOB, gender), that one or both are in error.\r\n\r\n*Usage:*\r\n\r\nplaying and scoping entities must have same classCode, but need not have identical attributes or values.\r\n\r\n*Example:* \r\n\r\na provider registry maintains sets of conflicting demographic data for what is reported to be the same individual.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUBY",
+      "source" : "subsumed by",
+      "target" : ""
+    },
+    {
+      "id" : "SUBY@definition",
+      "original" : "Relates a prevailing record of an Entity (scoper) with another record (player) that it subsumes.\\r\\n\\n                        \\n                           Examples: Show a correct new Person object (scoper) that subsumes one or more duplicate Person objects that had accidentally been created for the same physical person.\\r\\n\\n                        \\n                           Constraints: Both the player and scoper must have the same classCode.",
+      "source" : "Relates a prevailing record of an Entity (scoper) with another record (player) that it subsumes.\r\n\r\n*Examples:* Show a correct new Person object (scoper) that subsumes one or more duplicate Person objects that had accidentally been created for the same physical person.\r\n\r\n*Constraints:* Both the player and scoper must have the same classCode.",
+      "target" : "!!"
+    },
+    {
+      "id" : "GEN",
+      "source" : "has generalization",
+      "target" : ""
+    },
+    {
+      "id" : "GEN@definition",
+      "source" : "Relates a specialized material concept (player) to its generalization (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "GRIC",
+      "source" : "has generic",
+      "target" : ""
+    },
+    {
+      "id" : "GRIC@definition",
+      "source" : "A special link between pharmaceuticals indicating that the target (scoper) is a generic for the source (player).",
+      "target" : ""
+    },
+    {
+      "id" : "INST",
+      "source" : "instance",
+      "target" : ""
+    },
+    {
+      "id" : "INST@definition",
+      "source" : "An individual piece of material (player) instantiating a class of material (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "SUBS",
+      "source" : "subsumer",
+      "target" : ""
+    },
+    {
+      "id" : "SUBS@definition",
+      "original" : "An entity that subsumes the identity of another.  Used in the context of merging documented entity instances. Both the player and scoper must have the same classCode.\\r\\n\\n                        The use of this code is deprecated in favor of the term SUBY which is its inverse and is more ontologically correct.",
+      "source" : "An entity that subsumes the identity of another. Used in the context of merging documented entity instances. Both the player and scoper must have the same classCode.\r\n\r\nThe use of this code is **deprecated** in favor of the term SUBY which is its inverse and is more ontologically correct.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_RoleClassPartitive",
+      "source" : "RoleClassPartitive",
+      "target" : ""
+    },
+    {
+      "id" : "_RoleClassPartitive@definition",
+      "source" : "An association between two Entities where the playing Entity is considered in some way \"part\" of the scoping Entity, e.g., as a member, component, ingredient, or content. Being \"part\" in the broadest sense of the word can mean anything from being an integral structural component to a mere incidental temporary association of a playing Entity with a (generally larger) scoping Entity.",
+      "target" : ""
+    },
+    {
+      "id" : "CONT",
+      "source" : "content",
+      "target" : ""
+    },
+    {
+      "id" : "CONT@definition",
+      "original" : "Relates a material as the content (player) to a container (scoper).  Unlike ingredients, the content and a container remain separate (not mixed) and the content can be removed from the container.  A content is not part of an empty container.",
+      "source" : "Relates a material as the content (player) to a container (scoper). Unlike ingredients, the content and a container remain separate (not mixed) and the content can be removed from the container. A content is not part of an empty container.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXPAGTCAR",
+      "source" : "exposure agent carrier",
+      "target" : ""
+    },
+    {
+      "id" : "EXPAGTCAR@definition",
+      "original" : "An exposure agent carrier is an entity that is capable of conveying an exposure agent from one entity to another.  The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "source" : "An exposure agent carrier is an entity that is capable of conveying an exposure agent from one entity to another. The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXPVECTOR",
+      "source" : "exposure vector",
+      "target" : ""
+    },
+    {
+      "id" : "EXPVECTOR@definition",
+      "original" : "Description: A vector is a living subject that carries an exposure agent.  The vector does not cause the disease itself, but exposes targets to the exposure agent.  A mosquito carrying malaria is an example of a vector.  The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "source" : "**Description:** A vector is a living subject that carries an exposure agent. The vector does not cause the disease itself, but exposes targets to the exposure agent. A mosquito carrying malaria is an example of a vector. The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "target" : "!!"
+    },
+    {
+      "id" : "FOMITE",
+      "source" : "fomite",
+      "target" : ""
+    },
+    {
+      "id" : "FOMITE@definition",
+      "original" : "Description: A fomite is a non-living entity that is capable of conveying exposure agent from one entity to another.  A doorknob contaminated with a Norovirus is an example of a fomite.  Anyone touching the doorknob would be exposed to the virus.  The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "source" : "**Description:** A fomite is a non-living entity that is capable of conveying exposure agent from one entity to another. A doorknob contaminated with a Norovirus is an example of a fomite. Anyone touching the doorknob would be exposed to the virus. The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "target" : "!!"
+    },
+    {
+      "id" : "INGR",
+      "source" : "ingredient",
+      "target" : ""
+    },
+    {
+      "id" : "INGR@definition",
+      "source" : "Relates a component (player) to a mixture (scoper). E.g., Glucose and Water are ingredients of D5W, latex may be an ingredient in a tracheal tube.",
+      "target" : ""
+    },
+    {
+      "id" : "ACTI",
+      "source" : "active ingredient",
+      "target" : ""
+    },
+    {
+      "id" : "ACTI@definition",
+      "original" : "Definition: a therapeutically active ingredient (player) in a mixture (scoper), where the mixture is typically a manufactured pharmaceutical.  It is unknown if the quantity of such an ingredient is expressed precisely in terms of the playing ingredient substance, or, if it is specified in terms of a closely related substance (active moiety or reference substance).",
+      "source" : "**Definition:** a therapeutically active ingredient (player) in a mixture (scoper), where the mixture is typically a manufactured pharmaceutical. It is unknown if the quantity of such an ingredient is expressed precisely in terms of the playing ingredient substance, or, if it is specified in terms of a closely related substance (active moiety or reference substance).",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACTIB",
+      "source" : "active ingredient - basis of strength",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIB@definition",
+      "original" : "Description:  Active ingredient, where the ingredient substance (player) is itself the \"basis of strength\", i.e., where the Role.quantity specifies exactly the quantity of the player substance in the medicine formulation. \\r\\n\\n                        \\n                           Examples: Lopressor 50 mg actually contains 50 mg of metoprolol succinate, even though the active moiety is metoprolol,  but also: Tenormin 50 mg contain 50 mg of atenolol, as free base, i.e., where the active ingredient atenolol is also the active moiety.",
+      "source" : "**Description:**  Active ingredient, where the ingredient substance (player) is itself the \"basis of strength\", i.e., where the Role.quantity specifies exactly the quantity of the player substance in the medicine formulation.\r\n\r\n**Examples:** Lopressor 50 mg actually contains 50 mg of metoprolol succinate, even though the active moiety is metoprolol, but also: Tenormin 50 mg contain 50 mg of atenolol, as free base, i.e., where the active ingredient atenolol is also the active moiety.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACTIM",
+      "source" : "active ingredient - moiety is basis of strength",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIM@definition",
+      "original" : "Description: Active ingredient, where not the ingredient substance (player), but itaTMs active moiety is the \"basis of strength\", i.e., where the Role.quantity specifies the quantity of the player substance's active moiety in the medicine formulation.\\r\\n\\n                        \\n                           Examples: 1 mL of Betopic 5mg/mL eye drops contains 5.6 mg betaxolol hydrochloride equivalent to betaxolol base 5 mg.",
+      "source" : "**Description:** Active ingredient, where not the ingredient substance (player), but itaTMs active moiety is the \"basis of strength\", i.e., where the Role.quantity specifies the quantity of the player substance's active moiety in the medicine formulation.\r\n\r\n**Examples:** 1 mL of Betopic 5mg/mL eye drops contains 5.6 mg betaxolol hydrochloride equivalent to betaxolol base 5 mg.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACTIR",
+      "source" : "active ingredient - reference substance is basis of strength",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIR@definition",
+      "original" : "Description: Active ingredient, where not the ingredient substance (player) but another reference substance with the same active moiety, is the \"basis of strength\", i.e., where the Role.quantity specifies the quantity of a reference substance, similar but different from the player substance's in the medicine formulation.\\r\\n\\n                        \\n                           Examples: Toprol-XL 50 mg contains 47.5 mg of metoprolol succinate equivalent to 50 mg of metoprolol tartrate.",
+      "source" : "**Description:** Active ingredient, where not the ingredient substance (player) but another reference substance with the same active moiety, is the \"basis of strength\", i.e., where the Role.quantity specifies the quantity of a reference substance, similar but different from the player substance's in the medicine formulation.\r\n\r\n**Examples:** Toprol-XL 50 mg contains 47.5 mg of metoprolol succinate equivalent to 50 mg of metoprolol tartrate.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ADJV",
+      "source" : "adjuvant",
+      "target" : ""
+    },
+    {
+      "id" : "ADJV@definition",
+      "original" : "A component (player) added to enhance the action of an active ingredient (scoper) (in the manner of a catalyst) but which has no active effect in and of itself.  Such ingredients are significant in defining equivalence of products in a way that inactive ingredients are not.",
+      "source" : "A component (player) added to enhance the action of an active ingredient (scoper) (in the manner of a catalyst) but which has no active effect in and of itself. Such ingredients are significant in defining equivalence of products in a way that inactive ingredients are not.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ADTV",
+      "source" : "additive",
+      "target" : ""
+    },
+    {
+      "id" : "ADTV@definition",
+      "original" : "An ingredient (player)  that is added to a base (scoper), that amounts to a minor part of the overall mixture.",
+      "source" : "An ingredient (player) that is added to a base (scoper), that amounts to a minor part of the overall mixture.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BASE",
+      "source" : "base",
+      "target" : ""
+    },
+    {
+      "id" : "BASE@definition",
+      "source" : "A base ingredient (player) is what comprises the major part of a mixture (scoper). E.g., Water in most i.v. solutions, or Vaseline in salves. Among all ingredients of a material, there should be only one base. A base substance can, in turn, be a mixture.",
+      "target" : ""
+    },
+    {
+      "id" : "CNTM",
+      "source" : "contaminant ingredient",
+      "target" : ""
+    },
+    {
+      "id" : "CNTM@definition",
+      "source" : "An ingredient whose presence is not intended but may not be reasonably avoided given the circumstances of the mixture's nature or origin.",
+      "target" : ""
+    },
+    {
+      "id" : "IACT",
+      "source" : "inactive ingredient",
+      "target" : ""
+    },
+    {
+      "id" : "IACT@definition",
+      "source" : "An ingredient which is not considered therapeutically active, e.g., colors, flavors, stabilizers, or preservatives, fillers, or structural components added to an active ingredient in order to facilitate administration of the active ingredient but without being considered therapeutically active. An inactive ingredient need not be biologically inert, e.g., might be active as an allergen or might have a pleasant taste, but is not an essential constituent delivering the therapeutic effect.",
+      "target" : ""
+    },
+    {
+      "id" : "COLR",
+      "source" : "color additive",
+      "target" : ""
+    },
+    {
+      "id" : "COLR@definition",
+      "source" : "A substance (player) influencing the optical aspect of material (scoper).",
+      "target" : ""
+    },
+    {
+      "id" : "FLVR",
+      "source" : "flavor additive",
+      "target" : ""
+    },
+    {
+      "id" : "FLVR@definition",
+      "original" : "A substance (player) added to a mixture (scoper) to make it taste a certain way.  In food the use is obvious, in pharmaceuticals flavors can hide disgusting taste of the active ingredient (important in pediatric treatments).",
+      "source" : "A substance (player) added to a mixture (scoper) to make it taste a certain way. In food the use is obvious, in pharmaceuticals flavors can hide disgusting taste of the active ingredient (important in pediatric treatments).",
+      "target" : "!!"
+    },
+    {
+      "id" : "PRSV",
+      "source" : "preservative",
+      "target" : ""
+    },
+    {
+      "id" : "PRSV@definition",
+      "source" : "A substance (player) added to a mixture (scoper) to prevent microorganisms (fungi, bacteria) to spoil the mixture.",
+      "target" : ""
+    },
+    {
+      "id" : "STBL",
+      "source" : "stabilizer",
+      "target" : ""
+    },
+    {
+      "id" : "STBL@definition",
+      "source" : "A stabilizer (player) added to a mixture (scoper) in order to prevent the molecular disintegration of the main substance.",
+      "target" : ""
+    },
+    {
+      "id" : "MECH",
+      "source" : "mechanical ingredient",
+      "target" : ""
+    },
+    {
+      "id" : "MECH@definition",
+      "original" : "An ingredient (player) of a medication (scoper) that is inseparable from the active ingredients, but has no intended chemical or pharmaceutical effect itself, but which may have some systemic effect on the patient.\\r\\n\\n                        An example is a collagen matrix used as a base for transplanting skin cells.  The collagen matrix can be left permanently in the graft site.  Because it is of bovine origin, the patient may exhibit allergies or may have cultural objections to its use.",
+      "source" : "An ingredient (player) of a medication (scoper) that is inseparable from the active ingredients, but has no intended chemical or pharmaceutical effect itself, but which may have some systemic effect on the patient.\r\n\r\nAn example is a collagen matrix used as a base for transplanting skin cells. The collagen matrix can be left permanently in the graft site. Because it is of bovine origin, the patient may exhibit allergies or may have cultural objections to its use.",
+      "target" : "!!"
+    },
+    {
+      "id" : "LOCE",
+      "source" : "located entity",
+      "target" : ""
+    },
+    {
+      "id" : "LOCE@definition",
+      "source" : "Relates an entity (player) to a location (scoper) at which it is present in some way. This presence may be limited in time.",
+      "target" : ""
+    },
+    {
+      "id" : "STOR",
+      "source" : "stored entity",
+      "target" : ""
+    },
+    {
+      "id" : "STOR@definition",
+      "source" : "Relates an entity (player) (e.g. a device) to a location (scoper) at which it is normally found or stored when not used.",
+      "target" : ""
+    },
+    {
+      "id" : "MBR",
+      "source" : "member",
+      "target" : ""
+    },
+    {
+      "id" : "MBR@definition",
+      "original" : "A role played by an entity that is a member of a group.  The group provides the scope for this role.\\r\\n\\n                        Among other uses, groups as used in insurance (groups of covered individuals) and in scheduling where resources may be grouped for scheduling and logistical purposes.",
+      "source" : "A role played by an entity that is a member of a group. The group provides the scope for this role.\r\n\r\nAmong other uses, groups as used in insurance (groups of covered individuals) and in scheduling where resources may be grouped for scheduling and logistical purposes.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PART",
+      "source" : "part",
+      "target" : ""
+    },
+    {
+      "id" : "PART@definition",
+      "original" : "Definition:  an association between two Entities where the playing Entity (the part) is a component of the whole (scoper) in the sense of an integral structural component, that is distinct from other parts in the same whole, has a distinct function in the whole, and, as an effect, the full integrity of the whole depends (to some degree) on the presence of this part, even though the part may often be separable from the whole.\\r\\n\\n                        \\n                           Discussion: Part is defined in opposition to (a) ingredient (not separable), (b) content (not a functional component), and (c) member (not functionally distinct from other members).",
+      "source" : "**Definition:**  an association between two Entities where the playing Entity (the part) is a component of the whole (scoper) in the sense of an integral structural component, that is distinct from other parts in the same whole, has a distinct function in the whole, and, as an effect, the full integrity of the whole depends (to some degree) on the presence of this part, even though the part may often be separable from the whole.\r\n\r\n**Discussion:** Part is defined in opposition to (a) ingredient (not separable), (b) content (not a functional component), and (c) member (not functionally distinct from other members).",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACTM",
+      "source" : "active moiety",
+      "target" : ""
+    },
+    {
+      "id" : "ACTM@definition",
+      "original" : "The molecule or ion that is responsible for the intended pharmacological action of the drug substance, excluding those appended or associated parts of the molecule that make the molecule an ester, salt (including a salt with hydrogen or coordination bonds), or other noncovalent derivative (such as a complex, chelate, or clathrate).\\r\\n\\n                        Examples: heparin-sodium and heparin-potassium have the same active moiety, heparin; the active moiety of morphine-hydrochloride is morphine.",
+      "source" : "The molecule or ion that is responsible for the intended pharmacological action of the drug substance, excluding those appended or associated parts of the molecule that make the molecule an ester, salt (including a salt with hydrogen or coordination bonds), or other noncovalent derivative (such as a complex, chelate, or clathrate).\r\n\r\nExamples: heparin-sodium and heparin-potassium have the same active moiety, heparin; the active moiety of morphine-hydrochloride is morphine.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SPEC",
+      "source" : "specimen",
+      "target" : ""
+    },
+    {
+      "id" : "SPEC@definition",
+      "source" : "A role played by a material entity that is a specimen for an act. It is scoped by the source of the specimen.",
+      "target" : ""
+    },
+    {
+      "id" : "ALQT",
+      "source" : "aliquot",
+      "target" : ""
+    },
+    {
+      "id" : "ALQT@definition",
+      "source" : "A portion (player) of an original or source specimen (scoper) used for testing or transportation.",
+      "target" : ""
+    },
+    {
+      "id" : "ISLT",
+      "source" : "isolate",
+      "target" : ""
+    },
+    {
+      "id" : "ISLT@definition",
+      "source" : "A microorganism that has been isolated from other microorganisms or a source matrix.",
+      "target" : ""
+    },
+    {
+      "id" : "CHILD",
+      "source" : "child",
+      "target" : ""
+    },
+    {
+      "id" : "CHILD@definition",
+      "source" : "The player of the role is a child of the scoping entity, in a generic sense.",
+      "target" : ""
+    },
+    {
+      "id" : "CRED",
+      "source" : "credentialed entity",
+      "target" : ""
+    },
+    {
+      "id" : "CRED@definition",
+      "source" : "A role played by an entity that receives credentials from the scoping entity.",
+      "target" : ""
+    },
+    {
+      "id" : "NURPRAC",
+      "source" : "nurse practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "NURS",
+      "source" : "nurse",
+      "target" : ""
+    },
+    {
+      "id" : "PA",
+      "source" : "physician assistant",
+      "target" : ""
+    },
+    {
+      "id" : "PHYS",
+      "source" : "physician",
+      "target" : ""
+    },
+    {
+      "id" : "!!_RoleClassMutualRelationship@definition",
+      "source" : "A relationship that is based on mutual behavior of the two Entities as being related. The basis of such relationship may be agreements (e.g., spouses, contract parties) or they may be de facto behavior (e.g. friends) or may be an incidental involvement with each other (e.g. parties over a dispute, siblings, children).",
+      "target" : ""
+    },
+    {
+      "id" : "!!AFFL@definition",
+      "source" : "Player of the Affiliate role has a business/professional relationship with scoper.  Player and scoper may be persons or organization.  The Affiliate relationship does not imply membership in a group, nor does it exist for resource scheduling purposes.\\r\\n\\n                        \\n                           Example: A healthcare provider is affiliated with another provider as a business associate.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ASSIGNED@definition",
+      "source" : "An agent role in which the agent is an Entity acting in the employ of an organization.  The focus is on functional role on behalf of the organization, unlike the Employee role where the focus is on the 'Human Resources' relationship between the employee and the organization.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CON@definition",
+      "source" : "A person or an organization (player) which provides or receives information regarding another entity (scoper).  Examples; patient NOK and emergency contacts; guarantor contact; employer contact.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COVPTY@definition",
+      "source" : "A role class played by a person who receives benefit coverage under the terms of a particular insurance policy.  The underwriter of that policy is the scoping entity.  The covered party receives coverage because of some contractual or other relationship with the holder of that policy.\\r\\n\\n                        \\n                           Discussion:This reason for coverage is captured in 'Role.code' and a relationship link with type code of indirect authority should be included using the policy holder role as the source, and the covered party role as the target.\\r\\n\\n                        Note that a particular policy may cover several individuals one of whom may be, but need not be, the policy holder.  Thus the notion of covered party is a role that is distinct from that of the policy holder.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CLAIM@definition",
+      "source" : "Description: A role played by a party making a claim for coverage under a policy or program.  A claimant must be either a person or organization, or a group of persons or organizations.  A claimant is not a named insured or a program eligible.\\r\\n\\n                        \\n                           Discussion: With respect to liability insurance such as property and casualty insurance, a claimant must file a claim requesting indemnification for a loss that the claimant considers covered under the policy of a named insured.  The claims adjuster for the policy underwriter will review the claim to determine whether the loss meets the benefit coverage criteria under a policy, and base any indemnification or coverage payment on that review.  If a third party is liable in whole or part for the loss, the underwriter may pursue third party liability recovery.  A claimant may be involved in civil or criminal legal proceedings involving claims against a defendant party that is indemnified by an insurance policy or to protest the finding of a claims adjustor. With respect to life insurance, a beneficiary designated by a named insured becomes a claimant of the proceeds of coverage, as in the case of a life insurance policy.  However, a claimant for coverage under life insurance is not necessarily a designated beneficiary.\\r\\n\\n                        \\n                           Note: A claimant is not a named insured.  However, a named insured may make a claim under a policy, e.g., an insured driver may make a claim for an injury under his or her comprehensive automobile insurance policy.  Similarly, a program eligible may make a claim under program, e.g., an unemployed worker may claim benefits under an unemployment insurance program, but parties playing these covered party role classes are not, for purposes of this vocabulary and in an effort to clearly distinguish role classes, considered claimants.\\r\\n\\n                        In the case of a named insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that either a named insured or an individual insured has filed a claim for a loss.  In the case of a program eligible, a role type code INJWKR (injured worker) subtypes the class to indicate that the covered party in a workers compensation program is an injured worker, and as such, has filed a \"claim\" under the program for benefits.  Likewise, a covered role type code UNEMP (unemployed worker) subtypes the program eligible class to indicate that the covered party in an unemployment insurance program has filed a claim for unemployment benefits.\\r\\n\\n                        \\n                           Example: A claimant under automobile policy that is not the named insured.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NAMED@definition",
+      "source" : "Description: A role played by a party to an insurance policy to which the insurer agrees to indemnify for losses, provides benefits for, or renders services.  A named insured may be either a person, non-person living subject, or an organization, or a group of persons, non-person living subjects, or organizations.\\r\\n\\n                        \\n                           Discussion: The coded concept NAMED should not be used where a more specific child concept in this Specializable value set applies.  In some cases, the named insured may not be the policy holder, e.g., where a policy holder purchases life insurance policy in which another party is the named insured and the policy holder is the beneficiary of the policy.\\r\\n\\n                        \\n                           Note: The party playing the role of a named insured is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a named insured may make a claim under a policy, e.g., e.g., a party that is the named insured and policy holder under a comprehensive automobile insurance policy may become the claimant for coverage under that policy e.g., if injured in an automobile accident and there is no liable third party.  In the case of a named insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that a named insured has filed a claim for a loss.\\r\\n\\n                        \\n                           Example: The named insured under a comprehensive automobile, disability, or property and casualty policy that is the named insured and may or may not be the policy holder.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEPEN@definition",
+      "source" : "Description: A role played by a person covered under a policy or program based on an association with a subscriber, which is recognized by the policy holder.\\r\\n\\n                        \\n                           Note:  The party playing the role of a dependent is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a dependent may make a claim under a policy, e.g., a dependent under a health insurance policy may become the claimant for coverage under that policy for wellness examines or if injured and there is no liable third party.  In the case of a dependent making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that the dependent has filed a claim for services covered under the health insurance policy.\\r\\n\\n                        \\n                           Example: The dependent has an association with the subscriber such as a financial dependency or personal relationship such as that of a spouse, or a natural or adopted child.  The policy holder may be required by law to recognize certain associations or may have discretion about the associations.  For example, a policy holder may dictate the criteria for the dependent status of adult children who are students, such as requiring full time enrollment, or may recognize domestic partners as dependents.  Under certain circumstances, the dependent may be under the indirect authority of a responsible party acting as a surrogate for the subscriber, for example, if the subscriber is differently abled or deceased, a guardian ad Lidem or estate executor may be appointed to assume the subscriberaTMs legal standing in the relationship with the dependent.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INDIV@definition",
+      "source" : "Description: A role played by a party covered under a policy as the policy holder.  An individual may be either a person or an organization.\\r\\n\\n                        \\n                           Note: The party playing the role of an individual insured is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a named insured may make a claim under a policy, e.g., a party that is the named insured and policy holder under a comprehensive automobile insurance policy may become the claimant for coverage under that policy if injured in an automobile accident and there is no liable third party.  In the case of an individual insured making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that an individual insured has filed a claim for a loss.\\r\\n\\n                        \\n                           Example: The individual insured under a comprehensive automobile, disability, or property and casualty policy that is the policy holder.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUBSCR@definition",
+      "source" : "Description: A role played by a person covered under a policy based on association with a sponsor who is the policy holder, and whose association may provide for the eligibility of dependents for coverage.\\r\\n\\n                        \\n                           Discussion: The policy holder holds the contract with the policy or program underwriter.  The subscriber holds a certificate of coverage under the contract.  In legal proceedings concerning the policy or program, the terms of the contract takes precedence over the terms of the certificate of coverage if there are any inconsistencies.\\r\\n\\n                        \\n                           Note: The party playing the role of a subscriber is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However, a subscriber may make a claim under a policy, e.g., a subscriber under a health insurance policy may become the claimant for coverage under that policy for wellness examines or if injured and there is no liable third party.  In the case of a subscriber making a claim, a role type code INSCLM (insured claimant) subtypes the class to indicate that the subscriber has filed a claim for services covered under the health insurance policy.\\r\\n\\n                        \\n                           Example: An employee or a member of an association.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PROG@definition",
+      "source" : "Description: A role played by a party that meets the eligibility criteria for coverage under a program.  A program eligible may be either a person, non-person living subject, or an organization, or a group of persons, non-person living subjects, or organizations.\\r\\n\\n                        \\n                           Discussion: A program as typically government administered coverage for parties determined eligible under the terms of the program.\\r\\n\\n                        \\n                           Note: The party playing a program eligible is not a claimant in the sense conveyed by the RoleClassCoveredParty CLAIM (claimant).  However a program eligible may make a claim under program, e.g., an unemployed worker may claim benefits under an unemployment insurance program, but parties playing these covered party role classes are not, for purposes of this vocabulary and in an effort to clearly distinguish role classes, considered claimants.\\r\\n\\n                        In the case of a program eligible, a role type code INJWKR (injured worker) subtypes the class to indicate that the covered party in a workers compensation program is an injured worker, and as such, has filed a \"claim\" under the program for benefits.  Likewise, a covered role type code UNEMP (unemployed worker) subtypes the program eligible class to indicate that the covered party in an unemployment insurance program has filed a claim for unemployment benefits.\\r\\n\\n                        \\n                           Example: A party meeting eligibility criteria related to health or financial status, e.g., in the U.S., persons meeting health, demographic, or financial criteria established by state and federal law are eligible for Medicaid.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CRSPNSR@definition",
+      "source" : "A role played by an entity, usually an organization, that is the sponsor of a clinical research trial or study.  The sponsor commissions the study, bears the expenses, is responsible for satisfying all legal requirements concerning subject safety and privacy, and is generally responsible for collection, storage and analysis of the data generated during the trial.  No scoper is necessary, as a clinical research sponsor undertakes the role on its own authority and declaration. Clinical research sponsors are usually educational or other research organizations, government agencies or biopharmaceutical companies.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EMP@definition",
+      "source" : "A relationship between a person or organization and a person or organization formed for the purpose of exchanging work for compensation.  The purpose of the role is to identify the type of relationship the employee has to the employer, rather than the nature of the work actually performed.  (Contrast with AssignedEntity.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!RESBJ@definition",
+      "source" : "Definition:Specifies the administrative functionality within a formal experimental design for which the ResearchSubject role was established.\\r\\n\\n                        \\n                           Examples: Screening - role is used for pre-enrollment evaluation portion of the design; enrolled - role is used for subjects admitted to the experimental portion of the design.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NOT@definition",
+      "source" : "notary public",
+      "target" : ""
+    },
+    {
+      "id" : "!!PAT@definition",
+      "source" : "A Role of a LivingSubject (player) as an actual or potential recipient of health care services from a healthcare provider organization (scoper).\\r\\n\\n                        \\n                           Usage Note: Communication about relationships between patients and specific healthcare practitioners (people) is not done via scoper.  Instead this is generally done using the CareProvision act.  This allows linkage between patient and a particular healthcare practitioner role and also allows description of the type of care involved in the relationship.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PAYOR@definition",
+      "source" : "The role of an organization that undertakes to accept claims invoices, assess the coverage or payments due for those invoices and pay to the designated payees for those invoices.  This role may be either the underwriter or a third-party organization authorized by the underwriter.  The scoping entity is the organization that underwrites the claimed coverage.",
+      "target" : ""
+    },
+    {
+      "id" : "!!POLHOLD@definition",
+      "source" : "A role played by a person or organization that holds an insurance policy.  The underwriter of that policy is the scoping entity.\\r\\n\\n                        \\n                           Discussion:The identifier of the policy is captured in 'Role.id' when the Role is a policy holder.\\r\\n\\n                        A particular policy may cover several individuals one of whom may be, but need not be, the policy holder.  Thus the notion of covered party is a role that is distinct from that of the policy holder.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPNSR@definition",
+      "source" : "A role played by an entity, usually an organization that is the sponsor of an insurance plan or a health program. A sponsor is the party that is ultimately accountable for the coverage by employment contract or by law.  A sponsor can be an employer, union, government agency, or association.  Fully insured sponsors establish the terms of the plan and contract with health insurance plans to assume the risk and to administer the plan.  Self-insured sponsors delegate coverage administration, but not risk, to third-party administrators.  Program sponsors designate services to be covered in accordance with statute.   Program sponsors may administer the coverage themselves, delegate coverage administration, but not risk to third-party administrators, or contract with health insurance plans to assume the risk and administrator a program. Sponsors qualify individuals who may become \\r\\n\\n                        \\n                           \\n                              a policy holder of the plan;\\r\\n\\n                           \\n                           \\n                              where the sponsor is the policy holder, who may become a subscriber or a dependent to a policy under the plan; or\\r\\n\\n                           \\n                           \\n                              where the sponsor is a government agency, who may become program eligibles under a program. \\r\\n\\n                           \\n                        \\n                        The sponsor role may be further qualified by the SponsorRole.code.  Entities playing the sponsor role may also play the role of a Coverage Administrator.\\r\\n\\n                        \\n                           Example: An employer, union, government agency, or association.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UNDWRT@definition",
+      "source" : "A role played by a person or an organization.  It is the party that \\r\\n\\n                        \\n                           \\n                              accepts fiscal responsibility for insurance plans and the policies created under those plans;\\r\\n\\n                           \\n                           \\n                              administers and accepts fiscal responsibility for a program that provides coverage for services to eligible individuals; and/or\\r\\n\\n                           \\n                           \\n                              has the responsibility to assess the merits of each risk and decide a suitable premium for accepting all or part of the risk.  If played by an organization, this role may be further specified by an appropriate RoleCode.\\r\\n\\n                           \\n                        \\n                        \\n                           Example:\\n                        \\r\\n\\n                        \\n                           \\n                              A health insurer; \\r\\n\\n                           \\n                           \\n                              Medicaid Program;\\r\\n\\n                           \\n                           \\n                              Lloyd's of London",
+      "target" : ""
+    },
+    {
+      "id" : "!!SELF@definition",
+      "source" : "The \"same\" roleclass asserts an identity between playing and scoping entities: that they are in fact instances of the same entity and, in the case of discrepancies (e.g different DOB, gender), that one or both are in error.\\r\\n\\n                        \\n                           Usage:\\n                        \\r\\n\\n                        playing and scoping entities must have same classcode, but need not have identical attributes or values. \\r\\n\\n                        \\n                           Example: \\n                        \\r\\n\\n                        a provider registry maintains sets of conflicting demographic data for what is reported to be the same individual.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADJY@definition",
+      "source" : "A physical association whereby two Entities are in some (even lose) spatial relationship with each other such that they touch each other in some way.\\r\\n\\n                        \\n                           Examples: the colon is connected (and therefore adjacent) to the jejunum; the colon is adjacent to the liver (even if not actually connected.)\\r\\n\\n                        \\n                           UsageConstraints: Adjacency is in principle a symmetrical connection, but scoper and player of the role should, where applicable, be assigned to have scoper be the larger, more central Entity and player the smaller, more distant, appendage.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONC@definition",
+      "source" : "An adjacency of two Entities held together by a bond which attaches to each of the two entities. \\r\\n\\n                        \\n                           Examples: biceps brachii muscle connected to the radius bone, port 3 on a network switch connected to port 5 on a patch panel.\\r\\n\\n                        \\n                           UsageConstraints: See Adjacency for the assignment of scoper (larger, more central) and player (smaller, more distant).",
+      "target" : ""
+    },
+    {
+      "id" : "!!BOND@definition",
+      "source" : "A connection between two atoms of a molecule.\\r\\n\\n                        \\n                           Examples: double bond between first and second C in ethane, peptide bond between two amino-acid, disulfide bridge between two proteins, chelate and ion associations, even the much weaker van-der-Waals bonds can be considered molecular bonds.\\r\\n\\n                        \\n                           UsageConstraints: See connection and adjacency for the assignment of player and scoper.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONY@definition",
+      "source" : "A connection between two regional parts.\\r\\n\\n                        \\n                           Examples:  the connection between ascending aorta and the aortic arc, connection between descending colon and sigmoid.\\r\\n\\n                        \\n                           UsageConstraints: See connection and adjacency for the assignment of player and scoper.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPR@definition",
+      "source" : "A role played by an entity that has been exposed to a person or animal suffering a contagious disease, or with a location from which a toxin has been distributed.  The player of the role is normally a person or animal, but it is possible that other entity types could become exposed.  The role is scoped by the source of the exposure, and it is quite possible for a person playing the role of exposed party to also become the scoper a role played by another person.  That is to say, once a person has become infected, it is possible, perhaps likely, for that person to infect others.\\r\\n\\n                        Management of exposures and tracking exposed parties is a key function within public health, and within most public health contexts - exposed parties are known as \"contacts.\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!THER@definition",
+      "source" : "A manufactured material (player) that is used for its therapeutic properties.  The manufacturer is the scoper.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MNT@definition",
+      "source" : "An entity (player) that is maintained by another entity (scoper).  This is typical role held by durable equipment. The scoper assumes responsibility for proper operation, quality, and safety.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OWN@definition",
+      "source" : "An Entity (player) for which someone (scoper) is granted by law the right to call the material (player) his own.  This entitles the scoper to make decisions about the disposition of that material.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RGPR@definition",
+      "source" : "A product regulated by some governmentatl orgnization.  The role is played by Material and scoped by Organization.\\r\\n\\n                        Rationale: To support an entity clone used to identify the NDC number for a drug product.",
+      "target" : ""
+    },
+    {
+      "id" : "!!USED@definition",
+      "source" : "Description:An entity (player) that is used by another entity (scoper)",
+      "target" : ""
+    },
+    {
+      "id" : "!!_RoleClassOntological@definition",
+      "source" : "A relationship in which the scoping Entity defines or specifies what the playing Entity is.  Thus, the player's \"being\" (Greek: ontos) is specified.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EQUIV@definition",
+      "source" : "Description: Specifies the player Entity (the equivalent Entity) as an Entity that is considered to be equivalent to a reference Entity (scoper).  The equivalence is in principle a symmetric relationship, however, it is expected that the scoper is a reference entity which serves as reference entity for multiple different equivalent entities. \\r\\n\\n                        \\n                           Examples: An innovator's medicine formulation is the reference for \"generics\", i.e., formulations manufactured differently but having been proven to be biologically equivalent to the reference medicine. Another example is a reference ingredient that serves as basis for quantity specifications (basis of strength, e.g., metoprolol succinate specified in terms of metoprolol tartrate.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAME@definition",
+      "source" : "The \"same\" role asserts an identity between playing and scoping entities, i.e., that they are in fact two records of the same entity instance, and, in the case of discrepancies (e.g different DOB, gender), that one or both are in error.\\r\\n\\n                        \\n                           Usage:\\n                        \\r\\n\\n                        playing and scoping entities must have same classCode, but need not have identical attributes or values.\\r\\n\\n                        \\n                           Example: \\n                        \\r\\n\\n                        a provider registry maintains sets of conflicting demographic data for what is reported to be the same individual.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUBY@definition",
+      "source" : "Relates a prevailing record of an Entity (scoper) with another record (player) that it subsumes.\\r\\n\\n                        \\n                           Examples: Show a correct new Person object (scoper) that subsumes one or more duplicate Person objects that had accidentally been created for the same physical person.\\r\\n\\n                        \\n                           Constraints: Both the player and scoper must have the same classCode.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUBS@definition",
+      "source" : "An entity that subsumes the identity of another.  Used in the context of merging documented entity instances. Both the player and scoper must have the same classCode.\\r\\n\\n                        The use of this code is deprecated in favor of the term SUBY which is its inverse and is more ontologically correct.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONT@definition",
+      "source" : "Relates a material as the content (player) to a container (scoper).  Unlike ingredients, the content and a container remain separate (not mixed) and the content can be removed from the container.  A content is not part of an empty container.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPAGTCAR@definition",
+      "source" : "An exposure agent carrier is an entity that is capable of conveying an exposure agent from one entity to another.  The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPVECTOR@definition",
+      "source" : "Description: A vector is a living subject that carries an exposure agent.  The vector does not cause the disease itself, but exposes targets to the exposure agent.  A mosquito carrying malaria is an example of a vector.  The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "target" : ""
+    },
+    {
+      "id" : "!!FOMITE@definition",
+      "source" : "Description: A fomite is a non-living entity that is capable of conveying exposure agent from one entity to another.  A doorknob contaminated with a Norovirus is an example of a fomite.  Anyone touching the doorknob would be exposed to the virus.  The scoper of the role must be the exposure agent (e.g., pathogen).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTI@definition",
+      "source" : "Definition: a therapeutically active ingredient (player) in a mixture (scoper), where the mixture is typically a manufactured pharmaceutical.  It is unknown if the quantity of such an ingredient is expressed precisely in terms of the playing ingredient substance, or, if it is specified in terms of a closely related substance (active moiety or reference substance).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTIB@definition",
+      "source" : "Description:  Active ingredient, where the ingredient substance (player) is itself the \"basis of strength\", i.e., where the Role.quantity specifies exactly the quantity of the player substance in the medicine formulation. \\r\\n\\n                        \\n                           Examples: Lopressor 50 mg actually contains 50 mg of metoprolol succinate, even though the active moiety is metoprolol,  but also: Tenormin 50 mg contain 50 mg of atenolol, as free base, i.e., where the active ingredient atenolol is also the active moiety.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTIM@definition",
+      "source" : "Description: Active ingredient, where not the ingredient substance (player), but itaTMs active moiety is the \"basis of strength\", i.e., where the Role.quantity specifies the quantity of the player substance's active moiety in the medicine formulation.\\r\\n\\n                        \\n                           Examples: 1 mL of Betopic 5mg/mL eye drops contains 5.6 mg betaxolol hydrochloride equivalent to betaxolol base 5 mg.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTIR@definition",
+      "source" : "Description: Active ingredient, where not the ingredient substance (player) but another reference substance with the same active moiety, is the \"basis of strength\", i.e., where the Role.quantity specifies the quantity of a reference substance, similar but different from the player substance's in the medicine formulation.\\r\\n\\n                        \\n                           Examples: Toprol-XL 50 mg contains 47.5 mg of metoprolol succinate equivalent to 50 mg of metoprolol tartrate.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADJV@definition",
+      "source" : "A component (player) added to enhance the action of an active ingredient (scoper) (in the manner of a catalyst) but which has no active effect in and of itself.  Such ingredients are significant in defining equivalence of products in a way that inactive ingredients are not.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADTV@definition",
+      "source" : "An ingredient (player)  that is added to a base (scoper), that amounts to a minor part of the overall mixture.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FLVR@definition",
+      "source" : "A substance (player) added to a mixture (scoper) to make it taste a certain way.  In food the use is obvious, in pharmaceuticals flavors can hide disgusting taste of the active ingredient (important in pediatric treatments).",
+      "target" : ""
+    },
+    {
+      "id" : "!!MECH@definition",
+      "source" : "An ingredient (player) of a medication (scoper) that is inseparable from the active ingredients, but has no intended chemical or pharmaceutical effect itself, but which may have some systemic effect on the patient.\\r\\n\\n                        An example is a collagen matrix used as a base for transplanting skin cells.  The collagen matrix can be left permanently in the graft site.  Because it is of bovine origin, the patient may exhibit allergies or may have cultural objections to its use.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MBR@definition",
+      "source" : "A role played by an entity that is a member of a group.  The group provides the scope for this role.\\r\\n\\n                        Among other uses, groups as used in insurance (groups of covered individuals) and in scheduling where resources may be grouped for scheduling and logistical purposes.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PART@definition",
+      "source" : "Definition:  an association between two Entities where the playing Entity (the part) is a component of the whole (scoper) in the sense of an integral structural component, that is distinct from other parts in the same whole, has a distinct function in the whole, and, as an effect, the full integrity of the whole depends (to some degree) on the presence of this part, even though the part may often be separable from the whole.\\r\\n\\n                        \\n                           Discussion: Part is defined in opposition to (a) ingredient (not separable), (b) content (not a functional component), and (c) member (not functionally distinct from other members).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTM@definition",
+      "source" : "The molecule or ion that is responsible for the intended pharmacological action of the drug substance, excluding those appended or associated parts of the molecule that make the molecule an ester, salt (including a salt with hydrogen or coordination bonds), or other noncovalent derivative (such as a complex, chelate, or clathrate).\\r\\n\\n                        Examples: heparin-sodium and heparin-potassium have the same active moiety, heparin; the active moiety of morphine-hydrochloride is morphine.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NURPRAC@definition",
+      "source" : "nurse practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "!!NURS@definition",
+      "source" : "nurse",
+      "target" : ""
+    },
+    {
+      "id" : "!!PA@definition",
+      "source" : "physician assistant",
+      "target" : ""
+    },
+    {
+      "id" : "!!PHYS@definition",
+      "source" : "physician",
+      "target" : ""
+    }]
+  }]
+}

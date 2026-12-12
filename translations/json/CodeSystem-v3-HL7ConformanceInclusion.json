@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v3-HL7ConformanceInclusion",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_InclusionNotMandatory",
+      "source" : "InclusionNotMandatory",
+      "target" : ""
+    },
+    {
+      "id" : "_InclusionNotMandatory@definition",
+      "source" : "The message element is not mandatory, but its appearance may be constrained by one of the non-mandatory concepts.",
+      "target" : ""
+    },
+    {
+      "id" : "NP",
+      "source" : "Not permitted",
+      "target" : ""
+    },
+    {
+      "id" : "NP@definition",
+      "source" : "This message element may not appear when the message is communicated.",
+      "target" : ""
+    },
+    {
+      "id" : "NR",
+      "source" : "Not required",
+      "target" : ""
+    },
+    {
+      "id" : "NR@definition",
+      "source" : "The message element may be populated or used by one system sponsor (or profile), but not by another. Each system sponsor or profile is required to state the ability to accept or send the message element as part of a conformance claim.",
+      "target" : ""
+    },
+    {
+      "id" : "RE",
+      "source" : "Required may be empty",
+      "target" : ""
+    },
+    {
+      "id" : "RE@definition",
+      "source" : "Pursuant to a profile or vendor conformance claim, the message element must appear every time the message is communicated, but the value may be communicated as null.",
+      "target" : ""
+    },
+    {
+      "id" : "X",
+      "source" : "Excluded",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Pursuant to a profile or vendor conformance claim, this message element may not appear when the message is communicated.",
+      "target" : ""
+    },
+    {
+      "id" : "RQ",
+      "source" : "Required",
+      "target" : ""
+    },
+    {
+      "id" : "RQ@definition",
+      "source" : "The message element must appear every time the message is communicated, but the value may be communicated as null.",
+      "target" : ""
+    },
+    {
+      "id" : "M",
+      "source" : "Mandatory",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "The message element must appear every time the message is communicated and its value must not be null. This condition is subject to the rules of multiplicity and conditionality. If a non-null default value is defined for the element, a null value may be communicated.",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Mandatory",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "The message element must appear every time the message is communicated and its value must not be null. This condition is subject to the rules of multiplicity and conditionality. If a non-null default value is defined for the element, a null value may be communicated.",
+      "target" : ""
+    }]
+  }]
+}

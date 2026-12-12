@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-episode-of-care-status" original="Resource CodeSystem-episode-of-care-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="planned">
+        <source>Planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="planned@definition">
+        <source>This episode of care is planned to start at the date specified in the period.start. During this status, an organization may perform assessments to determine if the patient is eligible to receive services, or be organizing to make resources available to provide care services.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="waitlist">
+        <source>Waitlist</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="waitlist@definition">
+        <source>This episode has been placed on a waitlist, pending the episode being made active (or cancelled).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="active@definition">
+        <source>This episode of care is current.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="onhold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="onhold@definition">
+        <source>This episode of care is on hold; the organization has limited responsibility for the patient (such as while on respite).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="finished">
+        <source>Finished</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="finished@definition">
+        <source>This episode of care is finished and the organization is not expecting to be providing further care to the patient. Can also be known as &quot;closed&quot;, &quot;completed&quot; or other similar terms.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="cancelled@definition">
+        <source>The episode of care was cancelled, or withdrawn from service, often selected during the planned stage as the patient may have gone elsewhere, or the circumstances have changed and the organization is unable to provide the care. It indicates that services terminated outside the planned/expected workflow.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-episode-of-care-status" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

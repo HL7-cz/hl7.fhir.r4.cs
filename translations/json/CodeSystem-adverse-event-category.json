@@ -1,0 +1,227 @@
+{
+  "id" : "CodeSystem-adverse-event-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "clinical-research",
+      "source" : "Clinical Research",
+      "target" : null
+    },
+    {
+      "id" : "clinical-research@definition",
+      "source" : "The adverse event pertains to clinical research.",
+      "target" : null
+    },
+    {
+      "id" : "wrong-patient",
+      "source" : "Wrong Patient",
+      "target" : null
+    },
+    {
+      "id" : "wrong-patient@definition",
+      "source" : "The adverse event pertains to an event involving the wrong patient, who was not the intended subject.",
+      "target" : null
+    },
+    {
+      "id" : "procedure-mishap",
+      "source" : "Procedure Mishap",
+      "target" : null
+    },
+    {
+      "id" : "procedure-mishap@definition",
+      "source" : "The adverse event pertains to a procedure mishap.",
+      "target" : null
+    },
+    {
+      "id" : "medication-mishap",
+      "source" : "Medication Mishap",
+      "target" : null
+    },
+    {
+      "id" : "medication-mishap@definition",
+      "source" : "The adverse event pertains to a medication mishap, such as wrong dose, route, rate, or duration of administration.",
+      "target" : null
+    },
+    {
+      "id" : "device",
+      "source" : "Device",
+      "target" : null
+    },
+    {
+      "id" : "device@definition",
+      "source" : "The adverse event pertains to a device.",
+      "target" : null
+    },
+    {
+      "id" : "unsafe-physical-environment",
+      "source" : "Unsafe Physical Environment",
+      "target" : ""
+    },
+    {
+      "id" : "unsafe-physical-environment@definition",
+      "source" : "The adverse event pertains to an unsafe physical environment.",
+      "target" : ""
+    },
+    {
+      "id" : "hospital-aquired-infection",
+      "source" : "Hospital Acquired Infection",
+      "target" : null
+    },
+    {
+      "id" : "hospital-aquired-infection@definition",
+      "source" : "The adverse event pertains to a hospital acquired infection.",
+      "target" : null
+    },
+    {
+      "id" : "hospital-acquired-infection",
+      "source" : "Hospital Acquired Infection",
+      "target" : null
+    },
+    {
+      "id" : "hospital-acquired-infection@definition",
+      "source" : "The adverse event pertains to a hospital acquired infection.",
+      "target" : null
+    },
+    {
+      "id" : "wrong-body-site",
+      "source" : "Wrong Body Site",
+      "target" : null
+    },
+    {
+      "id" : "wrong-body-site@definition",
+      "source" : "The adverse event pertains to the wrong body site.",
+      "target" : null
+    },
+    {
+      "id" : "!!product-problem",
+      "source" : "Product Problem",
+      "target" : ""
+    },
+    {
+      "id" : "!!product-problem@definition",
+      "source" : "The adverse event pertains to a product problem.",
+      "target" : ""
+    },
+    {
+      "id" : "!!product-quality",
+      "source" : "Product Quality",
+      "target" : ""
+    },
+    {
+      "id" : "!!product-quality@definition",
+      "source" : "The adverse event pertains to product quality.",
+      "target" : ""
+    },
+    {
+      "id" : "!!product-use-error",
+      "source" : "Product Use Error",
+      "target" : ""
+    },
+    {
+      "id" : "!!product-use-error@definition",
+      "source" : "The adverse event pertains to a product use error.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-dose",
+      "source" : "Wrong Dose",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-dose@definition",
+      "source" : "The adverse event pertains to a wrong dose.",
+      "target" : ""
+    },
+    {
+      "id" : "!!incorrect-prescribing-information",
+      "source" : "Incorrect Prescribing Information",
+      "target" : ""
+    },
+    {
+      "id" : "!!incorrect-prescribing-information@definition",
+      "source" : "The adverse event pertains to incorrect perscribing information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-technique",
+      "source" : "Wrong Technique",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-technique@definition",
+      "source" : "The adverse event pertains to a wrong technique.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-route-of-administration",
+      "source" : "Wrong Route of Administration",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-route-of-administration@definition",
+      "source" : "The adverse event pertains to a wrong route of administration.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-rate",
+      "source" : "Wrong Rate",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-rate@definition",
+      "source" : "The adverse event pertains to a wrong rate.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-duration",
+      "source" : "Wrong Duration",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-duration@definition",
+      "source" : "The adverse event pertains to a wrong duration.",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-time",
+      "source" : "Wrong Time",
+      "target" : ""
+    },
+    {
+      "id" : "!!wrong-time@definition",
+      "source" : "The adverse event pertains to a wrong time.",
+      "target" : ""
+    },
+    {
+      "id" : "!!expired-drug",
+      "source" : "Expired Drug",
+      "target" : ""
+    },
+    {
+      "id" : "!!expired-drug@definition",
+      "source" : "The adverse event pertains to an expired drug.",
+      "target" : ""
+    },
+    {
+      "id" : "!!medical-device-use-error",
+      "source" : "Medical Device Use Error",
+      "target" : ""
+    },
+    {
+      "id" : "!!medical-device-use-error@definition",
+      "source" : "The adverse event pertains to a medical device use error.",
+      "target" : ""
+    },
+    {
+      "id" : "!!problem-different-manufacturer",
+      "source" : "Problem with Different Manufacturer of Same Medicine",
+      "target" : ""
+    },
+    {
+      "id" : "!!problem-different-manufacturer@definition",
+      "source" : "The adverse event pertains to a problem with a different manufacturer of the same medication.",
+      "target" : ""
+    }]
+  }]
+}

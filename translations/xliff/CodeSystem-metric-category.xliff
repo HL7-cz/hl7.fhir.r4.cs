@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-metric-category" original="Resource CodeSystem-metric-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-metric-category" resname="measurement">
+        <source>Measurement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="measurement@definition">
+        <source>Observations generated for this DeviceMetric are measured.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="setting">
+        <source>Setting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="setting@definition">
+        <source>Observations generated for this DeviceMetric is a setting that will influence the behavior of the Device.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="calculation">
+        <source>Calculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="calculation@definition">
+        <source>Observations generated for this DeviceMetric are calculated.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="unspecified">
+        <source>Unspecified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="unspecified@definition">
+        <source>The category of this DeviceMetric is unspecified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="!!measurement@definition">
+        <source>DeviceObservations generated for this DeviceMetric are measured.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="!!setting@definition">
+        <source>DeviceObservations generated for this DeviceMetric is a setting that will influence the behavior of the Device.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-metric-category" resname="!!calculation@definition">
+        <source>DeviceObservations generated for this DeviceMetric are calculated.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

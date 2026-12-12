@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: ok
+msgctxt "ok"
+msgid "OK"
+msgstr ""
+
+#: ok@definition
+msgctxt "ok@definition"
+msgid "The message was accepted and processed without error."
+msgstr ""
+
+#: transient-error
+msgctxt "transient-error"
+msgid "Transient Error"
+msgstr ""
+
+#: transient-error@definition
+msgctxt "transient-error@definition"
+msgid "Some internal unexpected error occurred - wait and try again. Note - this is usually used for things like database unavailable, which may be expected to resolve, though human intervention may be required."
+msgstr ""
+
+#: fatal-error
+msgctxt "fatal-error"
+msgid "Fatal Error"
+msgstr ""
+
+#: fatal-error@definition
+msgctxt "fatal-error@definition"
+msgid "The message was rejected because of a problem with the content. There is no point in re-sending without change. The response narrative SHALL describe the issue."
+msgstr ""

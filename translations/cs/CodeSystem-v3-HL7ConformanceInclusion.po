@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _InclusionNotMandatory
+msgctxt "_InclusionNotMandatory"
+msgid "InclusionNotMandatory"
+msgstr ""
+
+#: _InclusionNotMandatory@definition
+msgctxt "_InclusionNotMandatory@definition"
+msgid "The message element is not mandatory, but its appearance may be constrained by one of the non-mandatory concepts."
+msgstr ""
+
+#: NP
+msgctxt "NP"
+msgid "Not permitted"
+msgstr ""
+
+#: NP@definition
+msgctxt "NP@definition"
+msgid "This message element may not appear when the message is communicated."
+msgstr ""
+
+#: NR
+msgctxt "NR"
+msgid "Not required"
+msgstr ""
+
+#: NR@definition
+msgctxt "NR@definition"
+msgid "The message element may be populated or used by one system sponsor (or profile), but not by another. Each system sponsor or profile is required to state the ability to accept or send the message element as part of a conformance claim."
+msgstr ""
+
+#: RE
+msgctxt "RE"
+msgid "Required may be empty"
+msgstr ""
+
+#: RE@definition
+msgctxt "RE@definition"
+msgid "Pursuant to a profile or vendor conformance claim, the message element must appear every time the message is communicated, but the value may be communicated as null."
+msgstr ""
+
+#: X
+msgctxt "X"
+msgid "Excluded"
+msgstr ""
+
+#: X@definition
+msgctxt "X@definition"
+msgid "Pursuant to a profile or vendor conformance claim, this message element may not appear when the message is communicated."
+msgstr ""
+
+#: RQ
+msgctxt "RQ"
+msgid "Required"
+msgstr ""
+
+#: RQ@definition
+msgctxt "RQ@definition"
+msgid "The message element must appear every time the message is communicated, but the value may be communicated as null."
+msgstr ""
+
+#: M
+msgctxt "M"
+msgid "Mandatory"
+msgstr ""
+
+#: M@definition
+msgctxt "M@definition"
+msgid "The message element must appear every time the message is communicated and its value must not be null. This condition is subject to the rules of multiplicity and conditionality. If a non-null default value is defined for the element, a null value may be communicated."
+msgstr ""
+
+#: R
+msgctxt "R"
+msgid "Mandatory"
+msgstr ""
+
+#: R@definition
+msgctxt "R@definition"
+msgid "The message element must appear every time the message is communicated and its value must not be null. This condition is subject to the rules of multiplicity and conditionality. If a non-null default value is defined for the element, a null value may be communicated."
+msgstr ""

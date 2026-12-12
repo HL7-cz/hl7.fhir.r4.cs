@@ -1,0 +1,71 @@
+{
+  "id" : "CodeSystem-v3-hl7PublishingSection",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AM",
+      "source" : "administrative management",
+      "target" : ""
+    },
+    {
+      "id" : "AM@definition",
+      "original" : "Description: Represents the HL7 V3 publishing section that deals with the administration and management of health care activities and organizations.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "source" : "**Description:** Represents the HL7 V3 publishing section that deals with the administration and management of health care activities and organizations.\r\n\r\n*UsageNote:* V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\r\n\r\nFor publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HM",
+      "source" : "health and clinical management",
+      "target" : ""
+    },
+    {
+      "id" : "HM@definition",
+      "original" : "Description: Represents the HL7 V3 publishing section that deals with the health care provision and clinical management.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "source" : "**Description:** Represents the HL7 V3 publishing section that deals with the health care provision and clinical management.\r\n\r\n*UsageNote:* V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\r\n\r\nFor publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : "!!"
+    },
+    {
+      "id" : "IM",
+      "source" : "infrastructure management",
+      "target" : ""
+    },
+    {
+      "id" : "IM@definition",
+      "original" : "Description: Represents the HL7 V3 publishing section that deals with the definition and management of the computing and communication infrastructure necessary to support health care.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "source" : "**Description:** Represents the HL7 V3 publishing section that deals with the definition and management of the computing and communication infrastructure necessary to support health care.\r\n\r\n*UsageNote:* V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\r\n\r\nFor publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UU",
+      "source" : "unknown",
+      "target" : ""
+    },
+    {
+      "id" : "UU@definition",
+      "original" : "Description: Represents the HL7 V3 publishing section that holds specifications that are unassigned - that have not yet been assigned to one of the formal publishing sections.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "source" : "**Description:** Represents the HL7 V3 publishing section that holds specifications that are unassigned - that have not yet been assigned to one of the formal publishing sections.\r\n\r\n*UsageNote:* V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\r\n\r\nFor publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!AM@definition",
+      "source" : "Description: Represents the HL7 V3 publishing section that deals with the administration and management of health care activities and organizations.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HM@definition",
+      "source" : "Description: Represents the HL7 V3 publishing section that deals with the health care provision and clinical management.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IM@definition",
+      "source" : "Description: Represents the HL7 V3 publishing section that deals with the definition and management of the computing and communication infrastructure necessary to support health care.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UU@definition",
+      "source" : "Description: Represents the HL7 V3 publishing section that holds specifications that are unassigned - that have not yet been assigned to one of the formal publishing sections.\\r\\n\\n                        \\n                           UsageNote: V3 Specifications are published in a set of \"domains\", which contain interactions and related specifications for a single area of health care within which can be supported by a single, coherent set of interoperability specifications.\\r\\n\\n                        For publishing purposes, these domains are aggregated into sub-sections of related health care areas and these sub-sections are further aggregated into three major sets.",
+      "target" : ""
+    }]
+  }]
+}

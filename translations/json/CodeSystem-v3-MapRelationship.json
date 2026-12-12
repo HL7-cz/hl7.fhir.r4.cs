@@ -1,0 +1,49 @@
+{
+  "id" : "CodeSystem-v3-MapRelationship",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BT",
+      "source" : "Broader Than",
+      "target" : ""
+    },
+    {
+      "id" : "BT@definition",
+      "original" : "The first concept is at a more abstract level than the second concept.  For example, Hepatitis is broader than Hepatitis A, and endocrine disease is broader than Diabetes Mellitus.  Broader than is the opposite of the narrower than relationship.",
+      "source" : "The first concept is at a more abstract level than the second concept. For example, Hepatitis is broader than Hepatitis A, and endocrine disease is broader than Diabetes Mellitus. Broader than is the opposite of the narrower than relationship.",
+      "target" : "!!"
+    },
+    {
+      "id" : "E",
+      "source" : "Exact",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "The two concepts have identical meaning.",
+      "target" : ""
+    },
+    {
+      "id" : "NT",
+      "source" : "Narrower Than",
+      "target" : ""
+    },
+    {
+      "id" : "NT@definition",
+      "original" : "The first concept is at a more detailed level than the second concept.  For example, Pennicillin G is narrower than Pennicillin, and vellus hair is narrower than hair.  Narrower than is the opposite of broader than.",
+      "source" : "The first concept is at a more detailed level than the second concept. For example, Pennicillin G is narrower than Pennicillin, and vellus hair is narrower than hair. Narrower than is the opposite of broader than.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!BT@definition",
+      "source" : "The first concept is at a more abstract level than the second concept.  For example, Hepatitis is broader than Hepatitis A, and endocrine disease is broader than Diabetes Mellitus.  Broader than is the opposite of the narrower than relationship.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NT@definition",
+      "source" : "The first concept is at a more detailed level than the second concept.  For example, Pennicillin G is narrower than Pennicillin, and vellus hair is narrower than hair.  Narrower than is the opposite of broader than.",
+      "target" : ""
+    }]
+  }]
+}

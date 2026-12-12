@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-immunization-origin",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "provider",
+      "source" : "Other Provider",
+      "target" : ""
+    },
+    {
+      "id" : "provider@definition",
+      "source" : "The data for the immunization event originated with another provider.",
+      "target" : ""
+    },
+    {
+      "id" : "record",
+      "source" : "Written Record",
+      "target" : ""
+    },
+    {
+      "id" : "record@definition",
+      "source" : "The data for the immunization event originated with a written record for the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "recall",
+      "source" : "Parent/Guardian/Patient Recall",
+      "target" : ""
+    },
+    {
+      "id" : "recall@definition",
+      "source" : "The data for the immunization event originated from the recollection of the patient or parent/guardian of the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "school",
+      "source" : "School Record",
+      "target" : ""
+    },
+    {
+      "id" : "school@definition",
+      "source" : "The data for the immunization event originated with a school record for the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "jurisdiction",
+      "source" : "Jurisdictional IIS",
+      "target" : ""
+    },
+    {
+      "id" : "jurisdiction@definition",
+      "source" : "The data for the immunization event originated with an immunization information system (IIS) or registry operating within the jurisdiction.",
+      "target" : ""
+    }]
+  }]
+}

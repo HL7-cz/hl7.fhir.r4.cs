@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: E
+msgctxt "E"
+msgid "Error"
+msgstr ""
+
+#: E@definition
+msgctxt "E@definition"
+msgid "Definition:An issue which has prevented, or will prevent (unless a management is provided for the issue by the sender), the successful processing of an interaction.  Response interactions which include an issue which is an Error are a 'rejection', indicating that the request was not successfully processed. \r\n\n                        \n                           Example:Unable to find specified patient."
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "Information"
+msgstr ""
+
+#: I@definition
+msgctxt "I@definition"
+msgid "Definition: The message relates to an issue which has no bearing on the successful processing of the request.  Information issues cannot be overridden by specifying a management.\r\n\n                        \n                           Example: A Patient's coverage will expire in 5 days."
+msgstr ""
+
+#: W
+msgctxt "W"
+msgid "Warning"
+msgstr ""
+
+#: W@definition
+msgctxt "W@definition"
+msgid "Definition: The message relates to an issue which cannot prevent the successful processing of a request, but which could result in the processing not having the ideal or intended effect.  Managing a warning issue is not required for successful processing, but will suppress the warning from being raised. \r\n\n                        \n                           Example:\n                        \r\n\n                        Unexpected additional repetitions of phone number have been ignored."
+msgstr ""

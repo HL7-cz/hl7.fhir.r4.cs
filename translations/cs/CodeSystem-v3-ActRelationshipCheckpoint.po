@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: B
+msgctxt "B"
+msgid "beginning"
+msgstr ""
+
+#: B@definition
+msgctxt "B@definition"
+msgid "Condition is tested every time before execution of the service (WHILE condition DO service)."
+msgstr ""
+
+#: E
+msgctxt "E"
+msgid "end"
+msgstr ""
+
+#: E@definition
+msgctxt "E@definition"
+msgid "Condition is tested at the end of a repeated service execution.  The service is repeated only if the condition is true (DO service WHILE condition)."
+msgstr ""
+
+#: S
+msgctxt "S"
+msgid "entry"
+msgstr ""
+
+#: S@definition
+msgctxt "S@definition"
+msgid "Condition is tested once before the service is executed (IF condition THEN service)."
+msgstr ""
+
+#: T
+msgctxt "T"
+msgid "through"
+msgstr ""
+
+#: T@definition
+msgctxt "T@definition"
+msgid "Condition must be true throughout the execution and the service is interrupted (asynchronously) as soon as the condition turns false (asynchronous WHILE loop).  The service must be interruptible."
+msgstr ""
+
+#: X
+msgctxt "X"
+msgid "exit"
+msgstr ""
+
+#: X@definition
+msgctxt "X@definition"
+msgid "Condition is a loop checkpoint, i.e. it is a step of an activity plan and, if negative causes the containing loop to exit."
+msgstr ""

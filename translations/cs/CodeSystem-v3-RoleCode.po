@@ -1,0 +1,3958 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _AffiliationRoleType
+msgctxt "_AffiliationRoleType"
+msgid "AffiliationRoleType"
+msgstr ""
+
+#: _AffiliationRoleType@definition
+msgctxt "_AffiliationRoleType@definition"
+msgid "Concepts characterizing the type of association formed by player and scoper when there is a recognized Affiliate role by which the two parties are related.\r\n\n                        \n                           Examples: Business Partner, Business Associate, Colleague"
+msgstr ""
+
+#: _AgentRoleType
+msgctxt "_AgentRoleType"
+msgid "AgentRoleType"
+msgstr ""
+
+#: _AgentRoleType@definition
+msgctxt "_AgentRoleType@definition"
+msgid "Parties that may or should contribute or have contributed to an Act."
+msgstr ""
+
+#: AMENDER
+msgctxt "AMENDER"
+msgid "amender"
+msgstr ""
+
+#: AMENDER@definition
+msgctxt "AMENDER@definition"
+msgid "An entity which corrected, edited, or amended pre-existing information."
+msgstr ""
+
+#: CLASSIFIER
+msgctxt "CLASSIFIER"
+msgid "classifier"
+msgstr ""
+
+#: CLASSIFIER@definition
+msgctxt "CLASSIFIER@definition"
+msgid "An individual authorized to assign an original classification to information, including compilations of unclassified information, based on a determination that the information requires protection against unauthorized disclosure. The individual marks the information with immutable, computable, and human readable security labels in accordance with applicable security labeling policies.  The labeling policies provide instructions on whether and if so how the security labels may be later reclassified [i.e., upgraded, downgraded, used in derivative classification, or declassified] in a manner that preserves the overridden original classification binding and provenance."
+msgstr ""
+
+#: CONSENTER
+msgctxt "CONSENTER"
+msgid "consenter"
+msgstr ""
+
+#: CONSENTER@definition
+msgctxt "CONSENTER@definition"
+msgid "An entity or an entity's delegatee who is the grantee in an agreement such as a consent for services, advanced directive, or a privacy consent directive in accordance with jurisdictional, organizational, or patient policy."
+msgstr ""
+
+#: CONSWIT
+msgctxt "CONSWIT"
+msgid "consent witness"
+msgstr ""
+
+#: CONSWIT@definition
+msgctxt "CONSWIT@definition"
+msgid "An entity which has witnessed and attests to observing another entity being counseled about an agreement such as a consent for services, advanced directive, or a privacy consent directive."
+msgstr ""
+
+#: COPART
+msgctxt "COPART"
+msgid "co-participant"
+msgstr ""
+
+#: COPART@definition
+msgctxt "COPART@definition"
+msgid "An entity which participates in the generation of and attest to veracity of content, but is not an author or coauthor. For example a surgeon who is required by institutional, regulatory, or legal rules to sign an operative report, but who was not involved in the authorship of that report."
+msgstr ""
+
+#: DECLASSIFIER
+msgctxt "DECLASSIFIER"
+msgid "declassifier"
+msgstr ""
+
+#: DECLASSIFIER@definition
+msgctxt "DECLASSIFIER@definition"
+msgid "An individual which is authorized to declassify information based on a determination that the information no longer requires protection against unauthorized disclosure.  The individual marks the information being declassified using computable and human readable security labels indicating that this is copy of previously classified information is unclassified in accordance with applicable security labeling policies.  The labeling policies provide instructions on whether and if so how the security labels may be later reclassified [i.e., upgraded or used in derivative classification] in a manner that preserves the overridden original classification binding and provenance."
+msgstr ""
+
+#: DELEGATEE
+msgctxt "DELEGATEE"
+msgid "delegatee"
+msgstr ""
+
+#: DELEGATEE@definition
+msgctxt "DELEGATEE@definition"
+msgid "A party to whom some right or authority is granted by a delegator."
+msgstr ""
+
+#: DELEGATOR
+msgctxt "DELEGATOR"
+msgid "delegator"
+msgstr ""
+
+#: DELEGATOR@definition
+msgctxt "DELEGATOR@definition"
+msgid "A party that grants all or some portion its right or authority to another party."
+msgstr ""
+
+#: DOWNGRDER
+msgctxt "DOWNGRDER"
+msgid "downgrader"
+msgstr ""
+
+#: DOWNGRDER@definition
+msgctxt "DOWNGRDER@definition"
+msgid "An individual authorized to lower the classification level of labeled content and provide rationale for doing so as directed by a classification guide."
+msgstr ""
+
+#: DRIVCLASSIFIER
+msgctxt "DRIVCLASSIFIER"
+msgid "derivative classifier"
+msgstr ""
+
+#: DRIVCLASSIFIER@definition
+msgctxt "DRIVCLASSIFIER@definition"
+msgid "An individual who is only authorized to classify reproduced, extracted, or summarized classified information, or compile classified and unclassified information by applying classification markings derived from source material or as directed by a classification guide."
+msgstr ""
+
+#: GRANTEE
+msgctxt "GRANTEE"
+msgid "grantee"
+msgstr ""
+
+#: GRANTEE@definition
+msgctxt "GRANTEE@definition"
+msgid "An entity which accepts certain rights or authority from a grantor."
+msgstr ""
+
+#: GRANTOR
+msgctxt "GRANTOR"
+msgid "grantor"
+msgstr ""
+
+#: GRANTOR@definition
+msgctxt "GRANTOR@definition"
+msgid "An entity which agrees to confer certain rights or authority to a grantee."
+msgstr ""
+
+#: INTPRTER
+msgctxt "INTPRTER"
+msgid "interpreter"
+msgstr ""
+
+#: INTPRTER@definition
+msgctxt "INTPRTER@definition"
+msgid "An entity which converts spoken or written language into the language of key participants in an event such as when a provider is obtaining a patient's consent to treatment or permission to disclose information."
+msgstr ""
+
+#: REVIEWER
+msgctxt "REVIEWER"
+msgid "reviewer"
+msgstr ""
+
+#: REVIEWER@definition
+msgctxt "REVIEWER@definition"
+msgid "An entity authorized to filter information according to approved criteria."
+msgstr ""
+
+#: VALIDATOR
+msgctxt "VALIDATOR"
+msgid "validator"
+msgstr ""
+
+#: VALIDATOR@definition
+msgctxt "VALIDATOR@definition"
+msgid "An entity authorized to validate information for inclusion in a record."
+msgstr ""
+
+#: _CoverageSponsorRoleType
+msgctxt "_CoverageSponsorRoleType"
+msgid "CoverageSponsorRoleType"
+msgstr ""
+
+#: _CoverageSponsorRoleType@definition
+msgctxt "_CoverageSponsorRoleType@definition"
+msgid "Description:Codes that indicate a specific type of sponsor.  Used when the sponsor's role is only either as a fully insured sponsor or only as a self-insured sponsor.  NOTE: Where a sponsor may be either, use the SponsorParticipationFunction.code (fully insured or self insured) to indicate the type of responsibility. (CO6-0057)"
+msgstr ""
+
+#: FULLINS
+msgctxt "FULLINS"
+msgid "Fully insured coverage sponsor"
+msgstr ""
+
+#: FULLINS@definition
+msgctxt "FULLINS@definition"
+msgid "Description:An employer or organization that contracts with an underwriter to assumes the financial risk and administrative responsibility for coverage of health services for covered parties."
+msgstr ""
+
+#: SELFINS
+msgctxt "SELFINS"
+msgid "Self insured coverage sponsor"
+msgstr ""
+
+#: SELFINS@definition
+msgctxt "SELFINS@definition"
+msgid "Description:An employer or organization that assumes the financial risk and administrative responsibility for coverage of health services for covered parties."
+msgstr ""
+
+#: _PayorRoleType
+msgctxt "_PayorRoleType"
+msgid "PayorRoleType"
+msgstr ""
+
+#: _PayorRoleType@definition
+msgctxt "_PayorRoleType@definition"
+msgid "Description:PayorRoleType for a particular type of policy or program benefit package or plan where more detail about the coverage administration role of the Payor is required.  The functions performed by a Payor qualified by a PayorRoleType may be specified by the PayorParticpationFunction value set.\r\n\n                        \n                           Examples:A Payor that is a TPA may administer a managed care plan without underwriting the risk."
+msgstr ""
+
+#: ENROLBKR
+msgctxt "ENROLBKR"
+msgid "Enrollment Broker"
+msgstr ""
+
+#: ENROLBKR@definition
+msgctxt "ENROLBKR@definition"
+msgid "Description:A payor that is responsible for functions related to the enrollment of covered parties."
+msgstr ""
+
+#: TPA
+msgctxt "TPA"
+msgid "Third party administrator"
+msgstr ""
+
+#: TPA@definition
+msgctxt "TPA@definition"
+msgid "Description:Third party administrator (TPA) is a payor organization that processes health care claims without carrying insurance risk. Third party administrators are prominent players in the managed care industry and have the expertise and capability to administer all or a portion of the claims process. They are normally contracted by a health insurer or self-insuring companies to administer services, including claims administration, premium collection, enrollment and other administrative activities.\r\n\n                        Self-insured employers often contract with third party administrator to handle their insurance functions. Insurance companies oftentimes outsource the claims, utilization review or membership functions to a TPA. Sometimes TPAs only manage provider networks, only claims or only utilization review.\r\n\n                        While some third-party administrators may operate as units of insurance companies, they are often independent. However, hospitals or provider organizations desiring to set up their own health plans will often outsource certain responsibilities to TPAs.  TPAs may perform one or several payor functions, specified by the PayorParticipationFunction value set, such as provider management, enrollment, utilization management, and fee for service claims adjudication management."
+msgstr ""
+
+#: UMO
+msgctxt "UMO"
+msgid "Utilization management organization"
+msgstr ""
+
+#: UMO@definition
+msgctxt "UMO@definition"
+msgid "Description:A payor that is responsible for review and case management of health services covered under a policy or program."
+msgstr ""
+
+#: RESPRSN
+msgctxt "RESPRSN"
+msgid "responsible party"
+msgstr ""
+
+#: RESPRSN@definition
+msgctxt "RESPRSN@definition"
+msgid "The role played by a party who has legal responsibility for another party."
+msgstr ""
+
+#: EXCEST
+msgctxt "EXCEST"
+msgid "executor of estate"
+msgstr ""
+
+#: EXCEST@definition
+msgctxt "EXCEST@definition"
+msgid "The role played by a person acting as the estate executor for a deceased subscriber or policyholder who was the responsible party"
+msgstr ""
+
+#: GUADLTM
+msgctxt "GUADLTM"
+msgid "guardian ad lidem"
+msgstr ""
+
+#: GUADLTM@definition
+msgctxt "GUADLTM@definition"
+msgid "The role played by a person appointed by the court to look out for the best interests of a minor child during the course of legal proceedings."
+msgstr ""
+
+#: GUARD
+msgctxt "GUARD"
+msgid "guardian"
+msgstr ""
+
+#: GUARD@definition
+msgctxt "GUARD@definition"
+msgid "The role played by a person or institution legally empowered with responsibility for the care of a ward."
+msgstr ""
+
+#: POWATT
+msgctxt "POWATT"
+msgid "power of attorney"
+msgstr ""
+
+#: POWATT@definition
+msgctxt "POWATT@definition"
+msgid "A relationship between two people in which one person authorizes another to act for him in a manner which is a legally binding upon the person giving such authority as if he or she personally were to do the acts."
+msgstr ""
+
+#: DPOWATT
+msgctxt "DPOWATT"
+msgid "durable power of attorney"
+msgstr ""
+
+#: DPOWATT@definition
+msgctxt "DPOWATT@definition"
+msgid "A relationship between two people in which one person authorizes another, usually a family member or relative, to act for him or her in a manner which is a legally binding upon the person giving such authority as if he or she personally were to do the acts that is often limited in the kinds of powers that can be assigned.  Unlike ordinary powers of attorney, durable powers can survive for long periods of time, and again, unlike standard powers of attorney, durable powers can continue after incompetency."
+msgstr ""
+
+#: HPOWATT
+msgctxt "HPOWATT"
+msgid "healthcare power of attorney"
+msgstr ""
+
+#: HPOWATT@definition
+msgctxt "HPOWATT@definition"
+msgid "A relationship between two people in which one person authorizes another to act for him or her in a manner which is a legally binding upon the person giving such authority as if he or she personally were to do the acts that continues (by its terms) to be effective even though the grantor has become mentally incompetent after signing the document."
+msgstr ""
+
+#: SPOWATT
+msgctxt "SPOWATT"
+msgid "special power of attorney"
+msgstr ""
+
+#: SPOWATT@definition
+msgctxt "SPOWATT@definition"
+msgid "A relationship between two people in which one person authorizes another to act for him or her in a manner which is a legally binding upon the person giving such authority as if he or she personally were to do the acts that is often limited in the kinds of powers that can be assigned."
+msgstr ""
+
+#: _AssignedRoleType
+msgctxt "_AssignedRoleType"
+msgid "AssignedRoleType"
+msgstr ""
+
+#: _AssignedRoleType@definition
+msgctxt "_AssignedRoleType@definition"
+msgid "AssignedRoleType"
+msgstr ""
+
+#: _AssignedNonPersonLivingSubjectRoleType
+msgctxt "_AssignedNonPersonLivingSubjectRoleType"
+msgid "AssignedNonPersonLivingSubjectRoleType"
+msgstr ""
+
+#: _AssignedNonPersonLivingSubjectRoleType@definition
+msgctxt "_AssignedNonPersonLivingSubjectRoleType@definition"
+msgid "Description:A role type that is used to further qualify a non-person subject playing a role where the role class attribute is set to RoleClass AssignedEntity"
+msgstr ""
+
+#: ASSIST
+msgctxt "ASSIST"
+msgid "Assistive non-person living subject"
+msgstr ""
+
+#: ASSIST@definition
+msgctxt "ASSIST@definition"
+msgid "Description:Dogs trained to assist the ill or physically challenged."
+msgstr ""
+
+#: BIOTH
+msgctxt "BIOTH"
+msgid "Biotherapeutic non-person living subject"
+msgstr ""
+
+#: BIOTH@definition
+msgctxt "BIOTH@definition"
+msgid "Description:Animals, including fish and insects, and microorganisms which may participate as assigned entities in biotherapies."
+msgstr ""
+
+#: ANTIBIOT
+msgctxt "ANTIBIOT"
+msgid "Antibiotic"
+msgstr ""
+
+#: ANTIBIOT@definition
+msgctxt "ANTIBIOT@definition"
+msgid "Description:Non-person living subject used as antibiotic.\r\n\n                        \n                           Examples:Bacteriophage, is a virus that infects bacteria."
+msgstr ""
+
+#: DEBR
+msgctxt "DEBR"
+msgid "Debridement"
+msgstr ""
+
+#: DEBR@definition
+msgctxt "DEBR@definition"
+msgid "Description:Maggots raised for biodebridement.\r\n\n                        \n                           Discussion: Maggot Debridement Therapy is the medical use of live maggots for cleaning non-healing wounds.\r\n\n                        \n                           Examples:Removal of burnt skin."
+msgstr ""
+
+#: CCO
+msgctxt "CCO"
+msgid "Clinical Companion"
+msgstr ""
+
+#: CCO@definition
+msgctxt "CCO@definition"
+msgid "Description:Companion animals, such as dogs, cats, and rabbits, which may be provided to patients to improve general mood, decrease depression and loneliness, and distract from stress-inducing concerns to improve quality of life."
+msgstr ""
+
+#: SEE
+msgctxt "SEE"
+msgid "Seeing"
+msgstr ""
+
+#: SEE@definition
+msgctxt "SEE@definition"
+msgid "Description:Dogs trained to assist persons who are seeing impaired or blind."
+msgstr ""
+
+#: SNIFF
+msgctxt "SNIFF"
+msgid "Sniffing"
+msgstr ""
+
+#: SNIFF@definition
+msgctxt "SNIFF@definition"
+msgid "Description:Dogs trained or having the ability to detect imminent seizures or cancers in humans, probably as a result of volatile chemical (odors) given off by the malignancy of the host."
+msgstr ""
+
+#: _CertifiedEntityType
+msgctxt "_CertifiedEntityType"
+msgid "CertifiedEntityType"
+msgstr ""
+
+#: _CertifiedEntityType@definition
+msgctxt "_CertifiedEntityType@definition"
+msgid "Defines types of certifications for all entities"
+msgstr ""
+
+#: _CitizenRoleType
+msgctxt "_CitizenRoleType"
+msgid "CitizenRoleType"
+msgstr ""
+
+#: _CitizenRoleType@definition
+msgctxt "_CitizenRoleType@definition"
+msgid "A role type used to qualify a person's legal status within a country or nation."
+msgstr ""
+
+#: CAS
+msgctxt "CAS"
+msgid "asylum seeker"
+msgstr ""
+
+#: CAS@definition
+msgctxt "CAS@definition"
+msgid "A person who has fled his or her home country to find a safe place elsewhere."
+msgstr ""
+
+#: CASM
+msgctxt "CASM"
+msgid "single minor asylum seeker"
+msgstr ""
+
+#: CASM@definition
+msgctxt "CASM@definition"
+msgid "A person who is someone of below legal age who has fled his or her home country, without his or her parents, to find a safe place elsewhere at time of categorization."
+msgstr ""
+
+#: CN
+msgctxt "CN"
+msgid "national"
+msgstr ""
+
+#: CN@definition
+msgctxt "CN@definition"
+msgid "A person who is legally recognized as a member of a nation or country, with associated rights and obligations."
+msgstr ""
+
+#: CNRP
+msgctxt "CNRP"
+msgid "non-country member without residence permit"
+msgstr ""
+
+#: CNRP@definition
+msgctxt "CNRP@definition"
+msgid "A foreigner who is present in a country (which is foreign to him/her) unlawfully or without the country's authorization (may be called an illegal alien)."
+msgstr ""
+
+#: CNRPM
+msgctxt "CNRPM"
+msgid "non-country member minor without residence permit"
+msgstr ""
+
+#: CNRPM@definition
+msgctxt "CNRPM@definition"
+msgid "A person who is below legal age present in a country, without his or her parents, (which is foreign to him/her) unlawfully or without the country's authorization."
+msgstr ""
+
+#: CPCA
+msgctxt "CPCA"
+msgid "permit card applicant"
+msgstr ""
+
+#: CPCA@definition
+msgctxt "CPCA@definition"
+msgid "A non-country member admitted to the territory of a nation or country as a non-resident for an explicit purpose."
+msgstr ""
+
+#: CRP
+msgctxt "CRP"
+msgid "non-country member with residence permit"
+msgstr ""
+
+#: CRP@definition
+msgctxt "CRP@definition"
+msgid "A foreigner who is a resident of the country but does not have citizenship."
+msgstr ""
+
+#: CRPM
+msgctxt "CRPM"
+msgid "non-country member minor with residence permit"
+msgstr ""
+
+#: CRPM@definition
+msgctxt "CRPM@definition"
+msgid "A person who is a resident below legal age of the country without his or her parents and does not have citizenship."
+msgstr ""
+
+#: _ContactRoleType
+msgctxt "_ContactRoleType"
+msgid "ContactRoleType"
+msgstr ""
+
+#: _ContactRoleType@definition
+msgctxt "_ContactRoleType@definition"
+msgid "Types of contact for Role code \"CON\""
+msgstr ""
+
+#: _AdministrativeContactRoleType
+msgctxt "_AdministrativeContactRoleType"
+msgid "AdministrativeContactRoleType"
+msgstr ""
+
+#: _AdministrativeContactRoleType@definition
+msgctxt "_AdministrativeContactRoleType@definition"
+msgid "A contact role used for business and/or administrative purposes."
+msgstr ""
+
+#: BILL
+msgctxt "BILL"
+msgid "Billing Contact"
+msgstr ""
+
+#: BILL@definition
+msgctxt "BILL@definition"
+msgid "A contact role used to identify a person within a Provider organization that can be contacted for billing purposes (e.g. about the content of the Invoice)."
+msgstr ""
+
+#: ORG
+msgctxt "ORG"
+msgid "organizational contact"
+msgstr ""
+
+#: ORG@definition
+msgctxt "ORG@definition"
+msgid "A contact for an organization for administrative purposes. Contact role specifies a person acting as a liason for the organization.\r\n\n                        Example: HR Department representative."
+msgstr ""
+
+#: PAYOR
+msgctxt "PAYOR"
+msgid "Payor Contact"
+msgstr ""
+
+#: PAYOR@definition
+msgctxt "PAYOR@definition"
+msgid "A contact role used to identify a person within a Payor organization to whom this communication is addressed."
+msgstr ""
+
+#: ECON
+msgctxt "ECON"
+msgid "emergency contact"
+msgstr ""
+
+#: ECON@definition
+msgctxt "ECON@definition"
+msgid "A contact designated for contact in emergent situations."
+msgstr ""
+
+#: NOK
+msgctxt "NOK"
+msgid "next of kin"
+msgstr ""
+
+#: NOK@definition
+msgctxt "NOK@definition"
+msgid "Played by an individual who is designated as the next of kin for another individual which scopes the role."
+msgstr ""
+
+#: _IdentifiedEntityType
+msgctxt "_IdentifiedEntityType"
+msgid "IdentifiedEntityType"
+msgstr ""
+
+#: _IdentifiedEntityType@definition
+msgctxt "_IdentifiedEntityType@definition"
+msgid "Definition: A code representing the type of identifier that has been assigned to the identified entity (IDENT).\r\n\n                        \n                           Examples: Example values include Social Insurance Number, Product Catalog ID, Product Model Number."
+msgstr ""
+
+#: _LocationIdentifiedEntityRoleCode
+msgctxt "_LocationIdentifiedEntityRoleCode"
+msgid "LocationIdentifiedEntityRoleCode"
+msgstr ""
+
+#: _LocationIdentifiedEntityRoleCode@definition
+msgctxt "_LocationIdentifiedEntityRoleCode@definition"
+msgid "Description:Describes types of identifiers other than the primary location registry identifier for a service delivery location.  Identifiers may be assigned by a local service delivery organization, a formal body capable of accrediting the location for the capability to provide specific services or the identifier may be assigned at a jurisdictional level."
+msgstr ""
+
+#: ACHFID
+msgctxt "ACHFID"
+msgid "accreditation location identifier"
+msgstr ""
+
+#: ACHFID@definition
+msgctxt "ACHFID@definition"
+msgid "Description:Identifier assigned to a  location by the organization responsible for accrediting the location."
+msgstr ""
+
+#: JURID
+msgctxt "JURID"
+msgid "jurisdiction location identifier"
+msgstr ""
+
+#: JURID@definition
+msgctxt "JURID@definition"
+msgid "Description:Identifier assigned to a location by a jurisdiction."
+msgstr ""
+
+#: LOCHFID
+msgctxt "LOCHFID"
+msgid "local location identifier"
+msgstr ""
+
+#: LOCHFID@definition
+msgctxt "LOCHFID@definition"
+msgid "Description:Identifier assigned to a  location by a local party (which could be the facility itself or organization overseeing a group of facilities)."
+msgstr ""
+
+#: _LivingSubjectProductionClass
+msgctxt "_LivingSubjectProductionClass"
+msgid "LivingSubjectProductionClass"
+msgstr ""
+
+#: _LivingSubjectProductionClass@definition
+msgctxt "_LivingSubjectProductionClass@definition"
+msgid "Code indicating the primary use for which a living subject is bred or grown"
+msgstr ""
+
+#: BF
+msgctxt "BF"
+msgid "Beef"
+msgstr ""
+
+#: BF@definition
+msgctxt "BF@definition"
+msgid "Cattle used for meat production"
+msgstr ""
+
+#: BL
+msgctxt "BL"
+msgid "Broiler"
+msgstr ""
+
+#: BL@definition
+msgctxt "BL@definition"
+msgid "Chickens raised for meat"
+msgstr ""
+
+#: BR
+msgctxt "BR"
+msgid "Breeder"
+msgstr ""
+
+#: BR@definition
+msgctxt "BR@definition"
+msgid "Breeding/genetic stock"
+msgstr ""
+
+#: CO
+msgctxt "CO"
+msgid "Companion"
+msgstr ""
+
+#: CO@definition
+msgctxt "CO@definition"
+msgid "Companion animals"
+msgstr ""
+
+#: DA
+msgctxt "DA"
+msgid "Dairy"
+msgstr ""
+
+#: DA@definition
+msgctxt "DA@definition"
+msgid "Milk production"
+msgstr ""
+
+#: DR
+msgctxt "DR"
+msgid "Draft"
+msgstr ""
+
+#: DR@definition
+msgctxt "DR@definition"
+msgid "Draft animals"
+msgstr ""
+
+#: DU
+msgctxt "DU"
+msgid "Dual"
+msgstr ""
+
+#: DU@definition
+msgctxt "DU@definition"
+msgid "Dual purpose.  Defined purposes based on species and breed"
+msgstr ""
+
+#: FI
+msgctxt "FI"
+msgid "Fiber"
+msgstr ""
+
+#: FI@definition
+msgctxt "FI@definition"
+msgid "Animals raised for their fur, hair or skins"
+msgstr ""
+
+#: LY
+msgctxt "LY"
+msgid "Layer"
+msgstr ""
+
+#: LY@definition
+msgctxt "LY@definition"
+msgid "Chickens raised for egg production"
+msgstr ""
+
+#: MT
+msgctxt "MT"
+msgid "Meat"
+msgstr ""
+
+#: MT@definition
+msgctxt "MT@definition"
+msgid "Animals raised for meat production"
+msgstr ""
+
+#: MU
+msgctxt "MU"
+msgid "Multiplier"
+msgstr ""
+
+#: MU@definition
+msgctxt "MU@definition"
+msgid "Poultry flocks used for chick/poult production"
+msgstr ""
+
+#: PL
+msgctxt "PL"
+msgid "Pleasure"
+msgstr ""
+
+#: PL@definition
+msgctxt "PL@definition"
+msgid "Animals rasied for recreation"
+msgstr ""
+
+#: RC
+msgctxt "RC"
+msgid "Racing"
+msgstr ""
+
+#: RC@definition
+msgctxt "RC@definition"
+msgid "Animals raised for racing perfomance"
+msgstr ""
+
+#: SH
+msgctxt "SH"
+msgid "Show"
+msgstr ""
+
+#: SH@definition
+msgctxt "SH@definition"
+msgid "Animals raised for shows"
+msgstr ""
+
+#: VL
+msgctxt "VL"
+msgid "Veal"
+msgstr ""
+
+#: VL@definition
+msgctxt "VL@definition"
+msgid "Cattle raised for veal meat production.  Implicit is the husbandry method."
+msgstr ""
+
+#: WL
+msgctxt "WL"
+msgid "Wool"
+msgstr ""
+
+#: WL@definition
+msgctxt "WL@definition"
+msgid "Sheep, goats and other mammals raised for their fiber"
+msgstr ""
+
+#: WO
+msgctxt "WO"
+msgid "Working"
+msgstr ""
+
+#: WO@definition
+msgctxt "WO@definition"
+msgid "Animals used to perform work"
+msgstr ""
+
+#: _MedicationGeneralizationRoleType
+msgctxt "_MedicationGeneralizationRoleType"
+msgid "MedicationGeneralizationRoleType"
+msgstr ""
+
+#: _MedicationGeneralizationRoleType@definition
+msgctxt "_MedicationGeneralizationRoleType@definition"
+msgid "Identifies the specific hierarchical relationship between the playing and scoping medications. \r\n\n                        \n                           Examples: Generic, Generic Formulation, Therapeutic Class, etc."
+msgstr ""
+
+#: DC
+msgctxt "DC"
+msgid "therapeutic class"
+msgstr ""
+
+#: DC@definition
+msgctxt "DC@definition"
+msgid "Description:A categorization of medicinal products by their therapeutic properties and/or main therapeutic use."
+msgstr ""
+
+#: GD
+msgctxt "GD"
+msgid "generic drug"
+msgstr ""
+
+#: GD@definition
+msgctxt "GD@definition"
+msgid "Relates a manufactured drug product to the non-proprietary (generic) representation of its ingredients independent of strength, and form.\r\n\n                        The scoping entity identifies a unique combination of medicine ingredients; sometimes referred to as \"ingredient set\"."
+msgstr ""
+
+#: GDF
+msgctxt "GDF"
+msgid "generic drug form"
+msgstr ""
+
+#: GDF@definition
+msgctxt "GDF@definition"
+msgid "Relates a manufactured drug product to the non-proprietary (generic) representation of its ingredients and dose form, independent of strength of the ingredients. The scoping entity identifies a unique combination of medicine ingredients in a specific dose form."
+msgstr ""
+
+#: GDS
+msgctxt "GDS"
+msgid "generic drug strength"
+msgstr ""
+
+#: GDS@definition
+msgctxt "GDS@definition"
+msgid "Relates a manufactured drug product to the non-proprietary (generic) representation of is ingredients with their strength.  The scoping entity identifies a unique combination of medicine ingredients with their strength."
+msgstr ""
+
+#: GDSF
+msgctxt "GDSF"
+msgid "generic drug strength form"
+msgstr ""
+
+#: GDSF@definition
+msgctxt "GDSF@definition"
+msgid "Relates a manufactured drug product to the non-proprietary (generic) representation of its ingredients with their strength in a specific dose form. The scoping entity identifies a unique combination of medicine ingredients with their strength in a single dose form."
+msgstr ""
+
+#: MGDSF
+msgctxt "MGDSF"
+msgid "manufactured drug strength form"
+msgstr ""
+
+#: MGDSF@definition
+msgctxt "MGDSF@definition"
+msgid "Relates a manufactured drug product to the non-proprietary (generic) representation of its ingredients with their strength in a specific dose form. The scoping entity identifies a unique combination of medicine ingredients with their strength in a single dose form."
+msgstr ""
+
+#: _MemberRoleType
+msgctxt "_MemberRoleType"
+msgid "MemberRoleType"
+msgstr ""
+
+#: _MemberRoleType@definition
+msgctxt "_MemberRoleType@definition"
+msgid "Types of membership for Role code \"MBR\""
+msgstr ""
+
+#: TRB
+msgctxt "TRB"
+msgid "Tribal Member"
+msgstr ""
+
+#: TRB@definition
+msgctxt "TRB@definition"
+msgid "A person who is a member of a tribe."
+msgstr ""
+
+#: _PersonalRelationshipRoleType
+msgctxt "_PersonalRelationshipRoleType"
+msgid "PersonalRelationshipRoleType"
+msgstr ""
+
+#: _PersonalRelationshipRoleType@definition
+msgctxt "_PersonalRelationshipRoleType@definition"
+msgid "PersonalRelationshipRoleType"
+msgstr ""
+
+#: FAMMEMB
+msgctxt "FAMMEMB"
+msgid "family member"
+msgstr ""
+
+#: FAMMEMB@definition
+msgctxt "FAMMEMB@definition"
+msgid "A relationship between two people characterizing their \"familial\" relationship"
+msgstr ""
+
+#: CHILD
+msgctxt "CHILD"
+msgid "child"
+msgstr ""
+
+#: CHILD@definition
+msgctxt "CHILD@definition"
+msgid "The player of the role is a child of the scoping entity."
+msgstr ""
+
+#: CHLDADOPT
+msgctxt "CHLDADOPT"
+msgid "adopted child"
+msgstr ""
+
+#: CHLDADOPT@definition
+msgctxt "CHLDADOPT@definition"
+msgid "The player of the role is a child taken into a family through legal means and raised by the scoping person (parent) as his or her own child."
+msgstr ""
+
+#: DAUADOPT
+msgctxt "DAUADOPT"
+msgid "adopted daughter"
+msgstr ""
+
+#: DAUADOPT@definition
+msgctxt "DAUADOPT@definition"
+msgid "The player of the role is a female child taken into a family through legal means and raised by the scoping person (parent) as his or her own child."
+msgstr ""
+
+#: SONADOPT
+msgctxt "SONADOPT"
+msgid "adopted son"
+msgstr ""
+
+#: SONADOPT@definition
+msgctxt "SONADOPT@definition"
+msgid "The player of the role is a male child taken into a family through legal means and raised by the scoping person (parent) as his or her own child."
+msgstr ""
+
+#: CHLDFOST
+msgctxt "CHLDFOST"
+msgid "foster child"
+msgstr ""
+
+#: CHLDFOST@definition
+msgctxt "CHLDFOST@definition"
+msgid "The player of the role is a child receiving parental care and nurture from the scoping person (parent) but not related to him or her through legal or blood ties."
+msgstr ""
+
+#: DAUFOST
+msgctxt "DAUFOST"
+msgid "foster daughter"
+msgstr ""
+
+#: DAUFOST@definition
+msgctxt "DAUFOST@definition"
+msgid "The player of the role is a female child receiving parental care and nurture from the scoping person (parent) but not related to him or her through legal or blood ties."
+msgstr ""
+
+#: SONFOST
+msgctxt "SONFOST"
+msgid "foster son"
+msgstr ""
+
+#: SONFOST@definition
+msgctxt "SONFOST@definition"
+msgid "The player of the role is a male child receiving parental care and nurture from the scoping person (parent) but not related to him or her through legal or blood ties."
+msgstr ""
+
+#: DAUC
+msgctxt "DAUC"
+msgid "daughter"
+msgstr ""
+
+#: DAUC@definition
+msgctxt "DAUC@definition"
+msgid "Description: The player of the role is a female child (of any type) of scoping entity (parent)"
+msgstr ""
+
+#: DAU
+msgctxt "DAU"
+msgid "natural daughter"
+msgstr ""
+
+#: DAU@definition
+msgctxt "DAU@definition"
+msgid "The player of the role is a female offspring of the scoping entity (parent)."
+msgstr ""
+
+#: STPDAU
+msgctxt "STPDAU"
+msgid "stepdaughter"
+msgstr ""
+
+#: STPDAU@definition
+msgctxt "STPDAU@definition"
+msgid "The player of the role is a daughter of the scoping person's spouse by a previous union."
+msgstr ""
+
+#: NCHILD
+msgctxt "NCHILD"
+msgid "natural child"
+msgstr ""
+
+#: NCHILD@definition
+msgctxt "NCHILD@definition"
+msgid "The player of the role is an offspring of the scoping entity as determined by birth."
+msgstr ""
+
+#: SON
+msgctxt "SON"
+msgid "natural son"
+msgstr ""
+
+#: SON@definition
+msgctxt "SON@definition"
+msgid "The player of the role is a male offspring of the scoping entity (parent)."
+msgstr ""
+
+#: SONC
+msgctxt "SONC"
+msgid "son"
+msgstr ""
+
+#: SONC@definition
+msgctxt "SONC@definition"
+msgid "Description: The player of the role is a male child (of any type) of scoping entity (parent)"
+msgstr ""
+
+#: STPSON
+msgctxt "STPSON"
+msgid "stepson"
+msgstr ""
+
+#: STPSON@definition
+msgctxt "STPSON@definition"
+msgid "The player of the role is a son of the scoping person's spouse by a previous union."
+msgstr ""
+
+#: STPCHLD
+msgctxt "STPCHLD"
+msgid "step child"
+msgstr ""
+
+#: STPCHLD@definition
+msgctxt "STPCHLD@definition"
+msgid "The player of the role is a child of the scoping person's spouse by a previous union."
+msgstr ""
+
+#: EXT
+msgctxt "EXT"
+msgid "extended family member"
+msgstr ""
+
+#: EXT@definition
+msgctxt "EXT@definition"
+msgid "Description: A family member not having an immediate genetic or legal relationship e.g. Aunt, cousin, great grandparent, grandchild, grandparent, niece, nephew or uncle."
+msgstr ""
+
+#: AUNT
+msgctxt "AUNT"
+msgid "aunt"
+msgstr ""
+
+#: AUNT@definition
+msgctxt "AUNT@definition"
+msgid "The player of the role is a sister of the scoping person's mother or father."
+msgstr ""
+
+#: MAUNT
+msgctxt "MAUNT"
+msgid "maternal aunt"
+msgstr ""
+
+#: MAUNT@definition
+msgctxt "MAUNT@definition"
+msgid "Description:The player of the role is a biological sister of the scoping person's biological mother."
+msgstr ""
+
+#: PAUNT
+msgctxt "PAUNT"
+msgid "paternal aunt"
+msgstr ""
+
+#: PAUNT@definition
+msgctxt "PAUNT@definition"
+msgid "Description:The player of the role is a biological sister of the scoping person's biological father."
+msgstr ""
+
+#: COUSN
+msgctxt "COUSN"
+msgid "cousin"
+msgstr ""
+
+#: COUSN@definition
+msgctxt "COUSN@definition"
+msgid "The player of the role is a relative of the scoping person descended from a common ancestor, such as a \tgrandparent, by two or more steps in a diverging line."
+msgstr ""
+
+#: MCOUSN
+msgctxt "MCOUSN"
+msgid "maternal cousin"
+msgstr ""
+
+#: MCOUSN@definition
+msgctxt "MCOUSN@definition"
+msgid "Description:The player of the role is a biological relative of the scoping person descended from a common ancestor on the player's mother's side, such as a grandparent, by two or more steps in a diverging line."
+msgstr ""
+
+#: PCOUSN
+msgctxt "PCOUSN"
+msgid "paternal cousin"
+msgstr ""
+
+#: PCOUSN@definition
+msgctxt "PCOUSN@definition"
+msgid "Description:The player of the role is a biological relative of the scoping person descended from a common ancestor on the player's father's side, such as a grandparent, by two or more steps in a diverging line."
+msgstr ""
+
+#: GGRPRN
+msgctxt "GGRPRN"
+msgid "great grandparent"
+msgstr ""
+
+#: GGRPRN@definition
+msgctxt "GGRPRN@definition"
+msgid "The player of the role is a parent of the scoping person's grandparent."
+msgstr ""
+
+#: GGRFTH
+msgctxt "GGRFTH"
+msgid "great grandfather"
+msgstr ""
+
+#: GGRFTH@definition
+msgctxt "GGRFTH@definition"
+msgid "The player of the role is the father of the scoping person's grandparent."
+msgstr ""
+
+#: MGGRFTH
+msgctxt "MGGRFTH"
+msgid "maternal great-grandfather"
+msgstr ""
+
+#: MGGRFTH@definition
+msgctxt "MGGRFTH@definition"
+msgid "Description:The player of the role is the biological father of the scoping person's biological mother's parent."
+msgstr ""
+
+#: PGGRFTH
+msgctxt "PGGRFTH"
+msgid "paternal great-grandfather"
+msgstr ""
+
+#: PGGRFTH@definition
+msgctxt "PGGRFTH@definition"
+msgid "Description:The player of the role is the biological father of the scoping person's biological father's parent."
+msgstr ""
+
+#: GGRMTH
+msgctxt "GGRMTH"
+msgid "great grandmother"
+msgstr ""
+
+#: GGRMTH@definition
+msgctxt "GGRMTH@definition"
+msgid "The player of the role is the mother of the scoping person's grandparent."
+msgstr ""
+
+#: MGGRMTH
+msgctxt "MGGRMTH"
+msgid "maternal great-grandmother"
+msgstr ""
+
+#: MGGRMTH@definition
+msgctxt "MGGRMTH@definition"
+msgid "Description:The player of the role is the biological mother of the scoping person's biological mother's parent."
+msgstr ""
+
+#: PGGRMTH
+msgctxt "PGGRMTH"
+msgid "paternal great-grandmother"
+msgstr ""
+
+#: PGGRMTH@definition
+msgctxt "PGGRMTH@definition"
+msgid "Description:The player of the role is the biological mother of the scoping person's biological father's parent."
+msgstr ""
+
+#: MGGRPRN
+msgctxt "MGGRPRN"
+msgid "maternal great-grandparent"
+msgstr ""
+
+#: MGGRPRN@definition
+msgctxt "MGGRPRN@definition"
+msgid "Description:The player of the role is a biological parent of the scoping person's biological mother's parent."
+msgstr ""
+
+#: PGGRPRN
+msgctxt "PGGRPRN"
+msgid "paternal great-grandparent"
+msgstr ""
+
+#: PGGRPRN@definition
+msgctxt "PGGRPRN@definition"
+msgid "Description:The player of the role is a biological parent of the scoping person's biological father's parent."
+msgstr ""
+
+#: GRNDCHILD
+msgctxt "GRNDCHILD"
+msgid "grandchild"
+msgstr ""
+
+#: GRNDCHILD@definition
+msgctxt "GRNDCHILD@definition"
+msgid "The player of the role is a child of the scoping person's son or daughter."
+msgstr ""
+
+#: GRNDDAU
+msgctxt "GRNDDAU"
+msgid "granddaughter"
+msgstr ""
+
+#: GRNDDAU@definition
+msgctxt "GRNDDAU@definition"
+msgid "The player of the role is a daughter of the scoping person's son or daughter."
+msgstr ""
+
+#: GRNDSON
+msgctxt "GRNDSON"
+msgid "grandson"
+msgstr ""
+
+#: GRNDSON@definition
+msgctxt "GRNDSON@definition"
+msgid "The player of the role is a son of the scoping person's son or daughter."
+msgstr ""
+
+#: GRPRN
+msgctxt "GRPRN"
+msgid "grandparent"
+msgstr ""
+
+#: GRPRN@definition
+msgctxt "GRPRN@definition"
+msgid "The player of the role is a parent of the scoping person's mother or father."
+msgstr ""
+
+#: GRFTH
+msgctxt "GRFTH"
+msgid "grandfather"
+msgstr ""
+
+#: GRFTH@definition
+msgctxt "GRFTH@definition"
+msgid "The player of the role is the father of the scoping person's mother or father."
+msgstr ""
+
+#: MGRFTH
+msgctxt "MGRFTH"
+msgid "maternal grandfather"
+msgstr ""
+
+#: MGRFTH@definition
+msgctxt "MGRFTH@definition"
+msgid "Description:The player of the role is the biological father of the scoping person's biological mother."
+msgstr ""
+
+#: PGRFTH
+msgctxt "PGRFTH"
+msgid "paternal grandfather"
+msgstr ""
+
+#: PGRFTH@definition
+msgctxt "PGRFTH@definition"
+msgid "Description:The player of the role is the biological father of the scoping person's biological father."
+msgstr ""
+
+#: GRMTH
+msgctxt "GRMTH"
+msgid "grandmother"
+msgstr ""
+
+#: GRMTH@definition
+msgctxt "GRMTH@definition"
+msgid "The player of the role is the mother of the scoping person's mother or father."
+msgstr ""
+
+#: MGRMTH
+msgctxt "MGRMTH"
+msgid "maternal grandmother"
+msgstr ""
+
+#: MGRMTH@definition
+msgctxt "MGRMTH@definition"
+msgid "Description:The player of the role is the biological mother of the scoping person's biological mother."
+msgstr ""
+
+#: PGRMTH
+msgctxt "PGRMTH"
+msgid "paternal grandmother"
+msgstr ""
+
+#: PGRMTH@definition
+msgctxt "PGRMTH@definition"
+msgid "Description:The player of the role is the biological mother of the scoping person's biological father."
+msgstr ""
+
+#: MGRPRN
+msgctxt "MGRPRN"
+msgid "maternal grandparent"
+msgstr ""
+
+#: MGRPRN@definition
+msgctxt "MGRPRN@definition"
+msgid "Description:The player of the role is the biological parent of the scoping person's biological mother."
+msgstr ""
+
+#: PGRPRN
+msgctxt "PGRPRN"
+msgid "paternal grandparent"
+msgstr ""
+
+#: PGRPRN@definition
+msgctxt "PGRPRN@definition"
+msgid "Description:The player of the role is the biological parent of the scoping person's biological father."
+msgstr ""
+
+#: INLAW
+msgctxt "INLAW"
+msgid "inlaw"
+msgstr ""
+
+#: INLAW@definition
+msgctxt "INLAW@definition"
+msgid "A relationship between an individual and a member of their spousal partner's immediate family."
+msgstr ""
+
+#: CHLDINLAW
+msgctxt "CHLDINLAW"
+msgid "child-in-law"
+msgstr ""
+
+#: CHLDINLAW@definition
+msgctxt "CHLDINLAW@definition"
+msgid "The player of the role is the spouse of scoping person's child."
+msgstr ""
+
+#: DAUINLAW
+msgctxt "DAUINLAW"
+msgid "daughter in-law"
+msgstr ""
+
+#: DAUINLAW@definition
+msgctxt "DAUINLAW@definition"
+msgid "The player of the role is the wife of scoping person's son."
+msgstr ""
+
+#: SONINLAW
+msgctxt "SONINLAW"
+msgid "son in-law"
+msgstr ""
+
+#: SONINLAW@definition
+msgctxt "SONINLAW@definition"
+msgid "The player of the role is the husband of scoping person's daughter."
+msgstr ""
+
+#: PRNINLAW
+msgctxt "PRNINLAW"
+msgid "parent in-law"
+msgstr ""
+
+#: PRNINLAW@definition
+msgctxt "PRNINLAW@definition"
+msgid "The player of the role is the parent of scoping person's husband or wife."
+msgstr ""
+
+#: FTHINLAW
+msgctxt "FTHINLAW"
+msgid "father-in-law"
+msgstr ""
+
+#: FTHINLAW@definition
+msgctxt "FTHINLAW@definition"
+msgid "The player of the role is the father of the scoping person's husband or wife."
+msgstr ""
+
+#: MTHINLAW
+msgctxt "MTHINLAW"
+msgid "mother-in-law"
+msgstr ""
+
+#: MTHINLAW@definition
+msgctxt "MTHINLAW@definition"
+msgid "The player of the role is the mother of the scoping person's husband or wife."
+msgstr ""
+
+#: SIBINLAW
+msgctxt "SIBINLAW"
+msgid "sibling in-law"
+msgstr ""
+
+#: SIBINLAW@definition
+msgctxt "SIBINLAW@definition"
+msgid "The player of the role is: (1) a sibling of the scoping person's spouse, or (2) the spouse of the scoping person's sibling, or (3) the spouse of a sibling of the scoping person's spouse."
+msgstr ""
+
+#: BROINLAW
+msgctxt "BROINLAW"
+msgid "brother-in-law"
+msgstr ""
+
+#: BROINLAW@definition
+msgctxt "BROINLAW@definition"
+msgid "The player of the role is: (1) a brother of the scoping person's spouse, or (2) the husband of the scoping person's sister, or (3) the husband of a sister of the scoping person's spouse."
+msgstr ""
+
+#: SISINLAW
+msgctxt "SISINLAW"
+msgid "sister-in-law"
+msgstr ""
+
+#: SISINLAW@definition
+msgctxt "SISINLAW@definition"
+msgid "The player of the role is: (1) a sister of the scoping person's spouse, or (2) the wife of the scoping person's brother, or (3) the wife of a brother of the scoping person's spouse."
+msgstr ""
+
+#: NIENEPH
+msgctxt "NIENEPH"
+msgid "niece/nephew"
+msgstr ""
+
+#: NIENEPH@definition
+msgctxt "NIENEPH@definition"
+msgid "The player of the role is a child of scoping person's brother or sister or of the brother or sister of the \tscoping person's spouse."
+msgstr ""
+
+#: NEPHEW
+msgctxt "NEPHEW"
+msgid "nephew"
+msgstr ""
+
+#: NEPHEW@definition
+msgctxt "NEPHEW@definition"
+msgid "The player of the role is a son of the scoping person's brother or sister or of the brother or sister of the \tscoping person's spouse."
+msgstr ""
+
+#: NIECE
+msgctxt "NIECE"
+msgid "niece"
+msgstr ""
+
+#: NIECE@definition
+msgctxt "NIECE@definition"
+msgid "The player of the role is a daughter of the scoping person's brother or sister or of the brother or sister of the \tscoping person's spouse."
+msgstr ""
+
+#: UNCLE
+msgctxt "UNCLE"
+msgid "uncle"
+msgstr ""
+
+#: UNCLE@definition
+msgctxt "UNCLE@definition"
+msgid "The player of the role is a brother of the scoping person's mother or father."
+msgstr ""
+
+#: MUNCLE
+msgctxt "MUNCLE"
+msgid "maternal uncle"
+msgstr ""
+
+#: MUNCLE@definition
+msgctxt "MUNCLE@definition"
+msgid "Description:The player of the role is a biological brother of the scoping person's biological mother."
+msgstr ""
+
+#: PUNCLE
+msgctxt "PUNCLE"
+msgid "paternal uncle"
+msgstr ""
+
+#: PUNCLE@definition
+msgctxt "PUNCLE@definition"
+msgid "Description:The player of the role is a biological brother of the scoping person's biological father."
+msgstr ""
+
+#: PRN
+msgctxt "PRN"
+msgid "parent"
+msgstr ""
+
+#: PRN@definition
+msgctxt "PRN@definition"
+msgid "The player of the role is one who begets, gives birth to, or nurtures and raises the scoping entity (child)."
+msgstr ""
+
+#: ADOPTP
+msgctxt "ADOPTP"
+msgid "adoptive parent"
+msgstr ""
+
+#: ADOPTP@definition
+msgctxt "ADOPTP@definition"
+msgid "The player of the role (parent) has taken the scoper (child) into their family through legal means and raises them as his or her own child."
+msgstr ""
+
+#: ADOPTF
+msgctxt "ADOPTF"
+msgid "adoptive father"
+msgstr ""
+
+#: ADOPTF@definition
+msgctxt "ADOPTF@definition"
+msgid "The player of the role (father) is a male who has taken the scoper (child) into their family through legal means and raises them as his own child."
+msgstr ""
+
+#: ADOPTM
+msgctxt "ADOPTM"
+msgid "adoptive mother"
+msgstr ""
+
+#: ADOPTM@definition
+msgctxt "ADOPTM@definition"
+msgid "The player of the role (father) is a female who has taken the scoper (child) into their family through legal means and raises them as her own child."
+msgstr ""
+
+#: FTH
+msgctxt "FTH"
+msgid "father"
+msgstr ""
+
+#: FTH@definition
+msgctxt "FTH@definition"
+msgid "The player of the role is a male who begets or raises or nurtures the scoping entity (child)."
+msgstr ""
+
+#: FTHFOST
+msgctxt "FTHFOST"
+msgid "foster father"
+msgstr ""
+
+#: FTHFOST@definition
+msgctxt "FTHFOST@definition"
+msgid "The player of the role (parent) who is a male state-certified caregiver responsible for the scoper (child) who has been placed in the parent's care. The placement of the child is usually arranged through the government or a social-service agency, and temporary.\r\n\n                        The state, via a jurisdiction recognized child protection agency, stands as in loco parentis to the child, making all legal decisions while the foster parent is responsible for the day-to-day care of the specified child."
+msgstr ""
+
+#: NFTH
+msgctxt "NFTH"
+msgid "natural father"
+msgstr ""
+
+#: NFTH@definition
+msgctxt "NFTH@definition"
+msgid "The player of the role is a male who begets the scoping entity (child)."
+msgstr ""
+
+#: NFTHF
+msgctxt "NFTHF"
+msgid "natural father of fetus"
+msgstr ""
+
+#: NFTHF@definition
+msgctxt "NFTHF@definition"
+msgid "Indicates the biologic male parent of a fetus."
+msgstr ""
+
+#: STPFTH
+msgctxt "STPFTH"
+msgid "stepfather"
+msgstr ""
+
+#: STPFTH@definition
+msgctxt "STPFTH@definition"
+msgid "The player of the role is the husband of scoping person's mother and not the scoping person's natural father."
+msgstr ""
+
+#: MTH
+msgctxt "MTH"
+msgid "mother"
+msgstr ""
+
+#: MTH@definition
+msgctxt "MTH@definition"
+msgid "The player of the role is a female who conceives, gives birth to, or raises and nurtures the scoping entity (child)."
+msgstr ""
+
+#: GESTM
+msgctxt "GESTM"
+msgid "gestational mother"
+msgstr ""
+
+#: GESTM@definition
+msgctxt "GESTM@definition"
+msgid "The player is a female whose womb carries the fetus of the scoper.  Generally used when the gestational mother and natural mother are not the same."
+msgstr ""
+
+#: MTHFOST
+msgctxt "MTHFOST"
+msgid "foster mother"
+msgstr ""
+
+#: MTHFOST@definition
+msgctxt "MTHFOST@definition"
+msgid "The player of the role (parent) who is a female state-certified caregiver responsible for the scoper (child) who has been placed in the parent's care. The placement of the child is usually arranged through the government or a social-service agency, and temporary.\r\n\n                        The state, via a jurisdiction recognized child protection agency, stands as in loco parentis to the child, making all legal decisions while the foster parent is responsible for the day-to-day care of the specified child."
+msgstr ""
+
+#: NMTH
+msgctxt "NMTH"
+msgid "natural mother"
+msgstr ""
+
+#: NMTH@definition
+msgctxt "NMTH@definition"
+msgid "The player of the role is a female who conceives or gives birth to the scoping entity (child)."
+msgstr ""
+
+#: NMTHF
+msgctxt "NMTHF"
+msgid "natural mother of fetus"
+msgstr ""
+
+#: NMTHF@definition
+msgctxt "NMTHF@definition"
+msgid "The player is the biologic female parent of the scoping fetus."
+msgstr ""
+
+#: STPMTH
+msgctxt "STPMTH"
+msgid "stepmother"
+msgstr ""
+
+#: STPMTH@definition
+msgctxt "STPMTH@definition"
+msgid "The player of the role is the wife of scoping person's father and not the scoping person's natural mother."
+msgstr ""
+
+#: NPRN
+msgctxt "NPRN"
+msgid "natural parent"
+msgstr ""
+
+#: NPRN@definition
+msgctxt "NPRN@definition"
+msgid "natural parent"
+msgstr ""
+
+#: PRNFOST
+msgctxt "PRNFOST"
+msgid "foster parent"
+msgstr ""
+
+#: PRNFOST@definition
+msgctxt "PRNFOST@definition"
+msgid "The player of the role (parent) who is a state-certified caregiver responsible for the scoper (child) who has been placed in the parent's care. The placement of the child is usually arranged through the government or a social-service agency, and temporary.\r\n\n                        The state, via a jurisdiction recognized child protection agency, stands as in loco parentis to the child, making all legal decisions while the foster parent is responsible for the day-to-day care of the specified child."
+msgstr ""
+
+#: STPPRN
+msgctxt "STPPRN"
+msgid "step parent"
+msgstr ""
+
+#: STPPRN@definition
+msgctxt "STPPRN@definition"
+msgid "The player of the role is the spouse of the scoping person's parent and not the scoping person's natural parent."
+msgstr ""
+
+#: SIB
+msgctxt "SIB"
+msgid "sibling"
+msgstr ""
+
+#: SIB@definition
+msgctxt "SIB@definition"
+msgid "The player of the role shares one or both parents in common with the scoping entity."
+msgstr ""
+
+#: BRO
+msgctxt "BRO"
+msgid "brother"
+msgstr ""
+
+#: BRO@definition
+msgctxt "BRO@definition"
+msgid "The player of the role is a male sharing one or both parents in common with the scoping entity."
+msgstr ""
+
+#: HBRO
+msgctxt "HBRO"
+msgid "half-brother"
+msgstr ""
+
+#: HBRO@definition
+msgctxt "HBRO@definition"
+msgid "The player of the role is a male related to the scoping entity by sharing only one biological parent."
+msgstr ""
+
+#: NBRO
+msgctxt "NBRO"
+msgid "natural brother"
+msgstr ""
+
+#: NBRO@definition
+msgctxt "NBRO@definition"
+msgid "The player of the role is a male having the same biological parents as the scoping entity."
+msgstr ""
+
+#: TWINBRO
+msgctxt "TWINBRO"
+msgid "twin brother"
+msgstr ""
+
+#: TWINBRO@definition
+msgctxt "TWINBRO@definition"
+msgid "The scoper was carried in the same womb as the male player and shares common biological parents."
+msgstr ""
+
+#: FTWINBRO
+msgctxt "FTWINBRO"
+msgid "fraternal twin brother"
+msgstr ""
+
+#: FTWINBRO@definition
+msgctxt "FTWINBRO@definition"
+msgid "The scoper was carried in the same womb as the male player and shares common biological parents but is the product of a distinct egg/sperm pair."
+msgstr ""
+
+#: ITWINBRO
+msgctxt "ITWINBRO"
+msgid "identical twin brother"
+msgstr ""
+
+#: ITWINBRO@definition
+msgctxt "ITWINBRO@definition"
+msgid "The male scoper is an offspring of the same egg-sperm pair as the male player."
+msgstr ""
+
+#: STPBRO
+msgctxt "STPBRO"
+msgid "stepbrother"
+msgstr ""
+
+#: STPBRO@definition
+msgctxt "STPBRO@definition"
+msgid "The player of the role is a son of the scoping person's stepparent."
+msgstr ""
+
+#: HSIB
+msgctxt "HSIB"
+msgid "half-sibling"
+msgstr ""
+
+#: HSIB@definition
+msgctxt "HSIB@definition"
+msgid "The player of the role is related to the scoping entity by sharing only one biological parent."
+msgstr ""
+
+#: HSIS
+msgctxt "HSIS"
+msgid "half-sister"
+msgstr ""
+
+#: HSIS@definition
+msgctxt "HSIS@definition"
+msgid "The player of the role is a female related to the scoping entity by sharing only one biological parent."
+msgstr ""
+
+#: NSIB
+msgctxt "NSIB"
+msgid "natural sibling"
+msgstr ""
+
+#: NSIB@definition
+msgctxt "NSIB@definition"
+msgid "The player of the role has both biological parents in common with the scoping entity."
+msgstr ""
+
+#: NSIS
+msgctxt "NSIS"
+msgid "natural sister"
+msgstr ""
+
+#: NSIS@definition
+msgctxt "NSIS@definition"
+msgid "The player of the role is a female having the same biological parents as the scoping entity."
+msgstr ""
+
+#: TWINSIS
+msgctxt "TWINSIS"
+msgid "twin sister"
+msgstr ""
+
+#: TWINSIS@definition
+msgctxt "TWINSIS@definition"
+msgid "The scoper was carried in the same womb as the female player and shares common biological parents."
+msgstr ""
+
+#: FTWINSIS
+msgctxt "FTWINSIS"
+msgid "fraternal twin sister"
+msgstr ""
+
+#: FTWINSIS@definition
+msgctxt "FTWINSIS@definition"
+msgid "The scoper was carried in the same womb as the female player and shares common biological parents but is the product of a distinct egg/sperm pair."
+msgstr ""
+
+#: ITWINSIS
+msgctxt "ITWINSIS"
+msgid "identical twin sister"
+msgstr ""
+
+#: ITWINSIS@definition
+msgctxt "ITWINSIS@definition"
+msgid "The female scoper is an offspring of the same egg-sperm pair as the female player."
+msgstr ""
+
+#: TWIN
+msgctxt "TWIN"
+msgid "twin"
+msgstr ""
+
+#: TWIN@definition
+msgctxt "TWIN@definition"
+msgid "The scoper and player were carried in the same womb and shared common biological parents."
+msgstr ""
+
+#: FTWIN
+msgctxt "FTWIN"
+msgid "fraternal twin"
+msgstr ""
+
+#: FTWIN@definition
+msgctxt "FTWIN@definition"
+msgid "The scoper and player were carried in the same womb and share common biological parents but are the product of distinct egg/sperm pairs."
+msgstr ""
+
+#: ITWIN
+msgctxt "ITWIN"
+msgid "identical twin"
+msgstr ""
+
+#: ITWIN@definition
+msgctxt "ITWIN@definition"
+msgid "The scoper and player are offspring of the same egg-sperm pair."
+msgstr ""
+
+#: SIS
+msgctxt "SIS"
+msgid "sister"
+msgstr ""
+
+#: SIS@definition
+msgctxt "SIS@definition"
+msgid "The player of the role is a female sharing one or both parents in common with the scoping entity."
+msgstr ""
+
+#: STPSIS
+msgctxt "STPSIS"
+msgid "stepsister"
+msgstr ""
+
+#: STPSIS@definition
+msgctxt "STPSIS@definition"
+msgid "The player of the role is a daughter of the scoping person's stepparent."
+msgstr ""
+
+#: STPSIB
+msgctxt "STPSIB"
+msgid "step sibling"
+msgstr ""
+
+#: STPSIB@definition
+msgctxt "STPSIB@definition"
+msgid "The player of the role is a child of the scoping person's stepparent."
+msgstr ""
+
+#: SIGOTHR
+msgctxt "SIGOTHR"
+msgid "significant other"
+msgstr ""
+
+#: SIGOTHR@definition
+msgctxt "SIGOTHR@definition"
+msgid "A person who is important to one's well being; especially a spouse or one in a similar relationship.  (The player is the one who is important)"
+msgstr ""
+
+#: DOMPART
+msgctxt "DOMPART"
+msgid "domestic partner"
+msgstr ""
+
+#: DOMPART@definition
+msgctxt "DOMPART@definition"
+msgid "The player of the role cohabits with the scoping person but is not the scoping person's spouse."
+msgstr ""
+
+#: FMRSPS
+msgctxt "FMRSPS"
+msgid "former spouse"
+msgstr ""
+
+#: FMRSPS@definition
+msgctxt "FMRSPS@definition"
+msgid "Player of the role was previously joined to the scoping person in marriage and this marriage is now dissolved and inactive.\r\n\n                        \n                           Usage Note: This is significant to indicate as some jurisdictions have different legal requirements for former spouse to access the patient's record, from a general friend."
+msgstr ""
+
+#: SPS
+msgctxt "SPS"
+msgid "spouse"
+msgstr ""
+
+#: SPS@definition
+msgctxt "SPS@definition"
+msgid "The player of the role is a marriage partner of the scoping person."
+msgstr ""
+
+#: HUSB
+msgctxt "HUSB"
+msgid "husband"
+msgstr ""
+
+#: HUSB@definition
+msgctxt "HUSB@definition"
+msgid "The player of the role is a man joined to a woman (scoping person) in marriage."
+msgstr ""
+
+#: WIFE
+msgctxt "WIFE"
+msgid "wife"
+msgstr ""
+
+#: WIFE@definition
+msgctxt "WIFE@definition"
+msgid "The player of the role is a woman joined to a man (scoping person) in marriage."
+msgstr ""
+
+#: FRND
+msgctxt "FRND"
+msgid "unrelated friend"
+msgstr ""
+
+#: FRND@definition
+msgctxt "FRND@definition"
+msgid "The player of the role is a person who is known, liked, and trusted by the scoping person."
+msgstr ""
+
+#: NBOR
+msgctxt "NBOR"
+msgid "neighbor"
+msgstr ""
+
+#: NBOR@definition
+msgctxt "NBOR@definition"
+msgid "The player of the role lives near or next to the \tscoping person."
+msgstr ""
+
+#: ONESELF
+msgctxt "ONESELF"
+msgid "self"
+msgstr ""
+
+#: ONESELF@definition
+msgctxt "ONESELF@definition"
+msgid "The relationship that a person has with his or her self."
+msgstr ""
+
+#: ROOM
+msgctxt "ROOM"
+msgid "Roommate"
+msgstr ""
+
+#: ROOM@definition
+msgctxt "ROOM@definition"
+msgid "One who shares living quarters with the subject."
+msgstr ""
+
+#: _PolicyOrProgramCoverageRoleType
+msgctxt "_PolicyOrProgramCoverageRoleType"
+msgid "PolicyOrProgramCoverageRoleType"
+msgstr ""
+
+#: _PolicyOrProgramCoverageRoleType@definition
+msgctxt "_PolicyOrProgramCoverageRoleType@definition"
+msgid "Description: A role recognized through the eligibility of an identified party for benefits covered under an insurance policy or a program based on meeting eligibility criteria.\r\n\n                        Eligibility as a covered party may be conditioned on the party meeting criteria to qualify for coverage under a policy or program, which may be mandated by law.  These criteria may be: \r\n\n                        \n                           \n                              The sole basis for coverage, e.g., being differently abled may qualify a person for disability coverage\r\n\n                           \n                           \n                              May more fully qualify a covered party role e.g, being differently abled may qualify an adult child as a dependent\r\n\n                           \n                           \n                              May impact the level of coverage for a covered party under a policy or program, e.g., being differently abled may qualify a program eligible for additional benefits.\r\n\n                           \n                        \n                        \n                           Discussion:  The Abstract Value Set \"CoverageRoleType\", which was developed for use in the Canadian realm \"pre-coordinate\" coverage roles with other roles that a covered party must play in order to be eligible for coverage, e.g., \"handicapped dependent\".   These role.codes may only be used with COVPTY to avoid overlapping concepts that would result from using them to specify the specializations of COVPTY, e.g., the role.class DEPEN should not be used with the role.code family dependent because that relationship has overlapping concepts due to the role.code precoodination and is conveyed in FICO with the personal relationship role that has a PART role link to the covered party role.  For the same reasons, the role.class DEPEN should not be used with the role.code HANDIC (handicapped dependent); the role.code DIFFABLE (differently abled) should be used instead.\r\n\n                        In summary, the coded concepts in the Abstract Value Set \"CoveredPartyRoleType\" can be \"post-coordinated\" with the \"RoleClassCoveredParty\" Abstract Value Set.  Decoupling these concepts is intended to support an expansive range of covered party concepts and their semantic comparability."
+msgstr ""
+
+#: _CoverageRoleType
+msgctxt "_CoverageRoleType"
+msgid "CoverageRoleType"
+msgstr ""
+
+#: _CoverageRoleType@definition
+msgctxt "_CoverageRoleType@definition"
+msgid "Role recognized through the issuance of insurance coverage to an identified covered party who has this relationship with the policy holder such as the policy holder themselves (self), spouse, child, etc"
+msgstr ""
+
+#: FAMDEP
+msgctxt "FAMDEP"
+msgid "family dependent"
+msgstr ""
+
+#: FAMDEP@definition
+msgctxt "FAMDEP@definition"
+msgid "The player of the role is dependent of the scoping entity."
+msgstr ""
+
+#: HANDIC
+msgctxt "HANDIC"
+msgid "handicapped dependent"
+msgstr ""
+
+#: HANDIC@definition
+msgctxt "HANDIC@definition"
+msgid "Covered party is a dependent of the policy holder with a physical or mental disability causing a disadvantage that makes independent achievement unusually difficult."
+msgstr ""
+
+#: INJ
+msgctxt "INJ"
+msgid "injured plaintiff"
+msgstr ""
+
+#: INJ@definition
+msgctxt "INJ@definition"
+msgid "Covered party is an injured party with a legal claim for compensation against a policy holder under an insurance policy."
+msgstr ""
+
+#: SELF
+msgctxt "SELF"
+msgid "self"
+msgstr ""
+
+#: SELF@definition
+msgctxt "SELF@definition"
+msgid "Covered party is the policy holder.  Also known as the subscriber."
+msgstr ""
+
+#: SPON
+msgctxt "SPON"
+msgid "sponsored dependent"
+msgstr ""
+
+#: SPON@definition
+msgctxt "SPON@definition"
+msgid "Covered party is an individual that the policy holder has assumed responsibility for, such as foster child or legal ward."
+msgstr ""
+
+#: STUD
+msgctxt "STUD"
+msgid "student"
+msgstr ""
+
+#: STUD@definition
+msgctxt "STUD@definition"
+msgid "Covered party to an insurance policy has coverage through full-time or part-time attendance at a recognized educational institution as defined by a particular insurance policy."
+msgstr ""
+
+#: FSTUD
+msgctxt "FSTUD"
+msgid "full-time student"
+msgstr ""
+
+#: FSTUD@definition
+msgctxt "FSTUD@definition"
+msgid "Covered party to an insurance policy has coverage through full-time attendance at a recognized educational institution as defined by a particular insurance policy."
+msgstr ""
+
+#: PSTUD
+msgctxt "PSTUD"
+msgid "part-time student"
+msgstr ""
+
+#: PSTUD@definition
+msgctxt "PSTUD@definition"
+msgid "Covered party to an insurance policy has coverage through part-time attendance at a recognized educational institution as defined by a particular insurance policy."
+msgstr ""
+
+#: ADOPT
+msgctxt "ADOPT"
+msgid "adopted child"
+msgstr ""
+
+#: ADOPT@definition
+msgctxt "ADOPT@definition"
+msgid "A child taken into one's family through legal means and raised as one's own child."
+msgstr ""
+
+#: GCHILD
+msgctxt "GCHILD"
+msgid "grandchild"
+msgstr ""
+
+#: GCHILD@definition
+msgctxt "GCHILD@definition"
+msgid "A child of one's son or daughter."
+msgstr ""
+
+#: GPARNT
+msgctxt "GPARNT"
+msgid "grandparent"
+msgstr ""
+
+#: GPARNT@definition
+msgctxt "GPARNT@definition"
+msgid "parent of a parent of the subject."
+msgstr ""
+
+#: NAT
+msgctxt "NAT"
+msgid "natural child"
+msgstr ""
+
+#: NAT@definition
+msgctxt "NAT@definition"
+msgid "A child as determined by birth."
+msgstr ""
+
+#: NIENE
+msgctxt "NIENE"
+msgid "niece/nephew"
+msgstr ""
+
+#: NIENE@definition
+msgctxt "NIENE@definition"
+msgid "A child of one's brother or sister or of the brother or sister of one's spouse."
+msgstr ""
+
+#: PARNT
+msgctxt "PARNT"
+msgid "parent"
+msgstr ""
+
+#: PARNT@definition
+msgctxt "PARNT@definition"
+msgid "One that begets or brings forth offspring or a person who brings up and cares for for another (Webster's Collegiate Dictionary)"
+msgstr ""
+
+#: SPSE
+msgctxt "SPSE"
+msgid "spouse"
+msgstr ""
+
+#: SPSE@definition
+msgctxt "SPSE@definition"
+msgid "A marriage partner; a husband or wife."
+msgstr ""
+
+#: STEP
+msgctxt "STEP"
+msgid "step child"
+msgstr ""
+
+#: STEP@definition
+msgctxt "STEP@definition"
+msgid "A child receiving parental care and nurture from a person who is related to them through marriage to their parent."
+msgstr ""
+
+#: _CoveredPartyRoleType
+msgctxt "_CoveredPartyRoleType"
+msgid "covered party role type"
+msgstr ""
+
+#: _CoveredPartyRoleType@definition
+msgctxt "_CoveredPartyRoleType@definition"
+msgid "A role recognized through the eligibility of an identified living subject for benefits covered under an insurance policy or a program.  Eligibility as a covered party may be conditioned on a relationship with (1) the policy holder such as the policy holder who is covered as an individual under a poliy or as a party sponsored for coverage by the policy holder.\r\n\n                        \n                           Example:An employee as a subscriber; or (2) on being scoped another covered party such as the subscriber, as in the case of a dependent. \r\n\n                        \n                           Discussion:  The Abstract Value Set \"CoverageRoleType\", which was developed for use in the Canadian realm \"pre-coordinate\" coverage roles with other roles that a covered party must play in order to be eligible for coverage, e.g., \"handicapped dependent\".  Other codes in the Abstract Value Set CoveredPartyRoleType domain can be \"post-coordinated\" with the EligiblePartyRoleType codes to denote comparable concepts.  Decoupling the concepts is intended to support a wider range of concepts and semantic comparability of coded concepts."
+msgstr ""
+
+#: _ClaimantCoveredPartyRoleType
+msgctxt "_ClaimantCoveredPartyRoleType"
+msgid "ClaimantCoveredPartyRoleType"
+msgstr ""
+
+#: _ClaimantCoveredPartyRoleType@definition
+msgctxt "_ClaimantCoveredPartyRoleType@definition"
+msgid "DescriptionA role recognized through the eligibility of a party play a claimant for benefits covered or provided under an insurance policy."
+msgstr ""
+
+#: CRIMEVIC
+msgctxt "CRIMEVIC"
+msgid "crime victim"
+msgstr ""
+
+#: CRIMEVIC@definition
+msgctxt "CRIMEVIC@definition"
+msgid "Description: A person playing the role of program eligible under a program based on allegations of being the victim of a crime.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is \"program eligible\" and the person's status as a crime victim meets jurisdictional or program criteria."
+msgstr ""
+
+#: INJWKR
+msgctxt "INJWKR"
+msgid "injured worker"
+msgstr ""
+
+#: INJWKR@definition
+msgctxt "INJWKR@definition"
+msgid "Description: A person playing the role of program eligible under a workers compensation program based on the filing of work-related injury claim.\r\n\n                        \n                           Discussion:  This CoveredPartyRoleType.code is used when the CoveredPartyRole class code is either \"program eligible\", a \"named insured\", and \"individual insured\",  or \"dependent\", and the person's status as differently abled or \"handicapped\" meets jurisdictional, policy, or program criteria."
+msgstr ""
+
+#: _DependentCoveredPartyRoleType
+msgctxt "_DependentCoveredPartyRoleType"
+msgid "DependentCoveredPartyRoleType"
+msgstr ""
+
+#: _DependentCoveredPartyRoleType@definition
+msgctxt "_DependentCoveredPartyRoleType@definition"
+msgid "Description: A role recognized through the eligibility of a party to play a dependent for benefits covered or provided under a health insurance policy because of an association with the subscriber that is recognized by the policy underwriter."
+msgstr ""
+
+#: COCBEN
+msgctxt "COCBEN"
+msgid "continuity of coverage beneficiary"
+msgstr ""
+
+#: COCBEN@definition
+msgctxt "COCBEN@definition"
+msgid "Description: A person playing the role of an individual insured with continuity of coverage under a policy which is being terminated based on loss of original status that was the basis for coverage.  Criteria for qualifying for continuity of coverage may be set by law.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\" or \"subscriber\" and the person's status as a continuity of coverage beneficiary meets jurisdictional or policy criteria."
+msgstr ""
+
+#: DIFFABL
+msgctxt "DIFFABL"
+msgid "differently abled"
+msgstr ""
+
+#: DIFFABL@definition
+msgctxt "DIFFABL@definition"
+msgid "Description: A person playing the role of program eligible under a program based on meeting criteria for health or functional limitation set by law or by the program.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\", \"named insured\", \"individual insured\", or \"dependent\", and the person's status as differently abled meets jurisdictional, policy, or program criteria."
+msgstr ""
+
+#: WARD
+msgctxt "WARD"
+msgid "ward"
+msgstr ""
+
+#: WARD@definition
+msgctxt "WARD@definition"
+msgid "Description: A person, who is a minor or is deemed incompetent, who plays the role of a program eligible where eligibility for coverage is based on meeting program eligibility criteria for status as a ward of a court or jurisdiction.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is a \"claimant\", \"program eligible\", a \"named insured\", an \"individual Insured\" or a \"dependent\", and the person's status as a ward meets program or policy criteria. In the case of a ward covered under a program providing financial or health benefits, a governmental agency may take temporary custody of a minor or incompetent for his/her protection and care, e.g., if the ward is suffering from neglect or abuse, or has been in trouble with the law."
+msgstr ""
+
+#: _IndividualInsuredPartyRoleType
+msgctxt "_IndividualInsuredPartyRoleType"
+msgid "IndividualInsuredPartyRoleType"
+msgstr ""
+
+#: _IndividualInsuredPartyRoleType@definition
+msgctxt "_IndividualInsuredPartyRoleType@definition"
+msgid "A role recognized through the eligibility of a party to play an individual insured for benefits covered or provided under an insurance policy where the party is also the policy holder."
+msgstr ""
+
+#: RETIREE
+msgctxt "RETIREE"
+msgid "retiree"
+msgstr ""
+
+#: RETIREE@definition
+msgctxt "RETIREE@definition"
+msgid "Description: A person playing the role of an individual insured under a policy based on meeting criteria for the employment status of retired set by law or the policy.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\" or \"subscriber\" and the person's status as a retiree meets jurisdictional or policy criteria."
+msgstr ""
+
+#: _ProgramEligiblePartyRoleType
+msgctxt "_ProgramEligiblePartyRoleType"
+msgid "ProgramEligiblePartyRoleType"
+msgstr ""
+
+#: _ProgramEligiblePartyRoleType@definition
+msgctxt "_ProgramEligiblePartyRoleType@definition"
+msgid "Description:A role recognized through the eligibility of a party to play a program eligible for benefits covered or provided under a program."
+msgstr ""
+
+#: INDIG
+msgctxt "INDIG"
+msgid "member of an indigenous people"
+msgstr ""
+
+#: INDIG@definition
+msgctxt "INDIG@definition"
+msgid "Description: A person playing the role of program eligible under a program based on aboriginal ancestry or as a member of an aboriginal community.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is \"program eligible\" and the person's status as a member of an indigenous people meets jurisdictional or program criteria."
+msgstr ""
+
+#: MIL
+msgctxt "MIL"
+msgid "military"
+msgstr ""
+
+#: MIL@definition
+msgctxt "MIL@definition"
+msgid "Definition: A person playing the role of program eligible under a program based on military status.\r\n\n                        \n                           Discussion:  This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\" or \"subscriber\" and the person's status as a member of the military meets jurisdictional or program criteria"
+msgstr ""
+
+#: ACTMIL
+msgctxt "ACTMIL"
+msgid "active duty military"
+msgstr ""
+
+#: ACTMIL@definition
+msgctxt "ACTMIL@definition"
+msgid "Description: A person playing the role of program eligible under a program based on active military status.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\" or \"subscriber\" and the persons status as active duty military meets jurisdictional or program criteria."
+msgstr ""
+
+#: RETMIL
+msgctxt "RETMIL"
+msgid "retired military"
+msgstr ""
+
+#: RETMIL@definition
+msgctxt "RETMIL@definition"
+msgid "Description: A person playing the role of program eligible under a program based on retired military status.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\" or \"subscriber\" and the persons status as retired military meets jurisdictional or program criteria."
+msgstr ""
+
+#: VET
+msgctxt "VET"
+msgid "veteran"
+msgstr ""
+
+#: VET@definition
+msgctxt "VET@definition"
+msgid "Description: A person playing the role of program eligible under a program based on status as a military veteran.\r\n\n                        \n                           Discussion: This CoveredPartyRoleType.code is typically used when the CoveredPartyRole class code is either \"program eligible\" or \"subscriber\" and the persons status as a veteran meets jurisdictional or program criteria."
+msgstr ""
+
+#: _SubscriberCoveredPartyRoleType
+msgctxt "_SubscriberCoveredPartyRoleType"
+msgid "SubscriberCoveredPartyRoleType"
+msgstr ""
+
+#: _SubscriberCoveredPartyRoleType@definition
+msgctxt "_SubscriberCoveredPartyRoleType@definition"
+msgid "Description: A role recognized through the eligibility of a party to play a subscriber for benefits covered or provided under a health insurance policy."
+msgstr ""
+
+#: _ResearchSubjectRoleBasis
+msgctxt "_ResearchSubjectRoleBasis"
+msgid "ResearchSubjectRoleBasis"
+msgstr ""
+
+#: _ResearchSubjectRoleBasis@definition
+msgctxt "_ResearchSubjectRoleBasis@definition"
+msgid "Specifies the administrative functionality within a formal experimental design for which the ResearchSubject role was established.  Examples: screening - role is used for pre-enrollment evaluation portion of the design; enrolled - role is used for subjects admitted to the active treatment portion of the design."
+msgstr ""
+
+#: ERL
+msgctxt "ERL"
+msgid "enrollment"
+msgstr ""
+
+#: ERL@definition
+msgctxt "ERL@definition"
+msgid "Definition:The specific role being played by a research subject participating in the active treatment or primary data collection portion of a research study."
+msgstr ""
+
+#: SCN
+msgctxt "SCN"
+msgid "screening"
+msgstr ""
+
+#: SCN@definition
+msgctxt "SCN@definition"
+msgid "Definition:The specific role being played by a research subject participating in the pre-enrollment evaluation portion of  a research study."
+msgstr ""
+
+#: _ServiceDeliveryLocationRoleType
+msgctxt "_ServiceDeliveryLocationRoleType"
+msgid "ServiceDeliveryLocationRoleType"
+msgstr ""
+
+#: _ServiceDeliveryLocationRoleType@definition
+msgctxt "_ServiceDeliveryLocationRoleType@definition"
+msgid "A role of a place that further classifies the setting (e.g., accident site, road side, work site, community location) in which services are delivered."
+msgstr ""
+
+#: _DedicatedServiceDeliveryLocationRoleType
+msgctxt "_DedicatedServiceDeliveryLocationRoleType"
+msgid "DedicatedServiceDeliveryLocationRoleType"
+msgstr ""
+
+#: _DedicatedServiceDeliveryLocationRoleType@definition
+msgctxt "_DedicatedServiceDeliveryLocationRoleType@definition"
+msgid "A role of a place that further classifies a setting that is intended to house the provision of services."
+msgstr ""
+
+#: _DedicatedClinicalLocationRoleType
+msgctxt "_DedicatedClinicalLocationRoleType"
+msgid "DedicatedClinicalLocationRoleType"
+msgstr ""
+
+#: _DedicatedClinicalLocationRoleType@definition
+msgctxt "_DedicatedClinicalLocationRoleType@definition"
+msgid "A role of a place that further classifies the clinical setting (e.g., cardiology clinic, primary care clinic, rehabilitation hospital, skilled nursing facility) in which care is delivered during an encounter."
+msgstr ""
+
+#: DX
+msgctxt "DX"
+msgid "Diagnostics or therapeutics unit"
+msgstr ""
+
+#: DX@definition
+msgctxt "DX@definition"
+msgid "A practice setting where diagnostic procedures or therapeutic interventions are performed"
+msgstr ""
+
+#: CVDX
+msgctxt "CVDX"
+msgid "Cardiovascular diagnostics or therapeutics unit"
+msgstr ""
+
+#: CVDX@definition
+msgctxt "CVDX@definition"
+msgid "A practice setting where cardiovascular diagnostic procedures or therapeutic interventions are performed (e.g., cardiac catheterization lab, echocardiography suite)"
+msgstr ""
+
+#: CATH
+msgctxt "CATH"
+msgid "Cardiac catheterization lab"
+msgstr ""
+
+#: CATH@definition
+msgctxt "CATH@definition"
+msgid "Cardiac catheterization lab"
+msgstr ""
+
+#: ECHO
+msgctxt "ECHO"
+msgid "Echocardiography lab"
+msgstr ""
+
+#: ECHO@definition
+msgctxt "ECHO@definition"
+msgid "Echocardiography lab"
+msgstr ""
+
+#: GIDX
+msgctxt "GIDX"
+msgid "Gastroenterology diagnostics or therapeutics lab"
+msgstr ""
+
+#: GIDX@definition
+msgctxt "GIDX@definition"
+msgid "A practice setting where GI procedures (such as endoscopies) are performed"
+msgstr ""
+
+#: ENDOS
+msgctxt "ENDOS"
+msgid "Endoscopy lab"
+msgstr ""
+
+#: ENDOS@definition
+msgctxt "ENDOS@definition"
+msgid "(X12N 261QD0000N)"
+msgstr ""
+
+#: RADDX
+msgctxt "RADDX"
+msgid "Radiology diagnostics or therapeutics unit"
+msgstr ""
+
+#: RADDX@definition
+msgctxt "RADDX@definition"
+msgid "A practice setting where radiology services (diagnostic or therapeutic) are provided            (X12N 261QR0200N)"
+msgstr ""
+
+#: RADO
+msgctxt "RADO"
+msgid "Radiation oncology unit"
+msgstr ""
+
+#: RADO@definition
+msgctxt "RADO@definition"
+msgid "(X12N 261QX0203N)"
+msgstr ""
+
+#: RNEU
+msgctxt "RNEU"
+msgid "Neuroradiology unit"
+msgstr ""
+
+#: RNEU@definition
+msgctxt "RNEU@definition"
+msgid "Neuroradiology unit"
+msgstr ""
+
+#: HOSP
+msgctxt "HOSP"
+msgid "Hospital"
+msgstr ""
+
+#: HOSP@definition
+msgctxt "HOSP@definition"
+msgid "An acute care institution that provides medical, surgical, or psychiatric care and treatment for the sick or the injured."
+msgstr ""
+
+#: CHR
+msgctxt "CHR"
+msgid "Chronic Care Facility"
+msgstr ""
+
+#: CHR@definition
+msgctxt "CHR@definition"
+msgid "(1) A hospital including a physical plant and personnel that provides multidisciplinary diagnosis and treatment for diseases that have one or more of the following characteristics: is permanent; leaves residual disability; is caused by nonreversible pathological alteration; requires special training of the patient for rehabilitation; and/or may be expected to require a long period of supervision or care. In addition, patients require the safety, security, and shelter of these specialized inpatient or partial hospitalization settings. (2) A hospital that provides medical and skilled nursing services to patients with long-term illnesses who are not in an acute phase but who require an intensity of services not available in nursing homes"
+msgstr ""
+
+#: GACH
+msgctxt "GACH"
+msgid "Hospitals; General Acute Care Hospital"
+msgstr ""
+
+#: GACH@definition
+msgctxt "GACH@definition"
+msgid "(X12N 282N00000N)"
+msgstr ""
+
+#: MHSP
+msgctxt "MHSP"
+msgid "Military Hospital"
+msgstr ""
+
+#: MHSP@definition
+msgctxt "MHSP@definition"
+msgid "A health care facility operated by the Department of Defense or other military operation."
+msgstr ""
+
+#: PSYCHF
+msgctxt "PSYCHF"
+msgid "Psychatric Care Facility"
+msgstr ""
+
+#: PSYCHF@definition
+msgctxt "PSYCHF@definition"
+msgid "Healthcare facility that cares for patients with psychiatric illness(s)."
+msgstr ""
+
+#: RH
+msgctxt "RH"
+msgid "Rehabilitation hospital"
+msgstr ""
+
+#: RH@definition
+msgctxt "RH@definition"
+msgid "(X12N 283X00000N)"
+msgstr ""
+
+#: RHAT
+msgctxt "RHAT"
+msgid "addiction treatment center"
+msgstr ""
+
+#: RHAT@definition
+msgctxt "RHAT@definition"
+msgid "Description: A location that plays the role of delivering services which may include life training and/or social support to people with addictions."
+msgstr ""
+
+#: RHII
+msgctxt "RHII"
+msgid "intellectual impairment center"
+msgstr ""
+
+#: RHII@definition
+msgctxt "RHII@definition"
+msgid "Description: A location that plays the role of delivering services which may include adaptation, rehabilitation and social integration services for people with intellectual and/or pervasive development disorders such as autism or severe behaviour disorder."
+msgstr ""
+
+#: RHMAD
+msgctxt "RHMAD"
+msgid "parents with adjustment difficulties center"
+msgstr ""
+
+#: RHMAD@definition
+msgctxt "RHMAD@definition"
+msgid "Description: A location that plays the role of delivering services which may social support services for adolescents who are pregnant or have child and are experiencing adaptation issues/difficulties in their current or eventual parenting role."
+msgstr ""
+
+#: RHPI
+msgctxt "RHPI"
+msgid "physical impairment center"
+msgstr ""
+
+#: RHPI@definition
+msgctxt "RHPI@definition"
+msgid "Description: A location that plays the role of delivering services which may include adaptation, rehabilitation and social integration services for people with physical impairments."
+msgstr ""
+
+#: RHPIH
+msgctxt "RHPIH"
+msgid "physical impairment - hearing center"
+msgstr ""
+
+#: RHPIH@definition
+msgctxt "RHPIH@definition"
+msgid "Description: A location that plays the role of delivering services for people with hearing impairments."
+msgstr ""
+
+#: RHPIMS
+msgctxt "RHPIMS"
+msgid "physical impairment - motor skills center"
+msgstr ""
+
+#: RHPIMS@definition
+msgctxt "RHPIMS@definition"
+msgid "Description: A location that plays the role of delivering services for people with motor skill impairments."
+msgstr ""
+
+#: RHPIVS
+msgctxt "RHPIVS"
+msgid "physical impairment - visual skills center"
+msgstr ""
+
+#: RHPIVS@definition
+msgctxt "RHPIVS@definition"
+msgid "Description: A location that plays the role of delivering services for people with visual skill impairments."
+msgstr ""
+
+#: RHYAD
+msgctxt "RHYAD"
+msgid "youths with adjustment difficulties center"
+msgstr ""
+
+#: RHYAD@definition
+msgctxt "RHYAD@definition"
+msgid "Description: A location that plays the role of delivering services which may include life training and/or social support services for the adaption, rehabilitation and social integration of youths with adjustment difficulties."
+msgstr ""
+
+#: HU
+msgctxt "HU"
+msgid "Hospital unit"
+msgstr ""
+
+#: HU@definition
+msgctxt "HU@definition"
+msgid "Hospital unit"
+msgstr ""
+
+#: BMTU
+msgctxt "BMTU"
+msgid "Bone marrow transplant unit"
+msgstr ""
+
+#: BMTU@definition
+msgctxt "BMTU@definition"
+msgid "Bone marrow transplant unit"
+msgstr ""
+
+#: CCU
+msgctxt "CCU"
+msgid "Coronary care unit"
+msgstr ""
+
+#: CCU@definition
+msgctxt "CCU@definition"
+msgid "Coronary care unit"
+msgstr ""
+
+#: CHEST
+msgctxt "CHEST"
+msgid "Chest unit"
+msgstr ""
+
+#: CHEST@definition
+msgctxt "CHEST@definition"
+msgid "A specialty unit in hospital that focuses on chronic respirator patients and pulmonary failure"
+msgstr ""
+
+#: EPIL
+msgctxt "EPIL"
+msgid "Epilepsy unit"
+msgstr ""
+
+#: EPIL@definition
+msgctxt "EPIL@definition"
+msgid "Epilepsy unit"
+msgstr ""
+
+#: ER
+msgctxt "ER"
+msgid "Emergency room"
+msgstr ""
+
+#: ER@definition
+msgctxt "ER@definition"
+msgid "The section of a health care facility for providing rapid treatment to victims of sudden illness or trauma."
+msgstr ""
+
+#: ETU
+msgctxt "ETU"
+msgid "Emergency trauma unit"
+msgstr ""
+
+#: ETU@definition
+msgctxt "ETU@definition"
+msgid "Emergency trauma unit"
+msgstr ""
+
+#: HD
+msgctxt "HD"
+msgid "Hemodialysis unit"
+msgstr ""
+
+#: HD@definition
+msgctxt "HD@definition"
+msgid "Hemodialysis unit"
+msgstr ""
+
+#: HLAB
+msgctxt "HLAB"
+msgid "hospital laboratory"
+msgstr ""
+
+#: HLAB@definition
+msgctxt "HLAB@definition"
+msgid "Description: A location that plays the role of delivering services which may include tests done based on clinical specimens to get health information about a patient as pertaining to the diagnosis, treatment and prevention of disease.  Hospital laboratories may be further divided into specialized units such as Anatomic Pathology, Microbiology, and Biochemistry."
+msgstr ""
+
+#: INLAB
+msgctxt "INLAB"
+msgid "inpatient laboratory"
+msgstr ""
+
+#: INLAB@definition
+msgctxt "INLAB@definition"
+msgid "Description: A location that plays the role of delivering services which may include tests are done on clinical specimens to get health information about a patient pertaining to the diagnosis, treatment, and prevention of disease for a hospital visit longer than one day."
+msgstr ""
+
+#: OUTLAB
+msgctxt "OUTLAB"
+msgid "outpatient laboratory"
+msgstr ""
+
+#: OUTLAB@definition
+msgctxt "OUTLAB@definition"
+msgid "Description: A location that plays the role of delivering services which may include tests are done on clinical specimens to get health information about a patient pertaining to the diagnosis, treatment, and prevention of disease for same day visits."
+msgstr ""
+
+#: HRAD
+msgctxt "HRAD"
+msgid "radiology unit"
+msgstr ""
+
+#: HRAD@definition
+msgctxt "HRAD@definition"
+msgid "Description: A location that plays the role of delivering services which may include the branch of medicine that uses ionizing and non-ionizing radiation to diagnose and treat diseases.  The radiology unit may be further divided into subspecialties such as Imaging, Cardiovascular, Thoracic, and Ultrasound."
+msgstr ""
+
+#: HUSCS
+msgctxt "HUSCS"
+msgid "specimen collection site"
+msgstr ""
+
+#: HUSCS@definition
+msgctxt "HUSCS@definition"
+msgid "Description: A location that plays the role of delivering services which may include collecting specimens and/or samples from patients for laboratory testing purposes, but does not perform any tests or analysis functions."
+msgstr ""
+
+#: ICU
+msgctxt "ICU"
+msgid "Intensive care unit"
+msgstr ""
+
+#: ICU@definition
+msgctxt "ICU@definition"
+msgid "Intensive care unit"
+msgstr ""
+
+#: PEDICU
+msgctxt "PEDICU"
+msgid "Pediatric intensive care unit"
+msgstr ""
+
+#: PEDICU@definition
+msgctxt "PEDICU@definition"
+msgid "Pediatric intensive care unit"
+msgstr ""
+
+#: PEDNICU
+msgctxt "PEDNICU"
+msgid "Pediatric neonatal intensive care unit"
+msgstr ""
+
+#: PEDNICU@definition
+msgctxt "PEDNICU@definition"
+msgid "Pediatric neonatal intensive care unit"
+msgstr ""
+
+#: INPHARM
+msgctxt "INPHARM"
+msgid "inpatient pharmacy"
+msgstr ""
+
+#: INPHARM@definition
+msgctxt "INPHARM@definition"
+msgid "Description: A location that plays the role of delivering services which may include providing judicious, safe, efficacious, appropriate and cost effective use of medicines for treatment of patients for visits longer than one day. The distinction between inpatient pharmacies and retail (or outpatient) pharmacies is that they are part of a patient's continuity of care while staying in the hospital."
+msgstr ""
+
+#: MBL
+msgctxt "MBL"
+msgid "medical laboratory"
+msgstr ""
+
+#: MBL@definition
+msgctxt "MBL@definition"
+msgid "Description: A location that plays the role of delivering services which include biochemistry, hematology, microbiology, immunochemistry, and toxicology."
+msgstr ""
+
+#: NCCS
+msgctxt "NCCS"
+msgid "Neurology critical care and stroke unit"
+msgstr ""
+
+#: NCCS@definition
+msgctxt "NCCS@definition"
+msgid "Neurology critical care and stroke unit"
+msgstr ""
+
+#: NS
+msgctxt "NS"
+msgid "Neurosurgery unit"
+msgstr ""
+
+#: NS@definition
+msgctxt "NS@definition"
+msgid "Neurosurgery unit"
+msgstr ""
+
+#: OUTPHARM
+msgctxt "OUTPHARM"
+msgid "outpatient pharmacy"
+msgstr ""
+
+#: OUTPHARM@definition
+msgctxt "OUTPHARM@definition"
+msgid "Description: A location that plays the role of delivering services which may include providing judicious, safe, efficacious, appropriate and cost effective use of medicines for treatment of patients for outpatient visits and may also be used for discharge prescriptions."
+msgstr ""
+
+#: PEDU
+msgctxt "PEDU"
+msgid "Pediatric unit"
+msgstr ""
+
+#: PEDU@definition
+msgctxt "PEDU@definition"
+msgid "Pediatric unit"
+msgstr ""
+
+#: PHU
+msgctxt "PHU"
+msgid "Psychiatric hospital unit"
+msgstr ""
+
+#: PHU@definition
+msgctxt "PHU@definition"
+msgid "(X12N 273R00000N)"
+msgstr ""
+
+#: RHU
+msgctxt "RHU"
+msgid "Rehabilitation hospital unit"
+msgstr ""
+
+#: RHU@definition
+msgctxt "RHU@definition"
+msgid "Rehabilitation hospital unit"
+msgstr ""
+
+#: SLEEP
+msgctxt "SLEEP"
+msgid "Sleep disorders unit"
+msgstr ""
+
+#: SLEEP@definition
+msgctxt "SLEEP@definition"
+msgid "(X12N 261QA1200N)"
+msgstr ""
+
+#: NCCF
+msgctxt "NCCF"
+msgid "Nursing or custodial care facility"
+msgstr ""
+
+#: NCCF@definition
+msgctxt "NCCF@definition"
+msgid "Nursing or custodial care facility"
+msgstr ""
+
+#: SNF
+msgctxt "SNF"
+msgid "Skilled nursing facility"
+msgstr ""
+
+#: SNF@definition
+msgctxt "SNF@definition"
+msgid "(X12N 314000000N)"
+msgstr ""
+
+#: OF
+msgctxt "OF"
+msgid "Outpatient facility"
+msgstr ""
+
+#: OF@definition
+msgctxt "OF@definition"
+msgid "Outpatient facility"
+msgstr ""
+
+#: ALL
+msgctxt "ALL"
+msgid "Allergy clinic"
+msgstr ""
+
+#: ALL@definition
+msgctxt "ALL@definition"
+msgid "Allergy clinic"
+msgstr ""
+
+#: AMPUT
+msgctxt "AMPUT"
+msgid "Amputee clinic"
+msgstr ""
+
+#: AMPUT@definition
+msgctxt "AMPUT@definition"
+msgid "Amputee clinic"
+msgstr ""
+
+#: BMTC
+msgctxt "BMTC"
+msgid "Bone marrow transplant clinic"
+msgstr ""
+
+#: BMTC@definition
+msgctxt "BMTC@definition"
+msgid "Bone marrow transplant clinic"
+msgstr ""
+
+#: BREAST
+msgctxt "BREAST"
+msgid "Breast clinic"
+msgstr ""
+
+#: BREAST@definition
+msgctxt "BREAST@definition"
+msgid "Breast clinic"
+msgstr ""
+
+#: CANC
+msgctxt "CANC"
+msgid "Child and adolescent neurology clinic"
+msgstr ""
+
+#: CANC@definition
+msgctxt "CANC@definition"
+msgid "Child and adolescent neurology clinic"
+msgstr ""
+
+#: CAPC
+msgctxt "CAPC"
+msgid "Child and adolescent psychiatry clinic"
+msgstr ""
+
+#: CAPC@definition
+msgctxt "CAPC@definition"
+msgid "Child and adolescent psychiatry clinic"
+msgstr ""
+
+#: CARD
+msgctxt "CARD"
+msgid "Ambulatory Health Care Facilities; Clinic/Center; Rehabilitation: Cardiac Facilities"
+msgstr ""
+
+#: CARD@definition
+msgctxt "CARD@definition"
+msgid "Ambulatory Health Care Facilities; Clinic/Center; Rehabilitation: Cardiac Facilities"
+msgstr ""
+
+#: PEDCARD
+msgctxt "PEDCARD"
+msgid "Pediatric cardiology clinic"
+msgstr ""
+
+#: PEDCARD@definition
+msgctxt "PEDCARD@definition"
+msgid "Pediatric cardiology clinic"
+msgstr ""
+
+#: COAG
+msgctxt "COAG"
+msgid "Coagulation clinic"
+msgstr ""
+
+#: COAG@definition
+msgctxt "COAG@definition"
+msgid "Coagulation clinic"
+msgstr ""
+
+#: CRS
+msgctxt "CRS"
+msgid "Colon and rectal surgery clinic"
+msgstr ""
+
+#: CRS@definition
+msgctxt "CRS@definition"
+msgid "Colon and rectal surgery clinic"
+msgstr ""
+
+#: DERM
+msgctxt "DERM"
+msgid "Dermatology clinic"
+msgstr ""
+
+#: DERM@definition
+msgctxt "DERM@definition"
+msgid "Dermatology clinic"
+msgstr ""
+
+#: ENDO
+msgctxt "ENDO"
+msgid "Endocrinology clinic"
+msgstr ""
+
+#: ENDO@definition
+msgctxt "ENDO@definition"
+msgid "Endocrinology clinic"
+msgstr ""
+
+#: PEDE
+msgctxt "PEDE"
+msgid "Pediatric endocrinology clinic"
+msgstr ""
+
+#: PEDE@definition
+msgctxt "PEDE@definition"
+msgid "Pediatric endocrinology clinic"
+msgstr ""
+
+#: ENT
+msgctxt "ENT"
+msgid "Otorhinolaryngology clinic"
+msgstr ""
+
+#: ENT@definition
+msgctxt "ENT@definition"
+msgid "Otorhinolaryngology clinic"
+msgstr ""
+
+#: FMC
+msgctxt "FMC"
+msgid "Family medicine clinic"
+msgstr ""
+
+#: FMC@definition
+msgctxt "FMC@definition"
+msgid "Family medicine clinic"
+msgstr ""
+
+#: GI
+msgctxt "GI"
+msgid "Gastroenterology clinic"
+msgstr ""
+
+#: GI@definition
+msgctxt "GI@definition"
+msgid "Gastroenterology clinic"
+msgstr ""
+
+#: PEDGI
+msgctxt "PEDGI"
+msgid "Pediatric gastroenterology clinic"
+msgstr ""
+
+#: PEDGI@definition
+msgctxt "PEDGI@definition"
+msgid "Pediatric gastroenterology clinic"
+msgstr ""
+
+#: GIM
+msgctxt "GIM"
+msgid "General internal medicine clinic"
+msgstr ""
+
+#: GIM@definition
+msgctxt "GIM@definition"
+msgid "General internal medicine clinic"
+msgstr ""
+
+#: GYN
+msgctxt "GYN"
+msgid "Gynecology clinic"
+msgstr ""
+
+#: GYN@definition
+msgctxt "GYN@definition"
+msgid "Gynecology clinic"
+msgstr ""
+
+#: HEM
+msgctxt "HEM"
+msgid "Hematology clinic"
+msgstr ""
+
+#: HEM@definition
+msgctxt "HEM@definition"
+msgid "Hematology clinic"
+msgstr ""
+
+#: PEDHEM
+msgctxt "PEDHEM"
+msgid "Pediatric hematology clinic"
+msgstr ""
+
+#: PEDHEM@definition
+msgctxt "PEDHEM@definition"
+msgid "Pediatric hematology clinic"
+msgstr ""
+
+#: HTN
+msgctxt "HTN"
+msgid "Hypertension clinic"
+msgstr ""
+
+#: HTN@definition
+msgctxt "HTN@definition"
+msgid "Hypertension clinic"
+msgstr ""
+
+#: IEC
+msgctxt "IEC"
+msgid "Impairment evaluation center"
+msgstr ""
+
+#: IEC@definition
+msgctxt "IEC@definition"
+msgid "Focuses on assessing disability"
+msgstr ""
+
+#: INFD
+msgctxt "INFD"
+msgid "Infectious disease clinic"
+msgstr ""
+
+#: INFD@definition
+msgctxt "INFD@definition"
+msgid "Infectious disease clinic"
+msgstr ""
+
+#: PEDID
+msgctxt "PEDID"
+msgid "Pediatric infectious disease clinic"
+msgstr ""
+
+#: PEDID@definition
+msgctxt "PEDID@definition"
+msgid "Pediatric infectious disease clinic"
+msgstr ""
+
+#: INV
+msgctxt "INV"
+msgid "Infertility clinic"
+msgstr ""
+
+#: INV@definition
+msgctxt "INV@definition"
+msgid "Infertility clinic"
+msgstr ""
+
+#: LYMPH
+msgctxt "LYMPH"
+msgid "Lympedema clinic"
+msgstr ""
+
+#: LYMPH@definition
+msgctxt "LYMPH@definition"
+msgid "Lympedema clinic"
+msgstr ""
+
+#: MGEN
+msgctxt "MGEN"
+msgid "Medical genetics clinic"
+msgstr ""
+
+#: MGEN@definition
+msgctxt "MGEN@definition"
+msgid "Medical genetics clinic"
+msgstr ""
+
+#: NEPH
+msgctxt "NEPH"
+msgid "Nephrology clinic"
+msgstr ""
+
+#: NEPH@definition
+msgctxt "NEPH@definition"
+msgid "Nephrology clinic"
+msgstr ""
+
+#: PEDNEPH
+msgctxt "PEDNEPH"
+msgid "Pediatric nephrology clinic"
+msgstr ""
+
+#: PEDNEPH@definition
+msgctxt "PEDNEPH@definition"
+msgid "Pediatric nephrology clinic"
+msgstr ""
+
+#: NEUR
+msgctxt "NEUR"
+msgid "Neurology clinic"
+msgstr ""
+
+#: NEUR@definition
+msgctxt "NEUR@definition"
+msgid "Neurology clinic"
+msgstr ""
+
+#: OB
+msgctxt "OB"
+msgid "Obstetrics clinic"
+msgstr ""
+
+#: OB@definition
+msgctxt "OB@definition"
+msgid "Obstetrics clinic"
+msgstr ""
+
+#: OMS
+msgctxt "OMS"
+msgid "Oral and maxillofacial surgery clinic"
+msgstr ""
+
+#: OMS@definition
+msgctxt "OMS@definition"
+msgid "Oral and maxillofacial surgery clinic"
+msgstr ""
+
+#: ONCL
+msgctxt "ONCL"
+msgid "Medical oncology clinic"
+msgstr ""
+
+#: ONCL@definition
+msgctxt "ONCL@definition"
+msgid "Medical oncology clinic"
+msgstr ""
+
+#: PEDHO
+msgctxt "PEDHO"
+msgid "Pediatric oncology clinic"
+msgstr ""
+
+#: PEDHO@definition
+msgctxt "PEDHO@definition"
+msgid "Pediatric oncology clinic"
+msgstr ""
+
+#: OPH
+msgctxt "OPH"
+msgid "Opthalmology clinic"
+msgstr ""
+
+#: OPH@definition
+msgctxt "OPH@definition"
+msgid "Opthalmology clinic"
+msgstr ""
+
+#: OPTC
+msgctxt "OPTC"
+msgid "optometry clinic"
+msgstr ""
+
+#: OPTC@definition
+msgctxt "OPTC@definition"
+msgid "Description: A location that plays the role of delivering services which may include examination, diagnosis, treatment, management, and prevention of diseases and disorders of the eye as well as prescribing and fitting appropriate corrective lenses (glasses or contact lenses) as needed.  Optometry clinics may also provide tests for visual field screening, measuring intra-ocular pressure and ophthalmoscopy, as and when required."
+msgstr ""
+
+#: ORTHO
+msgctxt "ORTHO"
+msgid "Orthopedics clinic"
+msgstr ""
+
+#: ORTHO@definition
+msgctxt "ORTHO@definition"
+msgid "Orthopedics clinic"
+msgstr ""
+
+#: HAND
+msgctxt "HAND"
+msgid "Hand clinic"
+msgstr ""
+
+#: HAND@definition
+msgctxt "HAND@definition"
+msgid "Hand clinic"
+msgstr ""
+
+#: PAINCL
+msgctxt "PAINCL"
+msgid "Pain clinic"
+msgstr ""
+
+#: PAINCL@definition
+msgctxt "PAINCL@definition"
+msgid "(X12N 261QP3300N)"
+msgstr ""
+
+#: PC
+msgctxt "PC"
+msgid "Primary care clinic"
+msgstr ""
+
+#: PC@definition
+msgctxt "PC@definition"
+msgid "(X12N 261QP2300N)"
+msgstr ""
+
+#: PEDC
+msgctxt "PEDC"
+msgid "Pediatrics clinic"
+msgstr ""
+
+#: PEDC@definition
+msgctxt "PEDC@definition"
+msgid "Pediatrics clinic"
+msgstr ""
+
+#: PEDRHEUM
+msgctxt "PEDRHEUM"
+msgid "Pediatric rheumatology clinic"
+msgstr ""
+
+#: PEDRHEUM@definition
+msgctxt "PEDRHEUM@definition"
+msgid "Pediatric rheumatology clinic"
+msgstr ""
+
+#: POD
+msgctxt "POD"
+msgid "Podiatry clinic"
+msgstr ""
+
+#: POD@definition
+msgctxt "POD@definition"
+msgid "(X12N 261QP1100N)"
+msgstr ""
+
+#: PREV
+msgctxt "PREV"
+msgid "Preventive medicine clinic"
+msgstr ""
+
+#: PREV@definition
+msgctxt "PREV@definition"
+msgid "Preventive medicine clinic"
+msgstr ""
+
+#: PROCTO
+msgctxt "PROCTO"
+msgid "Proctology clinic"
+msgstr ""
+
+#: PROCTO@definition
+msgctxt "PROCTO@definition"
+msgid "Proctology clinic"
+msgstr ""
+
+#: PROFF
+msgctxt "PROFF"
+msgid "Provider's Office"
+msgstr ""
+
+#: PROFF@definition
+msgctxt "PROFF@definition"
+msgid "Location where healthcare service was delivered, identified as the healthcare provider's practice office."
+msgstr ""
+
+#: PROS
+msgctxt "PROS"
+msgid "Prosthodontics clinic"
+msgstr ""
+
+#: PROS@definition
+msgctxt "PROS@definition"
+msgid "Prosthodontics clinic"
+msgstr ""
+
+#: PSI
+msgctxt "PSI"
+msgid "Psychology clinic"
+msgstr ""
+
+#: PSI@definition
+msgctxt "PSI@definition"
+msgid "Psychology clinic"
+msgstr ""
+
+#: PSY
+msgctxt "PSY"
+msgid "Psychiatry clinic"
+msgstr ""
+
+#: PSY@definition
+msgctxt "PSY@definition"
+msgid "Psychiatry clinic"
+msgstr ""
+
+#: RHEUM
+msgctxt "RHEUM"
+msgid "Rheumatology clinic"
+msgstr ""
+
+#: RHEUM@definition
+msgctxt "RHEUM@definition"
+msgid "Rheumatology clinic"
+msgstr ""
+
+#: SPMED
+msgctxt "SPMED"
+msgid "Sports medicine clinic"
+msgstr ""
+
+#: SPMED@definition
+msgctxt "SPMED@definition"
+msgid "Sports medicine clinic"
+msgstr ""
+
+#: SU
+msgctxt "SU"
+msgid "Surgery clinic"
+msgstr ""
+
+#: SU@definition
+msgctxt "SU@definition"
+msgid "Surgery clinic"
+msgstr ""
+
+#: PLS
+msgctxt "PLS"
+msgid "Plastic surgery clinic"
+msgstr ""
+
+#: PLS@definition
+msgctxt "PLS@definition"
+msgid "Plastic surgery clinic"
+msgstr ""
+
+#: URO
+msgctxt "URO"
+msgid "Urology clinic"
+msgstr ""
+
+#: URO@definition
+msgctxt "URO@definition"
+msgid "Urology clinic"
+msgstr ""
+
+#: TR
+msgctxt "TR"
+msgid "Transplant clinic"
+msgstr ""
+
+#: TR@definition
+msgctxt "TR@definition"
+msgid "Transplant clinic"
+msgstr ""
+
+#: TRAVEL
+msgctxt "TRAVEL"
+msgid "Travel and geographic medicine clinic"
+msgstr ""
+
+#: TRAVEL@definition
+msgctxt "TRAVEL@definition"
+msgid "Travel and geographic medicine clinic"
+msgstr ""
+
+#: WND
+msgctxt "WND"
+msgid "Wound clinic"
+msgstr ""
+
+#: WND@definition
+msgctxt "WND@definition"
+msgid "Wound clinic"
+msgstr ""
+
+#: RTF
+msgctxt "RTF"
+msgid "Residential treatment facility"
+msgstr ""
+
+#: RTF@definition
+msgctxt "RTF@definition"
+msgid "Residential treatment facility"
+msgstr ""
+
+#: PRC
+msgctxt "PRC"
+msgid "Pain rehabilitation center"
+msgstr ""
+
+#: PRC@definition
+msgctxt "PRC@definition"
+msgid "Pain rehabilitation center"
+msgstr ""
+
+#: SURF
+msgctxt "SURF"
+msgid "Substance use rehabilitation facility"
+msgstr ""
+
+#: SURF@definition
+msgctxt "SURF@definition"
+msgid "(X12N 324500000N)"
+msgstr ""
+
+#: _DedicatedNonClinicalLocationRoleType
+msgctxt "_DedicatedNonClinicalLocationRoleType"
+msgid "DedicatedNonClinicalLocationRoleType"
+msgstr ""
+
+#: _DedicatedNonClinicalLocationRoleType@definition
+msgctxt "_DedicatedNonClinicalLocationRoleType@definition"
+msgid "A role of a place that further classifies a setting that is intended to house the provision of non-clinical services."
+msgstr ""
+
+#: DADDR
+msgctxt "DADDR"
+msgid "Delivery Address"
+msgstr ""
+
+#: DADDR@definition
+msgctxt "DADDR@definition"
+msgid "Location address where medical supplies were transported to for use."
+msgstr ""
+
+#: MOBL
+msgctxt "MOBL"
+msgid "Mobile Unit"
+msgstr ""
+
+#: MOBL@definition
+msgctxt "MOBL@definition"
+msgid "Location (mobile) where healthcare service was delivered."
+msgstr ""
+
+#: AMB
+msgctxt "AMB"
+msgid "Ambulance"
+msgstr ""
+
+#: AMB@definition
+msgctxt "AMB@definition"
+msgid "Location (mobile) where healthcare service was delivered, identified specifically as an ambulance."
+msgstr ""
+
+#: PHARM
+msgctxt "PHARM"
+msgid "Pharmacy"
+msgstr ""
+
+#: PHARM@definition
+msgctxt "PHARM@definition"
+msgid "Location where healthcare service was delivered, identified as a pharmacy."
+msgstr ""
+
+#: _IncidentalServiceDeliveryLocationRoleType
+msgctxt "_IncidentalServiceDeliveryLocationRoleType"
+msgid "IncidentalServiceDeliveryLocationRoleType"
+msgstr ""
+
+#: _IncidentalServiceDeliveryLocationRoleType@definition
+msgctxt "_IncidentalServiceDeliveryLocationRoleType@definition"
+msgid "IncidentalServiceDeliveryLocationRoleType"
+msgstr ""
+
+#: ACC
+msgctxt "ACC"
+msgid "accident site"
+msgstr ""
+
+#: ACC@definition
+msgctxt "ACC@definition"
+msgid "Location of an accident where healthcare service was delivered, such as a roadside."
+msgstr ""
+
+#: COMM
+msgctxt "COMM"
+msgid "Community Location"
+msgstr ""
+
+#: COMM@definition
+msgctxt "COMM@definition"
+msgid "Community location where healthcare is delivered."
+msgstr ""
+
+#: CSC
+msgctxt "CSC"
+msgid "community service center"
+msgstr ""
+
+#: CSC@definition
+msgctxt "CSC@definition"
+msgid "Description: A location that plays the role of delivering services which may include providing front-line services to the population of a defined geographic area such as: healthcare services and social services, preventive or curative, rehabilitation or reintegration."
+msgstr ""
+
+#: PTRES
+msgctxt "PTRES"
+msgid "Patient's Residence"
+msgstr ""
+
+#: PTRES@definition
+msgctxt "PTRES@definition"
+msgid "location where healthcare was delivered which is the residence of the Patient."
+msgstr ""
+
+#: SCHOOL
+msgctxt "SCHOOL"
+msgid "school"
+msgstr ""
+
+#: SCHOOL@definition
+msgctxt "SCHOOL@definition"
+msgid "Location where healthcare service was delivered, identified as a school or educational facility."
+msgstr ""
+
+#: UPC
+msgctxt "UPC"
+msgid "underage protection center"
+msgstr ""
+
+#: UPC@definition
+msgctxt "UPC@definition"
+msgid "Description: A location that plays the role of delivering services which may include: social emergency services required for a young person as required under any jurisdictional youth laws, child placement, and family mediation in the defined geographical area the SDL is responsible for. It may provide expertise in a judiciary setting on child custody, adoption and biological history research."
+msgstr ""
+
+#: WORK
+msgctxt "WORK"
+msgid "work site"
+msgstr ""
+
+#: WORK@definition
+msgctxt "WORK@definition"
+msgid "Location where healthcare service was delivered, identified as a work place."
+msgstr ""
+
+#: _SpecimenRoleType
+msgctxt "_SpecimenRoleType"
+msgid "SpecimenRoleType"
+msgstr ""
+
+#: _SpecimenRoleType@definition
+msgctxt "_SpecimenRoleType@definition"
+msgid "SpecimenRoleType"
+msgstr ""
+
+#: C
+msgctxt "C"
+msgid "Calibrator"
+msgstr ""
+
+#: C@definition
+msgctxt "C@definition"
+msgid "A specimen used for initial calibration settings of an instrument"
+msgstr ""
+
+#: G
+msgctxt "G"
+msgid "Group"
+msgstr ""
+
+#: G@definition
+msgctxt "G@definition"
+msgid "A set of patient samples in which the individuals of the group may or may not be identified."
+msgstr ""
+
+#: L
+msgctxt "L"
+msgid "Pool"
+msgstr ""
+
+#: L@definition
+msgctxt "L@definition"
+msgid "Aliquots of individual specimens combined to form a single specimen representing all of the included individuals."
+msgstr ""
+
+#: P
+msgctxt "P"
+msgid "Patient"
+msgstr ""
+
+#: P@definition
+msgctxt "P@definition"
+msgid "A specimen that has been collected from a patient."
+msgstr ""
+
+#: Q
+msgctxt "Q"
+msgid "Quality Control"
+msgstr ""
+
+#: Q@definition
+msgctxt "Q@definition"
+msgid "A specimen specifically used to verify the sensitivity, specificity, accuracy or other perfomance parameter of a diagnostic test."
+msgstr ""
+
+#: B
+msgctxt "B"
+msgid "Blind"
+msgstr ""
+
+#: B@definition
+msgctxt "B@definition"
+msgid "Quality Control specimen submitted to the lab whose identity and composition is not known to the lab."
+msgstr ""
+
+#: E
+msgctxt "E"
+msgid "Electronic QC"
+msgstr ""
+
+#: E@definition
+msgctxt "E@definition"
+msgid "An electronically simulated QC specimen"
+msgstr ""
+
+#: F
+msgctxt "F"
+msgid "Filler Proficiency"
+msgstr ""
+
+#: F@definition
+msgctxt "F@definition"
+msgid "Specimen used for testing proficiency of an organization performing testing (how does this differ from O?)"
+msgstr ""
+
+#: O
+msgctxt "O"
+msgid "Operator Proficiency"
+msgstr ""
+
+#: O@definition
+msgctxt "O@definition"
+msgid "A specimen used for evaluation of operator proficiency (operator in what context?)"
+msgstr ""
+
+#: V
+msgctxt "V"
+msgid "Verifying"
+msgstr ""
+
+#: V@definition
+msgctxt "V@definition"
+msgid "A specimen used for periodic calibration checks of instruments"
+msgstr ""
+
+#: R
+msgctxt "R"
+msgid "Replicate"
+msgstr ""
+
+#: R@definition
+msgctxt "R@definition"
+msgid "A portion of an original patent sample that is tested at the same time as the original sample"
+msgstr ""
+
+#: CLAIM
+msgctxt "CLAIM"
+msgid "claimant"
+msgstr ""
+
+#: CLAIM@definition
+msgctxt "CLAIM@definition"
+msgid "A party that makes a claim for coverage under a policy."
+msgstr ""
+
+#: communityLaboratory
+msgctxt "communityLaboratory"
+msgid "Community Laboratory"
+msgstr ""
+
+#: communityLaboratory@definition
+msgctxt "communityLaboratory@definition"
+msgid "Community Laboratory"
+msgstr ""
+
+#: GT
+msgctxt "GT"
+msgid "Guarantor"
+msgstr ""
+
+#: GT@definition
+msgctxt "GT@definition"
+msgid "An individual or organization that makes or gives a promise, assurance, pledge to pay or has paid the healthcare service provider."
+msgstr ""
+
+#: homeHealth
+msgctxt "homeHealth"
+msgid "Home Health"
+msgstr ""
+
+#: homeHealth@definition
+msgctxt "homeHealth@definition"
+msgid "Home Health"
+msgstr ""
+
+#: laboratory
+msgctxt "laboratory"
+msgid "Laboratory"
+msgstr ""
+
+#: laboratory@definition
+msgctxt "laboratory@definition"
+msgid "Laboratory"
+msgstr ""
+
+#: pathologist
+msgctxt "pathologist"
+msgid "Pathologist"
+msgstr ""
+
+#: pathologist@definition
+msgctxt "pathologist@definition"
+msgid "Pathologist"
+msgstr ""
+
+#: PH
+msgctxt "PH"
+msgid "Policy Holder"
+msgstr ""
+
+#: PH@definition
+msgctxt "PH@definition"
+msgid "Policy holder for the insurance policy."
+msgstr ""
+
+#: phlebotomist
+msgctxt "phlebotomist"
+msgid "Phlebotomist"
+msgstr ""
+
+#: phlebotomist@definition
+msgctxt "phlebotomist@definition"
+msgid "Phlebotomist"
+msgstr ""
+
+#: PROG
+msgctxt "PROG"
+msgid "program eligible"
+msgstr ""
+
+#: PROG@definition
+msgctxt "PROG@definition"
+msgid "A party that meets the eligibility criteria for coverage under a program."
+msgstr ""
+
+#: PT
+msgctxt "PT"
+msgid "Patient"
+msgstr ""
+
+#: PT@definition
+msgctxt "PT@definition"
+msgid "The recipient for the service(s) and/or product(s) when they are not the covered party."
+msgstr ""
+
+#: subject
+msgctxt "subject"
+msgid "Self"
+msgstr ""
+
+#: subject@definition
+msgctxt "subject@definition"
+msgid "Self"
+msgstr ""
+
+#: thirdParty
+msgctxt "thirdParty"
+msgid "Third Party"
+msgstr ""
+
+#: thirdParty@definition
+msgctxt "thirdParty@definition"
+msgid "Third Party"
+msgstr ""
+
+#: DEPEN
+msgctxt "DEPEN"
+msgid "dependent"
+msgstr ""
+
+#: DEPEN@definition
+msgctxt "DEPEN@definition"
+msgid "A party covered under a policy based on association with a subscriber."
+msgstr ""
+
+#: FM
+msgctxt "FM"
+msgid "Family Member"
+msgstr ""
+
+#: FM@definition
+msgctxt "FM@definition"
+msgid "A member of the covered party's family. This could be the spouse, a parent, a grand parent, a sibling, etc."
+msgstr ""
+
+#: INDIV
+msgctxt "INDIV"
+msgid "individual"
+msgstr ""
+
+#: INDIV@definition
+msgctxt "INDIV@definition"
+msgid "A party covered under a policy as the policyholder."
+msgstr ""
+
+#: NAMED
+msgctxt "NAMED"
+msgid "named insured"
+msgstr ""
+
+#: NAMED@definition
+msgctxt "NAMED@definition"
+msgid "A party to an insurance policy to whom the insurer agrees to indemnify for losses, provides benefits for, or renders services."
+msgstr ""
+
+#: SUBSCR
+msgctxt "SUBSCR"
+msgid "subscriber"
+msgstr ""
+
+#: SUBSCR@definition
+msgctxt "SUBSCR@definition"
+msgid "A party covered under a policy based on association with a sponsor who is the policy holder, and whose association may provide for the eligibility of dependents for coverage"
+msgstr ""

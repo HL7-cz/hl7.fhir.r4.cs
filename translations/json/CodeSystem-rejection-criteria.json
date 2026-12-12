@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-rejection-criteria",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "hemolized",
+      "source" : "hemolized specimen",
+      "target" : ""
+    },
+    {
+      "id" : "hemolized@definition",
+      "source" : "blood specimen hemolized.",
+      "target" : ""
+    },
+    {
+      "id" : "insufficient",
+      "source" : "insufficient specimen volume",
+      "target" : ""
+    },
+    {
+      "id" : "insufficient@definition",
+      "source" : "insufficient quantity of specimen.",
+      "target" : ""
+    },
+    {
+      "id" : "broken",
+      "source" : "broken specimen container",
+      "target" : ""
+    },
+    {
+      "id" : "broken@definition",
+      "source" : "specimen container broken.",
+      "target" : ""
+    },
+    {
+      "id" : "clotted",
+      "source" : "specimen clotted",
+      "target" : ""
+    },
+    {
+      "id" : "clotted@definition",
+      "source" : "specimen clotted.",
+      "target" : ""
+    },
+    {
+      "id" : "wrong-temperature",
+      "source" : "specimen temperature inappropriate",
+      "target" : ""
+    },
+    {
+      "id" : "wrong-temperature@definition",
+      "source" : "specimen temperature inappropriate.",
+      "target" : ""
+    }]
+  }]
+}

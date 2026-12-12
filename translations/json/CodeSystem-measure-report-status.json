@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-measure-report-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "complete",
+      "source" : "Complete",
+      "target" : ""
+    },
+    {
+      "id" : "complete@definition",
+      "source" : "The report is complete and ready for use.",
+      "target" : ""
+    },
+    {
+      "id" : "pending",
+      "source" : "Pending",
+      "target" : ""
+    },
+    {
+      "id" : "pending@definition",
+      "source" : "The report is currently being generated.",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "An error occurred attempting to generate the report.",
+      "target" : ""
+    }]
+  }]
+}

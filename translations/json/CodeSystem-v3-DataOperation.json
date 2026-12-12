@@ -1,0 +1,337 @@
+{
+  "id" : "CodeSystem-v3-DataOperation",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "OPERATE",
+      "source" : "operate",
+      "target" : ""
+    },
+    {
+      "id" : "OPERATE@definition",
+      "original" : "Description:Act on an object or objects.",
+      "source" : "Act on an object or objects.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CREATE",
+      "source" : "create",
+      "target" : ""
+    },
+    {
+      "id" : "CREATE@definition",
+      "original" : "Description:Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DELETE",
+      "source" : "delete",
+      "target" : ""
+    },
+    {
+      "id" : "DELETE@definition",
+      "original" : "Description:Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "source" : "Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXECUTE",
+      "source" : "execute",
+      "target" : ""
+    },
+    {
+      "id" : "EXECUTE@definition",
+      "original" : "Description:Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "source" : "Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : "!!"
+    },
+    {
+      "id" : "READ",
+      "source" : "read",
+      "target" : ""
+    },
+    {
+      "id" : "READ@definition",
+      "original" : "Description:Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "source" : "Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UPDATE",
+      "source" : "revise",
+      "target" : ""
+    },
+    {
+      "id" : "UPDATE@definition",
+      "original" : "Definition:Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "source" : "Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : "!!"
+    },
+    {
+      "id" : "APPEND",
+      "source" : "append",
+      "target" : ""
+    },
+    {
+      "id" : "APPEND@definition",
+      "original" : "Description:Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "source" : "Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MODIFYSTATUS",
+      "source" : "modify status",
+      "target" : ""
+    },
+    {
+      "id" : "MODIFYSTATUS@definition",
+      "original" : "Description:Change the status of an object representing an Act.",
+      "source" : "Change the status of an object representing an Act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ABORT",
+      "source" : "abort",
+      "target" : ""
+    },
+    {
+      "id" : "ABORT@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"aborted\", i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"aborted\", i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ACTIVATE",
+      "source" : "activate",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIVATE@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"active\", i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"active\", i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CANCEL",
+      "source" : "cancel",
+      "target" : ""
+    },
+    {
+      "id" : "CANCEL@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"cancelled\", i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"cancelled\", i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COMPLETE",
+      "source" : "complete",
+      "target" : ""
+    },
+    {
+      "id" : "COMPLETE@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"completed\", i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"completed\", i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "HOLD",
+      "source" : "hold",
+      "target" : ""
+    },
+    {
+      "id" : "HOLD@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"held\", i.e., put aside an Act that is still in preparatory stages.  No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"held\", i.e., put aside an Act that is still in preparatory stages. No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "JUMP",
+      "source" : "jump",
+      "target" : ""
+    },
+    {
+      "id" : "JUMP@definition",
+      "original" : "Description:Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NULLIFY",
+      "source" : "nullify",
+      "target" : ""
+    },
+    {
+      "id" : "NULLIFY@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"nullified\", i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"nullified\", i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OBSOLETE",
+      "source" : "obsolete",
+      "target" : ""
+    },
+    {
+      "id" : "OBSOLETE@definition",
+      "original" : "Description:Change the status of an object representing an Act to \"obsolete\" when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act to \"obsolete\" when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DEPRECATE",
+      "source" : "deprecate",
+      "target" : null
+    },
+    {
+      "id" : "DEPRECATE@definition",
+      "source" : "Fundamental operation in HL7 Standards Governance that results only in the addition of deprecation information to an object already in existence without changing the status of the object.  Operation used internally in the maintenance and recordkeeping of HL7 terminology and standards artifacts.",
+      "target" : null
+    },
+    {
+      "id" : "REACTIVATE",
+      "source" : "reactivate",
+      "target" : ""
+    },
+    {
+      "id" : "REACTIVATE@definition",
+      "original" : "Description:Change the status of a formerly active object representing an Act to \"active\", i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of a formerly active object representing an Act to \"active\", i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RELEASE",
+      "source" : "release",
+      "target" : ""
+    },
+    {
+      "id" : "RELEASE@definition",
+      "original" : "Description:Change the status of an object representing an Act so it is no longer \"held\", i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of an object representing an Act so it is no longer \"held\", i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RESUME",
+      "source" : "resume",
+      "target" : ""
+    },
+    {
+      "id" : "RESUME@definition",
+      "original" : "Description:Change the status of a suspended object representing an Act to \"active\", i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "source" : "Change the status of a suspended object representing an Act to \"active\", i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUSPEND",
+      "source" : "suspend",
+      "target" : ""
+    },
+    {
+      "id" : "SUSPEND@definition",
+      "original" : "Definition:Change the status of an object representing an Act to suspended, i.e., so it is temporarily not in service.",
+      "source" : "Change the status of an object representing an Act to **suspended**, i.e., so it is temporarily not in service.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!OPERATE@definition",
+      "source" : "Description:Act on an object or objects.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CREATE@definition",
+      "source" : "Description:Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DELETE@definition",
+      "source" : "Description:Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXECUTE@definition",
+      "source" : "Description:Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : ""
+    },
+    {
+      "id" : "!!READ@definition",
+      "source" : "Description:Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UPDATE@definition",
+      "source" : "Definition:Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : ""
+    },
+    {
+      "id" : "!!APPEND@definition",
+      "source" : "Description:Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MODIFYSTATUS@definition",
+      "source" : "Description:Change the status of an object representing an Act.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ABORT@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"aborted\", i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTIVATE@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"active\", i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CANCEL@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"cancelled\", i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COMPLETE@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"completed\", i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!HOLD@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"held\", i.e., put aside an Act that is still in preparatory stages.  No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!JUMP@definition",
+      "source" : "Description:Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!NULLIFY@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"nullified\", i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OBSOLETE@definition",
+      "source" : "Description:Change the status of an object representing an Act to \"obsolete\" when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REACTIVATE@definition",
+      "source" : "Description:Change the status of a formerly active object representing an Act to \"active\", i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RELEASE@definition",
+      "source" : "Description:Change the status of an object representing an Act so it is no longer \"held\", i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RESUME@definition",
+      "source" : "Description:Change the status of a suspended object representing an Act to \"active\", i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUSPEND@definition",
+      "source" : "Definition:Change the status of an object representing an Act to suspended, i.e., so it is temporarily not in service.",
+      "target" : ""
+    }]
+  }]
+}

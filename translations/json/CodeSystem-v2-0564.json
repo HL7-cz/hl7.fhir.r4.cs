@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0564",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "EA",
+      "source" : "Edit/Adjudication Response",
+      "target" : ""
+    },
+    {
+      "id" : "EA@definition",
+      "source" : "Edit/Adjudication Response",
+      "target" : null
+    },
+    {
+      "id" : "IN",
+      "source" : "Information",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "source" : "Information",
+      "target" : null
+    },
+    {
+      "id" : "PA",
+      "source" : "Provider Adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "PA@definition",
+      "source" : "Provider Adjustment",
+      "target" : null
+    },
+    {
+      "id" : "PR",
+      "source" : "Processing Result",
+      "target" : ""
+    },
+    {
+      "id" : "PR@definition",
+      "source" : "Processing Result",
+      "target" : null
+    },
+    {
+      "id" : "!!EA@codesystem-concept-comments",
+      "source" : "Payer adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "!!IN@codesystem-concept-comments",
+      "source" : "Payer adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "!!PA@codesystem-concept-comments",
+      "source" : "Provider adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "!!PR@codesystem-concept-comments",
+      "source" : "Payer adjustment",
+      "target" : ""
+    }]
+  }]
+}

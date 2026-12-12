@@ -1,0 +1,62 @@
+{
+  "id" : "CodeSystem-v2-0061",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BCV",
+      "source" : "Bank Card Validation Number",
+      "target" : ""
+    },
+    {
+      "id" : "BCV@definition",
+      "source" : "Bank Card Validation Number",
+      "target" : null
+    },
+    {
+      "id" : "NPI",
+      "source" : "Check digit algorithm in the US National Provider Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "NPI@definition",
+      "source" : "Check digit algorithm in the US National Provider Identifier",
+      "target" : null
+    },
+    {
+      "id" : "ISO",
+      "source" : "ISO 7064: 1983",
+      "target" : ""
+    },
+    {
+      "id" : "ISO@definition",
+      "source" : "ISO 7064: 1983",
+      "target" : null
+    },
+    {
+      "id" : "M10",
+      "source" : "Mod 10 algorithm",
+      "target" : ""
+    },
+    {
+      "id" : "M10@definition",
+      "source" : "Mod 10 algorithm",
+      "target" : null
+    },
+    {
+      "id" : "M11",
+      "source" : "Mod 11 algorithm",
+      "target" : ""
+    },
+    {
+      "id" : "M11@definition",
+      "source" : "Mod 11 algorithm",
+      "target" : null
+    },
+    {
+      "id" : "!!BCV@codesystem-concept-comments",
+      "source" : "A non-embossed number included on bank cards and used to validate authenticity of the card and the person presenting the card",
+      "target" : ""
+    }]
+  }]
+}

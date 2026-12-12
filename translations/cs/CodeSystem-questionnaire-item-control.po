@@ -1,0 +1,243 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: group@definition
+msgctxt "group@definition"
+msgid "UI controls relevant to organizing groups of questions"
+msgstr ""
+
+#: list
+msgctxt "list"
+msgid "List"
+msgstr ""
+
+#: list@definition
+msgctxt "list@definition"
+msgid "Questions within the group should be listed sequentially"
+msgstr ""
+
+#: table
+msgctxt "table"
+msgid "Vertical Answer Table"
+msgstr ""
+
+#: table@definition
+msgctxt "table@definition"
+msgid "Questions within the group are rows in the table with possible answers as columns.  Used for 'choice' questions."
+msgstr ""
+
+#: htable
+msgctxt "htable"
+msgid "Horizontal Answer Table"
+msgstr ""
+
+#: htable@definition
+msgctxt "htable@definition"
+msgid "Questions within the group are columns in the table with possible answers as rows.  Used for 'choice' questions."
+msgstr ""
+
+#: gtable
+msgctxt "gtable"
+msgid "Group Table"
+msgstr ""
+
+#: gtable@definition
+msgctxt "gtable@definition"
+msgid "Questions within the group are columns in the table with each group repetition as a row.  Used for single-answer questions."
+msgstr ""
+
+#: atable
+msgctxt "atable"
+msgid "Answer Table"
+msgstr ""
+
+#: atable@definition
+msgctxt "atable@definition"
+msgid "This table has one row - for the question.  Permitted answers are columns.  Used for choice questions."
+msgstr ""
+
+#: header
+msgctxt "header"
+msgid "Header"
+msgstr ""
+
+#: header@definition
+msgctxt "header@definition"
+msgid "The group is to be continuously visible at the top of the questionnaire"
+msgstr ""
+
+#: footer
+msgctxt "footer"
+msgid "Footer"
+msgstr ""
+
+#: footer@definition
+msgctxt "footer@definition"
+msgid "The group is to be continuously visible at the bottom of the questionnaire"
+msgstr ""
+
+#: text@definition
+msgctxt "text@definition"
+msgid "UI controls relevant to rendering questionnaire text items"
+msgstr ""
+
+#: inline
+msgctxt "inline"
+msgid "In-line"
+msgstr ""
+
+#: inline@definition
+msgctxt "inline@definition"
+msgid "Text is displayed as a paragraph in a sequential position between sibling items (default behavior)"
+msgstr ""
+
+#: prompt
+msgctxt "prompt"
+msgid "Prompt"
+msgstr ""
+
+#: prompt@definition
+msgctxt "prompt@definition"
+msgid "Text is displayed immediately below or within the answer-entry area of the containing question item (typically as a guide for what to enter)"
+msgstr ""
+
+#: unit
+msgctxt "unit"
+msgid "Unit"
+msgstr ""
+
+#: unit@definition
+msgctxt "unit@definition"
+msgid "Text is displayed adjacent (horizontally or vertically) to the answer space for the parent question, typically to indicate a unit of measure"
+msgstr ""
+
+#: lower
+msgctxt "lower"
+msgid "Lower-bound"
+msgstr ""
+
+#: lower@definition
+msgctxt "lower@definition"
+msgid "Text is displayed to the left of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'lower' bound.  E.g. 'Strongly disagree'"
+msgstr ""
+
+#: upper
+msgctxt "upper"
+msgid "Upper-bound"
+msgstr ""
+
+#: upper@definition
+msgctxt "upper@definition"
+msgid "Text is displayed to the right of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'upper' bound.  E.g. 'Strongly agree'"
+msgstr ""
+
+#: flyover
+msgctxt "flyover"
+msgid "Fly-over"
+msgstr ""
+
+#: flyover@definition
+msgctxt "flyover@definition"
+msgid "Text is temporarily visible over top of an item if the mouse is positioned over top of the text for the containing item"
+msgstr ""
+
+#: help
+msgctxt "help"
+msgid "Help-Button"
+msgstr ""
+
+#: help@definition
+msgctxt "help@definition"
+msgid "Text is displayed in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'help' for a question, group or the questionnaire as a whole (depending what the text is nested within)"
+msgstr ""
+
+#: question@definition
+msgctxt "question@definition"
+msgid "UI controls relevant to capturing question data"
+msgstr ""
+
+#: autocomplete
+msgctxt "autocomplete"
+msgid "Auto-complete"
+msgstr ""
+
+#: autocomplete@definition
+msgctxt "autocomplete@definition"
+msgid "A control which provides a list of potential matches based on text entered into a control.  Used for large choice sets where text-matching is an appropriate discovery mechanism."
+msgstr ""
+
+#: drop-down
+msgctxt "drop-down"
+msgid "Drop down"
+msgstr ""
+
+#: drop-down@definition
+msgctxt "drop-down@definition"
+msgid "A control where an item (or multiple items) can be selected from a list that is only displayed when the user is editing the field."
+msgstr ""
+
+#: check-box
+msgctxt "check-box"
+msgid "Check-box"
+msgstr ""
+
+#: check-box@definition
+msgctxt "check-box@definition"
+msgid "A control where choices are listed with a box beside them.  The box can be toggled to select or de-select a given choice.  Multiple selections may be possible."
+msgstr ""
+
+#: lookup
+msgctxt "lookup"
+msgid "Lookup"
+msgstr ""
+
+#: lookup@definition
+msgctxt "lookup@definition"
+msgid "A control where editing an item spawns a separate dialog box or screen permitting a user to navigate, filter or otherwise discover an appropriate match.  Useful for large choice sets where text matching is not an appropriate discovery mechanism.  Such screens must generally be tuned for the specific choice list structure."
+msgstr ""
+
+#: radio-button
+msgctxt "radio-button"
+msgid "Radio Button"
+msgstr ""
+
+#: radio-button@definition
+msgctxt "radio-button@definition"
+msgid "A control where choices are listed with a button beside them.  The button can be toggled to select or de-select a given choice.  Selecting one item deselects all others."
+msgstr ""
+
+#: slider
+msgctxt "slider"
+msgid "Slider"
+msgstr ""
+
+#: slider@definition
+msgctxt "slider@definition"
+msgid "A control where an axis is displayed between the high and low values and the control can be visually manipulated to select a value anywhere on the axis."
+msgstr ""
+
+#: spinner
+msgctxt "spinner"
+msgid "Spinner"
+msgstr ""
+
+#: spinner@definition
+msgctxt "spinner@definition"
+msgid "A control where a list of numeric or other ordered values can be scrolled through via arrows."
+msgstr ""
+
+#: text-box
+msgctxt "text-box"
+msgid "Text Box"
+msgstr ""
+
+#: text-box@definition
+msgctxt "text-box@definition"
+msgid "A control where a user can type in their answer freely."
+msgstr ""

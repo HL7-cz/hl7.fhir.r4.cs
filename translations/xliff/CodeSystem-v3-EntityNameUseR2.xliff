@@ -1,0 +1,232 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EntityNameUseR2" original="Resource CodeSystem-v3-EntityNameUseR2" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="Assumed">
+        <source>Assumed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="Assumed@definition">
+        <source>**Description:**A name that a person has assumed or has been assumed to them.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="A">
+        <source>business name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="A@definition">
+        <source>**Description:**A name used in a Professional or Business context . Examples: Continuing to use a maiden name in a professional context, or using a stage performing name (some of these names are also pseudonyms)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="ANON">
+        <source>Anonymous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="ANON@definition">
+        <source>**Description:**Anonymous assigned name (used to protect a persons identity for privacy reasons)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="I">
+        <source>Indigenous/Tribal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="I@definition">
+        <source>**Description:**e.g . Chief Red Cloud</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="P">
+        <source>Other/Pseudonym/Alias</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="P@definition">
+        <source>**Description:**A non-official name by which the person is sometimes known. (This may also be used to record informal names such as a nickname)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="R">
+        <source>religious</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="R@definition">
+        <source>**Description:**A name assumed as part of a religious vocation . e.g . Sister Mary Francis, Brother John</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="C">
+        <source>customary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="C@definition">
+        <source>**Description:**Known as/conventional/the one you normally use</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="N">
+        <source>customary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="N@definition">
+        <source>**Description:**Known as/conventional/the one you normally use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="M">
+        <source>maiden name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="M@definition">
+        <source>**Description:**A name used prior to marriage.Note that marriage naming customs vary greatly around the world. This name use is for use by applications that collect and store maiden names. Though the concept of maiden name is often gender specific, the use of this term is not gender specific. The use of this term does not imply any particular history for a person's name, nor should the maiden name be determined algorithmically</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="NameRepresentationUse">
+        <source>NameRepresentationUse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="NameRepresentationUse@definition">
+        <source>**Description:**Identifies the different representations of a name . The representation may affect how the name is used . (E.g . use of Ideographic for formal communications.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="ABC">
+        <source>alphabetic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="ABC@definition">
+        <source>**Description:**Alphabetic transcription of name in latin alphabet (Japanese: romaji)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="IDE">
+        <source>ideographic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="IDE@definition">
+        <source>**Description:**Ideographic representation of name (e.g., Japanese kanji, Chinese characters)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="SYL">
+        <source>syllabic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="SYL@definition">
+        <source>**Description:**Syllabic transcription of name (e.g., Japanese kana, Korean hangul)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="OLD">
+        <source>no longer in use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="OLD@definition">
+        <source>**Description:**This name is no longer in use (note: Names may also carry valid time ranges . This code is used to cover the situations where it is known that the name is no longer valid, but no particular time range for its use is known)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="DN">
+        <source>do not use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="DN@definition">
+        <source>**Description:**This name should no longer be used when interacting with the person (i.e . in addition to no longer being used, the name should not be even mentioned when interacting with the person)Note: applications are not required to compare names labeled &quot;Do Not Use&quot; and other names in order to eliminate name parts that are common between the other name and a name labeled &quot;Do Not Use&quot;.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="OR">
+        <source>official registry name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="OR@definition">
+        <source>**Description:**The formal name as registered in an official (government) registry, but which name might not be commonly used . May correspond to the concept of legal name</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="PHON">
+        <source>phonetic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="PHON@definition">
+        <source>**Description:**The name as understood by the data enterer, i.e. a close approximation of a phonetic spelling of the name, not based on a phonetic algorithm.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="SRCH">
+        <source>search</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="SRCH@definition">
+        <source>**Description:**A name intended for use in searching or matching. This is used when the name is incomplete and contains enough details for search matching, but not enough for other uses.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="T">
+        <source>temporary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="T@definition">
+        <source>**Description:**A temporary name. Note that a name valid time can provide more detailed information. This may also be used for temporary names assigned at birth or in emergency situations.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!Assumed@definition">
+        <source>Description:A name that a person has assumed or has been assumed to them.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!A@definition">
+        <source>Description:A name used in a Professional or Business context .  Examples: Continuing to use a maiden name in a professional context, or using a stage performing name (some of these names are also pseudonyms)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!ANON@definition">
+        <source>Description:Anonymous assigned name (used to protect a persons identity for privacy reasons)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!I@definition">
+        <source>Description:e.g .  Chief Red Cloud</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!P@definition">
+        <source>Description:A non-official name by which the person is sometimes known.  (This may also be used to record informal names such as a nickname)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!R@definition">
+        <source>Description:A name assumed as part of a religious vocation .  e.g .  Sister Mary Francis, Brother John</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!C@definition">
+        <source>Description:Known as/conventional/the one you normally use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!M@definition">
+        <source>Description:A name used prior to marriage.Note that marriage naming customs vary greatly around the world.  This name use is for use by applications that collect and store maiden names.  Though the concept of maiden name is often gender specific, the use of this term is not gender specific.  The use of this term does not imply any particular history for a person's name, nor should the maiden name be determined algorithmically</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!NameRepresentationUse@definition">
+        <source>Description:Identifies the different representations of a name .  The representation may affect how the name is used .  (E.g .  use of Ideographic for formal communications.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!ABC@definition">
+        <source>Description:Alphabetic transcription of name in latin alphabet (Japanese: romaji)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!IDE@definition">
+        <source>Description:Ideographic representation of name (e.g., Japanese kanji, Chinese characters)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!SYL@definition">
+        <source>Description:Syllabic transcription of name (e.g., Japanese kana, Korean hangul)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!OLD@definition">
+        <source>Description:This name is no longer in use (note: Names may also carry valid time ranges .  This code is used to cover the situations where it is known that the name is no longer valid, but no particular time range for its use is known)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!DN@definition">
+        <source>Description:This name should no longer be used when interacting with the person (i.e .  in addition to no longer being used, the name should not be even mentioned when interacting with the person)Note: applications are not required to compare names labeled &quot;Do Not Use&quot; and other names in order to eliminate name parts that are common between the other name and a name labeled &quot;Do Not Use&quot;.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!OR@definition">
+        <source>Description:The formal name as registered in an official (government) registry, but which name might not be commonly used .  May correspond to the concept of legal name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!PHON@definition">
+        <source>Description:The name as understood by the data enterer, i.e. a close approximation of a phonetic spelling of the name, not based on a phonetic algorithm.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!SRCH@definition">
+        <source>Description:A name intended for use in searching or matching.  This is used when the name is incomplete and contains enough details for search matching, but not enough for other uses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityNameUseR2" resname="!!T@definition">
+        <source>Description:A temporary name.  Note that a name valid time can provide more detailed information.  This may also be used for temporary names assigned at birth or in emergency situations.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

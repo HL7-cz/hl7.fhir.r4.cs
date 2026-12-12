@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-restful-capability-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "client",
+      "source" : "Client",
+      "target" : ""
+    },
+    {
+      "id" : "client@definition",
+      "source" : "The application acts as a client for this resource.",
+      "target" : ""
+    },
+    {
+      "id" : "server",
+      "source" : "Server",
+      "target" : ""
+    },
+    {
+      "id" : "server@definition",
+      "source" : "The application acts as a server for this resource.",
+      "target" : ""
+    }]
+  }]
+}

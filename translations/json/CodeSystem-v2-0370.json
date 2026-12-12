@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-v2-0370",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Archived",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Archived status is used by one system to inform another that the container was already processed by this system, archived for a longer time period and is re-introduced to the automation system for re-processing.",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Identified",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Identified status is used by one system to inform another that it has received a container. In the exchange between the LAS and LIS the Identified status can be used for reporting of the \"In Lab\" (Specimen Received) status. In some cases this may not be equal to the first event of sample recognition.",
+      "target" : null
+    },
+    {
+      "id" : "L",
+      "source" : "Left Equipment",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "Left Equipment status is used by one system to inform another that the container has been released from that system.",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "Missing",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "Missing status is used by one system to inform another that the container did not arrive at its next expected location.",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "In Process",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "In Process status is used by one system to inform another that the specific container is being processed by the equipment. It is useful as a response to a query about Container Status, when the specific step of the process is not relevant.",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "In Position",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "In Position status is used by one system to inform another that the container is in position for specimen transfer (e.g., container removal from track, pipetting, etc.).",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Process Completed",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Process Completed status is used by one system to inform another that the processing has been completed, but the container has not been released from that system.",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Unknown status is used by one system to inform another that the container has not been identified.",
+      "target" : null
+    },
+    {
+      "id" : "X",
+      "source" : "Container Unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Cancelled status is used by one system to inform another that the container is no longer available within the scope of the system (e.g., tube broken or discarded).",
+      "target" : null
+    }]
+  }]
+}

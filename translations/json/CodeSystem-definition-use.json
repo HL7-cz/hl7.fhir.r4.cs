@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-definition-use",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "fhir-structure",
+      "source" : "FHIR Structure",
+      "target" : ""
+    },
+    {
+      "id" : "fhir-structure@definition",
+      "source" : "This structure is defined as part of the base FHIR Specification",
+      "target" : ""
+    },
+    {
+      "id" : "custom-resource",
+      "source" : "Custom Resource",
+      "target" : ""
+    },
+    {
+      "id" : "custom-resource@definition",
+      "source" : "This structure is intended to be treated like a FHIR resource (e.g. on the FHIR API)",
+      "target" : ""
+    },
+    {
+      "id" : "dam",
+      "source" : "Domain Analysis Model",
+      "target" : ""
+    },
+    {
+      "id" : "dam@definition",
+      "source" : "This structure captures an analysis of a domain",
+      "target" : ""
+    },
+    {
+      "id" : "wire-format",
+      "source" : "Wire Format",
+      "target" : ""
+    },
+    {
+      "id" : "wire-format@definition",
+      "source" : "This structure represents and existing structure (e.g. CDA, HL7 v2)",
+      "target" : ""
+    },
+    {
+      "id" : "archetype",
+      "source" : "Domain Analysis Model",
+      "target" : ""
+    },
+    {
+      "id" : "archetype@definition",
+      "source" : "This structure captures an analysis of a domain",
+      "target" : ""
+    },
+    {
+      "id" : "template",
+      "source" : "Template",
+      "target" : ""
+    },
+    {
+      "id" : "template@definition",
+      "source" : "This structure is a template (n.b: 'template' has many meanings)",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0505",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "F",
+      "source" : "First service",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "The first service request in a cyclic group",
+      "target" : null
+    },
+    {
+      "id" : "L",
+      "source" : "Last service",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "The last service request in a cyclic group",
+      "target" : null
+    },
+    {
+      "id" : "*",
+      "source" : "The first service request in a cyclic group",
+      "target" : ""
+    },
+    {
+      "id" : "*@definition",
+      "source" : "The first service request in a cyclic group",
+      "target" : null
+    },
+    {
+      "id" : "#",
+      "source" : "The last service request in a cyclic group.",
+      "target" : ""
+    },
+    {
+      "id" : "#@definition",
+      "source" : "The last service request in a cyclic group.",
+      "target" : null
+    }]
+  }]
+}

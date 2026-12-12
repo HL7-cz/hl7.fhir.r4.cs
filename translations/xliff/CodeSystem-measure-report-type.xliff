@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-measure-report-type" original="Resource CodeSystem-measure-report-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-measure-report-type" resname="individual">
+        <source>Individual</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="individual@definition">
+        <source>An individual report that provides information on the performance for a given measure with respect to a single subject.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="subject-list">
+        <source>Subject List</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="subject-list@definition">
+        <source>A subject list report that includes a listing of subjects that satisfied each population criteria in the measure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="summary">
+        <source>Summary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="summary@definition">
+        <source>A summary report that returns the number of members in each population criteria for the measure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="data-collection">
+        <source>Data Collection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-measure-report-type" resname="data-collection@definition">
+        <source>A data collection report that contains data-of-interest for the measure.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

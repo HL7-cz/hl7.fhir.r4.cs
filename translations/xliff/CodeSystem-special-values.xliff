@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-special-values" original="Resource CodeSystem-special-values" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-special-values" resname="true">
+        <source>true</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="true@definition">
+        <source>Boolean true.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="false">
+        <source>false</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="false@definition">
+        <source>Boolean false.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="trace">
+        <source>Trace Amount Detected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="trace@definition">
+        <source>The content is greater than zero, but too small to be quantified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="sufficient">
+        <source>Sufficient Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="sufficient@definition">
+        <source>The specific quantity is not known, but is known to be non-zero and is not specified because it makes up the bulk of the material.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="withdrawn">
+        <source>Value Withdrawn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="withdrawn@definition">
+        <source>The value is no longer available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="nil-known">
+        <source>Nil Known</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="nil-known@definition">
+        <source>The are no known applicable values in this context.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="!!sufficient@codesystem-concept-comments">
+        <source>used in formulations (e.g. 'Add 10mg of ingredient X, 50mg of ingredient Y, and sufficient quantity of water to 100mL.' This code would be used to express the quantity of water. )</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-special-values" resname="!!nil-known@codesystem-concept-comments">
+        <source>The existence of this subject to review</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-expansion-processing-rule",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "all-codes",
+      "source" : "All Codes",
+      "target" : ""
+    },
+    {
+      "id" : "all-codes@definition",
+      "source" : "The expansion (when in UI mode) includes all codes *and* any defined groups (in extensions).",
+      "target" : ""
+    },
+    {
+      "id" : "ungrouped",
+      "source" : "Groups + Ungrouped codes",
+      "target" : ""
+    },
+    {
+      "id" : "ungrouped@definition",
+      "source" : "The expanion (when in UI mode) lists the groups, and then any codes that have not been included in a group.",
+      "target" : ""
+    },
+    {
+      "id" : "groups-only",
+      "source" : "Groups Only",
+      "target" : ""
+    },
+    {
+      "id" : "groups-only@definition",
+      "source" : "The expansion (when in UI mode) only includes the defined groups.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-conditional-read-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "not-supported",
+      "source" : "Not Supported",
+      "target" : ""
+    },
+    {
+      "id" : "not-supported@definition",
+      "source" : "No support for conditional reads.",
+      "target" : ""
+    },
+    {
+      "id" : "modified-since",
+      "source" : "If-Modified-Since",
+      "target" : ""
+    },
+    {
+      "id" : "modified-since@definition",
+      "source" : "Conditional reads are supported, but only with the If-Modified-Since HTTP Header.",
+      "target" : ""
+    },
+    {
+      "id" : "not-match",
+      "source" : "If-None-Match",
+      "target" : ""
+    },
+    {
+      "id" : "not-match@definition",
+      "source" : "Conditional reads are supported, but only with the If-None-Match HTTP Header.",
+      "target" : ""
+    },
+    {
+      "id" : "full-support",
+      "source" : "Full Support",
+      "target" : ""
+    },
+    {
+      "id" : "full-support@definition",
+      "source" : "Conditional reads are supported, with both If-Modified-Since and If-None-Match HTTP Headers.",
+      "target" : ""
+    }]
+  }]
+}

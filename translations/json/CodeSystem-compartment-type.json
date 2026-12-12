@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-compartment-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Patient",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "Patient@definition",
+      "source" : "The compartment definition is for the patient compartment.",
+      "target" : ""
+    },
+    {
+      "id" : "Encounter",
+      "source" : "Encounter",
+      "target" : ""
+    },
+    {
+      "id" : "Encounter@definition",
+      "source" : "The compartment definition is for the encounter compartment.",
+      "target" : ""
+    },
+    {
+      "id" : "RelatedPerson",
+      "source" : "RelatedPerson",
+      "target" : ""
+    },
+    {
+      "id" : "RelatedPerson@definition",
+      "source" : "The compartment definition is for the related-person compartment.",
+      "target" : ""
+    },
+    {
+      "id" : "Practitioner",
+      "source" : "Practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "Practitioner@definition",
+      "source" : "The compartment definition is for the practitioner compartment.",
+      "target" : ""
+    },
+    {
+      "id" : "Device",
+      "source" : "Device",
+      "target" : ""
+    },
+    {
+      "id" : "Device@definition",
+      "source" : "The compartment definition is for the device compartment.",
+      "target" : ""
+    }]
+  }]
+}

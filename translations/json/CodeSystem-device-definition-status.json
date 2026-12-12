@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-device-definition-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The device is available for use.  Note: For *implanted devices*  this means that the device is implanted in the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : ""
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The device is no longer available for use (e.g. lost, expired, damaged).  Note: For *implanted devices*  this means that the device has been removed from the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The device was entered in error and voided.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The status of the device has not been determined.",
+      "target" : ""
+    }]
+  }]
+}

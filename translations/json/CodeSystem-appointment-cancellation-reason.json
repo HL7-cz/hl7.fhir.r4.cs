@@ -1,0 +1,169 @@
+{
+  "id" : "CodeSystem-appointment-cancellation-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "pat",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "pat-crs",
+      "source" : "Patient: Canceled via automated reminder system",
+      "target" : ""
+    },
+    {
+      "id" : "pat-cpp",
+      "source" : "Patient: Canceled via Patient Portal",
+      "target" : ""
+    },
+    {
+      "id" : "pat-dec",
+      "source" : "Patient: Deceased",
+      "target" : ""
+    },
+    {
+      "id" : "pat-fb",
+      "source" : "Patient: Feeling Better",
+      "target" : ""
+    },
+    {
+      "id" : "pat-lt",
+      "source" : "Patient: Lack of Transportation",
+      "target" : ""
+    },
+    {
+      "id" : "pat-mt",
+      "original" : "Patient: Member Terminated",
+      "source" : "Patient: No longer covered by insurance or other payers",
+      "target" : "!!"
+    },
+    {
+      "id" : "pat-mv",
+      "original" : "Patient: Moved",
+      "source" : "Patient: Moved Residence",
+      "target" : "!!"
+    },
+    {
+      "id" : "pat-preg",
+      "source" : "Patient: Pregnant",
+      "target" : ""
+    },
+    {
+      "id" : "pat-swl",
+      "source" : "Patient: Scheduled from Wait List",
+      "target" : ""
+    },
+    {
+      "id" : "pat-ucp",
+      "source" : "Patient: Unhappy/Changed Provider",
+      "target" : ""
+    },
+    {
+      "id" : "prov",
+      "source" : "Provider",
+      "target" : ""
+    },
+    {
+      "id" : "prov-pers",
+      "source" : "Provider: Personal",
+      "target" : ""
+    },
+    {
+      "id" : "prov-dch",
+      "source" : "Provider: Discharged",
+      "target" : ""
+    },
+    {
+      "id" : "prov-edu",
+      "source" : "Provider: Edu/Meeting",
+      "target" : ""
+    },
+    {
+      "id" : "prov-hosp",
+      "source" : "Provider: Hospitalized",
+      "target" : ""
+    },
+    {
+      "id" : "prov-labs",
+      "source" : "Provider: Labs Out of Acceptable Range",
+      "target" : ""
+    },
+    {
+      "id" : "prov-mri",
+      "source" : "Provider: MRI Screening Form Marked Do Not Proceed",
+      "target" : ""
+    },
+    {
+      "id" : "prov-onc",
+      "source" : "Provider: Oncology Treatment Plan Changes",
+      "target" : ""
+    },
+    {
+      "id" : "maint",
+      "source" : "Equipment Maintenance/Repair",
+      "target" : ""
+    },
+    {
+      "id" : "meds-inc",
+      "source" : "Prep/Med Incomplete",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "oth-cms",
+      "source" : "Other: CMS Therapy Cap Service Not Authorized",
+      "target" : ""
+    },
+    {
+      "id" : "oth-err",
+      "source" : "Other: Error",
+      "target" : ""
+    },
+    {
+      "id" : "oth-fin",
+      "source" : "Other: Financial",
+      "target" : ""
+    },
+    {
+      "id" : "oth-iv",
+      "source" : "Other: Improper IV Access/Infiltrate IV",
+      "target" : ""
+    },
+    {
+      "id" : "oth-int",
+      "source" : "Other: No Interpreter Available",
+      "target" : ""
+    },
+    {
+      "id" : "oth-mu",
+      "source" : "Other: Prep/Med/Results Unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "oth-room",
+      "source" : "Other: Room/Resource Maintenance",
+      "target" : ""
+    },
+    {
+      "id" : "oth-oerr",
+      "source" : "Other: Schedule Order Error",
+      "target" : ""
+    },
+    {
+      "id" : "oth-swie",
+      "source" : "Other: Silent Walk In Error",
+      "target" : ""
+    },
+    {
+      "id" : "oth-weath",
+      "source" : "Other: Weather",
+      "target" : ""
+    }]
+  }]
+}

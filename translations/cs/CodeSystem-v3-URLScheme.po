@@ -1,0 +1,148 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: cid
+msgctxt "cid"
+msgid "Content ID"
+msgstr ""
+
+#: cid@definition
+msgctxt "cid@definition"
+msgid "**Description:** cid: is the most common mechanism used in webservices. A cid: reference points from the SOAP body to other content in the mime package in which the SOAP envelope is wrapped"
+msgstr ""
+
+#: file
+msgctxt "file"
+msgid "File"
+msgstr ""
+
+#: file@definition
+msgctxt "file@definition"
+msgid "Host-specific local file names \\[RCF 1738\\]. Note that the file scheme works only for local files. There is little use for exchanging local file names between systems, since the receiving system likely will not be able to access the file."
+msgstr ""
+
+#: ftp
+msgctxt "ftp"
+msgid "FTP"
+msgstr ""
+
+#: ftp@definition
+msgctxt "ftp@definition"
+msgid "The File Transfer Protocol (FTP) \\[RFC 1738\\]."
+msgstr ""
+
+#: hl7-att
+msgctxt "hl7-att"
+msgid "HL7 Attachment"
+msgstr ""
+
+#: hl7-att@definition
+msgctxt "hl7-att@definition"
+msgid "**Description:** A reference to an HL7 attachment by it's identifier, which takes the form hl7-att:\\[II.literal\\], such as hl7-att:2.1.16.3.9.12345.2.39.3:ABC123"
+msgstr ""
+
+#: http
+msgctxt "http"
+msgid "HTTP"
+msgstr ""
+
+#: http@definition
+msgctxt "http@definition"
+msgid "Hypertext Transfer Protocol \\[RFC 2068\\].\r\n\r\nhttp://www.ietf.org/rfc/rfc2068.txt"
+msgstr ""
+
+#: mailto
+msgctxt "mailto"
+msgid "Mailto"
+msgstr ""
+
+#: mailto@definition
+msgctxt "mailto@definition"
+msgid "Electronic mail address \\[RFC 2368\\]\r\n\r\nhttp://www.ietf.org/rfc/rfc2368.txt"
+msgstr ""
+
+#: mllp
+msgctxt "mllp"
+msgid "MLLP"
+msgstr ""
+
+#: mllp@definition
+msgctxt "mllp@definition"
+msgid "**Description:** Mimimal Lower Layer Protocol. See Transport Specification: MLLP, Release 2 (HL7 V3 Transport specification)."
+msgstr ""
+
+#: nfs
+msgctxt "nfs"
+msgid "NFS"
+msgstr ""
+
+#: nfs@definition
+msgctxt "nfs@definition"
+msgid "Network File System protocol \\[RFC 2224\\]. Some sites use NFS servers to share data files.\r\n\r\nhttp://www.ietf.org/rfc/rfc2224.txt"
+msgstr ""
+
+#: tel
+msgctxt "tel"
+msgid "Telephone"
+msgstr ""
+
+#: tel@definition
+msgctxt "tel@definition"
+msgid "A voice telephone number \\[http://www.ietf.org/rfc/rfc3966.txt and http://www.ietf.org/rfc/rfc2806.txt\\]."
+msgstr ""
+
+#: telnet
+msgctxt "telnet"
+msgid "Telnet"
+msgstr ""
+
+#: telnet@definition
+msgctxt "telnet@definition"
+msgid "Reference to interactive sessions \\[RFC 1738\\]. Some sites, (e.g., laboratories) have TTY based remote query sessions that can be accessed through telnet.\r\n\r\nhttp://www.ietf.org/rfc/rfc1738.txt"
+msgstr ""
+
+#: fax
+msgctxt "fax"
+msgid "Fax"
+msgstr ""
+
+#: fax@definition
+msgctxt "fax@definition"
+msgid "A telephone number served by a fax device \\[http://www.ietf.org/rfc/rfc3966.txt and http://www.ietf.org/rfc/rfc2806.txt\\]."
+msgstr ""
+
+#: modem
+msgctxt "modem"
+msgid "Modem"
+msgstr ""
+
+#: modem@definition
+msgctxt "modem@definition"
+msgid "A telephone number served by a modem device \\[http://www.ietf.org/rfc/rfc3966.txt and http://www.ietf.org/rfc/rfc2806.txt\\]."
+msgstr ""
+
+#: x-text-fax
+msgctxt "x-text-fax"
+msgid "Fax"
+msgstr ""
+
+#: x-text-fax@definition
+msgctxt "x-text-fax@definition"
+msgid "**Description:** A telephone number served by a fax device \\[http://www.ietf.org/rfc/rfc3966.txt and http://www.ietf.org/rfc/rfc2806.txt\\]"
+msgstr ""
+
+#: x-text-tel
+msgctxt "x-text-tel"
+msgid "Text Telephone"
+msgstr ""
+
+#: x-text-tel@definition
+msgctxt "x-text-tel@definition"
+msgid "**Description:** A text telephone - a telephone which is designed for use by the hearing-impaired\r\n\r\n**Notes:**\r\n\r\n *  x-text-fax is required to replace fax, since this has been deprecated by W3C.\r\n *  hl7-att is associated with a series of rules that must be followed. These rules are documented in Datatypes R2\r\n *  This domain is external and extensible, so documenting this simply clarifies consistent usage for these use cases."
+msgstr ""

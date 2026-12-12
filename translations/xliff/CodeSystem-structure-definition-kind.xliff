@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-structure-definition-kind" original="Resource CodeSystem-structure-definition-kind" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="primitive-type">
+        <source>Primitive Data Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="primitive-type@definition">
+        <source>A primitive type that has a value and an extension. These can be used throughout complex datatype, Resource and extension definitions. Only the base specification can define primitive types.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="complex-type">
+        <source>Complex Data Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="complex-type@definition">
+        <source>A  complex structure that defines a set of data elements that is suitable for use in 'resources'. The base specification defines a number of complex types, and other specifications can define additional types. These structures do not have a maintained identity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="resource">
+        <source>Resource</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="resource@definition">
+        <source>A 'resource' - a directed acyclic graph of elements that aggregrates other types into an identifiable entity. The base FHIR resources are defined by the FHIR specification itself but other 'resources' can be defined in additional specifications (though these will not be recognised as 'resources' by the FHIR specification (i.e. they do not get end-points etc, or act as the targets of references in FHIR defined resources - though other specificatiosn can treat them this way).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="logical">
+        <source>Logical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-structure-definition-kind" resname="logical@definition">
+        <source>A pattern or a template that is not intended to be a real resource or complex type.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

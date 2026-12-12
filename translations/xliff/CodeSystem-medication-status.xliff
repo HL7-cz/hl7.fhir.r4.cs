@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medication-status" original="Resource CodeSystem-medication-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medication-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-status" resname="active@definition">
+        <source>The medication is available for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-status" resname="inactive@definition">
+        <source>The medication is not available for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medication-status" resname="entered-in-error@definition">
+        <source>The medication was entered in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

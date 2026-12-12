@@ -1,0 +1,111 @@
+
+# null
+#: _limitation
+msgid "Limitation details"
+msgstr ""
+
+# null
+#: _limitation@definition
+msgid "Identifies detail codes that define limitations of coverage.  (Category should be 'cat-limitation')"
+msgstr ""
+
+# null
+#: allowed-quantity
+msgid "Maximum quantity"
+msgstr ""
+
+# null
+#: allowed-quantity@definition
+msgid "Indicates limitations on the number of services/products allowed (possibly per time period).  Value should be a Quantity"
+msgstr ""
+
+# null
+#: allowed-period
+msgid "Maximum allowed period"
+msgstr ""
+
+# null
+#: allowed-period@definition
+msgid "Indicates the maximum period of time that can be covered in a single order.  Value should be a Period"
+msgstr ""
+
+# null
+#: _decisional
+msgid "Decisional details"
+msgstr ""
+
+# null
+#: _decisional@definition
+msgid "Identifies detail codes that may impact patient and clinician decision making  (Category should be 'cat-decisional')"
+msgstr ""
+
+# null
+#: in-network-copay
+msgid "Copay for in-network"
+msgstr ""
+
+# null
+#: in-network-copay@definition
+msgid "Indicates a percentage co-pay to expect if delivered in-network.  Value should be a Quantity."
+msgstr ""
+
+# null
+#: out-network-copay
+msgid "Copay for out-of-network"
+msgstr ""
+
+# null
+#: out-network-copay@definition
+msgid "Indicates a percentage co-pay to expect if delivered out-of-network.  Value should be a Quantity."
+msgstr ""
+
+# null
+#: concurrent-review
+msgid "Concurrent review"
+msgstr ""
+
+# null
+#: concurrent-review@definition
+msgid "Additional payer-defined documentation will be required prior to claim payment.  Value should be a boolean."
+msgstr ""
+
+# null
+#: appropriate-use-needed
+msgid "Appropriate use"
+msgstr ""
+
+# null
+#: appropriate-use-needed@definition
+msgid "Payer-defined appropriate use process must be invoked to determine coverage.  Value should be a boolean."
+msgstr ""
+
+# null
+#: _other
+msgid "Other details"
+msgstr ""
+
+# null
+#: _other@definition
+msgid "Identifies detail codes that are generally not relevant to clinicians/patients  (Category should be 'cat-other')"
+msgstr ""
+
+# null
+#: policy-link
+msgid "Policy Link"
+msgstr ""
+
+# null
+#: policy-link@definition
+msgid "A URL pointing to the specific portion of a payer policy, coverage agreement or similar authoritative document that provides a portion of the basis for the decision documented in the coverage-information.  Value should be a url."
+msgstr ""
+
+# null
+#: instructions
+msgid "Instructions"
+msgstr ""
+
+# null
+#: instructions@definition
+msgid "Information to display to the user that gives guidance about what steps to take in achieving the recommended actions identified by this coverage-information (e.g. special instructions about requesting authorization, details about information needed, details about data retention, etc.).  Value should be a string.  (Category may vary.)"
+msgstr ""
+

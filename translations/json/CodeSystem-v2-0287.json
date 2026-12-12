@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-v2-0287",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AD",
+      "source" : "ADD",
+      "target" : ""
+    },
+    {
+      "id" : "AD@definition",
+      "source" : "ADD",
+      "target" : null
+    },
+    {
+      "id" : "CO",
+      "source" : "CORRECT",
+      "target" : ""
+    },
+    {
+      "id" : "CO@definition",
+      "source" : "CORRECT",
+      "target" : null
+    },
+    {
+      "id" : "DE",
+      "source" : "DELETE",
+      "target" : ""
+    },
+    {
+      "id" : "DE@definition",
+      "source" : "DELETE",
+      "target" : null
+    },
+    {
+      "id" : "LI",
+      "source" : "LINK",
+      "target" : ""
+    },
+    {
+      "id" : "LI@definition",
+      "source" : "LINK",
+      "target" : null
+    },
+    {
+      "id" : "SP",
+      "source" : "Used in Snapshot mode",
+      "target" : ""
+    },
+    {
+      "id" : "SP@definition",
+      "source" : "Declares when segment falls under snapshot  mode handling, i.e. all elements that were previously sent will be sent, not just any changes",
+      "target" : null
+    },
+    {
+      "id" : "UC",
+      "source" : "UNCHANGED",
+      "target" : ""
+    },
+    {
+      "id" : "UC@definition",
+      "source" : "UNCHANGED *",
+      "target" : null
+    },
+    {
+      "id" : "UN",
+      "source" : "UNLINK",
+      "target" : ""
+    },
+    {
+      "id" : "UN@definition",
+      "source" : "UNLINK",
+      "target" : null
+    },
+    {
+      "id" : "UP",
+      "source" : "UPDATE",
+      "target" : ""
+    },
+    {
+      "id" : "UP@definition",
+      "source" : "UPDATE",
+      "target" : null
+    }]
+  }]
+}

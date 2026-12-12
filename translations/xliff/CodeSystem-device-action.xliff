@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-device-action" original="Resource CodeSystem-device-action" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-device-action" resname="implanted">
+        <source>Implanted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-action" resname="implanted@definition">
+        <source>The device was implanted in the patient during the procedure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-action" resname="explanted">
+        <source>Explanted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-action" resname="explanted@definition">
+        <source>The device was explanted from the patient during the procedure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-action" resname="manipulated">
+        <source>Manipulated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-device-action" resname="manipulated@definition">
+        <source>The device remains in the patient, but its location, settings, or functionality was changed.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

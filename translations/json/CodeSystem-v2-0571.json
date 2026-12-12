@@ -1,0 +1,92 @@
+{
+  "id" : "CodeSystem-v2-0571",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ACK",
+      "source" : "Acknowledge",
+      "target" : ""
+    },
+    {
+      "id" : "ACK@definition",
+      "source" : "Acknowledge",
+      "target" : null
+    },
+    {
+      "id" : "REJECT",
+      "source" : "Reject",
+      "target" : ""
+    },
+    {
+      "id" : "REJECT@definition",
+      "source" : "Reject",
+      "target" : null
+    },
+    {
+      "id" : "PEND",
+      "source" : "Pending",
+      "target" : ""
+    },
+    {
+      "id" : "PEND@definition",
+      "source" : "Pending",
+      "target" : null
+    },
+    {
+      "id" : "ADJZER",
+      "source" : "Adjudicated to Zero",
+      "target" : ""
+    },
+    {
+      "id" : "ADJZER@definition",
+      "source" : "Adjudicated to Zero",
+      "target" : null
+    },
+    {
+      "id" : "ADJSUB",
+      "source" : "Adjudicated as Submitted",
+      "target" : ""
+    },
+    {
+      "id" : "ADJSUB@definition",
+      "source" : "Adjudicated as Submitted",
+      "target" : null
+    },
+    {
+      "id" : "ADJ",
+      "source" : "Adjudicated with Adjustments",
+      "target" : ""
+    },
+    {
+      "id" : "ADJ@definition",
+      "source" : "Adjudicated with Adjustments",
+      "target" : null
+    },
+    {
+      "id" : "PAID",
+      "source" : "Paid",
+      "target" : ""
+    },
+    {
+      "id" : "PAID@definition",
+      "source" : "Paid",
+      "target" : null
+    },
+    {
+      "id" : "PRED",
+      "source" : "Pre-Determination",
+      "target" : ""
+    },
+    {
+      "id" : "PRED@definition",
+      "source" : "Pre-Determination",
+      "target" : null
+    },
+    {
+      "id" : "!!PRED@codesystem-concept-comments",
+      "source" : "Indicates that the IPR has been adjudicated but will not be paid.  Equivalent to ADJUD (Adjudicate)",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-encounter-admit-source",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "hosp-trans",
+      "source" : "Transferred from other hospital",
+      "target" : ""
+    },
+    {
+      "id" : "hosp-trans@definition",
+      "source" : "The Patient has been transferred from another hospital for this encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "emd",
+      "source" : "From accident/emergency department",
+      "target" : ""
+    },
+    {
+      "id" : "emd@definition",
+      "source" : "The patient has been transferred from the emergency department within the hospital. This is typically used in the transition to an inpatient encounter",
+      "target" : ""
+    },
+    {
+      "id" : "outp",
+      "source" : "From outpatient department",
+      "target" : ""
+    },
+    {
+      "id" : "outp@definition",
+      "source" : "The patient has been transferred from an outpatient department within the hospital.",
+      "target" : ""
+    },
+    {
+      "id" : "born",
+      "source" : "Born in hospital",
+      "target" : ""
+    },
+    {
+      "id" : "born@definition",
+      "source" : "The patient is a newborn and the encounter will track the baby related activities (as opposed to the Mothers encounter - that may be associated using the newborn encounters partof property)",
+      "target" : ""
+    },
+    {
+      "id" : "gp",
+      "source" : "General Practitioner referral",
+      "target" : ""
+    },
+    {
+      "id" : "gp@definition",
+      "source" : "The patient has been admitted due to a referred from a General Practitioner.",
+      "target" : ""
+    },
+    {
+      "id" : "mp",
+      "source" : "Medical Practitioner/physician referral",
+      "target" : ""
+    },
+    {
+      "id" : "mp@definition",
+      "source" : "The patient has been admitted due to a referred from a Specialist (as opposed to a General Practitioner).",
+      "target" : ""
+    },
+    {
+      "id" : "nursing",
+      "source" : "From nursing home",
+      "target" : ""
+    },
+    {
+      "id" : "nursing@definition",
+      "source" : "The patient has been transferred from a nursing home.",
+      "target" : ""
+    },
+    {
+      "id" : "psych",
+      "source" : "From psychiatric hospital",
+      "target" : ""
+    },
+    {
+      "id" : "psych@definition",
+      "source" : "The patient has been transferred from a psychiatric facility.",
+      "target" : ""
+    },
+    {
+      "id" : "rehab",
+      "source" : "From rehabilitation facility",
+      "target" : ""
+    },
+    {
+      "id" : "rehab@definition",
+      "source" : "The patient has been transferred from a rehabilitation facility or clinic.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "The patient has been admitted from a source otherwise not specified here.",
+      "target" : ""
+    }]
+  }]
+}

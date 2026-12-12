@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-audit-source-type" original="Resource CodeSystem-audit-source-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-audit-source-type" resname="1">
+        <source>User Device</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="1@definition">
+        <source>End-user display device, diagnostic device.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="2">
+        <source>Data Interface</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="2@definition">
+        <source>Data acquisition device or instrument.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="3">
+        <source>Web Server</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="3@definition">
+        <source>Web Server process or thread.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="4">
+        <source>Application Server</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="4@definition">
+        <source>Application Server process or thread.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="5">
+        <source>Database Server</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="5@definition">
+        <source>Database Server process or thread.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="6">
+        <source>Security Server</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="6@definition">
+        <source>Security server, e.g. a domain controller.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="7">
+        <source>Network Device</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="7@definition">
+        <source>ISO level 1-3 network component.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="8">
+        <source>Network Router</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="8@definition">
+        <source>ISO level 4-6 operating software.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="9">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-source-type" resname="9@definition">
+        <source>Other kind of device (defined by DICOM, but some other code/system can be used).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

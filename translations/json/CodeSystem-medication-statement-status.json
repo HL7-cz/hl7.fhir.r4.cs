@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-medication-statement-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The medication is still being taken.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The medication is no longer being taken.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "Some of the actions that are implied by the medication statement may have occurred.  For example, the patient may have taken some of the medication.  Clinical decision support systems should take this status into account.",
+      "target" : ""
+    },
+    {
+      "id" : "intended",
+      "source" : "Intended",
+      "target" : ""
+    },
+    {
+      "id" : "intended@definition",
+      "source" : "The medication may be taken at some time in the future.",
+      "target" : ""
+    },
+    {
+      "id" : "stopped",
+      "source" : "Stopped",
+      "target" : ""
+    },
+    {
+      "id" : "stopped@definition",
+      "source" : "Actions implied by the statement have been permanently halted, before all of them occurred. This should not be used if the statement was entered in error.",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold",
+      "source" : "On Hold",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold@definition",
+      "source" : "Actions implied by the statement have been temporarily halted, but are expected to continue later. May also be called 'suspended'.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The state of the medication use is not currently known.",
+      "target" : ""
+    },
+    {
+      "id" : "not-taken",
+      "source" : "Not Taken",
+      "target" : ""
+    },
+    {
+      "id" : "not-taken@definition",
+      "source" : "The medication was not consumed by the patient",
+      "target" : ""
+    }]
+  }]
+}

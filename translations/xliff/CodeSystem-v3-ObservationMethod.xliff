@@ -1,0 +1,2490 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ObservationMethod" original="Resource CodeSystem-v3-ObservationMethod" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_DecisionObservationMethod">
+        <source>DecisionObservationMethod</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_DecisionObservationMethod@definition">
+        <source>Provides codes for decision methods, initially for assessing the causality of events.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="ALGM">
+        <source>algorithm</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="ALGM@definition">
+        <source>Reaching a decision through the application of an algorithm designed to weigh the different factors involved.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="BYCL">
+        <source>bayesian calculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="BYCL@definition">
+        <source>Reaching a decision through the use of Bayesian statistical analysis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="GINT">
+        <source>global introspection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="GINT@definition">
+        <source>Reaching a decision by consideration of the totality of factors involved in order to reach a judgement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_GeneticObservationMethod">
+        <source>GeneticObservationMethod</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_GeneticObservationMethod@definition">
+        <source>A code that provides additional detail about the means or technique used to ascertain the genetic analysis. Example, PCR, Micro Array</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="PCR">
+        <source>PCR</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="PCR@definition">
+        <source>**Description:** Polymerase Chain Reaction</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_ObservationMethodAggregate">
+        <source>observation method aggregate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_ObservationMethodAggregate@definition">
+        <source>Provides additional detail about the aggregation methods used to compute the aggregated values for an observation. This is an abstract code.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="AVERAGE">
+        <source>average</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="AVERAGE@definition">
+        <source>Average of non-null values in the referenced set of values</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="COUNT">
+        <source>count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="COUNT@definition">
+        <source>Count of non-null values in the referenced set of values</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MAX">
+        <source>maxima</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MAX@definition">
+        <source>Largest of all non-null values in the referenced set of values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MEDIAN">
+        <source>median</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MEDIAN@definition">
+        <source>The median of all non-null values in the referenced set of values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MIN">
+        <source>minima</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MIN@definition">
+        <source>Smallest of all non-null values in the referenced set of values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MODE">
+        <source>mode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="MODE@definition">
+        <source>The most common value of all non-null values in the referenced set of values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="STDEV.P">
+        <source>population standard deviation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="STDEV.P@definition">
+        <source>Standard Deviation of the values in the referenced set of values, computed over the population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="STDEV.S">
+        <source>sample standard deviation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="STDEV.S@definition">
+        <source>Standard Deviation of the values in the referenced set of values, computed over a sample of the population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="SUM">
+        <source>sum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="SUM@definition">
+        <source>Sum of non-null values in the referenced set of values</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VARIANCE.P">
+        <source>population variance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VARIANCE.P@definition">
+        <source>Variance of the values in the referenced set of values, computed over the population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VARIANCE.S">
+        <source>sample variance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VARIANCE.S@definition">
+        <source>Variance of the values in the referenced set of values, computed over a sample of the population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_VerificationMethod">
+        <source>VerificationMethod</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VDOC">
+        <source>document verification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VDOC@definition">
+        <source>Verification by means of document.
+
+*Example:* Fax, letter, attachment to e-mail.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VREG">
+        <source>registry verification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VREG@definition">
+        <source>verification by means of a response to an electronic query
+
+*Example:* query message to a Covered Party registry application or Coverage Administrator.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VTOKEN">
+        <source>electronic token verification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VTOKEN@definition">
+        <source>Verification by means of electronic token.
+
+*Example:* smartcard, magnetic swipe card, RFID device.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VVOICE">
+        <source>voice-based verification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="VVOICE@definition">
+        <source>Verification by means of voice.
+
+*Example:* By speaking with or calling the Coverage Administrator or Covered Party</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0001">
+        <source>Complement fixation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0001@definition">
+        <source>Complement fixation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0002">
+        <source>Computed axial tomography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0002@definition">
+        <source>Computed axial tomography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0003">
+        <source>HLAR agar test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0003@definition">
+        <source>Susceptibility, High Level Aminoglycoside Resistance agar test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0004">
+        <source>Macroscopic observation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0004@definition">
+        <source>Visual, Macroscopic observation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0005">
+        <source>Magnetic resonance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0005@definition">
+        <source>Computed, Magnetic resonance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0006">
+        <source>Morphometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0006@definition">
+        <source>Computed, Morphometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0007">
+        <source>Positron emission tomography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0007@definition">
+        <source>Computed, Positron emission tomography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0008">
+        <source>SAMHSA confirmation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0008@definition">
+        <source>SAMHSA drug assay confirmation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0009">
+        <source>SAMHSA screening</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0009@definition">
+        <source>SAMHSA drug assay screening</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0010">
+        <source>Serum Neutralization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0010@definition">
+        <source>Serum Neutralization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0011">
+        <source>Titration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0011@definition">
+        <source>Titration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0012">
+        <source>Ultrasound</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0012@definition">
+        <source>Ultrasound</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0013">
+        <source>X-ray crystallography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0013@definition">
+        <source>X-ray crystallography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0014">
+        <source>Agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0014@definition">
+        <source>Agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0015">
+        <source>Buffered acidified plate agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0015@definition">
+        <source>Agglutination, Buffered acidified plate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0016">
+        <source>Card agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0016@definition">
+        <source>Agglutination, Card</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0017">
+        <source>Hemagglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0017@definition">
+        <source>Agglutination, Hemagglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0018">
+        <source>Hemagglutination inhibition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0018@definition">
+        <source>Agglutination, Hemagglutination inhibition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0019">
+        <source>Latex agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0019@definition">
+        <source>Agglutination, Latex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0020">
+        <source>Plate agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0020@definition">
+        <source>Agglutination, Plate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0021">
+        <source>Rapid agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0021@definition">
+        <source>Agglutination, Rapid Plate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0022">
+        <source>RBC agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0022@definition">
+        <source>Agglutination, RBC</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0023">
+        <source>Rivanol agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0023@definition">
+        <source>Agglutination, Rivanol</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0024">
+        <source>Tube agglutination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0024@definition">
+        <source>Agglutination, Tube</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0025">
+        <source>Bioassay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0025@definition">
+        <source>Bioassay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0026">
+        <source>Animal Inoculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0026@definition">
+        <source>Bioassay, Animal Inoculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0027">
+        <source>Cytotoxicity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0027@definition">
+        <source>Bioassay, Cytotoxicity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0028">
+        <source>Embryo infective dose 50</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0028@definition">
+        <source>Bioassay, Embryo Infective Dose 50</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0029">
+        <source>Embryo lethal dose 50</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0029@definition">
+        <source>Bioassay, Embryo Lethal Dose 50</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0030">
+        <source>Mouse intercerebral inoculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0030@definition">
+        <source>Bioassay, Mouse intercerebral inoculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0031">
+        <source>Bioassay, qualitative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0031@definition">
+        <source>Bioassay, qualitative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0032">
+        <source>Bioassay, quantitative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0032@definition">
+        <source>Bioassay, quantitative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0033">
+        <source>Chemical method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0033@definition">
+        <source>Chemical</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0034">
+        <source>Differential light absorption chemical test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0034@definition">
+        <source>Chemical, Differential light absorption</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0035">
+        <source>Dipstick</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0035@definition">
+        <source>Chemical, Dipstick</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0036">
+        <source>Dipstick colorimetric laboratory test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0036@definition">
+        <source>Chemical, Dipstick colorimetric laboratory test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0037">
+        <source>Test strip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0037@definition">
+        <source>Chemical, Test strip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0038">
+        <source>Chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0038@definition">
+        <source>Chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0039">
+        <source>Affinity chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0039@definition">
+        <source>Chromatography, Affinity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0040">
+        <source>Gas liquid chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0040@definition">
+        <source>Chromatography, Gas liquid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0041">
+        <source>High performance liquid chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0041@definition">
+        <source>Chromatography, High performance liquid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0042">
+        <source>Liquid Chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0042@definition">
+        <source>Chromatography, Liquid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0043">
+        <source>Protein A affinity chromatography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0043@definition">
+        <source>Chromatography, Protein A affinity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0044">
+        <source>Coagulation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0044@definition">
+        <source>Coagulation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0045">
+        <source>Tilt tube coagulation time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0045@definition">
+        <source>Coagulation, Tilt tube</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0046">
+        <source>Tilt tube reptilase induced coagulation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0046@definition">
+        <source>Coagulation, Tilt tube reptilase induced</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0047">
+        <source>Automated count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0047@definition">
+        <source>Count, Automated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0048">
+        <source>Manual cell count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0048@definition">
+        <source>Count, Manual</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0049">
+        <source>Platelet count, Rees-Ecker</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0049@definition">
+        <source>Count, Platelet, Rees-Ecker</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0050">
+        <source>Aerobic Culture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0050@definition">
+        <source>Culture, Aerobic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0051">
+        <source>Anaerobic Culture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0051@definition">
+        <source>Culture, Anaerobic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0052">
+        <source>Chicken embryo culture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0052@definition">
+        <source>Culture, Chicken Embryo</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0053">
+        <source>Delayed secondary enrichment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0053@definition">
+        <source>Culture, Delayed secondary enrichment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0054">
+        <source>Microaerophilic Culture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0054@definition">
+        <source>Culture, Microaerophilic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0055">
+        <source>Quantitative microbial culture, cup</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0055@definition">
+        <source>Culture, Quantitative microbial, cup</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0056">
+        <source>Quantitative microbial culture, droplet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0056@definition">
+        <source>Culture, Quantitative microbial, droplet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0057">
+        <source>Quantitative microbial culture, filter paper</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0057@definition">
+        <source>Culture, Quantitative microbial, filter paper</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0058">
+        <source>Quantitative microbial culture, pad culture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0058@definition">
+        <source>Culture, Quantitative microbial, pad</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0059">
+        <source>Quantitative microbial culture, pour plate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0059@definition">
+        <source>Culture, Quantitative microbial, pour plate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0060">
+        <source>Quantitative microbial culture, surface streak</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0060@definition">
+        <source>Culture, Quantitative microbial, surface streak</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0061">
+        <source>Somatic Cell culture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0061@definition">
+        <source>Culture, Somatic Cell</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0062">
+        <source>Agar diffusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0062@definition">
+        <source>Diffusion, Agar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0063">
+        <source>Agar Gel Immunodiffusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0063@definition">
+        <source>Diffusion, Agar Gel Immunodiffusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0064">
+        <source>Electrophoresis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0064@definition">
+        <source>Electrophoresis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0065">
+        <source>Agaorse gel electrophoresis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0065@definition">
+        <source>Electrophoresis, Agaorse gel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0066">
+        <source>Electrophoresis, citrate agar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0066@definition">
+        <source>Electrophoresis, citrate agar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0067">
+        <source>Immunoelectrophoresis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0067@definition">
+        <source>Electrophoresis, Immuno</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0068">
+        <source>Polyacrylamide gel electrophoresis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0068@definition">
+        <source>Electrophoresis, Polyacrylamide gel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0069">
+        <source>Starch gel electrophoresis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0069@definition">
+        <source>Electrophoresis, Starch gel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0070">
+        <source>ELISA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0070@definition">
+        <source>ELISA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0071">
+        <source>ELISA, antigen capture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0071@definition">
+        <source>ELISA, antigen capture</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0072">
+        <source>ELISA, avidin biotin peroxidase complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0072@definition">
+        <source>ELISA, avidin biotin peroxidase complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0073">
+        <source>Kinetic ELISA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0073@definition">
+        <source>ELISA, Kinetic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0074">
+        <source>ELISA, peroxidase-antiperoxidase</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0074@definition">
+        <source>ELISA, peroxidase-antiperoxidase</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0075">
+        <source>API 20 Strep</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0075@definition">
+        <source>Identification, API 20 Strep</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0076">
+        <source>API 20A</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0076@definition">
+        <source>Identification, API 20A</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0077">
+        <source>API 20C AUX</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0077@definition">
+        <source>Identification, API 20C AUX</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0078">
+        <source>API 20E</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0078@definition">
+        <source>Identification, API 20E</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0079">
+        <source>API 20NE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0079@definition">
+        <source>Identification, API 20NE</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0080">
+        <source>API 50 CH</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0080@definition">
+        <source>Identification, API 50 CH</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0081">
+        <source>API An-IDENT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0081@definition">
+        <source>Identification, API An-IDENT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0082">
+        <source>API Coryne</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0082@definition">
+        <source>Identification, API Coryne</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0083">
+        <source>API Rapid 20E</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0083@definition">
+        <source>Identification, API Rapid 20E</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0084">
+        <source>API Staph</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0084@definition">
+        <source>Identification, API Staph</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0085">
+        <source>API ZYM</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0085@definition">
+        <source>Identification, API ZYM</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0086">
+        <source>Bacterial identification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0086@definition">
+        <source>Identification, Bacterial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0087">
+        <source>mini VIDAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0087@definition">
+        <source>Identification, mini VIDAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0088">
+        <source>Phage susceptibility typing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0088@definition">
+        <source>Identification, Phage susceptibility typing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0089">
+        <source>Quad-FERM+</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0089@definition">
+        <source>Identification, Quad-FERM+</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0090">
+        <source>RAPIDEC Staph</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0090@definition">
+        <source>Identification, RAPIDEC Staph</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0091">
+        <source>Staphaurex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0091@definition">
+        <source>Identification, Staphaurex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0092">
+        <source>VIDAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0092@definition">
+        <source>Identification, VIDAS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0093">
+        <source>Vitek</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0093@definition">
+        <source>Identification, Vitek</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0094">
+        <source>VITEK 2</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0094@definition">
+        <source>Identification, VITEK 2</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0095">
+        <source>Immune stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0095@definition">
+        <source>Immune stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0096">
+        <source>Immunofluorescent antibody, direct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0096@definition">
+        <source>Immune stain, Immunofluorescent antibody, direct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0097">
+        <source>Immunofluorescent antibody, indirect</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0097@definition">
+        <source>Immune stain, Immunofluorescent antibody, indirect</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0098">
+        <source>Immunoperoxidase, Avidin-Biotin Complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0098@definition">
+        <source>Immune stain, Immunoperoxidase, Avidin-Biotin Complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0099">
+        <source>Immunoperoxidase, Peroxidase anti-peroxidase complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0099@definition">
+        <source>Immune stain, Immunoperoxidase, Peroxidase anti-peroxidase complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0100">
+        <source>Immunoperoxidase, Protein A-peroxidase complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0100@definition">
+        <source>Immune stain, Immunoperoxidase, Protein A-peroxidase complex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0101">
+        <source>Immunoassay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0101@definition">
+        <source>Immunoassay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0102">
+        <source>Immunoassay, qualitative, multiple step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0102@definition">
+        <source>Immunoassay, qualitative, multiple step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0103">
+        <source>Immunoassay, qualitative, single step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0103@definition">
+        <source>Immunoassay, qualitative, single step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0104">
+        <source>Radioimmunoassay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0104@definition">
+        <source>Immunoassay, Radioimmunoassay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0105">
+        <source>Immunoassay, semi-quantitative, multiple step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0105@definition">
+        <source>Immunoassay, semi-quantitative, multiple step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0106">
+        <source>Immunoassay, semi-quantitative, single step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0106@definition">
+        <source>Immunoassay, semi-quantitative, single step</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0107">
+        <source>Microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0107@definition">
+        <source>Microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0108">
+        <source>Darkfield microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0108@definition">
+        <source>Microscopy, Darkfield</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0109">
+        <source>Electron microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0109@definition">
+        <source>Microscopy, Electron</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0110">
+        <source>Electron microscopy tomography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0110@definition">
+        <source>Microscopy, Electron microscopy tomography</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0111">
+        <source>Electron microscopy, negative stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0111@definition">
+        <source>Microscopy, Electron, negative stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0112">
+        <source>Electron microscopy, thick section</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0112@definition">
+        <source>Microscopy, Electron, thick section transmission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0113">
+        <source>Electron microscopy, thin section</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0113@definition">
+        <source>Microscopy, Electron, thin section transmission</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0114">
+        <source>Microscopy, Light</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0114@definition">
+        <source>Microscopy, Light</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0115">
+        <source>Polarizing light microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0115@definition">
+        <source>Microscopy, Polarized light</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0116">
+        <source>Scanning electron microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0116@definition">
+        <source>Microscopy, Scanning electron</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0117">
+        <source>Transmission electron microscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0117@definition">
+        <source>Microscopy, Transmission electron</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0118">
+        <source>Transparent tape direct examination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0118@definition">
+        <source>Microscopy, Transparent tape direct examination</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0119">
+        <source>3 Self-Sustaining Sequence Replication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0119@definition">
+        <source>Molecular, 3 Self-Sustaining Sequence Replication</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0120">
+        <source>Branched Chain DNA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0120@definition">
+        <source>Molecular, Branched Chain DNA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0121">
+        <source>Hybridization Protection Assay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0121@definition">
+        <source>Molecular, Hybridization Protection Assay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0122">
+        <source>Immune blot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0122@definition">
+        <source>Molecular, Immune blot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0123">
+        <source>In-situ hybridization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0123@definition">
+        <source>Molecular, In-situ hybridization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0124">
+        <source>Ligase Chain Reaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0124@definition">
+        <source>Molecular, Ligase Chain Reaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0125">
+        <source>Ligation Activated Transcription</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0125@definition">
+        <source>Molecular, Ligation Activated Transcription</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0126">
+        <source>Nucleic Acid Probe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0126@definition">
+        <source>Molecular, Nucleic Acid Probe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0128">
+        <source>Nucleic acid probe with amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0128@definition">
+        <source>Molecular, Nucleic acid probe with amplification
+
+*Rationale:* Duplicate of code 0126. Use code 0126 instead.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0129">
+        <source>Nucleic acid probe with target amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0129@definition">
+        <source>Molecular, Nucleic acid probe with target amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0130">
+        <source>Nucleic acid reverse transcription</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0130@definition">
+        <source>Molecular, Nucleic acid reverse transcription</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0131">
+        <source>Nucleic Acid Sequence Based Analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0131@definition">
+        <source>Molecular, Nucleic Acid Sequence Based Analysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0132">
+        <source>Polymerase chain reaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0132@definition">
+        <source>Molecular, Polymerase chain reaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0133">
+        <source>Q-Beta Replicase or probe amplification category method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0133@definition">
+        <source>Molecular, Q-Beta Replicase or probe amplification category method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0134">
+        <source>Restriction Fragment Length Polymorphism</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0134@definition">
+        <source>Molecular, Restriction Fragment Length Polymorphism</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0135">
+        <source>Southern Blot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0135@definition">
+        <source>Molecular, Southern Blot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0136">
+        <source>Strand Displacement Amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0136@definition">
+        <source>Molecular, Strand Displacement Amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0137">
+        <source>Transcription Mediated Amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0137@definition">
+        <source>Molecular, Transcription Mediated Amplification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0138">
+        <source>Western Blot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0138@definition">
+        <source>Molecular, Western Blot</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0139">
+        <source>Flocculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0139@definition">
+        <source>Precipitation, Flocculation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0140">
+        <source>Immune precipitation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0140@definition">
+        <source>Precipitation, Immune precipitation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0141">
+        <source>Milk ring test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0141@definition">
+        <source>Precipitation, Milk ring test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0142">
+        <source>Precipitin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0142@definition">
+        <source>Precipitation, Precipitin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0143">
+        <source>Acid fast stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0143@definition">
+        <source>Stain, Acid fast</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0144">
+        <source>Acid fast stain, fluorochrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0144@definition">
+        <source>Stain, Acid fast, fluorochrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0145">
+        <source>Acid fast stain, Kinyoun's cold carbolfuchsin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0145@definition">
+        <source>Stain, Acid fast, Kinyoun's cold carbolfuchsin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0146">
+        <source>Acid fast stain, Ziehl-Neelsen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0146@definition">
+        <source>Stain, Acid fast, Ziehl-Neelsen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0147">
+        <source>Acid phosphatase stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0147@definition">
+        <source>Stain, Acid phosphatase</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0148">
+        <source>Acridine orange stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0148@definition">
+        <source>Stain, Acridine orange</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0149">
+        <source>Active brilliant orange KH stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0149@definition">
+        <source>Stain, Active brilliant orange KH</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0150">
+        <source>Alazarin red S stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0150@definition">
+        <source>Stain, Alazarin red S</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0151">
+        <source>Alcian blue stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0151@definition">
+        <source>Stain, Alcian blue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0152">
+        <source>Alcian blue with Periodic acid Schiff stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0152@definition">
+        <source>Stain, Alcian blue with Periodic acid Schiff</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0153">
+        <source>Argentaffin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0153@definition">
+        <source>Stain, Argentaffin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0154">
+        <source>Argentaffin silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0154@definition">
+        <source>Stain, Argentaffin silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0155">
+        <source>Azure-eosin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0155@definition">
+        <source>Stain, Azure-eosin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0156">
+        <source>Basic Fuschin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0156@definition">
+        <source>Stain, Basic Fuschin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0157">
+        <source>Bennhold stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0157@definition">
+        <source>Stain, Bennhold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0158">
+        <source>Bennhold's Congo red stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0158@definition">
+        <source>Stain, Bennhold's Congo red</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0159">
+        <source>Bielschowsky stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0159@definition">
+        <source>Stain, Bielschowsky</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0160">
+        <source>Bielschowsky's silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0160@definition">
+        <source>Stain, Bielschowsky's silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0161">
+        <source>Bleach stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0161@definition">
+        <source>Stain, Bleach</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0162">
+        <source>Bodian stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0162@definition">
+        <source>Stain, Bodian</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0163">
+        <source>Brown-Brenn stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0163@definition">
+        <source>Stain, Brown-Brenn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0164">
+        <source>Butyrate-esterase stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0164@definition">
+        <source>Stain, Butyrate-esterase</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0165">
+        <source>Calcofluor white fluorescent stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0165@definition">
+        <source>Stain, Calcofluor white fluorescent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0166">
+        <source>Carbol-fuchsin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0166@definition">
+        <source>Stain, Carbol-fuchsin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0167">
+        <source>Carmine stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0167@definition">
+        <source>Stain, Carmine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0168">
+        <source>Churukian-Schenk stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0168@definition">
+        <source>Stain, Churukian-Schenk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0169">
+        <source>Congo red stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0169@definition">
+        <source>Stain, Congo red</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0170">
+        <source>Cresyl echt violet stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0170@definition">
+        <source>Stain, Cresyl echt violet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0171">
+        <source>Crystal violet stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0171@definition">
+        <source>Stain, Crystal violet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0172">
+        <source>De Galantha stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0172@definition">
+        <source>Stain, De Galantha</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0173">
+        <source>Dieterle silver impregnation stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0173@definition">
+        <source>Stain, Dieterle silver impregnation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0174">
+        <source>Fite-Farco stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0174@definition">
+        <source>Stain, Fite-Farco</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0175">
+        <source>Fontana-Masson silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0175@definition">
+        <source>Stain, Fontana-Masson silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0176">
+        <source>Fouchet stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0176@definition">
+        <source>Stain, Fouchet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0177">
+        <source>Gomori stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0177@definition">
+        <source>Stain, Gomori</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0178">
+        <source>Gomori methenamine silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0178@definition">
+        <source>Stain, Gomori methenamine silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0179">
+        <source>Gomori-Wheatly trichrome stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0179@definition">
+        <source>Stain, Gomori-Wheatly trichrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0180">
+        <source>Gridley stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0180@definition">
+        <source>Stain, Gridley</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0181">
+        <source>Grimelius silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0181@definition">
+        <source>Stain, Grimelius silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0182">
+        <source>Grocott stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0182@definition">
+        <source>Stain, Grocott</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0183">
+        <source>Grocott methenamine silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0183@definition">
+        <source>Stain, Grocott methenamine silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0184">
+        <source>Hale's colloidal ferric oxide stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0184@definition">
+        <source>Stain, Hale's colloidal ferric oxide</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0185">
+        <source>Hale's colloidal iron stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0185@definition">
+        <source>Stain, Hale's colloidal iron</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0186">
+        <source>Hansel stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0186@definition">
+        <source>Stain, Hansel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0187">
+        <source>Harris regressive hematoxylin and eosin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0187@definition">
+        <source>Stain, Harris regressive hematoxylin and eosin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0188">
+        <source>Hematoxylin and eosin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0188@definition">
+        <source>Stain, Hematoxylin and eosin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0189">
+        <source>Highman stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0189@definition">
+        <source>Stain, Highman</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0190">
+        <source>Holzer stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0190@definition">
+        <source>Stain, Holzer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0191">
+        <source>Iron hematoxylin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0191@definition">
+        <source>Stain, Iron hematoxylin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0192">
+        <source>Jones stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0192@definition">
+        <source>Stain, Jones</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0193">
+        <source>Jones methenamine silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0193@definition">
+        <source>Stain, Jones methenamine silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0194">
+        <source>Kossa stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0194@definition">
+        <source>Stain, Kossa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0195">
+        <source>Lawson-Van Gieson stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0195@definition">
+        <source>Stain, Lawson-Van Gieson</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0196">
+        <source>Loeffler methylene blue stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0196@definition">
+        <source>Stain, Loeffler methylene blue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0197">
+        <source>Luxol fast blue with cresyl violet stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0197@definition">
+        <source>Stain, Luxol fast blue with cresyl violet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0198">
+        <source>Luxol fast blue with Periodic acid-Schiff stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0198@definition">
+        <source>Stain, Luxol fast blue with Periodic acid-Schiff</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0199">
+        <source>MacNeal's tetrachrome blood stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0199@definition">
+        <source>Stain, MacNeal's tetrachrome blood</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0200">
+        <source>Mallory-Heidenhain stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0200@definition">
+        <source>Stain, Mallory-Heidenhain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0201">
+        <source>Masson trichrome stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0201@definition">
+        <source>Stain, Masson trichrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0202">
+        <source>Mayer mucicarmine stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0202@definition">
+        <source>Stain, Mayer mucicarmine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0203">
+        <source>Mayers progressive hematoxylin and eosin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0203@definition">
+        <source>Stain, Mayers progressive hematoxylin and eosin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0204">
+        <source>May-Grunwald Giemsa stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0204@definition">
+        <source>Stain, May-Grunwald Giemsa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0205">
+        <source>Methyl green stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0205@definition">
+        <source>Stain, Methyl green</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0206">
+        <source>Methyl green pyronin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0206@definition">
+        <source>Stain, Methyl green pyronin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0207">
+        <source>Modified Gomori-Wheatly trichrome stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0207@definition">
+        <source>Stain, Modified Gomori-Wheatly trichrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0208">
+        <source>Modified Masson trichrome stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0208@definition">
+        <source>Stain, Modified Masson trichrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0209">
+        <source>Modified trichrome stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0209@definition">
+        <source>Stain, Modified trichrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0210">
+        <source>Movat pentachrome stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0210@definition">
+        <source>Stain, Movat pentachrome</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0211">
+        <source>Mucicarmine stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0211@definition">
+        <source>Stain, Mucicarmine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0212">
+        <source>Neutral red stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0212@definition">
+        <source>Stain, Neutral red</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0213">
+        <source>Night blue stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0213@definition">
+        <source>Stain, Night blue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0214">
+        <source>Non-specific esterase stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0214@definition">
+        <source>Stain, Non-specific esterase</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0215">
+        <source>Oil red-O stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0215@definition">
+        <source>Stain, Oil red-O</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0216">
+        <source>Orcein stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0216@definition">
+        <source>Stain, Orcein</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0217">
+        <source>Perls' stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0217@definition">
+        <source>Stain, Perls'</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0218">
+        <source>Phosphotungstic acid-hematoxylin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0218@definition">
+        <source>Stain, Phosphotungstic acid-hematoxylin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0219">
+        <source>Potassium ferrocyanide stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0219@definition">
+        <source>Stain, Potassium ferrocyanide</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0220">
+        <source>Prussian blue stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0220@definition">
+        <source>Stain, Prussian blue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0221">
+        <source>Putchler modified Bennhold stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0221@definition">
+        <source>Stain, Putchler modified Bennhold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0222">
+        <source>Quinacrine fluorescent stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0222@definition">
+        <source>Stain, Quinacrine fluorescent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0223">
+        <source>Reticulin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0223@definition">
+        <source>Stain, Reticulin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0224">
+        <source>Rhodamine stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0224@definition">
+        <source>Stain, Rhodamine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0225">
+        <source>Safranin stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0225@definition">
+        <source>Stain, Safranin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0226">
+        <source>Schmorl stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0226@definition">
+        <source>Stain, Schmorl</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0227">
+        <source>Seiver-Munger stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0227@definition">
+        <source>Stain, Seiver-Munger</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0228">
+        <source>Silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0228@definition">
+        <source>Stain, Silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0229">
+        <source>Specific esterase stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0229@definition">
+        <source>Stain, Specific esterase</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0230">
+        <source>Steiner silver stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0230@definition">
+        <source>Stain, Steiner silver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0231">
+        <source>Sudan III stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0231@definition">
+        <source>Stain, Sudan III</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0232">
+        <source>Sudan IVI stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0232@definition">
+        <source>Stain, Sudan IVI</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0233">
+        <source>Sulfated alcian blue stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0233@definition">
+        <source>Stain, Sulfated alcian blue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0234">
+        <source>Supravital stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0234@definition">
+        <source>Stain, Supravital</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0235">
+        <source>Thioflavine-S stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0235@definition">
+        <source>Stain, Thioflavine-S</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0236">
+        <source>Three micron Giemsa stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0236@definition">
+        <source>Stain, Three micron Giemsa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0237">
+        <source>Vassar-Culling stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0237@definition">
+        <source>Stain, Vassar-Culling</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0238">
+        <source>Vital Stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0238@definition">
+        <source>Stain, Vital</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0239">
+        <source>von Kossa stain</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0239@definition">
+        <source>Stain, von Kossa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0243">
+        <source>Minimum bactericidal concentration test, macrodilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0243@definition">
+        <source>Susceptibility, Minimum bactericidal concentration, macrodilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0244">
+        <source>Minimum bactericidal concentration test, microdilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0244@definition">
+        <source>Susceptibility, Minimum bactericidal concentration, microdilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0247">
+        <source>Turbidometric</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0247@definition">
+        <source>Turbidometric</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0248">
+        <source>Refractometric</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0248@definition">
+        <source>Turbidometric, Refractometric</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0249">
+        <source>Thin layer chromatography (TLC)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0249@definition">
+        <source>Chromatography, Thin Layer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0250">
+        <source>EMIT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0250@definition">
+        <source>Immunoassay, enzyme-multiplied technique (EMIT)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0251">
+        <source>Flow cytometry (FC)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0251@definition">
+        <source>Flow Cytometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0252">
+        <source>Radial immunodiffusion (RID)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0252@definition">
+        <source>Radial Immunodiffusion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0253">
+        <source>Fluorescence polarization immunoassay (FPIA)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0253@definition">
+        <source>Immunoassay, Fluorescence Polarization</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0254">
+        <source>Immunofixation electrophoresis (IFE)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0254@definition">
+        <source>Electrophoresis, Immunofixation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0255">
+        <source>Equilibrium dialysis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0255@definition">
+        <source>Dialysis, Direct Equilibrium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0256">
+        <source>Kleihauer-Betke acid elution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0256@definition">
+        <source>Acid Elution, Kleihauer-Betke Method</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0257">
+        <source>Anti-complement immunofluorescence (ACIF)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0257@definition">
+        <source>Immunofluorescence, Anti-Complement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0258">
+        <source>GC/MS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0258@definition">
+        <source>Gas Chromatography/Mass Spectroscopy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0259">
+        <source>Nephelometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0259@definition">
+        <source>Light Scatter, Nephelometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0260">
+        <source>IgE immunoassay antibody</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0260@definition">
+        <source>Immunoassay, IgE Antibody Test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0261">
+        <source>Lymphocyte Microcytotoxicity Assay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0261@definition">
+        <source>Lymphocyte Microcytotoxicity Assay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0262">
+        <source>Spectrophotometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0262@definition">
+        <source>Spectrophotometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0263">
+        <source>Atomic absorption spectrophotometry (AAS)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0263@definition">
+        <source>Spectrophotometry, Atomic Absorption</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0264">
+        <source>Ion selective electrode (ISE)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0264@definition">
+        <source>Electrochemical, Ion Selective Electrode</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0265">
+        <source>Gas chromatography (GC)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0265@definition">
+        <source>Chromatography, Gas</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0266">
+        <source>Isoelectric focusing (IEF)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0266@definition">
+        <source>Isoelectric Focusing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0267">
+        <source>Immunochemiluminescence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0267@definition">
+        <source>Immunoassay, Chemiluminescent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0268">
+        <source>Microparticle enzyme immunoassay (MEIA)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0268@definition">
+        <source>Immunoassay, Microparticle Enzyme</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0269">
+        <source>ICP/MS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0269@definition">
+        <source>Inductively-Coupled Plasma/Mass Spectrometry</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0270">
+        <source>Immunoradiometric assay (IRMA)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0270@definition">
+        <source>Immunoassay, Immunoradiometric Assay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0271">
+        <source>Photo optical clot detection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0271@definition">
+        <source>Coagulation, Photo Optical Clot Detection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0280">
+        <source>Susceptibility Testing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0280@definition">
+        <source>Test methods designed to determine a microorganismaTMs susceptibility to being killed by an antibiotic.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0240">
+        <source>Antibiotic sensitivity, disk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0240@definition">
+        <source>Susceptibility, Antibiotic sensitivity, disk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0241">
+        <source>BACTEC susceptibility test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0241@definition">
+        <source>Susceptibility, BACTEC susceptibility test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0242">
+        <source>Disk dilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0242@definition">
+        <source>Susceptibility, Disk dilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0272">
+        <source>Minimum Inhibitory Concentration</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0272@definition">
+        <source>Testing to measure the minimum concentration of the antibacterial agent in a given culture medium below which bacterial growth is not inhibited.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0245">
+        <source>Minimum Inhibitory Concentration, macrodilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0245@definition">
+        <source>Susceptibility, Minimum Inhibitory concentration, macrodilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0246">
+        <source>Minimum Inhibitory Concentration, microdilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0246@definition">
+        <source>Susceptibility, Minimum Inhibitory concentration, microdilution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0273">
+        <source>Viral Genotype Susceptibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0274">
+        <source>Viral Phenotype Susceptibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0275">
+        <source>Gradient Strip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0275a">
+        <source>Minimum Lethal Concentration (MLC)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0276">
+        <source>Slow Mycobacteria Susceptibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0276@definition">
+        <source>Testing to measure the minimum concentration of the antibacterial agent in a given culture medium below which bacterial growth is not inhibited.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0277">
+        <source>Serum bactericidal titer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0278">
+        <source>Agar screen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0279">
+        <source>Disk induction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_AllergyTestObservationMethod">
+        <source>allergy test observation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_AllergyTestObservationMethod@definition">
+        <source>**Description:**Provides additional methodology information not present in the associated AllergyTestCode term.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_CommonClinicalObservationMethod">
+        <source>common clinical observation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="_CommonClinicalObservationMethod@definition">
+        <source>**Description:**Used in a patient care message to value simple clinical (non-lab) observation methods, such as found in SOAP (subjective, objective, assessment, plan) progress notes: subjective section (used for history from patient and other informants); objective section (used for physical exam, lab, and other common results), and assessment section (used for the clinicians assessment of the implications of subjective and objective sections).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0127">
+        <source>Nucleic acid probe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="0127@definition">
+        <source>Molecular, Nucleic acid probe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!PCR@definition">
+        <source>Description: Polymerase Chain Reaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!_VerificationMethod@definition">
+        <source>VerificationMethod</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!VDOC@definition">
+        <source>Verification by means of document.\r\n\n                        \n                           Example: Fax, letter, attachment to e-mail.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!VREG@definition">
+        <source>verification by means of  a response to an electronic query\r\n\n                        \n                           Example: query message to a Covered Party registry application or Coverage Administrator.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!VTOKEN@definition">
+        <source>Verification by means of electronic token.\r\n\n                        \n                           Example: smartcard, magnetic swipe card, RFID device.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!VVOICE@definition">
+        <source>Verification by means of voice.\r\n\n                        \n                           Example: By speaking with or calling the Coverage Administrator or Covered Party</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0128@definition">
+        <source>Molecular, Nucleic acid probe with amplification\r\n\n                        \r\n\n                        Rationale: Duplicate of code 0126. Use code 0126 instead.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0273@definition">
+        <source>Viral Genotype Susceptibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0274@definition">
+        <source>Viral Phenotype Susceptibility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0275@definition">
+        <source>Gradient Strip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0275a@definition">
+        <source>Minimum Lethal Concentration (MLC)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0277@definition">
+        <source>Serum bactericidal titer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0278@definition">
+        <source>Agar screen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ObservationMethod" resname="!!0279@definition">
+        <source>Disk induction</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-map-source-list-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "first",
+      "source" : "First",
+      "target" : ""
+    },
+    {
+      "id" : "first@definition",
+      "source" : "Only process this rule for the first in the list.",
+      "target" : ""
+    },
+    {
+      "id" : "not_first",
+      "source" : "All but the first",
+      "target" : ""
+    },
+    {
+      "id" : "not_first@definition",
+      "source" : "Process this rule for all but the first.",
+      "target" : ""
+    },
+    {
+      "id" : "last",
+      "source" : "Last",
+      "target" : ""
+    },
+    {
+      "id" : "last@definition",
+      "source" : "Only process this rule for the last in the list.",
+      "target" : ""
+    },
+    {
+      "id" : "not_last",
+      "source" : "All but the last",
+      "target" : ""
+    },
+    {
+      "id" : "not_last@definition",
+      "source" : "Process this rule for all but the last.",
+      "target" : ""
+    },
+    {
+      "id" : "only_one",
+      "source" : "Enforce only one",
+      "target" : ""
+    },
+    {
+      "id" : "only_one@definition",
+      "source" : "Only process this rule is there is only item.",
+      "target" : ""
+    }]
+  }]
+}

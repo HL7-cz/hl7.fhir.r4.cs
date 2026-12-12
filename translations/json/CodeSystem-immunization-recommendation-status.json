@@ -1,0 +1,83 @@
+{
+  "id" : "CodeSystem-immunization-recommendation-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "due",
+      "source" : "Due",
+      "target" : ""
+    },
+    {
+      "id" : "due@definition",
+      "original" : "The patient is due for their next vaccination.",
+      "source" : "The patient is due (or will be due) for their next vaccination. Details on when the administration should be given can be conveyed by  proposed dates in the recommendation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "overdue",
+      "source" : "Overdue",
+      "target" : ""
+    },
+    {
+      "id" : "overdue@definition",
+      "source" : "The patient is considered overdue for their next vaccination.",
+      "target" : ""
+    },
+    {
+      "id" : "immune",
+      "source" : "Immune",
+      "target" : ""
+    },
+    {
+      "id" : "immune@definition",
+      "source" : "The patient is immune to the target disease and further immunization against the disease is not likely to provide benefit.",
+      "target" : ""
+    },
+    {
+      "id" : "contraindicated",
+      "source" : "Contraindicated",
+      "target" : ""
+    },
+    {
+      "id" : "contraindicated@definition",
+      "source" : "The patient is contraindicated for futher doses.",
+      "target" : ""
+    },
+    {
+      "id" : "seriescomplete",
+      "source" : "Series Complete",
+      "target" : null
+    },
+    {
+      "id" : "seriescomplete@definition",
+      "source" : "The patient is fully protected and no further doses are recommended.",
+      "target" : null
+    },
+    {
+      "id" : "agedout",
+      "source" : "Aged Out",
+      "target" : null
+    },
+    {
+      "id" : "agedout@definition",
+      "source" : "The patient has aged out of further doses in the recommended series.",
+      "target" : null
+    },
+    {
+      "id" : "complete",
+      "source" : "Complete",
+      "target" : ""
+    },
+    {
+      "id" : "complete@definition",
+      "source" : "The patient is fully protected and no further doses are recommended.",
+      "target" : ""
+    },
+    {
+      "id" : "!!due@definition",
+      "source" : "The patient is due for their next vaccination.",
+      "target" : ""
+    }]
+  }]
+}

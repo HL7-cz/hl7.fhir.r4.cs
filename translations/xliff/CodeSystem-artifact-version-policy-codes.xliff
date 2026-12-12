@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-artifact-version-policy-codes" original="Resource CodeSystem-artifact-version-policy-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="metadata">
+        <source>Metadata</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="metadata@definition">
+        <source>A versioning policy that allows non-substantive changes to the metadata elements of an artifact without requiring a change to the value of the version element. Metadata elements are defined as elements that characterize information about the artifact (e.g. description, publisher, useContext, jurisdiction, approvalDate, etc) as defined by the MetadataResource pattern (including elements inherited by the CanonicalResource pattern), except for identity elements (i.e. url, version, and name). Content that makes use of the metadata versioning policy SHOULD still update the date element when metadata content changes. Repositories that host content using metadata versioning SHOULD use cache control headers to ensure downstream systems are aware of the possibility of changes to the artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="strict">
+        <source>Strict</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="strict@definition">
+        <source>A versioning policy that indicates that any change to the content of an artifact, including non-substantive and metadata changes, requires a change to the value of the version element, with the exception of the `id` and `meta` elements (consistent with FHIR signature requirements) as well as the `status` (to allow for active content to be marked retired), and `lastReviewDate` (to allow for last review date to be communicated) elements. Repositories that host content using strict versioning SHOULD use cache control headers to ensure downstream systems are aware of the possibility of changes to the artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="loose">
+        <source>Loose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="loose@definition">
+        <source>A versioning policy that indicates that only breaking changes require a change to the value of the version element of the artifact. Content that makes use of the loose versioning policy SHOULD update the date element when content changes. Repositories that host content using loose versioning SHOULD use cache control headers to ensure downstream systems are aware of the possibility of changes to the artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="package">
+        <source>Package</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-version-policy-codes" resname="package@definition">
+        <source>A versioning policy that indicates that version of the artifact is managed as the version of the package in which the artifact appears. This is a common versioning policy often used when artifacts are published as part of an implementation guide, and is important to consider as it indicates that there may be version changes _without_ corresponding changes in the content of a particular artifact. For example, if an implementation guide includes questionnaires, new versions of that implementation guide may include new questionnaires, but not change existing ones, and in this case, with package-managed versions, the existing questionnaires that had no actual changes would still be published with a new version.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

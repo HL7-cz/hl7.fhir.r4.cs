@@ -1,0 +1,149 @@
+{
+  "id" : "CodeSystem-research-subject-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "candidate",
+      "source" : "Candidate",
+      "target" : ""
+    },
+    {
+      "id" : "candidate@definition",
+      "source" : "An identified person that can be considered for inclusion in a study.",
+      "target" : ""
+    },
+    {
+      "id" : "eligible",
+      "source" : "Eligible",
+      "target" : ""
+    },
+    {
+      "id" : "eligible@definition",
+      "source" : "A person that has met the eligibility criteria for inclusion in a study.",
+      "target" : ""
+    },
+    {
+      "id" : "follow-up",
+      "source" : "Follow-up",
+      "target" : ""
+    },
+    {
+      "id" : "follow-up@definition",
+      "source" : "A person is no longer receiving study intervention and/or being evaluated with tests and procedures according to the protocol, but they are being monitored on a protocol-prescribed schedule.",
+      "target" : ""
+    },
+    {
+      "id" : "ineligible",
+      "source" : "Ineligible",
+      "target" : ""
+    },
+    {
+      "id" : "ineligible@definition",
+      "original" : "A person who did not meet one or more criteria required for participation in a study is considered to have failed screening or\\nis ineligible for the study.",
+      "source" : "A person who did not meet one or more criteria required for participation in a study is considered to have failed screening or\nis ineligible for the study.",
+      "target" : "!!"
+    },
+    {
+      "id" : "not-registered",
+      "source" : "Not Registered",
+      "target" : ""
+    },
+    {
+      "id" : "not-registered@definition",
+      "source" : "A person for whom registration was not completed.",
+      "target" : ""
+    },
+    {
+      "id" : "off-study",
+      "source" : "Off-study",
+      "target" : ""
+    },
+    {
+      "id" : "off-study@definition",
+      "original" : "A person that has ended their participation on a study either because their treatment/observation is complete or through not\\nresponding, withdrawal, non-compliance and/or adverse event.",
+      "source" : "A person that has ended their participation on a study either because their treatment/observation is complete or through not\nresponding, withdrawal, non-compliance and/or adverse event.",
+      "target" : "!!"
+    },
+    {
+      "id" : "on-study",
+      "source" : "On-study",
+      "target" : ""
+    },
+    {
+      "id" : "on-study@definition",
+      "source" : "A person that is enrolled or registered on a study.",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-intervention",
+      "source" : "On-study-intervention",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-intervention@definition",
+      "source" : "The person is receiving the treatment or participating in an activity (e.g. yoga, diet, etc.) that the study is evaluating.",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-observation",
+      "source" : "On-study-observation",
+      "target" : ""
+    },
+    {
+      "id" : "on-study-observation@definition",
+      "source" : "The subject is being evaluated via tests and assessments according to the study calendar, but is not receiving any intervention. Note that this state is study-dependent and might not exist in all studies.  A synonym for this is \"short-term follow-up\".",
+      "target" : ""
+    },
+    {
+      "id" : "pending-on-study",
+      "source" : "Pending on-study",
+      "target" : ""
+    },
+    {
+      "id" : "pending-on-study@definition",
+      "source" : "A person is pre-registered for a study.",
+      "target" : ""
+    },
+    {
+      "id" : "potential-candidate",
+      "source" : "Potential Candidate",
+      "target" : ""
+    },
+    {
+      "id" : "potential-candidate@definition",
+      "source" : "A person that is potentially eligible for participation in the study.",
+      "target" : ""
+    },
+    {
+      "id" : "screening",
+      "source" : "Screening",
+      "target" : ""
+    },
+    {
+      "id" : "screening@definition",
+      "source" : "A person who is being evaluated for eligibility for a study.",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn",
+      "source" : "Withdrawn",
+      "target" : ""
+    },
+    {
+      "id" : "withdrawn@definition",
+      "source" : "The person has withdrawn their participation in the study before registration.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ineligible@definition",
+      "source" : "A person who did not meet one or more criteria required for participation in a study is considered to have failed screening or\\nis ineligible for the study.",
+      "target" : ""
+    },
+    {
+      "id" : "!!off-study@definition",
+      "source" : "A person that has ended their participation on a study either because their treatment/observation is complete or through not\\nresponding, withdrawal, non-compliance and/or adverse event.",
+      "target" : ""
+    }]
+  }]
+}

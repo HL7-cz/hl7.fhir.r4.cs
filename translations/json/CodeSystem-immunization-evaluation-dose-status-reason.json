@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-immunization-evaluation-dose-status-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "partialdose",
+      "source" : "Partial Dose",
+      "target" : null
+    },
+    {
+      "id" : "partialdose@definition",
+      "source" : "The full volume of the dose was not administered to the patient.",
+      "target" : null
+    },
+    {
+      "id" : "coldchainbreak",
+      "source" : "Cold Chain Break",
+      "target" : null
+    },
+    {
+      "id" : "coldchainbreak@definition",
+      "source" : "The vaccine experienced a cold chain break.",
+      "target" : null
+    },
+    {
+      "id" : "recall",
+      "source" : "Manufacturer Recall",
+      "target" : null
+    },
+    {
+      "id" : "recall@definition",
+      "source" : "The vaccine was recalled by the manufacturer.",
+      "target" : null
+    },
+    {
+      "id" : "adversestorage",
+      "source" : "Adverse Storage",
+      "target" : null
+    },
+    {
+      "id" : "adversestorage@definition",
+      "source" : "The vaccine experienced adverse storage conditions.",
+      "target" : null
+    },
+    {
+      "id" : "expired",
+      "source" : "Expired Product",
+      "target" : null
+    },
+    {
+      "id" : "expired@definition",
+      "source" : "The vaccine was expired at the time of administration.",
+      "target" : null
+    },
+    {
+      "id" : "outsideschedule",
+      "source" : "Outside Schedule",
+      "target" : null
+    },
+    {
+      "id" : "outsideschedule@definition",
+      "source" : "The vaccine was administered in a manner that is inconsistent with the evaluated schedule.",
+      "target" : null
+    },
+    {
+      "id" : "!!advstorage",
+      "source" : "Adverse storage condition",
+      "target" : ""
+    },
+    {
+      "id" : "!!advstorage@definition",
+      "source" : "The product was stored in a manner inconsistent with manufacturer guidelines potentially reducing the effectiveness of the product.",
+      "target" : ""
+    },
+    {
+      "id" : "!!coldchbrk",
+      "source" : "Cold chain break",
+      "target" : ""
+    },
+    {
+      "id" : "!!coldchbrk@definition",
+      "source" : "The product was stored at a temperature inconsistent with manufacturer guidelines potentially reducing the effectiveness of the product.",
+      "target" : ""
+    },
+    {
+      "id" : "!!explot",
+      "source" : "Expired lot",
+      "target" : ""
+    },
+    {
+      "id" : "!!explot@definition",
+      "source" : "The product was administered after the expiration date associated with lot of vaccine.",
+      "target" : ""
+    },
+    {
+      "id" : "!!outsidesched",
+      "source" : "Administered outside recommended schedule",
+      "target" : ""
+    },
+    {
+      "id" : "!!outsidesched@definition",
+      "source" : "The product was administered at a time inconsistent with the documented schedule.",
+      "target" : ""
+    },
+    {
+      "id" : "!!prodrecall",
+      "source" : "Product recall",
+      "target" : ""
+    },
+    {
+      "id" : "!!prodrecall@definition",
+      "source" : "The product administered has been recalled by the manufacturer.",
+      "target" : ""
+    }]
+  }]
+}

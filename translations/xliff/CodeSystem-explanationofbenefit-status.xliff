@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-explanationofbenefit-status" original="Resource CodeSystem-explanationofbenefit-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="active@definition">
+        <source>The resource instance is currently in-force.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="cancelled@definition">
+        <source>The resource instance is withdrawn, rescinded or reversed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="draft@definition">
+        <source>A new resource instance the contents of which is not complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="entered-in-error">
+        <source>Entered In Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-explanationofbenefit-status" resname="entered-in-error@definition">
+        <source>The resource instance was entered in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

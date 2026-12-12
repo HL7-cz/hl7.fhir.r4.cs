@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-immunization-program-eligibility" original="Resource CodeSystem-immunization-program-eligibility" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-immunization-program-eligibility" resname="ineligible">
+        <source>Not Eligible</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-program-eligibility" resname="ineligible@definition">
+        <source>The patient is not eligible for the funding program.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-program-eligibility" resname="uninsured">
+        <source>Uninsured</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-immunization-program-eligibility" resname="uninsured@definition">
+        <source>The patient is eligible for the funding program because they are uninsured.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

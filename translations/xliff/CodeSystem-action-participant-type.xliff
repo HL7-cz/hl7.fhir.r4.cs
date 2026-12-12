@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-action-participant-type" original="Resource CodeSystem-action-participant-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-action-participant-type" resname="patient">
+        <source>Patient</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="patient@definition">
+        <source>The participant is the patient under evaluation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="practitioner">
+        <source>Practitioner</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="practitioner@definition">
+        <source>The participant is a practitioner involved in the patient's care.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="related-person">
+        <source>Related Person</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="related-person@definition">
+        <source>The participant is a person related to the patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="device">
+        <source>Device</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-participant-type" resname="device@definition">
+        <source>The participant is a system or device used in the care of the patient.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

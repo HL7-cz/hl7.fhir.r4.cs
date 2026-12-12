@@ -1,0 +1,302 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-questionnaire-item-control" original="Resource CodeSystem-questionnaire-item-control" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="group">
+        <source>Display-related controls (abstract)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="group@definition">
+        <source>UI controls relevant to organizing groups of questions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="list">
+        <source>List</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="list@definition">
+        <source>Questions within the group should be listed sequentially</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="table">
+        <source>Vertical Answer Table</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="table@definition">
+        <source>Questions within the group are rows in the table with possible answers as columns.  Used for 'choice' questions.  The questions within a group marked with this controlType SHALL provide an enumerated list of options and SHOULD refer to the same set of options, same value set or same expression.  In the case of a 'sparse' table where some options aren't available for some questions, the order of the answers in the table is not defined and some rendering tools may refuse to display the group as a table.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="htable">
+        <source>Horizontal Answer Table</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="htable@definition">
+        <source>Questions within the group are columns in the table with possible answers as rows.  Used for 'choice' questions.  The questions within a group marked with this controlType SHALL provide an enumerated list of options and SHOULD refer to the same set of options, same value set or same expression.  In the case of a 'sparse' table where some options aren't available for some questions, the order of the answers in the table is not defined and some rendering tools may refuse to display the group as a table.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="gtable">
+        <source>Group Table</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="gtable@definition">
+        <source>Questions within the group are columns in the table with each group repetition as a row.  Used for single-answer questions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="grid">
+        <source>Group Grid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="grid@definition">
+        <source>Child items of type='group' within the 'grid' group are rows, and questions beneath the 'row' groups are organized as columns in the grid. The grid might be fully populated, but could be sparse. Questions may support different data types and/or different answer choices.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="header">
+        <source>Header</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="header@definition">
+        <source>The group is to be continuously visible at the top of the questionnaire.  Header must be a top-level item and must not be marked as repeating, but need not be the first item in the Questionnaire.  There can be at most one group of type 'header' in a Questionnaire.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="footer">
+        <source>Footer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="footer@definition">
+        <source>The group is to be continuously visible at the bottom of the questionnaire.  Footer must be a top-level item and must not be marked as repeating, but need not be the last item in a Questionnaire.  There can be at most one group of type 'footer' in a Questionnaire.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="page">
+        <source>Page</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="page@definition">
+        <source>Indicates that the content within the group should appear as a logical &quot;page&quot; when rendering the form, such that all enabled items within the page are displayed at once, but items in subsequent groups are not displayed until the user indicates a desire to move to the 'next' group.  (Header and footer groups for a questionnaire will be rendered on all pages.) This designation may also influence pagination when printing questionnaires.
+
+If a group item has this itemControl value, then all sibling items **SHALL** also be of type group and also have an itemControl value of 'page', 'header', or 'footer'.  Form fillers **SHOULD** raise an error if a Questionnaire fails to adhere to this requirement.  Page items SHOULD be a top-level item and generally should not nest (i.e. pages should not be descendants of a page group).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="tab-container">
+        <source>Tab Container</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="tab-container@definition">
+        <source>Indicates that the group represents a collection of tabs. All child items SHALL be of type 'group' and SHALL NOT declare any item controls themselves. Each child group represents one tab within the tab container, where the item.text is the label for the tab.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="display">
+        <source>Question rendering-related controls (abstract)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="display@definition">
+        <source>UI controls relevant to rendering questionnaire display items</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="inline">
+        <source>In-line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="inline@definition">
+        <source>Display item is rendered as a paragraph in a sequential position between sibling items (default behavior)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="prompt">
+        <source>Prompt</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="prompt@definition">
+        <source>Text is displayed immediately below or within the answer-entry area of the containing question item (typically as a guide for what to enter).  **Deprecation Note** - Use the [[[http://hl7.org/fhir/StructureDefinition/entryFormat]]] extension instead.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="unit">
+        <source>Unit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="unit@definition">
+        <source>Display item is rendered adjacent (horizontally or vertically) to the answer space for the parent question, typically to indicate a unit of measure.  In most circumstances, the display for the unit can be taken from the [questionnaire-unit extension](StructureDefinition-questionnaire-unit.html) and this display type will not be needed.  However, if there's a reason why the 'display' for the unit Coding is not the desired label to render when displaying the form, this display item can be used instead.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="lower">
+        <source>Lower-bound</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="lower@definition">
+        <source>Display item is rendered to the left of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'lower' bound.  E.g. 'Strongly disagree'</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="upper">
+        <source>Upper-bound</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="upper@definition">
+        <source>Display item is rendered to the right of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'upper' bound.  E.g. 'Strongly agree'</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="flyover">
+        <source>Fly-over</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="flyover@definition">
+        <source>Display item is temporarily visible over top of an item if the mouse is positioned over top of the text for the containing item</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="help">
+        <source>Help-Button</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="help@definition">
+        <source>Display item is rendered in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'help' for a question, group or the questionnaire as a whole (depending what the display item is nested within)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="legal">
+        <source>legal-Button</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="legal@definition">
+        <source>Display item is rendered in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'legal' info for a question, group or the questionnaire as a whole (depending what the display item is nested within)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="question">
+        <source>Question data-capture-related controls (abstract)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="question@definition">
+        <source>UI controls relevant to capturing question data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="autocomplete">
+        <source>Auto-complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="autocomplete@definition">
+        <source>A control which provides a list of potential matches based on text entered into a control.  Used for large choice sets where text-matching is an appropriate discovery mechanism.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="drop-down">
+        <source>Drop down</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="drop-down@definition">
+        <source>A control where an item (or multiple items) can be selected from a list that is only displayed when the user is editing the field.  This control is best used for small-to-medium sized lists of options that can reasonably be scanned and selected in a drop-down control.  If the list of options is managed by ValueSet, the designer should be confident that the set of codes will both be fully available and appropriately sized.  For larger lists, the autocomplete control is more appropriate.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="check-box">
+        <source>Check-box</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="check-box@definition">
+        <source>A control where choices are listed with a box beside them.  The box can be toggled to select or de-select a given choice.  Multiple selections may be possible.  Commonly useful for repeating items of type constrained by answerOption, answerValueset or answerExpression, however can also be used for boolean (if the checkbox is a 3-state control that allows 'unanswered' as a possibility).</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="lookup">
+        <source>Lookup</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="lookup@definition">
+        <source>A control where editing an item spawns a separate dialog box or screen permitting a user to navigate, filter or otherwise discover an appropriate match.  Useful for large choice sets where text matching is not an appropriate discovery mechanism.  Such screens must generally be tuned for the specific choice list structure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="radio-button">
+        <source>Radio Button</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="radio-button@definition">
+        <source>A control where choices are listed with a button beside them.  The button can be toggled to select or de-select a given choice.  Selecting one item deselects all others.  Used for non-repeating items with 'closed' answerOption, answerValueset or answerExpression constraints.  Can also be used for boolean so long as there is a button for 'unanswered' or it's possible to deselect all items.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="slider">
+        <source>Slider</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="slider@definition">
+        <source>A control where an axis is displayed between the high and low values and the control can be visually manipulated to select a value anywhere on the axis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="spinner">
+        <source>Spinner</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="spinner@definition">
+        <source>A control where a list of numeric or other ordered values can be scrolled through via arrows.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="text-box">
+        <source>Text Box</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="text-box@definition">
+        <source>A control where a user can type in their answer freely.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!table@definition">
+        <source>Questions within the group are rows in the table with possible answers as columns.  Used for 'choice' questions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!htable@definition">
+        <source>Questions within the group are columns in the table with possible answers as rows.  Used for 'choice' questions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!atable">
+        <source>Answer Table</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!atable@definition">
+        <source>This table has one row - for the question.  Permitted answers are columns.  Used for choice questions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!header@definition">
+        <source>The group is to be continuously visible at the top of the questionnaire</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!footer@definition">
+        <source>The group is to be continuously visible at the bottom of the questionnaire</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!text@definition">
+        <source>UI controls relevant to rendering questionnaire text items</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!inline@definition">
+        <source>Text is displayed as a paragraph in a sequential position between sibling items (default behavior)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!prompt@definition">
+        <source>Text is displayed immediately below or within the answer-entry area of the containing question item (typically as a guide for what to enter)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!unit@definition">
+        <source>Text is displayed adjacent (horizontally or vertically) to the answer space for the parent question, typically to indicate a unit of measure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!lower@definition">
+        <source>Text is displayed to the left of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'lower' bound.  E.g. 'Strongly disagree'</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!upper@definition">
+        <source>Text is displayed to the right of the set of answer choices or a scaling control for the parent question item to indicate the meaning of the 'upper' bound.  E.g. 'Strongly agree'</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!flyover@definition">
+        <source>Text is temporarily visible over top of an item if the mouse is positioned over top of the text for the containing item</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!help@definition">
+        <source>Text is displayed in a dialog box or similar control if invoked by pushing a button or some other UI-appropriate action to request 'help' for a question, group or the questionnaire as a whole (depending what the text is nested within)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!drop-down@definition">
+        <source>A control where an item (or multiple items) can be selected from a list that is only displayed when the user is editing the field.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!check-box@definition">
+        <source>A control where choices are listed with a box beside them.  The box can be toggled to select or de-select a given choice.  Multiple selections may be possible.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-questionnaire-item-control" resname="!!radio-button@definition">
+        <source>A control where choices are listed with a button beside them.  The button can be toggled to select or de-select a given choice.  Selecting one item deselects all others.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

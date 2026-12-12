@@ -1,0 +1,3917 @@
+{
+  "id" : "CodeSystem-v3-RouteOfAdministration",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_RouteByMethod",
+      "source" : "RouteByMethod",
+      "target" : ""
+    },
+    {
+      "id" : "_RouteByMethod@definition",
+      "source" : "Route of substance administration classified by administration method.",
+      "target" : ""
+    },
+    {
+      "id" : "_RouteBySite",
+      "source" : "RouteBySite",
+      "target" : ""
+    },
+    {
+      "id" : "_RouteBySite@definition",
+      "source" : "Route of substance administration classified by site.",
+      "target" : ""
+    },
+    {
+      "id" : "AMNINJ",
+      "source" : "Injection, amniotic fluid",
+      "target" : ""
+    },
+    {
+      "id" : "AMNINJ@definition",
+      "source" : "Injection, amniotic fluid",
+      "target" : ""
+    },
+    {
+      "id" : "BILINJ",
+      "source" : "Injection, biliary tract",
+      "target" : ""
+    },
+    {
+      "id" : "BILINJ@definition",
+      "source" : "Injection, biliary tract",
+      "target" : ""
+    },
+    {
+      "id" : "CHOLINJ",
+      "source" : "Injection, for cholangiography",
+      "target" : ""
+    },
+    {
+      "id" : "CHOLINJ@definition",
+      "source" : "Injection, for cholangiography",
+      "target" : ""
+    },
+    {
+      "id" : "DRESS",
+      "source" : "Topical application, soaked dressing",
+      "target" : ""
+    },
+    {
+      "id" : "DRESS@definition",
+      "source" : "Topical application, soaked dressing",
+      "target" : ""
+    },
+    {
+      "id" : "ELECTOSMOS",
+      "source" : "Electro-osmosis",
+      "target" : ""
+    },
+    {
+      "id" : "ELECTOSMOS@definition",
+      "source" : "Electro-osmosis",
+      "target" : ""
+    },
+    {
+      "id" : "IONTO",
+      "source" : "Topical application, iontophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "IONTO@definition",
+      "source" : "Topical application, iontophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "SOAK",
+      "source" : "Immersion (soak)",
+      "target" : ""
+    },
+    {
+      "id" : "SOAK@definition",
+      "source" : "Immersion (soak)",
+      "target" : ""
+    },
+    {
+      "id" : "SWAB",
+      "source" : "Topical application, swab",
+      "target" : ""
+    },
+    {
+      "id" : "SWAB@definition",
+      "source" : "Topical application, swab",
+      "target" : ""
+    },
+    {
+      "id" : "TOPICAL",
+      "source" : "Topical",
+      "target" : ""
+    },
+    {
+      "id" : "TOPICAL@definition",
+      "source" : "Topical",
+      "target" : ""
+    },
+    {
+      "id" : "BUC",
+      "source" : "Topical application, buccal",
+      "target" : ""
+    },
+    {
+      "id" : "BUC@definition",
+      "source" : "Topical application, buccal",
+      "target" : ""
+    },
+    {
+      "id" : "CECINSTL",
+      "source" : "Instillation, cecostomy",
+      "target" : ""
+    },
+    {
+      "id" : "CECINSTL@definition",
+      "source" : "Instillation, cecostomy",
+      "target" : ""
+    },
+    {
+      "id" : "CERV",
+      "source" : "Topical application, cervical",
+      "target" : ""
+    },
+    {
+      "id" : "CERV@definition",
+      "source" : "Topical application, cervical",
+      "target" : ""
+    },
+    {
+      "id" : "CERVINJ",
+      "source" : "Injection, cervical",
+      "target" : ""
+    },
+    {
+      "id" : "CERVINJ@definition",
+      "source" : "Injection, cervical",
+      "target" : ""
+    },
+    {
+      "id" : "CERVINS",
+      "source" : "Insertion, cervical (uterine)",
+      "target" : ""
+    },
+    {
+      "id" : "CERVINS@definition",
+      "source" : "Insertion, cervical (uterine)",
+      "target" : ""
+    },
+    {
+      "id" : "DEN",
+      "source" : "Topical application, dental",
+      "target" : ""
+    },
+    {
+      "id" : "DEN@definition",
+      "source" : "Topical application, dental",
+      "target" : ""
+    },
+    {
+      "id" : "DENRINSE",
+      "source" : "Rinse, dental",
+      "target" : ""
+    },
+    {
+      "id" : "DENRINSE@definition",
+      "source" : "Rinse, dental",
+      "target" : ""
+    },
+    {
+      "id" : "CHEW",
+      "source" : "Chew, oral",
+      "target" : ""
+    },
+    {
+      "id" : "CHEW@definition",
+      "source" : "Chew, oral",
+      "target" : ""
+    },
+    {
+      "id" : "EXTCORPDIF",
+      "source" : "Diffusion, extracorporeal",
+      "target" : ""
+    },
+    {
+      "id" : "EXTCORPDIF@definition",
+      "source" : "Diffusion, extracorporeal",
+      "target" : ""
+    },
+    {
+      "id" : "HEMODIFF",
+      "source" : "Diffusion, hemodialysis",
+      "target" : ""
+    },
+    {
+      "id" : "HEMODIFF@definition",
+      "source" : "Diffusion, hemodialysis",
+      "target" : ""
+    },
+    {
+      "id" : "TRNSDERMD",
+      "source" : "Diffusion, transdermal",
+      "target" : ""
+    },
+    {
+      "id" : "TRNSDERMD@definition",
+      "source" : "Diffusion, transdermal",
+      "target" : ""
+    },
+    {
+      "id" : "DISSOLVE",
+      "source" : "Dissolve, oral",
+      "target" : ""
+    },
+    {
+      "id" : "DISSOLVE@definition",
+      "source" : "Dissolve, oral",
+      "target" : ""
+    },
+    {
+      "id" : "SL",
+      "source" : "Dissolve, sublingual",
+      "target" : ""
+    },
+    {
+      "id" : "SL@definition",
+      "source" : "Dissolve, sublingual",
+      "target" : ""
+    },
+    {
+      "id" : "DOUCHE",
+      "source" : "Douche, vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "DOUCHE@definition",
+      "source" : "Douche, vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "ENEMA",
+      "source" : "Enema, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "ENEMA@definition",
+      "source" : "Enema, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "RETENEMA",
+      "source" : "Enema, rectal retention",
+      "target" : ""
+    },
+    {
+      "id" : "RETENEMA@definition",
+      "source" : "Enema, rectal retention",
+      "target" : ""
+    },
+    {
+      "id" : "EFT",
+      "source" : "Instillation, enteral feeding tube",
+      "target" : ""
+    },
+    {
+      "id" : "EFT@definition",
+      "source" : "Instillation, enteral feeding tube",
+      "target" : ""
+    },
+    {
+      "id" : "ENTINSTL",
+      "source" : "Instillation, enteral",
+      "target" : ""
+    },
+    {
+      "id" : "ENTINSTL@definition",
+      "source" : "Instillation, enteral",
+      "target" : ""
+    },
+    {
+      "id" : "EPI",
+      "source" : "Infusion, epidural",
+      "target" : ""
+    },
+    {
+      "id" : "EPI@definition",
+      "source" : "Infusion, epidural",
+      "target" : ""
+    },
+    {
+      "id" : "EPIDURINJ",
+      "source" : "Injection, epidural",
+      "target" : ""
+    },
+    {
+      "id" : "EPIDURINJ@definition",
+      "source" : "Injection, epidural",
+      "target" : ""
+    },
+    {
+      "id" : "EPIINJ",
+      "source" : "Injection, epidural, push",
+      "target" : ""
+    },
+    {
+      "id" : "EPIINJ@definition",
+      "source" : "Injection, epidural, push",
+      "target" : ""
+    },
+    {
+      "id" : "EPINJSP",
+      "source" : "Injection, epidural, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "EPINJSP@definition",
+      "source" : "Injection, epidural, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "EXTRAMNINJ",
+      "source" : "Injection, extra-amniotic",
+      "target" : ""
+    },
+    {
+      "id" : "EXTRAMNINJ@definition",
+      "source" : "Injection, extra-amniotic",
+      "target" : ""
+    },
+    {
+      "id" : "EXTCORPINJ",
+      "source" : "Injection, extracorporeal",
+      "target" : ""
+    },
+    {
+      "id" : "EXTCORPINJ@definition",
+      "source" : "Injection, extracorporeal",
+      "target" : ""
+    },
+    {
+      "id" : "IVFLUSH",
+      "source" : "Flush, intravenous catheter",
+      "target" : ""
+    },
+    {
+      "id" : "IVFLUSH@definition",
+      "source" : "Flush, intravenous catheter",
+      "target" : ""
+    },
+    {
+      "id" : "GBINJ",
+      "source" : "Injection, gastric button",
+      "target" : ""
+    },
+    {
+      "id" : "GBINJ@definition",
+      "source" : "Injection, gastric button",
+      "target" : ""
+    },
+    {
+      "id" : "GT",
+      "source" : "Instillation, gastrostomy tube",
+      "target" : ""
+    },
+    {
+      "id" : "GT@definition",
+      "source" : "Instillation, gastrostomy tube",
+      "target" : ""
+    },
+    {
+      "id" : "NGT",
+      "source" : "Instillation, nasogastric tube",
+      "target" : ""
+    },
+    {
+      "id" : "NGT@definition",
+      "source" : "Instillation, nasogastric tube",
+      "target" : ""
+    },
+    {
+      "id" : "OGT",
+      "source" : "Instillation, orogastric tube",
+      "target" : ""
+    },
+    {
+      "id" : "OGT@definition",
+      "source" : "Instillation, orogastric tube",
+      "target" : ""
+    },
+    {
+      "id" : "GUIRR",
+      "source" : "Irrigation, genitourinary",
+      "target" : ""
+    },
+    {
+      "id" : "GUIRR@definition",
+      "source" : "Irrigation, genitourinary",
+      "target" : ""
+    },
+    {
+      "id" : "GIN",
+      "source" : "Topical application, gingival",
+      "target" : ""
+    },
+    {
+      "id" : "GIN@definition",
+      "source" : "Topical application, gingival",
+      "target" : ""
+    },
+    {
+      "id" : "GINGINJ",
+      "source" : "Injection, gingival",
+      "target" : ""
+    },
+    {
+      "id" : "GINGINJ@definition",
+      "source" : "Injection, gingival",
+      "target" : ""
+    },
+    {
+      "id" : "HAIR",
+      "source" : "Topical application, hair",
+      "target" : ""
+    },
+    {
+      "id" : "HAIR@definition",
+      "source" : "Topical application, hair",
+      "target" : ""
+    },
+    {
+      "id" : "SHAMPOO",
+      "source" : "Shampoo",
+      "target" : ""
+    },
+    {
+      "id" : "SHAMPOO@definition",
+      "source" : "Shampoo",
+      "target" : ""
+    },
+    {
+      "id" : "IDIMPLNT",
+      "source" : "Implantation, intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "IDIMPLNT@definition",
+      "source" : "Implantation, intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "IVITIMPLNT",
+      "source" : "Implantation, intravitreal",
+      "target" : ""
+    },
+    {
+      "id" : "IVITIMPLNT@definition",
+      "source" : "Implantation, intravitreal",
+      "target" : ""
+    },
+    {
+      "id" : "SQIMPLNT",
+      "source" : "Implantation, subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "SQIMPLNT@definition",
+      "source" : "Implantation, subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "IA",
+      "source" : "Infusion, intraarterial catheter",
+      "target" : ""
+    },
+    {
+      "id" : "IA@definition",
+      "source" : "Infusion, intraarterial catheter",
+      "target" : ""
+    },
+    {
+      "id" : "IC",
+      "source" : "Infusion, intracardiac",
+      "target" : ""
+    },
+    {
+      "id" : "IC@definition",
+      "source" : "Infusion, intracardiac",
+      "target" : ""
+    },
+    {
+      "id" : "ICOR",
+      "source" : "Infusion, intracoronary",
+      "target" : ""
+    },
+    {
+      "id" : "ICOR@definition",
+      "source" : "Infusion, intracoronary",
+      "target" : ""
+    },
+    {
+      "id" : "IOSSC",
+      "source" : "Infusion, intraosseous, continuous",
+      "target" : ""
+    },
+    {
+      "id" : "IOSSC@definition",
+      "source" : "Infusion, intraosseous, continuous",
+      "target" : ""
+    },
+    {
+      "id" : "IT",
+      "source" : "Infusion, intrathecal",
+      "target" : ""
+    },
+    {
+      "id" : "IT@definition",
+      "source" : "Infusion, intrathecal",
+      "target" : ""
+    },
+    {
+      "id" : "IV",
+      "source" : "Infusion, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "IV@definition",
+      "source" : "Infusion, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "IVASCINFUS",
+      "source" : "Infusion, intravascular",
+      "target" : ""
+    },
+    {
+      "id" : "IVASCINFUS@definition",
+      "source" : "Infusion, intravascular",
+      "target" : ""
+    },
+    {
+      "id" : "SQINFUS",
+      "source" : "Infusion, subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "SQINFUS@definition",
+      "source" : "Infusion, subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "IPINHL",
+      "source" : "Inhalation, respiratory",
+      "target" : ""
+    },
+    {
+      "id" : "IPINHL@definition",
+      "source" : "Inhalation, oral",
+      "target" : ""
+    },
+    {
+      "id" : "ORINHL",
+      "source" : "Inhalation, respiratory",
+      "target" : null
+    },
+    {
+      "id" : "ORINHL@definition",
+      "source" : "Inhalation, oral",
+      "target" : null
+    },
+    {
+      "id" : "RESPINHL",
+      "source" : "Inhalation, respiratory",
+      "target" : null
+    },
+    {
+      "id" : "RESPINHL@definition",
+      "source" : "Inhalation, oral",
+      "target" : null
+    },
+    {
+      "id" : "IPPB",
+      "source" : "Inhalation, intermittent positive pressure breathing (ippb)",
+      "target" : ""
+    },
+    {
+      "id" : "IPPB@definition",
+      "source" : "Inhalation, intermittent positive pressure breathing (ippb)",
+      "target" : ""
+    },
+    {
+      "id" : "NASINHL",
+      "source" : "Inhalation, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "NASINHL@definition",
+      "source" : "Inhalation, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "NEB",
+      "source" : "Inhalation, nebulization",
+      "target" : ""
+    },
+    {
+      "id" : "NEB@definition",
+      "source" : "Inhalation, nebulization",
+      "target" : ""
+    },
+    {
+      "id" : "TRACH",
+      "source" : "Inhalation, tracheostomy",
+      "target" : ""
+    },
+    {
+      "id" : "TRACH@definition",
+      "source" : "Inhalation, tracheostomy",
+      "target" : ""
+    },
+    {
+      "id" : "VENT",
+      "source" : "Inhalation, ventilator",
+      "target" : ""
+    },
+    {
+      "id" : "VENT@definition",
+      "source" : "Inhalation, ventilator",
+      "target" : ""
+    },
+    {
+      "id" : "VENTMASK",
+      "source" : "Inhalation, ventimask",
+      "target" : ""
+    },
+    {
+      "id" : "VENTMASK@definition",
+      "source" : "Inhalation, ventimask",
+      "target" : ""
+    },
+    {
+      "id" : "BLADINJ",
+      "source" : "Injection, urinary bladder",
+      "target" : ""
+    },
+    {
+      "id" : "BLADINJ@definition",
+      "source" : "Injection, urinary bladder",
+      "target" : ""
+    },
+    {
+      "id" : "ENDOSININJ",
+      "source" : "Injection, endosinusial",
+      "target" : ""
+    },
+    {
+      "id" : "ENDOSININJ@definition",
+      "source" : "Injection, endosinusial",
+      "target" : ""
+    },
+    {
+      "id" : "HEMOPORT",
+      "source" : "Injection, hemodialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "HEMOPORT@definition",
+      "source" : "Injection, hemodialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "IABDINJ",
+      "source" : "Injection, intra-abdominal",
+      "target" : ""
+    },
+    {
+      "id" : "IABDINJ@definition",
+      "source" : "Injection, intra-abdominal",
+      "target" : ""
+    },
+    {
+      "id" : "IAINJ",
+      "source" : "Injection, intraarterial",
+      "target" : ""
+    },
+    {
+      "id" : "IAINJ@definition",
+      "source" : "Injection, intraarterial",
+      "target" : ""
+    },
+    {
+      "id" : "IARTINJ",
+      "source" : "Injection, intraarticular",
+      "target" : ""
+    },
+    {
+      "id" : "IARTINJ@definition",
+      "source" : "Injection, intraarticular",
+      "target" : ""
+    },
+    {
+      "id" : "IBURSINJ",
+      "source" : "Injection, intrabursal",
+      "target" : ""
+    },
+    {
+      "id" : "IBURSINJ@definition",
+      "source" : "Injection, intrabursal",
+      "target" : ""
+    },
+    {
+      "id" : "ICARDINJ",
+      "source" : "Injection, intracardiac",
+      "target" : ""
+    },
+    {
+      "id" : "ICARDINJ@definition",
+      "source" : "Injection, intracardiac",
+      "target" : ""
+    },
+    {
+      "id" : "ICARTINJ",
+      "source" : "Injection, intracartilaginous",
+      "target" : ""
+    },
+    {
+      "id" : "ICARTINJ@definition",
+      "source" : "Injection, intracartilaginous",
+      "target" : ""
+    },
+    {
+      "id" : "ICAUDINJ",
+      "source" : "Injection, intracaudal",
+      "target" : ""
+    },
+    {
+      "id" : "ICAUDINJ@definition",
+      "source" : "Injection, intracaudal",
+      "target" : ""
+    },
+    {
+      "id" : "ICAVINJ",
+      "source" : "Injection, intracavernous",
+      "target" : ""
+    },
+    {
+      "id" : "ICAVINJ@definition",
+      "source" : "Injection, intracavernous",
+      "target" : ""
+    },
+    {
+      "id" : "ICAVITINJ",
+      "source" : "Injection, intracavitary",
+      "target" : ""
+    },
+    {
+      "id" : "ICAVITINJ@definition",
+      "source" : "Injection, intracavitary",
+      "target" : ""
+    },
+    {
+      "id" : "ICEREBINJ",
+      "source" : "Injection, intracerebral",
+      "target" : ""
+    },
+    {
+      "id" : "ICEREBINJ@definition",
+      "source" : "Injection, intracerebral",
+      "target" : ""
+    },
+    {
+      "id" : "ICISTERNINJ",
+      "source" : "Injection, intracisternal",
+      "target" : ""
+    },
+    {
+      "id" : "ICISTERNINJ@definition",
+      "source" : "Injection, intracisternal",
+      "target" : ""
+    },
+    {
+      "id" : "ICORONINJ",
+      "source" : "Injection, intracoronary",
+      "target" : ""
+    },
+    {
+      "id" : "ICORONINJ@definition",
+      "source" : "Injection, intracoronary",
+      "target" : ""
+    },
+    {
+      "id" : "ICORPCAVINJ",
+      "source" : "Injection, intracorpus cavernosum",
+      "target" : ""
+    },
+    {
+      "id" : "ICORPCAVINJ@definition",
+      "source" : "Injection, intracorpus cavernosum",
+      "target" : ""
+    },
+    {
+      "id" : "IDINJ",
+      "source" : "Injection, intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "IDINJ@definition",
+      "source" : "Injection, intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "IDISCINJ",
+      "source" : "Injection, intradiscal",
+      "target" : ""
+    },
+    {
+      "id" : "IDISCINJ@definition",
+      "source" : "Injection, intradiscal",
+      "target" : ""
+    },
+    {
+      "id" : "IDUCTINJ",
+      "source" : "Injection, intraductal",
+      "target" : ""
+    },
+    {
+      "id" : "IDUCTINJ@definition",
+      "source" : "Injection, intraductal",
+      "target" : ""
+    },
+    {
+      "id" : "IDURINJ",
+      "source" : "Injection, intradural",
+      "target" : ""
+    },
+    {
+      "id" : "IDURINJ@definition",
+      "source" : "Injection, intradural",
+      "target" : ""
+    },
+    {
+      "id" : "IEPIDINJ",
+      "source" : "Injection, intraepidermal",
+      "target" : ""
+    },
+    {
+      "id" : "IEPIDINJ@definition",
+      "source" : "Injection, intraepidermal",
+      "target" : ""
+    },
+    {
+      "id" : "IEPITHINJ",
+      "source" : "Injection, intraepithelial",
+      "target" : ""
+    },
+    {
+      "id" : "IEPITHINJ@definition",
+      "source" : "Injection, intraepithelial",
+      "target" : ""
+    },
+    {
+      "id" : "ILESINJ",
+      "source" : "Injection, intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "ILESINJ@definition",
+      "source" : "Injection, intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "ILUMINJ",
+      "source" : "Injection, intraluminal",
+      "target" : ""
+    },
+    {
+      "id" : "ILUMINJ@definition",
+      "source" : "Injection, intraluminal",
+      "target" : ""
+    },
+    {
+      "id" : "ILYMPJINJ",
+      "source" : "Injection, intralymphatic",
+      "target" : ""
+    },
+    {
+      "id" : "ILYMPJINJ@definition",
+      "source" : "Injection, intralymphatic",
+      "target" : ""
+    },
+    {
+      "id" : "IM",
+      "source" : "Injection, intramuscular",
+      "target" : ""
+    },
+    {
+      "id" : "IM@definition",
+      "source" : "Injection, intramuscular",
+      "target" : ""
+    },
+    {
+      "id" : "IMEDULINJ",
+      "source" : "Injection, intramedullary",
+      "target" : ""
+    },
+    {
+      "id" : "IMEDULINJ@definition",
+      "source" : "Injection, intramedullary",
+      "target" : ""
+    },
+    {
+      "id" : "INTERMENINJ",
+      "source" : "Injection, interameningeal",
+      "target" : ""
+    },
+    {
+      "id" : "INTERMENINJ@definition",
+      "source" : "Injection, interameningeal",
+      "target" : ""
+    },
+    {
+      "id" : "INTERSTITINJ",
+      "source" : "Injection, interstitial",
+      "target" : ""
+    },
+    {
+      "id" : "INTERSTITINJ@definition",
+      "source" : "Injection, interstitial",
+      "target" : ""
+    },
+    {
+      "id" : "IOINJ",
+      "source" : "Injection, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "IOINJ@definition",
+      "source" : "Injection, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "IOSSINJ",
+      "source" : "Injection, intraosseous",
+      "target" : ""
+    },
+    {
+      "id" : "IOSSINJ@definition",
+      "source" : "Injection, intraosseous",
+      "target" : ""
+    },
+    {
+      "id" : "IOVARINJ",
+      "source" : "Injection, intraovarian",
+      "target" : ""
+    },
+    {
+      "id" : "IOVARINJ@definition",
+      "source" : "Injection, intraovarian",
+      "target" : ""
+    },
+    {
+      "id" : "IPCARDINJ",
+      "source" : "Injection, intrapericardial",
+      "target" : ""
+    },
+    {
+      "id" : "IPCARDINJ@definition",
+      "source" : "Injection, intrapericardial",
+      "target" : ""
+    },
+    {
+      "id" : "IPERINJ",
+      "source" : "Injection, intraperitoneal",
+      "target" : ""
+    },
+    {
+      "id" : "IPERINJ@definition",
+      "source" : "Injection, intraperitoneal",
+      "target" : ""
+    },
+    {
+      "id" : "IPINJ",
+      "source" : "Injection, intrapulmonary",
+      "target" : ""
+    },
+    {
+      "id" : "IPINJ@definition",
+      "source" : "Injection, intrapulmonary",
+      "target" : ""
+    },
+    {
+      "id" : "IPLRINJ",
+      "source" : "Injection, intrapleural",
+      "target" : ""
+    },
+    {
+      "id" : "IPLRINJ@definition",
+      "source" : "Injection, intrapleural",
+      "target" : ""
+    },
+    {
+      "id" : "IPROSTINJ",
+      "source" : "Injection, intraprostatic",
+      "target" : ""
+    },
+    {
+      "id" : "IPROSTINJ@definition",
+      "source" : "Injection, intraprostatic",
+      "target" : ""
+    },
+    {
+      "id" : "IPUMPINJ",
+      "source" : "Injection, insulin pump",
+      "target" : ""
+    },
+    {
+      "id" : "IPUMPINJ@definition",
+      "source" : "Injection, insulin pump",
+      "target" : ""
+    },
+    {
+      "id" : "ISINJ",
+      "source" : "Injection, intraspinal",
+      "target" : ""
+    },
+    {
+      "id" : "ISINJ@definition",
+      "source" : "Injection, intraspinal",
+      "target" : ""
+    },
+    {
+      "id" : "ISTERINJ",
+      "source" : "Injection, intrasternal",
+      "target" : ""
+    },
+    {
+      "id" : "ISTERINJ@definition",
+      "source" : "Injection, intrasternal",
+      "target" : ""
+    },
+    {
+      "id" : "ISYNINJ",
+      "source" : "Injection, intrasynovial",
+      "target" : ""
+    },
+    {
+      "id" : "ISYNINJ@definition",
+      "source" : "Injection, intrasynovial",
+      "target" : ""
+    },
+    {
+      "id" : "ITENDINJ",
+      "source" : "Injection, intratendinous",
+      "target" : ""
+    },
+    {
+      "id" : "ITENDINJ@definition",
+      "source" : "Injection, intratendinous",
+      "target" : ""
+    },
+    {
+      "id" : "ITESTINJ",
+      "source" : "Injection, intratesticular",
+      "target" : ""
+    },
+    {
+      "id" : "ITESTINJ@definition",
+      "source" : "Injection, intratesticular",
+      "target" : ""
+    },
+    {
+      "id" : "ITHORINJ",
+      "source" : "Injection, intrathoracic",
+      "target" : ""
+    },
+    {
+      "id" : "ITHORINJ@definition",
+      "source" : "Injection, intrathoracic",
+      "target" : ""
+    },
+    {
+      "id" : "ITINJ",
+      "source" : "Injection, intrathecal",
+      "target" : ""
+    },
+    {
+      "id" : "ITINJ@definition",
+      "source" : "Injection, intrathecal",
+      "target" : ""
+    },
+    {
+      "id" : "ITUBINJ",
+      "source" : "Injection, intratubular",
+      "target" : ""
+    },
+    {
+      "id" : "ITUBINJ@definition",
+      "source" : "Injection, intratubular",
+      "target" : ""
+    },
+    {
+      "id" : "ITUMINJ",
+      "source" : "Injection, intratumor",
+      "target" : ""
+    },
+    {
+      "id" : "ITUMINJ@definition",
+      "source" : "Injection, intratumor",
+      "target" : ""
+    },
+    {
+      "id" : "ITYMPINJ",
+      "source" : "Injection, intratympanic",
+      "target" : ""
+    },
+    {
+      "id" : "ITYMPINJ@definition",
+      "source" : "Injection, intratympanic",
+      "target" : ""
+    },
+    {
+      "id" : "IUINJ",
+      "source" : "Injection, intrauterine",
+      "target" : ""
+    },
+    {
+      "id" : "IUINJ@definition",
+      "source" : "Injection, intracervical (uterus)",
+      "target" : ""
+    },
+    {
+      "id" : "IUINJC",
+      "source" : "Injection, intracervical (uterus)",
+      "target" : ""
+    },
+    {
+      "id" : "IUINJC@definition",
+      "source" : "Injection, intracervical (uterus)",
+      "target" : ""
+    },
+    {
+      "id" : "IURETINJ",
+      "source" : "Injection, intraureteral, retrograde",
+      "target" : ""
+    },
+    {
+      "id" : "IURETINJ@definition",
+      "source" : "Injection, intraureteral, retrograde",
+      "target" : ""
+    },
+    {
+      "id" : "IVASCINJ",
+      "source" : "Injection, intravascular",
+      "target" : ""
+    },
+    {
+      "id" : "IVASCINJ@definition",
+      "source" : "Injection, intravascular",
+      "target" : ""
+    },
+    {
+      "id" : "IVENTINJ",
+      "source" : "Injection, intraventricular (heart)",
+      "target" : ""
+    },
+    {
+      "id" : "IVENTINJ@definition",
+      "source" : "Injection, intraventricular (heart)",
+      "target" : ""
+    },
+    {
+      "id" : "IVESINJ",
+      "source" : "Injection, intravesicle",
+      "target" : ""
+    },
+    {
+      "id" : "IVESINJ@definition",
+      "source" : "Injection, intravesicle",
+      "target" : ""
+    },
+    {
+      "id" : "IVINJ",
+      "source" : "Injection, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "IVINJ@definition",
+      "source" : "Injection, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "IVITINJ",
+      "source" : "Injection, intravitreal",
+      "target" : ""
+    },
+    {
+      "id" : "IVITINJ@definition",
+      "source" : "Injection, intravitreal",
+      "target" : ""
+    },
+    {
+      "id" : "PAINJ",
+      "source" : "Injection, periarticular",
+      "target" : ""
+    },
+    {
+      "id" : "PAINJ@definition",
+      "source" : "Injection, periarticular",
+      "target" : ""
+    },
+    {
+      "id" : "PARENTINJ",
+      "source" : "Injection, parenteral",
+      "target" : ""
+    },
+    {
+      "id" : "PARENTINJ@definition",
+      "source" : "Injection, parenteral",
+      "target" : ""
+    },
+    {
+      "id" : "PDONTINJ",
+      "source" : "Injection, periodontal",
+      "target" : ""
+    },
+    {
+      "id" : "PDONTINJ@definition",
+      "source" : "Injection, periodontal",
+      "target" : ""
+    },
+    {
+      "id" : "PDPINJ",
+      "source" : "Injection, peritoneal dialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "PDPINJ@definition",
+      "source" : "Injection, peritoneal dialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "PDURINJ",
+      "source" : "Injection, peridural",
+      "target" : ""
+    },
+    {
+      "id" : "PDURINJ@definition",
+      "source" : "Injection, peridural",
+      "target" : ""
+    },
+    {
+      "id" : "PNINJ",
+      "source" : "Injection, perineural",
+      "target" : ""
+    },
+    {
+      "id" : "PNINJ@definition",
+      "source" : "Injection, perineural",
+      "target" : ""
+    },
+    {
+      "id" : "PNSINJ",
+      "source" : "Injection, paranasal sinuses",
+      "target" : ""
+    },
+    {
+      "id" : "PNSINJ@definition",
+      "source" : "Injection, paranasal sinuses",
+      "target" : ""
+    },
+    {
+      "id" : "RBINJ",
+      "source" : "Injection, retrobulbar",
+      "target" : ""
+    },
+    {
+      "id" : "RBINJ@definition",
+      "source" : "Injection, retrobulbar",
+      "target" : ""
+    },
+    {
+      "id" : "SCINJ",
+      "source" : "Injection, subconjunctival",
+      "target" : ""
+    },
+    {
+      "id" : "SCINJ@definition",
+      "source" : "Injection, subconjunctival",
+      "target" : ""
+    },
+    {
+      "id" : "SLESINJ",
+      "source" : "Injection, sublesional",
+      "target" : ""
+    },
+    {
+      "id" : "SLESINJ@definition",
+      "source" : "Injection, sublesional",
+      "target" : ""
+    },
+    {
+      "id" : "SOFTISINJ",
+      "source" : "Injection, soft tissue",
+      "target" : ""
+    },
+    {
+      "id" : "SOFTISINJ@definition",
+      "source" : "Injection, soft tissue",
+      "target" : ""
+    },
+    {
+      "id" : "SQ",
+      "source" : "Injection, subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "SQ@definition",
+      "source" : "Injection, subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "SUBARACHINJ",
+      "source" : "Injection, subarachnoid",
+      "target" : ""
+    },
+    {
+      "id" : "SUBARACHINJ@definition",
+      "source" : "Injection, subarachnoid",
+      "target" : ""
+    },
+    {
+      "id" : "SUBMUCINJ",
+      "source" : "Injection, submucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SUBMUCINJ@definition",
+      "source" : "Injection, submucosal",
+      "target" : ""
+    },
+    {
+      "id" : "TRPLACINJ",
+      "source" : "Injection, transplacental",
+      "target" : ""
+    },
+    {
+      "id" : "TRPLACINJ@definition",
+      "source" : "Injection, transplacental",
+      "target" : ""
+    },
+    {
+      "id" : "TRTRACHINJ",
+      "source" : "Injection, transtracheal",
+      "target" : ""
+    },
+    {
+      "id" : "TRTRACHINJ@definition",
+      "source" : "Injection, transtracheal",
+      "target" : ""
+    },
+    {
+      "id" : "URETHINJ",
+      "source" : "Injection, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "URETHINJ@definition",
+      "source" : "Injection, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "URETINJ",
+      "source" : "Injection, ureteral",
+      "target" : ""
+    },
+    {
+      "id" : "URETINJ@definition",
+      "source" : "Injection, ureteral",
+      "target" : ""
+    },
+    {
+      "id" : "IOSURGINS",
+      "source" : "Insertion, intraocular, surgical",
+      "target" : ""
+    },
+    {
+      "id" : "IOSURGINS@definition",
+      "source" : "Insertion, intraocular, surgical",
+      "target" : ""
+    },
+    {
+      "id" : "IU",
+      "source" : "Insertion, intrauterine",
+      "target" : ""
+    },
+    {
+      "id" : "IU@definition",
+      "source" : "Insertion, intrauterine",
+      "target" : ""
+    },
+    {
+      "id" : "LPINS",
+      "source" : "Insertion, lacrimal puncta",
+      "target" : ""
+    },
+    {
+      "id" : "LPINS@definition",
+      "source" : "Insertion, lacrimal puncta",
+      "target" : ""
+    },
+    {
+      "id" : "PR",
+      "source" : "Insertion, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "PR@definition",
+      "source" : "Insertion, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "SQSURGINS",
+      "source" : "Insertion, subcutaneous, surgical",
+      "target" : ""
+    },
+    {
+      "id" : "SQSURGINS@definition",
+      "source" : "Insertion, subcutaneous, surgical",
+      "target" : ""
+    },
+    {
+      "id" : "URETHINS",
+      "source" : "Insertion, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "URETHINS@definition",
+      "source" : "Insertion, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "VAGINSI",
+      "source" : "Insertion, vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "VAGINSI@definition",
+      "source" : "Insertion, vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "BLADINSTL",
+      "source" : "Instillation, urinary catheter",
+      "target" : ""
+    },
+    {
+      "id" : "BLADINSTL@definition",
+      "source" : "Instillation, urinary catheter",
+      "target" : ""
+    },
+    {
+      "id" : "CAPDINSTL",
+      "source" : "Instillation, continuous ambulatory peritoneal dialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "CAPDINSTL@definition",
+      "source" : "Instillation, continuous ambulatory peritoneal dialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "CTINSTL",
+      "source" : "Instillation, chest tube",
+      "target" : ""
+    },
+    {
+      "id" : "CTINSTL@definition",
+      "source" : "Instillation, chest tube",
+      "target" : ""
+    },
+    {
+      "id" : "ETINSTL",
+      "source" : "Instillation, endotracheal tube",
+      "target" : ""
+    },
+    {
+      "id" : "ETINSTL@definition",
+      "source" : "Instillation, endotracheal tube",
+      "target" : ""
+    },
+    {
+      "id" : "GJT",
+      "source" : "Instillation, gastro-jejunostomy tube",
+      "target" : ""
+    },
+    {
+      "id" : "GJT@definition",
+      "source" : "Instillation, gastro-jejunostomy tube",
+      "target" : ""
+    },
+    {
+      "id" : "IBRONCHINSTIL",
+      "source" : "Instillation, intrabronchial",
+      "target" : ""
+    },
+    {
+      "id" : "IBRONCHINSTIL@definition",
+      "source" : "Instillation, intrabronchial",
+      "target" : ""
+    },
+    {
+      "id" : "IDUODINSTIL",
+      "source" : "Instillation, intraduodenal",
+      "target" : ""
+    },
+    {
+      "id" : "IDUODINSTIL@definition",
+      "source" : "Instillation, intraduodenal",
+      "target" : ""
+    },
+    {
+      "id" : "IESOPHINSTIL",
+      "source" : "Instillation, intraesophageal",
+      "target" : ""
+    },
+    {
+      "id" : "IESOPHINSTIL@definition",
+      "source" : "Instillation, intraesophageal",
+      "target" : ""
+    },
+    {
+      "id" : "IGASTINSTIL",
+      "source" : "Instillation, intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "IGASTINSTIL@definition",
+      "source" : "Instillation, intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "IILEALINJ",
+      "source" : "Instillation, intraileal",
+      "target" : ""
+    },
+    {
+      "id" : "IILEALINJ@definition",
+      "source" : "Instillation, intraileal",
+      "target" : ""
+    },
+    {
+      "id" : "IOINSTL",
+      "source" : "Instillation, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "IOINSTL@definition",
+      "source" : "Instillation, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "ISININSTIL",
+      "source" : "Instillation, intrasinal",
+      "target" : ""
+    },
+    {
+      "id" : "ISININSTIL@definition",
+      "source" : "Instillation, intrasinal",
+      "target" : ""
+    },
+    {
+      "id" : "ITRACHINSTIL",
+      "source" : "Instillation, intratracheal",
+      "target" : ""
+    },
+    {
+      "id" : "ITRACHINSTIL@definition",
+      "source" : "Instillation, intratracheal",
+      "target" : ""
+    },
+    {
+      "id" : "IUINSTL",
+      "source" : "Instillation, intrauterine",
+      "target" : ""
+    },
+    {
+      "id" : "IUINSTL@definition",
+      "source" : "Instillation, intrauterine",
+      "target" : ""
+    },
+    {
+      "id" : "JJTINSTL",
+      "source" : "Instillation, jejunostomy tube",
+      "target" : ""
+    },
+    {
+      "id" : "JJTINSTL@definition",
+      "source" : "Instillation, jejunostomy tube",
+      "target" : ""
+    },
+    {
+      "id" : "LARYNGINSTIL",
+      "source" : "Instillation, laryngeal",
+      "target" : ""
+    },
+    {
+      "id" : "LARYNGINSTIL@definition",
+      "source" : "Instillation, laryngeal",
+      "target" : ""
+    },
+    {
+      "id" : "NASALINSTIL",
+      "source" : "Instillation, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "NASALINSTIL@definition",
+      "source" : "Instillation, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "NASOGASINSTIL",
+      "source" : "Instillation, nasogastric",
+      "target" : ""
+    },
+    {
+      "id" : "NASOGASINSTIL@definition",
+      "source" : "Instillation, nasogastric",
+      "target" : ""
+    },
+    {
+      "id" : "NTT",
+      "source" : "Instillation, nasotracheal tube",
+      "target" : ""
+    },
+    {
+      "id" : "NTT@definition",
+      "source" : "Instillation, nasotracheal tube",
+      "target" : ""
+    },
+    {
+      "id" : "OJJ",
+      "source" : "Instillation, orojejunum tube",
+      "target" : ""
+    },
+    {
+      "id" : "OJJ@definition",
+      "source" : "Instillation, orojejunum tube",
+      "target" : ""
+    },
+    {
+      "id" : "OT",
+      "source" : "Instillation, otic",
+      "target" : ""
+    },
+    {
+      "id" : "OT@definition",
+      "source" : "Instillation, otic",
+      "target" : ""
+    },
+    {
+      "id" : "PDPINSTL",
+      "source" : "Instillation, peritoneal dialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "PDPINSTL@definition",
+      "source" : "Instillation, peritoneal dialysis port",
+      "target" : ""
+    },
+    {
+      "id" : "PNSINSTL",
+      "source" : "Instillation, paranasal sinuses",
+      "target" : ""
+    },
+    {
+      "id" : "PNSINSTL@definition",
+      "source" : "Instillation, paranasal sinuses",
+      "target" : ""
+    },
+    {
+      "id" : "RECINSTL",
+      "source" : "Instillation, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "RECINSTL@definition",
+      "source" : "Instillation, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "SININSTIL",
+      "source" : "Instillation, sinus, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "SININSTIL@definition",
+      "source" : "Instillation, sinus, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "SOFTISINSTIL",
+      "source" : "Instillation, soft tissue",
+      "target" : ""
+    },
+    {
+      "id" : "SOFTISINSTIL@definition",
+      "source" : "Instillation, soft tissue",
+      "target" : ""
+    },
+    {
+      "id" : "TRACHINSTL",
+      "source" : "Instillation, tracheostomy",
+      "target" : ""
+    },
+    {
+      "id" : "TRACHINSTL@definition",
+      "source" : "Instillation, tracheostomy",
+      "target" : ""
+    },
+    {
+      "id" : "TRTYMPINSTIL",
+      "source" : "Instillation, transtympanic",
+      "target" : ""
+    },
+    {
+      "id" : "TRTYMPINSTIL@definition",
+      "source" : "Instillation, transtympanic",
+      "target" : ""
+    },
+    {
+      "id" : "URETHINSTL",
+      "source" : "instillation, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "URETHINSTL@definition",
+      "source" : "Instillation, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "ICORNTA",
+      "source" : "Topical application, intracorneal",
+      "target" : ""
+    },
+    {
+      "id" : "ICORNTA@definition",
+      "source" : "Topical application, intracorneal",
+      "target" : ""
+    },
+    {
+      "id" : "ICORONTA",
+      "source" : "Topical application, intracoronal (dental)",
+      "target" : ""
+    },
+    {
+      "id" : "ICORONTA@definition",
+      "source" : "Topical application, intracoronal (dental)",
+      "target" : ""
+    },
+    {
+      "id" : "IDOUDMAB",
+      "source" : "Mucosal absorption, intraduodenal",
+      "target" : ""
+    },
+    {
+      "id" : "IDOUDMAB@definition",
+      "source" : "Mucosal absorption, intraduodenal",
+      "target" : ""
+    },
+    {
+      "id" : "IESOPHTA",
+      "source" : "Topical application, intraesophageal",
+      "target" : ""
+    },
+    {
+      "id" : "IESOPHTA@definition",
+      "source" : "Topical application, intraesophageal",
+      "target" : ""
+    },
+    {
+      "id" : "IGASTIRR",
+      "source" : "Irrigation, intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "IGASTIRR@definition",
+      "source" : "Irrigation, intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "IGASTLAV",
+      "source" : "Lavage, intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "IGASTLAV@definition",
+      "source" : "Lavage, intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "IILEALTA",
+      "source" : "Topical application, intraileal",
+      "target" : ""
+    },
+    {
+      "id" : "IILEALTA@definition",
+      "source" : "Topical application, intraileal",
+      "target" : ""
+    },
+    {
+      "id" : "ILESIRR",
+      "source" : "Irrigation, intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "ILESIRR@definition",
+      "source" : "Irrigation, intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "ILTOP",
+      "source" : "Topical application, intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "ILTOP@definition",
+      "source" : "Topical application, intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "ILUMTA",
+      "source" : "Topical application, intraluminal",
+      "target" : ""
+    },
+    {
+      "id" : "ILUMTA@definition",
+      "source" : "Topical application, intraluminal",
+      "target" : ""
+    },
+    {
+      "id" : "IOIRR",
+      "source" : "Irrigation, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "IOIRR@definition",
+      "source" : "Irrigation, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "IOTOP",
+      "source" : "Topical application, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "IOTOP@definition",
+      "source" : "Topical application, intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "ITRACHMAB",
+      "source" : "Mucosal absorption, intratracheal",
+      "target" : ""
+    },
+    {
+      "id" : "ITRACHMAB@definition",
+      "source" : "Mucosal absorption, intratracheal",
+      "target" : ""
+    },
+    {
+      "id" : "BLADIRR",
+      "source" : "Irrigation, urinary bladder",
+      "target" : ""
+    },
+    {
+      "id" : "BLADIRR@definition",
+      "source" : "Irrigation, urinary bladder",
+      "target" : ""
+    },
+    {
+      "id" : "RECIRR",
+      "source" : "Irrigation, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "RECIRR@definition",
+      "source" : "Irrigation, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "LARYNGTA",
+      "source" : "Topical application, laryngeal",
+      "target" : ""
+    },
+    {
+      "id" : "LARYNGTA@definition",
+      "source" : "Topical application, laryngeal",
+      "target" : ""
+    },
+    {
+      "id" : "TRNSLING",
+      "source" : "Translingual",
+      "target" : ""
+    },
+    {
+      "id" : "TRNSLING@definition",
+      "source" : "Translingual",
+      "target" : ""
+    },
+    {
+      "id" : "SMUCMAB",
+      "source" : "Mucosal absorption, submucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SMUCMAB@definition",
+      "source" : "Mucosal absorption, submucosal",
+      "target" : ""
+    },
+    {
+      "id" : "MUC",
+      "source" : "Topical application, mucous membrane",
+      "target" : ""
+    },
+    {
+      "id" : "MUC@definition",
+      "source" : "Topical application, mucous membrane",
+      "target" : ""
+    },
+    {
+      "id" : "NAIL",
+      "source" : "Topical application, nail",
+      "target" : ""
+    },
+    {
+      "id" : "NAIL@definition",
+      "source" : "Topical application, nail",
+      "target" : ""
+    },
+    {
+      "id" : "NASAL",
+      "source" : "Topical application, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "NASAL@definition",
+      "source" : "Topical application, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "ETNEB",
+      "source" : "Nebulization, endotracheal tube",
+      "target" : ""
+    },
+    {
+      "id" : "ETNEB@definition",
+      "source" : "Nebulization, endotracheal tube",
+      "target" : ""
+    },
+    {
+      "id" : "OPTHALTA",
+      "source" : "Topical application, ophthalmic",
+      "target" : ""
+    },
+    {
+      "id" : "OPTHALTA@definition",
+      "source" : "Topical application, ophthalmic",
+      "target" : ""
+    },
+    {
+      "id" : "ORALTA",
+      "source" : "Topical application, oral",
+      "target" : ""
+    },
+    {
+      "id" : "ORALTA@definition",
+      "source" : "Topical application, oral",
+      "target" : ""
+    },
+    {
+      "id" : "ORRINSE",
+      "source" : "Rinse, oral",
+      "target" : ""
+    },
+    {
+      "id" : "ORRINSE@definition",
+      "source" : "Rinse, oral",
+      "target" : ""
+    },
+    {
+      "id" : "PO",
+      "source" : "Swallow, oral",
+      "target" : ""
+    },
+    {
+      "id" : "PO@definition",
+      "source" : "Swallow, oral",
+      "target" : ""
+    },
+    {
+      "id" : "GARGLE",
+      "source" : "Gargle",
+      "target" : ""
+    },
+    {
+      "id" : "GARGLE@definition",
+      "source" : "Gargle",
+      "target" : ""
+    },
+    {
+      "id" : "ORMUC",
+      "source" : "Topical application, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "ORMUC@definition",
+      "source" : "Topical application, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SUCK",
+      "source" : "Suck, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SUCK@definition",
+      "source" : "Suck, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SWISHSPIT",
+      "source" : "Swish and spit out, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SWISHSPIT@definition",
+      "source" : "Swish and spit out, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SWISHSWAL",
+      "source" : "Swish and swallow, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "SWISHSWAL@definition",
+      "source" : "Swish and swallow, oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "OROPHARTA",
+      "source" : "Topical application, oropharyngeal",
+      "target" : ""
+    },
+    {
+      "id" : "OROPHARTA@definition",
+      "source" : "Topical application, oropharyngeal",
+      "target" : ""
+    },
+    {
+      "id" : "PERIANAL",
+      "source" : "Topical application, perianal",
+      "target" : ""
+    },
+    {
+      "id" : "PERIANAL@definition",
+      "source" : "Topical application, perianal",
+      "target" : ""
+    },
+    {
+      "id" : "PERINEAL",
+      "source" : "Topical application, perineal",
+      "target" : ""
+    },
+    {
+      "id" : "PERINEAL@definition",
+      "source" : "Topical application, perineal",
+      "target" : ""
+    },
+    {
+      "id" : "PDONTTA",
+      "source" : "Topical application, periodontal",
+      "target" : ""
+    },
+    {
+      "id" : "PDONTTA@definition",
+      "source" : "Topical application, periodontal",
+      "target" : ""
+    },
+    {
+      "id" : "RECTAL",
+      "source" : "Topical application, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "RECTAL@definition",
+      "source" : "Topical application, rectal",
+      "target" : ""
+    },
+    {
+      "id" : "_Chew",
+      "source" : "Chew",
+      "target" : ""
+    },
+    {
+      "id" : "_Chew@definition",
+      "source" : "Chew",
+      "target" : ""
+    },
+    {
+      "id" : "_Diffusion",
+      "source" : "Diffusion",
+      "target" : ""
+    },
+    {
+      "id" : "_Diffusion@definition",
+      "source" : "Diffusion",
+      "target" : ""
+    },
+    {
+      "id" : "_Dissolve",
+      "source" : "Dissolve",
+      "target" : ""
+    },
+    {
+      "id" : "_Dissolve@definition",
+      "source" : "Dissolve",
+      "target" : ""
+    },
+    {
+      "id" : "_Douche",
+      "source" : "Douche",
+      "target" : ""
+    },
+    {
+      "id" : "_Douche@definition",
+      "source" : "Douche",
+      "target" : ""
+    },
+    {
+      "id" : "_ElectroOsmosisRoute",
+      "source" : "ElectroOsmosisRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_ElectroOsmosisRoute@definition",
+      "source" : "Electro-osmosis",
+      "target" : ""
+    },
+    {
+      "id" : "_Enema",
+      "source" : "Enema",
+      "target" : ""
+    },
+    {
+      "id" : "_Enema@definition",
+      "source" : "Enema",
+      "target" : ""
+    },
+    {
+      "id" : "_Flush",
+      "source" : "Flush",
+      "target" : ""
+    },
+    {
+      "id" : "_Flush@definition",
+      "source" : "Flush",
+      "target" : ""
+    },
+    {
+      "id" : "_Implantation",
+      "source" : "Implantation",
+      "target" : ""
+    },
+    {
+      "id" : "_Implantation@definition",
+      "source" : "Implantation",
+      "target" : ""
+    },
+    {
+      "id" : "_Infusion",
+      "source" : "Infusion",
+      "target" : ""
+    },
+    {
+      "id" : "_Infusion@definition",
+      "source" : "Infusion",
+      "target" : ""
+    },
+    {
+      "id" : "_Inhalation",
+      "source" : "Inhalation",
+      "target" : ""
+    },
+    {
+      "id" : "_Inhalation@definition",
+      "source" : "Inhalation",
+      "target" : ""
+    },
+    {
+      "id" : "_Injection",
+      "source" : "Injection",
+      "target" : ""
+    },
+    {
+      "id" : "_Injection@definition",
+      "source" : "Injection",
+      "target" : ""
+    },
+    {
+      "id" : "_Insertion",
+      "source" : "Insertion",
+      "target" : ""
+    },
+    {
+      "id" : "_Insertion@definition",
+      "source" : "Insertion",
+      "target" : ""
+    },
+    {
+      "id" : "_Instillation",
+      "source" : "Instillation",
+      "target" : ""
+    },
+    {
+      "id" : "_Instillation@definition",
+      "source" : "Instillation",
+      "target" : ""
+    },
+    {
+      "id" : "_IontophoresisRoute",
+      "source" : "IontophoresisRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IontophoresisRoute@definition",
+      "source" : "Iontophoresis",
+      "target" : ""
+    },
+    {
+      "id" : "_Irrigation",
+      "source" : "Irrigation",
+      "target" : ""
+    },
+    {
+      "id" : "_Irrigation@definition",
+      "source" : "Irrigation",
+      "target" : ""
+    },
+    {
+      "id" : "_LavageRoute",
+      "source" : "LavageRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_LavageRoute@definition",
+      "source" : "Lavage",
+      "target" : ""
+    },
+    {
+      "id" : "_MucosalAbsorptionRoute",
+      "source" : "MucosalAbsorptionRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_MucosalAbsorptionRoute@definition",
+      "source" : "Mucosal absorption",
+      "target" : ""
+    },
+    {
+      "id" : "_Nebulization",
+      "source" : "Nebulization",
+      "target" : ""
+    },
+    {
+      "id" : "_Nebulization@definition",
+      "source" : "Nebulization",
+      "target" : ""
+    },
+    {
+      "id" : "_Rinse",
+      "source" : "Rinse",
+      "target" : ""
+    },
+    {
+      "id" : "_Rinse@definition",
+      "source" : "Rinse",
+      "target" : ""
+    },
+    {
+      "id" : "_SuppositoryRoute",
+      "source" : "SuppositoryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SuppositoryRoute@definition",
+      "source" : "Suppository",
+      "target" : ""
+    },
+    {
+      "id" : "_Swish",
+      "source" : "Swish",
+      "target" : ""
+    },
+    {
+      "id" : "_Swish@definition",
+      "source" : "Swish",
+      "target" : ""
+    },
+    {
+      "id" : "_TopicalAbsorptionRoute",
+      "source" : "TopicalAbsorptionRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_TopicalAbsorptionRoute@definition",
+      "source" : "Topical absorption",
+      "target" : ""
+    },
+    {
+      "id" : "_TopicalApplication",
+      "source" : "TopicalApplication",
+      "target" : ""
+    },
+    {
+      "id" : "_TopicalApplication@definition",
+      "source" : "Topical application",
+      "target" : ""
+    },
+    {
+      "id" : "INSUF",
+      "source" : "Insufflation",
+      "target" : ""
+    },
+    {
+      "id" : "INSUF@definition",
+      "source" : "Insufflation",
+      "target" : ""
+    },
+    {
+      "id" : "TRNSDERM",
+      "source" : "Transdermal",
+      "target" : ""
+    },
+    {
+      "id" : "TRNSDERM@definition",
+      "source" : "Transdermal",
+      "target" : ""
+    },
+    {
+      "id" : "_InfiltrationRoute",
+      "source" : "InfiltrationRoute",
+      "target" : null
+    },
+    {
+      "id" : "_InfiltrationRoute@definition",
+      "source" : "Infiltration",
+      "target" : null
+    },
+    {
+      "id" : "_AmnioticFluidSacRoute",
+      "source" : "AmnioticFluidSacRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_AmnioticFluidSacRoute@definition",
+      "source" : "Amniotic fluid sac",
+      "target" : ""
+    },
+    {
+      "id" : "_BiliaryRoute",
+      "source" : "BiliaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_BiliaryRoute@definition",
+      "source" : "Biliary tract",
+      "target" : ""
+    },
+    {
+      "id" : "_BodySurfaceRoute",
+      "source" : "BodySurfaceRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_BodySurfaceRoute@definition",
+      "source" : "Body surface",
+      "target" : ""
+    },
+    {
+      "id" : "_BuccalMucosaRoute",
+      "source" : "BuccalMucosaRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_BuccalMucosaRoute@definition",
+      "source" : "Buccal mucosa",
+      "target" : ""
+    },
+    {
+      "id" : "_CecostomyRoute",
+      "source" : "CecostomyRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_CecostomyRoute@definition",
+      "source" : "Cecostomy",
+      "target" : ""
+    },
+    {
+      "id" : "_CervicalRoute",
+      "source" : "CervicalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_CervicalRoute@definition",
+      "source" : "Cervix of the uterus",
+      "target" : ""
+    },
+    {
+      "id" : "_EndocervicalRoute",
+      "source" : "EndocervicalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_EndocervicalRoute@definition",
+      "source" : "Endocervical",
+      "target" : ""
+    },
+    {
+      "id" : "_EnteralRoute",
+      "source" : "EnteralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_EnteralRoute@definition",
+      "source" : "Enteral",
+      "target" : ""
+    },
+    {
+      "id" : "_EpiduralRoute",
+      "source" : "EpiduralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_EpiduralRoute@definition",
+      "source" : "Epidural",
+      "target" : ""
+    },
+    {
+      "id" : "_ExtraAmnioticRoute",
+      "source" : "ExtraAmnioticRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_ExtraAmnioticRoute@definition",
+      "source" : "Extra-amniotic",
+      "target" : ""
+    },
+    {
+      "id" : "_ExtracorporealCirculationRoute",
+      "source" : "ExtracorporealCirculationRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_ExtracorporealCirculationRoute@definition",
+      "source" : "Extracorporeal circulation",
+      "target" : ""
+    },
+    {
+      "id" : "_GastricRoute",
+      "source" : "GastricRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_GastricRoute@definition",
+      "source" : "Gastric",
+      "target" : ""
+    },
+    {
+      "id" : "_GenitourinaryRoute",
+      "source" : "GenitourinaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_GenitourinaryRoute@definition",
+      "source" : "Genitourinary",
+      "target" : ""
+    },
+    {
+      "id" : "_GingivalRoute",
+      "source" : "GingivalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_GingivalRoute@definition",
+      "source" : "Gingival",
+      "target" : ""
+    },
+    {
+      "id" : "_HairRoute",
+      "source" : "HairRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_HairRoute@definition",
+      "source" : "Hair",
+      "target" : ""
+    },
+    {
+      "id" : "_InterameningealRoute",
+      "source" : "InterameningealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_InterameningealRoute@definition",
+      "source" : "Interameningeal",
+      "target" : ""
+    },
+    {
+      "id" : "_InterstitialRoute",
+      "source" : "InterstitialRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_InterstitialRoute@definition",
+      "source" : "Interstitial",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraabdominalRoute",
+      "source" : "IntraabdominalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraabdominalRoute@definition",
+      "source" : "Intra-abdominal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraarterialRoute",
+      "source" : "IntraarterialRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraarterialRoute@definition",
+      "source" : "Intra-arterial",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraarticularRoute",
+      "source" : "IntraarticularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraarticularRoute@definition",
+      "source" : "Intraarticular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrabronchialRoute",
+      "source" : "IntrabronchialRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrabronchialRoute@definition",
+      "source" : "Intrabronchial",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrabursalRoute",
+      "source" : "IntrabursalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrabursalRoute@definition",
+      "source" : "Intrabursal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracardiacRoute",
+      "source" : "IntracardiacRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracardiacRoute@definition",
+      "source" : "Intracardiac",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracartilaginousRoute",
+      "source" : "IntracartilaginousRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracartilaginousRoute@definition",
+      "source" : "Intracartilaginous",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracaudalRoute",
+      "source" : "IntracaudalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracaudalRoute@definition",
+      "source" : "Intracaudal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracavernosalRoute",
+      "source" : "IntracavernosalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracavernosalRoute@definition",
+      "source" : "Intracavernosal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracavitaryRoute",
+      "source" : "IntracavitaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracavitaryRoute@definition",
+      "source" : "Intracavitary",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracerebralRoute",
+      "source" : "IntracerebralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracerebralRoute@definition",
+      "source" : "Intracerebral",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracervicalRoute",
+      "source" : "IntracervicalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracervicalRoute@definition",
+      "source" : "Intracervical",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracisternalRoute",
+      "source" : "IntracisternalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracisternalRoute@definition",
+      "source" : "Intracisternal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracornealRoute",
+      "source" : "IntracornealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracornealRoute@definition",
+      "source" : "Intracorneal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracoronalRoute",
+      "source" : "IntracoronalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracoronalRoute@definition",
+      "source" : "Intracoronal (dental)",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracoronaryRoute",
+      "source" : "IntracoronaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracoronaryRoute@definition",
+      "source" : "Intracoronary",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracorpusCavernosumRoute",
+      "source" : "IntracorpusCavernosumRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntracorpusCavernosumRoute@definition",
+      "source" : "Intracorpus cavernosum",
+      "target" : ""
+    },
+    {
+      "id" : "_IntradermalRoute",
+      "source" : "IntradermalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntradermalRoute@definition",
+      "source" : "Intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntradiscalRoute",
+      "source" : "IntradiscalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntradiscalRoute@definition",
+      "source" : "Intradiscal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraductalRoute",
+      "source" : "IntraductalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraductalRoute@definition",
+      "source" : "Intraductal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraduodenalRoute",
+      "source" : "IntraduodenalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraduodenalRoute@definition",
+      "source" : "Intraduodenal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraduralRoute",
+      "source" : "IntraduralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraduralRoute@definition",
+      "source" : "Intradural",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraepidermalRoute",
+      "source" : "IntraepidermalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraepidermalRoute@definition",
+      "source" : "Intraepidermal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraepithelialRoute",
+      "source" : "IntraepithelialRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraepithelialRoute@definition",
+      "source" : "Intraepithelial",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraesophagealRoute",
+      "source" : "IntraesophagealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraesophagealRoute@definition",
+      "source" : "Intraesophageal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntragastricRoute",
+      "source" : "IntragastricRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntragastricRoute@definition",
+      "source" : "Intragastric",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrailealRoute",
+      "source" : "IntrailealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrailealRoute@definition",
+      "source" : "Intraileal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntralesionalRoute",
+      "source" : "IntralesionalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntralesionalRoute@definition",
+      "source" : "Intralesional",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraluminalRoute",
+      "source" : "IntraluminalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraluminalRoute@definition",
+      "source" : "Intraluminal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntralymphaticRoute",
+      "source" : "IntralymphaticRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntralymphaticRoute@definition",
+      "source" : "Intralymphatic",
+      "target" : ""
+    },
+    {
+      "id" : "_IntramedullaryRoute",
+      "source" : "IntramedullaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntramedullaryRoute@definition",
+      "source" : "Intramedullary",
+      "target" : ""
+    },
+    {
+      "id" : "_IntramuscularRoute",
+      "source" : "IntramuscularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntramuscularRoute@definition",
+      "source" : "Intramuscular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraocularRoute",
+      "source" : "IntraocularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraocularRoute@definition",
+      "source" : "Intraocular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraosseousRoute",
+      "source" : "IntraosseousRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraosseousRoute@definition",
+      "source" : "Intraosseous",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraovarianRoute",
+      "source" : "IntraovarianRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraovarianRoute@definition",
+      "source" : "Intraovarian",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrapericardialRoute",
+      "source" : "IntrapericardialRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrapericardialRoute@definition",
+      "source" : "Intrapericardial",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraperitonealRoute",
+      "source" : "IntraperitonealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraperitonealRoute@definition",
+      "source" : "Intraperitoneal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrapleuralRoute",
+      "source" : "IntrapleuralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrapleuralRoute@definition",
+      "source" : "Intrapleural",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraprostaticRoute",
+      "source" : "IntraprostaticRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraprostaticRoute@definition",
+      "source" : "Intraprostatic",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrapulmonaryRoute",
+      "source" : "IntrapulmonaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrapulmonaryRoute@definition",
+      "source" : "Intrapulmonary",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrasinalRoute",
+      "source" : "IntrasinalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrasinalRoute@definition",
+      "source" : "Intrasinal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraspinalRoute",
+      "source" : "IntraspinalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraspinalRoute@definition",
+      "source" : "Intraspinal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrasternalRoute",
+      "source" : "IntrasternalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrasternalRoute@definition",
+      "source" : "Intrasternal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrasynovialRoute",
+      "source" : "IntrasynovialRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrasynovialRoute@definition",
+      "source" : "Intrasynovial",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratendinousRoute",
+      "source" : "IntratendinousRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratendinousRoute@definition",
+      "source" : "Intratendinous",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratesticularRoute",
+      "source" : "IntratesticularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratesticularRoute@definition",
+      "source" : "Intratesticular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrathecalRoute",
+      "source" : "IntrathecalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrathecalRoute@definition",
+      "source" : "Intrathecal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrathoracicRoute",
+      "source" : "IntrathoracicRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrathoracicRoute@definition",
+      "source" : "Intrathoracic",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratrachealRoute",
+      "source" : "IntratrachealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratrachealRoute@definition",
+      "source" : "Intratracheal",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratubularRoute",
+      "source" : "IntratubularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratubularRoute@definition",
+      "source" : "Intratubular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratumorRoute",
+      "source" : "IntratumorRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratumorRoute@definition",
+      "source" : "Intratumor",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratympanicRoute",
+      "source" : "IntratympanicRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntratympanicRoute@definition",
+      "source" : "Intratympanic",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrauterineRoute",
+      "source" : "IntrauterineRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntrauterineRoute@definition",
+      "source" : "Intrauterine",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravascularRoute",
+      "source" : "IntravascularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravascularRoute@definition",
+      "source" : "Intravascular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravenousRoute",
+      "source" : "IntravenousRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravenousRoute@definition",
+      "source" : "Intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraventricularRoute",
+      "source" : "IntraventricularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntraventricularRoute@definition",
+      "source" : "Intraventricular",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravesicleRoute",
+      "source" : "IntravesicleRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravesicleRoute@definition",
+      "source" : "Intravesicle",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravitrealRoute",
+      "source" : "IntravitrealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_IntravitrealRoute@definition",
+      "source" : "Intravitreal",
+      "target" : ""
+    },
+    {
+      "id" : "_JejunumRoute",
+      "source" : "JejunumRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_JejunumRoute@definition",
+      "source" : "Jejunum",
+      "target" : ""
+    },
+    {
+      "id" : "_LacrimalPunctaRoute",
+      "source" : "LacrimalPunctaRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_LacrimalPunctaRoute@definition",
+      "source" : "Lacrimal puncta",
+      "target" : ""
+    },
+    {
+      "id" : "_LaryngealRoute",
+      "source" : "LaryngealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_LaryngealRoute@definition",
+      "source" : "Laryngeal",
+      "target" : ""
+    },
+    {
+      "id" : "_LingualRoute",
+      "source" : "LingualRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_LingualRoute@definition",
+      "source" : "Lingual",
+      "target" : ""
+    },
+    {
+      "id" : "_MucousMembraneRoute",
+      "source" : "MucousMembraneRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_MucousMembraneRoute@definition",
+      "source" : "Mucous membrane",
+      "target" : ""
+    },
+    {
+      "id" : "_NailRoute",
+      "source" : "NailRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_NailRoute@definition",
+      "source" : "Nail",
+      "target" : ""
+    },
+    {
+      "id" : "_NasalRoute",
+      "source" : "NasalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_NasalRoute@definition",
+      "source" : "Nasal",
+      "target" : ""
+    },
+    {
+      "id" : "_OphthalmicRoute",
+      "source" : "OphthalmicRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_OphthalmicRoute@definition",
+      "source" : "Ophthalmic",
+      "target" : ""
+    },
+    {
+      "id" : "_OralRoute",
+      "source" : "OralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_OralRoute@definition",
+      "source" : "Oral",
+      "target" : ""
+    },
+    {
+      "id" : "_OromucosalRoute",
+      "source" : "OromucosalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_OromucosalRoute@definition",
+      "source" : "Oromucosal",
+      "target" : ""
+    },
+    {
+      "id" : "_OropharyngealRoute",
+      "source" : "OropharyngealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_OropharyngealRoute@definition",
+      "source" : "Oropharyngeal",
+      "target" : ""
+    },
+    {
+      "id" : "_OticRoute",
+      "source" : "OticRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_OticRoute@definition",
+      "source" : "Otic",
+      "target" : ""
+    },
+    {
+      "id" : "_ParanasalSinusesRoute",
+      "source" : "ParanasalSinusesRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_ParanasalSinusesRoute@definition",
+      "source" : "Paranasal sinuses",
+      "target" : ""
+    },
+    {
+      "id" : "_ParenteralRoute",
+      "source" : "ParenteralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_ParenteralRoute@definition",
+      "source" : "Parenteral",
+      "target" : ""
+    },
+    {
+      "id" : "_PerianalRoute",
+      "source" : "PerianalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PerianalRoute@definition",
+      "source" : "Perianal",
+      "target" : ""
+    },
+    {
+      "id" : "_PeriarticularRoute",
+      "source" : "PeriarticularRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PeriarticularRoute@definition",
+      "source" : "Periarticular",
+      "target" : ""
+    },
+    {
+      "id" : "_PeriduralRoute",
+      "source" : "PeriduralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PeriduralRoute@definition",
+      "source" : "Peridural",
+      "target" : ""
+    },
+    {
+      "id" : "_PerinealRoute",
+      "source" : "PerinealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PerinealRoute@definition",
+      "source" : "Perineal",
+      "target" : ""
+    },
+    {
+      "id" : "_PerineuralRoute",
+      "source" : "PerineuralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PerineuralRoute@definition",
+      "source" : "Perineural",
+      "target" : ""
+    },
+    {
+      "id" : "_PeriodontalRoute",
+      "source" : "PeriodontalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PeriodontalRoute@definition",
+      "source" : "Periodontal",
+      "target" : ""
+    },
+    {
+      "id" : "_PulmonaryRoute",
+      "source" : "PulmonaryRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_PulmonaryRoute@definition",
+      "source" : "Pulmonary",
+      "target" : ""
+    },
+    {
+      "id" : "_RectalRoute",
+      "source" : "RectalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_RectalRoute@definition",
+      "source" : "Rectal",
+      "target" : ""
+    },
+    {
+      "id" : "_RespiratoryTractRoute",
+      "source" : "RespiratoryTractRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_RespiratoryTractRoute@definition",
+      "source" : "Respiratory tract",
+      "target" : ""
+    },
+    {
+      "id" : "_RetrobulbarRoute",
+      "source" : "RetrobulbarRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_RetrobulbarRoute@definition",
+      "source" : "Retrobulbar",
+      "target" : ""
+    },
+    {
+      "id" : "_ScalpRoute",
+      "source" : "ScalpRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_ScalpRoute@definition",
+      "source" : "Scalp",
+      "target" : ""
+    },
+    {
+      "id" : "_SinusUnspecifiedRoute",
+      "source" : "SinusUnspecifiedRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SinusUnspecifiedRoute@definition",
+      "source" : "Sinus, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "_SkinRoute",
+      "source" : "SkinRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SkinRoute@definition",
+      "source" : "Skin",
+      "target" : ""
+    },
+    {
+      "id" : "_SoftTissueRoute",
+      "source" : "SoftTissueRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SoftTissueRoute@definition",
+      "source" : "Soft tissue",
+      "target" : ""
+    },
+    {
+      "id" : "_SubarachnoidRoute",
+      "source" : "SubarachnoidRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SubarachnoidRoute@definition",
+      "source" : "Subarachnoid",
+      "target" : ""
+    },
+    {
+      "id" : "_SubconjunctivalRoute",
+      "source" : "SubconjunctivalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SubconjunctivalRoute@definition",
+      "source" : "Subconjunctival",
+      "target" : ""
+    },
+    {
+      "id" : "_SubcutaneousRoute",
+      "source" : "SubcutaneousRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SubcutaneousRoute@definition",
+      "source" : "Subcutaneous",
+      "target" : ""
+    },
+    {
+      "id" : "_SublesionalRoute",
+      "source" : "SublesionalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SublesionalRoute@definition",
+      "source" : "Sublesional",
+      "target" : ""
+    },
+    {
+      "id" : "_SublingualRoute",
+      "source" : "SublingualRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SublingualRoute@definition",
+      "source" : "Sublingual",
+      "target" : ""
+    },
+    {
+      "id" : "_SubmucosalRoute",
+      "source" : "SubmucosalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_SubmucosalRoute@definition",
+      "source" : "Submucosal",
+      "target" : ""
+    },
+    {
+      "id" : "_TracheostomyRoute",
+      "source" : "TracheostomyRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_TracheostomyRoute@definition",
+      "source" : "Tracheostomy",
+      "target" : ""
+    },
+    {
+      "id" : "_TransmucosalRoute",
+      "source" : "TransmucosalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_TransmucosalRoute@definition",
+      "source" : "Transmucosal",
+      "target" : ""
+    },
+    {
+      "id" : "_TransplacentalRoute",
+      "source" : "TransplacentalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_TransplacentalRoute@definition",
+      "source" : "Transplacental",
+      "target" : ""
+    },
+    {
+      "id" : "_TranstrachealRoute",
+      "source" : "TranstrachealRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_TranstrachealRoute@definition",
+      "source" : "Transtracheal",
+      "target" : ""
+    },
+    {
+      "id" : "_TranstympanicRoute",
+      "source" : "TranstympanicRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_TranstympanicRoute@definition",
+      "source" : "Transtympanic",
+      "target" : ""
+    },
+    {
+      "id" : "_UreteralRoute",
+      "source" : "UreteralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_UreteralRoute@definition",
+      "source" : "Ureteral",
+      "target" : ""
+    },
+    {
+      "id" : "_UrethralRoute",
+      "source" : "UrethralRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_UrethralRoute@definition",
+      "source" : "Urethral",
+      "target" : ""
+    },
+    {
+      "id" : "_UrinaryBladderRoute",
+      "source" : "UrinaryBladderRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_UrinaryBladderRoute@definition",
+      "source" : "Urinary bladder",
+      "target" : ""
+    },
+    {
+      "id" : "_UrinaryTractRoute",
+      "source" : "UrinaryTractRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_UrinaryTractRoute@definition",
+      "source" : "Urinary tract",
+      "target" : ""
+    },
+    {
+      "id" : "_VaginalRoute",
+      "source" : "VaginalRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_VaginalRoute@definition",
+      "source" : "Vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "_VitreousHumourRoute",
+      "source" : "VitreousHumourRoute",
+      "target" : ""
+    },
+    {
+      "id" : "_VitreousHumourRoute@definition",
+      "source" : "Vitreous humour",
+      "target" : ""
+    },
+    {
+      "id" : "_DentalRoute",
+      "source" : "DentalRoute",
+      "target" : null
+    },
+    {
+      "id" : "_DentalRoute@definition",
+      "source" : "Dental",
+      "target" : null
+    },
+    {
+      "id" : "SCALP",
+      "source" : "Topical application, scalp",
+      "target" : ""
+    },
+    {
+      "id" : "SCALP@definition",
+      "source" : "Topical application, scalp",
+      "target" : ""
+    },
+    {
+      "id" : "OCDRESTA",
+      "source" : "Occlusive dressing technique",
+      "target" : ""
+    },
+    {
+      "id" : "OCDRESTA@definition",
+      "source" : "Occlusive dressing technique",
+      "target" : ""
+    },
+    {
+      "id" : "SKIN",
+      "source" : "Topical application, skin",
+      "target" : ""
+    },
+    {
+      "id" : "SKIN@definition",
+      "source" : "Topical application, skin",
+      "target" : ""
+    },
+    {
+      "id" : "SUBCONJTA",
+      "source" : "Subconjunctival",
+      "target" : ""
+    },
+    {
+      "id" : "SUBCONJTA@definition",
+      "source" : "Subconjunctival",
+      "target" : ""
+    },
+    {
+      "id" : "URETHSUP",
+      "source" : "Suppository, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "URETHSUP@definition",
+      "source" : "Suppository, urethral",
+      "target" : ""
+    },
+    {
+      "id" : "TTYMPTABSORP",
+      "source" : "Topical absorption, transtympanic",
+      "target" : ""
+    },
+    {
+      "id" : "TTYMPTABSORP@definition",
+      "source" : "Topical absorption, transtympanic",
+      "target" : ""
+    },
+    {
+      "id" : "TMUCTA",
+      "source" : "Topical application, transmucosal",
+      "target" : ""
+    },
+    {
+      "id" : "TMUCTA@definition",
+      "source" : "Topical application, transmucosal",
+      "target" : ""
+    },
+    {
+      "id" : "VAGINS",
+      "source" : "Topical application, vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "VAGINS@definition",
+      "source" : "Insertion, vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "BLADIRRC",
+      "source" : "Irrigation, urinary bladder, continuous",
+      "target" : ""
+    },
+    {
+      "id" : "BLADIRRC@definition",
+      "source" : "Irrigation, urinary bladder, continuous",
+      "target" : ""
+    },
+    {
+      "id" : "BLADIRRT",
+      "source" : "Irrigation, urinary bladder, tidal",
+      "target" : ""
+    },
+    {
+      "id" : "BLADIRRT@definition",
+      "source" : "Irrigation, urinary bladder, tidal",
+      "target" : ""
+    },
+    {
+      "id" : "IAINJP",
+      "source" : "Injection, intraarterial, push",
+      "target" : ""
+    },
+    {
+      "id" : "IAINJP@definition",
+      "source" : "Injection, intraarterial, push",
+      "target" : ""
+    },
+    {
+      "id" : "IAINJSP",
+      "source" : "Injection, intraarterial, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "IAINJSP@definition",
+      "source" : "Injection, intraarterial, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "ICARDINJRP",
+      "source" : "Injection, intracardiac, rapid push",
+      "target" : ""
+    },
+    {
+      "id" : "ICARDINJRP@definition",
+      "source" : "Injection, intracardiac, rapid push",
+      "target" : ""
+    },
+    {
+      "id" : "ICARDINJSP",
+      "source" : "Injection, intracardiac, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "ICARDINJSP@definition",
+      "source" : "Injection, intracardiac, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "ICARINJP",
+      "source" : "Injection, intracardiac, push",
+      "target" : ""
+    },
+    {
+      "id" : "ICARINJP@definition",
+      "source" : "Injection, intracardiac, push",
+      "target" : ""
+    },
+    {
+      "id" : "ICORONINJP",
+      "source" : "Injection, intracoronary, push",
+      "target" : ""
+    },
+    {
+      "id" : "ICORONINJP@definition",
+      "source" : "Injection, intracoronary, push",
+      "target" : ""
+    },
+    {
+      "id" : "IMD",
+      "source" : "Injection, intramuscular, deep",
+      "target" : ""
+    },
+    {
+      "id" : "IMD@definition",
+      "source" : "Injection, intramuscular, deep",
+      "target" : ""
+    },
+    {
+      "id" : "IMZ",
+      "source" : "Injection, intramuscular, z track",
+      "target" : ""
+    },
+    {
+      "id" : "IMZ@definition",
+      "source" : "Injection, intramuscular, z track",
+      "target" : ""
+    },
+    {
+      "id" : "ORIFINHL",
+      "source" : "Inhalation, oral intermittent flow",
+      "target" : ""
+    },
+    {
+      "id" : "ORIFINHL@definition",
+      "source" : "Inhalation, oral intermittent flow",
+      "target" : ""
+    },
+    {
+      "id" : "REBREATH",
+      "source" : "Inhalation, oral rebreather mask",
+      "target" : ""
+    },
+    {
+      "id" : "REBREATH@definition",
+      "source" : "Inhalation, oral rebreather mask",
+      "target" : ""
+    },
+    {
+      "id" : "IVC",
+      "source" : "Infusion, intravenous catheter",
+      "target" : ""
+    },
+    {
+      "id" : "IVC@definition",
+      "source" : "Infusion, intravenous catheter",
+      "target" : ""
+    },
+    {
+      "id" : "IVCC",
+      "source" : "Infusion, intravenous catheter, continuous",
+      "target" : ""
+    },
+    {
+      "id" : "IVCC@definition",
+      "source" : "Infusion, intravenous catheter, continuous",
+      "target" : ""
+    },
+    {
+      "id" : "IVCI",
+      "source" : "Infusion, intravenous catheter, intermittent",
+      "target" : ""
+    },
+    {
+      "id" : "IVCI@definition",
+      "source" : "Infusion, intravenous catheter, intermittent",
+      "target" : ""
+    },
+    {
+      "id" : "PCA",
+      "source" : "Infusion, intravenous catheter, pca pump",
+      "target" : ""
+    },
+    {
+      "id" : "PCA@definition",
+      "source" : "Infusion, intravenous catheter, pca pump",
+      "target" : ""
+    },
+    {
+      "id" : "IVINJBOL",
+      "source" : "Injection, intravenous, bolus",
+      "target" : ""
+    },
+    {
+      "id" : "IVINJBOL@definition",
+      "source" : "Injection, intravenous, bolus",
+      "target" : ""
+    },
+    {
+      "id" : "IVPUSH",
+      "source" : "Injection, intravenous, push",
+      "target" : ""
+    },
+    {
+      "id" : "IVPUSH@definition",
+      "source" : "Injection, intravenous, push",
+      "target" : ""
+    },
+    {
+      "id" : "IVRPUSH",
+      "source" : "Injection, intravenous, rapid push",
+      "target" : ""
+    },
+    {
+      "id" : "IVRPUSH@definition",
+      "source" : "Injection, intravenous, rapid push",
+      "target" : ""
+    },
+    {
+      "id" : "IVSPUSH",
+      "source" : "Injection, intravenous, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "IVSPUSH@definition",
+      "source" : "Injection, intravenous, slow push",
+      "target" : ""
+    },
+    {
+      "id" : "NASINHLC",
+      "source" : "Inhalation, nasal cannula",
+      "target" : ""
+    },
+    {
+      "id" : "NASINHLC@definition",
+      "source" : "Inhalation, nasal, prongs",
+      "target" : ""
+    },
+    {
+      "id" : "NP",
+      "source" : "Inhalation, nasal cannula",
+      "target" : null
+    },
+    {
+      "id" : "NP@definition",
+      "source" : "Inhalation, nasal, prongs",
+      "target" : null
+    },
+    {
+      "id" : "NASNEB",
+      "source" : "Inhalation, nebulization, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "NASNEB@definition",
+      "source" : "Inhalation, nebulization, nasal",
+      "target" : ""
+    },
+    {
+      "id" : "ORNEB",
+      "source" : "Inhalation, nebulization, oral",
+      "target" : ""
+    },
+    {
+      "id" : "ORNEB@definition",
+      "source" : "Inhalation, nebulization, oral",
+      "target" : ""
+    },
+    {
+      "id" : "RECTINSTL",
+      "source" : "Instillation, rectal tube",
+      "target" : ""
+    },
+    {
+      "id" : "RECTINSTL@definition",
+      "source" : "Instillation, rectal tube",
+      "target" : ""
+    }]
+  }]
+}

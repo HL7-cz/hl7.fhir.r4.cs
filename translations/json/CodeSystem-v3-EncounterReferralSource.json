@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-v3-EncounterReferralSource",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CREF",
+      "source" : "clinical referral",
+      "target" : ""
+    },
+    {
+      "id" : "ER",
+      "source" : "emergency room",
+      "target" : ""
+    },
+    {
+      "id" : "HREF",
+      "source" : "HMO referral",
+      "target" : ""
+    },
+    {
+      "id" : "LENF",
+      "source" : "court/law enforcement organization",
+      "target" : ""
+    },
+    {
+      "id" : "PREF",
+      "source" : "physician referral",
+      "target" : ""
+    },
+    {
+      "id" : "THSP",
+      "source" : "transfer from hospital",
+      "target" : ""
+    },
+    {
+      "id" : "TOHCF",
+      "source" : "transfer from another healthcare facility",
+      "target" : ""
+    },
+    {
+      "id" : "TSNF",
+      "source" : "transfer from skilled nursing facility",
+      "target" : ""
+    },
+    {
+      "id" : "WI",
+      "source" : "walk-in",
+      "target" : ""
+    }]
+  }]
+}

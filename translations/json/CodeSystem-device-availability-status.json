@@ -1,0 +1,207 @@
+{
+  "id" : "CodeSystem-device-availability-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "damaged",
+      "source" : "Damaged",
+      "target" : ""
+    },
+    {
+      "id" : "damaged@definition",
+      "source" : "The device is damaged.",
+      "target" : ""
+    },
+    {
+      "id" : "destroyed",
+      "source" : "Destroyed",
+      "target" : ""
+    },
+    {
+      "id" : "destroyed@definition",
+      "source" : "The device is destroyed.",
+      "target" : ""
+    },
+    {
+      "id" : "available",
+      "source" : "Available",
+      "target" : ""
+    },
+    {
+      "id" : "available@definition",
+      "source" : "Device is fully operational, meets all safety/performance requirements, and is ready for immediate use.",
+      "target" : ""
+    },
+    {
+      "id" : "in-use",
+      "source" : "In Use",
+      "target" : ""
+    },
+    {
+      "id" : "in-use@definition",
+      "source" : "Device is currently assigned to and actively being used for a patient, procedure, or task.",
+      "target" : ""
+    },
+    {
+      "id" : "reserved",
+      "source" : "Reserved",
+      "target" : ""
+    },
+    {
+      "id" : "reserved@definition",
+      "source" : "Device is allocated for a future procedure or patient but not yet in active use.",
+      "target" : ""
+    },
+    {
+      "id" : "cleaning",
+      "source" : "Cleaning",
+      "target" : ""
+    },
+    {
+      "id" : "cleaning@definition",
+      "source" : "Device is undergoing cleaning or disinfection and cannot be used.",
+      "target" : ""
+    },
+    {
+      "id" : "sterilizing",
+      "source" : "Sterilizing",
+      "target" : ""
+    },
+    {
+      "id" : "sterilizing@definition",
+      "source" : "Device is in a sterilization process required before reuse.",
+      "target" : ""
+    },
+    {
+      "id" : "maintenance",
+      "source" : "Maintenance",
+      "target" : ""
+    },
+    {
+      "id" : "maintenance@definition",
+      "source" : "Device is undergoing scheduled or unscheduled maintenance or repair.",
+      "target" : ""
+    },
+    {
+      "id" : "calibration",
+      "source" : "Calibration",
+      "target" : ""
+    },
+    {
+      "id" : "calibration@definition",
+      "source" : "Device is being calibrated or verified for accuracy/performance.",
+      "target" : ""
+    },
+    {
+      "id" : "charging",
+      "source" : "Charging",
+      "target" : ""
+    },
+    {
+      "id" : "charging@definition",
+      "source" : "Device is unavailable due to battery recharge cycle.",
+      "target" : ""
+    },
+    {
+      "id" : "faulty",
+      "source" : "Faulty",
+      "target" : ""
+    },
+    {
+      "id" : "faulty@definition",
+      "source" : "Device has a known malfunction or defect and is not safe for use.",
+      "target" : ""
+    },
+    {
+      "id" : "quarantined",
+      "source" : "Quarantined",
+      "target" : ""
+    },
+    {
+      "id" : "quarantined@definition",
+      "source" : "Device is isolated pending investigation (e.g., contamination, adverse event).",
+      "target" : ""
+    },
+    {
+      "id" : "recalled",
+      "source" : "Recalled",
+      "target" : ""
+    },
+    {
+      "id" : "recalled@definition",
+      "source" : "Device is subject to a manufacturer or regulatory recall and must not be used.",
+      "target" : ""
+    },
+    {
+      "id" : "out-of-service",
+      "source" : "Out of Service",
+      "target" : ""
+    },
+    {
+      "id" : "out-of-service@definition",
+      "source" : "Device is intentionally removed from availability without a specific operational workflow.",
+      "target" : ""
+    },
+    {
+      "id" : "retired",
+      "source" : "Retired",
+      "target" : ""
+    },
+    {
+      "id" : "retired@definition",
+      "source" : "Device has been permanently removed from service but may still exist physically.",
+      "target" : ""
+    },
+    {
+      "id" : "disposed",
+      "source" : "Disposed",
+      "target" : ""
+    },
+    {
+      "id" : "disposed@definition",
+      "source" : "Device has been permanently discarded or destroyed.",
+      "target" : ""
+    },
+    {
+      "id" : "lost",
+      "source" : "Lost",
+      "target" : ""
+    },
+    {
+      "id" : "lost@definition",
+      "source" : "Device cannot be located and is not available for use.",
+      "target" : ""
+    },
+    {
+      "id" : "in-transit",
+      "source" : "In Transit",
+      "target" : ""
+    },
+    {
+      "id" : "in-transit@definition",
+      "source" : "Device is being transported between locations and is not available for use.",
+      "target" : ""
+    },
+    {
+      "id" : "received-not-ready",
+      "source" : "Received, Not Ready",
+      "target" : ""
+    },
+    {
+      "id" : "received-not-ready@definition",
+      "source" : "Device has been received but not yet inspected, configured, or approved for use.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "Device availability is not determined.",
+      "target" : ""
+    }]
+  }]
+}

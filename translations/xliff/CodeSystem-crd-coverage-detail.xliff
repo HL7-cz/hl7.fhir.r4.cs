@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-crd-coverage-detail" original="Resource CodeSystem-crd-coverage-detail" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="_limitation">
+        <source>Limitation details</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="_limitation@definition">
+        <source>Identifies detail codes that define limitations of coverage.  (Category should be 'cat-limitation')</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="allowed-quantity">
+        <source>Maximum quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="allowed-quantity@definition">
+        <source>Indicates limitations on the number of services/products allowed (possibly per time period).  Value should be a Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="allowed-period">
+        <source>Maximum allowed period</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="allowed-period@definition">
+        <source>Indicates the maximum period of time that can be covered in a single order.  Value should be a Period</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="_decisional">
+        <source>Decisional details</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="_decisional@definition">
+        <source>Identifies detail codes that may impact patient and clinician decision making  (Category should be 'cat-decisional')</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="in-network-copay">
+        <source>Copay for in-network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="in-network-copay@definition">
+        <source>Indicates a percentage co-pay to expect if delivered in-network.  Value should be a Quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="out-network-copay">
+        <source>Copay for out-of-network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="out-network-copay@definition">
+        <source>Indicates a percentage co-pay to expect if delivered out-of-network.  Value should be a Quantity.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="concurrent-review">
+        <source>Concurrent review</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="concurrent-review@definition">
+        <source>Additional payer-defined documentation will be required prior to claim payment.  Value should be a boolean.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="appropriate-use-needed">
+        <source>Appropriate use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="appropriate-use-needed@definition">
+        <source>Payer-defined appropriate use process must be invoked to determine coverage.  Value should be a boolean.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="_other">
+        <source>Other details</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="_other@definition">
+        <source>Identifies detail codes that are generally not relevant to clinicians/patients  (Category should be 'cat-other')</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="policy-link">
+        <source>Policy Link</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="policy-link@definition">
+        <source>A URL pointing to the specific portion of a payer policy, coverage agreement or similar authoritative document that provides a portion of the basis for the decision documented in the coverage-information.  Value should be a url.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="instructions">
+        <source>Instructions</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-crd-coverage-detail" resname="instructions@definition">
+        <source>Information to display to the user that gives guidance about what steps to take in achieving the recommended actions identified by this coverage-information (e.g. special instructions about requesting authorization, details about information needed, details about data retention, etc.).  Value should be a string.  (Category may vary.)</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

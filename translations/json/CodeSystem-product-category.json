@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-product-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "organ",
+      "source" : "Organ",
+      "target" : ""
+    },
+    {
+      "id" : "organ@definition",
+      "source" : "A collection of tissues joined in a structural unit to serve a common function.",
+      "target" : ""
+    },
+    {
+      "id" : "tissue",
+      "source" : "Tissue",
+      "target" : ""
+    },
+    {
+      "id" : "tissue@definition",
+      "source" : "An ensemble of similar cells and their extracellular matrix from the same origin that together carry out a specific function.",
+      "target" : ""
+    },
+    {
+      "id" : "fluid",
+      "source" : "Fluid",
+      "target" : ""
+    },
+    {
+      "id" : "fluid@definition",
+      "source" : "Body fluid.",
+      "target" : ""
+    },
+    {
+      "id" : "cells",
+      "source" : "Cells",
+      "target" : ""
+    },
+    {
+      "id" : "cells@definition",
+      "source" : "Collection of cells.",
+      "target" : ""
+    },
+    {
+      "id" : "biologicalAgent",
+      "source" : "BiologicalAgent",
+      "target" : ""
+    },
+    {
+      "id" : "biologicalAgent@definition",
+      "source" : "Biological agent of unspecified type.",
+      "target" : ""
+    }]
+  }]
+}

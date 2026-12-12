@@ -1,0 +1,203 @@
+{
+  "id" : "CodeSystem-v3-ParticipationMode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ELECTRONIC",
+      "source" : "electronic data",
+      "target" : ""
+    },
+    {
+      "id" : "ELECTRONIC@definition",
+      "source" : "Participation by non-human-languaged based electronic signal",
+      "target" : ""
+    },
+    {
+      "id" : "PHYSICAL",
+      "source" : "physical presence",
+      "target" : ""
+    },
+    {
+      "id" : "PHYSICAL@definition",
+      "source" : "Participation by direct action where subject and actor are in the same location. (The participation involves more than communication.)",
+      "target" : ""
+    },
+    {
+      "id" : "REMOTE",
+      "source" : "remote presence",
+      "target" : ""
+    },
+    {
+      "id" : "REMOTE@definition",
+      "source" : "Participation by direct action where subject and actor are in separate locations, and the actions of the actor are transmitted by electronic or mechanical means. (The participation involves more than communication.)",
+      "target" : ""
+    },
+    {
+      "id" : "VERBAL",
+      "source" : "verbal",
+      "target" : ""
+    },
+    {
+      "id" : "VERBAL@definition",
+      "source" : "Participation by voice communication",
+      "target" : ""
+    },
+    {
+      "id" : "DICTATE",
+      "source" : "dictated",
+      "target" : ""
+    },
+    {
+      "id" : "DICTATE@definition",
+      "original" : "Participation by pre-recorded voice.  Communication is limited to one direction (from the recorder to recipient).",
+      "source" : "Participation by pre-recorded voice. Communication is limited to one direction (from the recorder to recipient).",
+      "target" : "!!"
+    },
+    {
+      "id" : "FACE",
+      "source" : "face-to-face",
+      "target" : ""
+    },
+    {
+      "id" : "FACE@definition",
+      "source" : "Participation by voice communication where parties speak to each other directly.",
+      "target" : ""
+    },
+    {
+      "id" : "PHONE",
+      "source" : "telephone",
+      "target" : ""
+    },
+    {
+      "id" : "PHONE@definition",
+      "source" : "Participation by voice communication where the voices of the communicating parties are transported over an electronic medium",
+      "target" : ""
+    },
+    {
+      "id" : "VIDEOCONF",
+      "source" : "videoconferencing",
+      "target" : ""
+    },
+    {
+      "id" : "VIDEOCONF@definition",
+      "source" : "Participation by voice and visual communication where the voices and images of the communicating parties are transported over an electronic medium",
+      "target" : ""
+    },
+    {
+      "id" : "WRITTEN",
+      "source" : "written",
+      "target" : ""
+    },
+    {
+      "id" : "WRITTEN@definition",
+      "source" : "Participation by human language recorded on a physical material",
+      "target" : ""
+    },
+    {
+      "id" : "FAXWRIT",
+      "source" : "telefax",
+      "target" : ""
+    },
+    {
+      "id" : "FAXWRIT@definition",
+      "source" : "Participation by text or diagrams printed on paper that have been transmitted over a fax device",
+      "target" : ""
+    },
+    {
+      "id" : "HANDWRIT",
+      "source" : "handwritten",
+      "target" : ""
+    },
+    {
+      "id" : "HANDWRIT@definition",
+      "source" : "Participation by text or diagrams printed on paper or other recording medium",
+      "target" : ""
+    },
+    {
+      "id" : "MAILWRIT",
+      "source" : "mail",
+      "target" : ""
+    },
+    {
+      "id" : "MAILWRIT@definition",
+      "source" : "Participation by text or diagrams printed on paper transmitted physically (e.g. by courier service, postal service).",
+      "target" : ""
+    },
+    {
+      "id" : "ONLINEWRIT",
+      "source" : "online written",
+      "target" : ""
+    },
+    {
+      "id" : "ONLINEWRIT@definition",
+      "source" : "Participation by text or diagrams submitted by computer network, e.g. online survey.",
+      "target" : ""
+    },
+    {
+      "id" : "EMAILWRIT",
+      "source" : "email",
+      "target" : ""
+    },
+    {
+      "id" : "EMAILWRIT@definition",
+      "source" : "Participation by text or diagrams transmitted over an electronic mail system.",
+      "target" : ""
+    },
+    {
+      "id" : "TYPEWRIT",
+      "source" : "typewritten",
+      "target" : ""
+    },
+    {
+      "id" : "TYPEWRIT@definition",
+      "source" : "Participation by text or diagrams printed on paper or other recording medium where the recording was performed using a typewriter, typesetter, computer or similar mechanism.",
+      "target" : ""
+    },
+    {
+      "id" : "MSGWRIT",
+      "source" : "messaging",
+      "target" : null
+    },
+    {
+      "id" : "MSGWRIT@definition",
+      "source" : "Participation by messaging typically from a mobile phone or mobile device through a cellular network or Internet. Includes secured or unsecured messaging transmission and includes online chat. Also includes submission of photos or other images.",
+      "target" : null
+    },
+    {
+      "id" : "SMSWRIT",
+      "source" : "SMS message",
+      "target" : null
+    },
+    {
+      "id" : "SMSWRIT@definition",
+      "source" : "Participation by text or diagrams transmitted by an SMS message.",
+      "target" : null
+    },
+    {
+      "id" : "MMSWRIT",
+      "source" : "MMS message",
+      "target" : null
+    },
+    {
+      "id" : "MMSWRIT@definition",
+      "source" : "Participation by text or diagrams transmitted by an MMS message.",
+      "target" : null
+    },
+    {
+      "id" : "APPWRIT",
+      "source" : "messaging app",
+      "target" : null
+    },
+    {
+      "id" : "APPWRIT@definition",
+      "source" : "Participation by text or diagrams transmitted over an online app, e.g. Facebook Messenger, WhatsApp, or similar web app.",
+      "target" : null
+    },
+    {
+      "id" : "!!DICTATE@definition",
+      "source" : "Participation by pre-recorded voice.  Communication is limited to one direction (from the recorder to recipient).",
+      "target" : ""
+    }]
+  }]
+}

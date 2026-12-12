@@ -1,0 +1,152 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-restful-interaction" original="Resource CodeSystem-restful-interaction" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-restful-interaction" resname="read">
+        <source>read</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="read@definition">
+        <source>Read the current state of the resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="vread">
+        <source>vread</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="vread@definition">
+        <source>Read the state of a specific version of the resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="update">
+        <source>update</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="update@definition">
+        <source>Update an existing resource by its id (or create it if it is new).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="patch">
+        <source>patch</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="patch@definition">
+        <source>Update an existing resource by posting a set of changes to it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="delete">
+        <source>delete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="delete@definition">
+        <source>Delete a resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history">
+        <source>history</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history@definition">
+        <source>Retrieve the change history for a particular resource, type of resource, or the entire system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history-instance">
+        <source>history-instance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history-instance@definition">
+        <source>Retrieve the change history for a particular resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history-type">
+        <source>history-type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history-type@definition">
+        <source>Retrieve the change history for all resources of a particular type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history-system">
+        <source>history-system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="history-system@definition">
+        <source>Retrieve the change history for all resources on a system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="create">
+        <source>create</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="create@definition">
+        <source>Create a new resource with a server assigned id.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search">
+        <source>search</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search@definition">
+        <source>Search a resource type or all resources based on some filter criteria.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search-type">
+        <source>search-type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search-type@definition">
+        <source>Search all resources of the specified type based on some filter criteria.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search-system">
+        <source>search-system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search-system@definition">
+        <source>Search all resources based on some filter criteria.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search-compartment">
+        <source>search-compartment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="search-compartment@definition">
+        <source>Search resources in a compartment based on some filter criteria.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="capabilities">
+        <source>capabilities</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="capabilities@definition">
+        <source>Get a Capability Statement for the system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="transaction">
+        <source>transaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="transaction@definition">
+        <source>Update, create or delete a set of resources as a single transaction.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="batch">
+        <source>batch</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="batch@definition">
+        <source>perform a set of a separate interactions in a single http operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="operation">
+        <source>operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-restful-interaction" resname="operation@definition">
+        <source>Perform an operation as defined by an OperationDefinition.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

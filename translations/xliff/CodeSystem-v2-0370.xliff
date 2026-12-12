@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0370" original="Resource CodeSystem-v2-0370" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0370" resname="A">
+        <source>Archived</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="A@definition">
+        <source>Archived status is used by one system to inform another that the container was already processed by this system, archived for a longer time period and is re-introduced to the automation system for re-processing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="I">
+        <source>Identified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="I@definition">
+        <source>Identified status is used by one system to inform another that it has received a container. In the exchange between the LAS and LIS the Identified status can be used for reporting of the &quot;In Lab&quot; (Specimen Received) status. In some cases this may not be equal to the first event of sample recognition.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="L">
+        <source>Left Equipment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="L@definition">
+        <source>Left Equipment status is used by one system to inform another that the container has been released from that system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="M">
+        <source>Missing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="M@definition">
+        <source>Missing status is used by one system to inform another that the container did not arrive at its next expected location.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="O">
+        <source>In Process</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="O@definition">
+        <source>In Process status is used by one system to inform another that the specific container is being processed by the equipment. It is useful as a response to a query about Container Status, when the specific step of the process is not relevant.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="P">
+        <source>In Position</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="P@definition">
+        <source>In Position status is used by one system to inform another that the container is in position for specimen transfer (e.g., container removal from track, pipetting, etc.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="R">
+        <source>Process Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="R@definition">
+        <source>Process Completed status is used by one system to inform another that the processing has been completed, but the container has not been released from that system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="U">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="U@definition">
+        <source>Unknown status is used by one system to inform another that the container has not been identified.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="X">
+        <source>Container Unavailable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0370" resname="X@definition">
+        <source>Cancelled status is used by one system to inform another that the container is no longer available within the scope of the system (e.g., tube broken or discarded).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

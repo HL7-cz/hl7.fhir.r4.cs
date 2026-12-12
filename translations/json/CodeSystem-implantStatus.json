@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-implantStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "functional",
+      "source" : "Functional",
+      "target" : ""
+    },
+    {
+      "id" : "functional@definition",
+      "source" : "The implanted device is working normally.",
+      "target" : ""
+    },
+    {
+      "id" : "non-functional",
+      "source" : "Non-Functional",
+      "target" : ""
+    },
+    {
+      "id" : "non-functional@definition",
+      "source" : "The implanted device is not working.",
+      "target" : ""
+    },
+    {
+      "id" : "disabled",
+      "source" : "Disabled",
+      "target" : ""
+    },
+    {
+      "id" : "disabled@definition",
+      "source" : "The implanted device has been turned off.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "the functional status of the implant has not been determined.",
+      "target" : ""
+    }]
+  }]
+}

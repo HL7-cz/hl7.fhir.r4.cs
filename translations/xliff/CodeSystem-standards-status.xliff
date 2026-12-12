@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-standards-status" original="Resource CodeSystem-standards-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-standards-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="draft@definition">
+        <source>This portion of the specification is not considered to be complete enough or sufficiently reviewed to be safe for implementation. It may have known issues or still be in the &quot;in development&quot; stage. It is included in the publication as a place-holder, to solicit feedback from the implementation community and/or to give implementers some insight as to functionality likely to be included in future versions of the specification. Content at this level should only be implemented by the brave or desperate and is very much &quot;use at your own risk&quot;. The content that is Draft that will usually be elevated to Trial Use once review and correction is complete after it has been subjected to ballot.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="normative">
+        <source>Normative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="normative@definition">
+        <source>This content has been subject to review and production implementation in a wide variety of environments. The content is considered to be stable and has been 'locked', subjecting it to FHIR Inter-version Compatibility Rules. While changes are possible, they are expected to be infrequent and are tightly constrained. Compatibility Rules.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="trial-use">
+        <source>Trial-Use</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="trial-use@definition">
+        <source>This content has been well reviewed and is considered by the authors to be ready for use in production systems. It has been subjected to ballot and approved as an official standard. However, it has not yet seen widespread use in production across the full spectrum of environments it is intended to be used in. In some cases, there may be documented known issues that require implementation experience to determine appropriate resolutions for.
+
+Future versions of FHIR may make significant changes to Trial Use content that are not compatible with previously published content.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="informative">
+        <source>Informative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="informative@definition">
+        <source>This portion of the specification is provided for implementer assistance, and does not make rules that implementers are required to follow. Typical examples of this content in the FHIR specification are tables of contents, registries, examples, and implementer advice.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="deprecated">
+        <source>Deprecated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="deprecated@definition">
+        <source>This portion of the specification is provided for implementer assistance, and does not make rules that implementers are required to follow. Typical examples of this content in the FHIR specification are tables of contents, registries, examples, and implementer advice.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="external">
+        <source>External</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="external@definition">
+        <source>This is content that is managed outside the FHIR Specification, but included for implementer convenience.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-standards-status" resname="!!trial-use@definition">
+        <source>This content has been well reviewed and is considered by the authors to be ready for use in production systems. It has been subjected to ballot and approved as an official standard. However, it has not yet seen widespread use in production across the full spectrum of environments it is intended to be used in. In some cases, there may be documented known issues that require implementation experience to determine appropriate resolutions for.\n\nFuture versions of FHIR may make significant changes to Trial Use content that are not compatible with previously published content.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

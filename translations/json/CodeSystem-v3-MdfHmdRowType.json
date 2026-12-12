@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v3-MdfHmdRowType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "assoc",
+      "source" : "Association Row",
+      "target" : ""
+    },
+    {
+      "id" : "assoc@definition",
+      "source" : "Identifies an association leading from the \"class\" (or association) that is most directly above this row",
+      "target" : ""
+    },
+    {
+      "id" : "attr",
+      "source" : "Attribute Row",
+      "target" : ""
+    },
+    {
+      "id" : "attr@definition",
+      "source" : "Identifies an attribute of the \"class\" (or association) that is most directly above this row.",
+      "target" : ""
+    },
+    {
+      "id" : "class",
+      "source" : "HMD root class",
+      "target" : ""
+    },
+    {
+      "id" : "class@definition",
+      "source" : "Identifies \"class\" in the HMD. There is only one class entry in a Hierarchical Message Definition. This is the root class for the message.",
+      "target" : ""
+    },
+    {
+      "id" : "hmd",
+      "source" : "HMD identifier",
+      "target" : ""
+    },
+    {
+      "id" : "hmd@definition",
+      "source" : "Always the first row of the table, identifies the particular Hierarchical Message Definition in the nomenclature of the HL7 Repository.",
+      "target" : ""
+    },
+    {
+      "id" : "item",
+      "source" : "Collection Item Row",
+      "target" : ""
+    },
+    {
+      "id" : "item@definition",
+      "source" : "Identifies a message element that represents one of whatever is repeated in a collection",
+      "target" : ""
+    },
+    {
+      "id" : "stc",
+      "source" : "Subtype constraint",
+      "target" : ""
+    },
+    {
+      "id" : "stc@definition",
+      "source" : "This row corresponds to a subcomponent of the row above; it would not normally be included in an HMD, but it is included in order to be able to state a constraint on the subtype. This is explained in 10.2.2.4.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,326 @@
+
+# null
+#: ApplicationRoleI
+msgid "Application Role"
+msgstr ""
+
+# null
+#: ApplicationRoleI@definition
+msgid "Holds the unique identifier of an Application Role (stereotype of class)."
+msgstr ""
+
+# null
+#: Cardinality
+msgid "Attribute Cardinality"
+msgstr ""
+
+# null
+#: Cardinality@definition
+msgid "Records the constraints on the cardinality of attributes as documented in the RIM and in MIMs."
+msgstr ""
+
+# null
+#: DeleteFromMIM
+msgid "MIM Delete"
+msgstr ""
+
+# null
+#: DeleteFromMIM@definition
+msgid "Used in constructing a Message Information Model to indicate which attributes to omit from the MIM."
+msgstr ""
+
+# null
+#: DevelopingCommit
+msgid "Developing committee"
+msgstr ""
+
+# null
+#: DevelopingCommit@definition
+msgid "Holds the id of the HL7 committee developing the model like \"C00.\""
+msgstr ""
+
+# null
+#: DTsymbol
+msgid "Data type symbol"
+msgstr ""
+
+# null
+#: DTsymbol@definition
+msgid "Holds the symbol for a defined data type (stereotype of class)."
+msgstr ""
+
+# null
+#: EndState
+msgid "End state"
+msgstr ""
+
+# null
+#: EndState@definition
+msgid "The HL7 MDF says that leaf level use cases should be connected to a state transition of the subject class. The use case diagram provides the link to the subject class. The modeler must use three properties to identify the state transition -- this property and the two following ones named StartState and StateTransition. The first two are, as their names imply, the names of the starting state and ending state of the transition, and the third is the name of the transition."
+msgstr ""
+
+# null
+#: HMD
+msgid "HMD identifier"
+msgstr ""
+
+# null
+#: HMD@definition
+msgid "The identifier of the HMD from which the message structure for the message transferred by an interaction is drawn."
+msgstr ""
+
+# null
+#: ID
+msgid "Identifier"
+msgstr ""
+
+# null
+#: ID@definition
+msgid "Holds the unique identifier of use cases, interactions and storyboards."
+msgstr ""
+
+# null
+#: InstancedDTsymbo
+msgid "Data type instantiated"
+msgstr ""
+
+# null
+#: InstancedDTsymbo@definition
+msgid "Holds the data type assigned to the generic type parameter when an instantiation of generic type is recorded."
+msgstr ""
+
+# null
+#: IsPrimitiveDT
+msgid "Primitive data type"
+msgstr ""
+
+# null
+#: IsPrimitiveDT@definition
+msgid "Indicates that a data type definition is for a primitive data type (stereotype of class)."
+msgstr ""
+
+# null
+#: IsReferenceDT
+msgid "Reference data type"
+msgstr ""
+
+# null
+#: IsReferenceDT@definition
+msgid "Indicates that the type for a data type component (attribute of a data type stereotype of class) is found by reference."
+msgstr ""
+
+# null
+#: IsSubjectClass
+msgid "Subject class"
+msgstr ""
+
+# null
+#: IsSubjectClass@definition
+msgid "Set true for classes that are subject classes."
+msgstr ""
+
+# null
+#: MandatoryInclusi
+msgid "Mandatory"
+msgstr ""
+
+# null
+#: MandatoryInclusi@definition
+msgid "Indicates with a value of \"True\" whether the inclusion of an attribute in an HMD and in the messages derived from that HMD is mandatory. The default is not mandatory, and use of mandatory inclusion in the RIM is deprecated."
+msgstr ""
+
+# null
+#: MayRepeat
+msgid "Attribute may repeat"
+msgstr ""
+
+# null
+#: MayRepeat@definition
+msgid "Indicates with values of \"True\" or \"False\" whether an attribute may repeat in an HMD. The default is non-repeating."
+msgstr ""
+
+# null
+#: MIM_id
+msgid "MIM Identifier"
+msgstr ""
+
+# null
+#: MIM_id@definition
+msgid "Used in a subject area category that holds a MIM. It provides the unique identifier for the MIM. The first portion of this identifier should be the ModelID of the RIM from which the MIM is derived."
+msgstr ""
+
+# null
+#: ModelDate
+msgid "Model date"
+msgstr ""
+
+# null
+#: ModelDate@definition
+msgid "A text version of the last modified date formatted like \"19970606\""
+msgstr ""
+
+# null
+#: ModelDescription
+msgid "Model description"
+msgstr ""
+
+# null
+#: ModelDescription@definition
+msgid "Contains the textual description of the model."
+msgstr ""
+
+# null
+#: ModelID
+msgid "Model identifier"
+msgstr ""
+
+# null
+#: ModelID@definition
+msgid "Holds the unique identifier assigned to this model."
+msgstr ""
+
+# null
+#: ModelName
+msgid "Model name"
+msgstr ""
+
+# null
+#: ModelName@definition
+msgid "Holds the formal name for the model"
+msgstr ""
+
+# null
+#: ModelVersion
+msgid "Model version"
+msgstr ""
+
+# null
+#: ModelVersion@definition
+msgid "A text version of the version number like \"V 30-08\""
+msgstr ""
+
+# null
+#: MsgID
+msgid "Message type identifier"
+msgstr ""
+
+# null
+#: MsgID@definition
+msgid "The identifier of the message structure within the HMD (above) that defines the message transferred by an interaction."
+msgstr ""
+
+# null
+#: Organization
+msgid "Developing organization"
+msgstr ""
+
+# null (!!when last translated was: This is the organization defining the model, "Health\\_Level\\_Seven")
+#: Organization@definition
+msgid "This is the organization defining the model, \"Health\_Level\_Seven\""
+msgstr "!!"
+
+# null
+#: RcvResp
+msgid "Receiver responsibility"
+msgstr ""
+
+# null
+#: RcvResp@definition
+msgid "This property holds the identifier of the follow-on interaction, when the receiving application role for an interaction has the responsibility to initiate a follow-on interaction."
+msgstr ""
+
+# null
+#: RespComm_id
+msgid "Responsible committee ID"
+msgstr ""
+
+# null
+#: RespComm_id@definition
+msgid "Captures the identifier of the responsible committee for all subject areas and categories."
+msgstr ""
+
+# null
+#: StartState
+msgid "Start state"
+msgstr ""
+
+# null
+#: StartState@definition
+msgid "(See description of EndState above)."
+msgstr ""
+
+# null
+#: StateAttribute
+msgid "State attribute"
+msgstr ""
+
+# null
+#: StateAttribute@definition
+msgid "For classes that are subject classes, this component provides the name of the state attribute for the class. Only one state attribute component may appear for a given class."
+msgstr ""
+
+# null
+#: StateTransition
+msgid "State transition"
+msgstr ""
+
+# null
+#: StateTransition@definition
+msgid "(See description of EndState above.)"
+msgstr ""
+
+# null
+#: V23_Datatype
+msgid "Version 2 data type"
+msgstr ""
+
+# null
+#: V23_Datatype@definition
+msgid "This component can document the Version 2.3 datatype for an attribute that is related to or derived from data fields in HL7 Version 2.3."
+msgstr ""
+
+# null
+#: V23_Fields
+msgid "Version 2 Field reference"
+msgstr ""
+
+# null
+#: V23_Fields@definition
+msgid "This component provides a reference to the source Version 2.x field for an attribute that is related to or derived from data fields in HL7 Version 2.3 standard. Concatenate multiple values with commas, if multiple references to Version 2.x exist for an attribute."
+msgstr ""
+
+# null
+#: Vocab_domain
+msgid "Vocabulary domain"
+msgstr ""
+
+# null
+#: Vocab_domain@definition
+msgid "Captures the identifier (name) of the vocabulary domain that constrains the values of coded attributes. This property is captured both for RIM attributes and in MIMs."
+msgstr ""
+
+# null
+#: Vocab_strength
+msgid "Vocabulary strength"
+msgstr ""
+
+# null
+#: Vocab_strength@definition
+msgid "Captures the strength of encoding for the elements of a coded attribute. This property is captured both for RIM attributes and in MIMs."
+msgstr ""
+
+# null
+#: zhxID
+msgid "History identifier"
+msgstr ""
+
+# null
+#: zhxID@definition
+msgid "This component tracks the version history of each element of the model. It contains the unique element identifier assigned to each model element. The repository assigns values for this element. Modelers should not change these values or assign new ones, but they may copy them to indicate an element's historic predecessor."
+msgstr ""
+
+# null
+#: !!Organization@definition
+msgid "This is the organization defining the model, \"Health\\_Level\\_Seven\""
+msgstr ""
+

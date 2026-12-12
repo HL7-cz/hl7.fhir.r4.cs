@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-AcknowledgementType" original="Resource CodeSystem-v3-AcknowledgementType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="AA">
+        <source>Application Acknowledgement Accept</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="AA@definition">
+        <source>Receiving application successfully processed message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="AE">
+        <source>Application Acknowledgement Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="AE@definition">
+        <source>Receiving application found error in processing message. Sending error response with additional error detail information.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="AR">
+        <source>Application Acknowledgement Reject</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="AR@definition">
+        <source>Receiving application failed to process message for reason unrelated to content or format. Original message sender must decide on whether to automatically send message again.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="CA">
+        <source>Accept Acknowledgement Commit Accept</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="CA@definition">
+        <source>Receiving message handling service accepts responsibility for passing message onto receiving application.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="CE">
+        <source>Accept Acknowledgement Commit Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="CE@definition">
+        <source>Receiving message handling service cannot accept message for any other reason (e.g. message sequence number, etc.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="CR">
+        <source>Accept Acknowledgement Commit Reject</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="CR@definition">
+        <source>Receiving message handling service rejects message if interaction identifier, version or processing mode is incompatible with known receiving application role information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="!!AE@definition">
+        <source>Receiving application found error in processing message.  Sending error response with additional error detail information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementType" resname="!!AR@definition">
+        <source>Receiving application failed to process message for reason unrelated to content or format.  Original message sender must decide on whether to automatically send message again.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-catalogType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "medication",
+      "source" : "Medication Catalog",
+      "target" : ""
+    },
+    {
+      "id" : "medication@definition",
+      "source" : "Medication Catalog.",
+      "target" : ""
+    },
+    {
+      "id" : "device",
+      "source" : "Device Catalog",
+      "target" : ""
+    },
+    {
+      "id" : "device@definition",
+      "source" : "Device Catalog.",
+      "target" : ""
+    },
+    {
+      "id" : "protocol",
+      "source" : "Protocol List",
+      "target" : ""
+    },
+    {
+      "id" : "protocol@definition",
+      "source" : "Protocol List.",
+      "target" : ""
+    }]
+  }]
+}

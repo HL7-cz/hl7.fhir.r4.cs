@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-risk-estimate-type" original="Resource CodeSystem-risk-estimate-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="proportion">
+        <source>proportion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="proportion@definition">
+        <source>dichotomous measure (present or absent) reported as a ratio compared to the denominator of 1 (A percentage is a proportion with denominator of 100).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="derivedProportion">
+        <source>derivedProportion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="derivedProportion@definition">
+        <source>A special use case where the proportion is derived from a formula rather than derived from summary evidence.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="mean">
+        <source>mean</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="mean@definition">
+        <source>continuous numerical measure reported as an average.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="median">
+        <source>median</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="median@definition">
+        <source>continuous numerical measure reported as the middle of the range.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="count">
+        <source>count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="count@definition">
+        <source>descriptive measure reported as total number of items.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="descriptive">
+        <source>descriptive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-risk-estimate-type" resname="descriptive@definition">
+        <source>descriptive measure reported as narrative.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

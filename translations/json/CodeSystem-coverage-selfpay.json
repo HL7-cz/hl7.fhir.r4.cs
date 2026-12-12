@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-coverage-selfpay",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "pay",
+      "source" : "Pay",
+      "target" : ""
+    },
+    {
+      "id" : "pay@definition",
+      "source" : "An individual or organization is paying directly for goods and services.",
+      "target" : ""
+    },
+    {
+      "id" : "payconc",
+      "source" : "Concession",
+      "target" : null
+    },
+    {
+      "id" : "payconc@definition",
+      "source" : "An individual or organization is paying directly a concessional fee for goods and services.",
+      "target" : null
+    }]
+  }]
+}

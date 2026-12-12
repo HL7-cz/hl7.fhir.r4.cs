@@ -1,0 +1,227 @@
+{
+  "id" : "CodeSystem-v2-0368",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SA",
+      "source" : "Sampling",
+      "target" : ""
+    },
+    {
+      "id" : "SA@definition",
+      "source" : "Sampling",
+      "target" : null
+    },
+    {
+      "id" : "LO",
+      "source" : "Load",
+      "target" : ""
+    },
+    {
+      "id" : "LO@definition",
+      "source" : "Load",
+      "target" : null
+    },
+    {
+      "id" : "UN",
+      "source" : "Unload",
+      "target" : ""
+    },
+    {
+      "id" : "UN@definition",
+      "source" : "Unload",
+      "target" : null
+    },
+    {
+      "id" : "LK",
+      "source" : "Lock",
+      "target" : ""
+    },
+    {
+      "id" : "LK@definition",
+      "source" : "Lock",
+      "target" : null
+    },
+    {
+      "id" : "UC",
+      "source" : "Unlock",
+      "target" : ""
+    },
+    {
+      "id" : "UC@definition",
+      "source" : "Unlock",
+      "target" : null
+    },
+    {
+      "id" : "TT",
+      "source" : "Transport To",
+      "target" : ""
+    },
+    {
+      "id" : "TT@definition",
+      "source" : "Transport To",
+      "target" : null
+    },
+    {
+      "id" : "CN",
+      "source" : "Clear Notification",
+      "target" : ""
+    },
+    {
+      "id" : "CN@definition",
+      "source" : "Clear Notification",
+      "target" : null
+    },
+    {
+      "id" : "IN",
+      "source" : "Initialize/Initiate",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "source" : "Initialize/Initiate",
+      "target" : null
+    },
+    {
+      "id" : "SU",
+      "source" : "Setup",
+      "target" : ""
+    },
+    {
+      "id" : "SU@definition",
+      "source" : "Setup",
+      "target" : null
+    },
+    {
+      "id" : "CL",
+      "source" : "Clear",
+      "target" : ""
+    },
+    {
+      "id" : "CL@definition",
+      "source" : "Clear",
+      "target" : null
+    },
+    {
+      "id" : "PA",
+      "source" : "Pause",
+      "target" : ""
+    },
+    {
+      "id" : "PA@definition",
+      "source" : "Pause",
+      "target" : null
+    },
+    {
+      "id" : "RE",
+      "source" : "Resume",
+      "target" : ""
+    },
+    {
+      "id" : "RE@definition",
+      "source" : "Resume",
+      "target" : null
+    },
+    {
+      "id" : "ES",
+      "source" : "Emergency -stop",
+      "target" : ""
+    },
+    {
+      "id" : "ES@definition",
+      "source" : "Emergency -stop",
+      "target" : null
+    },
+    {
+      "id" : "LC",
+      "source" : "Local Control Request",
+      "target" : ""
+    },
+    {
+      "id" : "LC@definition",
+      "source" : "Local Control Request",
+      "target" : null
+    },
+    {
+      "id" : "RC",
+      "source" : "Remote Control Request",
+      "target" : ""
+    },
+    {
+      "id" : "RC@definition",
+      "source" : "Remote Control Request",
+      "target" : null
+    },
+    {
+      "id" : "AB",
+      "source" : "Abort",
+      "target" : ""
+    },
+    {
+      "id" : "AB@definition",
+      "source" : "Abort",
+      "target" : null
+    },
+    {
+      "id" : "EN",
+      "source" : "Enable Sending Events",
+      "target" : ""
+    },
+    {
+      "id" : "EN@definition",
+      "source" : "Enable Sending Events",
+      "target" : null
+    },
+    {
+      "id" : "DI",
+      "source" : "Disable Sending Events",
+      "target" : ""
+    },
+    {
+      "id" : "DI@definition",
+      "source" : "Disable Sending Events",
+      "target" : null
+    },
+    {
+      "id" : "EX",
+      "source" : "Execute (command specified in field Parameters (ST) 01394)",
+      "target" : ""
+    },
+    {
+      "id" : "EX@definition",
+      "source" : "Execute (command specified in field Parameters (ST) 01394)",
+      "target" : null
+    },
+    {
+      "id" : "AF",
+      "source" : "Aliquot From container",
+      "target" : ""
+    },
+    {
+      "id" : "AF@definition",
+      "source" : "Aliquot From container",
+      "target" : null
+    },
+    {
+      "id" : "AT",
+      "source" : "Aliquot To container",
+      "target" : ""
+    },
+    {
+      "id" : "AT@definition",
+      "source" : "Aliquot To container",
+      "target" : null
+    },
+    {
+      "id" : "!!AF@codesystem-concept-comments",
+      "source" : "See desc. below",
+      "target" : ""
+    },
+    {
+      "id" : "!!AT@codesystem-concept-comments",
+      "source" : "See desc. below",
+      "target" : ""
+    }]
+  }]
+}

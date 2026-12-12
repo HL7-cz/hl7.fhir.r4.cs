@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-location-mode" original="Resource CodeSystem-location-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-location-mode" resname="instance">
+        <source>Instance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-mode" resname="instance@definition">
+        <source>The Location resource represents a specific instance of a location (e.g. Operating Theatre 1A).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-mode" resname="kind">
+        <source>Kind</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-mode" resname="kind@definition">
+        <source>The Location represents a class of locations (e.g. Any Operating Theatre) although this class of locations could be constrained within a specific boundary (such as organization, or parent location, address etc.).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

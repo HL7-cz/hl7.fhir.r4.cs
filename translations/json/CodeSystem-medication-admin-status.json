@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-medication-admin-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The administration has started but has not yet completed.",
+      "target" : ""
+    },
+    {
+      "id" : "not-done",
+      "source" : "Not Done",
+      "target" : ""
+    },
+    {
+      "id" : "not-done@definition",
+      "source" : "The administration was terminated prior to any impact on the subject (though preparatory actions may have been taken)",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold",
+      "source" : "On Hold",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold@definition",
+      "source" : "Actions implied by the administration have been temporarily halted, but are expected to continue later. May also be called 'suspended'.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "All actions that are implied by the administration have occurred.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The administration was entered in error and therefore nullified.",
+      "target" : ""
+    },
+    {
+      "id" : "stopped",
+      "source" : "Stopped",
+      "target" : ""
+    },
+    {
+      "id" : "stopped@definition",
+      "source" : "Actions implied by the administration have been permanently halted, before all of them occurred.",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The authoring system does not know which of the status values currently applies for this request. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, it's just not known which one.",
+      "target" : ""
+    }]
+  }]
+}

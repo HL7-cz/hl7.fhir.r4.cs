@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-concept-subsumption-outcome" original="Resource CodeSystem-concept-subsumption-outcome" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="equivalent">
+        <source>Equivalent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="equivalent@definition">
+        <source>The two concepts are equivalent (have the same properties).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="subsumes">
+        <source>Subsumes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="subsumes@definition">
+        <source>Coding/code &quot;A&quot; subsumes Coding/code &quot;B&quot; (e.g. B has all the properties A has, and some of it's own).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="subsumed-by">
+        <source>Subsumed-By</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="subsumed-by@definition">
+        <source>Coding/code &quot;A&quot; is subsumed by Coding/code &quot;B&quot; (e.g. A has all the properties B has, and some of it's own).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="not-subsumed">
+        <source>Not-Subsumed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-concept-subsumption-outcome" resname="not-subsumed@definition">
+        <source>Coding/code &quot;A&quot; and Coding/code &quot;B&quot; are disjoint (e.g. each has propeties that the other doesn't have).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

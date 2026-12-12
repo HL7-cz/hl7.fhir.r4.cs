@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-composite-measure-scoring",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "opportunity",
+      "source" : "Opportunity",
+      "target" : ""
+    },
+    {
+      "id" : "opportunity@definition",
+      "source" : "Opportunity scoring combines the scores from component measures by combining the numerators and denominators for each component.",
+      "target" : ""
+    },
+    {
+      "id" : "all-or-nothing",
+      "source" : "All-or-nothing",
+      "target" : ""
+    },
+    {
+      "id" : "all-or-nothing@definition",
+      "source" : "All-or-nothing scoring includes an individual in the numerator of the composite measure if they are in the numerators of all of the component measures in which they are in the denominator.",
+      "target" : ""
+    },
+    {
+      "id" : "linear",
+      "source" : "Linear",
+      "target" : ""
+    },
+    {
+      "id" : "linear@definition",
+      "source" : "Linear scoring gives an individual a score based on the number of numerators in which they appear.",
+      "target" : ""
+    },
+    {
+      "id" : "weighted",
+      "source" : "Weighted",
+      "target" : ""
+    },
+    {
+      "id" : "weighted@definition",
+      "source" : "Weighted scoring gives an individual a score based on a weighted factor for each component numerator in which they appear.",
+      "target" : ""
+    }]
+  }]
+}

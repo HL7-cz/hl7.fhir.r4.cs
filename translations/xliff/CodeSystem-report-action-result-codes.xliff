@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-report-action-result-codes" original="Resource CodeSystem-report-action-result-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="pass">
+        <source>Pass</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="pass@definition">
+        <source>The action was successful.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="skip">
+        <source>Skip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="skip@definition">
+        <source>The action was skipped.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="fail">
+        <source>Fail</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="fail@definition">
+        <source>The action failed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="warning">
+        <source>Warning</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="warning@definition">
+        <source>The action passed but with warnings.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="error">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-action-result-codes" resname="error@definition">
+        <source>The action encountered a fatal error and the engine was unable to process.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

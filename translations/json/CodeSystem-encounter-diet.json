@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-encounter-diet",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "vegetarian",
+      "source" : "Vegetarian",
+      "target" : ""
+    },
+    {
+      "id" : "vegetarian@definition",
+      "source" : "Food without meat, poultry or seafood.",
+      "target" : ""
+    },
+    {
+      "id" : "dairy-free",
+      "source" : "Dairy Free",
+      "target" : ""
+    },
+    {
+      "id" : "dairy-free@definition",
+      "source" : "Excludes dairy products.",
+      "target" : ""
+    },
+    {
+      "id" : "nut-free",
+      "source" : "Nut Free",
+      "target" : ""
+    },
+    {
+      "id" : "nut-free@definition",
+      "source" : "Excludes ingredients containing nuts.",
+      "target" : ""
+    },
+    {
+      "id" : "gluten-free",
+      "source" : "Gluten Free",
+      "target" : ""
+    },
+    {
+      "id" : "gluten-free@definition",
+      "source" : "Excludes ingredients containing gluten.",
+      "target" : ""
+    },
+    {
+      "id" : "vegan",
+      "source" : "Vegan",
+      "target" : ""
+    },
+    {
+      "id" : "vegan@definition",
+      "source" : "Food without meat, poultry, seafood, eggs, dairy products and other animal-derived substances.",
+      "target" : ""
+    },
+    {
+      "id" : "halal",
+      "source" : "Halal",
+      "target" : ""
+    },
+    {
+      "id" : "halal@definition",
+      "source" : "Foods that conform to Islamic law.",
+      "target" : ""
+    },
+    {
+      "id" : "kosher",
+      "source" : "Kosher",
+      "target" : ""
+    },
+    {
+      "id" : "kosher@definition",
+      "source" : "Foods that conform to Jewish dietary law.",
+      "target" : ""
+    }]
+  }]
+}

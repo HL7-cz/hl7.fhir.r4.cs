@@ -1,0 +1,407 @@
+{
+  "id" : "CodeSystem-v3-DataType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ANY",
+      "source" : "ANY",
+      "target" : ""
+    },
+    {
+      "id" : "SET<INT>",
+      "source" : "Set Of Integer Numbers",
+      "target" : ""
+    },
+    {
+      "id" : "SET<REAL>",
+      "source" : "Set Of Real Numbers",
+      "target" : ""
+    },
+    {
+      "id" : "ANT<CD>",
+      "source" : "Annotated Concept Descriptor",
+      "target" : ""
+    },
+    {
+      "id" : "ANT<PQ>",
+      "source" : "Annotated Physical Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "ANT<ANY>",
+      "source" : "Annotated",
+      "target" : ""
+    },
+    {
+      "id" : "BAG<ANY>",
+      "source" : "Bag",
+      "target" : ""
+    },
+    {
+      "id" : "BL",
+      "source" : "Boolean",
+      "target" : ""
+    },
+    {
+      "id" : "CD",
+      "source" : "Concept Descriptor",
+      "target" : ""
+    },
+    {
+      "id" : "CR",
+      "source" : "Concept Role",
+      "target" : ""
+    },
+    {
+      "id" : "HXIT<ANY>",
+      "source" : "Historical",
+      "target" : ""
+    },
+    {
+      "id" : "II",
+      "source" : "Instance Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "IVL<QTY>",
+      "source" : "Interval",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<ANY>",
+      "source" : "Sequence",
+      "target" : ""
+    },
+    {
+      "id" : "OID",
+      "source" : "Object Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "QTY",
+      "source" : "Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "SET<ANY>",
+      "source" : "Set",
+      "target" : ""
+    },
+    {
+      "id" : "URL",
+      "source" : "Universal Resource Locator",
+      "target" : ""
+    },
+    {
+      "id" : "UVN<ANY>",
+      "source" : "Uncertain Value Narrative",
+      "target" : ""
+    },
+    {
+      "id" : "UVP<ANY>",
+      "source" : "Uncertain Value Probabilistic",
+      "target" : ""
+    },
+    {
+      "id" : "BAG<CD>",
+      "source" : "Bag Of Concept Descriptors",
+      "target" : ""
+    },
+    {
+      "id" : "BAG<PQ>",
+      "source" : "Bag Of Physical Quantities",
+      "target" : ""
+    },
+    {
+      "id" : "ED",
+      "source" : "Encoded Data",
+      "target" : ""
+    },
+    {
+      "id" : "CE",
+      "source" : "Coded With Equivalents",
+      "target" : ""
+    },
+    {
+      "id" : "CS",
+      "source" : "Coded Simple Value",
+      "target" : ""
+    },
+    {
+      "id" : "CV",
+      "source" : "Coded Value",
+      "target" : ""
+    },
+    {
+      "id" : "ST",
+      "source" : "Character String",
+      "target" : ""
+    },
+    {
+      "id" : "HXIT<AD>",
+      "source" : "Historical Address",
+      "target" : ""
+    },
+    {
+      "id" : "UVP<IVL<PQ>>",
+      "source" : "Uncertain Probabilistic Interval Of Physical Quant",
+      "target" : ""
+    },
+    {
+      "id" : "IVL<INT>",
+      "source" : "Interval Of Integer Numbers",
+      "target" : ""
+    },
+    {
+      "id" : "IVL<PQ>",
+      "source" : "Interval Of Physical Quantities",
+      "target" : ""
+    },
+    {
+      "id" : "IVL<REAL>",
+      "source" : "Interval Of Real Numbers",
+      "target" : ""
+    },
+    {
+      "id" : "IVL<TS>",
+      "source" : "Interval Of Points In Time",
+      "target" : ""
+    },
+    {
+      "id" : "SET<TS>",
+      "source" : "Set Of Points In Time",
+      "target" : ""
+    },
+    {
+      "id" : "AD",
+      "source" : "Postal And Residential Address",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<BL>",
+      "source" : "Sequence Of Booleans",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<LIST<ANY>>",
+      "source" : "Sequence Of Sequences Of Data Values",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<ED>",
+      "source" : "Sequence Of Encoded Data",
+      "target" : ""
+    },
+    {
+      "id" : "BIN",
+      "source" : "Binary Data",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<ST>",
+      "source" : "Sequence Of Character Strings",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<LIST<BL>>",
+      "source" : "Sequence Of Sequence Of Booleans",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<BIN>",
+      "source" : "Sequence Of Binary Data",
+      "target" : ""
+    },
+    {
+      "id" : "PN",
+      "source" : "Person Name Type",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<ADXP>",
+      "source" : "Sequence Of Postal Address Parts",
+      "target" : ""
+    },
+    {
+      "id" : "LIST<PNXP>",
+      "source" : "Sequence Of Person Name Parts",
+      "target" : ""
+    },
+    {
+      "id" : "PPD<PQ>",
+      "source" : "Parametric Probability Distribution Of Physical Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "INT",
+      "source" : "Integer Number",
+      "target" : ""
+    },
+    {
+      "id" : "MO",
+      "source" : "Monetary Amount",
+      "target" : ""
+    },
+    {
+      "id" : "PPD<QTY>",
+      "source" : "Parametric Probability Distribution",
+      "target" : ""
+    },
+    {
+      "id" : "PQ",
+      "source" : "Physical Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "REAL",
+      "source" : "Real Number",
+      "target" : ""
+    },
+    {
+      "id" : "RTO",
+      "source" : "Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "TS",
+      "source" : "Point In Time",
+      "target" : ""
+    },
+    {
+      "id" : "PPD<REAL>",
+      "source" : "Parametric Probability Distribution Of Real Number",
+      "target" : ""
+    },
+    {
+      "id" : "SET<HXIT<AD>>",
+      "source" : "Set Of Historical Addresses",
+      "target" : ""
+    },
+    {
+      "id" : "SET<CD>",
+      "source" : "Set Of Concept Descriptors",
+      "target" : ""
+    },
+    {
+      "id" : "SET<IVL<PQ>>",
+      "source" : "Set Of Intervals Of Physical Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "SET<LIST<ST>>",
+      "source" : "Set Of Sequences Of Character Strings",
+      "target" : ""
+    },
+    {
+      "id" : "SET<PQ>",
+      "source" : "Set Of Physical Quantities",
+      "target" : ""
+    },
+    {
+      "id" : "SET<ST>",
+      "source" : "Set Of Character Strings",
+      "target" : ""
+    },
+    {
+      "id" : "SET<UVP<ANY>>",
+      "source" : "Set Of Uncertain Value Probabilistic",
+      "target" : ""
+    },
+    {
+      "id" : "SET<UVP<CD>>",
+      "source" : "Set Of Uncertain Probabilistic Concept Descriptor",
+      "target" : ""
+    },
+    {
+      "id" : "SET<UVP<IVL<PQ>>>",
+      "source" : "Set Of Uncertain Probabilistic Interval Of Physical Quantities",
+      "target" : ""
+    },
+    {
+      "id" : "SET<CE>",
+      "source" : "Set Of Coded With Equivalents",
+      "target" : ""
+    },
+    {
+      "id" : "SET<CS>",
+      "source" : "Set Of Coded Simple Value",
+      "target" : ""
+    },
+    {
+      "id" : "SET<CV>",
+      "source" : "Set Of Coded Value",
+      "target" : ""
+    },
+    {
+      "id" : "HIST<AD>",
+      "source" : "History Of Address",
+      "target" : ""
+    },
+    {
+      "id" : "SET<AD>",
+      "source" : "Set Of Addresses",
+      "target" : ""
+    },
+    {
+      "id" : "EIVL<TS>",
+      "source" : "Event Related Interval",
+      "target" : ""
+    },
+    {
+      "id" : "GTS",
+      "source" : "General Timing Specification",
+      "target" : ""
+    },
+    {
+      "id" : "PIVL<TS>",
+      "source" : "Periodic Interval Of Time",
+      "target" : ""
+    },
+    {
+      "id" : "NPPD<ANY>",
+      "source" : "Non Parametric Probability Distribution",
+      "target" : ""
+    },
+    {
+      "id" : "NPPD<CD>",
+      "source" : "Non Parametric Probability Distribution Of Concept Descriptors",
+      "target" : ""
+    },
+    {
+      "id" : "NPPD<IVL<PQ>>",
+      "source" : "Non Parametric Probability Distribution Of Intervals of Physical Quantities",
+      "target" : ""
+    },
+    {
+      "id" : "ADXP",
+      "source" : "Address Part",
+      "target" : ""
+    },
+    {
+      "id" : "ON",
+      "source" : "Organization Name",
+      "target" : ""
+    },
+    {
+      "id" : "PNXP",
+      "source" : "Person Name Part",
+      "target" : ""
+    },
+    {
+      "id" : "TEL",
+      "source" : "Telecommunication Address",
+      "target" : ""
+    },
+    {
+      "id" : "UVN<CD>",
+      "source" : "Uncertain Narrative Concept Descriptor",
+      "target" : ""
+    },
+    {
+      "id" : "UVP<CD>",
+      "source" : "Uncertain Probabilistic Concept Descriptor",
+      "target" : ""
+    }]
+  }]
+}

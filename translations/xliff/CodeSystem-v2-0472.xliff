@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0472" original="Resource CodeSystem-v2-0472" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0472" resname="S">
+        <source>Synchronous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="S@definition">
+        <source>Synchronous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="A">
+        <source>Asynchronous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="A@definition">
+        <source>Asynchronous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="C">
+        <source>Actuation Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="C@definition">
+        <source>Actuation Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="!!A@codesystem-concept-comments">
+        <source>Do the next specification in parallel with this one (unless otherwise constrained by the following fields: TQ1-7-start date/time and TQ1-8-end date/time).  The conjunction of &quot;A&quot; specifies two parallel instructions, as are sometimes used in medication, e.g., prednisone given at 1 tab on Monday, Wednesday, Friday, and at 1/2 tab on Tuesday, Thursday, Saturday, Sunday.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="!!C@codesystem-concept-comments">
+        <source>It will be followed by a completion time for the service.  This code allows one to distinguish between the time and priority at which a service should be actuated (e.g., blood should be drawn) and the time and priority at which a service should be completed (e.g., results should be reported).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0472" resname="!!S@codesystem-concept-comments">
+        <source>Do the next specification after this one (unless otherwise constrained by the following fields: TQ1-7-start date/time and TQ1-8-end date/time). An &quot;S&quot; specification implies that the second timing sequence follows the first, e.g., when a service request is written to measure blood pressure Q15 minutes for the 1st hour, then every 2 hours for the next day.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

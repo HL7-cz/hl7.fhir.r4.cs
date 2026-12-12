@@ -1,0 +1,271 @@
+
+# null
+#: access
+msgid "Access/View Record Lifecycle Event"
+msgstr ""
+
+# null
+#: access@definition
+msgid "Occurs when an agent causes the system to obtain and open a record entry for inspection or review."
+msgstr ""
+
+# null
+#: hold
+msgid "Add Legal Hold Record Lifecycle Event"
+msgstr ""
+
+# null
+#: hold@definition
+msgid "Occurs when an agent causes the system to tag or otherwise indicate special access management and suspension of record entry deletion/destruction, if deemed relevant to a lawsuit or which are reasonably anticipated to be relevant or to fulfill organizational policy under the legal doctrine of “duty to preserve”."
+msgstr ""
+
+# null
+#: amend
+msgid "Amend (Update) Record Lifecycle Event"
+msgstr ""
+
+# null
+#: amend@definition
+msgid "Occurs when an agent makes any change to record entry content currently residing in storage considered permanent (persistent)."
+msgstr ""
+
+# null
+#: archive
+msgid "Archive Record Lifecycle Event"
+msgstr ""
+
+# null
+#: archive@definition
+msgid "Occurs when an agent causes the system to create and move archive artifacts containing record entry content, typically to long-term offline storage."
+msgstr ""
+
+# null
+#: attest
+msgid "Attest Record Lifecycle Event"
+msgstr ""
+
+# null
+#: attest@definition
+msgid "Occurs when an agent causes the system to capture the agent’s digital signature (or equivalent indication) during formal validation of record entry content."
+msgstr ""
+
+# null
+#: decrypt
+msgid "Decrypt Record Lifecycle Event"
+msgstr ""
+
+# null
+#: decrypt@definition
+msgid "Occurs when an agent causes the system to decode record entry content from a cipher."
+msgstr ""
+
+# null
+#: deidentify
+msgid "De-Identify (Anononymize) Record Lifecycle Event"
+msgstr ""
+
+# null
+#: deidentify@definition
+msgid "Occurs when an agent causes the system to scrub record entry content to reduce the association between a set of identifying data and the data subject in a way that might or might not be reversible."
+msgstr ""
+
+# null
+#: deprecate
+msgid "Deprecate Record Lifecycle Event"
+msgstr ""
+
+# null
+#: deprecate@definition
+msgid "Occurs when an agent causes the system to tag record entry(ies) as obsolete, erroneous or untrustworthy, to warn against its future use."
+msgstr ""
+
+# null
+#: destroy
+msgid "Destroy/Delete Record Lifecycle Event"
+msgstr ""
+
+# null
+#: destroy@definition
+msgid "Occurs when an agent causes the system to permanently erase record entry content from the system."
+msgstr ""
+
+# null
+#: disclose
+msgid "Disclose Record Lifecycle Event"
+msgstr ""
+
+# null
+#: disclose@definition
+msgid "Occurs when an agent causes the system to release, transfer, provision access to, or otherwise divulge record entry content."
+msgstr ""
+
+# null
+#: encrypt
+msgid "Encrypt Record Lifecycle Event"
+msgstr ""
+
+# null
+#: encrypt@definition
+msgid "Occurs when an agent causes the system to encode record entry content in a cipher."
+msgstr ""
+
+# null
+#: extract
+msgid "Extract Record Lifecycle Event"
+msgstr ""
+
+# null
+#: extract@definition
+msgid "Occurs when an agent causes the system to selectively pull out a subset of record entry content, based on explicit criteria."
+msgstr ""
+
+# null
+#: link
+msgid "Link Record Lifecycle Event"
+msgstr ""
+
+# null
+#: link@definition
+msgid "Occurs when an agent causes the system to connect related record entries."
+msgstr ""
+
+# null
+#: merge
+msgid "Merge Record Lifecycle Event"
+msgstr ""
+
+# null
+#: merge@definition
+msgid "Occurs when an agent causes the system to combine or join content from two or more record entries, resulting in a single logical record entry."
+msgstr ""
+
+# null
+#: originate
+msgid "Originate/Retain Record Lifecycle Event"
+msgstr ""
+
+# null
+#: originate@definition
+msgid "Occurs when an agent causes the system to: a) initiate capture of potential record content, and b) incorporate that content into the storage considered a permanent part of the health record."
+msgstr ""
+
+# null
+#: pseudonymize
+msgid "Pseudonymize Record Lifecycle Event"
+msgstr ""
+
+# null
+#: pseudonymize@definition
+msgid "Occurs when an agent causes the system to remove record entry content to reduce the association between a set of identifying data and the data subject in a way that may be reversible."
+msgstr ""
+
+# null
+#: reactivate
+msgid "Re-activate Record Lifecycle Event"
+msgstr ""
+
+# null
+#: reactivate@definition
+msgid "Occurs when an agent causes the system to recreate or restore full status to record entries previously deleted or deprecated."
+msgstr ""
+
+# null
+#: receive
+msgid "Receive/Retain Record Lifecycle Event"
+msgstr ""
+
+# null
+#: receive@definition
+msgid "Occurs when an agent causes the system to a) initiate capture of data content from elsewhere, and b) incorporate that content into the storage considered a permanent part of the health record."
+msgstr ""
+
+# null
+#: reidentify
+msgid "Re-identify Record Lifecycle Event"
+msgstr ""
+
+# null
+#: reidentify@definition
+msgid "Occurs when an agent causes the system to restore information to data that allows identification of information source and/or information subject."
+msgstr ""
+
+# null
+#: unhold
+msgid "Remove Legal Hold Record Lifecycle Event"
+msgstr ""
+
+# null
+#: unhold@definition
+msgid "Occurs when an agent causes the system to remove a tag or other cues for special access management had required to fulfill organizational policy under the legal doctrine of “duty to preserve”."
+msgstr ""
+
+# null
+#: report
+msgid "Report (Output) Record Lifecycle Event"
+msgstr ""
+
+# null
+#: report@definition
+msgid "Occurs when an agent causes the system to produce and deliver record entry content in a particular form and manner."
+msgstr ""
+
+# null
+#: restore
+msgid "Restore Record Lifecycle Event"
+msgstr ""
+
+# null
+#: restore@definition
+msgid "Occurs when an agent causes the system to recreate record entries and their content from a previous created archive artefact."
+msgstr ""
+
+# null
+#: transform
+msgid "Transform/Translate Record Lifecycle Event"
+msgstr ""
+
+# null
+#: transform@definition
+msgid "Occurs when an agent causes the system to change the form, language or code system used to represent record entry content."
+msgstr ""
+
+# null
+#: transmit
+msgid "Transmit Record Lifecycle Event"
+msgstr ""
+
+# null
+#: transmit@definition
+msgid "Occurs when an agent causes the system to send record entry content from one (EHR/PHR/other) system to another."
+msgstr ""
+
+# null
+#: unlink
+msgid "Unlink Record Lifecycle Event"
+msgstr ""
+
+# null
+#: unlink@definition
+msgid "Occurs when an agent causes the system to disconnect two or more record entries previously connected, rendering them separate (disconnected) again."
+msgstr ""
+
+# null
+#: unmerge
+msgid "Unmerge Record Lifecycle Event"
+msgstr ""
+
+# null
+#: unmerge@definition
+msgid "Occurs when an agent causes the system to reverse a previous record entry merge operation, rendering them separate again."
+msgstr ""
+
+# null
+#: verify
+msgid "Verify Record Lifecycle Event"
+msgstr ""
+
+# null
+#: verify@definition
+msgid "Occurs when an agent causes the system to confirm compliance of data or data objects with regulations, requirements, specifications, or other imposed conditions based on organizational policy."
+msgstr ""
+

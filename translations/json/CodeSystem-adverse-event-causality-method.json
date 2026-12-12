@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-adverse-event-causality-method",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "probability-scale",
+      "source" : "Probability Scale",
+      "target" : null
+    },
+    {
+      "id" : "probability-scale@definition",
+      "source" : "A scale for assessing the probability of causality.",
+      "target" : null
+    },
+    {
+      "id" : "bayesian",
+      "source" : "Bayesian",
+      "target" : null
+    },
+    {
+      "id" : "bayesian@definition",
+      "source" : "Analysis technique using prior and posterior distribution to assess the probability of causality.",
+      "target" : null
+    },
+    {
+      "id" : "checklist",
+      "source" : "Checklist",
+      "target" : null
+    },
+    {
+      "id" : "checklist@definition",
+      "source" : "A list of criteria used to assess the probability of causality.",
+      "target" : null
+    },
+    {
+      "id" : "!!ProbabilityScale",
+      "source" : "Probability Scale",
+      "target" : ""
+    },
+    {
+      "id" : "!!Bayesian",
+      "source" : "Bayesian",
+      "target" : ""
+    },
+    {
+      "id" : "!!Checklist",
+      "source" : "Checklist",
+      "target" : ""
+    }]
+  }]
+}

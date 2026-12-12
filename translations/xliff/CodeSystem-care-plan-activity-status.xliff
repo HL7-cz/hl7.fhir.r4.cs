@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-care-plan-activity-status" original="Resource CodeSystem-care-plan-activity-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="not-started">
+        <source>Not Started</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="not-started@definition">
+        <source>Care plan activity is planned but no action has yet been taken.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="scheduled">
+        <source>Scheduled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="scheduled@definition">
+        <source>Appointment or other booking has occurred but activity has not yet begun.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="in-progress@definition">
+        <source>Care plan activity has been started but is not yet complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="on-hold@definition">
+        <source>Care plan activity was started but has temporarily ceased with an expectation of resumption at a future time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="completed@definition">
+        <source>Care plan activity has been completed (more or less) as planned.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="cancelled@definition">
+        <source>The planned care plan activity has been withdrawn.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="stopped">
+        <source>Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="stopped@definition">
+        <source>The planned care plan activity has been ended prior to completion after the activity was started.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="unknown@definition">
+        <source>The current state of the care plan activity is not known.  Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, but the authoring/source system does not know which one.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-plan-activity-status" resname="entered-in-error@definition">
+        <source>Care plan activity was entered in error and voided.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

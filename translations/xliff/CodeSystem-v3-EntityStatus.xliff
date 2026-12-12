@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EntityStatus" original="Resource CodeSystem-v3-EntityStatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="normal">
+        <source>normal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="normal@definition">
+        <source>The 'typical' state. Excludes &quot;nullified&quot; which represents the termination state of an Entity record instance that was created in error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="active">
+        <source>active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="active@definition">
+        <source>The state representing the fact that the Entity record is currently active.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="inactive">
+        <source>inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="inactive@definition">
+        <source>**Definition:** The state representing the fact that the entity is inactive.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="terminated">
+        <source>terminated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="terminated@definition">
+        <source>The state representing the normal termination of an Entity record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="nullified">
+        <source>nullified</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="nullified@definition">
+        <source>The state representing the termination of an Entity record instance that was created in error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityStatus" resname="!!inactive@definition">
+        <source>Definition: The state representing the fact that the entity is inactive.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

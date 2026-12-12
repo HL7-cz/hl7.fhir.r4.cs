@@ -1,0 +1,84 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-study-type" original="Resource CodeSystem-study-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-study-type" resname="RCT">
+        <source>randomized trial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="RCT@definition">
+        <source>randomized controlled trial.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="CCT">
+        <source>controlled trial (non-randomized)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="CCT@definition">
+        <source>controlled (but not randomized) trial.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="cohort">
+        <source>comparative cohort study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="cohort@definition">
+        <source>observational study comparing cohorts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="case-control">
+        <source>case-control study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="case-control@definition">
+        <source>case-control study.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="series">
+        <source>uncontrolled case series</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="series@definition">
+        <source>uncontrolled case series.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="case-report">
+        <source>case report</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="case-report@definition">
+        <source>a single case report.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="RCTandCohort">
+        <source>mixed RCT and cohort</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="RCTandCohort@definition">
+        <source>a combination of 1 or more RCTs and cohorts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="cross-section">
+        <source>cross sectional study</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="cross-section@definition">
+        <source>uncontrolled cohort.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="!!series@definition">
+        <source>uncontrolled cohort or case series.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="!!mixed">
+        <source>mixed methods</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-study-type" resname="!!mixed@definition">
+        <source>a combination of 1 or more types of studies.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

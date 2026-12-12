@@ -1,0 +1,176 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-observation-statistics" original="Resource CodeSystem-observation-statistics" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-observation-statistics" resname="average">
+        <source>Average</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="average@definition">
+        <source>The [mean](https://en.wikipedia.org/wiki/Arithmetic_mean) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="maximum">
+        <source>Maximum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="maximum@definition">
+        <source>The [maximum](https://en.wikipedia.org/wiki/Maximal_element) value of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="minimum">
+        <source>Minimum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="minimum@definition">
+        <source>The [minimum](https://en.wikipedia.org/wiki/Minimal_element) value of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="count">
+        <source>Count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="count@definition">
+        <source>The [number] of valid measurements over the stated period that contributed to the other statistical outputs.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="total-count">
+        <source>Total Count</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="total-count@definition">
+        <source>The total [number] of valid measurements over the stated period, including observations that were ignored because they did not contain valid result values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="median">
+        <source>Median</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="median@definition">
+        <source>The [median](https://en.wikipedia.org/wiki/Median) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="std-dev">
+        <source>Standard Deviation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="std-dev@definition">
+        <source>The [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="sum">
+        <source>Sum</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="sum@definition">
+        <source>The [sum](https://en.wikipedia.org/wiki/Summation) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="variance">
+        <source>Variance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="variance@definition">
+        <source>The [variance](https://en.wikipedia.org/wiki/Variance) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="20-percent">
+        <source>20th Percentile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="20-percent@definition">
+        <source>The 20th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="80-percent">
+        <source>80th Percentile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="80-percent@definition">
+        <source>The 80th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="4-lower">
+        <source>Lower Quartile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="4-lower@definition">
+        <source>The lower [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="4-upper">
+        <source>Upper Quartile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="4-upper@definition">
+        <source>The upper [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="4-dev">
+        <source>Quartile Deviation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="4-dev@definition">
+        <source>The difference between the upper and lower [Quartiles](https://en.wikipedia.org/wiki/Quartile) is called the Interquartile range. (IQR = Q3-Q1) Quartile deviation or Semi-interquartile range is one-half the difference between the first and the third quartiles.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-1">
+        <source>1st Quintile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-1@definition">
+        <source>The lowest of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-2">
+        <source>2nd Quintile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-2@definition">
+        <source>The second of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-3">
+        <source>3rd Quintile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-3@definition">
+        <source>The third of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-4">
+        <source>4th Quintile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="5-4@definition">
+        <source>The fourth of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="skew">
+        <source>Skew</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="skew@definition">
+        <source>Skewness is a measure of the asymmetry of the probability distribution of a real-valued random variable about its mean. The skewness value can be positive or negative, or even undefined.  Source: [Wikipedia](https://en.wikipedia.org/wiki/Skewness).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="kurtosis">
+        <source>Kurtosis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="kurtosis@definition">
+        <source>Kurtosis  is a measure of the &quot;tailedness&quot; of the probability distribution of a real-valued random variable.   Source: [Wikipedia](https://en.wikipedia.org/wiki/Kurtosis).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="regression">
+        <source>Regression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-statistics" resname="regression@definition">
+        <source>Linear regression is an approach for modeling two-dimensional sample points with one independent variable and one dependent variable (conventionally, the x and y coordinates in a Cartesian coordinate system) and finds a linear function (a non-vertical straight line) that, as accurately as possible, predicts the dependent variable values as a function of the independent variables. Source: [Wikipedia](https://en.wikipedia.org/wiki/Simple_linear_regression)  This Statistic code will return both a gradient and an intercept value.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

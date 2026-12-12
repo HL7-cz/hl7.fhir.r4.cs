@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-ex-diagnosis-on-admission",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "yes",
+      "source" : "Yes",
+      "target" : null
+    },
+    {
+      "id" : "yes@definition",
+      "source" : "Diagnosis was present at time of inpatient admission.",
+      "target" : null
+    },
+    {
+      "id" : "no",
+      "source" : "No",
+      "target" : null
+    },
+    {
+      "id" : "no@definition",
+      "source" : "Diagnosis was not present at time of inpatient admission.",
+      "target" : null
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : null
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "Not known if condition was present at the time of inpatient admission.",
+      "target" : null
+    },
+    {
+      "id" : "!!y",
+      "source" : "Yes",
+      "target" : ""
+    },
+    {
+      "id" : "!!y@definition",
+      "source" : "Diagnosis was present at time of inpatient admission.",
+      "target" : ""
+    },
+    {
+      "id" : "!!n",
+      "source" : "No",
+      "target" : ""
+    },
+    {
+      "id" : "!!n@definition",
+      "source" : "Diagnosis was not present at time of inpatient admission.",
+      "target" : ""
+    },
+    {
+      "id" : "!!u",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "!!u@definition",
+      "source" : "Documentation insufficient to determine if condition was present at the time of inpatient admission.",
+      "target" : ""
+    },
+    {
+      "id" : "!!w",
+      "source" : "Undetermined",
+      "target" : ""
+    },
+    {
+      "id" : "!!w@definition",
+      "source" : "Clinically undetermined. Provider unable to clinically determine whether the condition was present at the time of inpatient admission.",
+      "target" : ""
+    }]
+  }]
+}

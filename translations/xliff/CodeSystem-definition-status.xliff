@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-definition-status" original="Resource CodeSystem-definition-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-definition-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="draft@definition">
+        <source>The definition is in the design stage and is not yet considered to be &quot;ready for use&quot;.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="active@definition">
+        <source>The definition is considered ready for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="withdrawn">
+        <source>Withdrawn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="withdrawn@definition">
+        <source>The definition should no longer be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-definition-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this resource.  Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply,  but the authoring/source system does not know which.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-report-status-codes" original="Resource CodeSystem-report-status-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-report-status-codes" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="completed@definition">
+        <source>All test operations have completed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="in-progress@definition">
+        <source>A test operations is currently executing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="waiting">
+        <source>Waiting</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="waiting@definition">
+        <source>A test operation is waiting for an external client request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="stopped">
+        <source>Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="stopped@definition">
+        <source>The test script execution was manually stopped.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="entered-in-error">
+        <source>Entered In Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-report-status-codes" resname="entered-in-error@definition">
+        <source>This test report was entered or created in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

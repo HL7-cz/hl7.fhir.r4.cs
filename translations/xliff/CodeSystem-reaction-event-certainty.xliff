@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-reaction-event-certainty" original="Resource CodeSystem-reaction-event-certainty" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="unlikely">
+        <source>Unlikely</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="unlikely@definition">
+        <source>There is a low level of clinical certainty that the reaction was caused by the identified substance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="likely">
+        <source>Likely</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="likely@definition">
+        <source>There is a high level of clinical certainty that the reaction was caused by the identified substance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="confirmed">
+        <source>Confirmed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="confirmed@definition">
+        <source>There is a very high level of clinical certainty that the reaction was due to the identified substance, which may include clinical evidence by testing or rechallenge.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-reaction-event-certainty" resname="unknown@definition">
+        <source>The clinical certainty that the reaction was caused by the identified substance is unknown.  It is an explicit assertion that certainty is not known.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

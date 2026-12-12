@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-medicationdispense-performer-function",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "dataenterer",
+      "source" : "Data Enterer",
+      "target" : ""
+    },
+    {
+      "id" : "dataenterer@definition",
+      "source" : "Recorded the details of the request",
+      "target" : ""
+    },
+    {
+      "id" : "packager",
+      "source" : "Packager",
+      "target" : ""
+    },
+    {
+      "id" : "packager@definition",
+      "source" : "Prepared the medication.",
+      "target" : ""
+    },
+    {
+      "id" : "checker",
+      "source" : "Checker",
+      "target" : ""
+    },
+    {
+      "id" : "checker@definition",
+      "source" : "Performed initial quality assurance on the prepared medication",
+      "target" : ""
+    },
+    {
+      "id" : "finalchecker",
+      "source" : "Final Checker",
+      "target" : ""
+    },
+    {
+      "id" : "finalchecker@definition",
+      "source" : "Performed the final quality assurance on the prepared medication against the request. Typically, this is a pharmacist function.",
+      "target" : ""
+    },
+    {
+      "id" : "counsellor",
+      "source" : "Counsellor",
+      "target" : null
+    },
+    {
+      "id" : "counsellor@definition",
+      "source" : "Provided the drug information to the patient at the time of dispensing.",
+      "target" : null
+    }]
+  }]
+}

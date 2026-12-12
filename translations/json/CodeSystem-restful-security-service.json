@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-restful-security-service",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "OAuth",
+      "source" : "OAuth",
+      "target" : ""
+    },
+    {
+      "id" : "OAuth@definition",
+      "source" : "OAuth (unspecified version see oauth.net).",
+      "target" : ""
+    },
+    {
+      "id" : "SMART-on-FHIR",
+      "source" : "SMART-on-FHIR",
+      "target" : ""
+    },
+    {
+      "id" : "SMART-on-FHIR@definition",
+      "source" : "OAuth2 using SMART-on-FHIR profile (see http://docs.smarthealthit.org/).",
+      "target" : ""
+    },
+    {
+      "id" : "NTLM",
+      "source" : "NTLM",
+      "target" : ""
+    },
+    {
+      "id" : "NTLM@definition",
+      "source" : "Microsoft NTLM Authentication.",
+      "target" : ""
+    },
+    {
+      "id" : "Basic",
+      "source" : "Basic",
+      "target" : ""
+    },
+    {
+      "id" : "Basic@definition",
+      "source" : "Basic authentication defined in HTTP specification.",
+      "target" : ""
+    },
+    {
+      "id" : "Kerberos",
+      "source" : "Kerberos",
+      "target" : ""
+    },
+    {
+      "id" : "Kerberos@definition",
+      "source" : "see http://www.ietf.org/rfc/rfc4120.txt.",
+      "target" : ""
+    },
+    {
+      "id" : "Certificates",
+      "source" : "Certificates",
+      "target" : ""
+    },
+    {
+      "id" : "Certificates@definition",
+      "source" : "SSL where client must have a certificate registered with the server.",
+      "target" : ""
+    }]
+  }]
+}

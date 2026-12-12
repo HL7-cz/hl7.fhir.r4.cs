@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ConceptGenerality" original="Resource CodeSystem-v3-ConceptGenerality" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ConceptGenerality" resname="A">
+        <source>Abstract</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptGenerality" resname="A@definition">
+        <source>Include only the descendents of this concept in the domain or value set, not the concept itself.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptGenerality" resname="L">
+        <source>Leaf</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptGenerality" resname="L@definition">
+        <source>Include only the concept itself in the domain or value set. Do not include descendents of the concept.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptGenerality" resname="S">
+        <source>Specializable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ConceptGenerality" resname="S@definition">
+        <source>Include both the concept and its descendents as possible values in the domain or value set.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

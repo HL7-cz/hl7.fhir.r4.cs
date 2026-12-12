@@ -1,0 +1,96 @@
+
+# null
+#: approve
+msgid "Activate/approve the focal resource"
+msgstr ""
+
+# null
+#: approve@definition
+msgid "Take what actions are needed to transition the focus resource from 'draft' to 'active' or 'in-progress', as appropriate for the resource type.  This may involve additing additional content, approval, validation, etc."
+msgstr ""
+
+# null
+#: fulfill
+msgid "Fulfill the focal request"
+msgstr ""
+
+# null (!!when last translated was: Act to perform the actions defined in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction.)
+#: fulfill@definition
+msgid "Act to perform the actions described in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction."
+msgstr "!!"
+
+# null
+#: instantiate
+msgid "Instantiate the focal definition"
+msgstr ""
+
+# null
+#: instantiate@definition
+msgid "Act to perform the actions defined in the focus definition resource (ActivityDefinition, PlanDefinition, Questionnaire, etc.)  For PlanDefinition or ActivityDefinition, this might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  For Questionnaire, this would result in a QuestionnaireResponse - and possibly resources constructed using data extracted from the response.  The degree of fulfillment requested might be limited by Task.restriction."
+msgstr ""
+
+# null
+#: abort
+msgid "Mark the focal resource as no longer active"
+msgstr ""
+
+# null
+#: abort@definition
+msgid "Abort, cancel or withdraw the focal resource, as appropriate for the type of resource."
+msgstr ""
+
+# null
+#: replace
+msgid "Replace the focal resource with the input resource"
+msgstr ""
+
+# null
+#: replace@definition
+msgid "Replace the focal resource with the specified input resource"
+msgstr ""
+
+# null
+#: change
+msgid "Change the focal resource"
+msgstr ""
+
+# null
+#: change@definition
+msgid "Update the focal resource of the owning system to reflect the content specified as the Task.focus"
+msgstr ""
+
+# null
+#: suspend
+msgid "Suspend the focal resource"
+msgstr ""
+
+# null
+#: suspend@definition
+msgid "Transition the focal resource from 'active' or 'in-progress' to 'suspended'"
+msgstr ""
+
+# null
+#: resume
+msgid "Re-activate the focal resource"
+msgstr ""
+
+# null
+#: resume@definition
+msgid "Transition the focal resource from 'suspended' to 'active' or 'in-progress' as appropriate for the resource type."
+msgstr ""
+
+# null
+#: data-request
+msgid "Data request task"
+msgstr ""
+
+# null
+#: data-request@definition
+msgid "A type of Task asking the Task.owner to deliver the data corresponding to the characteristics defined by the Task.inputs to the Task.requester"
+msgstr ""
+
+# null
+#: !!fulfill@definition
+msgid "Act to perform the actions defined in the focus request.  This might result in a 'more assertive' request (order for a plan or proposal, filler order for a placer order), but is intend to eventually result in events.  The degree of fulfillment requested might be limited by Task.restriction."
+msgstr ""
+

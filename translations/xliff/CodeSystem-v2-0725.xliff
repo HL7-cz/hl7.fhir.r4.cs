@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0725" original="Resource CodeSystem-v2-0725" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0725" resname="APT">
+        <source>Appointment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="APT@codesystem-concept-comments">
+        <source>Planned act for specific time and place</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="ARQ">
+        <source>Appointment Request</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="ARQ@codesystem-concept-comments">
+        <source>Request for Booking of an Appointment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="EVN">
+        <source>Event</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="EVN@codesystem-concept-comments">
+        <source>Service actually happens or happened or is ongoing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="EVN.CRT">
+        <source>Event Criterion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="EVN.CRT@codesystem-concept-comments">
+        <source>Criterion applying to Events for another Service to be applied. 
+This is an Act Mood Predicate.
+Similar uses of above moods may be defined.
+E.g. Use in Care Plans,</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="EXP">
+        <source>Expectation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="EXP@codesystem-concept-comments">
+        <source>Expecting that something will occur independently of  deliberate intent. E.g. expect a patient will discard medications.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="INT">
+        <source>Intent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="INT@codesystem-concept-comments">
+        <source>Plan to perform a service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="PRMS">
+        <source>Promise</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="PRMS@codesystem-concept-comments">
+        <source>An intent to perform a service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="PRP">
+        <source>Proposal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="PRP@codesystem-concept-comments">
+        <source>Non-mandated intent to perform an act</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="RQO">
+        <source>Request-Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="RQO@codesystem-concept-comments">
+        <source>Request or Order for a service</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0725" resname="!!EVN.CRT@codesystem-concept-comments">
+        <source>Criterion applying to Events for another Service to be applied. \r\nThis is an Act Mood Predicate.\r\nSimilar uses of above moods may be defined.\r\nE.g. Use in Care Plans,</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

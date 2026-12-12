@@ -1,0 +1,160 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-data-absent-reason" original="Resource CodeSystem-data-absent-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="unknown@definition">
+        <source>The value is expected to exist but is not known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="asked-unknown">
+        <source>Asked But Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="asked-unknown@definition">
+        <source>The source was asked but does not know the value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="temp-unknown">
+        <source>Temporarily Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="temp-unknown@definition">
+        <source>There is reason to expect (from the workflow) that the value may become known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-asked">
+        <source>Not Asked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-asked@definition">
+        <source>The workflow didn't lead to this value being known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="asked-declined">
+        <source>Asked But Declined</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="asked-declined@definition">
+        <source>The source was asked but declined to answer.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="masked">
+        <source>Masked</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="masked@definition">
+        <source>The information is not available due to security, privacy or related reasons.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-applicable">
+        <source>Not Applicable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-applicable@definition">
+        <source>There is no proper value for this element (e.g. last menstrual period for a male).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="unsupported">
+        <source>Unsupported</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="unsupported@definition">
+        <source>The source system wasn't capable of supporting this element.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="as-text">
+        <source>As Text</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="as-text@definition">
+        <source>The content of the data is represented in the resource narrative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="error">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="error@definition">
+        <source>Some system or workflow process error means that the information is not available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-a-number">
+        <source>Not a Number (NaN)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-a-number@definition">
+        <source>The numeric value is undefined or unrepresentable due to a floating point processing error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="negative-infinity">
+        <source>Negative Infinity (NINF)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="negative-infinity@definition">
+        <source>The numeric value is excessively low and unrepresentable due to a floating point processing        error.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="positive-infinity">
+        <source>Positive Infinity (PINF)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="positive-infinity@definition">
+        <source>The numeric value is excessively high and unrepresentable due to a floating point processing        error.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-performed">
+        <source>Not Performed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-performed@definition">
+        <source>The value is not available because the observation procedure (test, etc.) was not performed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-permitted">
+        <source>Not Permitted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="not-permitted@definition">
+        <source>The value is not permitted in this context (e.g. due to profiles, or the base data types).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!masked@codesystem-concept-comments">
+        <source>Using &quot;masked&quot; may be breach of security or confidentiality, but there are times when its use is required to support alternate workflows for gaining access to denied information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!as-text@codesystem-concept-comments">
+        <source>It may be linked by internal references (e.g. xml:id). This usually implies that the value could not be represented in the correct format - this may be due to system limitations, or this particular data value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!not-a-number@codesystem-concept-comments">
+        <source>This is sometimes an output value from measuring devices.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!negative-infinity@definition">
+        <source>The numeric value is excessively low and unrepresentable due to a floating point processing error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!negative-infinity@codesystem-concept-comments">
+        <source>This is sometimes an output value from measuring devices.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!positive-infinity@definition">
+        <source>The numeric value is excessively high and unrepresentable due to a floating point processing error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!positive-infinity@codesystem-concept-comments">
+        <source>This is sometimes an output value from measuring devices.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-data-absent-reason" resname="!!not-permitted@codesystem-concept-comments">
+        <source>This is most often associated with required bindings that do not include the actual code used, but may be used with other data types.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-expansion-parameter-source" original="Resource CodeSystem-expansion-parameter-source" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-expansion-parameter-source" resname="input">
+        <source>Client Input</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-parameter-source" resname="input@definition">
+        <source>The parameter was supplied by the client in the $expand request.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-parameter-source" resname="server">
+        <source>Server Engine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-parameter-source" resname="server@definition">
+        <source>The parameter was added by the expansion engine on the server.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-parameter-source" resname="codesystem">
+        <source>Code System</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-parameter-source" resname="codesystem@definition">
+        <source>The parameter was added from one the code systems used in the $expand operation.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

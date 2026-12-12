@@ -1,0 +1,55 @@
+{
+  "id" : "CodeSystem-v3-HL7ContextConductionStyle",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "C",
+      "source" : "conduction-indicator-based",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "original" : "Definition: Context conduction is defined using the contextConductionCode and contextConductionInd attributes on ActRelationship and Participation.\\r\\n\\n                        \\n                           UsageNotes: This approach is deprecated as of March, 2010.",
+      "source" : "*Definition:* Context conduction is defined using the contextConductionCode and contextConductionInd attributes on ActRelationship and Participation.\r\n\r\n*UsageNotes:* This approach is deprecated as of March, 2010.",
+      "target" : "!!"
+    },
+    {
+      "id" : "I",
+      "source" : "inferred",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "original" : "Definition: Context conduction is not explicitly defined.  The recipient of an instance must infer conduction based on the semantics of the model and what is deemed \"reasonable\".\\r\\n\\n                        \\n                           UsageNotes: Because this approach can lead to variation in instance interpretation, its use is discouraged.",
+      "source" : "*Definition:* Context conduction is not explicitly defined. The recipient of an instance must infer conduction based on the semantics of the model and what is deemed \"reasonable\".\r\n\r\n*UsageNotes:* Because this approach can lead to variation in instance interpretation, its use is discouraged.",
+      "target" : "!!"
+    },
+    {
+      "id" : "V",
+      "source" : "vocabulary-based",
+      "target" : ""
+    },
+    {
+      "id" : "V@definition",
+      "original" : "Definition: Context conduction is defined using the ActRelationship.blockedContextActRelationshipType and blockedContextParticipationType attributes and the \"conductible\" property on the ActRelationshipType and ParticipationType code systems.",
+      "source" : "*Definition:* Context conduction is defined using the ActRelationship.blockedContextActRelationshipType and blockedContextParticipationType attributes and the \"conductible\" property on the ActRelationshipType and ParticipationType code systems.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!C@definition",
+      "source" : "Definition: Context conduction is defined using the contextConductionCode and contextConductionInd attributes on ActRelationship and Participation.\\r\\n\\n                        \\n                           UsageNotes: This approach is deprecated as of March, 2010.",
+      "target" : ""
+    },
+    {
+      "id" : "!!I@definition",
+      "source" : "Definition: Context conduction is not explicitly defined.  The recipient of an instance must infer conduction based on the semantics of the model and what is deemed \"reasonable\".\\r\\n\\n                        \\n                           UsageNotes: Because this approach can lead to variation in instance interpretation, its use is discouraged.",
+      "target" : ""
+    },
+    {
+      "id" : "!!V@definition",
+      "source" : "Definition: Context conduction is defined using the ActRelationship.blockedContextActRelationshipType and blockedContextParticipationType attributes and the \"conductible\" property on the ActRelationshipType and ParticipationType code systems.",
+      "target" : ""
+    }]
+  }]
+}

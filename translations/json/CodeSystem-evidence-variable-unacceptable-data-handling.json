@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-evidence-variable-unacceptable-data-handling",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "set-value-to-zero",
+      "source" : "Set Value to Zero",
+      "target" : ""
+    },
+    {
+      "id" : "set-value-to-zero@definition",
+      "source" : "Replace unacceptable values with a value of zero.",
+      "target" : ""
+    },
+    {
+      "id" : "set-value-to-null",
+      "source" : "Set Value to Null",
+      "target" : ""
+    },
+    {
+      "id" : "set-value-to-null@definition",
+      "source" : "Replace unacceptable values to a null value.",
+      "target" : ""
+    }]
+  }]
+}

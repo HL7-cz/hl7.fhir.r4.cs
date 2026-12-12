@@ -1,0 +1,151 @@
+
+# null
+#: coverage-info
+msgid "Coverage Information"
+msgstr ""
+
+# null
+#: coverage-info@definition
+msgid "Information related to the patient's coverage, including whether a service is covered, requires prior authorization, is approved without seeking prior authorization, and/or requires additional documentation or data collection"
+msgstr ""
+
+# null
+#: unsolicited-determ
+msgid "Unsolicited Determination"
+msgstr ""
+
+# null
+#: unsolicited-determ@definition
+msgid "An unsolicited approval of the service as having prior authorization requirements met without a formal submission of a prior authorization request"
+msgstr ""
+
+# null
+#: claim
+msgid "Claim"
+msgstr ""
+
+# null
+#: claim@definition
+msgid "Information about what steps need to be taken to submit a claim for the service"
+msgstr ""
+
+# null
+#: insurance
+msgid "Insurance"
+msgstr ""
+
+# null
+#: insurance@definition
+msgid "Allows a provider to update the patient's coverage information with additional details from the payer (e.g. expiry date, coverage extensions)"
+msgstr ""
+
+# null
+#: limits
+msgid "Limits"
+msgstr ""
+
+# null
+#: limits@definition
+msgid "Messages warning about the patient approaching or exceeding their limits for a particular type of coverage or expiry date for coverage in general"
+msgstr ""
+
+# null
+#: network
+msgid "Network"
+msgstr ""
+
+# null
+#: network@definition
+msgid "Providing information about in-network providers that could deliver the order (or in-network alternatives for an order directed out-of-network)"
+msgstr ""
+
+# null
+#: appropriate-use
+msgid "Appropriate Use"
+msgstr ""
+
+# null
+#: appropriate-use@definition
+msgid "Guidance on whether appropriate-use documentation is needed"
+msgstr ""
+
+# null
+#: cost
+msgid "Cost"
+msgstr ""
+
+# null
+#: cost@definition
+msgid "What is the anticipated cost to the patient based on their coverage"
+msgstr ""
+
+# null
+#: therapy-alternatives-opt
+msgid "Optional Therapy Alternatives"
+msgstr ""
+
+# null
+#: therapy-alternatives-opt@definition
+msgid "Are there alternative therapies that have better coverage and/or are lower-cost for the patient"
+msgstr ""
+
+# null
+#: therapy-alternatives-req
+msgid "Required Therapy Alternatives"
+msgstr ""
+
+# null
+#: therapy-alternatives-req@definition
+msgid "Are there alternative therapies that must be tried first prior to coverage being available for the proposed therapy"
+msgstr ""
+
+# null
+#: clinical-reminder
+msgid "Clinical Reminder"
+msgstr ""
+
+# null
+#: clinical-reminder@definition
+msgid "Reminders that a patient is due for certain screening or other therapy (based on payer recorded date of last intervention)"
+msgstr ""
+
+# null
+#: duplicate-therapy
+msgid "Duplicate Therapy"
+msgstr ""
+
+# null
+#: duplicate-therapy@definition
+msgid "Notice that the proposed intervention has already recently occurred with a different provider when that information isn't already available in the provider system"
+msgstr ""
+
+# null
+#: contraindication
+msgid "Contraindication"
+msgstr ""
+
+# null
+#: contraindication@definition
+msgid "Notice that the proposed intervention may be contraindicated based on information the payer has in their record that the provider doesn't have in theirs"
+msgstr ""
+
+# null
+#: guideline
+msgid "Guideline"
+msgstr ""
+
+# null
+#: guideline@definition
+msgid "Indication that there is a guideline available for the proposed therapy (with an option to view)"
+msgstr ""
+
+# null
+#: off-guideline
+msgid "Off Guideline"
+msgstr ""
+
+# null
+#: off-guideline@definition
+msgid "Notice that the proposed therapy may be contrary to best-practice guidelines, typically with an option to view the relevant guideline"
+msgstr ""
+

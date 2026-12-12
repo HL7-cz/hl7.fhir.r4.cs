@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-action-required-behavior",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "must",
+      "source" : "Must",
+      "target" : ""
+    },
+    {
+      "id" : "must@definition",
+      "source" : "An action with this behavior must be included in the actions processed by the end user; the end user SHALL NOT choose not to include this action.",
+      "target" : ""
+    },
+    {
+      "id" : "could",
+      "source" : "Could",
+      "target" : ""
+    },
+    {
+      "id" : "could@definition",
+      "source" : "An action with this behavior may be included in the set of actions processed by the end user.",
+      "target" : ""
+    },
+    {
+      "id" : "must-unless-documented",
+      "source" : "Must Unless Documented",
+      "target" : ""
+    },
+    {
+      "id" : "must-unless-documented@definition",
+      "source" : "An action with this behavior must be included in the set of actions processed by the end user, unless the end user provides documentation as to why the action was not included.",
+      "target" : ""
+    }]
+  }]
+}

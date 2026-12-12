@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-benefit-term",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "annual",
+      "source" : "Annual",
+      "target" : ""
+    },
+    {
+      "id" : "annual@definition",
+      "source" : "Annual, renewing on the anniversary",
+      "target" : ""
+    },
+    {
+      "id" : "day",
+      "source" : "Day",
+      "target" : ""
+    },
+    {
+      "id" : "day@definition",
+      "source" : "Per day",
+      "target" : ""
+    },
+    {
+      "id" : "lifetime",
+      "source" : "Lifetime",
+      "target" : ""
+    },
+    {
+      "id" : "lifetime@definition",
+      "source" : "For the total term, lifetime, of the policy or coverage",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-hl7-jira-spec-work-group-concept-properties",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "work-group-entry",
+      "source" : "HL7 JIRA Work Group Entry",
+      "target" : ""
+    },
+    {
+      "id" : "work-group-entry@definition",
+      "source" : "A boolean property that indicates the whether an entity is a HL7 JIRA Spec work group.",
+      "target" : ""
+    },
+    {
+      "id" : "key",
+      "source" : "HL7 JIRA Work Group Key",
+      "target" : ""
+    },
+    {
+      "id" : "key@definition",
+      "source" : "A string property that represents the primary key for the HL7 JIRA Spec Work Group entry.",
+      "target" : ""
+    },
+    {
+      "id" : "webcode",
+      "source" : "HL7 JIRA Work Group Webcode",
+      "target" : ""
+    },
+    {
+      "id" : "webcode@definition",
+      "source" : "A string property from which the work group's web page on the HL7 International website can be derived.",
+      "target" : ""
+    },
+    {
+      "id" : "deprecated",
+      "source" : "HL7 JIRA Work Group deprecated",
+      "target" : ""
+    },
+    {
+      "id" : "deprecated@definition",
+      "source" : "A boolean property that indicates whether a work group has been deprecated.",
+      "target" : ""
+    },
+    {
+      "id" : "listserv",
+      "source" : "HL7 JIRA Work Group listserv",
+      "target" : ""
+    },
+    {
+      "id" : "listserv@definition",
+      "source" : "A string property that represents the work group's listserv email address.",
+      "target" : ""
+    }]
+  }]
+}

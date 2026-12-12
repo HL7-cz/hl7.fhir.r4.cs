@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-consent-data-meaning",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "instance",
+      "source" : "Instance",
+      "target" : ""
+    },
+    {
+      "id" : "instance@definition",
+      "source" : "The consent applies directly to the instance of the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "related",
+      "source" : "Related",
+      "target" : ""
+    },
+    {
+      "id" : "related@definition",
+      "source" : "The consent applies directly to the instance of the resource and instances it refers to.",
+      "target" : ""
+    },
+    {
+      "id" : "dependents",
+      "source" : "Dependents",
+      "target" : ""
+    },
+    {
+      "id" : "dependents@definition",
+      "source" : "The consent applies directly to the instance of the resource and instances that refer to it.",
+      "target" : ""
+    },
+    {
+      "id" : "authoredby",
+      "source" : "AuthoredBy",
+      "target" : ""
+    },
+    {
+      "id" : "authoredby@definition",
+      "source" : "The consent applies to instances of resources that are authored by.",
+      "target" : ""
+    }]
+  }]
+}

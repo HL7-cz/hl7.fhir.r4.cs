@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-message-significance-category" original="Resource CodeSystem-message-significance-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-message-significance-category" resname="consequence">
+        <source>Consequence</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-significance-category" resname="consequence@definition">
+        <source>The message represents/requests a change that should not be processed more than once; e.g., making a booking for an appointment.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-significance-category" resname="currency">
+        <source>Currency</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-significance-category" resname="currency@definition">
+        <source>The message represents a response to query for current information. Retrospective processing is wrong and/or wasteful.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-significance-category" resname="notification">
+        <source>Notification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-message-significance-category" resname="notification@definition">
+        <source>The content is not necessarily intended to be current, and it can be reprocessed, though there may be version issues created by processing old notifications.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

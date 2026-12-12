@@ -1,0 +1,93 @@
+{
+  "id" : "CodeSystem-v3-ContextControl",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_ContextControlAdditive",
+      "source" : "ContextControlAdditive",
+      "target" : ""
+    },
+    {
+      "id" : "_ContextControlAdditive@definition",
+      "original" : "The association adds to the existing context associated with the Act.  Both this association and any associations propagated from ancestor Acts are interpreted as being related to this Act.",
+      "source" : "The association adds to the existing context associated with the Act. Both this association and any associations propagated from ancestor Acts are interpreted as being related to this Act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ContextControlNonPropagating",
+      "source" : "ContextControlNonPropagating",
+      "target" : ""
+    },
+    {
+      "id" : "_ContextControlNonPropagating@definition",
+      "source" : "The association applies only to the current Act and will not propagate to any child Acts that are related via a conducting ActRelationship (refer to contextConductionInd).",
+      "target" : ""
+    },
+    {
+      "id" : "_ContextControlOverriding",
+      "source" : "ContextControlOverriding",
+      "target" : ""
+    },
+    {
+      "id" : "_ContextControlOverriding@definition",
+      "source" : "The association adds to the existing context associated with the Act, but replaces associations propagated from ancestor Acts whose typeCodes are the same or more specific.",
+      "target" : ""
+    },
+    {
+      "id" : "_ContextControlPropagating",
+      "source" : "ContextControlPropagating",
+      "target" : ""
+    },
+    {
+      "id" : "_ContextControlPropagating@definition",
+      "source" : "The association propagates to any child Acts that are related via a conducting ActRelationship (refer to contextConductionInd).",
+      "target" : ""
+    },
+    {
+      "id" : "AN",
+      "source" : "additive, non-propagating",
+      "target" : ""
+    },
+    {
+      "id" : "AN@definition",
+      "source" : "The association adds to the existing context associated with the Act, but will not propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Additive, Non-Propagating\" it means that the author will be added to the set of author participations that have propagated from ancestor Acts for the purpose of this Act. However only the previously propagated authors will propagate to any child Acts that allow context to be propagated.",
+      "target" : ""
+    },
+    {
+      "id" : "AP",
+      "source" : "additive, propagating",
+      "target" : ""
+    },
+    {
+      "id" : "AP@definition",
+      "source" : "The association adds to the existing context associated with the Act, and will propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Additive, Propagating\" it means that the author will be added to the set of author participations that have propagated from ancestor Acts, and will itself propagate with the other authors to any child Acts that allow context to be propagated.",
+      "target" : ""
+    },
+    {
+      "id" : "ON",
+      "source" : "overriding, non-propagating",
+      "target" : ""
+    },
+    {
+      "id" : "ON@definition",
+      "source" : "The association is added to the existing context associated with the Act, but overrides an association with the same typeCode. However, this overriding association will not propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Overriding, Non-Propagating\" it means that the author will replace the set of author participations that have propagated from ancestor Acts. Furthermore, no author participations whatsoever will propagate to any child Acts that allow context to be propagated.",
+      "target" : ""
+    },
+    {
+      "id" : "OP",
+      "source" : "overriding, propagating",
+      "target" : ""
+    },
+    {
+      "id" : "OP@definition",
+      "source" : "The association is added to the existing context associated with the Act, but overrides an association with the same typeCode. This overriding association will propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Overriding, Propagating\" it means that the author will replace the set of author participations that have propagated from ancestor Acts, and will itself be the only author to propagate to any child Acts that allow context to be propagated.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_ContextControlAdditive@definition",
+      "source" : "The association adds to the existing context associated with the Act.  Both this association and any associations propagated from ancestor Acts are interpreted as being related to this Act.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-action-precheck-behavior" original="Resource CodeSystem-action-precheck-behavior" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-action-precheck-behavior" resname="yes">
+        <source>Yes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-precheck-behavior" resname="yes@definition">
+        <source>An action with this behavior is one of the most frequent action that is, or should be, included by an end user, for the particular context in which the action occurs. The system displaying the action to the end user should consider &quot;pre-checking&quot; such an action as a convenience for the user.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-precheck-behavior" resname="no">
+        <source>No</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-action-precheck-behavior" resname="no@definition">
+        <source>An action with this behavior is one of the less frequent actions included by the end user, for the particular context in which the action occurs. The system displaying the actions to the end user would typically not &quot;pre-check&quot; such an action.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,797 @@
+{
+  "id" : "CodeSystem-statistic-model-code",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "oneTailedTest",
+      "source" : "one-tailed test (1 threshold)",
+      "target" : ""
+    },
+    {
+      "id" : "oneTailedTest@definition",
+      "source" : "Used for one-tailed test (1 threshold), no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "twoTailedTest",
+      "source" : "two-tailed test (2 thresholds)",
+      "target" : ""
+    },
+    {
+      "id" : "twoTailedTest@definition",
+      "source" : "Used for two-tailed test (2 threshold), no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "zTest",
+      "source" : "z-test",
+      "target" : ""
+    },
+    {
+      "id" : "zTest@definition",
+      "source" : "Used for z-test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "oneSampleTTest",
+      "source" : "1-sample t-test",
+      "target" : ""
+    },
+    {
+      "id" : "oneSampleTTest@definition",
+      "source" : "Used for 1-sample t-test, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "twoSampleTTest",
+      "source" : "2-sample t-test",
+      "target" : ""
+    },
+    {
+      "id" : "twoSampleTTest@definition",
+      "source" : "Used for 2-sample t-test, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "pairedTTest",
+      "source" : "paired t-test",
+      "target" : ""
+    },
+    {
+      "id" : "pairedTTest@definition",
+      "source" : "Used for paired t-test, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "chiSquareTest",
+      "source" : "Chi-square test",
+      "target" : ""
+    },
+    {
+      "id" : "chiSquareTest@definition",
+      "source" : "Used for Chi-square test, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "chiSquareTestTrend",
+      "source" : "Chi-square test for trend",
+      "target" : ""
+    },
+    {
+      "id" : "chiSquareTestTrend@definition",
+      "source" : "Used for Chi-square test for trend, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "pearsonCorrelation",
+      "source" : "Pearson correlation",
+      "target" : ""
+    },
+    {
+      "id" : "pearsonCorrelation@definition",
+      "source" : "Used for Pearson correlation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "anova",
+      "source" : "ANOVA (ANalysis Of VAriance)",
+      "target" : ""
+    },
+    {
+      "id" : "anova@definition",
+      "source" : "Used for ANOVA method of analysis, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "anovaOneWay",
+      "source" : "one-way ANOVA",
+      "target" : ""
+    },
+    {
+      "id" : "anovaOneWay@definition",
+      "source" : "Used for one-way ANOVA method of analysis, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "anovaTwoWay",
+      "source" : "2-way ANOVA without replication",
+      "target" : ""
+    },
+    {
+      "id" : "anovaTwoWay@definition",
+      "source" : "Used for 2-way ANOVA without replication method of analysis, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "anovaTwoWayReplication",
+      "source" : "2-way ANOVA with replication",
+      "target" : ""
+    },
+    {
+      "id" : "anovaTwoWayReplication@definition",
+      "source" : "Used for 2-way ANOVA with replication method of analysis, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "manova",
+      "source" : "multivariate ANOVA (MANOVA)",
+      "target" : ""
+    },
+    {
+      "id" : "manova@definition",
+      "source" : "Used for multivariate ANOVA (MANOVA) method of analysis, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "anovaThreeWay",
+      "source" : "3-way ANOVA",
+      "target" : ""
+    },
+    {
+      "id" : "anovaThreeWay@definition",
+      "source" : "Used for 3-way ANOVA method of analysis, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "signTest",
+      "source" : "sign test",
+      "target" : ""
+    },
+    {
+      "id" : "signTest@definition",
+      "source" : "Used for sign test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "wilcoxonSignedRankTest",
+      "source" : "Wilcoxon signed-rank test",
+      "target" : ""
+    },
+    {
+      "id" : "wilcoxonSignedRankTest@definition",
+      "source" : "Used for Wilcoxon signed-rank test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "wilcoxonRankSumTest",
+      "source" : "Wilcoxon rank-sum test",
+      "target" : ""
+    },
+    {
+      "id" : "wilcoxonRankSumTest@definition",
+      "source" : "Used for Wilcoxon rank-sum test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "mannWhitneyUTest",
+      "source" : "Mann-Whitney U test",
+      "target" : ""
+    },
+    {
+      "id" : "mannWhitneyUTest@definition",
+      "source" : "Used for Mann-Whitney U test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "fishersExactTest",
+      "source" : "Fisher’s exact test",
+      "target" : ""
+    },
+    {
+      "id" : "fishersExactTest@definition",
+      "source" : "Used for Fisher's exact test, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "mcnemarsTest",
+      "source" : "McNemar’s test",
+      "target" : ""
+    },
+    {
+      "id" : "mcnemarsTest@definition",
+      "source" : "Used for McNemar's test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "kruskalWallisTest",
+      "source" : "Kruskal Wallis test",
+      "target" : ""
+    },
+    {
+      "id" : "kruskalWallisTest@definition",
+      "source" : "Used for Kruskal Wallis test, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "spearmanCorrelation",
+      "source" : "Spearman correlation",
+      "target" : ""
+    },
+    {
+      "id" : "spearmanCorrelation@definition",
+      "source" : "Used for Spearman correlation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "kendallCorrelation",
+      "source" : "Kendall correlation",
+      "target" : ""
+    },
+    {
+      "id" : "kendallCorrelation@definition",
+      "source" : "Used for Kendall correlation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "friedmanTest",
+      "source" : "Friedman test",
+      "target" : ""
+    },
+    {
+      "id" : "friedmanTest@definition",
+      "source" : "Used for Friedman test, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "goodmanKruskasGamma",
+      "source" : "Goodman Kruska’s Gamma",
+      "target" : ""
+    },
+    {
+      "id" : "goodmanKruskasGamma@definition",
+      "source" : "Used for Goodman Kruska’s Gamma, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glm",
+      "source" : "GLM (Generalized Linear Model)",
+      "target" : ""
+    },
+    {
+      "id" : "glm@definition",
+      "source" : "Used for GLM (Generalized Linear Model), no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmProbit",
+      "source" : "GLM with probit link",
+      "target" : ""
+    },
+    {
+      "id" : "glmProbit@definition",
+      "source" : "Used for GLM with probit link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmLogit",
+      "source" : "GLM with logit link",
+      "target" : ""
+    },
+    {
+      "id" : "glmLogit@definition",
+      "source" : "Used for GLM with logit link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmIdentity",
+      "source" : "GLM with identity link",
+      "target" : ""
+    },
+    {
+      "id" : "glmIdentity@definition",
+      "source" : "Used for GLM with identity link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmLog",
+      "source" : "GLM with log link",
+      "target" : ""
+    },
+    {
+      "id" : "glmLog@definition",
+      "source" : "Used for GLM with log link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmGeneralizedLogit",
+      "source" : "GLM with generalized logit link",
+      "target" : ""
+    },
+    {
+      "id" : "glmGeneralizedLogit@definition",
+      "source" : "Used for GLM with generalized logit link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmm",
+      "source" : "Generalized linear mixed model (GLMM)",
+      "target" : ""
+    },
+    {
+      "id" : "glmm@definition",
+      "source" : "Used for Generalized linear mixed model (GLMM), no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmmProbit",
+      "source" : "GLMM with probit link",
+      "target" : ""
+    },
+    {
+      "id" : "glmmProbit@definition",
+      "source" : "Used for GLMM with probit link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmmLogit",
+      "source" : "GLMM with logit link",
+      "target" : ""
+    },
+    {
+      "id" : "glmmLogit@definition",
+      "source" : "Used for GLMM with logit link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmmIdentity",
+      "source" : "GLMM with identity link",
+      "target" : ""
+    },
+    {
+      "id" : "glmmIdentity@definition",
+      "source" : "Used for GLMM with identity link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmmLog",
+      "source" : "GLMM with log link",
+      "target" : ""
+    },
+    {
+      "id" : "glmmLog@definition",
+      "source" : "Used for GLMM with log link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "glmmGeneralizedLogit",
+      "source" : "GLMM with generalized logit link",
+      "target" : ""
+    },
+    {
+      "id" : "glmmGeneralizedLogit@definition",
+      "source" : "Used for GLMM with generalized logit link, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "linearRegression",
+      "source" : "Linear Regression",
+      "target" : ""
+    },
+    {
+      "id" : "linearRegression@definition",
+      "source" : "Used for linear regression method of analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "logisticRegression",
+      "source" : "Logistic Regression",
+      "target" : ""
+    },
+    {
+      "id" : "logisticRegression@definition",
+      "source" : "Used for logistic regression method of analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "polynomialRegression",
+      "source" : "Polynomial Regression",
+      "target" : ""
+    },
+    {
+      "id" : "polynomialRegression@definition",
+      "source" : "Used for Polynomial regression method of analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "coxProportionalHazards",
+      "source" : "Cox Proportional Hazards",
+      "target" : ""
+    },
+    {
+      "id" : "coxProportionalHazards@definition",
+      "source" : "Used for Cox proportional hazards method of analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "binomialDistributionRegression",
+      "source" : "Binomial Distribution for Regression",
+      "target" : ""
+    },
+    {
+      "id" : "binomialDistributionRegression@definition",
+      "source" : "Used for Binomial Distribution for Regression, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "multinomialDistributionRegression",
+      "source" : "Multinomial Distribution for Regression",
+      "target" : ""
+    },
+    {
+      "id" : "multinomialDistributionRegression@definition",
+      "source" : "Used for Multinomial Distribution for Regression, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "poissonRegression",
+      "source" : "Poisson Regression",
+      "target" : ""
+    },
+    {
+      "id" : "poissonRegression@definition",
+      "source" : "Used for Poisson Regression, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "negativeBinomialRegression",
+      "source" : "Negative Binomial Regression",
+      "target" : ""
+    },
+    {
+      "id" : "negativeBinomialRegression@definition",
+      "source" : "Used for Negative Binomial Regression, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "zeroCellConstant",
+      "source" : "Zero-cell adjustment with constant",
+      "target" : ""
+    },
+    {
+      "id" : "zeroCellConstant@definition",
+      "source" : "Zero-cell adjustment done by adding a constant to all cells of affected studies, paired with \"value\" to define the constant",
+      "target" : ""
+    },
+    {
+      "id" : "zeroCellContinuityCorrection",
+      "source" : "Zero-cell adjustment with continuity correction",
+      "target" : ""
+    },
+    {
+      "id" : "zeroCellContinuityCorrection@definition",
+      "source" : "Zero-cell adjustment done by treatment arm continuity correction, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "adjusted",
+      "source" : "Adjusted analysis",
+      "target" : ""
+    },
+    {
+      "id" : "adjusted@definition",
+      "source" : "Used for adjusted analysis, paired with variable element(s)",
+      "target" : ""
+    },
+    {
+      "id" : "interactionTerm",
+      "source" : "Interaction term",
+      "target" : ""
+    },
+    {
+      "id" : "interactionTerm@definition",
+      "source" : "Used for interaction term, paired with \"value\" and two or more variable elements",
+      "target" : ""
+    },
+    {
+      "id" : "manteHaenszelMethod",
+      "source" : "Mantel-Haenszel method",
+      "target" : ""
+    },
+    {
+      "id" : "manteHaenszelMethod@definition",
+      "source" : "Used for Mantel-Haenszel method, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "metaAnalysis",
+      "source" : "Meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "metaAnalysis@definition",
+      "source" : "Used for meta-analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "inverseVariance",
+      "source" : "Inverse variance method",
+      "target" : ""
+    },
+    {
+      "id" : "inverseVariance@definition",
+      "source" : "Used for inverse variance method of meta-analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "petoMethod",
+      "source" : "Peto method",
+      "target" : ""
+    },
+    {
+      "id" : "petoMethod@definition",
+      "source" : "Used for Peto method of meta-analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "hartungKnapp",
+      "source" : "Hartung-Knapp adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "hartungKnapp@definition",
+      "source" : "Hartung-Knapp/Hartung-Knapp-Sidik-Jonkman adjustment used in meta-analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "modifiedHartungKnapp",
+      "source" : "Modified Hartung-Knapp adjustment",
+      "target" : ""
+    },
+    {
+      "id" : "modifiedHartungKnapp@definition",
+      "source" : "Modified Hartung-Knapp/Hartung-Knapp-Sidik-Jonkman adjustment used in meta-analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "effectsFixed",
+      "source" : "Fixed-effects",
+      "target" : ""
+    },
+    {
+      "id" : "effectsFixed@definition",
+      "source" : "From a fixed-effects analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "effectsRandom",
+      "source" : "Random-effects",
+      "target" : ""
+    },
+    {
+      "id" : "effectsRandom@definition",
+      "source" : "From a random-effects analysis, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "chiSquareTestHomogeneity",
+      "source" : "Chi-square test for homogeneity",
+      "target" : ""
+    },
+    {
+      "id" : "chiSquareTestHomogeneity@definition",
+      "source" : "Used for Chi-square test for homogeneity, may be paired with \"value\" to express degrees of freedom",
+      "target" : ""
+    },
+    {
+      "id" : "dersimonianLairdMethod",
+      "source" : "Dersimonian-Laird method",
+      "target" : ""
+    },
+    {
+      "id" : "dersimonianLairdMethod@definition",
+      "source" : "Used for Dersimonian-Laird method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "pauleMandelMethod",
+      "source" : "Paule-Mandel method",
+      "target" : ""
+    },
+    {
+      "id" : "pauleMandelMethod@definition",
+      "source" : "Used for Paule-Mandel method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "restrictedLikelihood",
+      "source" : "Restricted Maximum Likelihood method",
+      "target" : ""
+    },
+    {
+      "id" : "restrictedLikelihood@definition",
+      "source" : "Used for Restricted Maximum Likelihood method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "maximumLikelihood",
+      "source" : "Maximum Likelihood method",
+      "target" : ""
+    },
+    {
+      "id" : "maximumLikelihood@definition",
+      "source" : "Used for Maximum Likelihood method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "empiricalBayes",
+      "source" : "Empirical Bayes method",
+      "target" : ""
+    },
+    {
+      "id" : "empiricalBayes@definition",
+      "source" : "Used for Empirical Bayes method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "hunterSchmidt",
+      "source" : "Hunter-Schmidt method",
+      "target" : ""
+    },
+    {
+      "id" : "hunterSchmidt@definition",
+      "source" : "Used for Hunter-Schmidt method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "sidikJonkman",
+      "source" : "Sidik-Jonkman method",
+      "target" : ""
+    },
+    {
+      "id" : "sidikJonkman@definition",
+      "source" : "Used for Sidik-Jonkman method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "hedgesMethod",
+      "source" : "Hedges method",
+      "target" : ""
+    },
+    {
+      "id" : "hedgesMethod@definition",
+      "source" : "Used for Hedges method of tau estimation, no additional elements needed",
+      "target" : ""
+    },
+    {
+      "id" : "tauDersimonianLaird",
+      "source" : "Dersimonian-Laird method",
+      "target" : ""
+    },
+    {
+      "id" : "tauDersimonianLaird@definition",
+      "source" : "Dersimonian-Laird method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauPauleMandel",
+      "source" : "Paule-Mandel method",
+      "target" : ""
+    },
+    {
+      "id" : "tauPauleMandel@definition",
+      "source" : "Paule-Mandel method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauRestrictedMaximumLikelihood",
+      "source" : "Restricted Maximum Likelihood method",
+      "target" : ""
+    },
+    {
+      "id" : "tauRestrictedMaximumLikelihood@definition",
+      "source" : "Restricted Maximum Likelihood method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauMaximumLikelihood",
+      "source" : "Maximum Likelihood method",
+      "target" : ""
+    },
+    {
+      "id" : "tauMaximumLikelihood@definition",
+      "source" : "Maximum Likelihood method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauEmpiricalBayes",
+      "source" : "Empirical Bayes method",
+      "target" : ""
+    },
+    {
+      "id" : "tauEmpiricalBayes@definition",
+      "source" : "Empirical Bayes method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauHunterSchmidt",
+      "source" : "Hunter-Schmidt method",
+      "target" : ""
+    },
+    {
+      "id" : "tauHunterSchmidt@definition",
+      "source" : "Hunter-Schmidt method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauSidikJonkman",
+      "source" : "Sidik-Jonkman method",
+      "target" : ""
+    },
+    {
+      "id" : "tauSidikJonkman@definition",
+      "source" : "Sidik-Jonkman method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "tauHedges",
+      "source" : "Hedges method",
+      "target" : ""
+    },
+    {
+      "id" : "tauHedges@definition",
+      "source" : "Hedges method for tau squared",
+      "target" : ""
+    },
+    {
+      "id" : "poolMantelHaenzsel",
+      "source" : "Mantel-Haenszel method",
+      "target" : ""
+    },
+    {
+      "id" : "poolMantelHaenzsel@definition",
+      "source" : "Mantel-Haenszel method for pooling in meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "poolInverseVariance",
+      "source" : "Inverse variance method",
+      "target" : ""
+    },
+    {
+      "id" : "poolInverseVariance@definition",
+      "source" : "Inverse variance method for pooling in meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "poolPeto",
+      "source" : "Peto method",
+      "target" : ""
+    },
+    {
+      "id" : "poolPeto@definition",
+      "source" : "Peto method for pooling in meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "poolGeneralizedLinearMixedModel",
+      "source" : "Generalized linear mixed model (GLMM)",
+      "target" : ""
+    },
+    {
+      "id" : "poolGeneralizedLinearMixedModel@definition",
+      "source" : "Generalized linear mixed model (GLMM) method for pooling in meta-analysis",
+      "target" : ""
+    }]
+  }]
+}

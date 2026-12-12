@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-v3-LocalRemoteControlState",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "L",
+      "source" : "Local",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "An equipment can either work autonomously ('Local' control state).",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Remote",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "An equipment can be controlled by another system, e.g., LAS computer ('Remote' control state).",
+      "target" : ""
+    }]
+  }]
+}

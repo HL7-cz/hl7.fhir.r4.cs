@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-evidence-variable-constraint" original="Resource CodeSystem-evidence-variable-constraint" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="alphanumeric-only">
+        <source>Alphanumeric Characters Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="alphanumeric-only@definition">
+        <source>String values that are restricted to only numbers and letters [A-Za-z0-9].</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="alphanumeric-space-only">
+        <source>Alphanumeric and Space Characters Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="alphanumeric-space-only@definition">
+        <source>String values that are restricted to only numbers, letters, and spaces [A-Za-z0-9\s].</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="range-zero-to-one">
+        <source>Range Zero to One</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="range-zero-to-one@definition">
+        <source>Numeric value between 0 and 1, inclusive.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-evidence-variable-constraint" resname="!!alphanumeric-space-only@definition">
+        <source>String values that are restricted to only numbers, letters, and spaces [A-Za-z0-9\\s].</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

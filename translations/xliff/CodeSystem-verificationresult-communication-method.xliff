@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-verificationresult-communication-method" original="Resource CodeSystem-verificationresult-communication-method" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="manual">
+        <source>Manual</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="manual@definition">
+        <source>The information is submitted/retrieved manually (e.g. by phone, fax, paper-based)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="portal">
+        <source>Portal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="portal@definition">
+        <source>The information is submitted/retrieved via a portal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="pull">
+        <source>Pull</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="pull@definition">
+        <source>The information is retrieved (i.e. pulled) from a source (e.g. over an API)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="push">
+        <source>Push</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-verificationresult-communication-method" resname="push@definition">
+        <source>The information is sent (i.e. pushed) from a source (e.g. over an API, asynchronously, secure messaging)</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

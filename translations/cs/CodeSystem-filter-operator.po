@@ -1,0 +1,113 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: =
+msgctxt "="
+msgid "Equals"
+msgstr ""
+
+#: =@definition
+msgctxt "=@definition"
+msgid "The specified property of the code equals the provided value."
+msgstr ""
+
+#: is-a
+msgctxt "is-a"
+msgid "Is A (by subsumption)"
+msgstr ""
+
+#: is-a@definition
+msgctxt "is-a@definition"
+msgid "Includes all concept ids that have a transitive is-a relationship with the concept Id provided as the value, including the provided concept itself (include descendant codes and self)."
+msgstr ""
+
+#: is-a@codesystem-concept-comments
+msgctxt "is-a@codesystem-concept-comments"
+msgid "The definition of is-a is that all the properties of the value are true for the specified property of the code, which means that a code has an is-a relationship with itself. To exclude the root code, use descendent-of"
+msgstr ""
+
+#: descendent-of
+msgctxt "descendent-of"
+msgid "Descendent Of (by subsumption)"
+msgstr ""
+
+#: descendent-of@definition
+msgctxt "descendent-of@definition"
+msgid "Includes all concept ids that have a transitive is-a relationship with the concept Id provided as the value, excluding the provided concept itself i.e. include descendant codes only)."
+msgstr ""
+
+#: descendent-of@codesystem-concept-comments
+msgctxt "descendent-of@codesystem-concept-comments"
+msgid "The definition of is-a is that all the properties of the value are true for the specified property of the code. \n\nSpelling note: \"descendant\" is a more correct spelling, but the spelling \"descendent\" is maintained in the code for backwards compatibility reasons"
+msgstr ""
+
+#: is-not-a
+msgctxt "is-not-a"
+msgid "Not (Is A) (by subsumption)"
+msgstr ""
+
+#: is-not-a@definition
+msgctxt "is-not-a@definition"
+msgid "The specified property of the code does not have an is-a relationship with the provided value."
+msgstr ""
+
+#: regex
+msgctxt "regex"
+msgid "Regular Expression"
+msgstr ""
+
+#: regex@definition
+msgctxt "regex@definition"
+msgid "The specified property of the code  matches the regex specified in the provided value."
+msgstr ""
+
+#: in
+msgctxt "in"
+msgid "In Set"
+msgstr ""
+
+#: in@definition
+msgctxt "in@definition"
+msgid "The specified property of the code is in the set of codes or concepts specified in the provided value (comma separated list)."
+msgstr ""
+
+#: not-in
+msgctxt "not-in"
+msgid "Not in Set"
+msgstr ""
+
+#: not-in@definition
+msgctxt "not-in@definition"
+msgid "The specified property of the code is not in the set of codes or concepts specified in the provided value (comma separated list)."
+msgstr ""
+
+#: generalizes
+msgctxt "generalizes"
+msgid "Generalizes (by Subsumption)"
+msgstr ""
+
+#: generalizes@definition
+msgctxt "generalizes@definition"
+msgid "Includes all concept ids that have a transitive is-a relationship from the concept Id provided as the value, including the provided concept itself (i.e. include ancestor codes and self)."
+msgstr ""
+
+#: generalizes@codesystem-concept-comments
+msgctxt "generalizes@codesystem-concept-comments"
+msgid "The definition of is-a is that all the properties of the value are true for the specified property of the code, which means that a code has an is-a relationship with itself. To exclude the root code, add it explicitly to as an exclude"
+msgstr ""
+
+#: exists
+msgctxt "exists"
+msgid "Exists"
+msgstr ""
+
+#: exists@definition
+msgctxt "exists@definition"
+msgid "The specified property of the code has at least one value (if the specified value is true; if the specified value is false, then matches when the specified property of the code has no values)."
+msgstr ""

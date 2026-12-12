@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-knowledge-resource-types",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ActivityDefinition",
+      "source" : "ActivityDefinition",
+      "target" : ""
+    },
+    {
+      "id" : "ActivityDefinition@definition",
+      "source" : "The definition of a specific activity to be taken, independent of any particular patient or context.",
+      "target" : ""
+    },
+    {
+      "id" : "CodeSystem",
+      "source" : "CodeSystem",
+      "target" : ""
+    },
+    {
+      "id" : "CodeSystem@definition",
+      "source" : "A set of codes drawn from one or more code systems.",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptMap",
+      "source" : "ConceptMap",
+      "target" : ""
+    },
+    {
+      "id" : "ConceptMap@definition",
+      "source" : "A map from one set of concepts to one or more other concepts.",
+      "target" : ""
+    },
+    {
+      "id" : "Library",
+      "source" : "Library",
+      "target" : ""
+    },
+    {
+      "id" : "Library@definition",
+      "source" : "Represents a library of quality improvement components.",
+      "target" : ""
+    },
+    {
+      "id" : "Measure",
+      "source" : "Measure",
+      "target" : ""
+    },
+    {
+      "id" : "Measure@definition",
+      "source" : "A quality measure definition.",
+      "target" : ""
+    },
+    {
+      "id" : "PlanDefinition",
+      "source" : "PlanDefinition",
+      "target" : ""
+    },
+    {
+      "id" : "PlanDefinition@definition",
+      "source" : "The definition of a plan for a series of actions, independent of any specific patient or context.",
+      "target" : ""
+    },
+    {
+      "id" : "StructureDefinition",
+      "source" : "StructureDefinition",
+      "target" : ""
+    },
+    {
+      "id" : "StructureDefinition@definition",
+      "source" : "Structural Definition.",
+      "target" : ""
+    },
+    {
+      "id" : "StructureMap",
+      "source" : "StructureMap",
+      "target" : ""
+    },
+    {
+      "id" : "StructureMap@definition",
+      "source" : "A Map of relationships between 2 structures that can be used to transform data.",
+      "target" : ""
+    },
+    {
+      "id" : "ValueSet",
+      "source" : "ValueSet",
+      "target" : ""
+    },
+    {
+      "id" : "ValueSet@definition",
+      "source" : "A set of codes drawn from one or more code systems.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,103 @@
+{
+  "id" : "CodeSystem-v2-0725",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "APT",
+      "source" : "Appointment",
+      "target" : ""
+    },
+    {
+      "id" : "APT@codesystem-concept-comments",
+      "source" : "Planned act for specific time and place",
+      "target" : ""
+    },
+    {
+      "id" : "ARQ",
+      "source" : "Appointment Request",
+      "target" : ""
+    },
+    {
+      "id" : "ARQ@codesystem-concept-comments",
+      "source" : "Request for Booking of an Appointment",
+      "target" : ""
+    },
+    {
+      "id" : "EVN",
+      "source" : "Event",
+      "target" : ""
+    },
+    {
+      "id" : "EVN@codesystem-concept-comments",
+      "source" : "Service actually happens or happened or is ongoing.",
+      "target" : ""
+    },
+    {
+      "id" : "EVN.CRT",
+      "source" : "Event Criterion",
+      "target" : ""
+    },
+    {
+      "id" : "EVN.CRT@codesystem-concept-comments",
+      "original" : "Criterion applying to Events for another Service to be applied. \\r\\nThis is an Act Mood Predicate.\\r\\nSimilar uses of above moods may be defined.\\r\\nE.g. Use in Care Plans,",
+      "source" : "Criterion applying to Events for another Service to be applied. \r\nThis is an Act Mood Predicate.\r\nSimilar uses of above moods may be defined.\r\nE.g. Use in Care Plans,",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXP",
+      "source" : "Expectation",
+      "target" : ""
+    },
+    {
+      "id" : "EXP@codesystem-concept-comments",
+      "source" : "Expecting that something will occur independently of  deliberate intent. E.g. expect a patient will discard medications.",
+      "target" : ""
+    },
+    {
+      "id" : "INT",
+      "source" : "Intent",
+      "target" : ""
+    },
+    {
+      "id" : "INT@codesystem-concept-comments",
+      "source" : "Plan to perform a service",
+      "target" : ""
+    },
+    {
+      "id" : "PRMS",
+      "source" : "Promise",
+      "target" : ""
+    },
+    {
+      "id" : "PRMS@codesystem-concept-comments",
+      "source" : "An intent to perform a service",
+      "target" : ""
+    },
+    {
+      "id" : "PRP",
+      "source" : "Proposal",
+      "target" : ""
+    },
+    {
+      "id" : "PRP@codesystem-concept-comments",
+      "source" : "Non-mandated intent to perform an act",
+      "target" : ""
+    },
+    {
+      "id" : "RQO",
+      "source" : "Request-Order",
+      "target" : ""
+    },
+    {
+      "id" : "RQO@codesystem-concept-comments",
+      "source" : "Request or Order for a service",
+      "target" : ""
+    },
+    {
+      "id" : "!!EVN.CRT@codesystem-concept-comments",
+      "source" : "Criterion applying to Events for another Service to be applied. \\r\\nThis is an Act Mood Predicate.\\r\\nSimilar uses of above moods may be defined.\\r\\nE.g. Use in Care Plans,",
+      "target" : ""
+    }]
+  }]
+}

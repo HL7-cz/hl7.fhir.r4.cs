@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-certainty-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Overall",
+      "source" : "Overall certainty",
+      "target" : ""
+    },
+    {
+      "id" : "Overall@definition",
+      "source" : "Overall certainty of evidence (quality of evidence).",
+      "target" : ""
+    },
+    {
+      "id" : "RiskOfBias",
+      "source" : "Risk of bias",
+      "target" : ""
+    },
+    {
+      "id" : "RiskOfBias@definition",
+      "source" : "methodologic concerns reducing internal validity.",
+      "target" : ""
+    },
+    {
+      "id" : "Inconsistency",
+      "source" : "Inconsistency",
+      "target" : ""
+    },
+    {
+      "id" : "Inconsistency@definition",
+      "source" : "concerns that findings are not similar enough to support certainty.",
+      "target" : ""
+    },
+    {
+      "id" : "Indirectness",
+      "source" : "Indirectness",
+      "target" : ""
+    },
+    {
+      "id" : "Indirectness@definition",
+      "source" : "concerns reducing external validity.",
+      "target" : ""
+    },
+    {
+      "id" : "Imprecision",
+      "source" : "Imprecision",
+      "target" : ""
+    },
+    {
+      "id" : "Imprecision@definition",
+      "source" : "fuzzy or wide variability.",
+      "target" : ""
+    },
+    {
+      "id" : "PublicationBias",
+      "source" : "Publication bias",
+      "target" : ""
+    },
+    {
+      "id" : "PublicationBias@definition",
+      "source" : "likelihood that what is published misrepresents what is available to publish.",
+      "target" : ""
+    },
+    {
+      "id" : "DoseResponseGradient",
+      "source" : "Dose response gradient",
+      "target" : ""
+    },
+    {
+      "id" : "DoseResponseGradient@definition",
+      "source" : "higher certainty due to dose response relationship.",
+      "target" : ""
+    },
+    {
+      "id" : "PlausibleConfounding",
+      "source" : "Plausible confounding",
+      "target" : ""
+    },
+    {
+      "id" : "PlausibleConfounding@definition",
+      "source" : "higher certainty due to risk of bias in opposite direction.",
+      "target" : ""
+    },
+    {
+      "id" : "LargeEffect",
+      "source" : "Large effect",
+      "target" : ""
+    },
+    {
+      "id" : "LargeEffect@definition",
+      "source" : "higher certainty due to large effect size.",
+      "target" : ""
+    }]
+  }]
+}

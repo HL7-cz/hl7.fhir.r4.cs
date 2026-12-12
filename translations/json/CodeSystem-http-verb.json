@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-http-verb",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "GET",
+      "source" : "GET",
+      "target" : ""
+    },
+    {
+      "id" : "GET@definition",
+      "source" : "HTTP GET Command.",
+      "target" : ""
+    },
+    {
+      "id" : "HEAD",
+      "source" : "HEAD",
+      "target" : ""
+    },
+    {
+      "id" : "HEAD@definition",
+      "source" : "HTTP HEAD Command.",
+      "target" : ""
+    },
+    {
+      "id" : "POST",
+      "source" : "POST",
+      "target" : ""
+    },
+    {
+      "id" : "POST@definition",
+      "source" : "HTTP POST Command.",
+      "target" : ""
+    },
+    {
+      "id" : "PUT",
+      "source" : "PUT",
+      "target" : ""
+    },
+    {
+      "id" : "PUT@definition",
+      "source" : "HTTP PUT Command.",
+      "target" : ""
+    },
+    {
+      "id" : "DELETE",
+      "source" : "DELETE",
+      "target" : ""
+    },
+    {
+      "id" : "DELETE@definition",
+      "source" : "HTTP DELETE Command.",
+      "target" : ""
+    },
+    {
+      "id" : "PATCH",
+      "source" : "PATCH",
+      "target" : ""
+    },
+    {
+      "id" : "PATCH@definition",
+      "source" : "HTTP PATCH Command.",
+      "target" : ""
+    }]
+  }]
+}

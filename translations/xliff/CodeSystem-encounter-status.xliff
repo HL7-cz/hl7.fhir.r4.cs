@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-encounter-status" original="Resource CodeSystem-encounter-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-status" resname="planned">
+        <source>Planned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="planned@definition">
+        <source>The Encounter has not yet started.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="arrived">
+        <source>Arrived</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="arrived@definition">
+        <source>The Patient is present for the encounter, however is not currently meeting with a practitioner.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="triaged">
+        <source>Triaged</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="triaged@definition">
+        <source>The patient has been assessed for the priority of their treatment based on the severity of their condition.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="in-progress@definition">
+        <source>The Encounter has begun and the patient is present / the practitioner and the patient are meeting.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="onleave">
+        <source>On Leave</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="onleave@definition">
+        <source>The Encounter has begun, but the patient is temporarily on leave.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="finished">
+        <source>Finished</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="finished@definition">
+        <source>The Encounter has ended.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="cancelled@definition">
+        <source>The Encounter has ended before it has begun.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="unknown">
+        <source>Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="unknown@definition">
+        <source>The encounter status is unknown. Note that &quot;unknown&quot; is a value of last resort and every attempt should be made to provide a meaningful value other than &quot;unknown&quot;.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-measure-aggregate-method",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "sum",
+      "source" : "Sum",
+      "target" : ""
+    },
+    {
+      "id" : "sum@definition",
+      "source" : "The measure score is determined by adding together the observations derived from      the measure population.",
+      "target" : ""
+    },
+    {
+      "id" : "average",
+      "source" : "Average",
+      "target" : ""
+    },
+    {
+      "id" : "average@definition",
+      "source" : "The measure score is determined by taking the average of the observations derived      from the measure population.",
+      "target" : ""
+    },
+    {
+      "id" : "median",
+      "source" : "Median",
+      "target" : ""
+    },
+    {
+      "id" : "median@definition",
+      "source" : "The measure score is determined by taking the median of the observations derived      from the measure population.",
+      "target" : ""
+    },
+    {
+      "id" : "minimum",
+      "source" : "Minimum",
+      "target" : ""
+    },
+    {
+      "id" : "minimum@definition",
+      "source" : "The measure score is determined by taking the minimum of the observations derived      from the measure population.",
+      "target" : ""
+    },
+    {
+      "id" : "maximum",
+      "source" : "Maximum",
+      "target" : ""
+    },
+    {
+      "id" : "maximum@definition",
+      "source" : "The measure score is determined by taking the maximum of the observations derived      from the measure population.",
+      "target" : ""
+    },
+    {
+      "id" : "count",
+      "source" : "Count",
+      "target" : ""
+    },
+    {
+      "id" : "count@definition",
+      "source" : "The measure score is determined as the number of observations derived from the      measure population.",
+      "target" : ""
+    }]
+  }]
+}

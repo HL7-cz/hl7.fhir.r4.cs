@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-type-derivation-rule",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "specialization",
+      "source" : "Specialization",
+      "target" : ""
+    },
+    {
+      "id" : "specialization@definition",
+      "source" : "This definition defines a new type that adds additional elements to the base type.",
+      "target" : ""
+    },
+    {
+      "id" : "constraint",
+      "source" : "Constraint",
+      "target" : ""
+    },
+    {
+      "id" : "constraint@definition",
+      "source" : "This definition adds additional rules to an existing concrete type.",
+      "target" : ""
+    }]
+  }]
+}

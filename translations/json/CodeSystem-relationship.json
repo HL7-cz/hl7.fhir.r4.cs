@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-relationship",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "1",
+      "source" : "Self",
+      "target" : ""
+    },
+    {
+      "id" : "1@definition",
+      "source" : "The patient is the subscriber (policy holder)",
+      "target" : ""
+    },
+    {
+      "id" : "2",
+      "source" : "Spouse",
+      "target" : ""
+    },
+    {
+      "id" : "2@definition",
+      "source" : "The patient is the spouse or equivalent of the subscriber (policy holder)",
+      "target" : ""
+    },
+    {
+      "id" : "3",
+      "source" : "Child",
+      "target" : ""
+    },
+    {
+      "id" : "3@definition",
+      "source" : "The patient is the child of the subscriber (policy holder)",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "Common Law Spouse",
+      "target" : ""
+    },
+    {
+      "id" : "4@definition",
+      "source" : "The patient is the common law spouse of the subscriber (policy holder)",
+      "target" : ""
+    },
+    {
+      "id" : "5",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "5@definition",
+      "source" : "The patient has some other relationship, such as parent, to the subscriber (policy holder)",
+      "target" : ""
+    }]
+  }]
+}

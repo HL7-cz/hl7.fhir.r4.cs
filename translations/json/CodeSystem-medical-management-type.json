@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-medical-management-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "concurrent-review",
+      "source" : "Concurrent Review",
+      "target" : ""
+    },
+    {
+      "id" : "concurrent-review@definition",
+      "source" : "Review of medical necessity while the patient is actively receiving treatment.",
+      "target" : ""
+    },
+    {
+      "id" : "prior-auth",
+      "source" : "Prior Authorization",
+      "target" : ""
+    },
+    {
+      "id" : "prior-auth@definition",
+      "source" : "Review of medical necessity prior to receiving treatment.",
+      "target" : ""
+    },
+    {
+      "id" : "step-therapy",
+      "source" : "Step Therapy (Fail First)",
+      "target" : ""
+    },
+    {
+      "id" : "step-therapy@definition",
+      "source" : "Requirement that lower cost or preferred treatments be tried, or perhaps contra-indicated, before alternatives are utilized. This policy is sometimes referred to as 'fail first'.",
+      "target" : ""
+    }]
+  }]
+}

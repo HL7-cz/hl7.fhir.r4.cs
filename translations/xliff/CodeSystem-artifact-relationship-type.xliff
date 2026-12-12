@@ -1,0 +1,320 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-artifact-relationship-type" original="Resource CodeSystem-artifact-relationship-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="documentation">
+        <source>Documentation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="documentation@definition">
+        <source>Additional documentation for the knowledge resource. This would include additional      instructions on usage as well as additional information on clinical context or      appropriateness.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="justification">
+        <source>Justification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="justification@definition">
+        <source>The target artifact is a summary of the justification for the knowledge resource      including supporting evidence, relevant guidelines, or other clinically important      information. This information is intended to provide a way to make the justification      for the knowledge resource available to the consumer of interventions or results      produced by the knowledge resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="citation">
+        <source>Citation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="citation@definition">
+        <source>Bibliographic citation for papers, references, or other relevant material for the      knowledge resource. This is intended to allow for citation of related material,      but that was not necessarily specifically prepared in connection with this knowledge      resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="predecessor">
+        <source>Predecessor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="predecessor@definition">
+        <source>The previous version of the knowledge artifact, used to establish an ordering of      versions of an artifact, independent of the status of each version.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="successor">
+        <source>Successor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="successor@definition">
+        <source>The subsequent version of the knowledge artfact, used to establish an ordering      of versions of an artifact, independent of the status of each version.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="derived-from">
+        <source>Derived From</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="derived-from@definition">
+        <source>This artifact is derived from the target artifact. This is intended to capture      the relationship in which a particular knowledge resource is based on the content      of another artifact, but is modified to capture either a different set of overall      requirements, or a more specific set of requirements such as those involved in      a particular institution or clinical setting. The artifact may be derived from      one or more target artifacts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="depends-on">
+        <source>Depends On</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="depends-on@definition">
+        <source>This artifact depends on the target artifact. There is a requirement to use the      target artifact in the creation or interpretation of this artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="composed-of">
+        <source>Composed Of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="composed-of@definition">
+        <source>This artifact incorposrates the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="part-of">
+        <source>Part Of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="part-of@definition">
+        <source>This artifact is a part of the target artifact. The target artifact is composed      of this artifact (and possibly other artifacts).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="amends">
+        <source>Amends</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="amends@definition">
+        <source>This artifact amends or changes the target artifact. This artifact adds additional      information that is functionally expected to replace information in the target      artifact. This artifact replaces a part but not all of the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="amended-with">
+        <source>Amended With</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="amended-with@definition">
+        <source>This artifact is amended with or changed by the target artifact. There is information      in this artifact that should be functionally replaced with information in the target      artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="appends">
+        <source>Appends</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="appends@definition">
+        <source>This artifact adds additional information to the target artifact. The additional      information does not replace or change information in the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="appended-with">
+        <source>Appended With</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="appended-with@definition">
+        <source>This artifact has additional information in the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="cites">
+        <source>Cites</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="cites@definition">
+        <source>This artifact cites the target artifact. This may be a bibliographic citation for      papers, references, or other relevant material for the knowledge resource. This      is intended to allow for citation of related material, but that was not necessarily      specifically prepared in connection with this knowledge resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="cited-by">
+        <source>Cited By</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="cited-by@definition">
+        <source>This artifact is cited by the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="comments-on">
+        <source>Is Comment On</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="comments-on@definition">
+        <source>This artifact contains comments about the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="comment-in">
+        <source>Has Comment In</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="comment-in@definition">
+        <source>This artifact has comments about it in the target artifact.  The type of comments      may be expressed in the targetClassifier element such as reply, review, editorial,      feedback, solicited, unsolicited, structured, unstructured.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="contains">
+        <source>Contains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="contains@definition">
+        <source>This artifact is a container in which the target artifact is contained. A container      is a data structure whose instances are collections of other objects. (A database      contains the dataset.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="contained-in">
+        <source>Contained In</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="contained-in@definition">
+        <source>This artifact is contained in the target artifact. The target artifact is a data      structure whose instances are collections of other objects.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="corrects">
+        <source>Corrects</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="corrects@definition">
+        <source>This artifact identifies errors and replacement content for the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="correction-in">
+        <source>Correction In</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="correction-in@definition">
+        <source>This artifact has corrections to it in the target artifact. The target artifact      identifies errors and replacement content for this artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="replaces">
+        <source>Replaces</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="replaces@definition">
+        <source>This artifact replaces or supersedes the target artifact. The target artifact may      be considered deprecated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="replaced-with">
+        <source>Replaced With</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="replaced-with@definition">
+        <source>This artifact is replaced with or superseded by the target artifact. This artifact      may be considered deprecated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="retracts">
+        <source>Retracts</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="retracts@definition">
+        <source>This artifact retracts the target artifact. The content that was published in the      target artifact should be considered removed from publication and should no longer      be considered part of the public record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="retracted-by">
+        <source>Retracted By</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="retracted-by@definition">
+        <source>This artifact is retracted by the target artifact. The content that was published      in this artifact should be considered removed from publication and should no longer      be considered part of the public record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="signs">
+        <source>Signs</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="signs@definition">
+        <source>This artifact is a signature of the target artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="similar-to">
+        <source>Similar To</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="similar-to@definition">
+        <source>This artifact has characteristics in common with the target artifact. This relationship      may be used in systems to “deduplicate” knowledge artifacts from different sources,      or in systems to show “similar items”.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="supports">
+        <source>Supports</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="supports@definition">
+        <source>This artifact provides documentation or other support for the target artifact. This could      include additional instructions on usage as well as additional information on clinical      context or appropriateness.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="supported-with">
+        <source>Supported With</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="supported-with@definition">
+        <source>The target artifact contains additional information related to the knowledge artifact. This may include an associated dataset or additional information that describes, explains, or instructs regarding the knowledge artifact content or its application.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="transforms">
+        <source>Transforms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="transforms@definition">
+        <source>This artifact was generated by transforming the target artifact (e.g., format or      language conversion). This is intended to capture the relationship in which a particular      knowledge resource is based on the content of another artifact, but changes are      only apparent in form and there is only one target artifact with the “transforms”      relationship type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="transformed-into">
+        <source>Transformed Into</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="transformed-into@definition">
+        <source>This artifact was transformed into the target artifact (e.g., by format or language      conversion).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="transformed-with">
+        <source>Transformed With</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="transformed-with@definition">
+        <source>This artifact was generated by transforming a related artifact (e.g., format or      language conversion), noted separately with the “transforms” relationship type.      This transformation used the target artifact to inform the transformation. The      target artifact may be a conversion script or translation guide.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="documents">
+        <source>Documents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="documents@definition">
+        <source>This artifact provides additional documentation for the target artifact. This could      include additional instructions on usage as well as additional information on clinical      context or appropriateness.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="specification-of">
+        <source>Specification Of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="specification-of@definition">
+        <source>The target artifact is a precise description of a concept in this artifact. This      may be used when the RelatedArtifact datatype is used in elements contained in      this artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="created-with">
+        <source>Created With</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="created-with@definition">
+        <source>This artifact was created with the target artifact. The target artifact is a tool      or support material used in the creation of the artifact, and not content that      the artifact was derived from.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="cite-as">
+        <source>Cite As</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="cite-as@definition">
+        <source>The related artifact is the citation for this artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="reprint">
+        <source>Reprint</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="reprint@definition">
+        <source>A copy of the artifact in a publication with a different artifact identifier.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="reprint-of">
+        <source>Reprint Of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="reprint-of@definition">
+        <source>The original version of record for which the current artifact is a copy.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="summarizes">
+        <source>Summarizes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-artifact-relationship-type" resname="summarizes@definition">
+        <source>This document summarizes the content from the (source) target document.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

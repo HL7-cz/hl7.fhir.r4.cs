@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-testscript-profile-destination-types" original="Resource CodeSystem-testscript-profile-destination-types" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-Server">
+        <source>FHIR Server</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-Server@definition">
+        <source>General FHIR server used to respond to operations sent from a FHIR client.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-SDC-FormManager">
+        <source>FHIR SDC FormManager</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-SDC-FormManager@definition">
+        <source>A FHIR server acting as a Structured Data Capture Form Manager.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-SDC-FormProcessor">
+        <source>FHIR SDC FormProcessor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-SDC-FormProcessor@definition">
+        <source>A FHIR server acting as a Structured Data Capture Form Processor.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-SDC-FormReceiver">
+        <source>FHIR SDC FormReceiver</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-testscript-profile-destination-types" resname="FHIR-SDC-FormReceiver@definition">
+        <source>A FHIR server acting as a Structured Data Capture Form Receiver.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: not-supported
+msgctxt "not-supported"
+msgid "Not Supported"
+msgstr ""
+
+#: not-supported@definition
+msgctxt "not-supported@definition"
+msgid "No support for conditional reads."
+msgstr ""
+
+#: modified-since
+msgctxt "modified-since"
+msgid "If-Modified-Since"
+msgstr ""
+
+#: modified-since@definition
+msgctxt "modified-since@definition"
+msgid "Conditional reads are supported, but only with the If-Modified-Since HTTP Header."
+msgstr ""
+
+#: not-match
+msgctxt "not-match"
+msgid "If-None-Match"
+msgstr ""
+
+#: not-match@definition
+msgctxt "not-match@definition"
+msgid "Conditional reads are supported, but only with the If-None-Match HTTP Header."
+msgstr ""
+
+#: full-support
+msgctxt "full-support"
+msgid "Full Support"
+msgstr ""
+
+#: full-support@definition
+msgctxt "full-support@definition"
+msgid "Conditional reads are supported, with both If-Modified-Since and If-None-Match HTTP Headers."
+msgstr ""

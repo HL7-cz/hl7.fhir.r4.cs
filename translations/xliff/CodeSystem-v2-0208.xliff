@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0208" original="Resource CodeSystem-v2-0208" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0208" resname="OK">
+        <source>Data found, no errors (this is the default)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="OK@definition">
+        <source>Data found, no errors (this is the default)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="NF">
+        <source>No data found, no errors</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="NF@definition">
+        <source>No data found, no errors</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="AE">
+        <source>Application error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="AE@definition">
+        <source>Application error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="AR">
+        <source>Application reject</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="AR@definition">
+        <source>Application reject</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="TM">
+        <source>Too much data found</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="TM@definition">
+        <source>The response would exceed the maximum length designated in RCP-2 of the query message.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="PD">
+        <source>Protected data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0208" resname="PD@definition">
+        <source>Data matching the query parameters was found but could not be shared with the querying system for reasons including local policy or legal restrictions.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

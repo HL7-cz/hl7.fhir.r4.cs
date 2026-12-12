@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-namingsystem-identifier-type" original="Resource CodeSystem-namingsystem-identifier-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="oid">
+        <source>OID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="oid@definition">
+        <source>An ISO object identifier; e.g. 1.2.3.4.5.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="uuid">
+        <source>UUID</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="uuid@definition">
+        <source>A universally unique identifier of the form a5afddf4-e880-459b-876e-e4591b0acc11.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="uri">
+        <source>URI</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="uri@definition">
+        <source>A uniform resource identifier (ideally a URL - uniform resource locator); e.g. http://unitsofmeasure.org.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-namingsystem-identifier-type" resname="other@definition">
+        <source>Some other type of unique identifier; e.g. HL7-assigned reserved string such as LN for LOINC.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

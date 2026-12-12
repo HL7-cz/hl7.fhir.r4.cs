@@ -1,0 +1,39 @@
+{
+  "id" : "CodeSystem-v3-ContentProcessingMode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "SEQL",
+      "source" : "Sequential",
+      "target" : ""
+    },
+    {
+      "id" : "SEQL@definition",
+      "original" : "Description:The content should be processed in a sequential fashion.",
+      "source" : "**Description:**The content should be processed in a sequential fashion.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UNOR",
+      "source" : "Unordered",
+      "target" : ""
+    },
+    {
+      "id" : "UNOR@definition",
+      "original" : "Description:The content may be processed in any order.",
+      "source" : "**Description:**The content may be processed in any order.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!SEQL@definition",
+      "source" : "Description:The content should be processed in a sequential fashion.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UNOR@definition",
+      "source" : "Description:The content may be processed in any order.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-AcknowledgementDetailType" original="Resource CodeSystem-v3-AcknowledgementDetailType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="E">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="E@definition">
+        <source>**Definition:**An issue which has prevented, or will prevent (unless a management is provided for the issue by the sender), the successful processing of an interaction. Response interactions which include an issue which is an Error are a 'rejection', indicating that the request was not successfully processed.
+
+**Example:**Unable to find specified patient.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="I">
+        <source>Information</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="I@definition">
+        <source>**Definition:** The message relates to an issue which has no bearing on the successful processing of the request. Information issues cannot be overridden by specifying a management.
+
+**Example:** A Patient's coverage will expire in 5 days.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="W">
+        <source>Warning</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="W@definition">
+        <source>**Definition:** The message relates to an issue which cannot prevent the successful processing of a request, but which could result in the processing not having the ideal or intended effect. Managing a warning issue is not required for successful processing, but will suppress the warning from being raised.
+
+**Example:**
+
+Unexpected additional repetitions of phone number have been ignored.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="ERR">
+        <source></source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="INFO">
+        <source></source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="WARN">
+        <source></source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="!!E@definition">
+        <source>Definition:An issue which has prevented, or will prevent (unless a management is provided for the issue by the sender), the successful processing of an interaction.  Response interactions which include an issue which is an Error are a 'rejection', indicating that the request was not successfully processed. \r\n\n                        \n                           Example:Unable to find specified patient.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="!!I@definition">
+        <source>Definition: The message relates to an issue which has no bearing on the successful processing of the request.  Information issues cannot be overridden by specifying a management.\r\n\n                        \n                           Example: A Patient's coverage will expire in 5 days.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementDetailType" resname="!!W@definition">
+        <source>Definition: The message relates to an issue which cannot prevent the successful processing of a request, but which could result in the processing not having the ideal or intended effect.  Managing a warning issue is not required for successful processing, but will suppress the warning from being raised. \r\n\n                        \n                           Example:\n                        \r\n\n                        Unexpected additional repetitions of phone number have been ignored.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

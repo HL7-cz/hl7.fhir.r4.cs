@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-conditional-delete-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "not-supported",
+      "source" : "Not Supported",
+      "target" : ""
+    },
+    {
+      "id" : "not-supported@definition",
+      "source" : "No support for conditional deletes.",
+      "target" : ""
+    },
+    {
+      "id" : "single",
+      "source" : "Single Deletes Supported",
+      "target" : ""
+    },
+    {
+      "id" : "single@definition",
+      "source" : "Conditional deletes are supported, but only single resources at a time.",
+      "target" : ""
+    },
+    {
+      "id" : "multiple",
+      "source" : "Multiple Deletes Supported",
+      "target" : ""
+    },
+    {
+      "id" : "multiple@definition",
+      "source" : "Conditional deletes are supported, and multiple resources can be deleted in a single interaction.",
+      "target" : ""
+    }]
+  }]
+}

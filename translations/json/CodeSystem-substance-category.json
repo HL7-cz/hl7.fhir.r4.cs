@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-substance-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "allergen",
+      "source" : "Allergen",
+      "target" : ""
+    },
+    {
+      "id" : "allergen@definition",
+      "source" : "A substance that causes an allergic reaction.",
+      "target" : ""
+    },
+    {
+      "id" : "biological",
+      "source" : "Biological Substance",
+      "target" : ""
+    },
+    {
+      "id" : "biological@definition",
+      "source" : "A substance that is produced by or extracted from a biological source.",
+      "target" : ""
+    },
+    {
+      "id" : "body",
+      "source" : "Body Substance",
+      "target" : ""
+    },
+    {
+      "id" : "body@definition",
+      "source" : "A substance that comes directly from a human or an animal (e.g. blood, urine, feces, tears, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "chemical",
+      "source" : "Chemical",
+      "target" : ""
+    },
+    {
+      "id" : "chemical@definition",
+      "source" : "Any organic or inorganic substance of a particular molecular identity, including -- (i) any combination of such substances occurring in whole or in part as a result of a chemical reaction or occurring in nature and (ii) any element or uncombined radical (http://www.epa.gov/opptintr/import-export/pubs/importguide.pdf).",
+      "target" : ""
+    },
+    {
+      "id" : "food",
+      "source" : "Dietary Substance",
+      "target" : ""
+    },
+    {
+      "id" : "food@definition",
+      "source" : "A food, dietary ingredient, or dietary supplement for human or animal.",
+      "target" : ""
+    },
+    {
+      "id" : "drug",
+      "source" : "Drug or Medicament",
+      "target" : ""
+    },
+    {
+      "id" : "drug@definition",
+      "source" : "A substance intended for use in the diagnosis, cure, mitigation, treatment, or prevention of disease in man or other animals (Federal Food Drug and Cosmetic Act).",
+      "target" : ""
+    },
+    {
+      "id" : "material",
+      "source" : "Material",
+      "target" : ""
+    },
+    {
+      "id" : "material@definition",
+      "source" : "A finished product which is not normally ingested, absorbed or injected (e.g. steel, iron, wood, plastic and paper).",
+      "target" : ""
+    }]
+  }]
+}

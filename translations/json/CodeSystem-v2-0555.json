@@ -1,0 +1,132 @@
+{
+  "id" : "CodeSystem-v2-0555",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "FS",
+      "source" : "Fee for Service",
+      "target" : ""
+    },
+    {
+      "id" : "FS@definition",
+      "source" : "Fee for Service",
+      "target" : null
+    },
+    {
+      "id" : "SS",
+      "source" : "By Session",
+      "target" : ""
+    },
+    {
+      "id" : "SS@definition",
+      "source" : "By Session",
+      "target" : null
+    },
+    {
+      "id" : "GP",
+      "source" : "Group",
+      "target" : ""
+    },
+    {
+      "id" : "GP@definition",
+      "source" : "Group",
+      "target" : null
+    },
+    {
+      "id" : "BK",
+      "source" : "Block",
+      "target" : ""
+    },
+    {
+      "id" : "BK@definition",
+      "source" : "Block",
+      "target" : null
+    },
+    {
+      "id" : "SL",
+      "source" : "Salary",
+      "target" : ""
+    },
+    {
+      "id" : "SL@definition",
+      "source" : "Salary",
+      "target" : null
+    },
+    {
+      "id" : "IN",
+      "source" : "Information Only",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "source" : "Information Only",
+      "target" : null
+    },
+    {
+      "id" : "NP",
+      "source" : "Non Patient",
+      "target" : ""
+    },
+    {
+      "id" : "NP@definition",
+      "source" : "Non Patient",
+      "target" : null
+    },
+    {
+      "id" : "FN",
+      "source" : "Final",
+      "target" : ""
+    },
+    {
+      "id" : "FN@definition",
+      "source" : "Final",
+      "target" : null
+    },
+    {
+      "id" : "PA",
+      "source" : "Partial",
+      "target" : ""
+    },
+    {
+      "id" : "PA@definition",
+      "source" : "Partial",
+      "target" : null
+    },
+    {
+      "id" : "SU",
+      "source" : "Supplemental",
+      "target" : ""
+    },
+    {
+      "id" : "SU@definition",
+      "source" : "Supplemental",
+      "target" : null
+    },
+    {
+      "id" : "!!FN@codesystem-concept-comments",
+      "source" : "Final Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "!!IN@codesystem-concept-comments",
+      "source" : "Payee information not required for this Invoice Type",
+      "target" : ""
+    },
+    {
+      "id" : "!!NP@codesystem-concept-comments",
+      "source" : "Invoice without a patient.  E.g. bulk invoicing for Pharmacy for a care facility.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PA@codesystem-concept-comments",
+      "source" : "Partial Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "!!SU@codesystem-concept-comments",
+      "source" : "Supplemental Invoice",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-history-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "partial",
+      "source" : "Partial",
+      "target" : ""
+    },
+    {
+      "id" : "partial@definition",
+      "source" : "Some health information is known and captured, but not complete - see notes for details.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "All available related health information is captured as of the date (and possibly time) when the family member history was taken.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This instance should not have been part of this patient's medical record.",
+      "target" : ""
+    },
+    {
+      "id" : "health-unknown",
+      "source" : "Health Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "health-unknown@definition",
+      "source" : "Health information for this family member is unavailable/unknown.",
+      "target" : ""
+    }]
+  }]
+}

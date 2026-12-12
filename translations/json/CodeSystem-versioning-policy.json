@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-versioning-policy",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "no-version",
+      "source" : "No VersionId Support",
+      "target" : ""
+    },
+    {
+      "id" : "no-version@definition",
+      "source" : "VersionId meta-property is not supported (server) or used (client).",
+      "target" : ""
+    },
+    {
+      "id" : "versioned",
+      "source" : "Versioned",
+      "target" : ""
+    },
+    {
+      "id" : "versioned@definition",
+      "source" : "VersionId meta-property is supported (server) or used (client).",
+      "target" : ""
+    },
+    {
+      "id" : "versioned-update",
+      "source" : "VersionId tracked fully",
+      "target" : ""
+    },
+    {
+      "id" : "versioned-update@definition",
+      "source" : "VersionId must be correct for updates (server) or will be specified (If-match header) for updates (client).",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-name-use",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "usual",
+      "source" : "Usual",
+      "target" : ""
+    },
+    {
+      "id" : "usual@definition",
+      "source" : "Known as/conventional/the one you normally use.",
+      "target" : ""
+    },
+    {
+      "id" : "official",
+      "source" : "Official",
+      "target" : ""
+    },
+    {
+      "id" : "official@definition",
+      "source" : "The formal name as registered in an official (government) registry, but which name might not be commonly used. May be called \"legal name\".",
+      "target" : ""
+    },
+    {
+      "id" : "temp",
+      "source" : "Temp",
+      "target" : ""
+    },
+    {
+      "id" : "temp@definition",
+      "source" : "A temporary name. Name.period can provide more detailed information. This may also be used for temporary names assigned at birth or in emergency situations.",
+      "target" : ""
+    },
+    {
+      "id" : "nickname",
+      "source" : "Nickname",
+      "target" : ""
+    },
+    {
+      "id" : "nickname@definition",
+      "source" : "A name that is used to address the person in an informal manner, but is not part of their formal or usual name.",
+      "target" : ""
+    },
+    {
+      "id" : "anonymous",
+      "source" : "Anonymous",
+      "target" : ""
+    },
+    {
+      "id" : "anonymous@definition",
+      "source" : "Anonymous assigned name, alias, or pseudonym (used to protect a person's identity for privacy reasons).",
+      "target" : ""
+    },
+    {
+      "id" : "old",
+      "source" : "Old",
+      "target" : ""
+    },
+    {
+      "id" : "old@definition",
+      "source" : "This name is no longer in use (or was never correct, but retained for records).",
+      "target" : ""
+    },
+    {
+      "id" : "maiden",
+      "source" : "Name changed for Marriage",
+      "target" : ""
+    },
+    {
+      "id" : "maiden@definition",
+      "source" : "A name used prior to changing name because of marriage. This name use is for use by applications that collect and store names that were used prior to a marriage. Marriage naming customs vary greatly around the world, and are constantly changing. This term is not gender specific. The use of this term does not imply any particular history for a person's name.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,128 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-HtmlLinkType" original="Resource CodeSystem-v3-HtmlLinkType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="alternate">
+        <source>alternate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="alternate@definition">
+        <source>Designates substitute versions for the document in which the link occurs. When used together with the lang attribute, it implies a translated version of the document. When used together with the media attribute, it implies a version designed for a different medium (or media).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="appendix">
+        <source>appendix</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="appendix@definition">
+        <source>Refers to a document serving as an appendix in a collection of documents.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="bookmark">
+        <source>bookmark</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="bookmark@definition">
+        <source>Refers to a bookmark. A bookmark is a link to a key entry point within an extended document. The title attribute may be used, for example, to label the bookmark. Note that several bookmarks may be defined in each document.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="chapter">
+        <source>chapter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="chapter@definition">
+        <source>Refers to a document serving as a chapter in a collection of documents.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="contents">
+        <source>contents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="contents@definition">
+        <source>Refers to a document serving as a table of contents. Some user agents also support the synonym ToC (from &quot;Table of Contents&quot;).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="copyright">
+        <source>copyright</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="copyright@definition">
+        <source>Refers to a copyright statement for the current document.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="glossary">
+        <source>glossary</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="glossary@definition">
+        <source>Refers to a document providing a glossary of terms that pertain to the current document.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="help">
+        <source>help</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="help@definition">
+        <source>Refers to a document offering help (more information, links to other sources of information, etc.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="index">
+        <source>index</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="index@definition">
+        <source>Refers to a document providing an index for the current document.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="next">
+        <source>next</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="next@definition">
+        <source>Refers to the next document in a linear sequence of documents. User agents may choose to preload the &quot;next&quot; document, to reduce the perceived load time.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="prev">
+        <source>prev</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="prev@definition">
+        <source>Refers to the previous document in an ordered series of documents. Some user agents also support the synonym &quot;Previous&quot;.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="section">
+        <source>section</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="section@definition">
+        <source>Refers to a document serving as a section in a collection of documents.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="start">
+        <source>start</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="start@definition">
+        <source>Refers to the first document in a collection of documents. This link type tells search engines which document is considered by the author to be the starting point of the collection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="stylesheet">
+        <source>stylesheet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="stylesheet@definition">
+        <source>Refers to an external style sheet. See the section on external style sheets for details. This is used together with the link type &quot;Alternate&quot; for user-selectable alternate style sheets.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="subsection">
+        <source>subsection</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-HtmlLinkType" resname="subsection@definition">
+        <source>Refers to a document serving as a subsection in a collection of documents.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

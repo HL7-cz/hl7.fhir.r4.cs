@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-specimen-status" original="Resource CodeSystem-specimen-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-specimen-status" resname="available">
+        <source>Available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="available@definition">
+        <source>The physical specimen is present and in good condition.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="unavailable">
+        <source>Unavailable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="unavailable@definition">
+        <source>There is no physical specimen because it is either lost, destroyed or consumed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="unsatisfactory">
+        <source>Unsatisfactory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="unsatisfactory@definition">
+        <source>The specimen cannot be used because of a quality issue such as a broken container, contamination, or too old.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-specimen-status" resname="entered-in-error@definition">
+        <source>The specimen was entered in error and therefore nullified.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

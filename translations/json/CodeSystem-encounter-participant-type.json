@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-encounter-participant-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "translator",
+      "source" : "Translator",
+      "target" : ""
+    },
+    {
+      "id" : "translator@definition",
+      "source" : "A translator who is facilitating communication with the patient during the encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "emergency",
+      "source" : "Emergency",
+      "target" : ""
+    },
+    {
+      "id" : "emergency@definition",
+      "source" : "A person to be contacted in case of an emergency during the encounter.",
+      "target" : ""
+    }]
+  }]
+}

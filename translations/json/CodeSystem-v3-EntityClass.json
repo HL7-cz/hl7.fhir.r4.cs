@@ -1,0 +1,289 @@
+{
+  "id" : "CodeSystem-v3-EntityClass",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ENT",
+      "source" : "entity",
+      "target" : ""
+    },
+    {
+      "id" : "ENT@definition",
+      "source" : "Corresponds to the Entity class",
+      "target" : ""
+    },
+    {
+      "id" : "HCE",
+      "source" : "health chart entity",
+      "target" : ""
+    },
+    {
+      "id" : "HCE@definition",
+      "source" : "A health chart included to serve as a document receiving entity in the management of medical records.",
+      "target" : ""
+    },
+    {
+      "id" : "LIV",
+      "source" : "living subject",
+      "target" : ""
+    },
+    {
+      "id" : "LIV@definition",
+      "source" : "Anything that essentially has the property of life, independent of current state (a dead human corpse is still essentially a living subject).",
+      "target" : ""
+    },
+    {
+      "id" : "NLIV",
+      "source" : "non-person living subject",
+      "target" : ""
+    },
+    {
+      "id" : "NLIV@definition",
+      "source" : "A subtype of living subject that includes all living things except the species Homo Sapiens.",
+      "target" : ""
+    },
+    {
+      "id" : "ANM",
+      "source" : "animal",
+      "target" : ""
+    },
+    {
+      "id" : "ANM@definition",
+      "source" : "A living subject from the animal kingdom.",
+      "target" : ""
+    },
+    {
+      "id" : "MIC",
+      "source" : "microorganism",
+      "target" : ""
+    },
+    {
+      "id" : "MIC@definition",
+      "source" : "All single celled living organisms including protozoa, bacteria, yeast, viruses, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "PLNT",
+      "source" : "plant",
+      "target" : ""
+    },
+    {
+      "id" : "PLNT@definition",
+      "source" : "A living subject from the order of plants.",
+      "target" : ""
+    },
+    {
+      "id" : "PSN",
+      "source" : "person",
+      "target" : ""
+    },
+    {
+      "id" : "PSN@definition",
+      "source" : "A living subject of the species homo sapiens.",
+      "target" : ""
+    },
+    {
+      "id" : "MAT",
+      "source" : "material",
+      "target" : ""
+    },
+    {
+      "id" : "MAT@definition",
+      "source" : "Any thing that has extension in space and mass, may be of living or non-living origin.",
+      "target" : ""
+    },
+    {
+      "id" : "CHEM",
+      "source" : "chemical substance",
+      "target" : ""
+    },
+    {
+      "id" : "CHEM@definition",
+      "source" : "A substance that is fully defined by an organic or inorganic chemical formula, includes mixtures of other chemical substances. Refine using, e.g., IUPAC codes.",
+      "target" : ""
+    },
+    {
+      "id" : "FOOD",
+      "source" : "food",
+      "target" : ""
+    },
+    {
+      "id" : "FOOD@definition",
+      "source" : "Naturally occurring, processed or manufactured entities that are primarily used as food for humans and animals.",
+      "target" : ""
+    },
+    {
+      "id" : "MMAT",
+      "source" : "manufactured material",
+      "target" : ""
+    },
+    {
+      "id" : "MMAT@definition",
+      "source" : "Corresponds to the ManufacturedMaterial class",
+      "target" : ""
+    },
+    {
+      "id" : "CONT",
+      "source" : "container",
+      "target" : ""
+    },
+    {
+      "id" : "CONT@definition",
+      "source" : "A container of other entities.",
+      "target" : ""
+    },
+    {
+      "id" : "HOLD",
+      "source" : "holder",
+      "target" : ""
+    },
+    {
+      "id" : "HOLD@definition",
+      "source" : "A type of container that can hold other containers or other holders.",
+      "target" : ""
+    },
+    {
+      "id" : "DEV",
+      "source" : "device",
+      "target" : ""
+    },
+    {
+      "id" : "DEV@definition",
+      "original" : "A subtype of ManufacturedMaterial used in an activity, without being substantially changed through that activity.  The kind of device is identified by the code attribute inherited from Entity.\\r\\n\\n                        \\n                           Usage: This includes durable (reusable) medical equipment as well as disposable equipment.",
+      "source" : "A subtype of ManufacturedMaterial used in an activity, without being substantially changed through that activity. The kind of device is identified by the code attribute inherited from Entity.\r\n\r\n*Usage:* This includes durable (reusable) medical equipment as well as disposable equipment.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CER",
+      "source" : "certificate representation",
+      "target" : ""
+    },
+    {
+      "id" : "CER@definition",
+      "source" : "A physical artifact that stores information about the granting of authorization.",
+      "target" : ""
+    },
+    {
+      "id" : "MODDV",
+      "source" : "imaging modality",
+      "target" : ""
+    },
+    {
+      "id" : "MODDV@definition",
+      "source" : "Class to contain unique attributes of diagnostic imaging equipment.",
+      "target" : ""
+    },
+    {
+      "id" : "ORG",
+      "source" : "organization",
+      "target" : ""
+    },
+    {
+      "id" : "ORG@definition",
+      "source" : "A social or legal structure formed by human beings.",
+      "target" : ""
+    },
+    {
+      "id" : "PUB",
+      "source" : "public institution",
+      "target" : ""
+    },
+    {
+      "id" : "PUB@definition",
+      "source" : "An agency of the people of a state often assuming some authority over a certain matter. Includes government, governmental agencies, associations.",
+      "target" : ""
+    },
+    {
+      "id" : "STATE",
+      "source" : "state",
+      "target" : ""
+    },
+    {
+      "id" : "STATE@definition",
+      "source" : "A politically organized body of people bonded by territory, culture, or ethnicity, having sovereignty (to a certain extent) granted by other states (enclosing or neighboring states). This includes countries (nations), provinces (e.g., one of the United States of America or a French departement), counties or municipalities. Refine using, e.g., ISO country codes, FIPS-PUB state codes, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "NAT",
+      "source" : "Nation",
+      "target" : ""
+    },
+    {
+      "id" : "NAT@definition",
+      "source" : "A politically organized body of people bonded by territory and known as a nation.",
+      "target" : ""
+    },
+    {
+      "id" : "PLC",
+      "source" : "place",
+      "target" : ""
+    },
+    {
+      "id" : "PLC@definition",
+      "source" : "A physical place or site with its containing structure. May be natural or man-made. The geographic position of a place may or may not be constant.",
+      "target" : ""
+    },
+    {
+      "id" : "CITY",
+      "source" : "city or town",
+      "target" : ""
+    },
+    {
+      "id" : "CITY@definition",
+      "source" : "The territory of a city, town or other municipality.",
+      "target" : ""
+    },
+    {
+      "id" : "COUNTRY",
+      "source" : "country",
+      "target" : ""
+    },
+    {
+      "id" : "COUNTRY@definition",
+      "source" : "The territory of a sovereign nation.",
+      "target" : ""
+    },
+    {
+      "id" : "COUNTY",
+      "source" : "county or parish",
+      "target" : ""
+    },
+    {
+      "id" : "COUNTY@definition",
+      "source" : "The territory of a county, parish or other division of a state or province.",
+      "target" : ""
+    },
+    {
+      "id" : "PROVINCE",
+      "source" : "state or province",
+      "target" : ""
+    },
+    {
+      "id" : "PROVINCE@definition",
+      "source" : "The territory of a state, province, department or other division of a sovereign country.",
+      "target" : ""
+    },
+    {
+      "id" : "RGRP",
+      "source" : "group",
+      "target" : ""
+    },
+    {
+      "id" : "RGRP@definition",
+      "original" : "A grouping of resources (personnel, material, or places) to be used for scheduling purposes.  May be a pool of like-type resources, a team, or combination of personnel, material and places.",
+      "source" : "A grouping of resources (personnel, material, or places) to be used for scheduling purposes. May be a pool of like-type resources, a team, or combination of personnel, material and places.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!DEV@definition",
+      "source" : "A subtype of ManufacturedMaterial used in an activity, without being substantially changed through that activity.  The kind of device is identified by the code attribute inherited from Entity.\\r\\n\\n                        \\n                           Usage: This includes durable (reusable) medical equipment as well as disposable equipment.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RGRP@definition",
+      "source" : "A grouping of resources (personnel, material, or places) to be used for scheduling purposes.  May be a pool of like-type resources, a team, or combination of personnel, material and places.",
+      "target" : ""
+    }]
+  }]
+}

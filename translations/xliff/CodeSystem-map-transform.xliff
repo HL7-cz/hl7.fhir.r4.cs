@@ -1,0 +1,144 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-map-transform" original="Resource CodeSystem-map-transform" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-map-transform" resname="create">
+        <source>create</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="create@definition">
+        <source>create(type : string) - type is passed through to the application on the standard API, and must be known by it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="copy">
+        <source>copy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="copy@definition">
+        <source>copy(source).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="truncate">
+        <source>truncate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="truncate@definition">
+        <source>truncate(source, length) - source must be stringy type.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="escape">
+        <source>escape</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="escape@definition">
+        <source>escape(source, fmt1, fmt2) - change source from one kind of escaping to another (plain, java, xml, json). note that this is for when the string itself is escaped.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="cast">
+        <source>cast</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="cast@definition">
+        <source>cast(source, type?) - case source from one type to another. target type can be left as implicit if there is one and only one target type known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="append">
+        <source>append</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="append@definition">
+        <source>append(source...) - source is element or string.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="translate">
+        <source>translate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="translate@definition">
+        <source>translate(source, uri_of_map) - use the translate operation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="reference">
+        <source>reference</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="reference@definition">
+        <source>reference(source : object) - return a string that references the provided tree properly.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="dateOp">
+        <source>dateOp</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="dateOp@definition">
+        <source>Perform a date operation. *Parameters to be documented*.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="uuid">
+        <source>uuid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="uuid@definition">
+        <source>Generate a random UUID (in lowercase). No Parameters.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="pointer">
+        <source>pointer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="pointer@definition">
+        <source>Return the appropriate string to put in a reference that refers to the resource provided as a parameter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="evaluate">
+        <source>evaluate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="evaluate@definition">
+        <source>Execute the supplied FHIRPath expression and use the value returned by that.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="cc">
+        <source>cc</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="cc@definition">
+        <source>Create a CodeableConcept. Parameters = (text) or (system. Code[, display]).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="c">
+        <source>c</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="c@definition">
+        <source>Create a Coding. Parameters = (system. Code[, display]).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="qty">
+        <source>qty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="qty@definition">
+        <source>Create a quantity. Parameters = (text) or (value, unit, [system, code]) where text is the natural representation e.g. [comparator]value[space]unit.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="id">
+        <source>id</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="id@definition">
+        <source>Create an identifier. Parameters = (system, value[, type]) where type is a code from the identifier type value set.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="cp">
+        <source>cp</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-map-transform" resname="cp@definition">
+        <source>Create a contact details. Parameters = (value) or (system, value). If no system is provided, the system should be inferred from the content of the value.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

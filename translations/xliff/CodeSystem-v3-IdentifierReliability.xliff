@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-IdentifierReliability" original="Resource CodeSystem-v3-IdentifierReliability" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="ISS">
+        <source>Issued by System</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="ISS@definition">
+        <source>**Description:** The identifier was issued by the system responsible for constructing the instance.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="UNV">
+        <source>Unverified by system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="UNV@definition">
+        <source>**Description:** The identifier was provided to the system that constructed the instance, but has not been verified. e.g. a Drivers license entered manually into a system by a user.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="VRF">
+        <source>Verified by system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="VRF@definition">
+        <source>**Description:** The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="VER">
+        <source>Verified by system</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="VER@definition">
+        <source>**Description:** The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="!!ISS@definition">
+        <source>Description: The identifier was issued by the system responsible for constructing the instance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="!!UNV@definition">
+        <source>Description: The identifier was provided to the system that constructed the instance, but has not been verified. e.g. a Drivers  license entered manually into a system by a user.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierReliability" resname="!!VRF@definition">
+        <source>Description: The identifier was not issued by the system responsible for constructing the instance, but the system that captured the id has verified the identifier with the issuing authority, or with another system that has verified the identifier.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

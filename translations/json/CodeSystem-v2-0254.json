@@ -1,0 +1,1372 @@
+{
+  "id" : "CodeSystem-v2-0254",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "CACT",
+      "source" : "Catalytic Activity",
+      "target" : ""
+    },
+    {
+      "id" : "CACT@definition",
+      "source" : "Catalytic Activity",
+      "target" : null
+    },
+    {
+      "id" : "CNC",
+      "source" : "Catalytic Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "CNC@definition",
+      "source" : "Catalytic Concentration",
+      "target" : null
+    },
+    {
+      "id" : "CCRTO",
+      "source" : "Catalytic Concentration Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "CCRTO@definition",
+      "source" : "Catalytic Concentration Ratio",
+      "target" : null
+    },
+    {
+      "id" : "CCNT",
+      "source" : "Catalytic Content",
+      "target" : ""
+    },
+    {
+      "id" : "CCNT@definition",
+      "source" : "Catalytic Content",
+      "target" : null
+    },
+    {
+      "id" : "CFR",
+      "source" : "Catalytic Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "CFR@definition",
+      "source" : "Catalytic Fraction",
+      "target" : null
+    },
+    {
+      "id" : "CRAT",
+      "source" : "Catalytic Rate",
+      "target" : ""
+    },
+    {
+      "id" : "CRAT@definition",
+      "source" : "Catalytic Rate",
+      "target" : null
+    },
+    {
+      "id" : "CRTO",
+      "source" : "Catalytic Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "CRTO@definition",
+      "source" : "Catalytic Ratio",
+      "target" : null
+    },
+    {
+      "id" : "ENT",
+      "source" : "Entitic",
+      "target" : ""
+    },
+    {
+      "id" : "ENT@definition",
+      "source" : "Entitic",
+      "target" : null
+    },
+    {
+      "id" : "ENTSUB",
+      "source" : "Entitic Substance of Amount",
+      "target" : ""
+    },
+    {
+      "id" : "ENTSUB@definition",
+      "source" : "Entitic Substance of Amount",
+      "target" : null
+    },
+    {
+      "id" : "ENTCAT",
+      "source" : "Entitic Catalytic Activity",
+      "target" : ""
+    },
+    {
+      "id" : "ENTCAT@definition",
+      "source" : "Entitic Catalytic Activity",
+      "target" : null
+    },
+    {
+      "id" : "ENTNUM",
+      "source" : "Entitic Number",
+      "target" : ""
+    },
+    {
+      "id" : "ENTNUM@definition",
+      "source" : "Entitic Number",
+      "target" : null
+    },
+    {
+      "id" : "ENTVOL",
+      "source" : "Entitic Volume",
+      "target" : ""
+    },
+    {
+      "id" : "ENTVOL@definition",
+      "source" : "Entitic Volume",
+      "target" : null
+    },
+    {
+      "id" : "MASS",
+      "source" : "Mass",
+      "target" : ""
+    },
+    {
+      "id" : "MASS@definition",
+      "source" : "Mass",
+      "target" : null
+    },
+    {
+      "id" : "MCNC",
+      "source" : "Mass Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "MCNC@definition",
+      "source" : "Mass Concentration",
+      "target" : null
+    },
+    {
+      "id" : "MCRTO",
+      "source" : "Mass Concentration Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "MCRTO@definition",
+      "source" : "Mass Concentration Ratio",
+      "target" : null
+    },
+    {
+      "id" : "MCNT",
+      "source" : "Mass Content",
+      "target" : ""
+    },
+    {
+      "id" : "MCNT@definition",
+      "source" : "Mass Content",
+      "target" : null
+    },
+    {
+      "id" : "MFR",
+      "source" : "Mass Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "MFR@definition",
+      "source" : "Mass Fraction",
+      "target" : null
+    },
+    {
+      "id" : "MINC",
+      "source" : "Mass Increment",
+      "target" : ""
+    },
+    {
+      "id" : "MINC@definition",
+      "source" : "Mass Increment",
+      "target" : null
+    },
+    {
+      "id" : "MRAT",
+      "source" : "Mass Rate",
+      "target" : ""
+    },
+    {
+      "id" : "MRAT@definition",
+      "source" : "Mass Rate",
+      "target" : null
+    },
+    {
+      "id" : "MRTO",
+      "source" : "Mass Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "MRTO@definition",
+      "source" : "Mass Ratio",
+      "target" : null
+    },
+    {
+      "id" : "NUM",
+      "source" : "Number",
+      "target" : ""
+    },
+    {
+      "id" : "NUM@definition",
+      "source" : "Number",
+      "target" : null
+    },
+    {
+      "id" : "NCNC",
+      "source" : "Number Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "NCNC@definition",
+      "source" : "Number Concentration",
+      "target" : null
+    },
+    {
+      "id" : "NCNT",
+      "source" : "Number Content",
+      "target" : ""
+    },
+    {
+      "id" : "NCNT@definition",
+      "source" : "Number Content",
+      "target" : null
+    },
+    {
+      "id" : "NFR",
+      "source" : "Number Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "NFR@definition",
+      "source" : "Number Fraction",
+      "target" : null
+    },
+    {
+      "id" : "NRTO",
+      "source" : "Number Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "NRTO@definition",
+      "source" : "Number Ratio",
+      "target" : null
+    },
+    {
+      "id" : "SUB",
+      "source" : "Substance Amount",
+      "target" : ""
+    },
+    {
+      "id" : "SUB@definition",
+      "source" : "Substance Amount",
+      "target" : null
+    },
+    {
+      "id" : "SCNC",
+      "source" : "Substance Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "SCNC@definition",
+      "source" : "Substance Concentration",
+      "target" : null
+    },
+    {
+      "id" : "SCRTO",
+      "source" : "Substance Concentration Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "SCRTO@definition",
+      "source" : "Substance Concentration Ratio",
+      "target" : null
+    },
+    {
+      "id" : "SCNT",
+      "source" : "Substance Content",
+      "target" : ""
+    },
+    {
+      "id" : "SCNT@definition",
+      "source" : "Substance Content",
+      "target" : null
+    },
+    {
+      "id" : "SCNTR",
+      "source" : "Substance Content Rate",
+      "target" : ""
+    },
+    {
+      "id" : "SCNTR@definition",
+      "source" : "Substance Content Rate",
+      "target" : null
+    },
+    {
+      "id" : "SFR",
+      "source" : "Substance Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "SFR@definition",
+      "source" : "Substance Fraction",
+      "target" : null
+    },
+    {
+      "id" : "SCNCIN",
+      "source" : "Substance Concentration Increment",
+      "target" : ""
+    },
+    {
+      "id" : "SCNCIN@definition",
+      "source" : "Substance Concentration Increment",
+      "target" : null
+    },
+    {
+      "id" : "SRAT",
+      "source" : "Substance Rate",
+      "target" : ""
+    },
+    {
+      "id" : "SRAT@definition",
+      "source" : "Substance Rate",
+      "target" : null
+    },
+    {
+      "id" : "SRTO",
+      "source" : "Substance Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "SRTO@definition",
+      "source" : "Substance Ratio",
+      "target" : null
+    },
+    {
+      "id" : "VOL",
+      "source" : "Volume",
+      "target" : ""
+    },
+    {
+      "id" : "VOL@definition",
+      "source" : "Volume",
+      "target" : null
+    },
+    {
+      "id" : "VCNT",
+      "source" : "Volume Content",
+      "target" : ""
+    },
+    {
+      "id" : "VCNT@definition",
+      "source" : "Volume Content",
+      "target" : null
+    },
+    {
+      "id" : "VFR",
+      "source" : "Volume Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "VFR@definition",
+      "source" : "Volume Fraction",
+      "target" : null
+    },
+    {
+      "id" : "VRAT",
+      "source" : "Volume Rate",
+      "target" : ""
+    },
+    {
+      "id" : "VRAT@definition",
+      "source" : "Volume Rate",
+      "target" : null
+    },
+    {
+      "id" : "VRTO",
+      "source" : "Volume Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "VRTO@definition",
+      "source" : "Volume Ratio",
+      "target" : null
+    },
+    {
+      "id" : "ACNC",
+      "source" : "Concentration, Arbitrary Substance",
+      "target" : ""
+    },
+    {
+      "id" : "ACNC@definition",
+      "source" : "Concentration, Arbitrary Substance",
+      "target" : null
+    },
+    {
+      "id" : "RLMCNC",
+      "source" : "Relative Mass Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "RLMCNC@definition",
+      "source" : "Relative Mass Concentration",
+      "target" : null
+    },
+    {
+      "id" : "RLSCNC",
+      "source" : "Relative Substance Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "RLSCNC@definition",
+      "source" : "Relative Substance Concentration",
+      "target" : null
+    },
+    {
+      "id" : "THRMCNC",
+      "source" : "Threshold Mass Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "THRMCNC@definition",
+      "source" : "Threshold Mass Concentration",
+      "target" : null
+    },
+    {
+      "id" : "THRSCNC",
+      "source" : "Threshold Substance Concentration",
+      "target" : ""
+    },
+    {
+      "id" : "THRSCNC@definition",
+      "source" : "Threshold Substance Concentration",
+      "target" : null
+    },
+    {
+      "id" : "TIME",
+      "source" : "Time (e.g. seconds)",
+      "target" : ""
+    },
+    {
+      "id" : "TIME@definition",
+      "source" : "Time (e.g. seconds)",
+      "target" : null
+    },
+    {
+      "id" : "TMDF",
+      "source" : "Time Difference",
+      "target" : ""
+    },
+    {
+      "id" : "TMDF@definition",
+      "source" : "Time Difference",
+      "target" : null
+    },
+    {
+      "id" : "TMSTP",
+      "source" : "Time Stamp-Date and Time",
+      "target" : ""
+    },
+    {
+      "id" : "TMSTP@definition",
+      "source" : "Time Stamp-Date and Time",
+      "target" : null
+    },
+    {
+      "id" : "TRTO",
+      "source" : "Time Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "TRTO@definition",
+      "source" : "Time Ratio",
+      "target" : null
+    },
+    {
+      "id" : "RCRLTM",
+      "source" : "Reciprocal Relative Time",
+      "target" : ""
+    },
+    {
+      "id" : "RCRLTM@definition",
+      "source" : "Reciprocal Relative Time",
+      "target" : null
+    },
+    {
+      "id" : "RLTM",
+      "source" : "Relative Time",
+      "target" : ""
+    },
+    {
+      "id" : "RLTM@definition",
+      "source" : "Relative Time",
+      "target" : null
+    },
+    {
+      "id" : "ABS",
+      "source" : "Absorbance",
+      "target" : ""
+    },
+    {
+      "id" : "ABS@definition",
+      "source" : "Absorbance",
+      "target" : null
+    },
+    {
+      "id" : "ACT",
+      "source" : "Activity",
+      "target" : ""
+    },
+    {
+      "id" : "ACT@definition",
+      "source" : "Activity",
+      "target" : null
+    },
+    {
+      "id" : "APER",
+      "source" : "Appearance",
+      "target" : ""
+    },
+    {
+      "id" : "APER@definition",
+      "source" : "Appearance",
+      "target" : null
+    },
+    {
+      "id" : "ARB",
+      "source" : "Arbitrary",
+      "target" : ""
+    },
+    {
+      "id" : "ARB@definition",
+      "source" : "Arbitrary",
+      "target" : null
+    },
+    {
+      "id" : "AREA",
+      "source" : "Area",
+      "target" : ""
+    },
+    {
+      "id" : "AREA@definition",
+      "source" : "Area",
+      "target" : null
+    },
+    {
+      "id" : "ASPECT",
+      "source" : "Aspect",
+      "target" : ""
+    },
+    {
+      "id" : "ASPECT@definition",
+      "source" : "Aspect",
+      "target" : null
+    },
+    {
+      "id" : "CLAS",
+      "source" : "Class",
+      "target" : ""
+    },
+    {
+      "id" : "CLAS@definition",
+      "source" : "Class",
+      "target" : null
+    },
+    {
+      "id" : "CNST",
+      "source" : "Constant",
+      "target" : ""
+    },
+    {
+      "id" : "CNST@definition",
+      "source" : "Constant",
+      "target" : null
+    },
+    {
+      "id" : "COEF",
+      "source" : "Coefficient",
+      "target" : ""
+    },
+    {
+      "id" : "COEF@definition",
+      "source" : "Coefficient",
+      "target" : null
+    },
+    {
+      "id" : "COLOR",
+      "source" : "Color",
+      "target" : ""
+    },
+    {
+      "id" : "COLOR@definition",
+      "source" : "Color",
+      "target" : null
+    },
+    {
+      "id" : "CONS",
+      "source" : "Consistency",
+      "target" : ""
+    },
+    {
+      "id" : "CONS@definition",
+      "source" : "Consistency",
+      "target" : null
+    },
+    {
+      "id" : "DEN",
+      "source" : "Density",
+      "target" : ""
+    },
+    {
+      "id" : "DEN@definition",
+      "source" : "Density",
+      "target" : null
+    },
+    {
+      "id" : "DEV",
+      "source" : "Device",
+      "target" : ""
+    },
+    {
+      "id" : "DEV@definition",
+      "source" : "Device",
+      "target" : null
+    },
+    {
+      "id" : "DIFF",
+      "source" : "Difference",
+      "target" : ""
+    },
+    {
+      "id" : "DIFF@definition",
+      "source" : "Difference",
+      "target" : null
+    },
+    {
+      "id" : "ELAS",
+      "source" : "Elasticity",
+      "target" : ""
+    },
+    {
+      "id" : "ELAS@definition",
+      "source" : "Elasticity",
+      "target" : null
+    },
+    {
+      "id" : "ELPOT",
+      "source" : "Electrical Potential (Voltage)",
+      "target" : ""
+    },
+    {
+      "id" : "ELPOT@definition",
+      "source" : "Electrical Potential (Voltage)",
+      "target" : null
+    },
+    {
+      "id" : "ELRAT",
+      "source" : "Electrical current (amperage)",
+      "target" : ""
+    },
+    {
+      "id" : "ELRAT@definition",
+      "source" : "Electrical current (amperage)",
+      "target" : null
+    },
+    {
+      "id" : "ELRES",
+      "source" : "Electrical Resistance",
+      "target" : ""
+    },
+    {
+      "id" : "ELRES@definition",
+      "source" : "Electrical Resistance",
+      "target" : null
+    },
+    {
+      "id" : "ENGR",
+      "source" : "Energy",
+      "target" : ""
+    },
+    {
+      "id" : "ENGR@definition",
+      "source" : "Energy",
+      "target" : null
+    },
+    {
+      "id" : "EQL",
+      "source" : "Equilibrium",
+      "target" : ""
+    },
+    {
+      "id" : "EQL@definition",
+      "source" : "Equilibrium",
+      "target" : null
+    },
+    {
+      "id" : "FORCE",
+      "source" : "Mechanical force",
+      "target" : ""
+    },
+    {
+      "id" : "FORCE@definition",
+      "source" : "Mechanical force",
+      "target" : null
+    },
+    {
+      "id" : "FREQ",
+      "source" : "Frequency",
+      "target" : ""
+    },
+    {
+      "id" : "FREQ@definition",
+      "source" : "Frequency",
+      "target" : null
+    },
+    {
+      "id" : "IMP",
+      "source" : "Impression/ interpretation of study",
+      "target" : ""
+    },
+    {
+      "id" : "IMP@definition",
+      "source" : "Impression/ interpretation of study",
+      "target" : null
+    },
+    {
+      "id" : "KINV",
+      "source" : "Kinematic Viscosity",
+      "target" : ""
+    },
+    {
+      "id" : "KINV@definition",
+      "source" : "Kinematic Viscosity",
+      "target" : null
+    },
+    {
+      "id" : "LEN",
+      "source" : "Length",
+      "target" : ""
+    },
+    {
+      "id" : "LEN@definition",
+      "source" : "Length",
+      "target" : null
+    },
+    {
+      "id" : "LINC",
+      "source" : "Length Increment",
+      "target" : ""
+    },
+    {
+      "id" : "LINC@definition",
+      "source" : "Length Increment",
+      "target" : null
+    },
+    {
+      "id" : "LIQ",
+      "source" : "Liquefaction",
+      "target" : ""
+    },
+    {
+      "id" : "LIQ@definition",
+      "source" : "Liquefaction",
+      "target" : null
+    },
+    {
+      "id" : "MGFLUX",
+      "source" : "Magnetic flux",
+      "target" : ""
+    },
+    {
+      "id" : "MGFLUX@definition",
+      "source" : "Magnetic flux",
+      "target" : null
+    },
+    {
+      "id" : "MORPH",
+      "source" : "Morphology",
+      "target" : ""
+    },
+    {
+      "id" : "MORPH@definition",
+      "source" : "Morphology",
+      "target" : null
+    },
+    {
+      "id" : "MOTIL",
+      "source" : "Motility",
+      "target" : ""
+    },
+    {
+      "id" : "MOTIL@definition",
+      "source" : "Motility",
+      "target" : null
+    },
+    {
+      "id" : "OD",
+      "source" : "Optical density",
+      "target" : ""
+    },
+    {
+      "id" : "OD@definition",
+      "source" : "Optical density",
+      "target" : null
+    },
+    {
+      "id" : "OSMOL",
+      "source" : "Osmolality",
+      "target" : ""
+    },
+    {
+      "id" : "OSMOL@definition",
+      "source" : "Osmolality",
+      "target" : null
+    },
+    {
+      "id" : "PRID",
+      "source" : "Presence/Identity/Existence",
+      "target" : ""
+    },
+    {
+      "id" : "PRID@definition",
+      "source" : "Presence/Identity/Existence",
+      "target" : null
+    },
+    {
+      "id" : "PRES",
+      "source" : "Pressure (Partial)",
+      "target" : ""
+    },
+    {
+      "id" : "PRES@definition",
+      "source" : "Pressure (Partial)",
+      "target" : null
+    },
+    {
+      "id" : "PWR",
+      "source" : "Power (wattage)",
+      "target" : ""
+    },
+    {
+      "id" : "PWR@definition",
+      "source" : "Power (wattage)",
+      "target" : null
+    },
+    {
+      "id" : "RANGE",
+      "source" : "Ranges",
+      "target" : ""
+    },
+    {
+      "id" : "RANGE@definition",
+      "source" : "Ranges",
+      "target" : null
+    },
+    {
+      "id" : "RATIO",
+      "source" : "Ratios",
+      "target" : ""
+    },
+    {
+      "id" : "RATIO@definition",
+      "source" : "Ratios",
+      "target" : null
+    },
+    {
+      "id" : "RDEN",
+      "source" : "Relative Density",
+      "target" : ""
+    },
+    {
+      "id" : "RDEN@definition",
+      "source" : "Relative Density",
+      "target" : null
+    },
+    {
+      "id" : "REL",
+      "source" : "Relative",
+      "target" : ""
+    },
+    {
+      "id" : "REL@definition",
+      "source" : "Relative",
+      "target" : null
+    },
+    {
+      "id" : "SATFR",
+      "source" : "Saturation Fraction",
+      "target" : ""
+    },
+    {
+      "id" : "SATFR@definition",
+      "source" : "Saturation Fraction",
+      "target" : null
+    },
+    {
+      "id" : "SHAPE",
+      "source" : "Shape",
+      "target" : ""
+    },
+    {
+      "id" : "SHAPE@definition",
+      "source" : "Shape",
+      "target" : null
+    },
+    {
+      "id" : "SMELL",
+      "source" : "Smell",
+      "target" : ""
+    },
+    {
+      "id" : "SMELL@definition",
+      "source" : "Smell",
+      "target" : null
+    },
+    {
+      "id" : "SUSC",
+      "source" : "Susceptibility",
+      "target" : ""
+    },
+    {
+      "id" : "SUSC@definition",
+      "source" : "Susceptibility",
+      "target" : null
+    },
+    {
+      "id" : "TASTE",
+      "source" : "Taste",
+      "target" : ""
+    },
+    {
+      "id" : "TASTE@definition",
+      "source" : "Taste",
+      "target" : null
+    },
+    {
+      "id" : "TEMP",
+      "source" : "Temperature",
+      "target" : ""
+    },
+    {
+      "id" : "TEMP@definition",
+      "source" : "Temperature",
+      "target" : null
+    },
+    {
+      "id" : "TEMPDF",
+      "source" : "Temperature Difference",
+      "target" : ""
+    },
+    {
+      "id" : "TEMPDF@definition",
+      "source" : "Temperature Difference",
+      "target" : null
+    },
+    {
+      "id" : "TEMPIN",
+      "source" : "Temperature Increment",
+      "target" : ""
+    },
+    {
+      "id" : "TEMPIN@definition",
+      "source" : "Temperature Increment",
+      "target" : null
+    },
+    {
+      "id" : "TITR",
+      "source" : "Dilution Factor (Titer)",
+      "target" : ""
+    },
+    {
+      "id" : "TITR@definition",
+      "source" : "Dilution Factor (Titer)",
+      "target" : null
+    },
+    {
+      "id" : "TYPE",
+      "source" : "Type",
+      "target" : ""
+    },
+    {
+      "id" : "TYPE@definition",
+      "source" : "Type",
+      "target" : null
+    },
+    {
+      "id" : "VEL",
+      "source" : "Velocity",
+      "target" : ""
+    },
+    {
+      "id" : "VEL@definition",
+      "source" : "Velocity",
+      "target" : null
+    },
+    {
+      "id" : "VELRT",
+      "source" : "Velocity Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "VELRT@definition",
+      "source" : "Velocity Ratio",
+      "target" : null
+    },
+    {
+      "id" : "VISC",
+      "source" : "Viscosity",
+      "target" : ""
+    },
+    {
+      "id" : "VISC@definition",
+      "source" : "Viscosity",
+      "target" : null
+    },
+    {
+      "id" : "!!ACT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!ARB@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!CACT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!CCNT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!CFR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNST@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!COEF@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!CRAT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!DIFF@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENTCAT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENTNUM@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENTSUB@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENTVOL@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!KINV@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!LINC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!LIQ@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MASS@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MCRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MINC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MRAT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!MRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!NCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!NCNT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!NFR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!NRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!NUM@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!OSMOL@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RANGE@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RATIO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCRLTM@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RDEN@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!REL@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RLMCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RLSCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!RLTM@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SATFR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCNCIN@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCNT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCNTR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SFR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SRAT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUB@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUSC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TEMP@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TEMPDF@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TEMPIN@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!THRMCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!THRSCNC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TIME@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TITR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TMDF@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TMSTP@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!TYPE@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VCNT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VEL@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VELRT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VFR@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VISC@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VOL@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VRAT@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    },
+    {
+      "id" : "!!VRTO@codesystem-concept-comments",
+      "source" : "*",
+      "target" : ""
+    }]
+  }]
+}

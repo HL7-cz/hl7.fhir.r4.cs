@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-allergyintolerance-clinical" original="Resource CodeSystem-allergyintolerance-clinical" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="active@definition">
+        <source>The subject is currently experiencing, or is at risk of, a reaction to the identified substance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="inactive@definition">
+        <source>The subject is no longer at risk of a reaction to the identified substance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="resolved">
+        <source>Resolved</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="resolved@definition">
+        <source>A reaction to the identified substance has been clinically reassessed by testing or re-exposure and is considered no longer to be present. Re-exposure could be accidental, unplanned, or outside of any clinical setting.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

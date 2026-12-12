@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-exposure-state",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "exposure",
+      "source" : "Exposure",
+      "target" : ""
+    },
+    {
+      "id" : "exposure@definition",
+      "source" : "used when the results by exposure is describing the results for the primary exposure of interest.",
+      "target" : ""
+    },
+    {
+      "id" : "exposure-alternative",
+      "source" : "Exposure Alternative",
+      "target" : ""
+    },
+    {
+      "id" : "exposure-alternative@definition",
+      "source" : "used when the results by exposure is describing the results for the alternative exposure state, control state or comparator state.",
+      "target" : ""
+    }]
+  }]
+}

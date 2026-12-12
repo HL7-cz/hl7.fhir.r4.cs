@@ -1,0 +1,256 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-DataOperation" original="Resource CodeSystem-v3-DataOperation" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="OPERATE">
+        <source>operate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="OPERATE@definition">
+        <source>Act on an object or objects.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="CREATE">
+        <source>create</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="CREATE@definition">
+        <source>Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="DELETE">
+        <source>delete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="DELETE@definition">
+        <source>Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="EXECUTE">
+        <source>execute</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="EXECUTE@definition">
+        <source>Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="READ">
+        <source>read</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="READ@definition">
+        <source>Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="UPDATE">
+        <source>revise</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="UPDATE@definition">
+        <source>Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="APPEND">
+        <source>append</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="APPEND@definition">
+        <source>Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="MODIFYSTATUS">
+        <source>modify status</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="MODIFYSTATUS@definition">
+        <source>Change the status of an object representing an Act.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="ABORT">
+        <source>abort</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="ABORT@definition">
+        <source>Change the status of an object representing an Act to &quot;aborted&quot;, i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="ACTIVATE">
+        <source>activate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="ACTIVATE@definition">
+        <source>Change the status of an object representing an Act to &quot;active&quot;, i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="CANCEL">
+        <source>cancel</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="CANCEL@definition">
+        <source>Change the status of an object representing an Act to &quot;cancelled&quot;, i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="COMPLETE">
+        <source>complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="COMPLETE@definition">
+        <source>Change the status of an object representing an Act to &quot;completed&quot;, i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="HOLD">
+        <source>hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="HOLD@definition">
+        <source>Change the status of an object representing an Act to &quot;held&quot;, i.e., put aside an Act that is still in preparatory stages. No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="JUMP">
+        <source>jump</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="JUMP@definition">
+        <source>Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="NULLIFY">
+        <source>nullify</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="NULLIFY@definition">
+        <source>Change the status of an object representing an Act to &quot;nullified&quot;, i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="OBSOLETE">
+        <source>obsolete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="OBSOLETE@definition">
+        <source>Change the status of an object representing an Act to &quot;obsolete&quot; when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="DEPRECATE">
+        <source>deprecate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="DEPRECATE@definition">
+        <source>Fundamental operation in HL7 Standards Governance that results only in the addition of deprecation information to an object already in existence without changing the status of the object.  Operation used internally in the maintenance and recordkeeping of HL7 terminology and standards artifacts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="REACTIVATE">
+        <source>reactivate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="REACTIVATE@definition">
+        <source>Change the status of a formerly active object representing an Act to &quot;active&quot;, i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="RELEASE">
+        <source>release</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="RELEASE@definition">
+        <source>Change the status of an object representing an Act so it is no longer &quot;held&quot;, i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="RESUME">
+        <source>resume</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="RESUME@definition">
+        <source>Change the status of a suspended object representing an Act to &quot;active&quot;, i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="SUSPEND">
+        <source>suspend</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="SUSPEND@definition">
+        <source>Change the status of an object representing an Act to **suspended**, i.e., so it is temporarily not in service.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!OPERATE@definition">
+        <source>Description:Act on an object or objects.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!CREATE@definition">
+        <source>Description:Fundamental operation in an Information System (IS) that results only in the act of bringing an object into existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!DELETE@definition">
+        <source>Description:Fundamental operation in an Information System (IS) that results only in the removal of information about an object from memory or storage. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!EXECUTE@definition">
+        <source>Description:Fundamental operation in an IS that results only in initiating performance of a single or set of programs (i.e., software objects). Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!READ@definition">
+        <source>Description:Fundamental operation in an Information System (IS) that results only in the flow of information about an object to a subject. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!UPDATE@definition">
+        <source>Definition:Fundamental operation in an Information System (IS) that results only in the revision or alteration of an object. Note: The preceding definition is taken from the HL7 RBAC specification. There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!APPEND@definition">
+        <source>Description:Fundamental operation in an Information System (IS) that results only in the addition of information to an object already in existence. Note: The preceding definition is taken from the HL7 RBAC specification.  There is no restriction on how the operation is invoked, e.g., via a user interface.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!MODIFYSTATUS@definition">
+        <source>Description:Change the status of an object representing an Act.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!ABORT@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;aborted&quot;, i.e., terminated prior to the originally intended completion. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!ACTIVATE@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;active&quot;, i.e., so it can be performed or is being performed, for the first time. (Contrast with REACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!CANCEL@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;cancelled&quot;, i.e., abandoned before activation. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!COMPLETE@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;completed&quot;, i.e., terminated normally after all of its constituents have been performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!HOLD@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;held&quot;, i.e., put aside an Act that is still in preparatory stages.  No action can occur until the Act is released. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!JUMP@definition">
+        <source>Description:Change the status of an object representing an Act to a normal state. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!NULLIFY@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;nullified&quot;, i.e., treat as though it never existed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!OBSOLETE@definition">
+        <source>Description:Change the status of an object representing an Act to &quot;obsolete&quot; when it has been replaced by a new instance. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!REACTIVATE@definition">
+        <source>Description:Change the status of a formerly active object representing an Act to &quot;active&quot;, i.e., so it can again be performed or is being performed. (Contrast with ACTIVATE.) For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!RELEASE@definition">
+        <source>Description:Change the status of an object representing an Act so it is no longer &quot;held&quot;, i.e., allow action to occur. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!RESUME@definition">
+        <source>Description:Change the status of a suspended object representing an Act to &quot;active&quot;, i.e., so it can be performed or is being performed. For an HL7 Act, the state transitions per the HL7 Reference Information Model.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DataOperation" resname="!!SUSPEND@definition">
+        <source>Definition:Change the status of an object representing an Act to suspended, i.e., so it is temporarily not in service.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

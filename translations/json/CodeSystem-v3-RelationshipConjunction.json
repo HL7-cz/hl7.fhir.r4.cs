@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-RelationshipConjunction",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AND",
+      "source" : "and",
+      "target" : ""
+    },
+    {
+      "id" : "AND@definition",
+      "source" : "This condition must be true.",
+      "target" : ""
+    },
+    {
+      "id" : "OR",
+      "source" : "or",
+      "target" : ""
+    },
+    {
+      "id" : "OR@definition",
+      "source" : "At least one of the condition among all OR conditions must be true.",
+      "target" : ""
+    },
+    {
+      "id" : "XOR",
+      "source" : "exclusive or",
+      "target" : ""
+    },
+    {
+      "id" : "XOR@definition",
+      "source" : "One and only one of the XOR conditions must be true.",
+      "target" : ""
+    }]
+  }]
+}

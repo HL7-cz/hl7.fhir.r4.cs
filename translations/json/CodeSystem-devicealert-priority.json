@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-devicealert-priority",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "high",
+      "source" : "High Priority",
+      "target" : ""
+    },
+    {
+      "id" : "high@definition",
+      "source" : "The alert is about a potentially life-threatening condition that should be addressed immediately.",
+      "target" : ""
+    },
+    {
+      "id" : "medium",
+      "source" : "Medium Priority",
+      "target" : ""
+    },
+    {
+      "id" : "medium@definition",
+      "source" : "The alert is about a significant condition that should be addressed promptly.",
+      "target" : ""
+    },
+    {
+      "id" : "low",
+      "source" : "Low Priority",
+      "target" : ""
+    },
+    {
+      "id" : "low@definition",
+      "source" : "The alert is about a condition that should be addressed.",
+      "target" : ""
+    },
+    {
+      "id" : "info",
+      "source" : "Information Only",
+      "target" : ""
+    },
+    {
+      "id" : "info@definition",
+      "source" : "The alert is about a condition that does not need addressing.",
+      "target" : ""
+    }]
+  }]
+}

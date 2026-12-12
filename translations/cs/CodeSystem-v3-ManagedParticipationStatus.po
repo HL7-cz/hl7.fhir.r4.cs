@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: normal
+msgctxt "normal"
+msgid "normal"
+msgstr ""
+
+#: normal@definition
+msgctxt "normal@definition"
+msgid "The 'typical' state. Excludes \"nullified\" which represents the termination state of a participation instance that was created in error."
+msgstr ""
+
+#: active
+msgctxt "active"
+msgid "active"
+msgstr ""
+
+#: active@definition
+msgctxt "active@definition"
+msgid "The state representing the fact that the Participation is in progress."
+msgstr ""
+
+#: cancelled
+msgctxt "cancelled"
+msgid "cancelled"
+msgstr ""
+
+#: cancelled@definition
+msgctxt "cancelled@definition"
+msgid "The terminal state resulting from cancellation of the Participation prior to activation."
+msgstr ""
+
+#: completed
+msgctxt "completed"
+msgid "completed"
+msgstr ""
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "The terminal state representing the successful completion of the Participation."
+msgstr ""
+
+#: pending
+msgctxt "pending"
+msgid "pending"
+msgstr ""
+
+#: pending@definition
+msgctxt "pending@definition"
+msgid "The state representing that fact that the Participation has not yet become active."
+msgstr ""
+
+#: nullified
+msgctxt "nullified"
+msgid "nullified"
+msgstr ""
+
+#: nullified@definition
+msgctxt "nullified@definition"
+msgid "The state representing the termination of a Participation instance that was created in error."
+msgstr ""

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-devicealert-presence" original="Resource CodeSystem-devicealert-presence" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="on">
+        <source>On</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="on@definition">
+        <source>The signal is annunciated due to the presence of the alert condition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="latched">
+        <source>Latched</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="latched@definition">
+        <source>The signal is annunciated after the alert condition is no longer present, until it is stopped by deliberate operator action</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="off">
+        <source>Off</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="off@definition">
+        <source>The signal is not being annunciated and the alert condition is no longer present</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="ack">
+        <source>Acknowledged</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-presence" resname="ack@definition">
+        <source>The signal is no longer annunciated having been stopped by deliberate operator action although the alert condition is still present</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

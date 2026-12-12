@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0669",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "LLD",
+      "source" : "Building a Load",
+      "target" : ""
+    },
+    {
+      "id" : "LLD@definition",
+      "source" : "Building a Load",
+      "target" : null
+    },
+    {
+      "id" : "LCP",
+      "source" : "Load In Process",
+      "target" : ""
+    },
+    {
+      "id" : "LCP@definition",
+      "source" : "Load In Process",
+      "target" : null
+    },
+    {
+      "id" : "LCC",
+      "source" : "Load is Complete",
+      "target" : ""
+    },
+    {
+      "id" : "LCC@definition",
+      "source" : "Load is Complete",
+      "target" : null
+    },
+    {
+      "id" : "LCN",
+      "source" : "Load Canceled",
+      "target" : ""
+    },
+    {
+      "id" : "LCN@definition",
+      "source" : "Load Canceled",
+      "target" : null
+    },
+    {
+      "id" : "!!LCC@codesystem-concept-comments",
+      "source" : "The load is complete",
+      "target" : ""
+    },
+    {
+      "id" : "!!LCN@codesystem-concept-comments",
+      "source" : "The load is canceled",
+      "target" : ""
+    },
+    {
+      "id" : "!!LCP@codesystem-concept-comments",
+      "source" : "The load is running",
+      "target" : ""
+    },
+    {
+      "id" : "!!LLD@codesystem-concept-comments",
+      "source" : "A load is being built",
+      "target" : ""
+    }]
+  }]
+}

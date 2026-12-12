@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-consentverification",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "family",
+      "source" : "FamilyVerified",
+      "target" : ""
+    },
+    {
+      "id" : "family@definition",
+      "source" : "Verification by Family/RelatedPerson",
+      "target" : ""
+    },
+    {
+      "id" : "validation",
+      "source" : "Validation",
+      "target" : ""
+    },
+    {
+      "id" : "validation@definition",
+      "source" : "Periodic Re-validation of Grantee decision",
+      "target" : ""
+    }]
+  }]
+}

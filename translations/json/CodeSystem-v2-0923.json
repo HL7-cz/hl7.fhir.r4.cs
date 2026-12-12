@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v2-0923",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "NIN",
+      "source" : "Process was not interrupted",
+      "target" : ""
+    },
+    {
+      "id" : "NIN@definition",
+      "source" : "Process was not interrupted",
+      "target" : null
+    },
+    {
+      "id" : "WOT",
+      "source" : "Walk Out: Process interrupted before the Phlebotomist inserts the needle in the Donor's arm",
+      "target" : ""
+    },
+    {
+      "id" : "WOT@definition",
+      "source" : "Walk Out: Process interrupted before the Phlebotomist inserts the needle in the Donor's arm",
+      "target" : null
+    },
+    {
+      "id" : "ABR",
+      "source" : "Aborted Run: Process interrupted after the Phlebotomist inserts the needle in the Donor's arm",
+      "target" : ""
+    },
+    {
+      "id" : "ABR@definition",
+      "source" : "Aborted Run: Process interrupted after the Phlebotomist inserts the needle in the Donor's arm",
+      "target" : null
+    }]
+  }]
+}

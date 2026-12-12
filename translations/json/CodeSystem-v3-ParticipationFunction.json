@@ -1,0 +1,695 @@
+{
+  "id" : "CodeSystem-v3-ParticipationFunction",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_AuthorizedParticipationFunction",
+      "source" : "AuthorizedParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_AuthorizedParticipationFunction@definition",
+      "source" : "This code is used to specify the exact function an actor is authorized to have in a service in all necessary detail.",
+      "target" : ""
+    },
+    {
+      "id" : "_AuthorizedReceiverParticipationFunction",
+      "source" : "AuthorizedReceiverParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_AuthorizedReceiverParticipationFunction@definition",
+      "source" : "This code is used to specify the exact function an actor is authorized to have as a receiver of information that is the subject of a consent directive or consent override.",
+      "target" : ""
+    },
+    {
+      "id" : "AUCG",
+      "source" : "caregiver information receiver",
+      "target" : ""
+    },
+    {
+      "id" : "AUCG@definition",
+      "original" : "Description:Caregiver authorized to receive patient health information.",
+      "source" : "**Description:**Caregiver authorized to receive patient health information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AULR",
+      "source" : "legitimate relationship information receiver",
+      "target" : ""
+    },
+    {
+      "id" : "AULR@definition",
+      "original" : "Description:Provider with legitimate relationship authorized to receive patient health information.",
+      "source" : "**Description:**Provider with legitimate relationship authorized to receive patient health information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AUTM",
+      "source" : "care team information receiver",
+      "target" : ""
+    },
+    {
+      "id" : "AUTM@definition",
+      "original" : "Description:Member of care team authorized to receive patient health information.",
+      "source" : "**Description:**Member of care team authorized to receive patient health information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AUWA",
+      "source" : "work area information receiver",
+      "target" : ""
+    },
+    {
+      "id" : "AUWA@definition",
+      "original" : "Description:Entities within specified work area authorized to receive patient health information.",
+      "source" : "**Description:**Entities within specified work area authorized to receive patient health information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ConsenterParticipationFunction",
+      "source" : "ConsenterParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_ConsenterParticipationFunction@definition",
+      "source" : "This code is used to specify the exact function an actor is authorized to have in authoring a consent directive.",
+      "target" : ""
+    },
+    {
+      "id" : "GRDCON",
+      "source" : "legal guardian consent author",
+      "target" : ""
+    },
+    {
+      "id" : "GRDCON@definition",
+      "original" : "Description:Legal guardian of the subject of consent authorized to author a consent directive for the subject of consent.",
+      "source" : "**Description:**Legal guardian of the subject of consent authorized to author a consent directive for the subject of consent.",
+      "target" : "!!"
+    },
+    {
+      "id" : "POACON",
+      "source" : "healthcare power of attorney consent author",
+      "target" : ""
+    },
+    {
+      "id" : "POACON@definition",
+      "original" : "Description:Person authorized with healthcare power of attorney to author a  consent directive for the subject of consent.",
+      "source" : "**Description:**Person authorized with healthcare power of attorney to author a consent directive for the subject of consent.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PRCON",
+      "source" : "personal representative consent author",
+      "target" : ""
+    },
+    {
+      "id" : "PRCON@definition",
+      "original" : "Description:Personal representative of the subject of consent authorized to author a consent directive for the subject of consent.",
+      "source" : "**Description:**Personal representative of the subject of consent authorized to author a consent directive for the subject of consent.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PROMSK",
+      "source" : "authorized provider masking author",
+      "target" : ""
+    },
+    {
+      "id" : "PROMSK@definition",
+      "original" : "Definition:Provider authorized to mask information to protect the patient, a third party, or to ensure that the provider has consulted with the patient prior to release of this information.",
+      "source" : "**Definition:**Provider authorized to mask information to protect the patient, a third party, or to ensure that the provider has consulted with the patient prior to release of this information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUBCON",
+      "source" : "subject of consent author",
+      "target" : ""
+    },
+    {
+      "id" : "SUBCON@definition",
+      "original" : "Description:Subject of consent authorized to author a consent directive.",
+      "source" : "**Description:**Subject of consent authorized to author a consent directive.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_OverriderParticipationFunction",
+      "source" : "OverriderParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_OverriderParticipationFunction@definition",
+      "source" : "This code is used to specify the exact function an actor is authorized to have in authoring a consent override.",
+      "target" : ""
+    },
+    {
+      "id" : "AUCOV",
+      "source" : "consent overrider",
+      "target" : ""
+    },
+    {
+      "id" : "AUCOV@definition",
+      "original" : "Description:Entity authorized to override a consent directive.",
+      "source" : "**Description:**Entity authorized to override a consent directive.",
+      "target" : "!!"
+    },
+    {
+      "id" : "AUEMROV",
+      "source" : "emergency overrider",
+      "target" : ""
+    },
+    {
+      "id" : "AUEMROV@definition",
+      "original" : "Description:Entity  authorized to override a consent directive or privacy policy in an emergency.",
+      "source" : "**Description:**Entity authorized to override a consent directive or privacy policy in an emergency.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_CoverageParticipationFunction",
+      "source" : "CoverageParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_CoverageParticipationFunction@definition",
+      "original" : "Definition: Set of codes indicating the manner in which sponsors, underwriters, and payers participate in a policy or program.",
+      "source" : "**Definition:** Set of codes indicating the manner in which sponsors, underwriters, and payers participate in a policy or program.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_PayorParticipationFunction",
+      "source" : "PayorParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_PayorParticipationFunction@definition",
+      "original" : "Definition: Set of codes indicating the manner in which payors participate in a policy or program.</",
+      "source" : "**Definition:** Set of codes indicating the manner in which payors participate in a policy or program.</",
+      "target" : "!!"
+    },
+    {
+      "id" : "CLMADJ",
+      "source" : "claims adjudication",
+      "target" : ""
+    },
+    {
+      "id" : "CLMADJ@definition",
+      "original" : "Definition: Manages all operations required to adjudicate fee for service claims or managed care encounter reports.",
+      "source" : "**Definition:** Manages all operations required to adjudicate fee for service claims or managed care encounter reports.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ENROLL",
+      "source" : "enrollment broker",
+      "target" : ""
+    },
+    {
+      "id" : "ENROLL@definition",
+      "original" : "Definition: Managing the enrollment of covered parties.",
+      "source" : "**Definition:** Managing the enrollment of covered parties.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FFSMGT",
+      "source" : "ffs management",
+      "target" : ""
+    },
+    {
+      "id" : "FFSMGT@definition",
+      "original" : "Definition: Managing all operations required to administer a fee for service or indemnity health plan including enrolling covered parties and providing customer service, provider contracting, claims payment, care management and utilization review.",
+      "source" : "**Definition:** Managing all operations required to administer a fee for service or indemnity health plan including enrolling covered parties and providing customer service, provider contracting, claims payment, care management and utilization review.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MCMGT",
+      "source" : "managed care management",
+      "target" : ""
+    },
+    {
+      "id" : "MCMGT@definition",
+      "original" : "Definition: Managing all operations required to administer a managed care plan including enrolling covered parties and providing customer service,, provider contracting, claims payment, care management and utilization review.",
+      "source" : "**Definition:** Managing all operations required to administer a managed care plan including enrolling covered parties and providing customer service,, provider contracting, claims payment, care management and utilization review.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PROVMGT",
+      "source" : "provider management",
+      "target" : ""
+    },
+    {
+      "id" : "PROVMGT@definition",
+      "original" : "Definition: Managing provider contracting, provider services, credentialing, profiling, performance measures, and ensuring network adequacy.",
+      "source" : "**Definition:** Managing provider contracting, provider services, credentialing, profiling, performance measures, and ensuring network adequacy.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UMGT",
+      "source" : "utilization management",
+      "target" : ""
+    },
+    {
+      "id" : "UMGT@definition",
+      "original" : "Definition: Managing utilization of services by ensuring that providers adhere to, e.g., payeraTMs clinical protocols for medical appropriateness and standards of medical necessity.  May include management of authorizations for services and referrals.",
+      "source" : "**Definition:** Managing utilization of services by ensuring that providers adhere to, e.g., payeraTMs clinical protocols for medical appropriateness and standards of medical necessity. May include management of authorizations for services and referrals.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_SponsorParticipationFunction",
+      "source" : "SponsorParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_SponsorParticipationFunction@definition",
+      "original" : "Definition: Set of codes indicating the manner in which sponsors participate in a policy or program. NOTE: use only when the Sponsor is not further specified with a SponsorRoleType as being either a fully insured sponsor or a self insured sponsor.",
+      "source" : "**Definition:** Set of codes indicating the manner in which sponsors participate in a policy or program. NOTE: use only when the Sponsor is not further specified with a SponsorRoleType as being either a fully insured sponsor or a self insured sponsor.",
+      "target" : "!!"
+    },
+    {
+      "id" : "FULINRD",
+      "source" : "fully insured",
+      "target" : ""
+    },
+    {
+      "id" : "FULINRD@definition",
+      "original" : "Definition: Responsibility taken by a sponsor to contract with one or more underwriters for the assumption of full responsibility for the risk and administration of a policy or program.",
+      "source" : "**Definition:** Responsibility taken by a sponsor to contract with one or more underwriters for the assumption of full responsibility for the risk and administration of a policy or program.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SELFINRD",
+      "source" : "self insured",
+      "target" : ""
+    },
+    {
+      "id" : "SELFINRD@definition",
+      "original" : "Definition: Responsibility taken by a sponsor to organize the underwriting of risk and administration of a policy or program.",
+      "source" : "**Definition:** Responsibility taken by a sponsor to organize the underwriting of risk and administration of a policy or program.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_UnderwriterParticipationFunction",
+      "source" : "UnderwriterParticipationFunction",
+      "target" : ""
+    },
+    {
+      "id" : "_UnderwriterParticipationFunction@definition",
+      "original" : "Definition: Set of codes indicating the manner in which underwriters participate in a policy or program.",
+      "source" : "**Definition:** Set of codes indicating the manner in which underwriters participate in a policy or program.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PAYORCNTR",
+      "source" : "payor contracting",
+      "target" : ""
+    },
+    {
+      "id" : "PAYORCNTR@definition",
+      "original" : "Definition: Contracting for the provision and administration of health services to payors while retaining the risk for coverage.  Contracting may be for all provision and administration; or for provision of certain types of services; for provision of services by region; and by types of administration, e.g., claims adjudication, enrollment, provider management, and utilization management.  Typically done by underwriters for sponsors who need coverage provided to covered parties in multiple regions.  The underwriter may act as the payor in some, but not all of the regions in which coverage is provided.",
+      "source" : "**Definition:** Contracting for the provision and administration of health services to payors while retaining the risk for coverage. Contracting may be for all provision and administration; or for provision of certain types of services; for provision of services by region; and by types of administration, e.g., claims adjudication, enrollment, provider management, and utilization management. Typically done by underwriters for sponsors who need coverage provided to covered parties in multiple regions. The underwriter may act as the payor in some, but not all of the regions in which coverage is provided.",
+      "target" : "!!"
+    },
+    {
+      "id" : "REINS",
+      "source" : "reinsures",
+      "target" : ""
+    },
+    {
+      "id" : "REINS@definition",
+      "original" : "Definition: Underwriting reinsurance for another underwriter for the policy or program.",
+      "source" : "**Definition:** Underwriting reinsurance for another underwriter for the policy or program.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RETROCES",
+      "source" : "retrocessionaires",
+      "target" : ""
+    },
+    {
+      "id" : "RETROCES@definition",
+      "original" : "Definition: Underwriting reinsurance for another reinsurer.",
+      "source" : "**Definition:** Underwriting reinsurance for another reinsurer.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUBCTRT",
+      "source" : "subcontracting risk",
+      "target" : ""
+    },
+    {
+      "id" : "SUBCTRT@definition",
+      "original" : "Definition: Delegating risk for a policy or program to one or more subcontracting underwriters, e.g., a major health insurer may delegate risk for provision of coverage under a national health plan to other underwriters by region .",
+      "source" : "**Definition:** Delegating risk for a policy or program to one or more subcontracting underwriters, e.g., a major health insurer may delegate risk for provision of coverage under a national health plan to other underwriters by region .",
+      "target" : "!!"
+    },
+    {
+      "id" : "UNDERWRTNG",
+      "source" : "underwriting",
+      "target" : ""
+    },
+    {
+      "id" : "UNDERWRTNG@definition",
+      "original" : "Definition: Provision of underwriting analysis for another underwriter without assumption of risk.",
+      "source" : "**Definition:** Provision of underwriting analysis for another underwriter without assumption of risk.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ADMPHYS",
+      "source" : "admitting physician",
+      "target" : ""
+    },
+    {
+      "id" : "ADMPHYS@definition",
+      "source" : "A physician who admitted a patient to a hospital or other care unit that is the context of this service.",
+      "target" : ""
+    },
+    {
+      "id" : "ANEST",
+      "source" : "anesthesist",
+      "target" : ""
+    },
+    {
+      "id" : "ANEST@definition",
+      "original" : "In a typical anesthesia setting an anesthesiologist or anesthesia resident in charge of the anesthesia and life support, but only a witness to the surgical procedure itself.  To clarify responsibilities anesthesia should always be represented as a separate service related to the surgery.",
+      "source" : "In a typical anesthesia setting an anesthesiologist or anesthesia resident in charge of the anesthesia and life support, but only a witness to the surgical procedure itself. To clarify responsibilities anesthesia should always be represented as a separate service related to the surgery.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ANRS",
+      "source" : "anesthesia nurse",
+      "target" : ""
+    },
+    {
+      "id" : "ANRS@definition",
+      "source" : "In a typical anesthesia setting the nurse principally assisting the anesthesiologist during the critical periods.",
+      "target" : ""
+    },
+    {
+      "id" : "ASSEMBLER",
+      "source" : "assembly software",
+      "target" : ""
+    },
+    {
+      "id" : "ASSEMBLER@definition",
+      "original" : "A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact.\\n                           UsageConstraint: ASSEMBLER ParticipationFunction should be used with DEV (device) ParticipationType.",
+      "source" : "A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact.\r\n\r\n*UsageConstraint:* ASSEMBLER ParticipationFunction should be used with DEV (device) ParticipationType.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ATTPHYS",
+      "source" : "attending physician",
+      "target" : ""
+    },
+    {
+      "id" : "ATTPHYS@definition",
+      "source" : "A physician who is primarily responsible for a patient during the hospitalization, which is the context of the service.",
+      "target" : ""
+    },
+    {
+      "id" : "COMPOSER",
+      "source" : "composer software",
+      "target" : ""
+    },
+    {
+      "id" : "COMPOSER@definition",
+      "original" : "A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact.\\n                           UsageConstraint: COMPOSER ParticipationFunction should be used with DEV (device) ParticipationType.\\r\\n\\n                        \\n                           Usage Note: This code will enable implementers to more specifically represent the manner in which a Device participated in and facilitated the generation of a CDA Clinical Document or a CDA Entry by the responsible Author, which is comprised of the Author's newly entered content, and may include the pre-existing content selected by the Author, for the purpose of establishing the provenance and accountability for these acts.",
+      "source" : "A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact.\r\n\r\n*UsageConstraint:* COMPOSER ParticipationFunction should be used with DEV (device) ParticipationType.\r\n\r\n*Usage Note:* This code will enable implementers to more specifically represent the manner in which a Device participated in and facilitated the generation of a CDA Clinical Document or a CDA Entry by the responsible Author, which is comprised of the Author's newly entered content, and may include the pre-existing content selected by the Author, for the purpose of establishing the provenance and accountability for these acts.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DISPHYS",
+      "source" : "discharging physician",
+      "target" : ""
+    },
+    {
+      "id" : "DISPHYS@definition",
+      "source" : "A physician who discharged a patient from a hospital or other care unit that is the context of this service.",
+      "target" : ""
+    },
+    {
+      "id" : "FASST",
+      "source" : "first assistant surgeon",
+      "target" : ""
+    },
+    {
+      "id" : "FASST@definition",
+      "original" : "In a typical surgery setting the assistant facing the primary surgeon.  The first assistant performs parts of the operation and assists in others (e.g., incision, approach, electrocoutering, ligatures, sutures).",
+      "source" : "In a typical surgery setting the assistant facing the primary surgeon. The first assistant performs parts of the operation and assists in others (e.g., incision, approach, electrocoutering, ligatures, sutures).",
+      "target" : "!!"
+    },
+    {
+      "id" : "MDWF",
+      "source" : "midwife",
+      "target" : ""
+    },
+    {
+      "id" : "MDWF@definition",
+      "source" : "A person (usually female) helping a woman deliver a baby. Responsibilities vary locally, ranging from a mere optional assistant to a full required participant, responsible for (normal) births and pre- and post-natal care for both mother and baby.",
+      "target" : ""
+    },
+    {
+      "id" : "NASST",
+      "source" : "nurse assistant",
+      "target" : ""
+    },
+    {
+      "id" : "NASST@definition",
+      "source" : "In a typical surgery setting the non-sterile nurse handles material supply from the stock, forwards specimen to pathology, and helps with other non-sterile tasks (e.g., phone calls, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "PCP",
+      "source" : "primary care physician",
+      "target" : ""
+    },
+    {
+      "id" : "PCP@definition",
+      "source" : "The healthcare provider that holds primary responsibility for the overall care of a patient.",
+      "target" : ""
+    },
+    {
+      "id" : "PRISURG",
+      "source" : "primary surgeon",
+      "target" : ""
+    },
+    {
+      "id" : "PRISURG@definition",
+      "source" : "In a typical surgery setting the primary performing surgeon.",
+      "target" : ""
+    },
+    {
+      "id" : "REVIEWER",
+      "source" : "reviewer",
+      "target" : ""
+    },
+    {
+      "id" : "REVIEWER@definition",
+      "original" : "A verifier who is accountable for reviewing and asserting that the verification of an Act complies with jurisdictional or organizational policy.\\r\\n\\n                        \\n                           UsageConstraint: UsageConstraint:  Specifies the exact function that an actor is authorized to have as a verifier of an Act.  Connotes that a specialized verifier asserts compliance for veracity of the review per jurisdictional or organizational policy.  E.g., The Provider who takes responsibility for authenticity of a record submitted to a payer.\\r\\n\\n                        REVIEW ParticipationFunction should be used with VFR (verifier)",
+      "source" : "A verifier who is accountable for reviewing and asserting that the verification of an Act complies with jurisdictional or organizational policy.\r\n\r\n*UsageConstraint:* UsageConstraint: Specifies the exact function that an actor is authorized to have as a verifier of an Act. Connotes that a specialized verifier asserts compliance for veracity of the review per jurisdictional or organizational policy. E.g., The Provider who takes responsibility for authenticity of a record submitted to a payer.\r\n\r\nREVIEW ParticipationFunction should be used with VFR (verifier)",
+      "target" : "!!"
+    },
+    {
+      "id" : "RNDPHYS",
+      "source" : "rounding physician",
+      "target" : ""
+    },
+    {
+      "id" : "RNDPHYS@definition",
+      "source" : "A physician who made rounds on a patient in a hospital or other care center.",
+      "target" : ""
+    },
+    {
+      "id" : "SASST",
+      "source" : "second assistant surgeon",
+      "target" : ""
+    },
+    {
+      "id" : "SASST@definition",
+      "source" : "In a typical surgery setting the assistant who primarily holds the hooks.",
+      "target" : ""
+    },
+    {
+      "id" : "SNRS",
+      "source" : "scrub nurse",
+      "target" : ""
+    },
+    {
+      "id" : "SNRS@definition",
+      "source" : "In a typical surgery setting the nurse in charge of the instrumentation.",
+      "target" : ""
+    },
+    {
+      "id" : "TASST",
+      "source" : "third assistant",
+      "target" : ""
+    },
+    {
+      "id" : "TASST@definition",
+      "source" : "In a typical surgery setting there is rarely a third assistant (e.g., in some Hip operations the third assistant postures the affected leg).",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUCG@definition",
+      "source" : "Description:Caregiver authorized to receive patient health information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AULR@definition",
+      "source" : "Description:Provider with legitimate relationship authorized to receive patient health information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUTM@definition",
+      "source" : "Description:Member of care team authorized to receive patient health information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUWA@definition",
+      "source" : "Description:Entities within specified work area authorized to receive patient health information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GRDCON@definition",
+      "source" : "Description:Legal guardian of the subject of consent authorized to author a consent directive for the subject of consent.",
+      "target" : ""
+    },
+    {
+      "id" : "!!POACON@definition",
+      "source" : "Description:Person authorized with healthcare power of attorney to author a  consent directive for the subject of consent.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRCON@definition",
+      "source" : "Description:Personal representative of the subject of consent authorized to author a consent directive for the subject of consent.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PROMSK@definition",
+      "source" : "Definition:Provider authorized to mask information to protect the patient, a third party, or to ensure that the provider has consulted with the patient prior to release of this information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUBCON@definition",
+      "source" : "Description:Subject of consent authorized to author a consent directive.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUCOV@definition",
+      "source" : "Description:Entity authorized to override a consent directive.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUEMROV@definition",
+      "source" : "Description:Entity  authorized to override a consent directive or privacy policy in an emergency.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_CoverageParticipationFunction@definition",
+      "source" : "Definition: Set of codes indicating the manner in which sponsors, underwriters, and payers participate in a policy or program.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_PayorParticipationFunction@definition",
+      "source" : "Definition: Set of codes indicating the manner in which payors participate in a policy or program.</",
+      "target" : ""
+    },
+    {
+      "id" : "!!CLMADJ@definition",
+      "source" : "Definition: Manages all operations required to adjudicate fee for service claims or managed care encounter reports.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENROLL@definition",
+      "source" : "Definition: Managing the enrollment of covered parties.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FFSMGT@definition",
+      "source" : "Definition: Managing all operations required to administer a fee for service or indemnity health plan including enrolling covered parties and providing customer service, provider contracting, claims payment, care management and utilization review.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MCMGT@definition",
+      "source" : "Definition: Managing all operations required to administer a managed care plan including enrolling covered parties and providing customer service,, provider contracting, claims payment, care management and utilization review.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PROVMGT@definition",
+      "source" : "Definition: Managing provider contracting, provider services, credentialing, profiling, performance measures, and ensuring network adequacy.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UMGT@definition",
+      "source" : "Definition: Managing utilization of services by ensuring that providers adhere to, e.g., payeraTMs clinical protocols for medical appropriateness and standards of medical necessity.  May include management of authorizations for services and referrals.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_SponsorParticipationFunction@definition",
+      "source" : "Definition: Set of codes indicating the manner in which sponsors participate in a policy or program. NOTE: use only when the Sponsor is not further specified with a SponsorRoleType as being either a fully insured sponsor or a self insured sponsor.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FULINRD@definition",
+      "source" : "Definition: Responsibility taken by a sponsor to contract with one or more underwriters for the assumption of full responsibility for the risk and administration of a policy or program.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SELFINRD@definition",
+      "source" : "Definition: Responsibility taken by a sponsor to organize the underwriting of risk and administration of a policy or program.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_UnderwriterParticipationFunction@definition",
+      "source" : "Definition: Set of codes indicating the manner in which underwriters participate in a policy or program.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PAYORCNTR@definition",
+      "source" : "Definition: Contracting for the provision and administration of health services to payors while retaining the risk for coverage.  Contracting may be for all provision and administration; or for provision of certain types of services; for provision of services by region; and by types of administration, e.g., claims adjudication, enrollment, provider management, and utilization management.  Typically done by underwriters for sponsors who need coverage provided to covered parties in multiple regions.  The underwriter may act as the payor in some, but not all of the regions in which coverage is provided.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REINS@definition",
+      "source" : "Definition: Underwriting reinsurance for another underwriter for the policy or program.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RETROCES@definition",
+      "source" : "Definition: Underwriting reinsurance for another reinsurer.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUBCTRT@definition",
+      "source" : "Definition: Delegating risk for a policy or program to one or more subcontracting underwriters, e.g., a major health insurer may delegate risk for provision of coverage under a national health plan to other underwriters by region .",
+      "target" : ""
+    },
+    {
+      "id" : "!!UNDERWRTNG@definition",
+      "source" : "Definition: Provision of underwriting analysis for another underwriter without assumption of risk.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ANEST@definition",
+      "source" : "In a typical anesthesia setting an anesthesiologist or anesthesia resident in charge of the anesthesia and life support, but only a witness to the surgical procedure itself.  To clarify responsibilities anesthesia should always be represented as a separate service related to the surgery.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ASSEMBLER@definition",
+      "source" : "A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact.\\n                           UsageConstraint: ASSEMBLER ParticipationFunction should be used with DEV (device) ParticipationType.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COMPOSER@definition",
+      "source" : "A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact.\\n                           UsageConstraint: COMPOSER ParticipationFunction should be used with DEV (device) ParticipationType.\\r\\n\\n                        \\n                           Usage Note: This code will enable implementers to more specifically represent the manner in which a Device participated in and facilitated the generation of a CDA Clinical Document or a CDA Entry by the responsible Author, which is comprised of the Author's newly entered content, and may include the pre-existing content selected by the Author, for the purpose of establishing the provenance and accountability for these acts.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FASST@definition",
+      "source" : "In a typical surgery setting the assistant facing the primary surgeon.  The first assistant performs parts of the operation and assists in others (e.g., incision, approach, electrocoutering, ligatures, sutures).",
+      "target" : ""
+    },
+    {
+      "id" : "!!REVIEWER@definition",
+      "source" : "A verifier who is accountable for reviewing and asserting that the verification of an Act complies with jurisdictional or organizational policy.\\r\\n\\n                        \\n                           UsageConstraint: UsageConstraint:  Specifies the exact function that an actor is authorized to have as a verifier of an Act.  Connotes that a specialized verifier asserts compliance for veracity of the review per jurisdictional or organizational policy.  E.g., The Provider who takes responsibility for authenticity of a record submitted to a payer.\\r\\n\\n                        REVIEW ParticipationFunction should be used with VFR (verifier)",
+      "target" : ""
+    }]
+  }]
+}

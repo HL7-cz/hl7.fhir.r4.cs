@@ -1,0 +1,1007 @@
+{
+  "id" : "CodeSystem-v3-VaccineType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "1",
+      "source" : "DTP",
+      "target" : ""
+    },
+    {
+      "id" : "1@definition",
+      "source" : "diphtheria, tetanus toxoids and pertussis vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "10",
+      "source" : "IPV",
+      "target" : ""
+    },
+    {
+      "id" : "10@definition",
+      "source" : "poliovirus vaccine, inactivated",
+      "target" : ""
+    },
+    {
+      "id" : "100",
+      "source" : "pneumococcal conjugate",
+      "target" : ""
+    },
+    {
+      "id" : "100@definition",
+      "source" : "pneumococcal conjugate vaccine, polyvalent",
+      "target" : ""
+    },
+    {
+      "id" : "101",
+      "source" : "typhoid, ViCPs",
+      "target" : ""
+    },
+    {
+      "id" : "101@definition",
+      "source" : "Typhoid Vi capsular polysaccharide vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "11",
+      "source" : "pertussis",
+      "target" : ""
+    },
+    {
+      "id" : "11@definition",
+      "source" : "pertussis vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "12",
+      "source" : "diphtheria antitoxin",
+      "target" : ""
+    },
+    {
+      "id" : "12@definition",
+      "source" : "diphtheria antitoxin",
+      "target" : ""
+    },
+    {
+      "id" : "13",
+      "source" : "TIG",
+      "target" : ""
+    },
+    {
+      "id" : "13@definition",
+      "source" : "tetanus immune globulin",
+      "target" : ""
+    },
+    {
+      "id" : "14",
+      "source" : "IG, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "14@definition",
+      "source" : "immune globulin, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "15",
+      "source" : "influenza, split (incl. purified surface antigen)",
+      "target" : ""
+    },
+    {
+      "id" : "15@definition",
+      "source" : "influenza virus vaccine, split virus (incl. purified surface antigen)",
+      "target" : ""
+    },
+    {
+      "id" : "16",
+      "source" : "influenza, whole",
+      "target" : ""
+    },
+    {
+      "id" : "16@definition",
+      "source" : "influenza virus vaccine, whole virus",
+      "target" : ""
+    },
+    {
+      "id" : "17",
+      "source" : "Hib, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "17@definition",
+      "source" : "Haemophilus influenzae type b vaccine, conjugate NOS",
+      "target" : ""
+    },
+    {
+      "id" : "18",
+      "source" : "rabies, intramuscular injection",
+      "target" : ""
+    },
+    {
+      "id" : "18@definition",
+      "source" : "rabies vaccine, for intramuscular injection",
+      "target" : ""
+    },
+    {
+      "id" : "19",
+      "source" : "BCG",
+      "target" : ""
+    },
+    {
+      "id" : "19@definition",
+      "source" : "Bacillus Calmette-Guerin vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "2",
+      "source" : "OPV",
+      "target" : ""
+    },
+    {
+      "id" : "2@definition",
+      "source" : "poliovirus vaccine, live, oral",
+      "target" : ""
+    },
+    {
+      "id" : "20",
+      "source" : "DTaP",
+      "target" : ""
+    },
+    {
+      "id" : "20@definition",
+      "source" : "diphtheria, tetanus toxoids and acellular pertussis vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "21",
+      "source" : "varicella",
+      "target" : ""
+    },
+    {
+      "id" : "21@definition",
+      "source" : "varicella virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "22",
+      "source" : "DTP-Hib",
+      "target" : ""
+    },
+    {
+      "id" : "22@definition",
+      "source" : "DTP-Haemophilus influenzae type b conjugate vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "23",
+      "source" : "plague",
+      "target" : ""
+    },
+    {
+      "id" : "23@definition",
+      "source" : "plague vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "24",
+      "source" : "Anthrax",
+      "target" : ""
+    },
+    {
+      "id" : "24@definition",
+      "source" : "anthrax vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "25",
+      "source" : "typhoid, oral",
+      "target" : ""
+    },
+    {
+      "id" : "25@definition",
+      "source" : "typhoid vaccine, live, oral",
+      "target" : ""
+    },
+    {
+      "id" : "26",
+      "source" : "Cholera",
+      "target" : ""
+    },
+    {
+      "id" : "26@definition",
+      "source" : "cholera vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "27",
+      "source" : "botulinum antitoxin",
+      "target" : ""
+    },
+    {
+      "id" : "27@definition",
+      "source" : "botulinum antitoxin",
+      "target" : ""
+    },
+    {
+      "id" : "28",
+      "source" : "DT (pediatric)",
+      "target" : ""
+    },
+    {
+      "id" : "28@definition",
+      "source" : "diphtheria and tetanus toxoids, adsorbed for pediatric use",
+      "target" : ""
+    },
+    {
+      "id" : "29",
+      "source" : "CMVIG",
+      "target" : ""
+    },
+    {
+      "id" : "29@definition",
+      "source" : "cytomegalovirus immune globulin, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "3",
+      "source" : "MMR",
+      "target" : ""
+    },
+    {
+      "id" : "3@definition",
+      "source" : "measles, mumps and rubella virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "30",
+      "source" : "HBIG",
+      "target" : ""
+    },
+    {
+      "id" : "30@definition",
+      "source" : "hepatitis B immune globulin",
+      "target" : ""
+    },
+    {
+      "id" : "31",
+      "source" : "Hep A, pediatric, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "31@definition",
+      "source" : "hepatitis A vaccine, pediatric dosage, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "32",
+      "source" : "meningococcal",
+      "target" : ""
+    },
+    {
+      "id" : "32@definition",
+      "source" : "meningococcal polysaccharide vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "33",
+      "source" : "pneumococcal",
+      "target" : ""
+    },
+    {
+      "id" : "33@definition",
+      "source" : "pneumococcal polysaccharide vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "34",
+      "source" : "RIG",
+      "target" : ""
+    },
+    {
+      "id" : "34@definition",
+      "source" : "rabies immune globulin",
+      "target" : ""
+    },
+    {
+      "id" : "35",
+      "source" : "tetanus toxoid",
+      "target" : ""
+    },
+    {
+      "id" : "35@definition",
+      "source" : "tetanus toxoid",
+      "target" : ""
+    },
+    {
+      "id" : "36",
+      "source" : "VZIG",
+      "target" : ""
+    },
+    {
+      "id" : "36@definition",
+      "source" : "varicella zoster immune globulin",
+      "target" : ""
+    },
+    {
+      "id" : "37",
+      "source" : "yellow fever",
+      "target" : ""
+    },
+    {
+      "id" : "37@definition",
+      "source" : "yellow fever vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "38",
+      "source" : "rubella/mumps",
+      "target" : ""
+    },
+    {
+      "id" : "38@definition",
+      "source" : "rubella and mumps virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "39",
+      "source" : "Japanese encephalitis",
+      "target" : ""
+    },
+    {
+      "id" : "39@definition",
+      "source" : "Japanese encephalitis vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "4",
+      "source" : "M/R",
+      "target" : ""
+    },
+    {
+      "id" : "4@definition",
+      "source" : "measles and rubella virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "40",
+      "source" : "rabies, intradermal injection",
+      "target" : ""
+    },
+    {
+      "id" : "40@definition",
+      "source" : "rabies vaccine, for intradermal injection",
+      "target" : ""
+    },
+    {
+      "id" : "41",
+      "source" : "typhoid, parenteral",
+      "target" : ""
+    },
+    {
+      "id" : "41@definition",
+      "source" : "typhoid vaccine, parenteral, other than acetone-killed, dried",
+      "target" : ""
+    },
+    {
+      "id" : "42",
+      "source" : "Hep B, adolescent/high risk infant",
+      "target" : ""
+    },
+    {
+      "id" : "42@definition",
+      "source" : "hepatitis B vaccine, adolescent/high risk infant dosage",
+      "target" : ""
+    },
+    {
+      "id" : "43",
+      "source" : "Hep B, adult",
+      "target" : ""
+    },
+    {
+      "id" : "43@definition",
+      "source" : "hepatitis B vaccine, adult dosage",
+      "target" : ""
+    },
+    {
+      "id" : "44",
+      "source" : "Hep B, dialysis",
+      "target" : ""
+    },
+    {
+      "id" : "44@definition",
+      "source" : "hepatitis B vaccine, dialysis patient dosage",
+      "target" : ""
+    },
+    {
+      "id" : "45",
+      "source" : "Hep B, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "45@definition",
+      "source" : "hepatitis B vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "46",
+      "source" : "Hib (PRP-D)",
+      "target" : ""
+    },
+    {
+      "id" : "46@definition",
+      "source" : "Haemophilus influenzae type b vaccine, PRP-D conjugate",
+      "target" : ""
+    },
+    {
+      "id" : "47",
+      "source" : "Hib (HbOC)",
+      "target" : ""
+    },
+    {
+      "id" : "47@definition",
+      "source" : "Haemophilus influenzae type b vaccine, HbOC conjugate",
+      "target" : ""
+    },
+    {
+      "id" : "48",
+      "source" : "Hib (PRP-T)",
+      "target" : ""
+    },
+    {
+      "id" : "48@definition",
+      "source" : "Haemophilus influenzae type b vaccine, PRP-T conjugate",
+      "target" : ""
+    },
+    {
+      "id" : "49",
+      "source" : "Hib (PRP-OMP)",
+      "target" : ""
+    },
+    {
+      "id" : "49@definition",
+      "source" : "Haemophilus influenzae type b vaccine, PRP-OMP conjugate",
+      "target" : ""
+    },
+    {
+      "id" : "5",
+      "source" : "measles",
+      "target" : ""
+    },
+    {
+      "id" : "5@definition",
+      "source" : "measles virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "50",
+      "source" : "DTaPHib",
+      "target" : ""
+    },
+    {
+      "id" : "50@definition",
+      "source" : "DTaP-Haemophilus influenzae type b conjugate vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "51",
+      "source" : "Hib-Hep B",
+      "target" : ""
+    },
+    {
+      "id" : "51@definition",
+      "source" : "Haemophilus influenzae type b conjugate and Hepatitis B vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "52",
+      "source" : "Hep A, adult",
+      "target" : ""
+    },
+    {
+      "id" : "52@definition",
+      "source" : "hepatitis A vaccine, adult dosage",
+      "target" : ""
+    },
+    {
+      "id" : "53",
+      "source" : "typhoid, parenteral, AKD (U.S. military)",
+      "target" : ""
+    },
+    {
+      "id" : "53@definition",
+      "source" : "typhoid vaccine, parenteral, acetone-killed, dried (U.S. military)",
+      "target" : ""
+    },
+    {
+      "id" : "54",
+      "source" : "adenovirus, type 4",
+      "target" : ""
+    },
+    {
+      "id" : "54@definition",
+      "source" : "adenovirus vaccine, type 4, live, oral",
+      "target" : ""
+    },
+    {
+      "id" : "55",
+      "source" : "adenovirus, type 7",
+      "target" : ""
+    },
+    {
+      "id" : "55@definition",
+      "source" : "adenovirus vaccine, type 7, live, oral",
+      "target" : ""
+    },
+    {
+      "id" : "56",
+      "source" : "dengue fever",
+      "target" : ""
+    },
+    {
+      "id" : "56@definition",
+      "source" : "dengue fever vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "57",
+      "source" : "Hantavirus",
+      "target" : ""
+    },
+    {
+      "id" : "57@definition",
+      "source" : "hantavirus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "58",
+      "source" : "Hep C",
+      "target" : ""
+    },
+    {
+      "id" : "58@definition",
+      "source" : "hepatitis C vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "59",
+      "source" : "Hep E",
+      "target" : ""
+    },
+    {
+      "id" : "59@definition",
+      "source" : "hepatitis E vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "6",
+      "source" : "rubella",
+      "target" : ""
+    },
+    {
+      "id" : "6@definition",
+      "source" : "rubella virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "60",
+      "source" : "herpes simplex 2",
+      "target" : ""
+    },
+    {
+      "id" : "60@definition",
+      "source" : "herpes simplex virus, type 2 vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "61",
+      "source" : "HIV",
+      "target" : ""
+    },
+    {
+      "id" : "61@definition",
+      "source" : "human immunodeficiency virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "62",
+      "source" : "HPV",
+      "target" : ""
+    },
+    {
+      "id" : "62@definition",
+      "source" : "human papilloma virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "63",
+      "source" : "Junin virus",
+      "target" : ""
+    },
+    {
+      "id" : "63@definition",
+      "source" : "Junin virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "64",
+      "source" : "leishmaniasis",
+      "target" : ""
+    },
+    {
+      "id" : "64@definition",
+      "source" : "leishmaniasis vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "65",
+      "source" : "leprosy",
+      "target" : ""
+    },
+    {
+      "id" : "65@definition",
+      "source" : "leprosy vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "66",
+      "source" : "Lyme disease",
+      "target" : ""
+    },
+    {
+      "id" : "66@definition",
+      "source" : "Lyme disease vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "67",
+      "source" : "malaria",
+      "target" : ""
+    },
+    {
+      "id" : "67@definition",
+      "source" : "malaria vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "68",
+      "source" : "melanoma",
+      "target" : ""
+    },
+    {
+      "id" : "68@definition",
+      "source" : "melanoma vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "69",
+      "source" : "parainfluenza-3",
+      "target" : ""
+    },
+    {
+      "id" : "69@definition",
+      "source" : "parainfluenza-3 virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "7",
+      "source" : "mumps",
+      "target" : ""
+    },
+    {
+      "id" : "7@definition",
+      "source" : "mumps virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "70",
+      "source" : "Q fever",
+      "target" : ""
+    },
+    {
+      "id" : "70@definition",
+      "source" : "Q fever vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "71",
+      "source" : "RSV-IGIV",
+      "target" : ""
+    },
+    {
+      "id" : "71@definition",
+      "source" : "respiratory syncytial virus immune globulin, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "72",
+      "source" : "rheumatic fever",
+      "target" : ""
+    },
+    {
+      "id" : "72@definition",
+      "source" : "rheumatic fever vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "73",
+      "source" : "Rift Valley fever",
+      "target" : ""
+    },
+    {
+      "id" : "73@definition",
+      "source" : "Rift Valley fever vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "74",
+      "source" : "rotavirus",
+      "target" : ""
+    },
+    {
+      "id" : "74@definition",
+      "source" : "rotavirus vaccine, tetravalent, live, oral",
+      "target" : ""
+    },
+    {
+      "id" : "75",
+      "source" : "smallpox",
+      "target" : ""
+    },
+    {
+      "id" : "75@definition",
+      "source" : "smallpox vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "76",
+      "source" : "Staphylococcus bacterio lysate",
+      "target" : ""
+    },
+    {
+      "id" : "76@definition",
+      "source" : "Staphylococcus bacteriophage lysate",
+      "target" : ""
+    },
+    {
+      "id" : "77",
+      "source" : "tick-borne encephalitis",
+      "target" : ""
+    },
+    {
+      "id" : "77@definition",
+      "source" : "tick-borne encephalitis vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "78",
+      "source" : "tularemia vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "78@definition",
+      "source" : "tularemia vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "79",
+      "source" : "vaccinia immune globulin",
+      "target" : ""
+    },
+    {
+      "id" : "79@definition",
+      "source" : "vaccinia immune globulin",
+      "target" : ""
+    },
+    {
+      "id" : "8",
+      "source" : "Hep B, adolescent or pediatric",
+      "target" : ""
+    },
+    {
+      "id" : "8@definition",
+      "source" : "hepatitis B vaccine, pediatric or pediatric/adolescent dosage",
+      "target" : ""
+    },
+    {
+      "id" : "80",
+      "source" : "VEE, live",
+      "target" : ""
+    },
+    {
+      "id" : "80@definition",
+      "source" : "Venezuelan equine encephalitis, live, attenuated",
+      "target" : ""
+    },
+    {
+      "id" : "81",
+      "source" : "VEE, inactivated",
+      "target" : ""
+    },
+    {
+      "id" : "81@definition",
+      "source" : "Venezuelan equine encephalitis, inactivated",
+      "target" : ""
+    },
+    {
+      "id" : "82",
+      "source" : "adenovirus, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "82@definition",
+      "source" : "adenovirus vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "83",
+      "source" : "Hep A, ped/adol, 2 dose",
+      "target" : ""
+    },
+    {
+      "id" : "83@definition",
+      "source" : "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule",
+      "target" : ""
+    },
+    {
+      "id" : "84",
+      "source" : "Hep A, ped/adol, 3 dose",
+      "target" : ""
+    },
+    {
+      "id" : "84@definition",
+      "source" : "hepatitis A vaccine, pediatric/adolescent dosage, 3 dose schedule",
+      "target" : ""
+    },
+    {
+      "id" : "85",
+      "source" : "Hep A, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "85@definition",
+      "source" : "hepatitis A vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "86",
+      "source" : "IG",
+      "target" : ""
+    },
+    {
+      "id" : "86@definition",
+      "source" : "immune globulin, intramuscular",
+      "target" : ""
+    },
+    {
+      "id" : "87",
+      "source" : "IGIV",
+      "target" : ""
+    },
+    {
+      "id" : "87@definition",
+      "source" : "immune globulin, intravenous",
+      "target" : ""
+    },
+    {
+      "id" : "88",
+      "source" : "influenza, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "88@definition",
+      "source" : "influenza virus vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "89",
+      "source" : "polio, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "89@definition",
+      "source" : "poliovirus vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "9",
+      "source" : "Td (adult)",
+      "target" : ""
+    },
+    {
+      "id" : "9@definition",
+      "source" : "tetanus and diphtheria toxoids, adsorbed for adult use",
+      "target" : ""
+    },
+    {
+      "id" : "90",
+      "source" : "rabies, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "90@definition",
+      "source" : "rabies vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "91",
+      "source" : "typhoid, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "91@definition",
+      "source" : "typhoid vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "92",
+      "source" : "VEE, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "92@definition",
+      "source" : "Venezuelan equine encephalitis vaccine, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "93",
+      "source" : "RSV-Mab",
+      "target" : ""
+    },
+    {
+      "id" : "93@definition",
+      "source" : "respiratory syncytial virus monoclonal antibody (palivizumab), intramuscular",
+      "target" : ""
+    },
+    {
+      "id" : "94",
+      "source" : "MMRV",
+      "target" : ""
+    },
+    {
+      "id" : "94@definition",
+      "source" : "measles, mumps, rubella, and varicella virus vaccine",
+      "target" : ""
+    },
+    {
+      "id" : "95",
+      "source" : "TST-OT tine test",
+      "target" : ""
+    },
+    {
+      "id" : "95@definition",
+      "source" : "tuberculin skin test; old tuberculin, multipuncture device",
+      "target" : ""
+    },
+    {
+      "id" : "96",
+      "source" : "TST-PPD intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "96@definition",
+      "source" : "tuberculin skin test; purified protein derivative solution, intradermal",
+      "target" : ""
+    },
+    {
+      "id" : "97",
+      "source" : "TST-PPD tine test",
+      "target" : ""
+    },
+    {
+      "id" : "97@definition",
+      "source" : "tuberculin skin test; purified protein derivative, multipuncture device",
+      "target" : ""
+    },
+    {
+      "id" : "98",
+      "source" : "TST, NOS",
+      "target" : ""
+    },
+    {
+      "id" : "98@definition",
+      "source" : "tuberculin skin test; NOS",
+      "target" : ""
+    }]
+  }]
+}

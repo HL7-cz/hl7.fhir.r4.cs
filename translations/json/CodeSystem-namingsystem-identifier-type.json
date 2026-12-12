@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-namingsystem-identifier-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "oid",
+      "source" : "OID",
+      "target" : ""
+    },
+    {
+      "id" : "oid@definition",
+      "source" : "An ISO object identifier; e.g. 1.2.3.4.5.",
+      "target" : ""
+    },
+    {
+      "id" : "uuid",
+      "source" : "UUID",
+      "target" : ""
+    },
+    {
+      "id" : "uuid@definition",
+      "source" : "A universally unique identifier of the form a5afddf4-e880-459b-876e-e4591b0acc11.",
+      "target" : ""
+    },
+    {
+      "id" : "uri",
+      "source" : "URI",
+      "target" : ""
+    },
+    {
+      "id" : "uri@definition",
+      "source" : "A uniform resource identifier (ideally a URL - uniform resource locator); e.g. http://unitsofmeasure.org.",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Some other type of unique identifier; e.g. HL7-assigned reserved string such as LN for LOINC.",
+      "target" : ""
+    }]
+  }]
+}

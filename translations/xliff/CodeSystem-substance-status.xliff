@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-substance-status" original="Resource CodeSystem-substance-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-substance-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-substance-status" resname="active@definition">
+        <source>The substance is considered for use or reference.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-substance-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-substance-status" resname="inactive@definition">
+        <source>The substance is considered for reference, but not for use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-substance-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-substance-status" resname="entered-in-error@definition">
+        <source>The substance was entered in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-graph-compartment-rule",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "identical",
+      "source" : "Identical",
+      "target" : ""
+    },
+    {
+      "id" : "identical@definition",
+      "source" : "The compartment must be identical (the same literal reference).",
+      "target" : ""
+    },
+    {
+      "id" : "matching",
+      "source" : "Matching",
+      "target" : ""
+    },
+    {
+      "id" : "matching@definition",
+      "source" : "The compartment must be the same - the record must be about the same patient, but the reference may be different.",
+      "target" : ""
+    },
+    {
+      "id" : "different",
+      "source" : "Different",
+      "target" : ""
+    },
+    {
+      "id" : "different@definition",
+      "source" : "The compartment must be different.",
+      "target" : ""
+    },
+    {
+      "id" : "custom",
+      "source" : "Custom",
+      "target" : ""
+    },
+    {
+      "id" : "custom@definition",
+      "source" : "The compartment rule is defined in the accompanying FHIRPath expression.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-location-status" original="Resource CodeSystem-location-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-location-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-status" resname="active@definition">
+        <source>The location is operational.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-status" resname="suspended">
+        <source>Suspended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-status" resname="suspended@definition">
+        <source>The location is temporarily closed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-status" resname="inactive">
+        <source>Inactive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-location-status" resname="inactive@definition">
+        <source>The location is no longer used.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-v2-0298",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "P",
+      "source" : "Pro-rate. Apply this price to this interval, pro-rated by whatever portion of the interval has occurred/been consumed",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Pro-rate. Apply this price to this interval, pro-rated by whatever portion of the interval has occurred/been consumed",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Flat-rate. Apply the entire price to this interval, do not pro-rate the price if the full interval has not occurred/been consumed",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Flat-rate. Apply the entire price to this interval, do not pro-rate the price if the full interval has not occurred/been consumed",
+      "target" : null
+    }]
+  }]
+}

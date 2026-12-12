@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-IdentifierScope" original="Resource CodeSystem-v3-IdentifierScope" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="BUSN">
+        <source>Business Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="BUSN@definition">
+        <source>**Description:** An identifier whose scope is defined by the business practices associated with the object. In contrast to the other scope identifiers, the scope of the use of the id is not necessarily restricted to a single object, but may be reused for other objects closely associated with the object due to business practice.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="OBJ">
+        <source>Object Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="OBJ@definition">
+        <source>**Description:** The identifier associated with a particular object. It remains consistent as the object undergoes state transitions.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="VER">
+        <source>Version Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="VER@definition">
+        <source>**Description:** An identifier that references a particular object as it existed at a given point in time. The identifier **SHALL** change with each state transition on the object. I.e. The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).
+
+ **NOTE:** Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="VW">
+        <source>View Specific Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="VW@definition">
+        <source>**Description:** An identifier that references a particular object as it existed at a given point in time. The identifier **SHALL** change with each state transition on the object.
+
+**Example** The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).
+
+ **NOTE:** Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="!!BUSN@definition">
+        <source>Description: An identifier whose scope is defined by the business practices associated with the object. In contrast to the other scope identifiers, the scope of the use of the id is not necessarily restricted to a single object, but may be reused for other objects closely associated with the object due to business practice.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="!!OBJ@definition">
+        <source>Description: The identifier associated with a particular object. It remains consistent as the object undergoes state transitions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="!!VER@definition">
+        <source>Description: An identifier that references a particular object as it existed at a given point in time. The identifier SHALL change with each state transition on the object. I.e. The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\r\n\n                        \n                            NOTE: Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-IdentifierScope" resname="!!VW@definition">
+        <source>Description: An identifier that references a particular object as it existed at a given point in time. The identifier SHALL change with each state transition on the object.\r\n\n                        \n                           Example The version identifier of an object prior to a 'suspend' state transition is distinct from the identifier of the object after the state transition. Each version identifier can be tied to exactly one ControlAct event which brought that version into being (though the control act may never be instantiated).\r\n\n                        \n                            NOTE: Applications that do not support versioning of objects must ignore and not persist these ids to avoid confusion resulting from leaving the same identifier on an object that undergoes changes.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

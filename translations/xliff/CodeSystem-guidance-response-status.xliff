@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-guidance-response-status" original="Resource CodeSystem-guidance-response-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="success">
+        <source>Success</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="success@definition">
+        <source>The request was processed successfully.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="data-requested">
+        <source>Data Requested</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="data-requested@definition">
+        <source>The request was processed successfully, but more data may result in a more complete evaluation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="data-required">
+        <source>Data Required</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="data-required@definition">
+        <source>The request was processed, but more data is required to complete the evaluation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="in-progress@definition">
+        <source>The request is currently being processed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="failure">
+        <source>Failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="failure@definition">
+        <source>The request was not processed successfully.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="entered-in-error">
+        <source>Entered In Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-guidance-response-status" resname="entered-in-error@definition">
+        <source>The response was entered in error.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

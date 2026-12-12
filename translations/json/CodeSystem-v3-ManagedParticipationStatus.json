@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v3-ManagedParticipationStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "normal",
+      "source" : "normal",
+      "target" : ""
+    },
+    {
+      "id" : "normal@definition",
+      "source" : "The 'typical' state. Excludes \"nullified\" which represents the termination state of a participation instance that was created in error.",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The state representing the fact that the Participation is in progress.",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled",
+      "source" : "cancelled",
+      "target" : ""
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The terminal state resulting from cancellation of the Participation prior to activation.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The terminal state representing the successful completion of the Participation.",
+      "target" : ""
+    },
+    {
+      "id" : "pending",
+      "source" : "pending",
+      "target" : ""
+    },
+    {
+      "id" : "pending@definition",
+      "source" : "The state representing that fact that the Participation has not yet become active.",
+      "target" : ""
+    },
+    {
+      "id" : "nullified",
+      "source" : "nullified",
+      "target" : ""
+    },
+    {
+      "id" : "nullified@definition",
+      "source" : "The state representing the termination of a Participation instance that was created in error.",
+      "target" : ""
+    }]
+  }]
+}

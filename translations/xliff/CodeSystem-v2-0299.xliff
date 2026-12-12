@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0299" original="Resource CodeSystem-v2-0299" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0299" resname="A">
+        <source>No encoding - data are displayable ASCII characters.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0299" resname="A@definition">
+        <source>No encoding - data are displayable ASCII characters.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0299" resname="Hex">
+        <source>Hexadecimal encoding - consecutive pairs of hexadecimal digits represent consecutive single octets.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0299" resname="Hex@definition">
+        <source>Hexadecimal encoding - consecutive pairs of hexadecimal digits represent consecutive single octets.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0299" resname="Base64">
+        <source>Encoding as defined by MIME (Multipurpose Internet Mail Extensions) standard RFC 1521. Four consecutive ASCII characters represent three consecutive octets of binary data. Base64 utilizes a 65-character subset of US-ASCII, consisting of both the upper and</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0299" resname="Base64@definition">
+        <source>Encoding as defined by MIME (Multipurpose Internet Mail Extensions) standard RFC 1521. Four consecutive ASCII characters represent three consecutive octets of binary data. Base64 utilizes a 65-character subset of US-ASCII, consisting of both the upper and lower case alphabetic characters, digits “0” through “9”, “+”, “/”, and “=”.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0299" resname="!!Base64@codesystem-concept-comments">
+        <source>The Request For Comment (RFC) 1521 standard is available at: http://www.ietf.org/rfc/rfc1521.txt</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

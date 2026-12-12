@@ -1,0 +1,495 @@
+{
+  "id" : "CodeSystem-v3-GTSAbbreviation",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AM",
+      "source" : "AM",
+      "target" : ""
+    },
+    {
+      "id" : "AM@definition",
+      "source" : "Every morning at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "BED",
+      "source" : "at bedtime",
+      "target" : ""
+    },
+    {
+      "id" : "BED@definition",
+      "source" : "At bedtime (institution specified time).",
+      "target" : ""
+    },
+    {
+      "id" : "BID",
+      "source" : "BID",
+      "target" : ""
+    },
+    {
+      "id" : "BID@definition",
+      "source" : "Two times a day at institution specified time",
+      "target" : ""
+    },
+    {
+      "id" : "JB",
+      "source" : "JB",
+      "target" : ""
+    },
+    {
+      "id" : "JB@definition",
+      "source" : "Regular business days (Monday to Friday excluding holidays)",
+      "target" : ""
+    },
+    {
+      "id" : "JE",
+      "source" : "JE",
+      "target" : ""
+    },
+    {
+      "id" : "JE@definition",
+      "source" : "Regular weekends (Saturday and Sunday excluding holidays)",
+      "target" : ""
+    },
+    {
+      "id" : "JH",
+      "source" : "GTSAbbreviationHolidays",
+      "target" : ""
+    },
+    {
+      "id" : "JH@definition",
+      "source" : "Holidays",
+      "target" : ""
+    },
+    {
+      "id" : "_GTSAbbreviationHolidaysChristianRoman",
+      "source" : "GTSAbbreviationHolidaysChristianRoman",
+      "target" : ""
+    },
+    {
+      "id" : "_GTSAbbreviationHolidaysChristianRoman@definition",
+      "original" : "Christian Holidays (Roman/Gregorian [Western] Tradition.)",
+      "source" : "Christian Holidays (Roman/Gregorian \\[Western\\] Tradition.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHCHREAS",
+      "source" : "JHCHREAS",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHREAS@definition",
+      "original" : "Easter Sunday.  The Easter date is a rather complex calculation based on Astronomical tables describing full moon dates.  Details can be found at [http://www.assa.org.au/edm.html, and http://aa.usno.navy.mil/AA/faq/docs/easter.html].  Note that the Christian Orthodox Holidays are based on the Julian calendar.",
+      "source" : "Easter Sunday. The Easter date is a rather complex calculation based on Astronomical tables describing full moon dates. Details can be found at \\[http://www.assa.org.au/edm.html, and http://aa.usno.navy.mil/AA/faq/docs/easter.html\\]. Note that the Christian Orthodox Holidays are based on the Julian calendar.",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHCHRGFR",
+      "source" : "JHCHRGFR",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRGFR@definition",
+      "source" : "Good Friday, is the Friday right before Easter Sunday.",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRNEW",
+      "source" : "JHCHRNEW",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRNEW@definition",
+      "source" : "New Year's Day (January 1)",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRPEN",
+      "source" : "JHCHRPEN",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRPEN@definition",
+      "source" : "Pentecost Sunday, is seven weeks after Easter (the 50th day of Easter).",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRXME",
+      "source" : "JHCHRXME",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRXME@definition",
+      "source" : "Christmas Eve (December 24)",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRXMS",
+      "source" : "JHCHRXMS",
+      "target" : ""
+    },
+    {
+      "id" : "JHCHRXMS@definition",
+      "source" : "Christmas Day (December 25)",
+      "target" : ""
+    },
+    {
+      "id" : "JHNNL",
+      "source" : "The Netherlands National Holidays",
+      "target" : ""
+    },
+    {
+      "id" : "JHNNL@definition",
+      "original" : "Description:The Netherlands National Holidays.",
+      "source" : "**Description:**The Netherlands National Holidays.",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHNNLLD",
+      "source" : "Liberation day (May 5 every five years)",
+      "target" : ""
+    },
+    {
+      "id" : "JHNNLLD@definition",
+      "original" : "Description:Liberation day  (May 5 every five years)",
+      "source" : "**Description:**Liberation day (May 5 every five years)",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHNNLQD",
+      "source" : "Queen's day (April 30)",
+      "target" : ""
+    },
+    {
+      "id" : "JHNNLQD@definition",
+      "original" : "Description:Queen's day (April 30)",
+      "source" : "**Description:**Queen's day (April 30)",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHNNLSK",
+      "source" : "Sinterklaas (December 5)",
+      "target" : ""
+    },
+    {
+      "id" : "JHNNLSK@definition",
+      "original" : "Description:Sinterklaas (December 5)",
+      "source" : "**Description:**Sinterklaas (December 5)",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHNUS",
+      "source" : "GTSAbbreviationHolidaysUSNational",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUS@definition",
+      "source" : "United States National Holidays (public holidays for federal employees established by U.S. Federal law 5 U.S.C. 6103).",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSCLM",
+      "source" : "JHNUSCLM",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSCLM@definition",
+      "source" : "Columbus Day, the second Monday in October.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSIND",
+      "source" : "JHNUSIND",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSIND@definition",
+      "source" : "Independence Day (4th of July)",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSIND1",
+      "source" : "JHNUSIND1",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSIND1@definition",
+      "original" : "Alternative Monday after 4th of July Weekend [5 U.S.C. 6103(b)].",
+      "source" : "Alternative Monday after 4th of July Weekend \\[5 U.S.C. 6103(b)\\].",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHNUSIND5",
+      "source" : "JHNUSIND5",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSIND5@definition",
+      "original" : "Alternative Friday before 4th of July Weekend [5 U.S.C. 6103(b)].",
+      "source" : "Alternative Friday before 4th of July Weekend \\[5 U.S.C. 6103(b)\\].",
+      "target" : "!!"
+    },
+    {
+      "id" : "JHNUSLBR",
+      "source" : "JHNUSLBR",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSLBR@definition",
+      "source" : "Labor Day, the first Monday in September.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMEM",
+      "source" : "JHNUSMEM",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMEM@definition",
+      "source" : "Memorial Day, the last Monday in May.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMEM5",
+      "source" : "JHNUSMEM5",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMEM5@definition",
+      "source" : "Friday before Memorial Day Weekend",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMEM6",
+      "source" : "JHNUSMEM6",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMEM6@definition",
+      "source" : "Saturday of Memorial Day Weekend",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMLK",
+      "source" : "JHNUSMLK",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSMLK@definition",
+      "source" : "Dr. Martin Luther King, Jr. Day, the third Monday in January.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSPRE",
+      "source" : "JHNUSPRE",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSPRE@definition",
+      "source" : "Washington's Birthday (Presidential Day) the third Monday in February.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSTKS",
+      "source" : "JHNUSTKS",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSTKS@definition",
+      "source" : "Thanksgiving Day, the fourth Thursday in November.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSTKS5",
+      "source" : "JHNUSTKS5",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSTKS5@definition",
+      "source" : "Friday after Thanksgiving.",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSVET",
+      "source" : "JHNUSVET",
+      "target" : ""
+    },
+    {
+      "id" : "JHNUSVET@definition",
+      "source" : "Veteran's Day, November 11.",
+      "target" : ""
+    },
+    {
+      "id" : "MO",
+      "source" : "monthly",
+      "target" : ""
+    },
+    {
+      "id" : "MO@definition",
+      "source" : "Monthly at institution specified time.",
+      "target" : ""
+    },
+    {
+      "id" : "PM",
+      "source" : "PM",
+      "target" : ""
+    },
+    {
+      "id" : "PM@definition",
+      "source" : "Every afternoon at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "Q1H",
+      "source" : "every hour",
+      "target" : ""
+    },
+    {
+      "id" : "Q1H@definition",
+      "source" : "Every hour at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "Q2H",
+      "source" : "every 2 hours",
+      "target" : ""
+    },
+    {
+      "id" : "Q2H@definition",
+      "source" : "Every 2 hours at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "Q3H",
+      "source" : "every 3 hours",
+      "target" : ""
+    },
+    {
+      "id" : "Q3H@definition",
+      "source" : "Every 3 hours at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "Q4H",
+      "source" : "Q4H",
+      "target" : ""
+    },
+    {
+      "id" : "Q4H@definition",
+      "source" : "Every 4 hours at institution specified time",
+      "target" : ""
+    },
+    {
+      "id" : "Q6H",
+      "source" : "Q6H",
+      "target" : ""
+    },
+    {
+      "id" : "Q6H@definition",
+      "source" : "Every 6 hours at institution specified time",
+      "target" : ""
+    },
+    {
+      "id" : "Q8H",
+      "source" : "every 8 hours",
+      "target" : ""
+    },
+    {
+      "id" : "Q8H@definition",
+      "source" : "Every 8 hours at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "QD",
+      "source" : "QD",
+      "target" : ""
+    },
+    {
+      "id" : "QD@definition",
+      "source" : "Every day at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "QID",
+      "source" : "QID",
+      "target" : ""
+    },
+    {
+      "id" : "QID@definition",
+      "source" : "Four times a day at institution specified time",
+      "target" : ""
+    },
+    {
+      "id" : "QOD",
+      "source" : "QOD",
+      "target" : ""
+    },
+    {
+      "id" : "QOD@definition",
+      "source" : "Every other day at institution specified times.",
+      "target" : ""
+    },
+    {
+      "id" : "TID",
+      "source" : "TID",
+      "target" : ""
+    },
+    {
+      "id" : "TID@definition",
+      "source" : "Three times a day at institution specified time",
+      "target" : ""
+    },
+    {
+      "id" : "WK",
+      "source" : "weekly",
+      "target" : ""
+    },
+    {
+      "id" : "WK@definition",
+      "source" : "Weekly at institution specified time.",
+      "target" : ""
+    },
+    {
+      "id" : "!!_GTSAbbreviationHolidaysChristianRoman@definition",
+      "source" : "Christian Holidays (Roman/Gregorian [Western] Tradition.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHCHREAS@definition",
+      "source" : "Easter Sunday.  The Easter date is a rather complex calculation based on Astronomical tables describing full moon dates.  Details can be found at [http://www.assa.org.au/edm.html, and http://aa.usno.navy.mil/AA/faq/docs/easter.html].  Note that the Christian Orthodox Holidays are based on the Julian calendar.",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHNNL@definition",
+      "source" : "Description:The Netherlands National Holidays.",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHNNLLD@definition",
+      "source" : "Description:Liberation day  (May 5 every five years)",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHNNLQD@definition",
+      "source" : "Description:Queen's day (April 30)",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHNNLSK@definition",
+      "source" : "Description:Sinterklaas (December 5)",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHNUSIND1@definition",
+      "source" : "Alternative Monday after 4th of July Weekend [5 U.S.C. 6103(b)].",
+      "target" : ""
+    },
+    {
+      "id" : "!!JHNUSIND5@definition",
+      "source" : "Alternative Friday before 4th of July Weekend [5 U.S.C. 6103(b)].",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,457 @@
+{
+  "id" : "CodeSystem-testscript-operation-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "read",
+      "source" : "Read",
+      "target" : ""
+    },
+    {
+      "id" : "read@definition",
+      "source" : "Read the current state of the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "vread",
+      "source" : "Version Read",
+      "target" : ""
+    },
+    {
+      "id" : "vread@definition",
+      "source" : "Read the state of a specific version of the resource.",
+      "target" : ""
+    },
+    {
+      "id" : "update",
+      "source" : "Update",
+      "target" : ""
+    },
+    {
+      "id" : "update@definition",
+      "source" : "Update an existing resource by its id.",
+      "target" : ""
+    },
+    {
+      "id" : "updateCreate",
+      "source" : "Create using Update",
+      "target" : ""
+    },
+    {
+      "id" : "updateCreate@definition",
+      "source" : "Update an existing resource by its id (or create it if it is new).",
+      "target" : ""
+    },
+    {
+      "id" : "patch",
+      "source" : "Patch",
+      "target" : ""
+    },
+    {
+      "id" : "patch@definition",
+      "source" : "Patch an existing resource by its id.",
+      "target" : ""
+    },
+    {
+      "id" : "delete",
+      "source" : "Delete",
+      "target" : ""
+    },
+    {
+      "id" : "delete@definition",
+      "source" : "Delete a resource.",
+      "target" : ""
+    },
+    {
+      "id" : "deleteCondSingle",
+      "source" : "Conditional Delete Single",
+      "target" : ""
+    },
+    {
+      "id" : "deleteCondSingle@definition",
+      "source" : "Conditionally delete a single resource based on search parameters.",
+      "target" : ""
+    },
+    {
+      "id" : "deleteCondMultiple",
+      "source" : "Conditional Delete Multiple",
+      "target" : ""
+    },
+    {
+      "id" : "deleteCondMultiple@definition",
+      "source" : "Conditionally delete one or more resources based on search parameters.",
+      "target" : ""
+    },
+    {
+      "id" : "history",
+      "source" : "History",
+      "target" : ""
+    },
+    {
+      "id" : "history@definition",
+      "source" : "Retrieve the change history for a particular resource or resource type.",
+      "target" : ""
+    },
+    {
+      "id" : "create",
+      "source" : "Create",
+      "target" : ""
+    },
+    {
+      "id" : "create@definition",
+      "source" : "Create a new resource with a server assigned id.",
+      "target" : ""
+    },
+    {
+      "id" : "search",
+      "source" : "Search",
+      "target" : ""
+    },
+    {
+      "id" : "search@definition",
+      "source" : "Search based on some filter criteria.",
+      "target" : ""
+    },
+    {
+      "id" : "batch",
+      "source" : "Batch",
+      "target" : ""
+    },
+    {
+      "id" : "batch@definition",
+      "source" : "Update, create or delete a set of resources as independent actions.",
+      "target" : ""
+    },
+    {
+      "id" : "transaction",
+      "source" : "Transaction",
+      "target" : ""
+    },
+    {
+      "id" : "transaction@definition",
+      "source" : "Update, create or delete a set of resources as a single transaction.",
+      "target" : ""
+    },
+    {
+      "id" : "capabilities",
+      "source" : "Capabilities",
+      "target" : ""
+    },
+    {
+      "id" : "capabilities@definition",
+      "source" : "Get a capability statement for the system.",
+      "target" : ""
+    },
+    {
+      "id" : "apply",
+      "source" : "$apply",
+      "target" : ""
+    },
+    {
+      "id" : "apply@definition",
+      "source" : "Realizes an ActivityDefinition in a specific context",
+      "target" : ""
+    },
+    {
+      "id" : "closure",
+      "source" : "$closure",
+      "target" : ""
+    },
+    {
+      "id" : "closure@definition",
+      "source" : "Closure Table Maintenance",
+      "target" : ""
+    },
+    {
+      "id" : "find-matches",
+      "source" : "$find-matches",
+      "target" : ""
+    },
+    {
+      "id" : "find-matches@definition",
+      "source" : "Finding Codes based on supplied properties",
+      "target" : ""
+    },
+    {
+      "id" : "conforms",
+      "source" : "$conforms",
+      "target" : ""
+    },
+    {
+      "id" : "conforms@definition",
+      "source" : "Compare two systems CapabilityStatements",
+      "target" : ""
+    },
+    {
+      "id" : "data-requirements",
+      "source" : "$data-requirements",
+      "target" : ""
+    },
+    {
+      "id" : "data-requirements@definition",
+      "source" : "Aggregates and returns the parameters and data requirements for a resource and all its dependencies as a single module definition",
+      "target" : ""
+    },
+    {
+      "id" : "document",
+      "source" : "$document",
+      "target" : ""
+    },
+    {
+      "id" : "document@definition",
+      "source" : "Generate a Document",
+      "target" : ""
+    },
+    {
+      "id" : "evaluate",
+      "source" : "$evaluate",
+      "target" : ""
+    },
+    {
+      "id" : "evaluate@definition",
+      "source" : "Request clinical decision support guidance based on a specific decision support module",
+      "target" : ""
+    },
+    {
+      "id" : "evaluate-measure",
+      "source" : "$evaluate-measure",
+      "target" : ""
+    },
+    {
+      "id" : "evaluate-measure@definition",
+      "source" : "Invoke an eMeasure and obtain the results",
+      "target" : ""
+    },
+    {
+      "id" : "everything",
+      "source" : "$everything",
+      "target" : ""
+    },
+    {
+      "id" : "everything@definition",
+      "source" : "Return all the related information as described in the Encounter or Patient",
+      "target" : ""
+    },
+    {
+      "id" : "expand",
+      "source" : "$expand",
+      "target" : ""
+    },
+    {
+      "id" : "expand@definition",
+      "source" : "Value Set Expansion",
+      "target" : ""
+    },
+    {
+      "id" : "find",
+      "source" : "$find",
+      "target" : ""
+    },
+    {
+      "id" : "find@definition",
+      "source" : "Find a functional list",
+      "target" : ""
+    },
+    {
+      "id" : "graphql",
+      "source" : "$graphql",
+      "target" : ""
+    },
+    {
+      "id" : "graphql@definition",
+      "source" : "Invoke a GraphQL query",
+      "target" : ""
+    },
+    {
+      "id" : "implements",
+      "source" : "$implements",
+      "target" : ""
+    },
+    {
+      "id" : "implements@definition",
+      "source" : "Test if a server implements a client's required operations",
+      "target" : ""
+    },
+    {
+      "id" : "lastn",
+      "source" : "$lastn",
+      "target" : ""
+    },
+    {
+      "id" : "lastn@definition",
+      "source" : "Last N Observations Query",
+      "target" : ""
+    },
+    {
+      "id" : "lookup",
+      "source" : "$lookup",
+      "target" : ""
+    },
+    {
+      "id" : "lookup@definition",
+      "source" : "Concept Look Up and Decomposition",
+      "target" : ""
+    },
+    {
+      "id" : "match",
+      "source" : "$match",
+      "target" : ""
+    },
+    {
+      "id" : "match@definition",
+      "source" : "Find patient matches using MPI based logic",
+      "target" : ""
+    },
+    {
+      "id" : "meta",
+      "source" : "$meta",
+      "target" : ""
+    },
+    {
+      "id" : "meta@definition",
+      "source" : "Access a list of profiles, tags, and security labels",
+      "target" : ""
+    },
+    {
+      "id" : "meta-add",
+      "source" : "$meta-add",
+      "target" : ""
+    },
+    {
+      "id" : "meta-add@definition",
+      "source" : "Add profiles, tags, and security labels to a resource",
+      "target" : ""
+    },
+    {
+      "id" : "meta-delete",
+      "source" : "$meta-delete",
+      "target" : ""
+    },
+    {
+      "id" : "meta-delete@definition",
+      "source" : "Delete profiles, tags, and security labels for a resource",
+      "target" : ""
+    },
+    {
+      "id" : "populate",
+      "source" : "$populate",
+      "target" : ""
+    },
+    {
+      "id" : "populate@definition",
+      "source" : "Populate Questionnaire",
+      "target" : ""
+    },
+    {
+      "id" : "populatehtml",
+      "source" : "$populatehtml",
+      "target" : ""
+    },
+    {
+      "id" : "populatehtml@definition",
+      "source" : "Generate HTML for Questionnaire",
+      "target" : ""
+    },
+    {
+      "id" : "populatelink",
+      "source" : "$populatelink",
+      "target" : ""
+    },
+    {
+      "id" : "populatelink@definition",
+      "source" : "Generate a link to a Questionnaire completion webpage",
+      "target" : ""
+    },
+    {
+      "id" : "process-message",
+      "source" : "$process-message",
+      "target" : ""
+    },
+    {
+      "id" : "process-message@definition",
+      "source" : "Process a message according to the defined event",
+      "target" : ""
+    },
+    {
+      "id" : "questionnaire",
+      "source" : "$questionnaire",
+      "target" : ""
+    },
+    {
+      "id" : "questionnaire@definition",
+      "source" : "Build Questionnaire",
+      "target" : ""
+    },
+    {
+      "id" : "stats",
+      "source" : "$stats",
+      "target" : ""
+    },
+    {
+      "id" : "stats@definition",
+      "source" : "Observation Statistics",
+      "target" : ""
+    },
+    {
+      "id" : "subset",
+      "source" : "$subset",
+      "target" : ""
+    },
+    {
+      "id" : "subset@definition",
+      "source" : "Fetch a subset of the CapabilityStatement resource",
+      "target" : ""
+    },
+    {
+      "id" : "subsumes",
+      "source" : "$subsumes",
+      "target" : ""
+    },
+    {
+      "id" : "subsumes@definition",
+      "source" : "CodeSystem Subsumption Testing",
+      "target" : ""
+    },
+    {
+      "id" : "transform",
+      "source" : "$transform",
+      "target" : ""
+    },
+    {
+      "id" : "transform@definition",
+      "source" : "Model Instance Transformation",
+      "target" : ""
+    },
+    {
+      "id" : "translate",
+      "source" : "$translate",
+      "target" : ""
+    },
+    {
+      "id" : "translate@definition",
+      "source" : "Concept Translation",
+      "target" : ""
+    },
+    {
+      "id" : "validate",
+      "source" : "$validate",
+      "target" : ""
+    },
+    {
+      "id" : "validate@definition",
+      "source" : "Validate a resource",
+      "target" : ""
+    },
+    {
+      "id" : "validate-code",
+      "source" : "$validate-code",
+      "target" : ""
+    },
+    {
+      "id" : "validate-code@definition",
+      "source" : "ValueSet based Validation",
+      "target" : ""
+    }]
+  }]
+}

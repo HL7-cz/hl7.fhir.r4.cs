@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-address-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "postal",
+      "source" : "Postal",
+      "target" : ""
+    },
+    {
+      "id" : "postal@definition",
+      "source" : "Mailing addresses - PO Boxes and care-of addresses.",
+      "target" : ""
+    },
+    {
+      "id" : "physical",
+      "source" : "Physical",
+      "target" : ""
+    },
+    {
+      "id" : "physical@definition",
+      "source" : "A physical address that can be visited.",
+      "target" : ""
+    },
+    {
+      "id" : "both",
+      "source" : "Postal & Physical",
+      "target" : ""
+    },
+    {
+      "id" : "both@definition",
+      "source" : "An address that is both physical and postal.",
+      "target" : ""
+    }]
+  }]
+}

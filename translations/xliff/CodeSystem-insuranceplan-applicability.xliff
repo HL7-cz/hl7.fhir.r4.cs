@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-insuranceplan-applicability" original="Resource CodeSystem-insuranceplan-applicability" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-insuranceplan-applicability" resname="in-network">
+        <source>In Network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-insuranceplan-applicability" resname="in-network@definition">
+        <source>Provider is contracted with the health insurance company to provide services to plan members for specific pre-negotiated rates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-insuranceplan-applicability" resname="out-of-network">
+        <source>Out of Network</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-insuranceplan-applicability" resname="out-of-network@definition">
+        <source>Provider is  not contracted with the health insurance company to provide services to plan members for specific pre-negotiated rates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-insuranceplan-applicability" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-insuranceplan-applicability" resname="other@definition">
+        <source>Other applicability</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

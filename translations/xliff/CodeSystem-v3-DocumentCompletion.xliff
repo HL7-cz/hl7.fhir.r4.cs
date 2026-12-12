@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-DocumentCompletion" original="Resource CodeSystem-v3-DocumentCompletion" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="AU">
+        <source>authenticated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="AU@definition">
+        <source>A completion status in which a document has been signed manually or electronically by one or more individuals who attest to its accuracy. No explicit determination is made that the assigned individual has performed the authentication. While the standard allows multiple instances of authentication, it would be typical to have a single instance of authentication, usually by the assigned individual.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="DI">
+        <source>dictated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="DI@definition">
+        <source>A completion status in which information has been orally recorded but not yet transcribed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="DO">
+        <source>documented</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="DO@definition">
+        <source>A completion status in which document content, other than dictation, has been received but has not been translated into the final electronic format. Examples include paper documents, whether hand-written or typewritten, and intermediate electronic forms, such as voice to text.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="IN">
+        <source>incomplete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="IN@definition">
+        <source>A completion status in which information is known to be missing from a transcribed document.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="IP">
+        <source>in progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="IP@definition">
+        <source>A workflow status where the material has been assigned to personnel to perform the task of transcription. The document remains in this state until the document is transcribed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="LA">
+        <source>legally authenticated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="LA@definition">
+        <source>A completion status in which a document has been signed manually or electronically by the individual who is legally responsible for that document. This is the most mature state in the workflow progression.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="NU">
+        <source>nullified document</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="NU@definition">
+        <source>A completion status in which a document was created in error or was placed in the wrong chart. The document is no longer available.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="PA">
+        <source>pre-authenticated</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="PA@definition">
+        <source>A completion status in which a document is transcribed but not authenticated.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="UC">
+        <source>unsigned completed document</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="UC@definition">
+        <source>A completion status where the document is complete and there is no expectation that the document will be signed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="!!AU@definition">
+        <source>A completion status in which a document has been signed manually or electronically by one or more individuals who attest to its accuracy.  No explicit determination is made that the assigned individual has performed the authentication.  While the standard allows multiple instances of authentication, it would be typical to have a single instance of authentication, usually by the assigned individual.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-DocumentCompletion" resname="!!DO@definition">
+        <source>A completion status in which document content, other than dictation, has been received but has not been translated into the final electronic format.  Examples include paper documents, whether hand-written or typewritten, and intermediate electronic forms, such as voice to text.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

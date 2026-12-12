@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-audit-event-type" original="Resource CodeSystem-audit-event-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-audit-event-type" resname="rest">
+        <source>RESTful Operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="rest@definition">
+        <source>Audit Event: Execution of a RESTful operation as defined by FHIR.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="hl7-v2">
+        <source>HL7 v2 Operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="hl7-v2@definition">
+        <source>Audit Event: Execution of an HL7 v2 operation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="hl7-v3">
+        <source>HL7 v3 Operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="hl7-v3@definition">
+        <source>Audit Event: Execution of an HL7 v3 operation as defined by FHIR.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="document">
+        <source>A Document Operation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="document@definition">
+        <source>Audit Event: Execution of an operation on a Document (e.g. XDS, CDA, etc).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="object">
+        <source>An Operation on other Objects</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-type" resname="object@definition">
+        <source>Audit Event: Execution of an operation on an Object. For use when a more specific event type is not available.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

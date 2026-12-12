@@ -1,0 +1,148 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-MDFAttributeType" original="Resource CodeSystem-v3-MDFAttributeType" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="ADDR">
+        <source>Address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="ADDR@definition">
+        <source>For attributes representing the location at which an organization, person, or item may be found or reached.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="CD">
+        <source>Code</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="CD@definition">
+        <source>For attributes representing some concept. Note that names of individual things are not considered concepts.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="COM">
+        <source>Communication Address</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="COM@definition">
+        <source>For attributes representing communication addresses, such as telephones, fax, pagers, e-mail, Web-sites and other devices and their respective protocols. See also PHON.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="DESC">
+        <source>Description</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="DESC@definition">
+        <source>For attributes representing a statement used to describe something.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="DTTM">
+        <source>Date and Time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="DTTM@definition">
+        <source>For attributes representing a point in time at which an event happened or will happen. Levels of precision and variation are part of this concept and should usually not be specified in separate attributes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="EXPR">
+        <source>Formal Expression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="EXPR@definition">
+        <source>For attributes representing formalized text that is to be evaluated primarily by computes. An attribute named &quot;constraint\_text&quot; is most likely such a formal expression and should be renamed to &quot;constraint\_expr&quot;.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="FRC">
+        <source>Fraction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="FRC@definition">
+        <source>For attributes that represent a fraction or proportion. The former attribute type PCT for &quot;percentage&quot; is superceded by FRC and is no longer permitted. See also QTY.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="ID">
+        <source>Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="ID@definition">
+        <source>For attributes that serve to identify some instance of an information model class. Note that real world Identifiers (e.g., SSN) exist not as attributes but as an association to a special information model class. The attribute type &quot;id&quot; without a prefix is reserved to be the main instance identifier of the class.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="IND">
+        <source>Indicator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="IND@definition">
+        <source>For attributes representing a specific condition as true or false.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="NBR">
+        <source>Number</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="NBR@definition">
+        <source>For attributes representing dimensionless numbers. Note that there is a big conceptual difference between integer numbers and floating point numbers. See also QTY.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="NM">
+        <source>Name</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="NM@definition">
+        <source>For attributes that represent a name by which an instance of the class is known.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="PHON">
+        <source>Phone</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="PHON@definition">
+        <source>For attributes representing telephone number of a telecommunication device. See also COM.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="QTY">
+        <source>Quantity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="QTY@definition">
+        <source>For attributes representing a quantity. The nature of the quantity must be further specified through the choice of data type and through additional constraints. For physical quantities (including elapsed time) the PQ data type must be used. For monetary amounts the MO data type must be used. Parallel unit attributes are not permitted in these cases. Counted objects are not physical quantities and the count nouns are not units of measure.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="TIME">
+        <source>General Timing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="TIME@definition">
+        <source>A range of time between a start and an end time having a duration. The range may be infinite or undefined on either side.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="TMR">
+        <source>Time Range</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="TMR@definition">
+        <source>A range of time between a start and an end time having a duration. The range may be infinite or undefined on either side.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="TXT">
+        <source>Text</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="TXT@definition">
+        <source>For attributes representing non-descriptive, non-naming text not targeted to human interpretation. Formal expressions evaluated by computers should use the EXPR attribute type instead.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="VALUE">
+        <source>Value</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="VALUE@definition">
+        <source>For an attribute (e.g., Observation.value) that represents a value whose data type is determined dynamically and is not predefined by the static class diagram.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-MDFAttributeType" resname="!!EXPR@definition">
+        <source>For attributes representing formalized text that is to be evaluated primarily by computes. An attribute named &quot;constraint\\_text&quot; is most likely such a formal expression and should be renamed to &quot;constraint\\_expr&quot;.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

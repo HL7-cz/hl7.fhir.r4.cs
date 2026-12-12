@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-DocumentStorage",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AC",
+      "source" : "active",
+      "target" : ""
+    },
+    {
+      "id" : "AC@definition",
+      "source" : "A storage status in which a document is available on-line.",
+      "target" : ""
+    },
+    {
+      "id" : "AA",
+      "source" : "active and archived",
+      "target" : ""
+    },
+    {
+      "id" : "AA@definition",
+      "source" : "A storage status in which a document is available on-line and is also stored off-line for long-term access.",
+      "target" : ""
+    },
+    {
+      "id" : "AR",
+      "source" : "archived (not active)",
+      "target" : ""
+    },
+    {
+      "id" : "AR@definition",
+      "source" : "A storage status in which a document has been stored off-line for long-term access.",
+      "target" : ""
+    },
+    {
+      "id" : "PU",
+      "source" : "purged",
+      "target" : ""
+    },
+    {
+      "id" : "PU@definition",
+      "source" : "A storage status in which a document is no longer available in this system.",
+      "target" : ""
+    }]
+  }]
+}

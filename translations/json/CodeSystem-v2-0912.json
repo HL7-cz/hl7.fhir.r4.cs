@@ -1,0 +1,607 @@
+{
+  "id" : "CodeSystem-v2-0912",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AAP",
+      "source" : "Alert Acknowledging Provider",
+      "target" : ""
+    },
+    {
+      "id" : "AAP@definition",
+      "source" : "Alert Acknowledging Provider",
+      "target" : null
+    },
+    {
+      "id" : "AC",
+      "source" : "Administration Cosigner",
+      "target" : ""
+    },
+    {
+      "id" : "AC@definition",
+      "source" : "Person that cosigned the prescription",
+      "target" : null
+    },
+    {
+      "id" : "AD",
+      "source" : "Admitting Provider",
+      "target" : ""
+    },
+    {
+      "id" : "AD@definition",
+      "source" : "Admitting Provider",
+      "target" : null
+    },
+    {
+      "id" : "AHP",
+      "source" : "Authorized Performing Health Professional",
+      "target" : ""
+    },
+    {
+      "id" : "AHP@definition",
+      "source" : "The specific Health Professional who has been approved to perform the ordered services for the patient.",
+      "target" : null
+    },
+    {
+      "id" : "AI",
+      "source" : "Assistant/Alternate Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "AI@definition",
+      "source" : "Assistant/Alternate Interpreter",
+      "target" : null
+    },
+    {
+      "id" : "AP",
+      "source" : "Administering Provider",
+      "target" : ""
+    },
+    {
+      "id" : "AP@definition",
+      "source" : "Administering Provider",
+      "target" : null
+    },
+    {
+      "id" : "APO",
+      "source" : "Authorized Performing Provider Organization",
+      "target" : ""
+    },
+    {
+      "id" : "APO@definition",
+      "source" : "The Provider Organization that has been approved to perform the sanctioned procedures to which the patient was referred to.",
+      "target" : null
+    },
+    {
+      "id" : "ARI",
+      "source" : "Assistant Result Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "ARI@definition",
+      "source" : "Assistant Result Interpreter",
+      "target" : null
+    },
+    {
+      "id" : "AT",
+      "source" : "Attending Provider",
+      "target" : ""
+    },
+    {
+      "id" : "AT@definition",
+      "source" : "Attending Provider",
+      "target" : null
+    },
+    {
+      "id" : "AUT",
+      "source" : "Author/Event Initiator",
+      "target" : ""
+    },
+    {
+      "id" : "AUT@definition",
+      "source" : "Identifies the entity responsible for initiating the event",
+      "target" : null
+    },
+    {
+      "id" : "CLPO",
+      "source" : "Collecting Provider Organization",
+      "target" : null
+    },
+    {
+      "id" : "CLPO@definition",
+      "source" : "The organization that is responsible for collecting the specimen.",
+      "target" : null
+    },
+    {
+      "id" : "CP",
+      "source" : "Consulting Provider",
+      "target" : ""
+    },
+    {
+      "id" : "CP@definition",
+      "source" : "Consulting Provider",
+      "target" : null
+    },
+    {
+      "id" : "DIE",
+      "source" : "De-Identification Entity",
+      "target" : null
+    },
+    {
+      "id" : "DIE@definition",
+      "source" : "Organization, person or device that has the authority to remove a specimen identifier.",
+      "target" : null
+    },
+    {
+      "id" : "DP",
+      "source" : "Dispensing Provider",
+      "target" : ""
+    },
+    {
+      "id" : "DP@definition",
+      "source" : "Dispensing Provider",
+      "target" : null
+    },
+    {
+      "id" : "EARI",
+      "source" : "Expected Assistant Result Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "EARI@definition",
+      "source" : "The Assistant Result Interpreter who is expected to interpret the result (in the future).",
+      "target" : null
+    },
+    {
+      "id" : "ED",
+      "source" : "Entering Device",
+      "target" : null
+    },
+    {
+      "id" : "ED@definition",
+      "source" : "Identifies the device that was used to enter the order into the system.",
+      "target" : null
+    },
+    {
+      "id" : "EO",
+      "source" : "Entering Organization",
+      "target" : null
+    },
+    {
+      "id" : "EO@definition",
+      "source" : "Identifies the organization that entered the order into the system.",
+      "target" : null
+    },
+    {
+      "id" : "EP",
+      "source" : "Entering Person",
+      "target" : ""
+    },
+    {
+      "id" : "EP@definition",
+      "source" : "Identifies the person that entered the order into the system",
+      "target" : null
+    },
+    {
+      "id" : "EPRI",
+      "source" : "Expected Principal Result Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "EPRI@definition",
+      "source" : "The Principal Result Interpreter who is expected to interpret the result (in the future).",
+      "target" : null
+    },
+    {
+      "id" : "EQUIP",
+      "source" : "Equipment",
+      "target" : ""
+    },
+    {
+      "id" : "EQUIP@definition",
+      "source" : "Equipment",
+      "target" : null
+    },
+    {
+      "id" : "FHCP",
+      "source" : "Family Health Care Professional",
+      "target" : ""
+    },
+    {
+      "id" : "FHCP@definition",
+      "source" : "Family Health Care Professional",
+      "target" : null
+    },
+    {
+      "id" : "FL",
+      "source" : "From Location",
+      "target" : null
+    },
+    {
+      "id" : "FL@definition",
+      "source" : "Describes the location (coordinates) of the specimen/container in the previous holder / storage equipment before the move or the geographical location from which the specimen/container was moved.",
+      "target" : null
+    },
+    {
+      "id" : "MDIR",
+      "source" : "Medical Director",
+      "target" : ""
+    },
+    {
+      "id" : "MDIR@definition",
+      "source" : "Medical Director",
+      "target" : null
+    },
+    {
+      "id" : "OF",
+      "source" : "Ordering Facility",
+      "target" : null
+    },
+    {
+      "id" : "OF@definition",
+      "source" : "The facility from where the order was placed",
+      "target" : null
+    },
+    {
+      "id" : "OP",
+      "source" : "Ordering Provider",
+      "target" : ""
+    },
+    {
+      "id" : "OP@definition",
+      "source" : "Ordering Provider",
+      "target" : null
+    },
+    {
+      "id" : "OPO",
+      "source" : "Ordering Provider Organization",
+      "target" : null
+    },
+    {
+      "id" : "OPO@definition",
+      "source" : "The organization the ordering provider is associated with.",
+      "target" : null
+    },
+    {
+      "id" : "OS",
+      "source" : "Outside Site(s) Where Observation May Be Performed",
+      "target" : ""
+    },
+    {
+      "id" : "OS@definition",
+      "source" : "Outside Site(s) Where Observation May Be Performed",
+      "target" : null
+    },
+    {
+      "id" : "PB",
+      "source" : "Packed by",
+      "target" : ""
+    },
+    {
+      "id" : "PB@definition",
+      "source" : "Packed by",
+      "target" : null
+    },
+    {
+      "id" : "PH",
+      "source" : "Pharmacist",
+      "target" : ""
+    },
+    {
+      "id" : "PH@definition",
+      "source" : "Identifies the person taking responsibility for the prescription dispense",
+      "target" : null
+    },
+    {
+      "id" : "PI",
+      "source" : "Primary Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "PI@definition",
+      "source" : "Primary Interpreter",
+      "target" : null
+    },
+    {
+      "id" : "PO",
+      "source" : "Performing Organization",
+      "target" : ""
+    },
+    {
+      "id" : "PO@definition",
+      "source" : "Performing Organization",
+      "target" : null
+    },
+    {
+      "id" : "POMD",
+      "source" : "Performing Organization Medical Director",
+      "target" : ""
+    },
+    {
+      "id" : "POMD@definition",
+      "source" : "Performing Organization Medical Director",
+      "target" : null
+    },
+    {
+      "id" : "PP",
+      "source" : "Primary Care Provider",
+      "target" : ""
+    },
+    {
+      "id" : "PP@definition",
+      "source" : "Primary Care Provider",
+      "target" : null
+    },
+    {
+      "id" : "PPH",
+      "source" : "Patient Preferred Pharmacy",
+      "target" : ""
+    },
+    {
+      "id" : "PPH@definition",
+      "source" : "Pharmacy the patient would prefer to use for any future medication orders.",
+      "target" : null
+    },
+    {
+      "id" : "PRI",
+      "source" : "Principal Result Interpreter",
+      "target" : ""
+    },
+    {
+      "id" : "PRI@definition",
+      "source" : "Identifies the person responsible for interpreting the results of the study/test",
+      "target" : null
+    },
+    {
+      "id" : "RCT",
+      "source" : "Results Copies To",
+      "target" : ""
+    },
+    {
+      "id" : "RCT@definition",
+      "source" : "Results Copies To",
+      "target" : null
+    },
+    {
+      "id" : "RHP",
+      "source" : "Referring Health Professional",
+      "target" : ""
+    },
+    {
+      "id" : "RHP@definition",
+      "source" : "The Health Professional who refers the patient.",
+      "target" : null
+    },
+    {
+      "id" : "RIE",
+      "source" : "Re-Identification Entity",
+      "target" : null
+    },
+    {
+      "id" : "RIE@definition",
+      "source" : "Organization, person or device that has the authority to assign a specimen identifier.",
+      "target" : null
+    },
+    {
+      "id" : "RO",
+      "source" : "Responsible Observer",
+      "target" : ""
+    },
+    {
+      "id" : "RO@definition",
+      "source" : "Responsible Observer",
+      "target" : null
+    },
+    {
+      "id" : "RP",
+      "source" : "Referring Provider",
+      "target" : ""
+    },
+    {
+      "id" : "RP@definition",
+      "source" : "Referring Provider",
+      "target" : null
+    },
+    {
+      "id" : "RPO",
+      "source" : "Referring Provider Organization",
+      "target" : ""
+    },
+    {
+      "id" : "RPO@definition",
+      "source" : "The Provider Organization that refers the patient.",
+      "target" : null
+    },
+    {
+      "id" : "RT",
+      "source" : "Referred to Provider",
+      "target" : ""
+    },
+    {
+      "id" : "RT@definition",
+      "source" : "Referred to Provider",
+      "target" : null
+    },
+    {
+      "id" : "SB",
+      "source" : "Send by",
+      "target" : ""
+    },
+    {
+      "id" : "SB@definition",
+      "source" : "Send by",
+      "target" : null
+    },
+    {
+      "id" : "SC",
+      "source" : "Specimen Collector",
+      "target" : ""
+    },
+    {
+      "id" : "SC@definition",
+      "source" : "The person that collected the specimen.",
+      "target" : null
+    },
+    {
+      "id" : "TL",
+      "source" : "To Location",
+      "target" : null
+    },
+    {
+      "id" : "TL@definition",
+      "source" : "Describes the location (coordinates) of the specimen/container in the previous holder / storage equipment after the move or the geographical location to which the specimen/container was moved.",
+      "target" : null
+    },
+    {
+      "id" : "TN",
+      "source" : "Technician",
+      "target" : ""
+    },
+    {
+      "id" : "TN@definition",
+      "source" : "Technician",
+      "target" : null
+    },
+    {
+      "id" : "TR",
+      "source" : "Transcriptionist",
+      "target" : ""
+    },
+    {
+      "id" : "TR@definition",
+      "source" : "Transcriptionist",
+      "target" : null
+    },
+    {
+      "id" : "VP",
+      "source" : "Verifier (Verifying Person)",
+      "target" : ""
+    },
+    {
+      "id" : "VP@definition",
+      "source" : "Identifies the person verifying the dispense / a step in the dispense process / verifying the treatment corresponds to the order",
+      "target" : null
+    },
+    {
+      "id" : "VPS",
+      "source" : "Verifying Pharmaceutical Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : ""
+    },
+    {
+      "id" : "VPS@definition",
+      "source" : "Verifying Pharmaceutical Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : null
+    },
+    {
+      "id" : "VTS",
+      "source" : "Verifying Treatment Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : ""
+    },
+    {
+      "id" : "VTS@definition",
+      "source" : "Verifying Treatment Supplier   (not sure how to dissect Pharmacist/Treatment Supplier's Verifier ID)",
+      "target" : null
+    },
+    {
+      "id" : "WAY",
+      "source" : "Waypoint",
+      "target" : ""
+    },
+    {
+      "id" : "WAY@definition",
+      "source" : "Waypoint",
+      "target" : null
+    },
+    {
+      "id" : "WAYR",
+      "source" : "Waypoint Recipient",
+      "target" : ""
+    },
+    {
+      "id" : "WAYR@definition",
+      "source" : "Waypoint Recipient",
+      "target" : null
+    },
+    {
+      "id" : "!!AD@codesystem-concept-comments",
+      "source" : "PV1-17 Admitting doctor",
+      "target" : ""
+    },
+    {
+      "id" : "!!AP@codesystem-concept-comments",
+      "source" : "RXA-10 Administering Provider",
+      "target" : ""
+    },
+    {
+      "id" : "!!AT@codesystem-concept-comments",
+      "source" : "PV1-7 Attending doctor",
+      "target" : ""
+    },
+    {
+      "id" : "!!AUT@codesystem-concept-comments",
+      "source" : "Replaces ORC-19 Action By",
+      "target" : ""
+    },
+    {
+      "id" : "!!DP@codesystem-concept-comments",
+      "source" : "RXD-10 Dispensing Provider",
+      "target" : ""
+    },
+    {
+      "id" : "!!EP@codesystem-concept-comments",
+      "source" : "Replaces ORC-10 Entered By",
+      "target" : ""
+    },
+    {
+      "id" : "!!MDIR@codesystem-concept-comments",
+      "source" : "OBX-25 Performing Organization Medical Director",
+      "target" : ""
+    },
+    {
+      "id" : "!!OP@codesystem-concept-comments",
+      "source" : "ORC-12 Ordering Provider, OBR-16 Ordering Provider, RXO-14 Ordering Provider's DEA Number, RXE-13 Ordering Provider's DEA Number, ORC-24 Ordering Provider Address",
+      "target" : ""
+    },
+    {
+      "id" : "!!OS@codesystem-concept-comments",
+      "source" : "Replacing  OM1-27 Outside Site(s) Where Observation May Be Performed",
+      "target" : ""
+    },
+    {
+      "id" : "!!PH@codesystem-concept-comments",
+      "source" : "Replaces RXE-14 Pharmacist/Treatment Supplier's Verifier ID",
+      "target" : ""
+    },
+    {
+      "id" : "!!RO@codesystem-concept-comments",
+      "source" : "OBX-16 Responsible Observer",
+      "target" : ""
+    },
+    {
+      "id" : "!!RP@codesystem-concept-comments",
+      "source" : "PV1-8 Referring doctor",
+      "target" : ""
+    },
+    {
+      "id" : "!!SC@codesystem-concept-comments",
+      "source" : "OBR-10 Collector Identifier",
+      "target" : ""
+    },
+    {
+      "id" : "!!VP@codesystem-concept-comments",
+      "source" : "Replaces ORC-11 Verified By",
+      "target" : ""
+    },
+    {
+      "id" : "!!VPS@codesystem-concept-comments",
+      "source" : "RXE-14 Pharmacist/Treatment Supplier's Verifier ID",
+      "target" : ""
+    },
+    {
+      "id" : "!!VTS@codesystem-concept-comments",
+      "source" : "RXE-14 Pharmacist/Treatment Supplier's Verifier ID",
+      "target" : ""
+    }]
+  }]
+}

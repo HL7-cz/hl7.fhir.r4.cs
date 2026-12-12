@@ -1,0 +1,199 @@
+{
+  "id" : "CodeSystem-data-absent-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The value is expected to exist but is not known.",
+      "target" : ""
+    },
+    {
+      "id" : "asked-unknown",
+      "source" : "Asked But Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "asked-unknown@definition",
+      "source" : "The source was asked but does not know the value.",
+      "target" : ""
+    },
+    {
+      "id" : "temp-unknown",
+      "source" : "Temporarily Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "temp-unknown@definition",
+      "source" : "There is reason to expect (from the workflow) that the value may become known.",
+      "target" : ""
+    },
+    {
+      "id" : "not-asked",
+      "source" : "Not Asked",
+      "target" : ""
+    },
+    {
+      "id" : "not-asked@definition",
+      "source" : "The workflow didn't lead to this value being known.",
+      "target" : ""
+    },
+    {
+      "id" : "asked-declined",
+      "source" : "Asked But Declined",
+      "target" : ""
+    },
+    {
+      "id" : "asked-declined@definition",
+      "source" : "The source was asked but declined to answer.",
+      "target" : ""
+    },
+    {
+      "id" : "masked",
+      "source" : "Masked",
+      "target" : ""
+    },
+    {
+      "id" : "masked@definition",
+      "source" : "The information is not available due to security, privacy or related reasons.",
+      "target" : ""
+    },
+    {
+      "id" : "not-applicable",
+      "source" : "Not Applicable",
+      "target" : ""
+    },
+    {
+      "id" : "not-applicable@definition",
+      "source" : "There is no proper value for this element (e.g. last menstrual period for a male).",
+      "target" : ""
+    },
+    {
+      "id" : "unsupported",
+      "source" : "Unsupported",
+      "target" : ""
+    },
+    {
+      "id" : "unsupported@definition",
+      "source" : "The source system wasn't capable of supporting this element.",
+      "target" : ""
+    },
+    {
+      "id" : "as-text",
+      "source" : "As Text",
+      "target" : ""
+    },
+    {
+      "id" : "as-text@definition",
+      "source" : "The content of the data is represented in the resource narrative.",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "Some system or workflow process error means that the information is not available.",
+      "target" : ""
+    },
+    {
+      "id" : "not-a-number",
+      "source" : "Not a Number (NaN)",
+      "target" : ""
+    },
+    {
+      "id" : "not-a-number@definition",
+      "source" : "The numeric value is undefined or unrepresentable due to a floating point processing error.",
+      "target" : ""
+    },
+    {
+      "id" : "negative-infinity",
+      "source" : "Negative Infinity (NINF)",
+      "target" : ""
+    },
+    {
+      "id" : "negative-infinity@definition",
+      "original" : "The numeric value is excessively low and unrepresentable due to a floating point processing error.",
+      "source" : "The numeric value is excessively low and unrepresentable due to a floating point processing        error.",
+      "target" : "!!"
+    },
+    {
+      "id" : "positive-infinity",
+      "source" : "Positive Infinity (PINF)",
+      "target" : ""
+    },
+    {
+      "id" : "positive-infinity@definition",
+      "original" : "The numeric value is excessively high and unrepresentable due to a floating point processing error.",
+      "source" : "The numeric value is excessively high and unrepresentable due to a floating point processing        error.",
+      "target" : "!!"
+    },
+    {
+      "id" : "not-performed",
+      "source" : "Not Performed",
+      "target" : ""
+    },
+    {
+      "id" : "not-performed@definition",
+      "source" : "The value is not available because the observation procedure (test, etc.) was not performed.",
+      "target" : ""
+    },
+    {
+      "id" : "not-permitted",
+      "source" : "Not Permitted",
+      "target" : ""
+    },
+    {
+      "id" : "not-permitted@definition",
+      "source" : "The value is not permitted in this context (e.g. due to profiles, or the base data types).",
+      "target" : ""
+    },
+    {
+      "id" : "!!masked@codesystem-concept-comments",
+      "source" : "Using \"masked\" may be breach of security or confidentiality, but there are times when its use is required to support alternate workflows for gaining access to denied information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!as-text@codesystem-concept-comments",
+      "source" : "It may be linked by internal references (e.g. xml:id). This usually implies that the value could not be represented in the correct format - this may be due to system limitations, or this particular data value.",
+      "target" : ""
+    },
+    {
+      "id" : "!!not-a-number@codesystem-concept-comments",
+      "source" : "This is sometimes an output value from measuring devices.",
+      "target" : ""
+    },
+    {
+      "id" : "!!negative-infinity@definition",
+      "source" : "The numeric value is excessively low and unrepresentable due to a floating point processing error.",
+      "target" : ""
+    },
+    {
+      "id" : "!!negative-infinity@codesystem-concept-comments",
+      "source" : "This is sometimes an output value from measuring devices.",
+      "target" : ""
+    },
+    {
+      "id" : "!!positive-infinity@definition",
+      "source" : "The numeric value is excessively high and unrepresentable due to a floating point processing error.",
+      "target" : ""
+    },
+    {
+      "id" : "!!positive-infinity@codesystem-concept-comments",
+      "source" : "This is sometimes an output value from measuring devices.",
+      "target" : ""
+    },
+    {
+      "id" : "!!not-permitted@codesystem-concept-comments",
+      "source" : "This is most often associated with required bindings that do not include the actual code used, but may be used with other data types.",
+      "target" : ""
+    }]
+  }]
+}

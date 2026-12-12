@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-DeviceAlertLevel",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "C",
+      "source" : "Critical",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Shut Down, Fix Problem and Re-initialize",
+      "target" : ""
+    },
+    {
+      "id" : "N",
+      "source" : "Normal",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "No Corrective Action Needed",
+      "target" : ""
+    },
+    {
+      "id" : "S",
+      "source" : "Serious",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Corrective Action Required",
+      "target" : ""
+    },
+    {
+      "id" : "W",
+      "source" : "Warning",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "Corrective Action Anticipated",
+      "target" : ""
+    }]
+  }]
+}

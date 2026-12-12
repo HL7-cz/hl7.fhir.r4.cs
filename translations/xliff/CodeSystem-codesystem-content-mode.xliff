@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-codesystem-content-mode" original="Resource CodeSystem-codesystem-content-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="not-present">
+        <source>Not Present</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="not-present@definition">
+        <source>None of the concepts defined by the code system are included in the code system resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="example">
+        <source>Example</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="example@definition">
+        <source>A few representative concepts are included in the code system resource. There is no useful intent in the subset choice and there's no process to make it workable: it's not intended to be workable.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="fragment">
+        <source>Fragment</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="fragment@definition">
+        <source>A subset of the code system concepts are included in the code system resource. This is a curated subset released for a specific purpose under the governance of the code system steward, and that the intent, bounds and consequences of the fragmentation are clearly defined in the fragment or the code system documentation. Fragments are also known as partitions.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="complete">
+        <source>Complete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="complete@definition">
+        <source>All the concepts defined by the code system are included in the code system resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="supplement">
+        <source>Supplement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-codesystem-content-mode" resname="supplement@definition">
+        <source>The resource doesn't define any new concepts; it just provides additional designations and properties to another code system.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1257 @@
+{
+  "id" : "CodeSystem-v3-SpecimenType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_SpecimenEntityType",
+      "source" : "SpecimenEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "ABS",
+      "source" : "Abcess",
+      "target" : ""
+    },
+    {
+      "id" : "AMN",
+      "source" : "Amniotic fluid",
+      "target" : ""
+    },
+    {
+      "id" : "ASP",
+      "source" : "Aspirate",
+      "target" : ""
+    },
+    {
+      "id" : "BBL",
+      "source" : "Blood bag",
+      "target" : ""
+    },
+    {
+      "id" : "BDY",
+      "source" : "Whole body",
+      "target" : ""
+    },
+    {
+      "id" : "BIFL",
+      "source" : "Bile fluid",
+      "target" : ""
+    },
+    {
+      "id" : "BLD",
+      "source" : "Whole blood",
+      "target" : ""
+    },
+    {
+      "id" : "BLDA",
+      "source" : "Blood arterial",
+      "target" : ""
+    },
+    {
+      "id" : "BLDC",
+      "source" : "Blood capillary",
+      "target" : ""
+    },
+    {
+      "id" : "BLDCO",
+      "source" : "Blood - cord",
+      "target" : ""
+    },
+    {
+      "id" : "BLDV",
+      "source" : "Blood venous",
+      "target" : ""
+    },
+    {
+      "id" : "BON",
+      "source" : "Bone",
+      "target" : ""
+    },
+    {
+      "id" : "BPH",
+      "source" : "Basophils",
+      "target" : ""
+    },
+    {
+      "id" : "BPU",
+      "source" : "Blood product unit",
+      "target" : ""
+    },
+    {
+      "id" : "BRN",
+      "source" : "Burn",
+      "target" : ""
+    },
+    {
+      "id" : "BRO",
+      "source" : "Bronchial",
+      "target" : ""
+    },
+    {
+      "id" : "BRTH",
+      "source" : "Exhaled gas (=breath)",
+      "target" : ""
+    },
+    {
+      "id" : "EXG",
+      "source" : "Exhaled gas (=breath)",
+      "target" : null
+    },
+    {
+      "id" : "CALC",
+      "source" : "Calculus (=Stone)",
+      "target" : ""
+    },
+    {
+      "id" : "STON",
+      "source" : "Calculus (=Stone)",
+      "target" : null
+    },
+    {
+      "id" : "CDM",
+      "source" : "Cardiac muscle",
+      "target" : ""
+    },
+    {
+      "id" : "CNJT",
+      "source" : "Conjunctiva",
+      "target" : ""
+    },
+    {
+      "id" : "CNL",
+      "source" : "Cannula",
+      "target" : ""
+    },
+    {
+      "id" : "COL",
+      "source" : "Colostrum",
+      "target" : ""
+    },
+    {
+      "id" : "CRN",
+      "source" : "Cornea",
+      "target" : ""
+    },
+    {
+      "id" : "CSF",
+      "source" : "Cerebral spinal fluid",
+      "target" : ""
+    },
+    {
+      "id" : "CTP",
+      "source" : "Catheter tip",
+      "target" : ""
+    },
+    {
+      "id" : "CUR",
+      "source" : "Curettage",
+      "target" : ""
+    },
+    {
+      "id" : "CVM",
+      "source" : "Cervical mucus",
+      "target" : ""
+    },
+    {
+      "id" : "CVX",
+      "source" : "Cervix",
+      "target" : ""
+    },
+    {
+      "id" : "CYST",
+      "source" : "Cyst",
+      "target" : ""
+    },
+    {
+      "id" : "DIAF",
+      "source" : "Dialysis fluid",
+      "target" : ""
+    },
+    {
+      "id" : "DOSE",
+      "source" : "Dose med or substance",
+      "target" : ""
+    },
+    {
+      "id" : "DRN",
+      "source" : "Drain",
+      "target" : ""
+    },
+    {
+      "id" : "DUFL",
+      "source" : "Duodenal fluid",
+      "target" : ""
+    },
+    {
+      "id" : "EAR",
+      "source" : "Ear",
+      "target" : ""
+    },
+    {
+      "id" : "EARW",
+      "source" : "Ear wax (cerumen)",
+      "target" : ""
+    },
+    {
+      "id" : "ELT",
+      "source" : "Electrode",
+      "target" : ""
+    },
+    {
+      "id" : "ENDC",
+      "source" : "Endocardium",
+      "target" : ""
+    },
+    {
+      "id" : "ENDM",
+      "source" : "Endometrium",
+      "target" : ""
+    },
+    {
+      "id" : "EOS",
+      "source" : "Eosinophils",
+      "target" : ""
+    },
+    {
+      "id" : "EYE",
+      "source" : "Eye",
+      "target" : ""
+    },
+    {
+      "id" : "FIB",
+      "source" : "Fibroblasts",
+      "target" : ""
+    },
+    {
+      "id" : "FIST",
+      "source" : "Fistula",
+      "target" : ""
+    },
+    {
+      "id" : "FLT",
+      "source" : "Filter",
+      "target" : ""
+    },
+    {
+      "id" : "FLU",
+      "source" : "Body fluid, unsp",
+      "target" : ""
+    },
+    {
+      "id" : "FOOD",
+      "source" : "Food sample",
+      "target" : ""
+    },
+    {
+      "id" : "GAS",
+      "source" : "Gas",
+      "target" : ""
+    },
+    {
+      "id" : "GAST",
+      "source" : "Gastric fluid/contents",
+      "target" : ""
+    },
+    {
+      "id" : "GEN",
+      "source" : "Genital",
+      "target" : ""
+    },
+    {
+      "id" : "GENC",
+      "source" : "Genital cervix",
+      "target" : ""
+    },
+    {
+      "id" : "GENF",
+      "source" : "Genital fluid",
+      "target" : ""
+    },
+    {
+      "id" : "GENL",
+      "source" : "Genital lochia",
+      "target" : ""
+    },
+    {
+      "id" : "GENV",
+      "source" : "Genital vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "HAR",
+      "source" : "Hair",
+      "target" : ""
+    },
+    {
+      "id" : "IHG",
+      "source" : "Inhaled Gas",
+      "target" : ""
+    },
+    {
+      "id" : "ISLT",
+      "source" : "Isolate",
+      "target" : ""
+    },
+    {
+      "id" : "IT",
+      "source" : "Intubation tube",
+      "target" : ""
+    },
+    {
+      "id" : "LAM",
+      "source" : "Lamella",
+      "target" : ""
+    },
+    {
+      "id" : "LIQ",
+      "source" : "Liquid NOS",
+      "target" : ""
+    },
+    {
+      "id" : "LN",
+      "source" : "Line",
+      "target" : ""
+    },
+    {
+      "id" : "LNA",
+      "source" : "Line arterial",
+      "target" : ""
+    },
+    {
+      "id" : "LNV",
+      "source" : "Line venous",
+      "target" : ""
+    },
+    {
+      "id" : "LYM",
+      "source" : "Lymphocytes",
+      "target" : ""
+    },
+    {
+      "id" : "MAC",
+      "source" : "Macrophages",
+      "target" : ""
+    },
+    {
+      "id" : "MAR",
+      "source" : "Marrow (bone)",
+      "target" : ""
+    },
+    {
+      "id" : "MBLD",
+      "source" : "Menstrual blood",
+      "target" : ""
+    },
+    {
+      "id" : "MEC",
+      "source" : "Meconium",
+      "target" : ""
+    },
+    {
+      "id" : "MILK",
+      "source" : "Breast milk",
+      "target" : ""
+    },
+    {
+      "id" : "MLK",
+      "source" : "Milk",
+      "target" : ""
+    },
+    {
+      "id" : "NAIL",
+      "source" : "Nail",
+      "target" : ""
+    },
+    {
+      "id" : "NOS",
+      "source" : "Nose (nasal passage)",
+      "target" : ""
+    },
+    {
+      "id" : "PAFL",
+      "source" : "Pancreatic fluid",
+      "target" : ""
+    },
+    {
+      "id" : "PAT",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "PLAS",
+      "source" : "Plasma",
+      "target" : ""
+    },
+    {
+      "id" : "PLB",
+      "source" : "Plasma bag",
+      "target" : ""
+    },
+    {
+      "id" : "PLC",
+      "source" : "Placenta",
+      "target" : ""
+    },
+    {
+      "id" : "PLR",
+      "source" : "Pleural fluid (thoracentesis fld)",
+      "target" : ""
+    },
+    {
+      "id" : "PMN",
+      "source" : "Polymorphonuclear neutrophils",
+      "target" : ""
+    },
+    {
+      "id" : "PPP",
+      "source" : "Platelet poor plasma",
+      "target" : ""
+    },
+    {
+      "id" : "PRP",
+      "source" : "Platelet rich plasma",
+      "target" : ""
+    },
+    {
+      "id" : "PRT",
+      "source" : "Peritoneal fluid /ascites",
+      "target" : ""
+    },
+    {
+      "id" : "PUS",
+      "source" : "Pus",
+      "target" : ""
+    },
+    {
+      "id" : "RBC",
+      "source" : "Erythrocytes",
+      "target" : ""
+    },
+    {
+      "id" : "SAL",
+      "source" : "Saliva",
+      "target" : ""
+    },
+    {
+      "id" : "SER",
+      "source" : "Serum",
+      "target" : ""
+    },
+    {
+      "id" : "SKM",
+      "source" : "Skeletal muscle",
+      "target" : ""
+    },
+    {
+      "id" : "SKN",
+      "source" : "Skin",
+      "target" : ""
+    },
+    {
+      "id" : "SMN",
+      "source" : "Seminal fluid",
+      "target" : ""
+    },
+    {
+      "id" : "SMPLS",
+      "source" : "Seminal plasma",
+      "target" : ""
+    },
+    {
+      "id" : "SNV",
+      "source" : "Synovial fluid (Joint fluid)",
+      "target" : ""
+    },
+    {
+      "id" : "SPRM",
+      "source" : "Spermatozoa",
+      "target" : ""
+    },
+    {
+      "id" : "SPT",
+      "source" : "Sputum",
+      "target" : ""
+    },
+    {
+      "id" : "SPTC",
+      "source" : "Sputum - coughed",
+      "target" : ""
+    },
+    {
+      "id" : "SPTT",
+      "source" : "Sputum - tracheal aspirate",
+      "target" : ""
+    },
+    {
+      "id" : "STL",
+      "source" : "Stool = Fecal",
+      "target" : ""
+    },
+    {
+      "id" : "SWT",
+      "source" : "Sweat",
+      "target" : ""
+    },
+    {
+      "id" : "TEAR",
+      "source" : "Tears",
+      "target" : ""
+    },
+    {
+      "id" : "THRB",
+      "source" : "Thrombocyte (platelet)",
+      "target" : ""
+    },
+    {
+      "id" : "THRT",
+      "source" : "Throat",
+      "target" : ""
+    },
+    {
+      "id" : "TISG",
+      "source" : "Tissue gall bladder",
+      "target" : ""
+    },
+    {
+      "id" : "TISPL",
+      "source" : "Tissue placenta",
+      "target" : ""
+    },
+    {
+      "id" : "TISS",
+      "source" : "Tissue, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "TISU",
+      "source" : "Tissue ulcer",
+      "target" : ""
+    },
+    {
+      "id" : "TLGI",
+      "source" : "Tissue large intestine",
+      "target" : ""
+    },
+    {
+      "id" : "TLNG",
+      "source" : "Tissue lung",
+      "target" : ""
+    },
+    {
+      "id" : "TSMI",
+      "source" : "Tissue small intestine Tissue ulcer",
+      "target" : ""
+    },
+    {
+      "id" : "TUB",
+      "source" : "Tube, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "ULC",
+      "source" : "Ulcer",
+      "target" : ""
+    },
+    {
+      "id" : "UMB",
+      "source" : "Umbilical blood",
+      "target" : ""
+    },
+    {
+      "id" : "UMED",
+      "source" : "Unknown medicine",
+      "target" : ""
+    },
+    {
+      "id" : "UR",
+      "source" : "Urine",
+      "target" : ""
+    },
+    {
+      "id" : "URC",
+      "source" : "Urine clean catch",
+      "target" : ""
+    },
+    {
+      "id" : "URNS",
+      "source" : "Urine sediment",
+      "target" : ""
+    },
+    {
+      "id" : "URT",
+      "source" : "Urine catheter",
+      "target" : ""
+    },
+    {
+      "id" : "URTH",
+      "source" : "Urethra",
+      "target" : ""
+    },
+    {
+      "id" : "USUB",
+      "source" : "Unknown substance",
+      "target" : ""
+    },
+    {
+      "id" : "VOM",
+      "source" : "Vomitus",
+      "target" : ""
+    },
+    {
+      "id" : "WAT",
+      "source" : "Water",
+      "target" : ""
+    },
+    {
+      "id" : "WBC",
+      "source" : "Leukocytes",
+      "target" : ""
+    },
+    {
+      "id" : "WICK",
+      "source" : "Wick",
+      "target" : ""
+    },
+    {
+      "id" : "WND",
+      "source" : "Wound",
+      "target" : ""
+    },
+    {
+      "id" : "WNDA",
+      "source" : "Wound abscess",
+      "target" : ""
+    },
+    {
+      "id" : "WNDD",
+      "source" : "Wound drainage",
+      "target" : ""
+    },
+    {
+      "id" : "WNDE",
+      "source" : "Wound exudate",
+      "target" : ""
+    },
+    {
+      "id" : "!!_SpecimenEntityType@definition",
+      "source" : "SpecimenEntityType",
+      "target" : ""
+    },
+    {
+      "id" : "!!ABS@definition",
+      "source" : "Abcess",
+      "target" : ""
+    },
+    {
+      "id" : "!!AMN@definition",
+      "source" : "Amniotic fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!ASP@definition",
+      "source" : "Aspirate",
+      "target" : ""
+    },
+    {
+      "id" : "!!BBL@definition",
+      "source" : "Blood bag",
+      "target" : ""
+    },
+    {
+      "id" : "!!BDY@definition",
+      "source" : "Whole body",
+      "target" : ""
+    },
+    {
+      "id" : "!!BIFL@definition",
+      "source" : "Bile fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLD@definition",
+      "source" : "Whole blood",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLDA@definition",
+      "source" : "Blood arterial",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLDC@definition",
+      "source" : "Blood capillary",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLDCO@definition",
+      "source" : "Blood - cord",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLDV@definition",
+      "source" : "Blood venous",
+      "target" : ""
+    },
+    {
+      "id" : "!!BON@definition",
+      "source" : "Bone",
+      "target" : ""
+    },
+    {
+      "id" : "!!BPH@definition",
+      "source" : "Basophils",
+      "target" : ""
+    },
+    {
+      "id" : "!!BPU@definition",
+      "source" : "Blood product unit",
+      "target" : ""
+    },
+    {
+      "id" : "!!BRN@definition",
+      "source" : "Burn",
+      "target" : ""
+    },
+    {
+      "id" : "!!BRO@definition",
+      "source" : "Bronchial",
+      "target" : ""
+    },
+    {
+      "id" : "!!BRTH@definition",
+      "source" : "Exhaled gas (=breath)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CALC@definition",
+      "source" : "Calculus (=Stone)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CDM@definition",
+      "source" : "Cardiac muscle",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNJT@definition",
+      "source" : "Conjunctiva",
+      "target" : ""
+    },
+    {
+      "id" : "!!CNL@definition",
+      "source" : "Cannula",
+      "target" : ""
+    },
+    {
+      "id" : "!!COL@definition",
+      "source" : "Colostrum",
+      "target" : ""
+    },
+    {
+      "id" : "!!CRN@definition",
+      "source" : "Cornea",
+      "target" : ""
+    },
+    {
+      "id" : "!!CSF@definition",
+      "source" : "Cerebral spinal fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!CTP@definition",
+      "source" : "Catheter tip",
+      "target" : ""
+    },
+    {
+      "id" : "!!CUR@definition",
+      "source" : "Curettage",
+      "target" : ""
+    },
+    {
+      "id" : "!!CVM@definition",
+      "source" : "Cervical mucus",
+      "target" : ""
+    },
+    {
+      "id" : "!!CVX@definition",
+      "source" : "Cervix",
+      "target" : ""
+    },
+    {
+      "id" : "!!CYST@definition",
+      "source" : "Cyst",
+      "target" : ""
+    },
+    {
+      "id" : "!!DIAF@definition",
+      "source" : "Dialysis fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!DOSE@definition",
+      "source" : "Dose med or substance",
+      "target" : ""
+    },
+    {
+      "id" : "!!DRN@definition",
+      "source" : "Drain",
+      "target" : ""
+    },
+    {
+      "id" : "!!DUFL@definition",
+      "source" : "Duodenal fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAR@definition",
+      "source" : "Ear",
+      "target" : ""
+    },
+    {
+      "id" : "!!EARW@definition",
+      "source" : "Ear wax (cerumen)",
+      "target" : ""
+    },
+    {
+      "id" : "!!ELT@definition",
+      "source" : "Electrode",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENDC@definition",
+      "source" : "Endocardium",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENDM@definition",
+      "source" : "Endometrium",
+      "target" : ""
+    },
+    {
+      "id" : "!!EOS@definition",
+      "source" : "Eosinophils",
+      "target" : ""
+    },
+    {
+      "id" : "!!EYE@definition",
+      "source" : "Eye",
+      "target" : ""
+    },
+    {
+      "id" : "!!FIB@definition",
+      "source" : "Fibroblasts",
+      "target" : ""
+    },
+    {
+      "id" : "!!FIST@definition",
+      "source" : "Fistula",
+      "target" : ""
+    },
+    {
+      "id" : "!!FLT@definition",
+      "source" : "Filter",
+      "target" : ""
+    },
+    {
+      "id" : "!!FLU@definition",
+      "source" : "Body fluid, unsp",
+      "target" : ""
+    },
+    {
+      "id" : "!!FOOD@definition",
+      "source" : "Food sample",
+      "target" : ""
+    },
+    {
+      "id" : "!!GAS@definition",
+      "source" : "Gas",
+      "target" : ""
+    },
+    {
+      "id" : "!!GAST@definition",
+      "source" : "Gastric fluid/contents",
+      "target" : ""
+    },
+    {
+      "id" : "!!GEN@definition",
+      "source" : "Genital",
+      "target" : ""
+    },
+    {
+      "id" : "!!GENC@definition",
+      "source" : "Genital cervix",
+      "target" : ""
+    },
+    {
+      "id" : "!!GENF@definition",
+      "source" : "Genital fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!GENL@definition",
+      "source" : "Genital lochia",
+      "target" : ""
+    },
+    {
+      "id" : "!!GENV@definition",
+      "source" : "Genital vaginal",
+      "target" : ""
+    },
+    {
+      "id" : "!!HAR@definition",
+      "source" : "Hair",
+      "target" : ""
+    },
+    {
+      "id" : "!!IHG@definition",
+      "source" : "Inhaled Gas",
+      "target" : ""
+    },
+    {
+      "id" : "!!ISLT@definition",
+      "source" : "Isolate",
+      "target" : ""
+    },
+    {
+      "id" : "!!IT@definition",
+      "source" : "Intubation tube",
+      "target" : ""
+    },
+    {
+      "id" : "!!LAM@definition",
+      "source" : "Lamella",
+      "target" : ""
+    },
+    {
+      "id" : "!!LIQ@definition",
+      "source" : "Liquid NOS",
+      "target" : ""
+    },
+    {
+      "id" : "!!LN@definition",
+      "source" : "Line",
+      "target" : ""
+    },
+    {
+      "id" : "!!LNA@definition",
+      "source" : "Line arterial",
+      "target" : ""
+    },
+    {
+      "id" : "!!LNV@definition",
+      "source" : "Line venous",
+      "target" : ""
+    },
+    {
+      "id" : "!!LYM@definition",
+      "source" : "Lymphocytes",
+      "target" : ""
+    },
+    {
+      "id" : "!!MAC@definition",
+      "source" : "Macrophages",
+      "target" : ""
+    },
+    {
+      "id" : "!!MAR@definition",
+      "source" : "Marrow (bone)",
+      "target" : ""
+    },
+    {
+      "id" : "!!MBLD@definition",
+      "source" : "Menstrual blood",
+      "target" : ""
+    },
+    {
+      "id" : "!!MEC@definition",
+      "source" : "Meconium",
+      "target" : ""
+    },
+    {
+      "id" : "!!MILK@definition",
+      "source" : "Breast milk",
+      "target" : ""
+    },
+    {
+      "id" : "!!MLK@definition",
+      "source" : "Milk",
+      "target" : ""
+    },
+    {
+      "id" : "!!NAIL@definition",
+      "source" : "Nail",
+      "target" : ""
+    },
+    {
+      "id" : "!!NOS@definition",
+      "source" : "Nose (nasal passage)",
+      "target" : ""
+    },
+    {
+      "id" : "!!PAFL@definition",
+      "source" : "Pancreatic fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!PAT@definition",
+      "source" : "Patient",
+      "target" : ""
+    },
+    {
+      "id" : "!!PLAS@definition",
+      "source" : "Plasma",
+      "target" : ""
+    },
+    {
+      "id" : "!!PLB@definition",
+      "source" : "Plasma bag",
+      "target" : ""
+    },
+    {
+      "id" : "!!PLC@definition",
+      "source" : "Placenta",
+      "target" : ""
+    },
+    {
+      "id" : "!!PLR@definition",
+      "source" : "Pleural fluid (thoracentesis fld)",
+      "target" : ""
+    },
+    {
+      "id" : "!!PMN@definition",
+      "source" : "Polymorphonuclear neutrophils",
+      "target" : ""
+    },
+    {
+      "id" : "!!PPP@definition",
+      "source" : "Platelet poor plasma",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRP@definition",
+      "source" : "Platelet rich plasma",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRT@definition",
+      "source" : "Peritoneal fluid /ascites",
+      "target" : ""
+    },
+    {
+      "id" : "!!PUS@definition",
+      "source" : "Pus",
+      "target" : ""
+    },
+    {
+      "id" : "!!RBC@definition",
+      "source" : "Erythrocytes",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAL@definition",
+      "source" : "Saliva",
+      "target" : ""
+    },
+    {
+      "id" : "!!SER@definition",
+      "source" : "Serum",
+      "target" : ""
+    },
+    {
+      "id" : "!!SKM@definition",
+      "source" : "Skeletal muscle",
+      "target" : ""
+    },
+    {
+      "id" : "!!SKN@definition",
+      "source" : "Skin",
+      "target" : ""
+    },
+    {
+      "id" : "!!SMN@definition",
+      "source" : "Seminal fluid",
+      "target" : ""
+    },
+    {
+      "id" : "!!SMPLS@definition",
+      "source" : "Seminal plasma",
+      "target" : ""
+    },
+    {
+      "id" : "!!SNV@definition",
+      "source" : "Synovial fluid (Joint fluid)",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPRM@definition",
+      "source" : "Spermatozoa",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPT@definition",
+      "source" : "Sputum",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPTC@definition",
+      "source" : "Sputum - coughed",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPTT@definition",
+      "source" : "Sputum - tracheal aspirate",
+      "target" : ""
+    },
+    {
+      "id" : "!!STL@definition",
+      "source" : "Stool = Fecal",
+      "target" : ""
+    },
+    {
+      "id" : "!!SWT@definition",
+      "source" : "Sweat",
+      "target" : ""
+    },
+    {
+      "id" : "!!TEAR@definition",
+      "source" : "Tears",
+      "target" : ""
+    },
+    {
+      "id" : "!!THRB@definition",
+      "source" : "Thrombocyte (platelet)",
+      "target" : ""
+    },
+    {
+      "id" : "!!THRT@definition",
+      "source" : "Throat",
+      "target" : ""
+    },
+    {
+      "id" : "!!TISG@definition",
+      "source" : "Tissue gall bladder",
+      "target" : ""
+    },
+    {
+      "id" : "!!TISPL@definition",
+      "source" : "Tissue placenta",
+      "target" : ""
+    },
+    {
+      "id" : "!!TISS@definition",
+      "source" : "Tissue, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "!!TISU@definition",
+      "source" : "Tissue ulcer",
+      "target" : ""
+    },
+    {
+      "id" : "!!TLGI@definition",
+      "source" : "Tissue large intestine",
+      "target" : ""
+    },
+    {
+      "id" : "!!TLNG@definition",
+      "source" : "Tissue lung",
+      "target" : ""
+    },
+    {
+      "id" : "!!TSMI@definition",
+      "source" : "Tissue small intestine Tissue ulcer",
+      "target" : ""
+    },
+    {
+      "id" : "!!TUB@definition",
+      "source" : "Tube, unspecified",
+      "target" : ""
+    },
+    {
+      "id" : "!!ULC@definition",
+      "source" : "Ulcer",
+      "target" : ""
+    },
+    {
+      "id" : "!!UMB@definition",
+      "source" : "Umbilical blood",
+      "target" : ""
+    },
+    {
+      "id" : "!!UMED@definition",
+      "source" : "Unknown medicine",
+      "target" : ""
+    },
+    {
+      "id" : "!!UR@definition",
+      "source" : "Urine",
+      "target" : ""
+    },
+    {
+      "id" : "!!URC@definition",
+      "source" : "Urine clean catch",
+      "target" : ""
+    },
+    {
+      "id" : "!!URNS@definition",
+      "source" : "Urine sediment",
+      "target" : ""
+    },
+    {
+      "id" : "!!URT@definition",
+      "source" : "Urine catheter",
+      "target" : ""
+    },
+    {
+      "id" : "!!URTH@definition",
+      "source" : "Urethra",
+      "target" : ""
+    },
+    {
+      "id" : "!!USUB@definition",
+      "source" : "Unknown substance",
+      "target" : ""
+    },
+    {
+      "id" : "!!VOM@definition",
+      "source" : "Vomitus",
+      "target" : ""
+    },
+    {
+      "id" : "!!WAT@definition",
+      "source" : "Water",
+      "target" : ""
+    },
+    {
+      "id" : "!!WBC@definition",
+      "source" : "Leukocytes",
+      "target" : ""
+    },
+    {
+      "id" : "!!WICK@definition",
+      "source" : "Wick",
+      "target" : ""
+    },
+    {
+      "id" : "!!WND@definition",
+      "source" : "Wound",
+      "target" : ""
+    },
+    {
+      "id" : "!!WNDA@definition",
+      "source" : "Wound abscess",
+      "target" : ""
+    },
+    {
+      "id" : "!!WNDD@definition",
+      "source" : "Wound drainage",
+      "target" : ""
+    },
+    {
+      "id" : "!!WNDE@definition",
+      "source" : "Wound exudate",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v2-0511",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "C",
+      "source" : "Record coming over is a correction and thus replaces a final status",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Record coming over is a correction and thus replaces a final status",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "Deletes the BPX record",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Deletes the BPX record",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Final status; Can only be changed with a corrected status",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Final status; Can only be changed with a corrected status",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "Order detail description only (no status)",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Order detail description only (no status)",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Preliminary status",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Preliminary status",
+      "target" : null
+    },
+    {
+      "id" : "W",
+      "source" : "Post original as wrong, e.g., transmitted for wrong patient",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "Post original as wrong, e.g., transmitted for wrong patient",
+      "target" : null
+    }]
+  }]
+}

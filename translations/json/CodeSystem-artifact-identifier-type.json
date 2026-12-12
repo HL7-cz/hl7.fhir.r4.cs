@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-artifact-identifier-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "version-independent",
+      "source" : "Version Independent",
+      "target" : ""
+    },
+    {
+      "id" : "version-independent@definition",
+      "source" : "The version independent globally unique identifier (guid) for the artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "version-specific",
+      "source" : "Version Specific",
+      "target" : ""
+    },
+    {
+      "id" : "version-specific@definition",
+      "source" : "The version specific globally unique identifier (guid) for the artifact.",
+      "target" : ""
+    },
+    {
+      "id" : "short-name",
+      "source" : "Short Name",
+      "target" : ""
+    },
+    {
+      "id" : "short-name@definition",
+      "source" : "The short name identifier for the artifact (e.g. CMS104v8).",
+      "target" : ""
+    },
+    {
+      "id" : "endorser",
+      "source" : "Endorser",
+      "target" : ""
+    },
+    {
+      "id" : "endorser@definition",
+      "source" : "The version-independent endorser identifier for the artifact (e.g. 0002).",
+      "target" : ""
+    },
+    {
+      "id" : "publisher",
+      "source" : "Publisher",
+      "target" : ""
+    },
+    {
+      "id" : "publisher@definition",
+      "source" : "The version-independent publisher identifier for the artifact (e.g. 104).",
+      "target" : ""
+    }]
+  }]
+}

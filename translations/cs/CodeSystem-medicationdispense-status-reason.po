@@ -1,0 +1,218 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: frr01
+msgctxt "frr01"
+msgid "Order Stopped"
+msgstr ""
+
+#: frr01@definition
+msgctxt "frr01@definition"
+msgid "The order has been stopped by the prescriber but this fact has not necessarily captured electronically. Example: A verbal stop, a fax, etc."
+msgstr ""
+
+#: frr02
+msgctxt "frr02"
+msgid "Stale-dated Order"
+msgstr ""
+
+#: frr02@definition
+msgctxt "frr02@definition"
+msgid "Order has not been fulfilled within a reasonable amount of time, and might not be current."
+msgstr ""
+
+#: frr03
+msgctxt "frr03"
+msgid "Incomplete data"
+msgstr ""
+
+#: frr03@definition
+msgctxt "frr03@definition"
+msgid "Data needed to safely act on the order which was expected to become available independent of the order is not yet available. Example: Lab results, diagnostic imaging, etc."
+msgstr ""
+
+#: frr04
+msgctxt "frr04"
+msgid "Product unavailable"
+msgstr ""
+
+#: frr04@definition
+msgctxt "frr04@definition"
+msgid "Product not available or manufactured. Cannot supply."
+msgstr ""
+
+#: frr05
+msgctxt "frr05"
+msgid "Ethical/religious"
+msgstr ""
+
+#: frr05@definition
+msgctxt "frr05@definition"
+msgid "The dispenser has ethical, religious or moral objections to fulfilling the order/dispensing the product."
+msgstr ""
+
+#: frr06
+msgctxt "frr06"
+msgid "Unable to provide care"
+msgstr ""
+
+#: frr06@definition
+msgctxt "frr06@definition"
+msgid "Fulfiller not able to provide appropriate care associated with fulfilling the order. Example: Therapy requires ongoing monitoring by fulfiller and fulfiller will be ending practice, leaving town, unable to schedule necessary time, etc."
+msgstr ""
+
+#: altchoice
+msgctxt "altchoice"
+msgid "Try another treatment first"
+msgstr ""
+
+#: altchoice@definition
+msgctxt "altchoice@definition"
+msgid "This therapy has been ordered as a backup to a preferred therapy. This order will be released when and if the preferred therapy is unsuccessful."
+msgstr ""
+
+#: clarif
+msgctxt "clarif"
+msgid "Prescription/Request requires clarification"
+msgstr ""
+
+#: clarif@definition
+msgctxt "clarif@definition"
+msgid "Clarification is required before the order can be acted upon."
+msgstr ""
+
+#: drughigh
+msgctxt "drughigh"
+msgid "Drug level too high"
+msgstr ""
+
+#: drughigh@definition
+msgctxt "drughigh@definition"
+msgid "The current level of the medication in the patient's system is too high. The medication is suspended to allow the level to subside to a safer level."
+msgstr ""
+
+#: hospadm
+msgctxt "hospadm"
+msgid "Admission to hospital"
+msgstr ""
+
+#: hospadm@definition
+msgctxt "hospadm@definition"
+msgid "The patient has been admitted to a care facility and their community medications are suspended until hospital discharge."
+msgstr ""
+
+#: labint
+msgctxt "labint"
+msgid "Lab interference issues"
+msgstr ""
+
+#: labint@definition
+msgctxt "labint@definition"
+msgid "The therapy would interfere with a planned lab test and the therapy is being withdrawn until the test is completed."
+msgstr ""
+
+#: non-avail
+msgctxt "non-avail"
+msgid "Patient not available"
+msgstr ""
+
+#: non-avail@definition
+msgctxt "non-avail@definition"
+msgid "Patient not available for a period of time due to a scheduled therapy, leave of absence or other reason."
+msgstr ""
+
+#: preg
+msgctxt "preg"
+msgid "Patient is pregnant or breastfeeding"
+msgstr ""
+
+#: preg@definition
+msgctxt "preg@definition"
+msgid "The patient is pregnant or breast feeding. The therapy will be resumed when the pregnancy is complete and the patient is no longer breastfeeding."
+msgstr ""
+
+#: saig
+msgctxt "saig"
+msgid "Allergy"
+msgstr ""
+
+#: saig@definition
+msgctxt "saig@definition"
+msgid "The patient is believed to be allergic to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm."
+msgstr ""
+
+#: sddi
+msgctxt "sddi"
+msgid "Drug interacts with another drug"
+msgstr ""
+
+#: sddi@definition
+msgctxt "sddi@definition"
+msgid "The drug interacts with a short-term treatment that is more urgently required. This order will be resumed when the short-term treatment is complete."
+msgstr ""
+
+#: sdupther
+msgctxt "sdupther"
+msgid "Duplicate therapy"
+msgstr ""
+
+#: sdupther@definition
+msgctxt "sdupther@definition"
+msgid "Another short-term co-occurring therapy fulfills the same purpose as this therapy. This therapy will be resumed when the co-occuring therapy is complete."
+msgstr ""
+
+#: sintol
+msgctxt "sintol"
+msgid "Suspected intolerance"
+msgstr ""
+
+#: sintol@definition
+msgctxt "sintol@definition"
+msgid "The patient is believed to have an intolerance to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm."
+msgstr ""
+
+#: surg
+msgctxt "surg"
+msgid "Patient scheduled for surgery"
+msgstr ""
+
+#: surg@definition
+msgctxt "surg@definition"
+msgid "The drug is contraindicated for patients receiving surgery and the patient is scheduled to be admitted for surgery in the near future. The drug will be resumed when the patient has sufficiently recovered from the surgery."
+msgstr ""
+
+#: washout
+msgctxt "washout"
+msgid "Washout"
+msgstr ""
+
+#: washout@definition
+msgctxt "washout@definition"
+msgid "The patient was previously receiving a medication contraindicated with the current medication. The current medication will remain on hold until the prior medication has been cleansed from their system."
+msgstr ""
+
+#: outofstock
+msgctxt "outofstock"
+msgid "Drug not available - out of stock"
+msgstr ""
+
+#: outofstock@definition
+msgctxt "outofstock@definition"
+msgid "Drug out of stock. Cannot supply."
+msgstr ""
+
+#: offmarket
+msgctxt "offmarket"
+msgid "Drug not available - off market"
+msgstr ""
+
+#: offmarket@definition
+msgctxt "offmarket@definition"
+msgid "Drug no longer marketed Cannot supply."
+msgstr ""

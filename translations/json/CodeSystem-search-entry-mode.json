@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-search-entry-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "match",
+      "source" : "Match",
+      "target" : ""
+    },
+    {
+      "id" : "match@definition",
+      "source" : "This resource matched the search specification.",
+      "target" : ""
+    },
+    {
+      "id" : "include",
+      "source" : "Include",
+      "target" : ""
+    },
+    {
+      "id" : "include@definition",
+      "source" : "This resource is returned because it is referred to from another resource in the search set.",
+      "target" : ""
+    },
+    {
+      "id" : "outcome",
+      "source" : "Outcome",
+      "target" : ""
+    },
+    {
+      "id" : "outcome@definition",
+      "source" : "An OperationOutcome that provides additional information about the processing of a search.",
+      "target" : ""
+    }]
+  }]
+}

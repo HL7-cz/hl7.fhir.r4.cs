@@ -1,0 +1,373 @@
+{
+  "id" : "CodeSystem-v3-AddressPartType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ADL",
+      "source" : "additional locator",
+      "target" : ""
+    },
+    {
+      "id" : "ADL@definition",
+      "source" : "This can be a unit designator, such as apartment number, suite number, or floor. There may be several unit designators in an address (e.g., \"3rd floor, Appt. 342\"). This can also be a designator pointing away from the location, rather than specifying a smaller location within some larger one (e.g., Dutch \"t.o.\" means \"opposite to\" for house boats located across the street facing houses).",
+      "target" : ""
+    },
+    {
+      "id" : "AL",
+      "source" : "address line",
+      "target" : ""
+    },
+    {
+      "id" : "AL@definition",
+      "original" : "Description: An address line is for either an additional locator, a delivery address or a street address.",
+      "source" : "**Description:** An address line is for either an additional locator, a delivery address or a street address.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DAL",
+      "source" : "delivery address line",
+      "target" : ""
+    },
+    {
+      "id" : "DAL@definition",
+      "original" : "A delivery address line is frequently used instead of breaking out delivery mode, delivery installation, etc.  An address generally has only a delivery address line or a street address line, but not both.",
+      "source" : "A delivery address line is frequently used instead of breaking out delivery mode, delivery installation, etc. An address generally has only a delivery address line or a street address line, but not both.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SAL",
+      "source" : "street address line",
+      "target" : ""
+    },
+    {
+      "id" : "SAL@definition",
+      "original" : "Description: A street address line is frequently used instead of breaking out build number, street name, street type, etc. An address generally has only a delivery address line or a street address line, but not both.",
+      "source" : "**Description:** A street address line is frequently used instead of breaking out build number, street name, street type, etc. An address generally has only a delivery address line or a street address line, but not both.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BNN",
+      "source" : "building number numeric",
+      "target" : ""
+    },
+    {
+      "id" : "BNN@definition",
+      "source" : "The numeric portion of a building number",
+      "target" : ""
+    },
+    {
+      "id" : "BNR",
+      "source" : "building number",
+      "target" : ""
+    },
+    {
+      "id" : "BNR@definition",
+      "original" : "The number of a building, house or lot alongside the street.  Also known as \"primary street number\".  This does not number the street but rather the building.",
+      "source" : "The number of a building, house or lot alongside the street. Also known as \"primary street number\". This does not number the street but rather the building.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BNS",
+      "source" : "building number suffix",
+      "target" : ""
+    },
+    {
+      "id" : "BNS@definition",
+      "source" : "Any alphabetic character, fraction or other text that may appear after the numeric portion of a building number",
+      "target" : ""
+    },
+    {
+      "id" : "CAR",
+      "source" : "care of",
+      "target" : ""
+    },
+    {
+      "id" : "CAR@definition",
+      "source" : "The name of the party who will take receipt at the specified address, and will take on responsibility for ensuring delivery to the target recipient",
+      "target" : ""
+    },
+    {
+      "id" : "CEN",
+      "source" : "census tract",
+      "target" : ""
+    },
+    {
+      "id" : "CEN@definition",
+      "source" : "A geographic sub-unit delineated for demographic purposes.",
+      "target" : ""
+    },
+    {
+      "id" : "CNT",
+      "source" : "country",
+      "target" : ""
+    },
+    {
+      "id" : "CNT@definition",
+      "source" : "Country",
+      "target" : ""
+    },
+    {
+      "id" : "CPA",
+      "source" : "county or parish",
+      "target" : ""
+    },
+    {
+      "id" : "CPA@definition",
+      "source" : "A sub-unit of a state or province. (49 of the United States of America use the term \"county;\" Louisiana uses the term \"parish\".)",
+      "target" : ""
+    },
+    {
+      "id" : "CTY",
+      "source" : "municipality",
+      "target" : ""
+    },
+    {
+      "id" : "CTY@definition",
+      "source" : "The name of the city, town, village, or other community or delivery center",
+      "target" : ""
+    },
+    {
+      "id" : "DEL",
+      "source" : "delimiter",
+      "target" : ""
+    },
+    {
+      "id" : "DEL@definition",
+      "original" : "Delimiters are printed without framing white space.  If no value component is provided, the delimiter appears as a line break.",
+      "source" : "Delimiters are printed without framing white space. If no value component is provided, the delimiter appears as a line break.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DINST",
+      "source" : "delivery installation type",
+      "target" : ""
+    },
+    {
+      "id" : "DINST@definition",
+      "source" : "Indicates the type of delivery installation (the facility to which the mail will be delivered prior to final shipping via the delivery mode.) Example: post office, letter carrier depot, community mail center, station, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "DINSTA",
+      "source" : "delivery installation area",
+      "target" : ""
+    },
+    {
+      "id" : "DINSTA@definition",
+      "source" : "The location of the delivery installation, usually a town or city, and is only required if the area is different from the municipality. Area to which mail delivery service is provided from any postal facility or service such as an individual letter carrier, rural route, or postal route.",
+      "target" : ""
+    },
+    {
+      "id" : "DINSTQ",
+      "source" : "delivery installation qualifier",
+      "target" : ""
+    },
+    {
+      "id" : "DINSTQ@definition",
+      "original" : "A number, letter or name identifying a delivery installation.  E.g., for Station A, the delivery installation qualifier would be 'A'.",
+      "source" : "A number, letter or name identifying a delivery installation. E.g., for Station A, the delivery installation qualifier would be 'A'.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DIR",
+      "source" : "direction",
+      "target" : ""
+    },
+    {
+      "id" : "DIR@definition",
+      "source" : "Direction (e.g., N, S, W, E)",
+      "target" : ""
+    },
+    {
+      "id" : "DMOD",
+      "source" : "delivery mode",
+      "target" : ""
+    },
+    {
+      "id" : "DMOD@definition",
+      "original" : "Indicates the type of service offered, method of delivery.  For example: post office box, rural route, general delivery, etc.",
+      "source" : "Indicates the type of service offered, method of delivery. For example: post office box, rural route, general delivery, etc.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DMODID",
+      "source" : "delivery mode identifier",
+      "target" : ""
+    },
+    {
+      "id" : "DMODID@definition",
+      "original" : "Represents the routing information such as a letter carrier route number.  It is the identifying number of the designator (the box number or rural route number).",
+      "source" : "Represents the routing information such as a letter carrier route number. It is the identifying number of the designator (the box number or rural route number).",
+      "target" : "!!"
+    },
+    {
+      "id" : "DPID",
+      "source" : "delivery point identifier",
+      "target" : ""
+    },
+    {
+      "id" : "DPID@definition",
+      "source" : "A value that uniquely identifies the postal address.",
+      "target" : ""
+    },
+    {
+      "id" : "INT",
+      "source" : "intersection",
+      "target" : ""
+    },
+    {
+      "id" : "INT@definition",
+      "original" : "Description:An intersection denotes that the actual address is located AT or CLOSE TO the intersection OF two or more streets.",
+      "source" : "**Description:**An intersection denotes that the actual address is located AT or CLOSE TO the intersection OF two or more streets.",
+      "target" : "!!"
+    },
+    {
+      "id" : "POB",
+      "source" : "post box",
+      "target" : ""
+    },
+    {
+      "id" : "POB@definition",
+      "source" : "A numbered box located in a post station.",
+      "target" : ""
+    },
+    {
+      "id" : "PRE",
+      "source" : "precinct",
+      "target" : ""
+    },
+    {
+      "id" : "PRE@definition",
+      "source" : "A subsection of a municipality",
+      "target" : ""
+    },
+    {
+      "id" : "STA",
+      "source" : "state or province",
+      "target" : ""
+    },
+    {
+      "id" : "STA@definition",
+      "source" : "A sub-unit of a country with limited sovereignty in a federally organized country.",
+      "target" : ""
+    },
+    {
+      "id" : "STB",
+      "source" : "street name base",
+      "target" : ""
+    },
+    {
+      "id" : "STB@definition",
+      "source" : "The base name of a roadway or artery recognized by a municipality (excluding street type and direction)",
+      "target" : ""
+    },
+    {
+      "id" : "STR",
+      "source" : "street name",
+      "target" : ""
+    },
+    {
+      "id" : "STTYP",
+      "source" : "street type",
+      "target" : ""
+    },
+    {
+      "id" : "STTYP@definition",
+      "original" : "The designation given to the street.  (e.g. Street, Avenue, Crescent, etc.)",
+      "source" : "The designation given to the street. (e.g. Street, Avenue, Crescent, etc.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "UNID",
+      "source" : "unit identifier",
+      "target" : ""
+    },
+    {
+      "id" : "UNID@definition",
+      "source" : "The number or name of a specific unit contained within a building or complex, as assigned by that building or complex.",
+      "target" : ""
+    },
+    {
+      "id" : "UNIT",
+      "source" : "unit designator",
+      "target" : ""
+    },
+    {
+      "id" : "UNIT@definition",
+      "original" : "Indicates the type of specific unit contained within a building or complex.  E.g. Appartment, Floor",
+      "source" : "Indicates the type of specific unit contained within a building or complex. E.g. Appartment, Floor",
+      "target" : "!!"
+    },
+    {
+      "id" : "ZIP",
+      "source" : "postal code",
+      "target" : ""
+    },
+    {
+      "id" : "ZIP@definition",
+      "source" : "A postal code designating a region defined by the postal service.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AL@definition",
+      "source" : "Description: An address line is for either an additional locator, a delivery address or a street address.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DAL@definition",
+      "source" : "A delivery address line is frequently used instead of breaking out delivery mode, delivery installation, etc.  An address generally has only a delivery address line or a street address line, but not both.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAL@definition",
+      "source" : "Description: A street address line is frequently used instead of breaking out build number, street name, street type, etc. An address generally has only a delivery address line or a street address line, but not both.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BNR@definition",
+      "source" : "The number of a building, house or lot alongside the street.  Also known as \"primary street number\".  This does not number the street but rather the building.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEL@definition",
+      "source" : "Delimiters are printed without framing white space.  If no value component is provided, the delimiter appears as a line break.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DINSTQ@definition",
+      "source" : "A number, letter or name identifying a delivery installation.  E.g., for Station A, the delivery installation qualifier would be 'A'.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DMOD@definition",
+      "source" : "Indicates the type of service offered, method of delivery.  For example: post office box, rural route, general delivery, etc.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DMODID@definition",
+      "source" : "Represents the routing information such as a letter carrier route number.  It is the identifying number of the designator (the box number or rural route number).",
+      "target" : ""
+    },
+    {
+      "id" : "!!INT@definition",
+      "source" : "Description:An intersection denotes that the actual address is located AT or CLOSE TO the intersection OF two or more streets.",
+      "target" : ""
+    },
+    {
+      "id" : "!!STR@definition",
+      "source" : "street name",
+      "target" : ""
+    },
+    {
+      "id" : "!!STTYP@definition",
+      "source" : "The designation given to the street.  (e.g. Street, Avenue, Crescent, etc.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!UNIT@definition",
+      "source" : "Indicates the type of specific unit contained within a building or complex.  E.g. Appartment, Floor",
+      "target" : ""
+    }]
+  }]
+}

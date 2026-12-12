@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-v3-MdfHmdMetSourceType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "C",
+      "source" : "Common MET",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "This message element type is an HL7 common message element type.",
+      "target" : ""
+    },
+    {
+      "id" : "D",
+      "source" : "Data type",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "This message element type is an HL7 data type.",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "Reference",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "This row represents a reference to a previously defined type. Such a reference means that, in a given message, the message element instance for the current row is identical to the message element instance that instantiates the referred row.",
+      "target" : ""
+    },
+    {
+      "id" : "N",
+      "source" : "New type",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "New type. This row starts the definition of a new message element type. The subordinate rows beneath it compose the definition of the type. Each of these subordinate rows has the name of the message element type being defined in the In Message Element Type column. That name will be the same one that is in the Of Message Element Type of this row.",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Recursive",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "This row represents the recursive reuse of the message element type within which is appears. See 10.3.3.3.",
+      "target" : ""
+    },
+    {
+      "id" : "U",
+      "source" : "Re-used MET",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "This message element type was previously defined in this HMD and is being reused",
+      "target" : ""
+    }]
+  }]
+}

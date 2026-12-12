@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-OrganizationNameType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Alias",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "An alias, typically a shorter name than the legal name. This is the default.",
+      "target" : ""
+    },
+    {
+      "id" : "L",
+      "source" : "Legal",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "The full legal name of the organization as used in public records.",
+      "target" : ""
+    },
+    {
+      "id" : "ST",
+      "source" : "Stock exchange",
+      "target" : ""
+    },
+    {
+      "id" : "ST@definition",
+      "source" : "A stock market ticker symbol.",
+      "target" : ""
+    }]
+  }]
+}

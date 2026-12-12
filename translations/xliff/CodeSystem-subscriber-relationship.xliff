@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-subscriber-relationship" original="Resource CodeSystem-subscriber-relationship" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="child">
+        <source>Child</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="child@definition">
+        <source>The Beneficiary is a child of the Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="parent">
+        <source>Parent</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="parent@definition">
+        <source>The Beneficiary is a parent of the Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="spouse">
+        <source>Spouse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="spouse@definition">
+        <source>The Beneficiary is a spouse or equivalent of the Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="common">
+        <source>Common Law Spouse</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="common@definition">
+        <source>The Beneficiary is a common law spouse or equivalent of the Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="other@definition">
+        <source>The Beneficiary has some other relationship the Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="self">
+        <source>Self</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="self@definition">
+        <source>The Beneficiary is the Subscriber</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="injured">
+        <source>Injured Party</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscriber-relationship" resname="injured@definition">
+        <source>The Beneficiary is covered under insurance of the subscriber due to an injury.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

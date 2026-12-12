@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-contact-point-system",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "phone",
+      "source" : "Phone",
+      "target" : ""
+    },
+    {
+      "id" : "phone@definition",
+      "source" : "The value is a telephone number used for voice calls. Use of full international numbers starting with + is recommended to enable automatic dialing support but not required.",
+      "target" : ""
+    },
+    {
+      "id" : "fax",
+      "source" : "Fax",
+      "target" : ""
+    },
+    {
+      "id" : "fax@definition",
+      "source" : "The value is a fax machine. Use of full international numbers starting with + is recommended to enable automatic dialing support but not required.",
+      "target" : ""
+    },
+    {
+      "id" : "email",
+      "source" : "Email",
+      "target" : ""
+    },
+    {
+      "id" : "email@definition",
+      "source" : "The value is an email address.",
+      "target" : ""
+    },
+    {
+      "id" : "pager",
+      "source" : "Pager",
+      "target" : ""
+    },
+    {
+      "id" : "pager@definition",
+      "source" : "The value is a pager number. These may be local pager numbers that are only usable on a particular pager system.",
+      "target" : ""
+    },
+    {
+      "id" : "url",
+      "source" : "URL",
+      "target" : ""
+    },
+    {
+      "id" : "url@definition",
+      "source" : "A contact that is not a phone, fax, pager or email address and is expressed as a URL.  This is intended for various institutional or personal contacts including web sites, blogs, Skype, Twitter, Facebook, etc. Do not use for email addresses.",
+      "target" : ""
+    },
+    {
+      "id" : "sms",
+      "source" : "SMS",
+      "target" : ""
+    },
+    {
+      "id" : "sms@definition",
+      "source" : "A contact that can be used for sending an sms message (e.g. mobile phones, some landlines).",
+      "target" : ""
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : ""
+    },
+    {
+      "id" : "other@definition",
+      "source" : "A contact that is not a phone, fax, page or email address and is not expressible as a URL.  E.g. Internal mail address.  This SHOULD NOT be used for contacts that are expressible as a URL (e.g. Skype, Twitter, Facebook, etc.)  Extensions may be used to distinguish \"other\" contact types.",
+      "target" : ""
+    }]
+  }]
+}

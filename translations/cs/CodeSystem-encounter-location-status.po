@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: planned
+msgctxt "planned"
+msgid "Planned"
+msgstr "plánováno"
+
+#: planned@definition
+msgctxt "planned@definition"
+msgid "The patient is planned to be moved to this location at some point in the future."
+msgstr "Přesun pacienta na toto místo je plánován na pozdější dobu."
+
+#: active
+msgctxt "active"
+msgid "Active"
+msgstr "aktivní"
+
+#: active@definition
+msgctxt "active@definition"
+msgid "The patient is currently at this location, or was between the period specified.\r\rA system may update these records when the patient leaves the location to either reserved, or completed."
+msgstr "Pacient se na tomto místě právě nachází nebo se zde nacházel v uvedeném období.\r\rPři odchodu pacienta z tohoto místa může systém změnit stav příslušných záznamů na „rezervováno“ nebo „ukončeno“."
+
+#: reserved
+msgctxt "reserved"
+msgid "Reserved"
+msgstr "rezervováno"
+
+#: reserved@definition
+msgctxt "reserved@definition"
+msgid "This location is held empty for this patient."
+msgstr "Toto místo je ponecháno volné pro tohoto pacienta."
+
+#: completed
+msgctxt "completed"
+msgid "Completed"
+msgstr "ukončeno"
+
+#: completed@definition
+msgctxt "completed@definition"
+msgid "The patient was at this location during the period specified.\r\rNot to be used when the patient is currently at the location."
+msgstr "Pacient se na tomto místě nacházel v uvedeném období.\r\rTento stav se nepoužívá, pokud se pacient na tomto místě právě nachází."

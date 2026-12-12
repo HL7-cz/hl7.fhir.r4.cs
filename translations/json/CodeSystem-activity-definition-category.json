@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-activity-definition-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "treatment",
+      "source" : "Treatment",
+      "target" : ""
+    },
+    {
+      "id" : "treatment@definition",
+      "source" : "The activity is intended to provide or is related to treatment of the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "education",
+      "source" : "Education",
+      "target" : ""
+    },
+    {
+      "id" : "education@definition",
+      "source" : "The activity is intended to provide or is related to education of the patient.",
+      "target" : ""
+    },
+    {
+      "id" : "assessment",
+      "source" : "Assessment",
+      "target" : ""
+    },
+    {
+      "id" : "assessment@definition",
+      "source" : "The activity is intended to perform or is related to assessment of the patient.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-goal-status-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "surgery",
+      "source" : "Surgery",
+      "target" : ""
+    },
+    {
+      "id" : "surgery@definition",
+      "source" : "Goal suspended or ended because of a surgical procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "life-event",
+      "source" : "Life Event",
+      "target" : ""
+    },
+    {
+      "id" : "life-event@definition",
+      "source" : "Goal suspended or ended because of a significant life event (marital change, bereavement, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "replaced",
+      "source" : "Replaced",
+      "target" : ""
+    },
+    {
+      "id" : "replaced@definition",
+      "source" : "Goal has been superseded by a new goal.",
+      "target" : ""
+    },
+    {
+      "id" : "patient-request",
+      "source" : "Patient Request",
+      "target" : ""
+    },
+    {
+      "id" : "patient-request@definition",
+      "source" : "Patient wishes the goal to be set aside, at least temporarily.",
+      "target" : ""
+    },
+    {
+      "id" : "temp-not-attainable",
+      "source" : "Goal Not Attainable Temporarily",
+      "target" : ""
+    },
+    {
+      "id" : "temp-not-attainable@definition",
+      "source" : "Goal cannot be reached temporarily.",
+      "target" : ""
+    },
+    {
+      "id" : "permanent-not-attainable",
+      "source" : "Goal Not Attainable Permanently",
+      "target" : ""
+    },
+    {
+      "id" : "permanent-not-attainable@definition",
+      "source" : "Goal cannot be reached permanently.",
+      "target" : ""
+    },
+    {
+      "id" : "financial-barrier",
+      "source" : "Financial Reason",
+      "target" : ""
+    },
+    {
+      "id" : "financial-barrier@definition",
+      "source" : "Goal cannot be reached due to financial barrier or reason.",
+      "target" : ""
+    },
+    {
+      "id" : "lack-of-transportation",
+      "source" : "Lack Of Transportation",
+      "target" : ""
+    },
+    {
+      "id" : "lack-of-transportation@definition",
+      "source" : "Goal cannot be reached due to a lack of transportation.",
+      "target" : ""
+    },
+    {
+      "id" : "lack-of-social-support",
+      "source" : "Lack Of Social Support",
+      "target" : ""
+    },
+    {
+      "id" : "lack-of-social-support@definition",
+      "source" : "Goal cannot be reached due to a lack of social support.",
+      "target" : ""
+    }]
+  }]
+}

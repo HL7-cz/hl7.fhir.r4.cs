@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-list-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "working",
+      "source" : "Working List",
+      "target" : ""
+    },
+    {
+      "id" : "working@definition",
+      "source" : "This list is the master list, maintained in an ongoing fashion with regular updates as the real world list it is tracking changes.",
+      "target" : ""
+    },
+    {
+      "id" : "snapshot",
+      "source" : "Snapshot List",
+      "target" : ""
+    },
+    {
+      "id" : "snapshot@definition",
+      "source" : "This list was prepared as a snapshot. It should not be assumed to be current.",
+      "target" : ""
+    },
+    {
+      "id" : "changes",
+      "source" : "Change List",
+      "target" : ""
+    },
+    {
+      "id" : "changes@definition",
+      "source" : "A point-in-time list that shows what changes have been made or recommended.  E.g. a discharge medication list showing what was added and removed during an encounter.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,140 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-search-modifier-code" original="Resource CodeSystem-search-modifier-code" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="missing">
+        <source>Missing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="missing@definition">
+        <source>The search parameter returns resources that have a value or not.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="exact">
+        <source>Exact</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="exact@definition">
+        <source>The search parameter returns resources that have a value that exactly matches the supplied parameter (the whole string, including casing and accents).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="contains">
+        <source>Contains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="contains@definition">
+        <source>The search parameter returns resources that include the supplied parameter value anywhere within the field being searched.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="not">
+        <source>Not</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="not@definition">
+        <source>The search parameter returns resources that do not contain a match.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="text">
+        <source>Text</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="text@definition">
+        <source>The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, Identifier.type.text, or Reference.display.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="in">
+        <source>In</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="in@definition">
+        <source>The search parameter is a URI (relative or absolute) that identifies a value set, and the search parameter tests whether the coding is in the specified value set.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="not-in">
+        <source>Not In</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="not-in@definition">
+        <source>The search parameter is a URI (relative or absolute) that identifies a value set, and the search parameter tests whether the coding is not in the specified value set.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="below">
+        <source>Below</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="below@definition">
+        <source>The search parameter tests whether the value in a resource is subsumed by the specified value (is-a, or hierarchical relationships).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="above">
+        <source>Above</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="above@definition">
+        <source>The search parameter tests whether the value in a resource subsumes the specified value (is-a, or hierarchical relationships).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="type">
+        <source>Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="type@definition">
+        <source>The search parameter only applies to the Resource Type specified as a modifier (e.g. the modifier is not actually :type, but :Patient etc.).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="identifier">
+        <source>Identifier</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="identifier@definition">
+        <source>The search parameter applies to the identifier on the resource, not the reference.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="of-type">
+        <source>Of Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="of-type@definition">
+        <source>The search parameter has the format system|code|value, where the system and code refer to an Identifier.type.coding.system and .code, and match if any of the type codes match. All 3 parts must be present.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="code-text">
+        <source>Code Text</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="code-text@definition">
+        <source>Tests whether the textual display value in a resource (e.g., CodeableConcept.text, Coding.display, or Reference.display) matches the supplied parameter value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="text-advanced">
+        <source>Text Advanced</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="text-advanced@definition">
+        <source>Tests whether the value in a resource matches the supplied parameter value using advanced text handling that searches text associated with the code/value - e.g., CodeableConcept.text, Coding.display, or Identifier.type.text.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="iterate">
+        <source>Iterate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="iterate@definition">
+        <source>The search parameter indicates an inclusion directive (_include, _revinclude) that is applied to an included resource instead of the matching resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="!!text@definition">
+        <source>The search parameter is processed as a string that searches text associated with the code/value - either CodeableConcept.text, Coding.display, or Identifier.type.text.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="!!ofType">
+        <source>Of Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-search-modifier-code" resname="!!ofType@definition">
+        <source>The search parameter has the format system|code|value, where the system and code refer to an Identifier.type.coding.system and .code, and match if any of the type codes match. All 3 parts must be present.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v3-ProcessingMode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Archive",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Identifies archive mode of processing.",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "Initial load",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Identifies initial load mode of processing.",
+      "target" : ""
+    },
+    {
+      "id" : "R",
+      "source" : "Restore from archive",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Identifies restore mode of processing.",
+      "target" : ""
+    },
+    {
+      "id" : "T",
+      "source" : "Current processing",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Identifies on-line mode of processing.",
+      "target" : ""
+    }]
+  }]
+}

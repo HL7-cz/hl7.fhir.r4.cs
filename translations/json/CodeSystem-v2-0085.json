@@ -1,0 +1,162 @@
+{
+  "id" : "CodeSystem-v2-0085",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Amended based on adjustments provided by the Placer (Physician) regarding patient demographics (such as age and/or gender or other patient specific information",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Amended based on adjustments provided by the Placer (Physician) regarding patient demographics (such as age and/or gender or other patient specific information",
+      "target" : null
+    },
+    {
+      "id" : "B",
+      "source" : "Appended Report - Final results reviewed and further information provided for clarity without change to the original result values.",
+      "target" : ""
+    },
+    {
+      "id" : "B@definition",
+      "source" : "Appended Report - Final results reviewed and further information provided for clarity without change to the original result values.",
+      "target" : null
+    },
+    {
+      "id" : "C",
+      "source" : "Record coming over is a correction and thus replaces a final result",
+      "target" : ""
+    },
+    {
+      "id" : "C@definition",
+      "source" : "Record coming over is a correction and thus replaces a final result",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "Deletes the OBX record",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Deletes the OBX record",
+      "target" : null
+    },
+    {
+      "id" : "F",
+      "source" : "Final results",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Final results",
+      "target" : null
+    },
+    {
+      "id" : "I",
+      "source" : "Specimen in lab; results pending",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Specimen in lab; results pending",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Not asked; used to affirmatively document that the observation identified in the OBX was not sought when the universal service ID in OBR-4 implies that it would be sought.",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Not asked; used to affirmatively document that the observation identified in the OBX was not sought when the universal service ID in OBR-4 implies that it would be sought.",
+      "target" : null
+    },
+    {
+      "id" : "O",
+      "source" : "Order detail description only (no result)",
+      "target" : ""
+    },
+    {
+      "id" : "O@definition",
+      "source" : "Order detail description only (no result)",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Preliminary results",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Preliminary results",
+      "target" : null
+    },
+    {
+      "id" : "R",
+      "source" : "Results entered -- not verified",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "source" : "Results entered -- not verified",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "Partial results.   Deprecated. Retained only for backward compatibility as of V2.6.",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Partial results.   Deprecated. Retained only for backward compatibility as of V2.6.",
+      "target" : null
+    },
+    {
+      "id" : "V",
+      "source" : "Verified - Final results reviewed and confirmed to be correct, no change to result value, normal range or abnormal flag",
+      "target" : ""
+    },
+    {
+      "id" : "V@definition",
+      "source" : "Verified - Final results reviewed and confirmed to be correct, no change to result value, normal range or abnormal flag",
+      "target" : null
+    },
+    {
+      "id" : "X",
+      "source" : "Results cannot be obtained for this observation",
+      "target" : ""
+    },
+    {
+      "id" : "X@definition",
+      "source" : "Results cannot be obtained for this observation",
+      "target" : null
+    },
+    {
+      "id" : "U",
+      "source" : "Results status change to final without retransmitting results already sent as 'preliminary.'  E.g., radiology changes status from preliminary to final",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Results status change to final without retransmitting results already sent as 'preliminary.'  E.g., radiology changes status from preliminary to final",
+      "target" : null
+    },
+    {
+      "id" : "W",
+      "source" : "Post original as wrong, e.g., transmitted for wrong patient",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "Post original as wrong, e.g., transmitted for wrong patient",
+      "target" : null
+    },
+    {
+      "id" : "!!S@codesystem-concept-comments",
+      "source" : "Deprecated.",
+      "target" : ""
+    }]
+  }]
+}

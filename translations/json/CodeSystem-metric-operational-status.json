@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-metric-operational-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "on",
+      "source" : "On",
+      "target" : ""
+    },
+    {
+      "id" : "on@definition",
+      "source" : "The DeviceMetric is operating and will generate DeviceObservations.",
+      "target" : ""
+    },
+    {
+      "id" : "off",
+      "source" : "Off",
+      "target" : ""
+    },
+    {
+      "id" : "off@definition",
+      "source" : "The DeviceMetric is not operating.",
+      "target" : ""
+    },
+    {
+      "id" : "standby",
+      "source" : "Standby",
+      "target" : ""
+    },
+    {
+      "id" : "standby@definition",
+      "source" : "The DeviceMetric is operating, but will not generate any DeviceObservations.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered In Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The DeviceMetric was entered in error.",
+      "target" : ""
+    }]
+  }]
+}

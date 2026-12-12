@@ -1,0 +1,178 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: group
+msgctxt "group"
+msgid "Group"
+msgstr ""
+
+#: group@definition
+msgctxt "group@definition"
+msgid "An item with no direct answer but should have at least one child item."
+msgstr ""
+
+#: display
+msgctxt "display"
+msgid "Display"
+msgstr ""
+
+#: display@definition
+msgctxt "display@definition"
+msgid "Text for display that will not capture an answer or have child items."
+msgstr ""
+
+#: question
+msgctxt "question"
+msgid "Question"
+msgstr ""
+
+#: question@definition
+msgctxt "question@definition"
+msgid "An item that defines a specific answer to be captured, and which may have child items. (the answer provided in the QuestionnaireResponse should be of the defined datatype)."
+msgstr ""
+
+#: boolean
+msgctxt "boolean"
+msgid "Boolean"
+msgstr ""
+
+#: boolean@definition
+msgctxt "boolean@definition"
+msgid "Question with a yes/no answer (valueBoolean)."
+msgstr ""
+
+#: decimal
+msgctxt "decimal"
+msgid "Decimal"
+msgstr ""
+
+#: decimal@definition
+msgctxt "decimal@definition"
+msgid "Question with is a real number answer (valueDecimal)."
+msgstr ""
+
+#: integer
+msgctxt "integer"
+msgid "Integer"
+msgstr ""
+
+#: integer@definition
+msgctxt "integer@definition"
+msgid "Question with an integer answer (valueInteger)."
+msgstr ""
+
+#: date
+msgctxt "date"
+msgid "Date"
+msgstr ""
+
+#: date@definition
+msgctxt "date@definition"
+msgid "Question with a date answer (valueDate)."
+msgstr ""
+
+#: dateTime
+msgctxt "dateTime"
+msgid "Date Time"
+msgstr ""
+
+#: dateTime@definition
+msgctxt "dateTime@definition"
+msgid "Question with a date and time answer (valueDateTime)."
+msgstr ""
+
+#: time
+msgctxt "time"
+msgid "Time"
+msgstr ""
+
+#: time@definition
+msgctxt "time@definition"
+msgid "Question with a time (hour:minute:second) answer independent of date. (valueTime)."
+msgstr ""
+
+#: string
+msgctxt "string"
+msgid "String"
+msgstr ""
+
+#: string@definition
+msgctxt "string@definition"
+msgid "Question with a short (few words to short sentence) free-text entry answer (valueString)."
+msgstr ""
+
+#: text
+msgctxt "text"
+msgid "Text"
+msgstr ""
+
+#: text@definition
+msgctxt "text@definition"
+msgid "Question with a long (potentially multi-paragraph) free-text entry answer (valueString)."
+msgstr ""
+
+#: url
+msgctxt "url"
+msgid "Url"
+msgstr ""
+
+#: url@definition
+msgctxt "url@definition"
+msgid "Question with a URL (website, FTP site, etc.) answer (valueUri)."
+msgstr ""
+
+#: choice
+msgctxt "choice"
+msgid "Choice"
+msgstr ""
+
+#: choice@definition
+msgctxt "choice@definition"
+msgid "Question with a Coding drawn from a list of possible answers (specified in either the answerOption property, or via the valueset referenced in the answerValueSet property) as an answer (valueCoding)."
+msgstr ""
+
+#: open-choice
+msgctxt "open-choice"
+msgid "Open Choice"
+msgstr ""
+
+#: open-choice@definition
+msgctxt "open-choice@definition"
+msgid "Answer is a Coding drawn from a list of possible answers (as with the choice type) or a free-text entry in a string (valueCoding or valueString)."
+msgstr ""
+
+#: attachment
+msgctxt "attachment"
+msgid "Attachment"
+msgstr ""
+
+#: attachment@definition
+msgctxt "attachment@definition"
+msgid "Question with binary content such as an image, PDF, etc. as an answer (valueAttachment)."
+msgstr ""
+
+#: reference
+msgctxt "reference"
+msgid "Reference"
+msgstr ""
+
+#: reference@definition
+msgctxt "reference@definition"
+msgid "Question with a reference to another resource (practitioner, organization, etc.) as an answer (valueReference)."
+msgstr ""
+
+#: quantity
+msgctxt "quantity"
+msgid "Quantity"
+msgstr ""
+
+#: quantity@definition
+msgctxt "quantity@definition"
+msgid "Question with a combination of a numeric value and unit, potentially with a comparator (<, >, etc.) as an answer. (valueQuantity) There is an extension 'http://hl7.org/fhir/StructureDefinition/questionnaire-unit' that can be used to define what unit should be captured (or the unit that has a ucum conversion from the provided unit)."
+msgstr ""

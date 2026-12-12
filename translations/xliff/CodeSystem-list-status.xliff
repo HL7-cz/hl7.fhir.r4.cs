@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-list-status" original="Resource CodeSystem-list-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-list-status" resname="current">
+        <source>Current</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-status" resname="current@definition">
+        <source>The list is considered to be an active part of the patient's record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-status" resname="retired">
+        <source>Retired</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-status" resname="retired@definition">
+        <source>The list is &quot;old&quot; and should no longer be considered accurate or relevant.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-status" resname="entered-in-error">
+        <source>Entered In Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-list-status" resname="entered-in-error@definition">
+        <source>The list was never accurate.  It is retained for medico-legal purposes only.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

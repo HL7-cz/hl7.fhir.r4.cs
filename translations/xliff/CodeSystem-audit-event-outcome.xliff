@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-audit-event-outcome" original="Resource CodeSystem-audit-event-outcome" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="0">
+        <source>Success</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="0@definition">
+        <source>The operation completed successfully (whether with warnings or not).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="4">
+        <source>Minor failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="4@definition">
+        <source>The action was not successful due to some kind of minor failure (often equivalent to an HTTP 400 response).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="8">
+        <source>Serious failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="8@definition">
+        <source>The action was not successful due to some kind of unexpected error (often equivalent to an HTTP 500 response).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="12">
+        <source>Major failure</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-audit-event-outcome" resname="12@definition">
+        <source>An error of such magnitude occurred that the system is no longer available for use (i.e. the system died).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

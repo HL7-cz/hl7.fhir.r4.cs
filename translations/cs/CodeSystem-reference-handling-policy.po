@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: literal
+msgctxt "literal"
+msgid "Literal References"
+msgstr ""
+
+#: literal@definition
+msgctxt "literal@definition"
+msgid "The server supports and populates Literal references (i.e. using Reference.reference) where they are known (this code does not guarantee that all references are literal; see 'enforced')."
+msgstr ""
+
+#: logical
+msgctxt "logical"
+msgid "Logical References"
+msgstr ""
+
+#: logical@definition
+msgctxt "logical@definition"
+msgid "The server allows logical references (i.e. using Reference.identifier)."
+msgstr ""
+
+#: resolves
+msgctxt "resolves"
+msgid "Resolves References"
+msgstr ""
+
+#: resolves@definition
+msgctxt "resolves@definition"
+msgid "The server will attempt to resolve logical references to literal references - i.e. converting Reference.identifier to Reference.reference (if resolution fails, the server may still accept resources; see logical)."
+msgstr ""
+
+#: enforced
+msgctxt "enforced"
+msgid "Reference Integrity Enforced"
+msgstr ""
+
+#: enforced@definition
+msgctxt "enforced@definition"
+msgid "The server enforces that references have integrity - e.g. it ensures that references can always be resolved. This is typically the case for clinical record systems, but often not the case for middleware/proxy systems."
+msgstr ""
+
+#: local
+msgctxt "local"
+msgid "Local References Only"
+msgstr ""
+
+#: local@definition
+msgctxt "local@definition"
+msgid "The server does not support references that point to other servers."
+msgstr ""

@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-subscription-tag" original="Resource CodeSystem-subscription-tag" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-subscription-tag" resname="queued">
+        <source>Queued</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-tag" resname="queued@definition">
+        <source>The message has been queued for processing on a destination systems.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-tag" resname="delivered">
+        <source>Delivered</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-subscription-tag" resname="delivered@definition">
+        <source>The message has been delivered to its intended recipient.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

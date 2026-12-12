@@ -1,0 +1,101 @@
+
+# null
+#: apply
+msgid "Apply Metadata Value"
+msgstr ""
+
+# null
+#: apply@definition
+msgid "If the value of this string 0..* parameter is one of the metadata fields then all conformance resources will have any specified [Resource].[field] overwritten with the ImplementationGuide.[field], where field is one of: version, date, status, publisher, contact, copyright, experimental, jurisdiction, useContext."
+msgstr ""
+
+# null
+#: path-resource
+msgid "Resource Path"
+msgstr ""
+
+# null
+#: path-resource@definition
+msgid "The value of this string 0..* parameter is a subfolder of the build context's location that is to be scanned to load resources. Scope is (if present) a particular resource type."
+msgstr ""
+
+# null
+#: path-pages
+msgid "Pages Path"
+msgstr ""
+
+# null
+#: path-pages@definition
+msgid "The value of this string 0..1 parameter is a subfolder of the build context's location that contains files that are part of the html content processed by the builder."
+msgstr ""
+
+# null
+#: path-tx-cache
+msgid "Terminology Cache Path"
+msgstr ""
+
+# null
+#: path-tx-cache@definition
+msgid "The value of this string 0..1 parameter is a subfolder of the build context's location that is used as the terminology cache. If this is not present, the terminology cache is on the local system, not under version control."
+msgstr ""
+
+# null
+#: expansion-parameter
+msgid "Expansion Profile"
+msgstr ""
+
+# null
+#: expansion-parameter@definition
+msgid "The value of this string 0..* parameter is a parameter (name=value) when expanding value sets for this implementation guide. This is particularly used to specify the versions of published terminologies such as SNOMED CT."
+msgstr ""
+
+# null
+#: rule-broken-links
+msgid "Broken Links Rule"
+msgstr ""
+
+# null
+#: rule-broken-links@definition
+msgid "The value of this string 0..1 parameter is either \"warning\" or \"error\" (default = \"error\"). If the value is \"warning\" then IG build tools allow the IG to be considered successfully build even when there is no internal broken links."
+msgstr ""
+
+# null
+#: generate-xml
+msgid "Generate XML"
+msgstr ""
+
+# null
+#: generate-xml@definition
+msgid "The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in XML format. If not present, the Publication Tool decides whether to generate XML."
+msgstr ""
+
+# null
+#: generate-json
+msgid "Generate JSON"
+msgstr ""
+
+# null
+#: generate-json@definition
+msgid "The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in JSON format. If not present, the Publication Tool decides whether to generate JSON."
+msgstr ""
+
+# null
+#: generate-turtle
+msgid "Generate Turtle"
+msgstr ""
+
+# null
+#: generate-turtle@definition
+msgid "The value of this boolean 0..1 parameter specifies whether the IG publisher creates examples in Turtle format. If not present, the Publication Tool decides whether to generate Turtle."
+msgstr ""
+
+# null
+#: html-template
+msgid "HTML Template"
+msgstr ""
+
+# null
+#: html-template@definition
+msgid "The value of this string singleton parameter is the name of the file to use as the builder template for each generated page (see templating)."
+msgstr ""
+

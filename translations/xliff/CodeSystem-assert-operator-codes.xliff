@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-assert-operator-codes" original="Resource CodeSystem-assert-operator-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="equals">
+        <source>equals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="equals@definition">
+        <source>Default value. Equals comparison.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notEquals">
+        <source>notEquals</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notEquals@definition">
+        <source>Not equals comparison.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="in">
+        <source>in</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="in@definition">
+        <source>Compare value within a known set of values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notIn">
+        <source>notIn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notIn@definition">
+        <source>Compare value not within a known set of values.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="greaterThan">
+        <source>greaterThan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="greaterThan@definition">
+        <source>Compare value to be greater than a known value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="lessThan">
+        <source>lessThan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="lessThan@definition">
+        <source>Compare value to be less than a known value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="empty">
+        <source>empty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="empty@definition">
+        <source>Compare value is empty.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notEmpty">
+        <source>notEmpty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notEmpty@definition">
+        <source>Compare value is not empty.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="contains">
+        <source>contains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="contains@definition">
+        <source>Compare value string contains a known value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notContains">
+        <source>notContains</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="notContains@definition">
+        <source>Compare value string does not contain a known value.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="eval">
+        <source>evaluate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-assert-operator-codes" resname="eval@definition">
+        <source>Evaluate the FHIRPath expression as a boolean condition.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

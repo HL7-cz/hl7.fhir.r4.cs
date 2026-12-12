@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-devicedefinition-relationtype" original="Resource CodeSystem-devicedefinition-relationtype" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-devicedefinition-relationtype" resname="gateway">
+        <source>Gateway</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicedefinition-relationtype" resname="gateway@definition">
+        <source>Gateway.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicedefinition-relationtype" resname="replaces">
+        <source>Replaces</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicedefinition-relationtype" resname="replaces@definition">
+        <source>The current device replaces the linked device.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicedefinition-relationtype" resname="previous">
+        <source>Previous</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicedefinition-relationtype" resname="previous@definition">
+        <source>The current device is a previous device and has been replaced by the linked device.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

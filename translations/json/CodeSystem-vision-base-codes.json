@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-vision-base-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "up",
+      "source" : "Up",
+      "target" : ""
+    },
+    {
+      "id" : "up@definition",
+      "source" : "top.",
+      "target" : ""
+    },
+    {
+      "id" : "down",
+      "source" : "Down",
+      "target" : ""
+    },
+    {
+      "id" : "down@definition",
+      "source" : "bottom.",
+      "target" : ""
+    },
+    {
+      "id" : "in",
+      "source" : "In",
+      "target" : ""
+    },
+    {
+      "id" : "in@definition",
+      "source" : "inner edge.",
+      "target" : ""
+    },
+    {
+      "id" : "out",
+      "source" : "Out",
+      "target" : ""
+    },
+    {
+      "id" : "out@definition",
+      "source" : "outer edge.",
+      "target" : ""
+    }]
+  }]
+}

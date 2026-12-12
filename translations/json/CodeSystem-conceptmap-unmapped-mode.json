@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-conceptmap-unmapped-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "provided",
+      "source" : "Provided Code",
+      "target" : ""
+    },
+    {
+      "id" : "provided@definition",
+      "source" : "Use the code as provided in the $translate request.",
+      "target" : ""
+    },
+    {
+      "id" : "fixed",
+      "source" : "Fixed Code",
+      "target" : ""
+    },
+    {
+      "id" : "fixed@definition",
+      "source" : "Use the code explicitly provided in the group.unmapped.",
+      "target" : ""
+    },
+    {
+      "id" : "other-map",
+      "source" : "Other Map",
+      "target" : ""
+    },
+    {
+      "id" : "other-map@definition",
+      "source" : "Use the map identified by the canonical URL in the url element.",
+      "target" : ""
+    }]
+  }]
+}

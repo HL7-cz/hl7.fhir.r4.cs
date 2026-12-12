@@ -1,0 +1,137 @@
+{
+  "id" : "CodeSystem-v2-0951",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "BS",
+      "source" : "Bank residual specimen",
+      "target" : ""
+    },
+    {
+      "id" : "BS@definition",
+      "source" : "Requests that the specimen should be stored long term",
+      "target" : ""
+    },
+    {
+      "id" : "CR",
+      "source" : "Confirm results value",
+      "target" : ""
+    },
+    {
+      "id" : "CR@definition",
+      "source" : "Requests verification of previously reported results",
+      "target" : ""
+    },
+    {
+      "id" : "FP",
+      "source" : "Store residual specimen pending follow up",
+      "target" : ""
+    },
+    {
+      "id" : "FP@definition",
+      "source" : "Requests that the specimen should be saved for a short duration until follow up is completed",
+      "target" : ""
+    },
+    {
+      "id" : "IN",
+      "source" : "Interpret results",
+      "target" : ""
+    },
+    {
+      "id" : "IN@definition",
+      "source" : "Requests interpretation of previously reported results",
+      "target" : ""
+    },
+    {
+      "id" : "IR",
+      "source" : "Review clinically inconsistent results",
+      "target" : ""
+    },
+    {
+      "id" : "IR@definition",
+      "source" : "Requests comparison of previously reported results amongst themselves",
+      "target" : ""
+    },
+    {
+      "id" : "IT",
+      "source" : "Incorrect test performed",
+      "target" : ""
+    },
+    {
+      "id" : "IT@definition",
+      "source" : "For process improvement work this code can be used to identify when an incorrect test was performed for the target order",
+      "target" : ""
+    },
+    {
+      "id" : "OP",
+      "source" : "Test ordering problem",
+      "target" : ""
+    },
+    {
+      "id" : "OP@definition",
+      "source" : "For process improvement work this code can be used to identify orders and the respective results, where problems occurred during ordering",
+      "target" : ""
+    },
+    {
+      "id" : "PI",
+      "source" : "Patient identification problem",
+      "target" : ""
+    },
+    {
+      "id" : "PI@definition",
+      "source" : "For process improvement work this code can be used to identify when a patient identification issue has occurred on the target order",
+      "target" : ""
+    },
+    {
+      "id" : "SI",
+      "source" : "Suspected interference",
+      "target" : ""
+    },
+    {
+      "id" : "SI@definition",
+      "source" : "Requests verification of previously reported results due to suspected interference",
+      "target" : ""
+    },
+    {
+      "id" : "SP",
+      "source" : "Sampling problem",
+      "target" : ""
+    },
+    {
+      "id" : "SP@definition",
+      "source" : "For process improvement work this code can be used to identify orders, where problems occurred during sample collection",
+      "target" : ""
+    },
+    {
+      "id" : "TP",
+      "source" : "Specimen transport problem",
+      "target" : ""
+    },
+    {
+      "id" : "TP@definition",
+      "source" : "For process improvement work this code can be used to identify orders, where problems occurred during sample transport",
+      "target" : ""
+    },
+    {
+      "id" : "TT",
+      "source" : "Turnaround time problem",
+      "target" : ""
+    },
+    {
+      "id" : "TT@definition",
+      "source" : "For process improvement work this code can be used to identify results with excessive reporting delay",
+      "target" : ""
+    },
+    {
+      "id" : "XR",
+      "source" : "Incorrect results",
+      "target" : ""
+    },
+    {
+      "id" : "XR@definition",
+      "source" : "For process improvement work this code can be used to identify when incorrect result were reported for the target order",
+      "target" : ""
+    }]
+  }]
+}

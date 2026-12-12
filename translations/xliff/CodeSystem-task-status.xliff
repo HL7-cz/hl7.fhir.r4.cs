@@ -1,0 +1,104 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-task-status" original="Resource CodeSystem-task-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-task-status" resname="draft">
+        <source>Draft</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="draft@definition">
+        <source>The task is not yet ready to be acted upon.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="requested">
+        <source>Requested</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="requested@definition">
+        <source>The task is ready to be acted upon and action is sought.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="received">
+        <source>Received</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="received@definition">
+        <source>A potential performer has claimed ownership of the task and is evaluating whether to perform it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="accepted">
+        <source>Accepted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="accepted@definition">
+        <source>The potential performer has agreed to execute the task but has not yet started work.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="rejected">
+        <source>Rejected</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="rejected@definition">
+        <source>The potential performer who claimed ownership of the task has decided not to execute it prior to performing any action.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="ready">
+        <source>Ready</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="ready@definition">
+        <source>The task is ready to be performed, but no action has yet been taken.  Used in place of requested/received/accepted/rejected when request assignment and acceptance is a given.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="cancelled@definition">
+        <source>The task was not completed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="in-progress">
+        <source>In Progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="in-progress@definition">
+        <source>The task has been started but is not yet complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="on-hold">
+        <source>On Hold</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="on-hold@definition">
+        <source>The task has been started but work has been paused.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="failed">
+        <source>Failed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="failed@definition">
+        <source>The task was attempted but could not be completed due to some error.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="completed@definition">
+        <source>The task has been completed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-task-status" resname="entered-in-error@definition">
+        <source>The task should never have existed and is retained only because of the possibility it may have used.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

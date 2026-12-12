@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-benefit-unit",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "individual",
+      "source" : "Individual",
+      "target" : ""
+    },
+    {
+      "id" : "individual@definition",
+      "source" : "A single individual",
+      "target" : ""
+    },
+    {
+      "id" : "family",
+      "source" : "Family",
+      "target" : ""
+    },
+    {
+      "id" : "family@definition",
+      "source" : "A family, typically includes self, spouse(s) and children to a defined age",
+      "target" : ""
+    }]
+  }]
+}

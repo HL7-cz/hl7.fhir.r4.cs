@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-procedure-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "principal",
+      "source" : "Principal procedure",
+      "target" : ""
+    },
+    {
+      "id" : "principal@definition",
+      "source" : "The principal procedure is the procedure performed for definitive treatment most related to the principal diagnosis.",
+      "target" : ""
+    },
+    {
+      "id" : "procedure-requiring-anesthesia",
+      "source" : "Procedure requiring anesthesia",
+      "target" : ""
+    },
+    {
+      "id" : "procedure-requiring-anesthesia@definition",
+      "source" : "A procedure requiring anesthesia.",
+      "target" : ""
+    }]
+  }]
+}

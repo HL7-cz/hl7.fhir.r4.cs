@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v2-0513" original="Resource CodeSystem-v2-0513" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v2-0513" resname="RA">
+        <source>Returned unused and unlinked</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="RA@definition">
+        <source>Blood product was returned unused, because it is no longer needed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="RL">
+        <source>Returned unused but linked</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="RL@definition">
+        <source>Blood product was returned unused, because it is not currently needed, but should remain linked to the patient for future use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="WA">
+        <source>Wasted</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="WA@definition">
+        <source>The blood product is no longer viable.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TI">
+        <source>Transfusion Interrupted</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TI@definition">
+        <source>Transfusion of the blood product was interrupted and considered ended; a reason for interruption is usually also reported.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TR">
+        <source>Transfusion Ended with Reactions</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TR@definition">
+        <source>The blood product has been transfused and it caused an adverse reaction.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TS">
+        <source>Transfusion Started</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TS@definition">
+        <source>Transfusion of the blood product has been started and is in progress</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TX">
+        <source>Transfusion Ended</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v2-0513" resname="TX@definition">
+        <source>The blood product has been transfused with a normal end to the transfusion.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

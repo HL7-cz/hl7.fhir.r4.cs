@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-device-category",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "Device where the operation depends on a source of energy.",
+      "target" : ""
+    },
+    {
+      "id" : "communicating",
+      "source" : "communicating",
+      "target" : ""
+    },
+    {
+      "id" : "communicating@definition",
+      "source" : "Device communicates electronically to peer information systems or possibly another device.",
+      "target" : ""
+    },
+    {
+      "id" : "dme",
+      "source" : "Durable Medical Equipment",
+      "target" : ""
+    },
+    {
+      "id" : "dme@definition",
+      "source" : "Equipment and supplies that provides therapeutic benefits to a patient.",
+      "target" : ""
+    },
+    {
+      "id" : "home-use",
+      "source" : "Maintenance",
+      "target" : ""
+    },
+    {
+      "id" : "home-use@definition",
+      "source" : "Medical device intended for users in a non-medical setting.",
+      "target" : ""
+    },
+    {
+      "id" : "implantable",
+      "source" : "Implantable",
+      "target" : ""
+    },
+    {
+      "id" : "implantable@definition",
+      "source" : "A device that is placed into a surgically or naturally formed cavity of the human body.",
+      "target" : ""
+    },
+    {
+      "id" : "in-vitro",
+      "source" : "In vitro",
+      "target" : ""
+    },
+    {
+      "id" : "in-vitro@definition",
+      "source" : "Tests done on samples such as blood or tissue that have been taken from the human body.",
+      "target" : ""
+    },
+    {
+      "id" : "point-of-care",
+      "source" : "Point of Care",
+      "target" : ""
+    },
+    {
+      "id" : "point-of-care@definition",
+      "source" : "a class of communicating devices that are used by medical providers for various purposes (e.g., monitoring, delivering or measuring).",
+      "target" : ""
+    },
+    {
+      "id" : "single-use",
+      "source" : "Single Use",
+      "target" : ""
+    },
+    {
+      "id" : "single-use@definition",
+      "source" : "A device use on one individual during a single procedure.",
+      "target" : ""
+    },
+    {
+      "id" : "reusable",
+      "source" : "Reusable",
+      "target" : ""
+    },
+    {
+      "id" : "reusable@definition",
+      "source" : "A device that healthcare providers can use to diagnose and treat one or more patients.",
+      "target" : ""
+    },
+    {
+      "id" : "software",
+      "source" : "Software",
+      "target" : ""
+    },
+    {
+      "id" : "software@definition",
+      "source" : "A device that may include a software component or consist exclusively of software e.g. data transformer or converter, clinical support algorithms, clinical apps",
+      "target" : ""
+    }]
+  }]
+}

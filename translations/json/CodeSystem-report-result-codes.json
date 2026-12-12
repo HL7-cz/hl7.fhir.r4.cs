@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-report-result-codes",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "pass",
+      "source" : "Pass",
+      "target" : ""
+    },
+    {
+      "id" : "pass@definition",
+      "source" : "All test operations successfully passed all asserts.",
+      "target" : ""
+    },
+    {
+      "id" : "fail",
+      "source" : "Fail",
+      "target" : ""
+    },
+    {
+      "id" : "fail@definition",
+      "source" : "One or more test operations failed one or more asserts.",
+      "target" : ""
+    },
+    {
+      "id" : "pending",
+      "source" : "Pending",
+      "target" : ""
+    },
+    {
+      "id" : "pending@definition",
+      "source" : "One or more test operations is pending execution completion.",
+      "target" : ""
+    }]
+  }]
+}

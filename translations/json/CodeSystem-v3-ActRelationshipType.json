@@ -1,0 +1,1990 @@
+{
+  "id" : "CodeSystem-v3-ActRelationshipType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "ART",
+      "source" : "act relationship type",
+      "target" : ""
+    },
+    {
+      "id" : "ART@definition",
+      "original" : "Description: A directed association between a source Act and a target Act.\\r\\n\\n                        \\n                           Usage Note: This code should never be transmitted in an instance as the value of ActRelationship.typeCode (attribute)",
+      "source" : "**Description:** A directed association between a source Act and a target Act.\r\n\r\n**Usage Note:** This code should never be transmitted in an instance as the value of ActRelationship.typeCode (attribute)",
+      "target" : "!!"
+    },
+    {
+      "id" : "CURE",
+      "source" : "curative indication",
+      "target" : ""
+    },
+    {
+      "id" : "CURE.ADJ",
+      "source" : "adjunct curative indication",
+      "target" : ""
+    },
+    {
+      "id" : "MTGT.ADJ",
+      "source" : "adjunct mitigation",
+      "target" : ""
+    },
+    {
+      "id" : "RACT",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "SUGG",
+      "source" : null,
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertainsEnd",
+      "source" : "ActRelationshipTemporallyPertainsEnd",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertainsEnd@definition",
+      "source" : "A relationship that defines the relative time of the end source act based on the time of the target act.",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertainsStart",
+      "source" : "ActRelationshipTemporallyPertainsStart",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertainsStart@definition",
+      "source" : "A relationship that defines the relative time of the start source act based on the time of the target act.",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipCostTracking",
+      "source" : "ActRelationshipCostTracking",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipCostTracking@definition",
+      "source" : "Expresses values for describing the relationship relationship between an InvoiceElement or InvoiceElementGroup and a billable act.",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipPosting",
+      "source" : "ActRelationshipPosting",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipPosting@definition",
+      "source" : "Expresses values for describing the relationship between a FinancialTransaction and an Account.",
+      "target" : ""
+    },
+    {
+      "id" : "CIND",
+      "source" : "has contra-indication",
+      "target" : ""
+    },
+    {
+      "id" : "CIND@definition",
+      "source" : "A contraindication is just a negation of a reason, i.e. it gives a condition under which the action is not to be done. Both, source and target can be any kind of service; target service is in criterion mood. How the strength of a contraindication is expressed (e.g., relative, absolute) is left as an open issue. The priorityNumber attribute could be used.",
+      "target" : ""
+    },
+    {
+      "id" : "PRCN",
+      "source" : "has pre-condition",
+      "target" : ""
+    },
+    {
+      "id" : "PRCN@definition",
+      "original" : "A requirement to be true before a service is performed. The target can be any service in criterion mood.  For multiple pre-conditions a conjunction attribute (AND, OR, XOR) is applicable.",
+      "source" : "A requirement to be true before a service is performed. The target can be any service in criterion mood. For multiple pre-conditions a conjunction attribute (AND, OR, XOR) is applicable.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RSON",
+      "source" : "has reason",
+      "target" : ""
+    },
+    {
+      "id" : "RSON@definition",
+      "original" : "Description: The reason or rationale for a service. A reason link is weaker than a trigger, it only suggests that some service may be or might have been a reason for some action, but not that this reason requires/required the action to be taken. Also, as opposed to the trigger, there is no strong timely relation between the reason and the action.  As well as providing various types of information about the rationale for a service, the RSON act relationship is routinely used between a SBADM act and an OBS act to describe the indication for use of a medication.  Child concepts may be used to describe types of indication. \\r\\n\\n                        \\n                           Discussion: In prior releases, the code \"SUGG\" (suggests) was expressed as \"an inversion of the reason link.\" That code has been retired in favor of the inversion indicator that is an attribute of ActRelationship.",
+      "source" : "**Description:** The reason or rationale for a service. A reason link is weaker than a trigger, it only suggests that some service may be or might have been a reason for some action, but not that this reason requires/required the action to be taken. Also, as opposed to the trigger, there is no strong timely relation between the reason and the action. As well as providing various types of information about the rationale for a service, the RSON act relationship is routinely used between a SBADM act and an OBS act to describe the indication for use of a medication. Child concepts may be used to describe types of indication.\r\n\r\n*Discussion:* In prior releases, the code \"SUGG\" (suggests) was expressed as \"an inversion of the reason link.\" That code has been retired in favor of the inversion indicator that is an attribute of ActRelationship.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TRIG",
+      "source" : "has trigger",
+      "target" : ""
+    },
+    {
+      "id" : "TRIG@definition",
+      "original" : "A pre-condition that if true should result in the source Act being executed.  The target is in typically in criterion mood.  When reported after the fact (i.e. the criterion has been met) it may be in Event mood.  A delay between the trigger and the triggered action can be specified.\\r\\n\\n                        \\n                           Discussion: This includes the concept of a  required act for a service or financial instrument such as an insurance plan or policy. In such cases, the trigger is the occurrence of a specific condition such as coverage limits being exceeded.",
+      "source" : "A pre-condition that if true should result in the source Act being executed. The target is in typically in criterion mood. When reported after the fact (i.e. the criterion has been met) it may be in Event mood. A delay between the trigger and the triggered action can be specified.\r\n\r\n*Discussion:* This includes the concept of a required act for a service or financial instrument such as an insurance plan or policy. In such cases, the trigger is the occurrence of a specific condition such as coverage limits being exceeded.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CHRG",
+      "source" : "has charge",
+      "target" : ""
+    },
+    {
+      "id" : "CHRG@definition",
+      "original" : "A relationship that provides an ability to associate a financial transaction (target) as a charge to a clinical act (source).  A clinical act may have a charge associated with the execution or delivery of the service.\\r\\n\\n                        The financial transaction will define the charge (bill) for delivery or performance of the service.\\r\\n\\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product.",
+      "source" : "A relationship that provides an ability to associate a financial transaction (target) as a charge to a clinical act (source). A clinical act may have a charge associated with the execution or delivery of the service.\r\n\r\nThe financial transaction will define the charge (bill) for delivery or performance of the service.\r\n\r\nCharges and costs are distinct terms. A charge defines what is charged or billed to another organization or entity within an organization. The cost defines what it costs an organization to perform or deliver a service or product.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COST",
+      "source" : "has cost",
+      "target" : ""
+    },
+    {
+      "id" : "COST@definition",
+      "original" : "A relationship that provides an ability to associate a financial transaction (target) as a cost to a clinical act (source).  A clinical act may have an inherit cost associated with the execution or delivery of the service.\\r\\n\\n                        The financial transaction will define the cost of delivery or performance of the service.\\r\\n\\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product.",
+      "source" : "A relationship that provides an ability to associate a financial transaction (target) as a cost to a clinical act (source). A clinical act may have an inherit cost associated with the execution or delivery of the service.\r\n\r\nThe financial transaction will define the cost of delivery or performance of the service.\r\n\r\nCharges and costs are distinct terms. A charge defines what is charged or billed to another organization or entity within an organization. The cost defines what it costs an organization to perform or deliver a service or product.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CREDIT",
+      "source" : "has credit",
+      "target" : ""
+    },
+    {
+      "id" : "CREDIT@definition",
+      "source" : "A credit relationship ties a financial transaction (target) to an account (source). A credit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account. An asset account credit will decrease the account balance. A non-asset account credit will decrease the account balance.",
+      "target" : ""
+    },
+    {
+      "id" : "DEBIT",
+      "source" : "has debit",
+      "target" : ""
+    },
+    {
+      "id" : "DEBIT@definition",
+      "original" : "A debit relationship ties a financial transaction (target) to an account (source).  A debit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account.  An asset account debit will increase the account balance.  A non-asset account debit will decrease the account balance.",
+      "source" : "A debit relationship ties a financial transaction (target) to an account (source). A debit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account. An asset account debit will increase the account balance. A non-asset account debit will decrease the account balance.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertainsApproximates",
+      "source" : "ActRelationshipTemporallyPertainsApproximates",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertainsApproximates@definition",
+      "source" : "Abstract collector for ActRelationship types that relate two acts by their approximate timing.",
+      "target" : ""
+    },
+    {
+      "id" : "EAS",
+      "source" : "ends after start of",
+      "target" : ""
+    },
+    {
+      "id" : "EAS@definition",
+      "original" : "A relationship in which the source act ends after the target act starts.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBE",
+      "source" : "A relationship in which the source act ends after the target act starts.\r\n\r\n*UsageNote:* Inverse code is **SBE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EASORECWS",
+      "source" : "ends after or concurrent with start of",
+      "target" : ""
+    },
+    {
+      "id" : "EASORECWS@definition",
+      "original" : "A relationship in which the source act's effective time ends after or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EBSORECWS",
+      "source" : "A relationship in which the source act's effective time ends after or concurrent with the start of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is EBSORECWS",
+      "target" : "!!"
+    },
+    {
+      "id" : "INDEPENDENT",
+      "source" : "independent of time of",
+      "target" : ""
+    },
+    {
+      "id" : "INDEPENDENT@definition",
+      "original" : "The source Act is independent of the time of the target Act.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "source" : "The source Act is independent of the time of the target Act.\r\n\r\n*UsageNote:* This code is reflexive. Therefore its inverse code is itself.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SAEORSCWE",
+      "source" : "starts after or concurrent with end of",
+      "target" : ""
+    },
+    {
+      "id" : "SAEORSCWE@definition",
+      "original" : "A relationship in which the source act's effective time starts after or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SBEORSCWE",
+      "source" : "A relationship in which the source act's effective time starts after or concurrent with the end of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is SBEORSCWE",
+      "target" : "!!"
+    },
+    {
+      "id" : "SASORSCW",
+      "source" : "starts after or concurrent with start of",
+      "target" : ""
+    },
+    {
+      "id" : "SASORSCW@definition",
+      "original" : "A relationship in which the source act's effective time starts after or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SBSORSCW",
+      "source" : "A relationship in which the source act's effective time starts after or concurrent with the start of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is SBSORSCW",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBEORSCWE",
+      "source" : "starts before or concurrent with end of",
+      "target" : ""
+    },
+    {
+      "id" : "SBEORSCWE@definition",
+      "original" : "A relationship in which the source act's effective time starts before or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SAEORSCWE",
+      "source" : "A relationship in which the source act's effective time starts before or concurrent with the end of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is SAEORSCWE",
+      "target" : "!!"
+    },
+    {
+      "id" : "ENE",
+      "source" : "ends near end",
+      "target" : ""
+    },
+    {
+      "id" : "ENE@definition",
+      "original" : "A relationship in which the source act's effective time ends near the end of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is ENS",
+      "source" : "A relationship in which the source act's effective time ends near the end of the target act's effective time. Near is defined separately as a time interval.\r\n\r\n*Usage Note:* Inverse code is ENS",
+      "target" : "!!"
+    },
+    {
+      "id" : "ENS",
+      "source" : "ends near start",
+      "target" : ""
+    },
+    {
+      "id" : "ENS@definition",
+      "original" : "A relationship in which the source act's effective time ends near the start of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is ENE",
+      "source" : "A relationship in which the source act's effective time ends near the start of the target act's effective time. Near is defined separately as a time interval.\r\n\r\n*Usage Note:* Inverse code is ENE",
+      "target" : "!!"
+    },
+    {
+      "id" : "SNE",
+      "source" : "starts near end",
+      "target" : ""
+    },
+    {
+      "id" : "SNE@definition",
+      "original" : "A relationship in which the source act's effective time starts near the end of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SNS",
+      "source" : "A relationship in which the source act's effective time starts near the end of the target act's effective time. Near is defined separately as a time interval.\r\n\r\n*Usage Note:* Inverse code is SNS",
+      "target" : "!!"
+    },
+    {
+      "id" : "SNS",
+      "source" : "starts near start",
+      "target" : ""
+    },
+    {
+      "id" : "SNS@definition",
+      "original" : "A relationship in which the source act's effective time starts near the start of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SNE",
+      "source" : "A relationship in which the source act's effective time starts near the start of the target act's effective time. Near is defined separately as a time interval.\r\n\r\n*Usage Note:* Inverse code is SNE",
+      "target" : "!!"
+    },
+    {
+      "id" : "OBJC",
+      "source" : "has continuing objective",
+      "target" : ""
+    },
+    {
+      "id" : "OBJC@definition",
+      "original" : "A desired state that a service action aims to maintain.  E.g., keep systolic blood pressure between 90 and 110 mm Hg.  Source is an intervention service.  Target must be an observation in criterion mood.",
+      "source" : "A desired state that a service action aims to maintain. E.g., keep systolic blood pressure between 90 and 110 mm Hg. Source is an intervention service. Target must be an observation in criterion mood.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OBJF",
+      "source" : "has final objective",
+      "target" : ""
+    },
+    {
+      "id" : "OBJF@definition",
+      "original" : "A desired outcome that a service action aims to meet finally.  Source is any service (typically an intervention).  Target must be an observation in criterion mood.",
+      "source" : "A desired outcome that a service action aims to meet finally. Source is any service (typically an intervention). Target must be an observation in criterion mood.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ActClassTemporallyPertains",
+      "source" : "ActClassTemporallyPertains",
+      "target" : ""
+    },
+    {
+      "id" : "TemporallyPertains",
+      "source" : "ActClassTemporallyPertains",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipAccounting",
+      "source" : "ActRelationshipAccounting",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipAccounting@definition",
+      "source" : "Codes that describe the relationship between an Act and a financial instrument such as a financial transaction, account or invoice element.",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipPosts",
+      "source" : "ActRelationshipAccounting",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipPosts@definition",
+      "source" : "Codes that describe the relationship between an Act and a financial instrument such as a financial transaction, account or invoice element.",
+      "target" : null
+    },
+    {
+      "id" : "_ActRelationshipConditional",
+      "source" : "ActRelationshipConditional",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipConditional@definition",
+      "source" : "Specifies under what circumstances (target Act) the source-Act may, must, must not or has occurred",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertains",
+      "source" : "ActRelationshipTemporallyPertains",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationshipTemporallyPertains@definition",
+      "source" : "Abstract collector for ActRelationhsip types that relate two acts by their timing.",
+      "target" : ""
+    },
+    {
+      "id" : "AUTH",
+      "source" : "authorized by",
+      "target" : ""
+    },
+    {
+      "id" : "AUTH@definition",
+      "source" : "A relationship in which the target act authorizes or certifies the source act.",
+      "target" : ""
+    },
+    {
+      "id" : "CAUS",
+      "source" : "is etiology for",
+      "target" : ""
+    },
+    {
+      "id" : "CAUS@definition",
+      "original" : "Description: An assertion that an act was the cause of another act.This is stronger and more specific than the support link. The source (cause) is typically an observation, but may be any act, while the target may be any act.\\r\\n\\n                        \\n                           Examples:\\n                        \\r\\n\\n                        \\n                           a growth of Staphylococcus aureus may be considered the cause of an abscess\\n                           contamination of the infusion bag was deemed to be the cause of the infection that the patient experienced\\n                           lack of staff on the shift was deemed to be a supporting factor (proximal factor) causing the patient safety incident where the patient fell out of bed because the  bed-sides had not been put up which caused the night patient to fall out of bed",
+      "source" : "**Description:** An assertion that an act was the cause of another act.This is stronger and more specific than the support link. The source (cause) is typically an observation, but may be any act, while the target may be any act.\r\n\r\n**Examples:**\r\n\r\n *  a growth of Staphylococcus aureus may be considered the cause of an abscess\r\n *  contamination of the infusion bag was deemed to be the cause of the infection that the patient experienced\r\n *  lack of staff on the shift was deemed to be a supporting factor (proximal factor) causing the patient safety incident where the patient fell out of bed because the bed-sides had not been put up which caused the night patient to fall out of bed",
+      "target" : "!!"
+    },
+    {
+      "id" : "COMP",
+      "source" : "has component",
+      "target" : ""
+    },
+    {
+      "id" : "COMP@definition",
+      "source" : "The target act is a component of the source act, with no semantics regarding composition or aggregation implied.",
+      "target" : ""
+    },
+    {
+      "id" : "COVBY",
+      "source" : "covered by",
+      "target" : ""
+    },
+    {
+      "id" : "COVBY@definition",
+      "original" : "A relationship in which the source act is covered by or is under the authority of a target act.  A financial instrument such as an Invoice Element is covered by one or more specific instances of an Insurance Policy.",
+      "source" : "A relationship in which the source act is covered by or is under the authority of a target act. A financial instrument such as an Invoice Element is covered by one or more specific instances of an Insurance Policy.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DRIV",
+      "source" : "is derived from",
+      "target" : ""
+    },
+    {
+      "id" : "DRIV@definition",
+      "source" : "Associates a derived Act with its input parameters. E.G., an anion-gap observation can be associated as being derived from given sodium-, (potassium-,), chloride-, and bicarbonate-observations. The narrative content (Act.text) of a source act is wholly machine-derived from the collection of target acts.",
+      "target" : ""
+    },
+    {
+      "id" : "ELNK",
+      "source" : "episodeLink",
+      "target" : ""
+    },
+    {
+      "id" : "ELNK@definition",
+      "source" : "Expresses an association that links two instances of the same act over time, indicating that the instance are part of the same episode, e.g. linking two condition nodes for episode of illness; linking two encounters for episode of encounter.",
+      "target" : ""
+    },
+    {
+      "id" : "EVID",
+      "source" : "provides evidence for",
+      "target" : ""
+    },
+    {
+      "id" : "EVID@definition",
+      "original" : "Indicates that the target Act provides evidence in support of the action represented by the source Act. The target is not a 'reason' for the source act, but rather gives supporting information on why the source act is an appropriate course of action. Possible targets might be clinical trial results, journal articles, similar successful therapies, etc.\\r\\n\\n                        \\n                           Rationale: Provides a mechanism for conveying clinical justification for non-approved or otherwise non-traditional therapies.",
+      "source" : "Indicates that the target Act provides evidence in support of the action represented by the source Act. The target is not a 'reason' for the source act, but rather gives supporting information on why the source act is an appropriate course of action. Possible targets might be clinical trial results, journal articles, similar successful therapies, etc.\r\n\r\n*Rationale:* Provides a mechanism for conveying clinical justification for non-approved or otherwise non-traditional therapies.",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXACBY",
+      "source" : "exacerbated by",
+      "target" : ""
+    },
+    {
+      "id" : "EXACBY@definition",
+      "original" : "Description:The source act is aggravated by the target act. (Example \"chest pain\" EXACBY \"exercise\")",
+      "source" : "**Description:**The source act is aggravated by the target act. (Example \"chest pain\" EXACBY \"exercise\")",
+      "target" : "!!"
+    },
+    {
+      "id" : "EXPL",
+      "source" : "has explanation",
+      "target" : ""
+    },
+    {
+      "id" : "EXPL@definition",
+      "original" : "This is the inversion of support.  Used to indicate that a given observation is explained by another observation or condition.",
+      "source" : "This is the inversion of support. Used to indicate that a given observation is explained by another observation or condition.",
+      "target" : "!!"
+    },
+    {
+      "id" : "INTF",
+      "source" : "interfered by",
+      "target" : ""
+    },
+    {
+      "id" : "INTF@definition",
+      "original" : "the target act documents a set of circumstances (events, risks) which prevent successful completion, or degradation of quality of, the source Act.\\r\\n\\n                        \\n                           UsageNote: This provides the semantics to document barriers to care",
+      "source" : "the target act documents a set of circumstances (events, risks) which prevent successful completion, or degradation of quality of, the source Act.\r\n\r\n*UsageNote:* This provides the semantics to document barriers to care",
+      "target" : "!!"
+    },
+    {
+      "id" : "ITEMSLOC",
+      "source" : "items located",
+      "target" : ""
+    },
+    {
+      "id" : "ITEMSLOC@definition",
+      "source" : "Items located",
+      "target" : ""
+    },
+    {
+      "id" : "LIMIT",
+      "source" : "limited by",
+      "target" : ""
+    },
+    {
+      "id" : "LIMIT@definition",
+      "original" : "A relationship that limits or restricts the source act by the elements of the target act.  For example, an authorization may be limited by a financial amount (up to $500). Target Act must be in EVN.CRIT mood.",
+      "source" : "A relationship that limits or restricts the source act by the elements of the target act. For example, an authorization may be limited by a financial amount (up to $500). Target Act must be in EVN.CRIT mood.",
+      "target" : "!!"
+    },
+    {
+      "id" : "META",
+      "source" : "has metadata",
+      "target" : ""
+    },
+    {
+      "id" : "META@definition",
+      "original" : "Definition: Indicates that the attributes and associations of the target act provide metadata (for example, identifiers, authorship, etc.) for the source act.\\r\\n\\n                        \\n                           Constraint:  Source act must have either a mood code that is not \"EVN\" (event) or its \"isCriterion\" attribute must set to \"true\".  Target act must be an Act with a mood code of EVN and with isCriterionInd attribute set to \"true\".",
+      "source" : "**Definition:** Indicates that the attributes and associations of the target act provide metadata (for example, identifiers, authorship, etc.) for the source act.\r\n\r\n**Constraint:**  Source act must have either a mood code that is not \"EVN\" (event) or its \"isCriterion\" attribute must set to \"true\". Target act must be an Act with a mood code of EVN and with isCriterionInd attribute set to \"true\".",
+      "target" : "!!"
+    },
+    {
+      "id" : "MFST",
+      "source" : "is manifestation of",
+      "target" : ""
+    },
+    {
+      "id" : "MFST@definition",
+      "original" : "An assertion that a new observation may be the manifestation of another existing observation or action.  This assumption is attributed to the same actor who asserts the manifestation.  This is stronger and more specific than an inverted support link.  For example, an agitated appearance can be asserted to be the manifestation (effect) of a known hyperthyroxia.  This expresses that one might not have realized a symptom if it would not be a common manifestation of a known condition.  The target (cause) may be any service, while the source (manifestation) must be an observation.",
+      "source" : "An assertion that a new observation may be the manifestation of another existing observation or action. This assumption is attributed to the same actor who asserts the manifestation. This is stronger and more specific than an inverted support link. For example, an agitated appearance can be asserted to be the manifestation (effect) of a known hyperthyroxia. This expresses that one might not have realized a symptom if it would not be a common manifestation of a known condition. The target (cause) may be any service, while the source (manifestation) must be an observation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "NAME",
+      "source" : "assigns name",
+      "target" : ""
+    },
+    {
+      "id" : "NAME@definition",
+      "source" : "Used to assign a \"name\" to a condition thread. Source is a condition node, target can be any service.",
+      "target" : ""
+    },
+    {
+      "id" : "OUTC",
+      "source" : "has outcome",
+      "target" : ""
+    },
+    {
+      "id" : "OUTC@definition",
+      "original" : "An observation that should follow or does actually follow as a result or consequence of a condition or action (sometimes called \"post-conditional\".) Target must be an observation as a goal, risk or any criterion. For complex outcomes a conjunction attribute (AND, OR, XOR) can be used.  An outcome link is often inverted to describe an outcome assessment.",
+      "source" : "An observation that should follow or does actually follow as a result or consequence of a condition or action (sometimes called \"post-conditional\".) Target must be an observation as a goal, risk or any criterion. For complex outcomes a conjunction attribute (AND, OR, XOR) can be used. An outcome link is often inverted to describe an outcome assessment.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PERT",
+      "source" : "has pertinent information",
+      "target" : ""
+    },
+    {
+      "id" : "PERT@definition",
+      "original" : "This is a very unspecific relationship from one item of clinical information to another.  It does not judge about the role the pertinent information plays.",
+      "source" : "This is a very unspecific relationship from one item of clinical information to another. It does not judge about the role the pertinent information plays.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PREV",
+      "source" : "has previous instance",
+      "target" : ""
+    },
+    {
+      "id" : "PREV@definition",
+      "original" : "A relationship in which the target act is a predecessor instance to the source act.  Generally each of these instances is similar, but no identical.  In healthcare coverage it is used to link a claim item to a previous claim item that might have claimed for the same set of services.",
+      "source" : "A relationship in which the target act is a predecessor instance to the source act. Generally each of these instances is similar, but no identical. In healthcare coverage it is used to link a claim item to a previous claim item that might have claimed for the same set of services.",
+      "target" : "!!"
+    },
+    {
+      "id" : "REFR",
+      "source" : "refers to",
+      "target" : ""
+    },
+    {
+      "id" : "REFR@definition",
+      "original" : "A relationship in which the target act is referred to by the source act.  This permits a simple reference relationship that distinguishes between the referent and the referee.",
+      "source" : "A relationship in which the target act is referred to by the source act. This permits a simple reference relationship that distinguishes between the referent and the referee.",
+      "target" : "!!"
+    },
+    {
+      "id" : "REFV",
+      "source" : "has reference values",
+      "target" : ""
+    },
+    {
+      "id" : "REFV@definition",
+      "original" : "Reference ranges are essentially descriptors of a class of result values assumed to be \"normal\", \"abnormal\", or \"critical.\"  Those can vary by sex, age, or any other criterion. Source and target are observations, the target is in criterion mood.  This link type can act as a trigger in case of alarms being triggered by critical results.",
+      "source" : "Reference ranges are essentially descriptors of a class of result values assumed to be \"normal\", \"abnormal\", or \"critical.\" Those can vary by sex, age, or any other criterion. Source and target are observations, the target is in criterion mood. This link type can act as a trigger in case of alarms being triggered by critical results.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RELVBY",
+      "source" : "relieved by",
+      "target" : ""
+    },
+    {
+      "id" : "RELVBY@definition",
+      "original" : "Description:The source act is wholly or partially alleviated by the target act. (Example \"chest pain\" RELVBY \"sublingual nitroglycerin administration\")",
+      "source" : "**Description:**The source act is wholly or partially alleviated by the target act. (Example \"chest pain\" RELVBY \"sublingual nitroglycerin administration\")",
+      "target" : "!!"
+    },
+    {
+      "id" : "SEQL",
+      "source" : "is sequel",
+      "target" : ""
+    },
+    {
+      "id" : "SEQL@definition",
+      "source" : "An act relationship indicating that the source act follows the target act. The source act should in principle represent the same kind of act as the target. Source and target need not have the same mood code (mood will often differ). The target of a sequel is called antecedent. Examples for sequel relationships are: revision, transformation, derivation from a prototype (as a specialization is a derivation of a generalization), followup, realization, instantiation.",
+      "target" : ""
+    },
+    {
+      "id" : "SPRT",
+      "source" : "has support",
+      "target" : ""
+    },
+    {
+      "id" : "SPRT@definition",
+      "original" : "Used to indicate that an existing service is suggesting evidence for a new observation. The assumption of support is attributed to the same actor who asserts the observation. Source must be an observation, target may be any service  (e.g., to indicate a status post).",
+      "source" : "Used to indicate that an existing service is suggesting evidence for a new observation. The assumption of support is attributed to the same actor who asserts the observation. Source must be an observation, target may be any service (e.g., to indicate a status post).",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUBJ",
+      "source" : "has subject",
+      "target" : ""
+    },
+    {
+      "id" : "SUBJ@definition",
+      "original" : "Relates an Act to its subject Act that the first Act is primarily concerned with.\\r\\n\\n                        Examples\\r\\n\\n                        \\n                           \\n                              The first Act may be a ControlAct manipulating the subject Act \\r\\n\\n                           \\n                           \\n                              The first act is a region of interest (ROI) that defines a region within the subject Act.\\r\\n\\n                           \\n                           \\n                              The first act is a reporting or notification Act, that echos the subject Act for a specific new purpose.\\r\\n\\n                           \\n                        \\n                        Constraints\\r\\n\\n                        An Act may have multiple subject acts.\\r\\n\\n                        Rationale\\r\\n\\n                        The ActRelationshipType \"has subject\" is similar to the ParticipationType \"subject\", Acts that primarily operate on physical subjects use the Participation, those Acts that primarily operate on other Acts (other information) use the ActRelationship.",
+      "source" : "Relates an Act to its subject Act that the first Act is primarily concerned with.\r\n\r\nExamples\r\n\r\n1.  The first Act may be a ControlAct manipulating the subject Act\r\n2.  The first act is a region of interest (ROI) that defines a region within the subject Act.\r\n3.  The first act is a reporting or notification Act, that echos the subject Act for a specific new purpose.\r\n\r\nConstraints\r\n\r\nAn Act may have multiple subject acts.\r\n\r\nRationale\r\n\r\nThe ActRelationshipType \"has subject\" is similar to the ParticipationType \"subject\", Acts that primarily operate on physical subjects use the Participation, those Acts that primarily operate on other Acts (other information) use the ActRelationship.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUMM",
+      "source" : "summarized by",
+      "target" : ""
+    },
+    {
+      "id" : "SUMM@definition",
+      "original" : "An act that contains summary values for a list or set of subordinate acts.  For example, a summary of transactions for a particular accounting period.",
+      "source" : "An act that contains summary values for a list or set of subordinate acts. For example, a summary of transactions for a particular accounting period.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VALUE",
+      "source" : "has value",
+      "target" : ""
+    },
+    {
+      "id" : "VALUE@definition",
+      "original" : "Description:Indicates that the target Act represents the result of the source observation Act.\\r\\n\\n                        \\n                           FormalConstraint: Source Act must be an Observation or specialization there-of. Source Act must not have the value attribute specified\\r\\n\\n                        \\n                           UsageNote: This relationship allows the result of an observation to be fully expressed as RIM acts as opposed to being embedded in the value attribute.  For example, sending a Document act as the result of an imaging observation, sending a list of Procedures and/or other acts as the result of a medical history observation.\\r\\n\\n                        The valueNegationInd attribute on the source Act has the same semantics of \"negated finding\" when it applies to the target of a VALUE ActRelationship as it does to the value attribute.  On the other hand, if the ActRelationship.negationInd is true for a VALUE ActRelationship, that means the specified observation does not have the indicated value but does not imply a negated finding.  Because the semantics are extremely close, it is recommended that Observation.valueNegationInd be used, not ActRelationship.negationInd.\\r\\n\\n                        \\n                           OpenIssue: The implications of negationInd on ActRelationship and the valueNegationind on Observation.",
+      "source" : "**Description:**Indicates that the target Act represents the result of the source observation Act.\r\n\r\n**FormalConstraint:** Source Act must be an Observation or specialization there-of. Source Act must not have the value attribute specified\r\n\r\n**UsageNote:** This relationship allows the result of an observation to be fully expressed as RIM acts as opposed to being embedded in the value attribute. For example, sending a Document act as the result of an imaging observation, sending a list of Procedures and/or other acts as the result of a medical history observation.\r\n\r\nThe valueNegationInd attribute on the source Act has the same semantics of \"negated finding\" when it applies to the target of a VALUE ActRelationship as it does to the value attribute. On the other hand, if the ActRelationship.negationInd is true for a VALUE ActRelationship, that means the specified observation does not have the indicated value but does not imply a negated finding. Because the semantics are extremely close, it is recommended that Observation.valueNegationInd be used, not ActRelationship.negationInd.\r\n\r\n**OpenIssue:** The implications of negationInd on ActRelationship and the valueNegationind on Observation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "CTRLV",
+      "source" : "has control variable",
+      "target" : ""
+    },
+    {
+      "id" : "CTRLV@definition",
+      "original" : "A relationship from an Act to a Control Variable.  For example, if a Device makes an Observation, this relates the Observation to its Control Variables documenting  the device's settings that influenced the observation.",
+      "source" : "A relationship from an Act to a Control Variable. For example, if a Device makes an Observation, this relates the Observation to its Control Variables documenting the device's settings that influenced the observation.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MBR",
+      "source" : "has member",
+      "target" : ""
+    },
+    {
+      "id" : "MBR@definition",
+      "original" : "The target Acts are aggregated by the source Act.  Target Acts may have independent existence, participate in multiple ActRelationships, and do not contribute to the meaning of the source.\\r\\n\\n                        \\n                           UsageNotes: This explicitly represents the conventional notion of aggregation.  The target Act is part of a collection of Acts (no implication is made of cardinality, a source of Acts may contain zero, one, or more member target Acts).\\r\\n\\n                        It is expected that this will be primarily used with _ActClassRecordOrganizer, BATTERY, and LIST",
+      "source" : "The target Acts are aggregated by the source Act. Target Acts may have independent existence, participate in multiple ActRelationships, and do not contribute to the meaning of the source.\r\n\r\n**UsageNotes:** This explicitly represents the conventional notion of aggregation. The target Act is part of a collection of Acts (no implication is made of cardinality, a source of Acts may contain zero, one, or more member target Acts).\r\n\r\nIt is expected that this will be primarily used with \\_ActClassRecordOrganizer, BATTERY, and LIST",
+      "target" : "!!"
+    },
+    {
+      "id" : "PART",
+      "source" : "has part",
+      "target" : ""
+    },
+    {
+      "id" : "PART@definition",
+      "original" : "The source Act is a composite of the target Acts. The target Acts do not have an existence independent of the source Act.\\r\\n\\n                        \\n                           UsageNote: In UML 1.1, this is a \"composition\" defined as: \\n                           \"A form of aggregation with strong ownership and coincident lifetime as part of the whole. Parts with non-fixed multiplicity may be created after the composite itself, but once created they live and die with it (i.e., they share lifetimes). Such parts can also be explicitly removed before the death of the composite. Composition may be recursive.\"",
+      "source" : "The source Act is a composite of the target Acts. The target Acts do not have an existence independent of the source Act.\r\n\r\n*UsageNote:* In UML 1.1, this is a \"composition\" defined as:  \r\n*\"A form of aggregation with strong ownership and coincident lifetime as part of the whole. Parts with non-fixed multiplicity may be created after the composite itself, but once created they live and die with it (i.e., they share lifetimes). Such parts can also be explicitly removed before the death of the composite. Composition may be recursive.\"*",
+      "target" : "!!"
+    },
+    {
+      "id" : "SASEAE",
+      "source" : "starts after start of, ends after end of",
+      "target" : ""
+    },
+    {
+      "id" : "SASEAE@definition",
+      "original" : "The source Act starts after start of the target Act and ends after end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEBE",
+      "source" : "The source Act starts after start of the target Act and ends after end of the target Act.\r\n\r\n*UsageNote:* Inverse code is **SBSEBE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EAE",
+      "source" : "ends after end of",
+      "target" : ""
+    },
+    {
+      "id" : "EAE@definition",
+      "original" : "A relationship in which the source act ends after the target act ends.\\r\\n\\n                        \\n                           UsageNote: Inverse code is EBE",
+      "source" : "A relationship in which the source act ends after the target act ends.\r\n\r\n*UsageNote:* Inverse code is **EBE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "ECW",
+      "source" : "ends concurrent with",
+      "target" : ""
+    },
+    {
+      "id" : "ECW@definition",
+      "original" : "A relationship in which the source act's effective time ends with the end of the target act's effective time.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "source" : "A relationship in which the source act's effective time ends with the end of the target act's effective time.\r\n\r\n*UsageNote:* This code is reflexive. Therefore its inverse code is itself.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SAS",
+      "source" : "starts after start of",
+      "target" : ""
+    },
+    {
+      "id" : "SAS@definition",
+      "original" : "The source Act starts after the start of the target Act (i.e. if we say \"ActOne SAS ActTwo\", it means that ActOne starts after the start of ActTwo, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBS",
+      "source" : "The source Act starts after the start of the target Act (i.e. if we say \"ActOne SAS ActTwo\", it means that ActOne starts after the start of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\r\n*UsageNote:* Inverse code is **SBS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EAEORECW",
+      "source" : "ends after or concurrent with end of",
+      "target" : ""
+    },
+    {
+      "id" : "EAEORECW@definition",
+      "original" : "A relationship in which the source act's effective time ends after or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EBEORECW",
+      "source" : "A relationship in which the source act's effective time ends after or concurrent with the end of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is EBEORECW",
+      "target" : "!!"
+    },
+    {
+      "id" : "ECWS",
+      "source" : "ends concurrent with start of",
+      "target" : ""
+    },
+    {
+      "id" : "ECWS@definition",
+      "original" : "The source Act ends when the target act starts (i.e. if we say \"ActOne ECWS ActTwo\", it means that ActOne ends when ActTwo starts, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is SCWE",
+      "source" : "The source Act ends when the target act starts (i.e. if we say \"ActOne ECWS ActTwo\", it means that ActOne ends when ActTwo starts, therefore ActOne is the source and ActTwo is the target).\r\n\r\n*UsageNote:* Inverse code is **SCWE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBSEBE",
+      "source" : "starts before start of, ends before end of",
+      "target" : ""
+    },
+    {
+      "id" : "SBSEBE@definition",
+      "original" : "The source Act starts before the start of the target Act, and ends before the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SASEAE",
+      "source" : "The source Act starts before the start of the target Act, and ends before the end of the target Act.\r\n\r\n*UsageNote:* Inverse code is **SASEAE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EBE",
+      "source" : "ends before end of",
+      "target" : ""
+    },
+    {
+      "id" : "EBE@definition",
+      "original" : "The source Act ends before the end of the target Act (i.e. if we say \"ActOne EBE ActTwo\", it means that ActOne ends before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is EAE",
+      "source" : "The source Act ends before the end of the target Act (i.e. if we say \"ActOne EBE ActTwo\", it means that ActOne ends before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\r\n*UsageNote:* Inverse code is **EAE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EBS",
+      "source" : "ends before start of",
+      "target" : ""
+    },
+    {
+      "id" : "EBS@definition",
+      "original" : "A relationship in which the source act ends before the target act starts.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SAE",
+      "source" : "A relationship in which the source act ends before the target act starts.\r\n\r\n*UsageNote:* Inverse code is **SAE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "CONCURRENT",
+      "source" : "concurrent with",
+      "target" : ""
+    },
+    {
+      "id" : "CONCURRENT@definition",
+      "original" : "A relationship in which the source act's effective time is the same as the target act's effective time.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "source" : "A relationship in which the source act's effective time is the same as the target act's effective time.\r\n\r\n*UsageNote:* This code is reflexive. Therefore its inverse code is itself.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBSECWE",
+      "source" : "starts before start of, ends with",
+      "target" : ""
+    },
+    {
+      "id" : "SBSECWE@definition",
+      "original" : "The source Act starts before the start of the target Act, and ends with the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SASECWE",
+      "source" : "The source Act starts before the start of the target Act, and ends with the target Act.\r\n\r\n*UsageNote:* Inverse code is **SASECWE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBSEASEBE",
+      "source" : "contains start of, ends before end of",
+      "target" : ""
+    },
+    {
+      "id" : "SBSEASEBE@definition",
+      "original" : "The source Act contains the start of the target Act,  and ends before the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SASSBEEAS",
+      "source" : "The source Act contains the start of the target Act, and ends before the end of the target Act.\r\n\r\n*UsageNote:* Inverse code is **SASSBEEAS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SCWSEBE",
+      "source" : "starts with. ends before end of",
+      "target" : ""
+    },
+    {
+      "id" : "SCWSEBE@definition",
+      "original" : "The source Act starts with.the target Act and ends before the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SCWSEAE",
+      "source" : "The source Act starts with.the target Act and ends before the end of the target Act.\r\n\r\n*UsageNote:* Inverse code is **SCWSEAE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "OCCR",
+      "source" : "occurrence",
+      "target" : ""
+    },
+    {
+      "id" : "OCCR@definition",
+      "source" : "The source act is a single occurrence of a repeatable target act. The source and target act can be in any mood on the \"completion track\" but the source act must be as far as or further along the track than the target act (i.e., the occurrence of an intent can be an event but not vice versa).",
+      "target" : ""
+    },
+    {
+      "id" : "OREF",
+      "source" : "references order",
+      "target" : ""
+    },
+    {
+      "id" : "OREF@definition",
+      "source" : "Relates either an appointment request or an appointment to the order for the service being scheduled.",
+      "target" : ""
+    },
+    {
+      "id" : "SCH",
+      "source" : "schedules request",
+      "target" : ""
+    },
+    {
+      "id" : "SCH@definition",
+      "source" : "Associates a specific time (and associated resources) with a scheduling request or other intent.",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIMM",
+      "source" : "active immunization against",
+      "target" : ""
+    },
+    {
+      "id" : "ACTIMM@definition",
+      "original" : "Description: The source act is intended to provide active immunity against the effects of the target act (the target act describes an infectious disease)",
+      "source" : "**Description:** The source act is intended to provide active immunity against the effects of the target act (the target act describes an infectious disease)",
+      "target" : "!!"
+    },
+    {
+      "id" : "PASSIMM",
+      "source" : "passive immunization against",
+      "target" : ""
+    },
+    {
+      "id" : "PASSIMM@definition",
+      "original" : "Description: The source act is intended to provide passive immunity against the effects of the target act (the target act describes an infectious disease).",
+      "source" : "**Description:** The source act is intended to provide passive immunity against the effects of the target act (the target act describes an infectious disease).",
+      "target" : "!!"
+    },
+    {
+      "id" : "STEP",
+      "source" : "has step",
+      "target" : ""
+    },
+    {
+      "id" : "STEP@definition",
+      "original" : "A collection of sub-services as steps or subtasks performed for the source service. Services may be performed sequentially or concurrently.\\r\\n\\n                        \\n                           UsageNotes: Sequence of steps may be indicated by use of _ActRelationshipTemporallyPertains, as well as via  ActRelationship.sequenceNumber, ActRelationship.pauseQuantity, Target.priorityCode.\\r\\n\\n                        \\n                           OpenIssue: Need Additional guidelines on when each approach should be used.",
+      "source" : "A collection of sub-services as steps or subtasks performed for the source service. Services may be performed sequentially or concurrently.\r\n\r\n*UsageNotes:* Sequence of steps may be indicated by use of \\_ActRelationshipTemporallyPertains, as well as via ActRelationship.sequenceNumber, ActRelationship.pauseQuantity, Target.priorityCode.\r\n\r\n*OpenIssue:* Need Additional guidelines on when each approach should be used.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RCVY",
+      "source" : "recovers",
+      "target" : ""
+    },
+    {
+      "id" : "RCVY@definition",
+      "original" : "Definition: The source act is performed to recover from the effects of the target act.",
+      "source" : "**Definition:** The source act is performed to recover from the effects of the target act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_ActRelationsipObjective",
+      "source" : "Act Relationsip Objective",
+      "target" : ""
+    },
+    {
+      "id" : "_ActRelationsipObjective@definition",
+      "source" : "The target act is a desired outcome of the source act. Source is any act (typically an intervention). Target must be an observation in criterion mood.",
+      "target" : ""
+    },
+    {
+      "id" : "GOAL",
+      "source" : "has goal",
+      "target" : ""
+    },
+    {
+      "id" : "GOAL@definition",
+      "original" : "A goal that one defines given a patient's health condition.  Subsequently planned actions aim to meet that goal.  Source is an observation or condition node, target must be an observation in goal mood.",
+      "source" : "A goal that one defines given a patient's health condition. Subsequently planned actions aim to meet that goal. Source is an observation or condition node, target must be an observation in goal mood.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RISK",
+      "source" : "has risk",
+      "target" : ""
+    },
+    {
+      "id" : "RISK@definition",
+      "source" : "A noteworthy undesired outcome of a patient's condition that is either likely enough to become an issue or is less likely but dangerous enough to be addressed.",
+      "target" : ""
+    },
+    {
+      "id" : "EDU",
+      "source" : "ends during",
+      "target" : ""
+    },
+    {
+      "id" : "EDU@definition",
+      "original" : "A relationship in which the source act ends within the target act's effective time (including end points, as defined in the act's effective times)\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBEEAE",
+      "source" : "A relationship in which the source act ends within the target act's effective time (including end points, as defined in the act's effective times)\r\n\r\n*UsageNote:* Inverse code is **SBEEAE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBEEAE",
+      "source" : "contains end of",
+      "target" : ""
+    },
+    {
+      "id" : "SBEEAE@definition",
+      "original" : "The source Act contains the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is EDU",
+      "source" : "The source Act contains the end of the target Act.\r\n\r\n*UsageNote:* Inverse code is **EDU**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBSEAS",
+      "source" : "contains start of",
+      "target" : ""
+    },
+    {
+      "id" : "SBSEAS@definition",
+      "original" : "The source Act contains the start of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SDU",
+      "source" : "The source Act contains the start of the target Act.\r\n\r\n*UsageNote:* Inverse code is **SDU**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SCW",
+      "source" : "starts concurrent with",
+      "target" : ""
+    },
+    {
+      "id" : "SCW@definition",
+      "original" : "A relationship in which the source act's effective time starts with the start of the target act's effective time.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "source" : "A relationship in which the source act's effective time starts with the start of the target act's effective time.\r\n\r\n*UsageNote:* This code is reflexive. Therefore its inverse code is itself.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SCWE",
+      "source" : "starts concurrent with end of",
+      "target" : ""
+    },
+    {
+      "id" : "SCWE@definition",
+      "original" : "The source Act starts when the target act ends (i.e. if we say \"ActOne SCWE ActTwo\", it means that ActOne starts when ActTwo ends, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSECWS",
+      "source" : "The source Act starts when the target act ends (i.e. if we say \"ActOne SCWE ActTwo\", it means that ActOne starts when ActTwo ends, therefore ActOne is the source and ActTwo is the target).\r\n\r\n*UsageNote:* Inverse code is **SBSECWS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SDU",
+      "source" : "starts during",
+      "target" : ""
+    },
+    {
+      "id" : "SDU@definition",
+      "original" : "A relationship in which the source act starts within the target act's effective time (including end points, as defined in the act's effective times)\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEAS",
+      "source" : "A relationship in which the source act starts within the target act's effective time (including end points, as defined in the act's effective times)\r\n\r\n*UsageNote:* Inverse code is **SBSEAS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "USE",
+      "source" : "uses",
+      "target" : ""
+    },
+    {
+      "id" : "USE@definition",
+      "original" : "Indicates that the source act makes use of (or will make use of) the information content of the target act.\\r\\n\\n                        \\n                           UsageNotes: A usage relationship only makes sense if the target act is authored and occurs independently of the source act.  Otherwise a simpler relationship such as COMP would be appropriate.\\r\\n\\n                        \\n                           Rationale: There is a need when defining a clinical trial protocol to indicate that the protocol makes use of other protocol or treatment specifications.  This is stronger than the assertion of \"references\".  References may exist without usage, and in a clinical trial protocol is common to assert both: what other specifications does this trial use and what other specifications does it merely reference.",
+      "source" : "Indicates that the source act makes use of (or will make use of) the information content of the target act.\r\n\r\n*UsageNotes:* A usage relationship only makes sense if the target act is authored and occurs independently of the source act. Otherwise a simpler relationship such as COMP would be appropriate.\r\n\r\n*Rationale:* There is a need when defining a clinical trial protocol to indicate that the protocol makes use of other protocol or treatment specifications. This is stronger than the assertion of \"references\". References may exist without usage, and in a clinical trial protocol is common to assert both: what other specifications does this trial use and what other specifications does it merely reference.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BLOCK",
+      "source" : "blocks",
+      "target" : ""
+    },
+    {
+      "id" : "BLOCK@definition",
+      "original" : "Definition: The source act is performed to block the effects of the target act.  This act relationship should be used when describing near miss type incidents where potential harm could have occurred, but the action described in the source act blocked the potential harmful effects of the incident actually occurring.",
+      "source" : "**Definition:** The source act is performed to block the effects of the target act. This act relationship should be used when describing near miss type incidents where potential harm could have occurred, but the action described in the source act blocked the potential harmful effects of the incident actually occurring.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DIAG",
+      "source" : "diagnoses",
+      "target" : ""
+    },
+    {
+      "id" : "DIAG@definition",
+      "original" : "Description: The source act is intended to help establish the presence of a (an adverse) situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "source" : "**Description:** The source act is intended to help establish the presence of a (an adverse) situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : "!!"
+    },
+    {
+      "id" : "IMM",
+      "source" : "immunization against",
+      "target" : ""
+    },
+    {
+      "id" : "IMM@definition",
+      "original" : "Description: The source act is intented to provide immunity against the effects of the target act (the target act describes an infectious disease)",
+      "source" : "**Description:** The source act is intented to provide immunity against the effects of the target act (the target act describes an infectious disease)",
+      "target" : "!!"
+    },
+    {
+      "id" : "MITGT",
+      "source" : "mitigates",
+      "target" : ""
+    },
+    {
+      "id" : "MITGT@definition",
+      "source" : "The source act removes or lessens the occurrence or effect of the target act.",
+      "target" : ""
+    },
+    {
+      "id" : "PRYLX",
+      "source" : "prophylaxis of",
+      "target" : ""
+    },
+    {
+      "id" : "PRYLX@definition",
+      "original" : "Description: The source act is intended to reduce the risk of of an adverse situation to emerge as described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "source" : "**Description:** The source act is intended to reduce the risk of of an adverse situation to emerge as described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : "!!"
+    },
+    {
+      "id" : "TREAT",
+      "source" : "treats",
+      "target" : ""
+    },
+    {
+      "id" : "TREAT@definition",
+      "original" : "Description: The source act is intended to improve a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "source" : "**Description:** The source act is intended to improve a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SAE",
+      "source" : "starts after end of",
+      "target" : ""
+    },
+    {
+      "id" : "SAE@definition",
+      "original" : "A relationship in which the source act starts after the target act ends.\\r\\n\\n                        \\n                           UsageNote: Inverse code is EBS",
+      "source" : "A relationship in which the source act starts after the target act ends.\r\n\r\n*UsageNote:* Inverse code is **EBS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "DURING",
+      "source" : "occurs during",
+      "target" : ""
+    },
+    {
+      "id" : "DURING@definition",
+      "original" : "A relationship in which the source act's effective time is wholly within the target act's effective time (including end points, as defined in the act's effective times)\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEAE",
+      "source" : "A relationship in which the source act's effective time is wholly within the target act's effective time (including end points, as defined in the act's effective times)\r\n\r\n*UsageNote:* Inverse code is **SBSEAE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SASECWE",
+      "source" : "starts after start of, ends with",
+      "target" : ""
+    },
+    {
+      "id" : "SASECWE@definition",
+      "original" : "The source Act starts after start of the target Act, and ends with the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSECWE",
+      "source" : "The source Act starts after start of the target Act, and ends with the target Act.\r\n\r\n*UsageNote:* Inverse code is **SBSECWE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SASSBEEAS",
+      "source" : "start after start of, contains end of",
+      "target" : ""
+    },
+    {
+      "id" : "SASSBEEAS@definition",
+      "original" : "The source Act start after the start of the target Act, and contains the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEASEBE",
+      "source" : "The source Act start after the start of the target Act, and contains the end of the target Act.\r\n\r\n*UsageNote:* Inverse code is **SBSEASEBE**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EBEORECW",
+      "source" : "ends before or concurrent with end of",
+      "target" : ""
+    },
+    {
+      "id" : "EBEORECW@definition",
+      "original" : "A relationship in which the source act's effective time ends before or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EAEORECW",
+      "source" : "A relationship in which the source act's effective time ends before or concurrent with the end of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is EAEORECW",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBSORSCW",
+      "source" : "starts before or concurrent with start of",
+      "target" : ""
+    },
+    {
+      "id" : "SBSORSCW@definition",
+      "original" : "A relationship in which the source act's effective time starts before or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SASORSCW",
+      "source" : "A relationship in which the source act's effective time starts before or concurrent with the start of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is SASORSCW",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBSEAE",
+      "source" : "contains time of",
+      "target" : ""
+    },
+    {
+      "id" : "SBSEAE@definition",
+      "original" : "The source Act contains the time of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is DURING",
+      "source" : "The source Act contains the time of the target Act.\r\n\r\n*UsageNote:* Inverse code is **DURING**",
+      "target" : "!!"
+    },
+    {
+      "id" : "SCWSEAE",
+      "source" : "starts with, ends after end of",
+      "target" : ""
+    },
+    {
+      "id" : "SCWSEAE@definition",
+      "source" : "The source Act starts with the target Act, and ends after the end of the target Act.",
+      "target" : ""
+    },
+    {
+      "id" : "OVERLAP",
+      "source" : "overlaps with",
+      "target" : ""
+    },
+    {
+      "id" : "OVERLAP@definition",
+      "original" : "A relationship in which the source act's effective time overlaps the target act's effective time in any way.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "source" : "A relationship in which the source act's effective time overlaps the target act's effective time in any way.\r\n\r\n*UsageNote:* This code is reflexive. Therefore its inverse code is itself.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBE",
+      "source" : "starts before end of",
+      "target" : ""
+    },
+    {
+      "id" : "SBE@definition",
+      "original" : "The source Act starts before the end of the target Act (i.e. if we say \"ActOne SBE ActTwo\", it means that ActOne starts before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is EAS",
+      "source" : "The source Act starts before the end of the target Act (i.e. if we say \"ActOne SBE ActTwo\", it means that ActOne starts before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\r\n\r\n*UsageNote:* Inverse code is **EAS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "EBSORECWS",
+      "source" : "ends before or concurrent with start of",
+      "target" : ""
+    },
+    {
+      "id" : "EBSORECWS@definition",
+      "original" : "A relationship in which the source act's effective time ends before or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EASORECWS",
+      "source" : "A relationship in which the source act's effective time ends before or concurrent with the start of the target act's effective time.\r\n\r\n*Usage Note:* Inverse code is EASORECWS",
+      "target" : "!!"
+    },
+    {
+      "id" : "SBS",
+      "source" : "starts before start of",
+      "target" : ""
+    },
+    {
+      "id" : "SBS@definition",
+      "original" : "A relationship in which the source act begins before the target act begins.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SAS",
+      "source" : "A relationship in which the source act begins before the target act begins.\r\n\r\n*UsageNote:* Inverse code is **SAS**",
+      "target" : "!!"
+    },
+    {
+      "id" : "APND",
+      "source" : "is appendage",
+      "target" : ""
+    },
+    {
+      "id" : "APND@definition",
+      "original" : "An addendum (source) to an existing service object (target), containing supplemental information.  The addendum is itself an original service object linked to the supplemented service object.  The supplemented service object remains in place and its content and status are unaltered.",
+      "source" : "An addendum (source) to an existing service object (target), containing supplemental information. The addendum is itself an original service object linked to the supplemented service object. The supplemented service object remains in place and its content and status are unaltered.",
+      "target" : "!!"
+    },
+    {
+      "id" : "BSLN",
+      "source" : "has baseline",
+      "target" : ""
+    },
+    {
+      "id" : "BSLN@definition",
+      "original" : "Indicates that the target observation(s) provide an initial reference for the source observation or observation group.\\r\\n\\n                        \\n                           UsageConstraints: Both source and target must be Observations or specializations thereof.",
+      "source" : "Indicates that the target observation(s) provide an initial reference for the source observation or observation group.\r\n\r\n*UsageConstraints:* Both source and target must be Observations or specializations thereof.",
+      "target" : "!!"
+    },
+    {
+      "id" : "COMPLY",
+      "source" : "complies with",
+      "target" : ""
+    },
+    {
+      "id" : "COMPLY@definition",
+      "original" : "Description:The source act complies with, adheres to, conforms to, or is permissible under (in whole or in part) the policy, contract, agreement, law, conformance criteria, certification guidelines or requirement conveyed by the target act.\\r\\n\\n                        Examples for compliance relationships are: audits of adherence with a security policy, certificate of conformance to system certification requirements, or consent directive in compliance with or permissible under a privacy policy.",
+      "source" : "**Description:**The source act complies with, adheres to, conforms to, or is permissible under (in whole or in part) the policy, contract, agreement, law, conformance criteria, certification guidelines or requirement conveyed by the target act.\r\n\r\nExamples for compliance relationships are: audits of adherence with a security policy, certificate of conformance to system certification requirements, or consent directive in compliance with or permissible under a privacy policy.",
+      "target" : "!!"
+    },
+    {
+      "id" : "DOC",
+      "source" : "documents",
+      "target" : ""
+    },
+    {
+      "id" : "DOC@definition",
+      "source" : "The source act documents the target act.",
+      "target" : ""
+    },
+    {
+      "id" : "FLFS",
+      "source" : "fulfills",
+      "target" : ""
+    },
+    {
+      "id" : "FLFS@definition",
+      "source" : "The source act fulfills (in whole or in part) the target act. Source act must be in a mood equal or more actual than the target act.",
+      "target" : ""
+    },
+    {
+      "id" : "GEN",
+      "source" : "has generalization",
+      "target" : ""
+    },
+    {
+      "id" : "GEN@definition",
+      "source" : "The generalization relationship can be used to express categorical knowledge about services (e.g., amilorid, triamterene, and spironolactone have the common generalization potassium sparing diuretic).",
+      "target" : ""
+    },
+    {
+      "id" : "GEVL",
+      "source" : "evaluates (goal)",
+      "target" : ""
+    },
+    {
+      "id" : "GEVL@definition",
+      "source" : "A goal-evaluation links an observation (intent or actual) to a goal to indicate that the observation evaluates the goal. Given the goal and the observation, a \"goal distance\" (e.g., goal to observation) can be \"calculated\" and need not be sent explicitly.",
+      "target" : ""
+    },
+    {
+      "id" : "INST",
+      "source" : "instantiates (master)",
+      "target" : ""
+    },
+    {
+      "id" : "INST@definition",
+      "source" : "Used to capture the link between a potential service (\"master\" or plan) and an actual service, where the actual service instantiates the potential service. The instantiation may override the master's defaults.",
+      "target" : ""
+    },
+    {
+      "id" : "MOD",
+      "source" : "modifies",
+      "target" : ""
+    },
+    {
+      "id" : "MOD@definition",
+      "original" : "Definition: Used to link a newer version or 'snapshot' of a business object (source) to an older version or 'snapshot' of the same business object (target).\\r\\n\\n                        \\n                           Usage:The identifier of the Act should be the same for both source and target. If the identifiers are distinct, RPLC should be used instead.\\r\\n\\n                        Name from source to target = \"modifiesPrior\"\\r\\n\\n                        Name from target to source = \"modifiesByNew\"",
+      "source" : "Definition: Used to link a newer version or 'snapshot' of a business object (source) to an older version or 'snapshot' of the same business object (target).\r\n\r\n*Usage:*The identifier of the Act should be the same for both source and target. If the identifiers are distinct, RPLC should be used instead.\r\n\r\nName from source to target = \"modifiesPrior\"\r\n\r\nName from target to source = \"modifiesByNew\"",
+      "target" : "!!"
+    },
+    {
+      "id" : "MTCH",
+      "source" : "matches (trigger)",
+      "target" : ""
+    },
+    {
+      "id" : "MTCH@definition",
+      "original" : "A trigger-match links an actual service (e.g., an observation or procedure that took place) with a service in criterion mood.  For example if the trigger is \"observation of pain\" and pain is actually observed, and if that pain-observation caused the trigger to fire, that pain-observation can be linked with the trigger.",
+      "source" : "A trigger-match links an actual service (e.g., an observation or procedure that took place) with a service in criterion mood. For example if the trigger is \"observation of pain\" and pain is actually observed, and if that pain-observation caused the trigger to fire, that pain-observation can be linked with the trigger.",
+      "target" : "!!"
+    },
+    {
+      "id" : "OPTN",
+      "source" : "has option",
+      "target" : ""
+    },
+    {
+      "id" : "OPTN@definition",
+      "original" : "A relationship between a source Act that provides more detailed properties to the target Act.\\r\\n\\n                        The source act thus is a specialization of the target act, but instead of mentioning all the inherited properties it only mentions new property bindings or refinements.\\r\\n\\n                        The typical use case is to specify certain alternative variants of one kind of Act. The priorityNumber attribute is used to weigh refinements as preferred over other alternative refinements.\\r\\n\\n                        Example: several routing options for a drug are specified as one SubstanceAdministration for the general treatment with attached refinements for the various routing options.",
+      "source" : "A relationship between a source Act that provides more detailed properties to the target Act.\r\n\r\nThe source act thus is a specialization of the target act, but instead of mentioning all the inherited properties it only mentions new property bindings or refinements.\r\n\r\nThe typical use case is to specify certain alternative variants of one kind of Act. The priorityNumber attribute is used to weigh refinements as preferred over other alternative refinements.\r\n\r\nExample: several routing options for a drug are specified as one SubstanceAdministration for the general treatment with attached refinements for the various routing options.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RCHAL",
+      "source" : "re-challenge",
+      "target" : ""
+    },
+    {
+      "id" : "RCHAL@definition",
+      "original" : "Description:A relationship in which the target act is carried out to determine whether an effect attributed to the source act can be recreated.",
+      "source" : "**Description:**A relationship in which the target act is carried out to determine whether an effect attributed to the source act can be recreated.",
+      "target" : "!!"
+    },
+    {
+      "id" : "REV",
+      "source" : "reverses",
+      "target" : ""
+    },
+    {
+      "id" : "REV@definition",
+      "original" : "A relationship between a source Act that seeks to reverse or undo the action of the prior target Act.\\r\\n\\n                        Example: A posted financial transaction (e.g., a debit transaction) was applied in error and must be reversed (e.g., by a credit transaction) the credit transaction is identified as an undo (or reversal) of the prior target transaction.\\r\\n\\n                        Constraints: the \"completion track\" mood of the target Act must be equally or more \"actual\" than the source act. I.e., when the target act is EVN the source act can be EVN, or any INT. If the target act is INT, the source act can be INT.",
+      "source" : "A relationship between a source Act that seeks to reverse or undo the action of the prior target Act.\r\n\r\nExample: A posted financial transaction (e.g., a debit transaction) was applied in error and must be reversed (e.g., by a credit transaction) the credit transaction is identified as an undo (or reversal) of the prior target transaction.\r\n\r\nConstraints: the \"completion track\" mood of the target Act must be equally or more \"actual\" than the source act. I.e., when the target act is EVN the source act can be EVN, or any INT. If the target act is INT, the source act can be INT.",
+      "target" : "!!"
+    },
+    {
+      "id" : "RPLC",
+      "source" : "replaces",
+      "target" : ""
+    },
+    {
+      "id" : "RPLC@definition",
+      "original" : "A replacement source act replaces an existing target act. The state of the target act being replaced becomes obselete, but the act is typically still retained in the system for historical reference.  The source and target must be of the same type.",
+      "source" : "A replacement source act replaces an existing target act. The state of the target act being replaced becomes obselete, but the act is typically still retained in the system for historical reference. The source and target must be of the same type.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SUCC",
+      "source" : "succeeds",
+      "target" : ""
+    },
+    {
+      "id" : "SUCC@definition",
+      "original" : "Definition:  A new act that carries forward the intention of the original act, but does not completely replace it.  The status of the predecessor act must be 'completed'.  The original act is the target act and the successor is the source act.",
+      "source" : "**Definition:** A new act that carries forward the intention of the original act, but does not completely replace it. The status of the predecessor act must be 'completed'. The original act is the target act and the successor is the source act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "UPDT",
+      "source" : "updates (condition)",
+      "target" : ""
+    },
+    {
+      "id" : "UPDT@definition",
+      "source" : "A condition thread relationship specifically links condition nodes together to form a condition thread. The source is the new condition node and the target links to the most recent node of the existing condition thread.",
+      "target" : ""
+    },
+    {
+      "id" : "XCRPT",
+      "source" : "Excerpts",
+      "target" : ""
+    },
+    {
+      "id" : "XCRPT@definition",
+      "source" : "The source is an excerpt from the target.",
+      "target" : ""
+    },
+    {
+      "id" : "XFRM",
+      "source" : "transformation",
+      "target" : ""
+    },
+    {
+      "id" : "XFRM@definition",
+      "source" : "Used when the target Act is a transformation of the source Act. (For instance, used to show that a CDA document is a transformation of a DICOM SR document.)",
+      "target" : ""
+    },
+    {
+      "id" : "SPRTBND",
+      "source" : "has bounded support",
+      "target" : ""
+    },
+    {
+      "id" : "SPRTBND@definition",
+      "original" : "A specialization of \"has support\" (SPRT), used to relate a secondary observation to a Region of Interest on a multidimensional observation, if the ROI specifies the true boundaries of the secondary observation as opposed to only marking the approximate area.  For example, if the start and end of an ST elevation episode is visible in an EKG, this relation would indicate the ROI bounds the  \"ST elevation\" observation -- the ROI defines the true beginning and ending of the episode.  Conversely, if a ROI simply contains ST elevation, but it does not define the bounds (start and end) of the episode, the more general \"has support\" relation is used.  Likewise, if a ROI on an image defines the true bounds of a \"1st degree burn\", the relation \"has bounded support\" is used; but if the ROI only points to the approximate area of the burn, the general \"has support\" relation is used.",
+      "source" : "A specialization of \"has support\" (SPRT), used to relate a secondary observation to a Region of Interest on a multidimensional observation, if the ROI specifies the true boundaries of the secondary observation as opposed to only marking the approximate area. For example, if the start and end of an ST elevation episode is visible in an EKG, this relation would indicate the ROI bounds the \"ST elevation\" observation -- the ROI defines the true beginning and ending of the episode. Conversely, if a ROI simply contains ST elevation, but it does not define the bounds (start and end) of the episode, the more general \"has support\" relation is used. Likewise, if a ROI on an image defines the true bounds of a \"1st degree burn\", the relation \"has bounded support\" is used; but if the ROI only points to the approximate area of the burn, the general \"has support\" relation is used.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ARR",
+      "source" : "arrival",
+      "target" : ""
+    },
+    {
+      "id" : "ARR@definition",
+      "source" : "The relationship that links to a Transportation Act (target) from another Act (source) indicating that the subject of the source Act entered into the source Act by means of the target Transportation act.",
+      "target" : ""
+    },
+    {
+      "id" : "DEP",
+      "source" : "departure",
+      "target" : ""
+    },
+    {
+      "id" : "DEP@definition",
+      "source" : "The relationship that links to a Transportation Act (target) from another Act (source) indicating that the subject of the source Act departed from the source Act by means of the target Transportation act.",
+      "target" : ""
+    },
+    {
+      "id" : "QUALF",
+      "source" : "has qualifier",
+      "target" : ""
+    },
+    {
+      "id" : "QUALF@definition",
+      "original" : "The target observation qualifies (refines) the semantics of the source observation.\\r\\n\\n                        \\n                           UsageNote: This is not intended to replace concept refinement and qualification via vocabulary.  It is used when there are multiple components which together provide the complete understanding of the source Act.",
+      "source" : "The target observation qualifies (refines) the semantics of the source observation.\r\n\r\n*UsageNote:* This is not intended to replace concept refinement and qualification via vocabulary. It is used when there are multiple components which together provide the complete understanding of the source Act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "ADJUNCT",
+      "source" : "adjunctive treatment",
+      "target" : ""
+    },
+    {
+      "id" : "ADJUNCT@definition",
+      "original" : "Description: The source act is intended to offer an additional treatment for the management or cure of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.  It is not a requirement that the non-adjunctive treatment is explicitly specified.",
+      "source" : "**Description:** The source act is intended to offer an additional treatment for the management or cure of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature. It is not a requirement that the non-adjunctive treatment is explicitly specified.",
+      "target" : "!!"
+    },
+    {
+      "id" : "MTREAT",
+      "source" : "maintenance treatment",
+      "target" : ""
+    },
+    {
+      "id" : "MTREAT@definition",
+      "original" : "Description: The source act is intended to provide long term maintenance improvement or management of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "source" : "**Description:** The source act is intended to provide long term maintenance improvement or management of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : "!!"
+    },
+    {
+      "id" : "PALLTREAT",
+      "source" : "palliates",
+      "target" : ""
+    },
+    {
+      "id" : "PALLTREAT@definition",
+      "original" : "Description: The source act is intended to provide palliation for the effects of the target act.",
+      "source" : "**Description:** The source act is intended to provide palliation for the effects of the target act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "SYMP",
+      "source" : "symptomatic relief",
+      "target" : ""
+    },
+    {
+      "id" : "SYMP@definition",
+      "original" : "Description: The source act is intented to provide symptomatic relief for the effects of the target act.",
+      "source" : "**Description:** The source act is intented to provide symptomatic relief for the effects of the target act.",
+      "target" : "!!"
+    },
+    {
+      "id" : "VRXCRPT",
+      "source" : "Excerpt verbatim",
+      "target" : ""
+    },
+    {
+      "id" : "VRXCRPT@definition",
+      "source" : "The source is a direct quote from the target.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ART@definition",
+      "source" : "Description: A directed association between a source Act and a target Act.\\r\\n\\n                        \\n                           Usage Note: This code should never be transmitted in an instance as the value of ActRelationship.typeCode (attribute)",
+      "target" : ""
+    },
+    {
+      "id" : "!!_ActClassTemporallyPertains@definition",
+      "source" : "ActClassTemporallyPertains",
+      "target" : ""
+    },
+    {
+      "id" : "!!CHRG@definition",
+      "source" : "A relationship that provides an ability to associate a financial transaction (target) as a charge to a clinical act (source).  A clinical act may have a charge associated with the execution or delivery of the service.\\r\\n\\n                        The financial transaction will define the charge (bill) for delivery or performance of the service.\\r\\n\\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COST@definition",
+      "source" : "A relationship that provides an ability to associate a financial transaction (target) as a cost to a clinical act (source).  A clinical act may have an inherit cost associated with the execution or delivery of the service.\\r\\n\\n                        The financial transaction will define the cost of delivery or performance of the service.\\r\\n\\n                        Charges and costs are distinct terms.  A charge defines what is charged or billed to another organization or entity within an organization.  The cost defines what it costs an organization to perform or deliver a service or product.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DEBIT@definition",
+      "source" : "A debit relationship ties a financial transaction (target) to an account (source).  A debit, once applied (posted), may have either a positive or negative effect on the account balance, depending on the type of account.  An asset account debit will increase the account balance.  A non-asset account debit will decrease the account balance.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRCN@definition",
+      "source" : "A requirement to be true before a service is performed. The target can be any service in criterion mood.  For multiple pre-conditions a conjunction attribute (AND, OR, XOR) is applicable.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RSON@definition",
+      "source" : "Description: The reason or rationale for a service. A reason link is weaker than a trigger, it only suggests that some service may be or might have been a reason for some action, but not that this reason requires/required the action to be taken. Also, as opposed to the trigger, there is no strong timely relation between the reason and the action.  As well as providing various types of information about the rationale for a service, the RSON act relationship is routinely used between a SBADM act and an OBS act to describe the indication for use of a medication.  Child concepts may be used to describe types of indication. \\r\\n\\n                        \\n                           Discussion: In prior releases, the code \"SUGG\" (suggests) was expressed as \"an inversion of the reason link.\" That code has been retired in favor of the inversion indicator that is an attribute of ActRelationship.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BLOCK@definition",
+      "source" : "Definition: The source act is performed to block the effects of the target act.  This act relationship should be used when describing near miss type incidents where potential harm could have occurred, but the action described in the source act blocked the potential harmful effects of the incident actually occurring.",
+      "target" : ""
+    },
+    {
+      "id" : "!!DIAG@definition",
+      "source" : "Description: The source act is intended to help establish the presence of a (an adverse) situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : ""
+    },
+    {
+      "id" : "!!IMM@definition",
+      "source" : "Description: The source act is intented to provide immunity against the effects of the target act (the target act describes an infectious disease)",
+      "target" : ""
+    },
+    {
+      "id" : "!!ACTIMM@definition",
+      "source" : "Description: The source act is intended to provide active immunity against the effects of the target act (the target act describes an infectious disease)",
+      "target" : ""
+    },
+    {
+      "id" : "!!PASSIMM@definition",
+      "source" : "Description: The source act is intended to provide passive immunity against the effects of the target act (the target act describes an infectious disease).",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCVY@definition",
+      "source" : "Definition: The source act is performed to recover from the effects of the target act.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRYLX@definition",
+      "source" : "Description: The source act is intended to reduce the risk of of an adverse situation to emerge as described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TREAT@definition",
+      "source" : "Description: The source act is intended to improve a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ADJUNCT@definition",
+      "source" : "Description: The source act is intended to offer an additional treatment for the management or cure of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.  It is not a requirement that the non-adjunctive treatment is explicitly specified.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MTREAT@definition",
+      "source" : "Description: The source act is intended to provide long term maintenance improvement or management of a pre-existing adverse situation described by the target act. This is not limited to diseases but can apply to any adverse situation or condition of medical or technical nature.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PALLTREAT@definition",
+      "source" : "Description: The source act is intended to provide palliation for the effects of the target act.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SYMP@definition",
+      "source" : "Description: The source act is intented to provide symptomatic relief for the effects of the target act.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TRIG@definition",
+      "source" : "A pre-condition that if true should result in the source Act being executed.  The target is in typically in criterion mood.  When reported after the fact (i.e. the criterion has been met) it may be in Event mood.  A delay between the trigger and the triggered action can be specified.\\r\\n\\n                        \\n                           Discussion: This includes the concept of a  required act for a service or financial instrument such as an insurance plan or policy. In such cases, the trigger is the occurrence of a specific condition such as coverage limits being exceeded.",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENE@definition",
+      "source" : "A relationship in which the source act's effective time ends near the end of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is ENS",
+      "target" : ""
+    },
+    {
+      "id" : "!!ECW@definition",
+      "source" : "A relationship in which the source act's effective time ends with the end of the target act's effective time.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CONCURRENT@definition",
+      "source" : "A relationship in which the source act's effective time is the same as the target act's effective time.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBSECWE@definition",
+      "source" : "The source Act starts before the start of the target Act, and ends with the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SASECWE",
+      "target" : ""
+    },
+    {
+      "id" : "!!ENS@definition",
+      "source" : "A relationship in which the source act's effective time ends near the start of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is ENE",
+      "target" : ""
+    },
+    {
+      "id" : "!!ECWS@definition",
+      "source" : "The source Act ends when the target act starts (i.e. if we say \"ActOne ECWS ActTwo\", it means that ActOne ends when ActTwo starts, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is SCWE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SNE@definition",
+      "source" : "A relationship in which the source act's effective time starts near the end of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SNS",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCWE@definition",
+      "source" : "The source Act starts when the target act ends (i.e. if we say \"ActOne SCWE ActTwo\", it means that ActOne starts when ActTwo ends, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSECWS",
+      "target" : ""
+    },
+    {
+      "id" : "!!SNS@definition",
+      "source" : "A relationship in which the source act's effective time starts near the start of the target act's effective time. Near is defined separately as a time interval.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SNE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCW@definition",
+      "source" : "A relationship in which the source act's effective time starts with the start of the target act's effective time.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SCWSEBE@definition",
+      "source" : "The source Act starts with.the target Act and ends before the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SCWSEAE",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAS@definition",
+      "source" : "A relationship in which the source act ends after the target act starts.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBE",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAE@definition",
+      "source" : "A relationship in which the source act ends after the target act ends.\\r\\n\\n                        \\n                           UsageNote: Inverse code is EBE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SASEAE@definition",
+      "source" : "The source Act starts after start of the target Act and ends after end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEBE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBEEAE@definition",
+      "source" : "The source Act contains the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is EDU",
+      "target" : ""
+    },
+    {
+      "id" : "!!SASSBEEAS@definition",
+      "source" : "The source Act start after the start of the target Act, and contains the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEASEBE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBSEAE@definition",
+      "source" : "The source Act contains the time of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is DURING",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAS@definition",
+      "source" : "The source Act starts after the start of the target Act (i.e. if we say \"ActOne SAS ActTwo\", it means that ActOne starts after the start of ActTwo, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBS",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAE@definition",
+      "source" : "A relationship in which the source act starts after the target act ends.\\r\\n\\n                        \\n                           UsageNote: Inverse code is EBS",
+      "target" : ""
+    },
+    {
+      "id" : "!!DURING@definition",
+      "source" : "A relationship in which the source act's effective time is wholly within the target act's effective time (including end points, as defined in the act's effective times)\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEAE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SASECWE@definition",
+      "source" : "The source Act starts after start of the target Act, and ends with the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSECWE",
+      "target" : ""
+    },
+    {
+      "id" : "!!EASORECWS@definition",
+      "source" : "A relationship in which the source act's effective time ends after or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EBSORECWS",
+      "target" : ""
+    },
+    {
+      "id" : "!!EAEORECW@definition",
+      "source" : "A relationship in which the source act's effective time ends after or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EBEORECW",
+      "target" : ""
+    },
+    {
+      "id" : "!!INDEPENDENT@definition",
+      "source" : "The source Act is independent of the time of the target Act.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SAEORSCWE@definition",
+      "source" : "A relationship in which the source act's effective time starts after or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SBEORSCWE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SASORSCW@definition",
+      "source" : "A relationship in which the source act's effective time starts after or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SBSORSCW",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBEORSCWE@definition",
+      "source" : "A relationship in which the source act's effective time starts before or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SAEORSCWE",
+      "target" : ""
+    },
+    {
+      "id" : "!!OVERLAP@definition",
+      "source" : "A relationship in which the source act's effective time overlaps the target act's effective time in any way.\\r\\n\\n                        \\n                           UsageNote: This code is reflexive.  Therefore its inverse code is itself.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EDU@definition",
+      "source" : "A relationship in which the source act ends within the target act's effective time (including end points, as defined in the act's effective times)\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBEEAE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBSEASEBE@definition",
+      "source" : "The source Act contains the start of the target Act,  and ends before the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SASSBEEAS",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBSEAS@definition",
+      "source" : "The source Act contains the start of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SDU",
+      "target" : ""
+    },
+    {
+      "id" : "!!SDU@definition",
+      "source" : "A relationship in which the source act starts within the target act's effective time (including end points, as defined in the act's effective times)\\r\\n\\n                        \\n                           UsageNote: Inverse code is SBSEAS",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBE@definition",
+      "source" : "The source Act starts before the end of the target Act (i.e. if we say \"ActOne SBE ActTwo\", it means that ActOne starts before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is EAS",
+      "target" : ""
+    },
+    {
+      "id" : "!!EBE@definition",
+      "source" : "The source Act ends before the end of the target Act (i.e. if we say \"ActOne EBE ActTwo\", it means that ActOne ends before the end of ActTwo, therefore ActOne is the source and ActTwo is the target).\\r\\n\\n                        \\n                           UsageNote: Inverse code is EAE",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBSEBE@definition",
+      "source" : "The source Act starts before the start of the target Act, and ends before the end of the target Act.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SASEAE",
+      "target" : ""
+    },
+    {
+      "id" : "!!EBSORECWS@definition",
+      "source" : "A relationship in which the source act's effective time ends before or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EASORECWS",
+      "target" : ""
+    },
+    {
+      "id" : "!!EBS@definition",
+      "source" : "A relationship in which the source act ends before the target act starts.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SAE",
+      "target" : ""
+    },
+    {
+      "id" : "!!EBEORECW@definition",
+      "source" : "A relationship in which the source act's effective time ends before or concurrent with the end of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is EAEORECW",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBSORSCW@definition",
+      "source" : "A relationship in which the source act's effective time starts before or concurrent with the start of the target act's effective time.\\r\\n\\n                        \\n                           Usage Note: Inverse code is SASORSCW",
+      "target" : ""
+    },
+    {
+      "id" : "!!SBS@definition",
+      "source" : "A relationship in which the source act begins before the target act begins.\\r\\n\\n                        \\n                           UsageNote: Inverse code is SAS",
+      "target" : ""
+    },
+    {
+      "id" : "!!CAUS@definition",
+      "source" : "Description: An assertion that an act was the cause of another act.This is stronger and more specific than the support link. The source (cause) is typically an observation, but may be any act, while the target may be any act.\\r\\n\\n                        \\n                           Examples:\\n                        \\r\\n\\n                        \\n                           a growth of Staphylococcus aureus may be considered the cause of an abscess\\n                           contamination of the infusion bag was deemed to be the cause of the infection that the patient experienced\\n                           lack of staff on the shift was deemed to be a supporting factor (proximal factor) causing the patient safety incident where the patient fell out of bed because the  bed-sides had not been put up which caused the night patient to fall out of bed",
+      "target" : ""
+    },
+    {
+      "id" : "!!CTRLV@definition",
+      "source" : "A relationship from an Act to a Control Variable.  For example, if a Device makes an Observation, this relates the Observation to its Control Variables documenting  the device's settings that influenced the observation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MBR@definition",
+      "source" : "The target Acts are aggregated by the source Act.  Target Acts may have independent existence, participate in multiple ActRelationships, and do not contribute to the meaning of the source.\\r\\n\\n                        \\n                           UsageNotes: This explicitly represents the conventional notion of aggregation.  The target Act is part of a collection of Acts (no implication is made of cardinality, a source of Acts may contain zero, one, or more member target Acts).\\r\\n\\n                        It is expected that this will be primarily used with _ActClassRecordOrganizer, BATTERY, and LIST",
+      "target" : ""
+    },
+    {
+      "id" : "!!STEP@definition",
+      "source" : "A collection of sub-services as steps or subtasks performed for the source service. Services may be performed sequentially or concurrently.\\r\\n\\n                        \\n                           UsageNotes: Sequence of steps may be indicated by use of _ActRelationshipTemporallyPertains, as well as via  ActRelationship.sequenceNumber, ActRelationship.pauseQuantity, Target.priorityCode.\\r\\n\\n                        \\n                           OpenIssue: Need Additional guidelines on when each approach should be used.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PART@definition",
+      "source" : "The source Act is a composite of the target Acts. The target Acts do not have an existence independent of the source Act.\\r\\n\\n                        \\n                           UsageNote: In UML 1.1, this is a \"composition\" defined as: \\n                           \"A form of aggregation with strong ownership and coincident lifetime as part of the whole. Parts with non-fixed multiplicity may be created after the composite itself, but once created they live and die with it (i.e., they share lifetimes). Such parts can also be explicitly removed before the death of the composite. Composition may be recursive.\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!COVBY@definition",
+      "source" : "A relationship in which the source act is covered by or is under the authority of a target act.  A financial instrument such as an Invoice Element is covered by one or more specific instances of an Insurance Policy.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EVID@definition",
+      "source" : "Indicates that the target Act provides evidence in support of the action represented by the source Act. The target is not a 'reason' for the source act, but rather gives supporting information on why the source act is an appropriate course of action. Possible targets might be clinical trial results, journal articles, similar successful therapies, etc.\\r\\n\\n                        \\n                           Rationale: Provides a mechanism for conveying clinical justification for non-approved or otherwise non-traditional therapies.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXACBY@definition",
+      "source" : "Description:The source act is aggravated by the target act. (Example \"chest pain\" EXACBY \"exercise\")",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXPL@definition",
+      "source" : "This is the inversion of support.  Used to indicate that a given observation is explained by another observation or condition.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INTF@definition",
+      "source" : "the target act documents a set of circumstances (events, risks) which prevent successful completion, or degradation of quality of, the source Act.\\r\\n\\n                        \\n                           UsageNote: This provides the semantics to document barriers to care",
+      "target" : ""
+    },
+    {
+      "id" : "!!LIMIT@definition",
+      "source" : "A relationship that limits or restricts the source act by the elements of the target act.  For example, an authorization may be limited by a financial amount (up to $500). Target Act must be in EVN.CRIT mood.",
+      "target" : ""
+    },
+    {
+      "id" : "!!META@definition",
+      "source" : "Definition: Indicates that the attributes and associations of the target act provide metadata (for example, identifiers, authorship, etc.) for the source act.\\r\\n\\n                        \\n                           Constraint:  Source act must have either a mood code that is not \"EVN\" (event) or its \"isCriterion\" attribute must set to \"true\".  Target act must be an Act with a mood code of EVN and with isCriterionInd attribute set to \"true\".",
+      "target" : ""
+    },
+    {
+      "id" : "!!MFST@definition",
+      "source" : "An assertion that a new observation may be the manifestation of another existing observation or action.  This assumption is attributed to the same actor who asserts the manifestation.  This is stronger and more specific than an inverted support link.  For example, an agitated appearance can be asserted to be the manifestation (effect) of a known hyperthyroxia.  This expresses that one might not have realized a symptom if it would not be a common manifestation of a known condition.  The target (cause) may be any service, while the source (manifestation) must be an observation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OUTC@definition",
+      "source" : "An observation that should follow or does actually follow as a result or consequence of a condition or action (sometimes called \"post-conditional\".) Target must be an observation as a goal, risk or any criterion. For complex outcomes a conjunction attribute (AND, OR, XOR) can be used.  An outcome link is often inverted to describe an outcome assessment.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OBJC@definition",
+      "source" : "A desired state that a service action aims to maintain.  E.g., keep systolic blood pressure between 90 and 110 mm Hg.  Source is an intervention service.  Target must be an observation in criterion mood.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OBJF@definition",
+      "source" : "A desired outcome that a service action aims to meet finally.  Source is any service (typically an intervention).  Target must be an observation in criterion mood.",
+      "target" : ""
+    },
+    {
+      "id" : "!!GOAL@definition",
+      "source" : "A goal that one defines given a patient's health condition.  Subsequently planned actions aim to meet that goal.  Source is an observation or condition node, target must be an observation in goal mood.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PERT@definition",
+      "source" : "This is a very unspecific relationship from one item of clinical information to another.  It does not judge about the role the pertinent information plays.",
+      "target" : ""
+    },
+    {
+      "id" : "!!PREV@definition",
+      "source" : "A relationship in which the target act is a predecessor instance to the source act.  Generally each of these instances is similar, but no identical.  In healthcare coverage it is used to link a claim item to a previous claim item that might have claimed for the same set of services.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REFR@definition",
+      "source" : "A relationship in which the target act is referred to by the source act.  This permits a simple reference relationship that distinguishes between the referent and the referee.",
+      "target" : ""
+    },
+    {
+      "id" : "!!USE@definition",
+      "source" : "Indicates that the source act makes use of (or will make use of) the information content of the target act.\\r\\n\\n                        \\n                           UsageNotes: A usage relationship only makes sense if the target act is authored and occurs independently of the source act.  Otherwise a simpler relationship such as COMP would be appropriate.\\r\\n\\n                        \\n                           Rationale: There is a need when defining a clinical trial protocol to indicate that the protocol makes use of other protocol or treatment specifications.  This is stronger than the assertion of \"references\".  References may exist without usage, and in a clinical trial protocol is common to assert both: what other specifications does this trial use and what other specifications does it merely reference.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REFV@definition",
+      "source" : "Reference ranges are essentially descriptors of a class of result values assumed to be \"normal\", \"abnormal\", or \"critical.\"  Those can vary by sex, age, or any other criterion. Source and target are observations, the target is in criterion mood.  This link type can act as a trigger in case of alarms being triggered by critical results.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RELVBY@definition",
+      "source" : "Description:The source act is wholly or partially alleviated by the target act. (Example \"chest pain\" RELVBY \"sublingual nitroglycerin administration\")",
+      "target" : ""
+    },
+    {
+      "id" : "!!APND@definition",
+      "source" : "An addendum (source) to an existing service object (target), containing supplemental information.  The addendum is itself an original service object linked to the supplemented service object.  The supplemented service object remains in place and its content and status are unaltered.",
+      "target" : ""
+    },
+    {
+      "id" : "!!BSLN@definition",
+      "source" : "Indicates that the target observation(s) provide an initial reference for the source observation or observation group.\\r\\n\\n                        \\n                           UsageConstraints: Both source and target must be Observations or specializations thereof.",
+      "target" : ""
+    },
+    {
+      "id" : "!!COMPLY@definition",
+      "source" : "Description:The source act complies with, adheres to, conforms to, or is permissible under (in whole or in part) the policy, contract, agreement, law, conformance criteria, certification guidelines or requirement conveyed by the target act.\\r\\n\\n                        Examples for compliance relationships are: audits of adherence with a security policy, certificate of conformance to system certification requirements, or consent directive in compliance with or permissible under a privacy policy.",
+      "target" : ""
+    },
+    {
+      "id" : "!!MOD@definition",
+      "source" : "Definition: Used to link a newer version or 'snapshot' of a business object (source) to an older version or 'snapshot' of the same business object (target).\\r\\n\\n                        \\n                           Usage:The identifier of the Act should be the same for both source and target. If the identifiers are distinct, RPLC should be used instead.\\r\\n\\n                        Name from source to target = \"modifiesPrior\"\\r\\n\\n                        Name from target to source = \"modifiesByNew\"",
+      "target" : ""
+    },
+    {
+      "id" : "!!MTCH@definition",
+      "source" : "A trigger-match links an actual service (e.g., an observation or procedure that took place) with a service in criterion mood.  For example if the trigger is \"observation of pain\" and pain is actually observed, and if that pain-observation caused the trigger to fire, that pain-observation can be linked with the trigger.",
+      "target" : ""
+    },
+    {
+      "id" : "!!OPTN@definition",
+      "source" : "A relationship between a source Act that provides more detailed properties to the target Act.\\r\\n\\n                        The source act thus is a specialization of the target act, but instead of mentioning all the inherited properties it only mentions new property bindings or refinements.\\r\\n\\n                        The typical use case is to specify certain alternative variants of one kind of Act. The priorityNumber attribute is used to weigh refinements as preferred over other alternative refinements.\\r\\n\\n                        Example: several routing options for a drug are specified as one SubstanceAdministration for the general treatment with attached refinements for the various routing options.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RCHAL@definition",
+      "source" : "Description:A relationship in which the target act is carried out to determine whether an effect attributed to the source act can be recreated.",
+      "target" : ""
+    },
+    {
+      "id" : "!!REV@definition",
+      "source" : "A relationship between a source Act that seeks to reverse or undo the action of the prior target Act.\\r\\n\\n                        Example: A posted financial transaction (e.g., a debit transaction) was applied in error and must be reversed (e.g., by a credit transaction) the credit transaction is identified as an undo (or reversal) of the prior target transaction.\\r\\n\\n                        Constraints: the \"completion track\" mood of the target Act must be equally or more \"actual\" than the source act. I.e., when the target act is EVN the source act can be EVN, or any INT. If the target act is INT, the source act can be INT.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RPLC@definition",
+      "source" : "A replacement source act replaces an existing target act. The state of the target act being replaced becomes obselete, but the act is typically still retained in the system for historical reference.  The source and target must be of the same type.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUCC@definition",
+      "source" : "Definition:  A new act that carries forward the intention of the original act, but does not completely replace it.  The status of the predecessor act must be 'completed'.  The original act is the target act and the successor is the source act.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPRT@definition",
+      "source" : "Used to indicate that an existing service is suggesting evidence for a new observation. The assumption of support is attributed to the same actor who asserts the observation. Source must be an observation, target may be any service  (e.g., to indicate a status post).",
+      "target" : ""
+    },
+    {
+      "id" : "!!SPRTBND@definition",
+      "source" : "A specialization of \"has support\" (SPRT), used to relate a secondary observation to a Region of Interest on a multidimensional observation, if the ROI specifies the true boundaries of the secondary observation as opposed to only marking the approximate area.  For example, if the start and end of an ST elevation episode is visible in an EKG, this relation would indicate the ROI bounds the  \"ST elevation\" observation -- the ROI defines the true beginning and ending of the episode.  Conversely, if a ROI simply contains ST elevation, but it does not define the bounds (start and end) of the episode, the more general \"has support\" relation is used.  Likewise, if a ROI on an image defines the true bounds of a \"1st degree burn\", the relation \"has bounded support\" is used; but if the ROI only points to the approximate area of the burn, the general \"has support\" relation is used.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUBJ@definition",
+      "source" : "Relates an Act to its subject Act that the first Act is primarily concerned with.\\r\\n\\n                        Examples\\r\\n\\n                        \\n                           \\n                              The first Act may be a ControlAct manipulating the subject Act \\r\\n\\n                           \\n                           \\n                              The first act is a region of interest (ROI) that defines a region within the subject Act.\\r\\n\\n                           \\n                           \\n                              The first act is a reporting or notification Act, that echos the subject Act for a specific new purpose.\\r\\n\\n                           \\n                        \\n                        Constraints\\r\\n\\n                        An Act may have multiple subject acts.\\r\\n\\n                        Rationale\\r\\n\\n                        The ActRelationshipType \"has subject\" is similar to the ParticipationType \"subject\", Acts that primarily operate on physical subjects use the Participation, those Acts that primarily operate on other Acts (other information) use the ActRelationship.",
+      "target" : ""
+    },
+    {
+      "id" : "!!QUALF@definition",
+      "source" : "The target observation qualifies (refines) the semantics of the source observation.\\r\\n\\n                        \\n                           UsageNote: This is not intended to replace concept refinement and qualification via vocabulary.  It is used when there are multiple components which together provide the complete understanding of the source Act.",
+      "target" : ""
+    },
+    {
+      "id" : "!!SUMM@definition",
+      "source" : "An act that contains summary values for a list or set of subordinate acts.  For example, a summary of transactions for a particular accounting period.",
+      "target" : ""
+    },
+    {
+      "id" : "!!VALUE@definition",
+      "source" : "Description:Indicates that the target Act represents the result of the source observation Act.\\r\\n\\n                        \\n                           FormalConstraint: Source Act must be an Observation or specialization there-of. Source Act must not have the value attribute specified\\r\\n\\n                        \\n                           UsageNote: This relationship allows the result of an observation to be fully expressed as RIM acts as opposed to being embedded in the value attribute.  For example, sending a Document act as the result of an imaging observation, sending a list of Procedures and/or other acts as the result of a medical history observation.\\r\\n\\n                        The valueNegationInd attribute on the source Act has the same semantics of \"negated finding\" when it applies to the target of a VALUE ActRelationship as it does to the value attribute.  On the other hand, if the ActRelationship.negationInd is true for a VALUE ActRelationship, that means the specified observation does not have the indicated value but does not imply a negated finding.  Because the semantics are extremely close, it is recommended that Observation.valueNegationInd be used, not ActRelationship.negationInd.\\r\\n\\n                        \\n                           OpenIssue: The implications of negationInd on ActRelationship and the valueNegationind on Observation.",
+      "target" : ""
+    },
+    {
+      "id" : "!!CURE@definition",
+      "source" : "curative indication",
+      "target" : ""
+    },
+    {
+      "id" : "!!CURE.ADJ@definition",
+      "source" : "adjunct curative indication",
+      "target" : ""
+    },
+    {
+      "id" : "!!MTGT.ADJ@definition",
+      "source" : "adjunct mitigation",
+      "target" : ""
+    }]
+  }]
+}

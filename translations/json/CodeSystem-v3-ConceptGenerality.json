@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-ConceptGenerality",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Abstract",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Include only the descendents of this concept in the domain or value set, not the concept itself.",
+      "target" : ""
+    },
+    {
+      "id" : "L",
+      "source" : "Leaf",
+      "target" : ""
+    },
+    {
+      "id" : "L@definition",
+      "source" : "Include only the concept itself in the domain or value set. Do not include descendents of the concept.",
+      "target" : ""
+    },
+    {
+      "id" : "S",
+      "source" : "Specializable",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "Include both the concept and its descendents as possible values in the domain or value set.",
+      "target" : ""
+    }]
+  }]
+}

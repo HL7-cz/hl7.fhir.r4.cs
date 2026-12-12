@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0919",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Y",
+      "source" : "This test should be exclusive",
+      "target" : ""
+    },
+    {
+      "id" : "Y@definition",
+      "source" : "This test should be exclusive",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "This test can be included with any number of other tests",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "This test can be included with any number of other tests",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "In some cases, this test should be only exclusively with like tests (examples are cyto or pathology)",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "In some cases, this test should be only exclusively with like tests (examples are cyto or pathology)",
+      "target" : null
+    },
+    {
+      "id" : "!!D@codesystem-concept-comments",
+      "source" : "When  D is specified for this field, using field OM1-49 determines how tests must be grouped together.  Tests within the same Diagnostic Service Sector may be on the same requisition, and therefore in the same message",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@codesystem-concept-comments",
+      "source" : "Default -.will be assumed when this field is empty",
+      "target" : ""
+    }]
+  }]
+}

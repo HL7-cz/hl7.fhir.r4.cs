@@ -1,0 +1,137 @@
+{
+  "id" : "CodeSystem-title-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "primary",
+      "source" : "Primary title",
+      "target" : ""
+    },
+    {
+      "id" : "primary@definition",
+      "source" : "Main title for common use. The primary title used for representation if multiple titles exist.",
+      "target" : ""
+    },
+    {
+      "id" : "official",
+      "source" : "Official title",
+      "target" : ""
+    },
+    {
+      "id" : "official@definition",
+      "source" : "The official or authoritative title.",
+      "target" : ""
+    },
+    {
+      "id" : "scientific",
+      "source" : "Scientific title",
+      "target" : ""
+    },
+    {
+      "id" : "scientific@definition",
+      "source" : "Title using scientific terminology.",
+      "target" : ""
+    },
+    {
+      "id" : "plain-language",
+      "source" : "Plain language title",
+      "target" : ""
+    },
+    {
+      "id" : "plain-language@definition",
+      "source" : "Title using language common to lay public discourse.",
+      "target" : ""
+    },
+    {
+      "id" : "subtitle",
+      "source" : "Subtitle",
+      "target" : ""
+    },
+    {
+      "id" : "subtitle@definition",
+      "source" : "Subtitle or secondary title.",
+      "target" : ""
+    },
+    {
+      "id" : "short-title",
+      "source" : "Short title",
+      "target" : ""
+    },
+    {
+      "id" : "short-title@definition",
+      "source" : "Brief title (e.g. 'running title' or title used in page headers)",
+      "target" : ""
+    },
+    {
+      "id" : "acronym",
+      "source" : "Acronym",
+      "target" : ""
+    },
+    {
+      "id" : "acronym@definition",
+      "source" : "Abbreviation used as title",
+      "target" : ""
+    },
+    {
+      "id" : "earlier-title",
+      "source" : "Different text in an earlier version",
+      "target" : ""
+    },
+    {
+      "id" : "earlier-title@definition",
+      "source" : "Alternative form of title in an earlier version such as epub ahead of print.",
+      "target" : ""
+    },
+    {
+      "id" : "language",
+      "source" : "Different language",
+      "target" : ""
+    },
+    {
+      "id" : "language@definition",
+      "source" : "Additional form of title in a different language.",
+      "target" : ""
+    },
+    {
+      "id" : "autotranslated",
+      "source" : "Different language derived from autotranslation",
+      "target" : ""
+    },
+    {
+      "id" : "autotranslated@definition",
+      "source" : "Machine translated form of title in a different language, language element codes the language into which it was translated by machine.",
+      "target" : ""
+    },
+    {
+      "id" : "human-use",
+      "source" : "Human use",
+      "target" : ""
+    },
+    {
+      "id" : "human-use@definition",
+      "source" : "Human-friendly title",
+      "target" : ""
+    },
+    {
+      "id" : "machine-use",
+      "source" : "Machine use",
+      "target" : ""
+    },
+    {
+      "id" : "machine-use@definition",
+      "source" : "Machine-friendly title",
+      "target" : ""
+    },
+    {
+      "id" : "duplicate-uid",
+      "source" : "Different text for the same object with a different identifier",
+      "target" : ""
+    },
+    {
+      "id" : "duplicate-uid@definition",
+      "source" : "An alternative form of the title in two or more entries, e.g. in multiple medline entries",
+      "target" : ""
+    }]
+  }]
+}

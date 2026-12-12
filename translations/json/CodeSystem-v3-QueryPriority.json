@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-v3-QueryPriority",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "D",
+      "source" : "Deferred",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Query response is deferred.",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "Immediate",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Query response is immediate.",
+      "target" : ""
+    }]
+  }]
+}

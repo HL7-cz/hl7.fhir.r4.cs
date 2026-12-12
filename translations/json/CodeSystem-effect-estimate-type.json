@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-effect-estimate-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "relative-RR",
+      "source" : "relative risk",
+      "target" : ""
+    },
+    {
+      "id" : "relative-RR@definition",
+      "source" : "relative risk (a type of relative effect estimate).",
+      "target" : ""
+    },
+    {
+      "id" : "relative-OR",
+      "source" : "odds ratio",
+      "target" : ""
+    },
+    {
+      "id" : "relative-OR@definition",
+      "source" : "odds ratio (a type of relative effect estimate).",
+      "target" : ""
+    },
+    {
+      "id" : "relative-HR",
+      "source" : "hazard ratio",
+      "target" : ""
+    },
+    {
+      "id" : "relative-HR@definition",
+      "source" : "hazard ratio (a type of relative effect estimate).",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-ARD",
+      "source" : "absolute risk difference",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-ARD@definition",
+      "source" : "absolute risk difference (a type of absolute effect estimate).",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-MeanDiff",
+      "source" : "mean difference",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-MeanDiff@definition",
+      "source" : "mean difference (a type of absolute effect estimate).",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-SMD",
+      "source" : "standardized mean difference",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-SMD@definition",
+      "source" : "standardized mean difference (a type of absolute effect estimate).",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-MedianDiff",
+      "source" : "median difference",
+      "target" : ""
+    },
+    {
+      "id" : "absolute-MedianDiff@definition",
+      "source" : "median difference (a type of absolute effect estimate).",
+      "target" : ""
+    }]
+  }]
+}

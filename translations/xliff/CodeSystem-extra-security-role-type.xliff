@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-extra-security-role-type" original="Resource CodeSystem-extra-security-role-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="authserver">
+        <source>Authorization Server</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="authserver@definition">
+        <source>An entity providing authorization services to enable the electronic sharing of health-related information based on resource owner's preapproved permissions. For example, an UMA Authorization Server[UMA]</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="datacollector">
+        <source>Data Collector</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="datacollector@definition">
+        <source>An entity that collects information over which the data subject may have certain rights under policy or law to control that information's management and distribution by data collectors, including the right to access, retrieve, distribute, or delete that information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="dataprocessor">
+        <source>Data Processor</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="dataprocessor@definition">
+        <source>An entity that processes collected information over which the data subject may have certain rights under policy or law to control that information's management and distribution by data processors, including the right to access, retrieve, distribute, or delete that information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="datasubject">
+        <source>Data Subject</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="datasubject@definition">
+        <source>A person whose personal information is collected or processed, and who may have certain rights under policy or law to control that information's management and distribution by data collectors or processors, including the right to access, retrieve, distribute, or delete that information.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="humanuser">
+        <source>Human User</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-extra-security-role-type" resname="humanuser@definition">
+        <source>The human user that has participated.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

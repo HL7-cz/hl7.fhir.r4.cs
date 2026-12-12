@@ -1,0 +1,381 @@
+
+# null
+#: synonymCode
+msgid "synonymCode"
+msgstr ""
+
+# null
+#: synonymCode@definition
+msgid "Notes a different identifying concept representation (code) which is the same concept and thus considered a synonym. Used in UTG CodeSystem extensions."
+msgstr ""
+
+# null
+#: preferredForLanguage
+msgid "Preferred For Language"
+msgstr ""
+
+# null
+#: preferredForLanguage@definition
+msgid "Denotes a code designation which is preferred for the identified language among more than one for that language. Used in value set designation-use in FHIR."
+msgstr ""
+
+# null
+#: consumer
+msgid "Consumer-friendly"
+msgstr ""
+
+# null
+#: consumer@definition
+msgid "Designation for use in display to non-clinicians and those not in healthcare professions as a more friendly term for coommunication."
+msgstr ""
+
+# null
+#: sponsor
+msgid "sponsor"
+msgstr ""
+
+# null
+#: sponsor@definition
+msgid "Sponsor of the terminology object, as defined in the MIF using legacy tooling, and held in the codeSystem.header.contributor.role element."
+msgstr ""
+
+# null
+#: Publisher
+msgid "Publisher of the terminology object"
+msgstr ""
+
+# null
+#: Publisher@definition
+msgid "Publisher of the terminology object, as defined in the MIF using legacy tooling, and held in the codeSystem.header.contributor.role element. Typically used only where the developer and steward is different than the organization publishing the code system."
+msgstr ""
+
+# null
+#: HL7REALM
+msgid "Context Binding Realm for codes HL7 v3"
+msgstr ""
+
+# null
+#: HL7REALM@definition
+msgid "Abstract root node for the realm codes."
+msgstr ""
+
+# null
+#: UV
+msgid "Universal Realm"
+msgstr ""
+
+# null
+#: UV@definition
+msgid "Universal realm or context, used in every instance"
+msgstr ""
+
+# null
+#: X1
+msgid "Example Realm"
+msgstr ""
+
+# null
+#: X1@definition
+msgid "Example Realm"
+msgstr ""
+
+# null
+#: C1
+msgid "Unclassified Realm"
+msgstr ""
+
+# null
+#: C1@definition
+msgid "Unclassified Realm"
+msgstr ""
+
+# null
+#: R1
+msgid "Representative Realm"
+msgstr ""
+
+# null
+#: R1@definition
+msgid "Representative Realm"
+msgstr ""
+
+# null
+#: US
+msgid "United States of America"
+msgstr ""
+
+# null
+#: US@definition
+msgid "United States of America"
+msgstr ""
+
+# null
+#: UTGLISTUSE
+msgid "UTG List Usage Codes"
+msgstr ""
+
+# null
+#: UTGLISTUSE@definition
+msgid "Abstract root for usage codes in the List resources."
+msgstr ""
+
+# null
+#: UTGCTGManifest
+msgid "UTG Control Manifest"
+msgstr ""
+
+# null
+#: UTGCTGManifest@definition
+msgid "Identifies LIst resouce used as a Manifest for control of publishing and releases in UTG."
+msgstr ""
+
+# null
+#: UTGRELManifest
+msgid "UTG Release Instance Manifest"
+msgstr ""
+
+# null
+#: UTGRELManifest@definition
+msgid "Identifies List resourrce instance used as a Manifest of a release of the HL7 Vocabulary through UTG."
+msgstr ""
+
+# null
+#: MIF
+msgid "-- no content: do not translate #1 --"
+msgstr ""
+
+# null
+#: MIF@definition
+msgid "Frouper code for MIF-related terminology"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipKind
+msgid "-- no content: do not translate #2 --"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipKind@definition
+msgid "Grouper code for MIF SupportedConceptRelationship.relationshipKind codes"
+msgstr ""
+
+# null
+#: Specializes
+msgid "-- no content: do not translate #3 --"
+msgstr ""
+
+# null
+#: Specializes@definition
+msgid "The child code is a more narrow version of concept represented by the parent code.  I.e. Every child concept is also a valid parent concept.  Used to allow determination of subsumption.  Must be transitive, irreflexive, antisymetric."
+msgstr ""
+
+# null
+#: ComponentOf
+msgid "-- no content: do not translate #4 --"
+msgstr ""
+
+# null
+#: ComponentOf@definition
+msgid "The child code is a part of the concept represented by the parent code.  Used to determine allowed nesting, for example of address components.  Must be transitive, irreflexive, antisymetric."
+msgstr ""
+
+# null
+#: GroupedBy
+msgid "-- no content: do not translate #5 --"
+msgstr ""
+
+# null
+#: GroupedBy@definition
+msgid "The child code is a part of a grouping represented by the parent code.  Used to determine navigational hierarchy not based on a specializes or component relationship.  E.g. ICD9 hierarchy.  Is transitive, irreflexive and antisymetric"
+msgstr ""
+
+# null
+#: LessThan
+msgid "-- no content: do not translate #6 --"
+msgstr ""
+
+# null
+#: LessThan@definition
+msgid "For coded ordeinal code systems, indicates that the specified code is considered less than the related code.  Used to determine relationships for coded ordinals.  Must be transitive, irreflexive, antisymetric."
+msgstr ""
+
+# null
+#: DefinitionallyQualifies
+msgid "-- no content: do not translate #7 --"
+msgstr ""
+
+# null
+#: DefinitionallyQualifies@definition
+msgid "Identifies a code that can act as a qualifier for the referenced code, both as part of concept definition within the code system and as part of run-time concept definition to determine concepts allowed for use as qualifiers for a concept within a CD datatype.  Must be non-transitive, irreflexive."
+msgstr ""
+
+# null
+#: NonDefinitionallyQualifies
+msgid "-- no content: do not translate #8 --"
+msgstr ""
+
+# null
+#: NonDefinitionallyQualifies@definition
+msgid "Same as definitionally qualifies, but restricted to only being used at run-time.  Must be non-transitive, irreflexive."
+msgstr ""
+
+# null
+#: Generalizes
+msgid "-- no content: do not translate #9 --"
+msgstr ""
+
+# null
+#: Generalizes@definition
+msgid "Inverse of Specializes.  Only included as a derived relationship"
+msgstr ""
+
+# null
+#: Component
+msgid "-- no content: do not translate #10 --"
+msgstr ""
+
+# null
+#: Component@definition
+msgid "Inverse of ComponentOf.  Only included as a derived relationship"
+msgstr ""
+
+# null
+#: InGroup
+msgid "-- no content: do not translate #11 --"
+msgstr ""
+
+# null
+#: InGroup@definition
+msgid "Inverse of GroupedBy.  Only included as a derived relationship"
+msgstr ""
+
+# null
+#: GreaterThan
+msgid "-- no content: do not translate #12 --"
+msgstr ""
+
+# null
+#: GreaterThan@definition
+msgid "Inverse of LessThan.  Only included as a derived relationship"
+msgstr ""
+
+# null
+#: DefinitionallyQualifiedBy
+msgid "-- no content: do not translate #13 --"
+msgstr ""
+
+# null
+#: DefinitionallyQualifiedBy@definition
+msgid "Inverse of DefinitionallyQualifies.  Only included as a derived relationship"
+msgstr ""
+
+# null
+#: NonDefinitionallyQualifiedBy
+msgid "-- no content: do not translate #14 --"
+msgstr ""
+
+# null
+#: NonDefinitionallyQualifiedBy@definition
+msgid "Inverse of NonDefinitionallyQualifies.  Only included as a derived relationship"
+msgstr ""
+
+# null
+#: Other
+msgid "-- no content: do not translate #15 --"
+msgstr ""
+
+# null
+#: Other@definition
+msgid "The child code has a relationship with the parent that does not follow one of the pre-defined stereotypical patterns.  Any application behavior based on the relationship must be custom-coded.  Transitivity, Reflexivity and Symmetry must be asserted"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipReflexivity
+msgid "-- no content: do not translate #16 --"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipReflexivity@definition
+msgid "Grouper code for MIF SupportedConceptRelationship.reflexivity codes"
+msgstr ""
+
+# null
+#: reflexive
+msgid "-- no content: do not translate #17 --"
+msgstr ""
+
+# null
+#: reflexive@definition
+msgid "Relationship always holds from a code to itself"
+msgstr ""
+
+# null
+#: irreflexive
+msgid "-- no content: do not translate #18 --"
+msgstr ""
+
+# null
+#: irreflexive@definition
+msgid "Relationship never holds from a code to itself"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipSymmetry
+msgid "-- no content: do not translate #19 --"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipSymmetry@definition
+msgid "Grouper code for MIF SupportedConceptRelationship.symmetry codes"
+msgstr ""
+
+# null
+#: symmetric
+msgid "-- no content: do not translate #20 --"
+msgstr ""
+
+# null
+#: symmetric@definition
+msgid "Relationship always holds from target to source if it holds from source to target"
+msgstr ""
+
+# null
+#: antisymmetric
+msgid "-- no content: do not translate #21 --"
+msgstr ""
+
+# null
+#: antisymmetric@definition
+msgid "Relationship never holds from target to source if it holds from source to target"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipTransitivity
+msgid "-- no content: do not translate #22 --"
+msgstr ""
+
+# null
+#: MIF-ConceptRelationshipTransitivity@definition
+msgid "Grouper code for MIF SupportedConceptRelationship.transitivity codes"
+msgstr ""
+
+# null
+#: transitive
+msgid "-- no content: do not translate #23 --"
+msgstr ""
+
+# null
+#: transitive@definition
+msgid "If a relationship exists from A to B and B to C, it always holds from A to C as well"
+msgstr ""
+
+# null
+#: antitransitive
+msgid "-- no content: do not translate #24 --"
+msgstr ""
+
+# null
+#: antitransitive@definition
+msgid "If a relationship exists from A to B and B to C, it never holds from A to C as well"
+msgstr ""
+

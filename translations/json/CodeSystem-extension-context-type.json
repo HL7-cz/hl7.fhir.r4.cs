@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-extension-context-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "fhirpath",
+      "source" : "FHIRPath",
+      "target" : ""
+    },
+    {
+      "id" : "fhirpath@definition",
+      "source" : "The context is all elements that match the FHIRPath query found in the expression.",
+      "target" : ""
+    },
+    {
+      "id" : "element",
+      "source" : "Element ID",
+      "target" : ""
+    },
+    {
+      "id" : "element@definition",
+      "source" : "The context is any element that has an ElementDefinition.id that matches that found in the expression. This includes ElementDefinition Ids that have slicing identifiers. The full path for the element is [url]#[elementid]. If there is no #, the Element id is one defined in the base specification.",
+      "target" : ""
+    },
+    {
+      "id" : "extension",
+      "source" : "Extension URL",
+      "target" : ""
+    },
+    {
+      "id" : "extension@definition",
+      "source" : "The context is a particular extension from a particular StructureDefinition, and the expression is just a uri that identifies the extension.",
+      "target" : ""
+    }]
+  }]
+}

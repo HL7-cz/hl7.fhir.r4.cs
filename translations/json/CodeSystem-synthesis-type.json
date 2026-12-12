@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-synthesis-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "std-MA",
+      "source" : "summary data meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "std-MA@definition",
+      "source" : "A meta-analysis of the summary data of estimates from individual studies or data sets.",
+      "target" : ""
+    },
+    {
+      "id" : "IPD-MA",
+      "source" : "individual patient data meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "IPD-MA@definition",
+      "source" : "A meta-analysis of the individual participant data from individual studies or data sets.",
+      "target" : ""
+    },
+    {
+      "id" : "indirect-NMA",
+      "source" : "indirect network meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "indirect-NMA@definition",
+      "source" : "An indirect meta-analysis derived from 2 or more direct comparisons in a network meta-analysis.",
+      "target" : ""
+    },
+    {
+      "id" : "combined-NMA",
+      "source" : "combined direct plus indirect network meta-analysis",
+      "target" : ""
+    },
+    {
+      "id" : "combined-NMA@definition",
+      "source" : "An composite meta-analysis derived from direct comparisons and indirect comparisons in a network meta-analysis.",
+      "target" : ""
+    },
+    {
+      "id" : "range",
+      "source" : "range of results",
+      "target" : ""
+    },
+    {
+      "id" : "range@definition",
+      "source" : "A range of results across a body of evidence.",
+      "target" : ""
+    },
+    {
+      "id" : "classification",
+      "source" : "classifcation of results",
+      "target" : ""
+    },
+    {
+      "id" : "classification@definition",
+      "source" : "An approach describing a body of evidence by categorically classifying individual studies (eg 3 studies showed beneft and 2 studied found no effect).",
+      "target" : ""
+    },
+    {
+      "id" : "NotApplicable",
+      "source" : "not applicable",
+      "target" : null
+    },
+    {
+      "id" : "NotApplicable@definition",
+      "source" : "Not applicable because the evidence is not from a synthesis but from a single study. Used fo explicitly state that it's not a synthesis.",
+      "target" : null
+    },
+    {
+      "id" : "pooled",
+      "source" : "pooled rates",
+      "target" : null
+    },
+    {
+      "id" : "pooled@definition",
+      "source" : "An unweighted average.",
+      "target" : null
+    }]
+  }]
+}

@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: _ContextControlAdditive
+msgctxt "_ContextControlAdditive"
+msgid "ContextControlAdditive"
+msgstr ""
+
+#: _ContextControlAdditive@definition
+msgctxt "_ContextControlAdditive@definition"
+msgid "The association adds to the existing context associated with the Act.  Both this association and any associations propagated from ancestor Acts are interpreted as being related to this Act."
+msgstr ""
+
+#: AN
+msgctxt "AN"
+msgid "additive, non-propagating"
+msgstr ""
+
+#: AN@definition
+msgctxt "AN@definition"
+msgid "The association adds to the existing context associated with the Act, but will not propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Additive, Non-Propagating\" it means that the author will be added to the set of author participations that have propagated from ancestor Acts for the purpose of this Act. However only the previously propagated authors will propagate to any child Acts that allow context to be propagated."
+msgstr ""
+
+#: AP
+msgctxt "AP"
+msgid "additive, propagating"
+msgstr ""
+
+#: AP@definition
+msgctxt "AP@definition"
+msgid "The association adds to the existing context associated with the Act, and will propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Additive, Propagating\" it means that the author will be added to the set of author participations that have propagated from ancestor Acts, and will itself propagate with the other authors to any child Acts that allow context to be propagated."
+msgstr ""
+
+#: _ContextControlNonPropagating
+msgctxt "_ContextControlNonPropagating"
+msgid "ContextControlNonPropagating"
+msgstr ""
+
+#: _ContextControlNonPropagating@definition
+msgctxt "_ContextControlNonPropagating@definition"
+msgid "The association applies only to the current Act and will not propagate to any child Acts that are related via a conducting ActRelationship (refer to contextConductionInd)."
+msgstr ""
+
+#: ON
+msgctxt "ON"
+msgid "overriding, non-propagating"
+msgstr ""
+
+#: ON@definition
+msgctxt "ON@definition"
+msgid "The association is added to the existing context associated with the Act, but overrides an association with the same typeCode. However, this overriding association will not propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Overriding, Non-Propagating\" it means that the author will replace the set of author participations that have propagated from ancestor Acts. Furthermore, no author participations whatsoever will propagate to any child Acts that allow context to be propagated."
+msgstr ""
+
+#: _ContextControlOverriding
+msgctxt "_ContextControlOverriding"
+msgid "ContextControlOverriding"
+msgstr ""
+
+#: _ContextControlOverriding@definition
+msgctxt "_ContextControlOverriding@definition"
+msgid "The association adds to the existing context associated with the Act, but replaces associations propagated from ancestor Acts whose typeCodes are the same or more specific."
+msgstr ""
+
+#: OP
+msgctxt "OP"
+msgid "overriding, propagating"
+msgstr ""
+
+#: OP@definition
+msgctxt "OP@definition"
+msgid "The association is added to the existing context associated with the Act, but overrides an association with the same typeCode. This overriding association will propagate to any descendant Acts reached by conducting ActRelationships (see contextControlCode). Examples: If an 'Author' Participation were marked as \"Overriding, Propagating\" it means that the author will replace the set of author participations that have propagated from ancestor Acts, and will itself be the only author to propagate to any child Acts that allow context to be propagated."
+msgstr ""
+
+#: _ContextControlPropagating
+msgctxt "_ContextControlPropagating"
+msgid "ContextControlPropagating"
+msgstr ""
+
+#: _ContextControlPropagating@definition
+msgctxt "_ContextControlPropagating@definition"
+msgid "The association propagates to any child Acts that are related via a conducting ActRelationship (refer to contextConductionInd)."
+msgstr ""

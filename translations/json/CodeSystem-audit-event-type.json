@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-audit-event-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "rest",
+      "source" : "RESTful Operation",
+      "target" : ""
+    },
+    {
+      "id" : "rest@definition",
+      "source" : "Audit Event: Execution of a RESTful operation as defined by FHIR.",
+      "target" : ""
+    },
+    {
+      "id" : "hl7-v2",
+      "source" : "HL7 v2 Operation",
+      "target" : null
+    },
+    {
+      "id" : "hl7-v2@definition",
+      "source" : "Audit Event: Execution of an HL7 v2 operation.",
+      "target" : null
+    },
+    {
+      "id" : "hl7-v3",
+      "source" : "HL7 v3 Operation",
+      "target" : null
+    },
+    {
+      "id" : "hl7-v3@definition",
+      "source" : "Audit Event: Execution of an HL7 v3 operation as defined by FHIR.",
+      "target" : null
+    },
+    {
+      "id" : "document",
+      "source" : "A Document Operation",
+      "target" : null
+    },
+    {
+      "id" : "document@definition",
+      "source" : "Audit Event: Execution of an operation on a Document (e.g. XDS, CDA, etc).",
+      "target" : null
+    },
+    {
+      "id" : "object",
+      "source" : "An Operation on other Objects",
+      "target" : null
+    },
+    {
+      "id" : "object@definition",
+      "source" : "Audit Event: Execution of an operation on an Object. For use when a more specific event type is not available.",
+      "target" : null
+    }]
+  }]
+}

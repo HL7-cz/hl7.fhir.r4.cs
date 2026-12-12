@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-operation-kind",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "operation",
+      "source" : "Operation",
+      "target" : ""
+    },
+    {
+      "id" : "operation@definition",
+      "source" : "This operation is invoked as an operation.",
+      "target" : ""
+    },
+    {
+      "id" : "query",
+      "source" : "Query",
+      "target" : ""
+    },
+    {
+      "id" : "query@definition",
+      "source" : "This operation is a named query, invoked using the search mechanism.",
+      "target" : ""
+    }]
+  }]
+}

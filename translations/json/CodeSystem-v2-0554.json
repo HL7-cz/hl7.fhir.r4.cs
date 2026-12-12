@@ -1,0 +1,42 @@
+{
+  "id" : "CodeSystem-v2-0554",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "LATE",
+      "source" : "Late Invoice",
+      "target" : ""
+    },
+    {
+      "id" : "LATE@definition",
+      "source" : "Late Invoice",
+      "target" : null
+    },
+    {
+      "id" : "NORM",
+      "source" : "Normal submission",
+      "target" : ""
+    },
+    {
+      "id" : "NORM@definition",
+      "source" : "Normal submission",
+      "target" : null
+    },
+    {
+      "id" : "SUB",
+      "source" : "Subscriber coverage problem",
+      "target" : ""
+    },
+    {
+      "id" : "SUB@definition",
+      "source" : "Subscriber coverage problem",
+      "target" : null
+    },
+    {
+      "id" : "!!LATE@codesystem-concept-comments",
+      "source" : "Over the Payer's published time limit for this invoice",
+      "target" : ""
+    }]
+  }]
+}

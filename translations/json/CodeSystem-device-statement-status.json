@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-device-statement-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The device is still being used.",
+      "target" : ""
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : ""
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The device is no longer being used.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The statement was recorded incorrectly.",
+      "target" : ""
+    },
+    {
+      "id" : "intended",
+      "source" : "Intended",
+      "target" : ""
+    },
+    {
+      "id" : "intended@definition",
+      "source" : "The device may be used at some time in the future.",
+      "target" : ""
+    },
+    {
+      "id" : "stopped",
+      "source" : "Stopped",
+      "target" : ""
+    },
+    {
+      "id" : "stopped@definition",
+      "source" : "Actions implied by the statement have been permanently halted, before all of them occurred.",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold",
+      "source" : "On Hold",
+      "target" : ""
+    },
+    {
+      "id" : "on-hold@definition",
+      "source" : "Actions implied by the statement have been temporarily halted, but are expected to continue later. May also be called \"suspended\".",
+      "target" : ""
+    }]
+  }]
+}

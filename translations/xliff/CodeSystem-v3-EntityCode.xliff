@@ -1,0 +1,1334 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-EntityCode" original="Resource CodeSystem-v3-EntityCode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MaterialEntityAdditive">
+        <source>_MaterialEntityAdditive</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MaterialEntityClassType">
+        <source>MaterialEntityClassType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MaterialEntityClassType@definition">
+        <source>Types of Material for EntityClass &quot;MAT&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_NonDrugAgentEntity">
+        <source>NonDrugAgentEntity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_NonDrugAgentEntity@definition">
+        <source>Indicates types of allergy and intolerance agents which are non-drugs. (E.g. foods, latex, etc.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_OrganizationEntityType">
+        <source>OrganizationEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_OrganizationEntityType@definition">
+        <source>Further classifies entities of classCode ORG.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_PlaceEntityType">
+        <source>PlaceEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_PlaceEntityType@definition">
+        <source>Types of places for EntityClass &quot;PLC&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ResourceGroupEntityType">
+        <source>ResourceGroupEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ResourceGroupEntityType@definition">
+        <source>Codes to characterize a Resource Group using categories that typify its membership and/or function
+
+.
+
+*Example:* PractitionerGroup</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_NonPersonLivingSubjectEntityType">
+        <source>NonPersonLivingSubjectEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_NonPersonLivingSubjectEntityType@definition">
+        <source>**Description:**Types of NonPersonLivingSubjects for the EntityClass 'NLIV'</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="LINE">
+        <source>Line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="LINE@definition">
+        <source>A hollow tube used to administer a substance into a vein, artery or body cavity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_InjectionMedicalDevice">
+        <source>InjectionMedicalDevice</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_InjectionMedicalDevice@definition">
+        <source>A device intended to administer liquid into a subject via a</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="APLCTR">
+        <source>Applicator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="APLCTR@definition">
+        <source>A device used to apply a liquid or powder to a surface.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="INH">
+        <source>Inhaler</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="INH@definition">
+        <source>A small device used for inhaling medicine in the form of a vapour or gas in order to ease a respiratory condition such as asthma or to relieve nasal congestion.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PMP">
+        <source>Pump</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PMP@definition">
+        <source>A device that is used to raise, compress, or transfer liquids or gases and is operated by a piston or similar mechanism.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ActiveIngredientDrugEntityType">
+        <source>ActiveIngredientDrugEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ActiveIngredientDrugEntityType@definition">
+        <source>Any substance which, when combined with other ingredients, delivers all or part of the therapeutic benefit associated with a medication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ManufacturedDrug">
+        <source>ManufacturedDrug</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ManufacturedDrug@definition">
+        <source>Identifies a drug or the use of a drug as produced by a specific manufacturer</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PKG">
+        <source>Package</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PKG@definition">
+        <source>A material intended to hold other materials for purposes of storage or transportation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ClinicalDrug">
+        <source>ClinicalDrug</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ClinicalDrug@definition">
+        <source>Any substance or mixture of substances manufactured, sold or represented for use in: (a) the diagnosis, treatment, mitigation or prevention of a disease, disorder, abnormal physical state, or its symptoms, in human beings or animals; (b) restoring, correcting or modifying organic functions in human beings or animals.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="AMP">
+        <source>Ampule</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="AMP@definition">
+        <source>A small sealed glass container that holds a measured amount of a medicinal substance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="MINIM">
+        <source>Minim</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="MINIM@definition">
+        <source>Individually dosed ophthalmic solution. One time eye dropper dispenser.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NEBAMP">
+        <source>Nebuamp</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NEBAMP@definition">
+        <source>Individually dosed inhalation solution.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="OVUL">
+        <source>Ovule</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="OVUL@definition">
+        <source>A container either glass or plastic and a narrow neck, for storing liquid.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="AINJ">
+        <source>AutoInjector</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="AINJ@definition">
+        <source>Automatically injects medication.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PEN">
+        <source>Pen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PEN@definition">
+        <source>A device which can contain a cartridge for injection purposes. Eg. Insulin pen.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SYR">
+        <source>Syringe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SYR@definition">
+        <source>A barrel with a plunger.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ContainerEntityType">
+        <source>ContainerEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ContainerEntityType@definition">
+        <source>Material intended to hold another material for purpose of storage or transport.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MedicalDevice">
+        <source>MedicalDevice</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MedicalDevice@definition">
+        <source>A device with direct or indirect therapeutic purpose. Values for EntityCode when EntityClass = &quot;DEV&quot;</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_SpecimenAdditiveEntity">
+        <source>SpecimenAdditiveEntity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_SpecimenAdditiveEntity@definition">
+        <source>Set of codes related to specimen additives</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BLDPRD">
+        <source>Blood Product</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BLDPRD@definition">
+        <source>A manufactured product that is produced from the raw blood oi a donor with the intention of using it in a recipient transfusion.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="VCCNE">
+        <source>Vaccine</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="VCCNE@definition">
+        <source>A Type of medicine that creates an immune protection without the recipient experiencing the disease.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_DeviceGenericType">
+        <source>Device Generic Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_DeviceGenericType@definition">
+        <source>Includes the set of codes used to identify a device that may be referred to in an ICSR report. Example code set reference is the FDA Center for Devices and Radiological Health product code list.
+
+Example product codes include: FOZ = Catheter, Intravascular, Therapeutic, short-term less than 30 days, MOP = Rotator, Prosthetic Heart Valve.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_DrugEntity">
+        <source>DrugEntity</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_DrugEntity@definition">
+        <source>A substance whose therapeutic effect is produced by chemical action within the body.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ExposureAgentEntityType">
+        <source>ExposureAgentEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_ExposureAgentEntityType@definition">
+        <source>Indicates the material to which the patient was exposed which is believed to be related to the adverse reaction</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_x_BillableProduct">
+        <source>x_BillableProduct</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_x_BillableProduct@definition">
+        <source>**Description:**The billable codes selected for Clinical Product Invoices. Steward is Financial Management.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_AccessMedicalDevice">
+        <source>AccessMedicalDevice</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_AccessMedicalDevice@definition">
+        <source>A device used to allow access to a part of a body</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_AdministrationMedicalDevice">
+        <source>AdministrationMedicalDevice</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_AdministrationMedicalDevice@definition">
+        <source>A device intended to administer a substance to a subject</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOT">
+        <source>Bottle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOT@definition">
+        <source>A container, typically rounded, either glass or plastic with a narrow neck and capable of storing liquid.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOX">
+        <source>Box</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOX@definition">
+        <source>A 6-sided container commonly made from paper or cardboard used for solid forms.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CAN">
+        <source>Can</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CAN@definition">
+        <source>A metal container in which a material is hermetically sealed to enable storage over long periods.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CART">
+        <source>Cartridge</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CART@definition">
+        <source>A sealed container of liquid or powder intended to be loaded into a device.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CNSTR">
+        <source>Canister</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CNSTR@definition">
+        <source>A pressurized metal container holding a substance released as a spray or aerosol.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="JAR">
+        <source>Jar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="JAR@definition">
+        <source>A container of glass, earthenware, plastic, etc. Top of the container has a diameter of similar size to the diameter of the container as a whole</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="JUG">
+        <source>Jug</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="JUG@definition">
+        <source>A deep vessel for holding liquids, with a handle and often with a spout or lip shape for pouring.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TIN">
+        <source>Tin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TIN@definition">
+        <source>A lidded container made of thin sheet metal.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TUB">
+        <source>Tub</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TUB@definition">
+        <source>An open flat bottomed round container.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TUBE">
+        <source>Tube</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TUBE@definition">
+        <source>A long hollow rigid or flexible cylinder. Material is extruded by squeezing the container.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="VIAL">
+        <source>Vial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="VIAL@definition">
+        <source>A small cylindrical glass for holding liquid medicines.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA01">
+        <source>egg</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA02">
+        <source>fish</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA03">
+        <source>lactose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA04">
+        <source>peanut</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA05">
+        <source>soy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA06">
+        <source>sulfites</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA07">
+        <source>wheat or gluten</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA08">
+        <source>isocyanates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA09">
+        <source>solvents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA10">
+        <source>oils</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA11">
+        <source>venoms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA12">
+        <source>latex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA13">
+        <source>shellfish</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA14">
+        <source>strawberries</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA15">
+        <source>tomatoes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA16">
+        <source>dust</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NDA17">
+        <source>dust mites</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BAG">
+        <source>Bag</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BAG@definition">
+        <source>A pouched or pendulous container.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PACKT">
+        <source>Packet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PACKT@definition">
+        <source>A paper</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PCH">
+        <source>Pouch</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PCH@definition">
+        <source>A small bag or container made of a soft material.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SACH">
+        <source>Sachet</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SACH@definition">
+        <source>A small bag or packet containing a small portion of a substance.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HHOLD">
+        <source>household</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HHOLD@definition">
+        <source>The group of persons who occupy a single housing unit.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NAT">
+        <source>NationEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NAT@definition">
+        <source>Codes identifying nation states. Allows for finer grained specification of Entity with classcode &lt;= NAT
+
+*Example:*ISO3166 country codes.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="RELIG">
+        <source>religious institution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="RELIG@definition">
+        <source>An organization that provides religious rites of worship.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_IndividualCaseSafetyReportSenderType">
+        <source>Individual Case Safety Report Sender Type</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_IndividualCaseSafetyReportSenderType@definition">
+        <source>A code that is used to indicate the type of organization which is originating and sending the ICSR. The current code example reference is from the International Conference on Harmonisation (ICH) Expert Workgroup guideline on Clinical Safety Data Management: Data Elements for Transmission of Individual Case Safety Reports.
+
+Example concepts are: Pharmaceutical Company, Regulatory Authority, Health Professional, Regional Pharmacovigilence Center, World Health Organization Collaborating Center for International Drug Monitoring.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BED">
+        <source>Bed Location</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BED@definition">
+        <source>The location of a bed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BLDG">
+        <source>Building Location</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BLDG@definition">
+        <source>The location of a building</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FLOOR">
+        <source>Floor Location</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FLOOR@definition">
+        <source>The location of a floor of a building</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ROOM">
+        <source>Room Location</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ROOM@definition">
+        <source>The location of a room</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="WING">
+        <source>Wing Location</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="WING@definition">
+        <source>The location of a wing of a building (e.g. East Wing). The same room number for the same floor number can be distinguished by wing number in some situations</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PRAC">
+        <source>PractitionerGroup</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_IndividualPackageEntityType">
+        <source>IndividualPackageEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_IndividualPackageEntityType@definition">
+        <source>Container intended to contain sufficient material for only one use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MultiUseContainerEntityType">
+        <source>MultiUseContainerEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_MultiUseContainerEntityType@definition">
+        <source>A container intended to contain sufficient material for more than one use. (I.e. Material is intended to be removed from the container at more than one discrete time period.)</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BLSTRPK">
+        <source>Blister Pack</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BLSTRPK@definition">
+        <source>A bubblepack. Medications sealed individually, separated into doses.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ACDA">
+        <source>ACD Solution A</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ACDA@definition">
+        <source>ACD Solution A of trisodium citrate, 22.0g/L; citric acid, 8.0 g/L; and dextrose 24.5 g/L. Used in Blood banking and histocompatibilty testing</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ACDB">
+        <source>ACD Solution B</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ACDB@definition">
+        <source>ACD Solution B of trisodium citrate, 13.2g/L; citric acid, 4.8 g/L; and dextrose 14.7 g/L. Used in Blood banking and histocompatibilty testing.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ACET">
+        <source>Acetic Acid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ACET@definition">
+        <source>50% V/V acetic acid in water. Used as a urine preservative</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="AMIES">
+        <source>Amies transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="AMIES@definition">
+        <source>Sodium Chloride 3.0g, Potassium Chloride 0.2g, Calcium Chloride 0.1g, Magnesium Chloride 0.1g, Monopotassium Phosphate 0.2g, Disodium Phosphate 1.15g, Sodium Thiogly collate 1.0g, Distilled Water 1 liter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BACTM">
+        <source>Bacterial Transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BACTM@definition">
+        <source>Any medium used to maintain bacterial viability (e.g. Stuart's, Cary-Blair, Amies)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BF10">
+        <source>Buffered 10% formalin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BF10@definition">
+        <source>Formaldehyde 4% w/v; methyl alcohol 1% w/v; phosphate buffering salts. Tissue preservative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOR">
+        <source>Boric Acid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOR@definition">
+        <source>Powdered boric acid (usually 10 g) added to 24-hour urine collections as a preservative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOUIN">
+        <source>Bouin's solution</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOUIN@definition">
+        <source>Picric acid, saturated aqueous solution (750.0 ml), 37-40% formalin (250.0 ml), glacial acetic acid (50.0 ml). Tissue preservative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BSKM">
+        <source>Buffered skim milk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BSKM@definition">
+        <source>50% skim milk in 0.01 M phosphate-buffered saline. Maintain virus viability</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="C32">
+        <source>3.2% Citrate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="C32@definition">
+        <source>A 3.2% solution of Sodium Citrate in water. Used as a blood preservative</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="C38">
+        <source>3.8% Citrate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="C38@definition">
+        <source>A 3.8% solution of Sodium Citrate in water. Used as a blood preservative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CARS">
+        <source>Carson's Modified 10% formalin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CARS@definition">
+        <source>A modification of buffered 10% formalin used as a general tissue preservative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CARY">
+        <source>Cary Blair Medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CARY@definition">
+        <source>Sodium Thioglycollate 1.5 g, Disodium Hydrogen Phosphate 1.1 g, Sodium Chloride 5.0 g, Calcium Chloride 0.09 g, Agar 5.0 g, per Liter of Water</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CHLTM">
+        <source>Chlamydia transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CHLTM@definition">
+        <source>Any of a number of non-nutritive buffered media used to maintain Chlamydia viability during transportation to the laboratory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CTAD">
+        <source>CTAD</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CTAD@definition">
+        <source>Buffered tri-sodium citrate solution with theophylline, adenosine and dipyridamole</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="EDTK15">
+        <source>Potassium/K EDTA 15%</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="EDTK15@definition">
+        <source>Potassium EDTA 15% solution in water</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="EDTK75">
+        <source>Potassium/K EDTA 7.5%</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="EDTK75@definition">
+        <source>Potassium EDTA 7.5% solution in water</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="EDTN">
+        <source>Sodium/Na EDTA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="EDTN@definition">
+        <source>Sodium fluoride and Disodium EDTA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ENT">
+        <source>Enteric bacteria transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="ENT@definition">
+        <source>Any of a number of non-nutritive buffered media used to maintain enteric bacterial viability during transportation to the laboratory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="F10">
+        <source>10% Formalin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="F10@definition">
+        <source>A 10% v/v solution in water of formalin( a 37% solution of formaldehyde and water). Used for tissue preservation.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FDP">
+        <source>Thrombin NIH; soybean trypsin inhibitor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FDP@definition">
+        <source>Thrombin plus soybean trypsin inhibitor. For use in identifying fibrn degredation products.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FL10">
+        <source>Sodium Fluoride, 10mg</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FL10@definition">
+        <source>Sodium fluoride, 10mg added as a urine preservative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FL100">
+        <source>Sodium Fluoride, 100mg</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="FL100@definition">
+        <source>Sodium fluoride, 100mg added as a urine preservative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HCL6">
+        <source>6N HCL</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HCL6@definition">
+        <source>A solution of HCl containing 6moles of hydrogen ion/L. Used as a Urine Preservative.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HEPA">
+        <source>Ammonium heparin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HEPA@definition">
+        <source>Ammonium heparin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HEPL">
+        <source>Lithium/Li Heparin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HEPL@definition">
+        <source>Lithium heparin salt</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HEPN">
+        <source>Sodium/Na Heparin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HEPN@definition">
+        <source>Sodium heparin salt</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HNO3">
+        <source>Nitric Acid</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="HNO3@definition">
+        <source>6N Nitric acid used to preserve urine for heavy metal analysis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="JKM">
+        <source>Jones Kendrick Medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="JKM@definition">
+        <source>A transport medium formulated to maintain Bordetella pertussis viability.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="KARN">
+        <source>Karnovsky's fixative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="KARN@definition">
+        <source>5% Glutaraldehyde, 4% Formaldehyde in 0.08M buffer. Tissue preservation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="KOX">
+        <source>Potassium Oxalate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="KOX@definition">
+        <source>Potassium oxalate and sodium fluoride in a 1.25:1 ratio</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="LIA">
+        <source>Lithium iodoacetate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="LIA@definition">
+        <source>Iodoacetate lithium salt</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="M4">
+        <source>M4</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="M4@definition">
+        <source>Modified Hank's balanced salt solution supplemented with bovine serum albumin, gelatin, sucrose and glutamic acid. It is buffered to pH 7.3+ or - 0.2 with HEPES buffer. Phenol red is used to indicate pH. Vancomycin, Amphotericin B and Colistin are used to</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="M4RT">
+        <source>M4-RT</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="M4RT@definition">
+        <source>Modified Hank's balanced salt solution supplemented with bovine serum albumin, gelatin, sucrose and glutamic acid. It is buffered to pH 7.3+ or - 0.2 with Hepes buffer. Phenol red is used to indicate pH. Gentamicin and amphotericin B are used to inhibit c</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="M5">
+        <source>M5</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="M5@definition">
+        <source>Modified Hank's balanced salt solution supplemented with protein stabilizers, sucrose and glutamic acid. It is buffered to pH 7.3+ or - 0.2 with Hepes buffer. Phenol red is used to indicate pH. Vancomycin, Amphotericin B and Colistin are used to inhibit c</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="MICHTM">
+        <source>Michel's transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="MICHTM@definition">
+        <source>1M potassium citrate, pH 7.0 2.5 ml, 0.1M magnesium sulfate 5.0 ml, 0.1M N-ethyl malemide 5.0 ml, dH2O 87.5 ml, ammonium sulfate 55gm. Preserve antigens for Immunofluorescence procedures</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="MMDTM">
+        <source>MMD transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="MMDTM@definition">
+        <source>A buffered medium with ammonium sulfate added to preserve antigens for Immunofluorescence procedures</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NAF">
+        <source>Sodium Fluoride</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NAF@definition">
+        <source>Sodium fluoride</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NONE">
+        <source>None</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="NONE@definition">
+        <source>No additive. Specifically identifes the specimen as having no additives.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PAGE">
+        <source>Page's Saline</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PAGE@definition">
+        <source>0.12 g NaCl, 0.004 g MgSO, 0.004 g, CaCl, 0.142 g Na2HPO4 and 0.136 g KH2PO4 per liter of distilled water. Maintain Acanthaoemba viability.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PHENOL">
+        <source>Phenol</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PHENOL@definition">
+        <source>Phenol. Urine preservative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PVA">
+        <source>Polyvinylalcohol</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="PVA@definition">
+        <source>Polyvinyl alcohol</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="RLM">
+        <source>Reagan Lowe Medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="RLM@definition">
+        <source>A transport medium formulated to maintain Bordetella pertussis viability.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SILICA">
+        <source>Siliceous earth</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SILICA@definition">
+        <source>Diatomaceous earth. For glucose determination blood samples</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SPS">
+        <source>Sodium polyanethol sulfonate 0.35% in 0.85% sodium chloride</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SPS@definition">
+        <source>Sodium polyanethol sulfonate in saline. Anticomplementary and antiphagocytic properties. Used in blood culture collection.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SST">
+        <source>Serum Separator Tube</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SST@definition">
+        <source>Polymer separator gel with clot activator</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="STUTM">
+        <source>Stuart transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="STUTM@definition">
+        <source>Sodium Glycerophosphate 10.0g, Calcium Chloride 0.1g, Mercaptoacetic Acid 1.0ml, Distilled Water 1 liter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="THROM">
+        <source>Thrombin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="THROM@definition">
+        <source>Thrombin. Accelerates clotting.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="THYMOL">
+        <source>Thymol</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="THYMOL@definition">
+        <source>2-Isopropyl-5-methyl phenol. A preservative for 24 Hr Urine samples</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="THYO">
+        <source>Thyoglycolate broth</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="THYO@definition">
+        <source>A nutritive medium with a reducing agent (sodium thioglycolate) which, due to a chemical reaction, removes oxygen from the broth.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TOLU">
+        <source>Toluene</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TOLU@definition">
+        <source>Also known as Methylbenzene; Toluol; Phenylmethane. A preservative for 24 Hr Urine samples</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="URETM">
+        <source>Ureaplasma transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="URETM@definition">
+        <source>A buffered salt solution with antifungal agents added for the collection and transport of Ureaplasma specimens.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="VIRTM">
+        <source>Viral Transport medium</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="VIRTM@definition">
+        <source>Sucrose 74.6g, Potassium hydrogenphosphate 0.52g, L-glutamic acid 0.72g, Bovine serum albumin 5.0g, Gentamicin 50mg, Potassium dihydrogenphosphate 1.25g, L-15 medium 9.9L, Water to 10L. Maintain Virus viability.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="WEST">
+        <source>Buffered Citrate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="WEST@definition">
+        <source>3.8% Citrate buffered to a pH of 5.5 for Westergren Sedimentation Rate</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CARD">
+        <source>Card</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="CARD@definition">
+        <source>A bubble pack card. Multiple individual/separated doses.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTA">
+        <source>Amber Bottle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTA@definition">
+        <source>A bottle of yellow to brown color. Used to store light-sensitive materials</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTD">
+        <source>Dropper Bottle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTD@definition">
+        <source>A bottle with a cap designed to release the contained liquid in droplets of a specific size.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTG">
+        <source>Glass Bottle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTG@definition">
+        <source>A bottle made of glass</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTP">
+        <source>Plastic Bottle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTP@definition">
+        <source>A bottle made of plastic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTPLY">
+        <source>Polyethylene Bottle</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="BOTPLY@definition">
+        <source>A bottle made of polyethylene</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DIALPK">
+        <source>Dial Pack</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DIALPK@definition">
+        <source>Rotatable dispenser. Eg. Birth control package.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DISK">
+        <source>Disk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DISK@definition">
+        <source>Object that is thin, flat, and circular. Doses of medication often contained in bubbles on the disk.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DOSET">
+        <source>Dosette</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DOSET@definition">
+        <source>Special packaging that will help patients take their medications on a regular basis.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="STRIP">
+        <source>Strip</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="STRIP@definition">
+        <source>A continuous strip of plastic sectioned into individual pouches, each one containing the quantity of 1 or more medications intended to be administered at a specific time</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DSKS">
+        <source>Diskus</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DSKS@definition">
+        <source>The device used to inhale the doses of medication contained in the disk form.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DSKUNH">
+        <source>Diskhaler</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="DSKUNH@definition">
+        <source>The device used to inhale the doses of medication contained in the disk form.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TRBINH">
+        <source>Turbuhaler</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="TRBINH@definition">
+        <source>Asthma medication delivery device.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SYSTM">
+        <source>System</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="SYSTM@definition">
+        <source>A kit in which the components are interconnected.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="IALINE">
+        <source>Intra-arterial Line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="IALINE@definition">
+        <source>A line used to administer a substance into an artery</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="IVLINE">
+        <source>Intraveneous Line</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="IVLINE@definition">
+        <source>A line used to administer a substance into a vein</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_NonRigidContainerEntityType">
+        <source>NonRigidContainerEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_NonRigidContainerEntityType@definition">
+        <source>A container having dimensions that adjust somewhat based on the amount and shape of the material placed within it.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_RigidContainerEntityType">
+        <source>RigidContainerEntityType</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="_RigidContainerEntityType@definition">
+        <source>A container having a fixed and inflexible dimensions and volume</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="COMPPKG">
+        <source>Compliance Package</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="COMPPKG@definition">
+        <source>A container intended to contain sufficient material for more than one use, but grouped or organized to provide individual access to sufficient material for a single use. Often used to ensure that the proper type and amount of material is consumed/expended for each use.</source>
+        <target>!!</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="KIT">
+        <source>Kit</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="KIT@definition">
+        <source>A container for a diverse collection of products intended to be used together for some purpose (e.g. Medicinal kits often contain a syringe, a needle and the injectable medication).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!MINIM@definition">
+        <source>Individually dosed ophthalmic solution.  One time eye dropper dispenser.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!_MultiUseContainerEntityType@definition">
+        <source>A container intended to contain sufficient material for more than one use.  (I.e. Material is intended to be removed from the container at more than one discrete time period.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!BOTA@definition">
+        <source>A bottle of yellow to brown color.  Used to store light-sensitive materials</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!JAR@definition">
+        <source>A container of glass, earthenware, plastic, etc.  Top of the container has a diameter of similar size to the diameter of the container as a whole</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!JUG@definition">
+        <source>A deep vessel  for holding liquids, with a handle and often with a spout or lip shape for pouring.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!TUBE@definition">
+        <source>A long hollow rigid or flexible cylinder.  Material is extruded by squeezing the container.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!BLSTRPK@definition">
+        <source>A bubblepack.  Medications sealed individually, separated into doses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!CARD@definition">
+        <source>A bubble pack card.  Multiple individual/separated doses.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!COMPPKG@definition">
+        <source>A container intended to contain sufficient material for more than one use, but grouped or organized to provide individual access to sufficient material for a single use.  Often used to ensure that the proper type and amount of material is consumed/expended for each use.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!DIALPK@definition">
+        <source>Rotatable dispenser.  Eg. Birth control package.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!DISK@definition">
+        <source>Object that is thin, flat, and circular.  Doses of medication often contained in bubbles on the disk.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!_MedicalDevice@definition">
+        <source>A device with direct or indirect therapeutic purpose.  Values for EntityCode when EntityClass = &quot;DEV&quot;</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!PEN@definition">
+        <source>A device which can contain a cartridge for injection purposes.  Eg. Insulin pen.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!ACET@definition">
+        <source>50% V/V acetic acid in water.  Used as  a urine preservative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!BSKM@definition">
+        <source>50% skim milk in 0.01 M phosphate-buffered saline.  Maintain virus viability</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!C32@definition">
+        <source>A 3.2% solution of Sodium Citrate in water.  Used as a blood preservative</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!F10@definition">
+        <source>A 10% v/v solution in water of formalin( a 37% solution of formaldehyde and water).  Used for tissue preservation.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!FDP@definition">
+        <source>Thrombin plus soybean trypsin inhibitor.  For use in identifying fibrn degredation products.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!MICHTM@definition">
+        <source>1M potassium citrate, pH 7.0 2.5 ml, 0.1M magnesium sulfate 5.0 ml, 0.1M N-ethyl malemide  5.0 ml, dH2O 87.5 ml, ammonium sulfate 55gm. Preserve antigens for Immunofluorescence procedures</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!THYO@definition">
+        <source>A nutritive medium with a reducing agent  (sodium thioglycolate) which, due to a chemical reaction, removes oxygen from the broth.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!_NonDrugAgentEntity@definition">
+        <source>Indicates types of allergy and intolerance agents which are non-drugs.  (E.g. foods, latex, etc.)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA01@definition">
+        <source>egg</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA02@definition">
+        <source>fish</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA03@definition">
+        <source>lactose</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA04@definition">
+        <source>peanut</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA05@definition">
+        <source>soy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA06@definition">
+        <source>sulfites</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA07@definition">
+        <source>wheat or gluten</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA08@definition">
+        <source>isocyanates</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA09@definition">
+        <source>solvents</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA10@definition">
+        <source>oils</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA11@definition">
+        <source>venoms</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA12@definition">
+        <source>latex</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA13@definition">
+        <source>shellfish</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA14@definition">
+        <source>strawberries</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA15@definition">
+        <source>tomatoes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA16@definition">
+        <source>dust</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NDA17@definition">
+        <source>dust mites</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!NAT@definition">
+        <source>Codes identifying nation states.  Allows for finer grained specification of Entity with classcode &lt;= NAT\r\n\n                        \n                           Example:ISO3166 country codes.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!WING@definition">
+        <source>The location of a wing of a building (e.g. East Wing).  The same room number for the same floor number can be distinguished by wing number in some situations</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!_ResourceGroupEntityType@definition">
+        <source>Codes to characterize a Resource Group using categories that typify its membership and/or function\r\n\n                        .\r\n\n                        \n                           Example: PractitionerGroup</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-EntityCode" resname="!!PRAC@definition">
+        <source>PractitionerGroup</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

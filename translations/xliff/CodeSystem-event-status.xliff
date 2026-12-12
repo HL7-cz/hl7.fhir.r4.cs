@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-event-status" original="Resource CodeSystem-event-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-event-status" resname="preparation">
+        <source>Preparation</source>
+        <target>příprava</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="preparation@definition">
+        <source>The core event has not started yet, but some staging activities have begun (e.g. surgical suite preparation).  Preparation stages may be tracked for billing purposes.</source>
+        <target>Vlastní událost ještě nezačala, ale již byly zahájeny přípravné činnosti (např. příprava operačního sálu). Přípravné fáze mohou být evidovány pro účely vyúčtování.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="in-progress">
+        <source>In Progress</source>
+        <target>probíhá</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="in-progress@definition">
+        <source>The event is currently occurring.</source>
+        <target>Událost právě probíhá.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="not-done">
+        <source>Not Done</source>
+        <target>neprovedeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="not-done@definition">
+        <source>The event was terminated prior to any activity beyond preparation.  I.e. The 'main' activity has not yet begun.  The boundary between preparatory and the 'main' activity is context-specific.</source>
+        <target>Událost byla ukončena před zahájením jakékoli činnosti přesahující rámec přípravy. Vlastní činnost tedy ještě nezačala. Hranice mezi přípravnou a vlastní činností závisí na konkrétním kontextu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="on-hold">
+        <source>On Hold</source>
+        <target>přerušeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="on-hold@definition">
+        <source>The event has been temporarily stopped but is expected to resume in the future.</source>
+        <target>Událost byla dočasně přerušena, ale očekává se její pozdější obnovení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="stopped">
+        <source>Stopped</source>
+        <target>předčasně ukončeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="stopped@definition">
+        <source>The event was terminated prior to the full completion of the intended activity but after at least some of the 'main' activity (beyond preparation) has occurred.</source>
+        <target>Událost byla ukončena před úplným dokončením zamýšlené činnosti, avšak až poté, co již proběhla alespoň část vlastní činnosti přesahující rámec přípravy.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="completed">
+        <source>Completed</source>
+        <target>dokončeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="completed@definition">
+        <source>The event has now concluded.</source>
+        <target>Událost byla dokončena.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="entered-in-error@definition">
+        <source>This electronic record should never have existed, though it is possible that real-world decisions were based on it.  (If real-world activity has occurred, the status should be &quot;stopped&quot; rather than &quot;entered-in-error&quot;.).</source>
+        <target>Tento elektronický záznam neměl vůbec vzniknout, přesto je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. (Pokud již byly související úkony skutečně provedeny, má být použit stav „předčasně ukončeno“ místo „zadáno chybně“.)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="unknown">
+        <source>Unknown</source>
+        <target>neznámý</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-event-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this event.  Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply,  but the authoring/source system does not know which.</source>
+        <target>Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na tuto událost aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

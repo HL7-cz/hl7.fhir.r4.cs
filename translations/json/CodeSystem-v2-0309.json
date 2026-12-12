@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-v2-0309",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "H",
+      "source" : "Hospital/institutional",
+      "target" : ""
+    },
+    {
+      "id" : "H@definition",
+      "source" : "Hospital/institutional",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Physician/professional",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "Physician/professional",
+      "target" : null
+    },
+    {
+      "id" : "B",
+      "source" : "Both hospital and physician",
+      "target" : ""
+    },
+    {
+      "id" : "B@definition",
+      "source" : "Both hospital and physician",
+      "target" : null
+    },
+    {
+      "id" : "RX",
+      "source" : "Pharmacy",
+      "target" : ""
+    },
+    {
+      "id" : "RX@definition",
+      "source" : "Pharmacy",
+      "target" : null
+    }]
+  }]
+}

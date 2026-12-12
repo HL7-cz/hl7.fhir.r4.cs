@@ -1,0 +1,119 @@
+{
+  "id" : "CodeSystem-v3-hl7CMETAttribution",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "contact",
+      "source" : "contact",
+      "target" : ""
+    },
+    {
+      "id" : "contact@definition",
+      "original" : "Description: Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number.",
+      "source" : "**Description:** Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number.",
+      "target" : "!!"
+    },
+    {
+      "id" : "identified",
+      "source" : "identified",
+      "target" : ""
+    },
+    {
+      "id" : "identified@definition",
+      "original" : "Description: This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime.",
+      "source" : "**Description:** This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime.",
+      "target" : "!!"
+    },
+    {
+      "id" : "identified-confirmable",
+      "source" : "identified-confirmable",
+      "target" : ""
+    },
+    {
+      "id" : "identified-confirmable@definition",
+      "original" : "Description: This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information.",
+      "source" : "**Description:** This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information.",
+      "target" : "!!"
+    },
+    {
+      "id" : "identified-informational",
+      "source" : "identified-informational",
+      "target" : ""
+    },
+    {
+      "id" : "identified-informational@definition",
+      "original" : "Description: Generally the same information content as \"contactable\" but using new \"informational\" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known.",
+      "source" : "**Description:** Generally the same information content as \"contactable\" but using new \"informational\" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known.",
+      "target" : "!!"
+    },
+    {
+      "id" : "informational",
+      "source" : "informational",
+      "target" : ""
+    },
+    {
+      "id" : "informational@definition",
+      "original" : "Description: Generally the same information content as \"contactable\", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known.",
+      "source" : "**Description:** Generally the same information content as \"contactable\", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known.",
+      "target" : "!!"
+    },
+    {
+      "id" : "minimal",
+      "source" : "minimal",
+      "target" : ""
+    },
+    {
+      "id" : "minimal@definition",
+      "original" : "Description: Provides more than identified, but not as much as universal. There are not expected to be many of these.",
+      "source" : "**Description:** Provides more than identified, but not as much as universal. There are not expected to be many of these.",
+      "target" : "!!"
+    },
+    {
+      "id" : "universal",
+      "source" : "universal",
+      "target" : ""
+    },
+    {
+      "id" : "universal@definition",
+      "original" : "Description: This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints.",
+      "source" : "**Description:** This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints.",
+      "target" : "!!"
+    },
+    {
+      "id" : "!!contact@definition",
+      "source" : "Description: Provides sufficient information to allow the object identified to be contacted. This is likely to have the content of identified and confirmable plus telephone number.",
+      "target" : ""
+    },
+    {
+      "id" : "!!identified@definition",
+      "source" : "Description: This variant is a proper subset of universal and is intended to provide sufficient information to identify the object(s) modeled by the CMET. This variant is only suitable for use within TIGHTLY COUPLED SYSTEMS ONLY. This variant provides ONLY the ID (and code where applicable) and Name. Other variants may not be substituted at runtime.",
+      "target" : ""
+    },
+    {
+      "id" : "!!identified-confirmable@definition",
+      "source" : "Description: This extends the identified variant by adding just sufficient additional information to allow the identity of object modeled to be confirmed by a number of corroborating items of data; for instance a patient's date of birth and current address. However, specific contact information, such as telephone number, are not viewed as confirming information.",
+      "target" : ""
+    },
+    {
+      "id" : "!!identified-informational@definition",
+      "source" : "Description: Generally the same information content as \"contactable\" but using new \"informational\" CMETs as dependant CMETs. This flavor allows expression of the CMET when non-focal class information is not known.",
+      "target" : ""
+    },
+    {
+      "id" : "!!informational@definition",
+      "source" : "Description: Generally the same information content as \"contactable\", but with required (not mandatory) ids on entry point class. This flavor allows expression of the CMET even when mandatory information is not known.",
+      "target" : ""
+    },
+    {
+      "id" : "!!minimal@definition",
+      "source" : "Description: Provides more than identified, but not as much as universal. There are not expected to be many of these.",
+      "target" : ""
+    },
+    {
+      "id" : "!!universal@definition",
+      "source" : "Description: This variant includes all attributes and associations present in the R-MIM. Any of non-mandatory and non-required attributes and/or associations may be present or absent, as permitted in the cardinality constraints.",
+      "target" : ""
+    }]
+  }]
+}

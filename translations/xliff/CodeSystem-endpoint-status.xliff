@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-endpoint-status" original="Resource CodeSystem-endpoint-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-endpoint-status" resname="active">
+        <source>Active</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="active@definition">
+        <source>This endpoint is expected to be active and can be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="suspended">
+        <source>Suspended</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="suspended@definition">
+        <source>This endpoint is temporarily unavailable.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="error">
+        <source>Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="error@definition">
+        <source>This endpoint has exceeded connectivity thresholds and is considered in an error state and should no longer be attempted to connect to until corrective action is taken.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="off">
+        <source>Off</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="off@definition">
+        <source>This endpoint is no longer to be used.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="entered-in-error">
+        <source>Entered in error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="test">
+        <source>Test</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-endpoint-status" resname="test@definition">
+        <source>This endpoint is not intended for production usage.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

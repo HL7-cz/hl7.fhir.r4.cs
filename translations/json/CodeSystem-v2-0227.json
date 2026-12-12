@@ -1,0 +1,487 @@
+{
+  "id" : "CodeSystem-v2-0227",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AB",
+      "source" : "Abbott Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "AB@codesystem-concept-comments",
+      "source" : "(includes Ross Products Division)",
+      "target" : ""
+    },
+    {
+      "id" : "AD",
+      "source" : "Adams Laboratories, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "ALP",
+      "source" : "Alpha Therapeutic Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "AR",
+      "source" : "Armour",
+      "target" : ""
+    },
+    {
+      "id" : "AR@codesystem-concept-comments",
+      "source" : "[Inactive--use AVB]",
+      "target" : ""
+    },
+    {
+      "id" : "AVB",
+      "source" : "Aventis Behring L.L.C.",
+      "target" : ""
+    },
+    {
+      "id" : "AVB@codesystem-concept-comments",
+      "source" : "(formerly Centeon L.L.C.; includes Armour Pharmaceutical Company) [Inactive--use ZLB] CDC Changes made on: Feb. 28, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "AVI",
+      "source" : "Aviron",
+      "target" : ""
+    },
+    {
+      "id" : "BA",
+      "source" : "Baxter Healthcare Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "BA@codesystem-concept-comments",
+      "source" : "[Inactive--use BAH]",
+      "target" : ""
+    },
+    {
+      "id" : "BAH",
+      "source" : "Baxter Healthcare Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "BAH@codesystem-concept-comments",
+      "source" : "(includes Hyland Immuno, Immuno International AG, and North American Vaccine, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "BAY",
+      "source" : "Bayer Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "BAY@codesystem-concept-comments",
+      "source" : "(includes Miles, Inc. and Cutter Laboratories)",
+      "target" : ""
+    },
+    {
+      "id" : "BP",
+      "source" : "Berna Products",
+      "target" : ""
+    },
+    {
+      "id" : "BP@codesystem-concept-comments",
+      "source" : "[Inactive--use BPC]",
+      "target" : ""
+    },
+    {
+      "id" : "BPC",
+      "source" : "Berna Products Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "BPC@codesystem-concept-comments",
+      "source" : "(includes Swiss Serum and Vaccine Institute Berne)",
+      "target" : ""
+    },
+    {
+      "id" : "CEN",
+      "source" : "Centeon L.L.C.",
+      "target" : ""
+    },
+    {
+      "id" : "CEN@codesystem-concept-comments",
+      "source" : "[Inactive--use AVB]",
+      "target" : ""
+    },
+    {
+      "id" : "CHI",
+      "source" : "Chiron Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "CHI@codesystem-concept-comments",
+      "source" : "[Inactive--use NOV] includes PowderJect Pharmaceuticals, Celltech Medeva Vaccines and Evans Medical Limited CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "CMP",
+      "source" : "Celltech Medeva Pharmaceuticals",
+      "target" : ""
+    },
+    {
+      "id" : "CMP@codesystem-concept-comments",
+      "source" : "[Inactive--use NOV] CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "CNJ",
+      "source" : "Cangene Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "CNJ@codesystem-concept-comments",
+      "source" : "CDC Changes made on: Feb. 28, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "CON",
+      "source" : "Connaught",
+      "target" : ""
+    },
+    {
+      "id" : "CON@codesystem-concept-comments",
+      "source" : "[Inactive--use PMC]",
+      "target" : ""
+    },
+    {
+      "id" : "DVC",
+      "source" : "DynPort Vaccine Company, LLC",
+      "target" : ""
+    },
+    {
+      "id" : "DVC@codesystem-concept-comments",
+      "source" : "CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "EVN",
+      "source" : "Evans Medical Limited",
+      "target" : ""
+    },
+    {
+      "id" : "EVN@codesystem-concept-comments",
+      "source" : "[Inactive--use NOV] CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "GEO",
+      "source" : "GeoVax Labs, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "GEO@codesystem-concept-comments",
+      "source" : "CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "GRE",
+      "source" : "Greer Laboratories, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "IAG",
+      "source" : "Immuno International AG",
+      "target" : ""
+    },
+    {
+      "id" : "IAG@codesystem-concept-comments",
+      "source" : "[Inactive--use BAH]",
+      "target" : ""
+    },
+    {
+      "id" : "IM",
+      "source" : "Merieux",
+      "target" : ""
+    },
+    {
+      "id" : "IM@codesystem-concept-comments",
+      "source" : "[Inactive--use PMC]",
+      "target" : ""
+    },
+    {
+      "id" : "IUS",
+      "source" : "Immuno-U.S., Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "JPN",
+      "source" : "The Research Foundation for Microbial Diseases of Osaka University",
+      "target" : ""
+    },
+    {
+      "id" : "JPN@codesystem-concept-comments",
+      "source" : "(BIKEN)",
+      "target" : ""
+    },
+    {
+      "id" : "KGC",
+      "source" : "Korea Green Cross Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "LED",
+      "source" : "Lederle",
+      "target" : ""
+    },
+    {
+      "id" : "LED@codesystem-concept-comments",
+      "source" : "[Inactive--use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "MA",
+      "source" : "Massachusetts Public Health Biologic Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "MA@codesystem-concept-comments",
+      "source" : "[Inactive--use MBL]",
+      "target" : ""
+    },
+    {
+      "id" : "MBL",
+      "source" : "Massachusetts Biologic Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "MBL@codesystem-concept-comments",
+      "source" : "(formerly Massachusetts Public Health Biologic Laboratories)",
+      "target" : ""
+    },
+    {
+      "id" : "MED",
+      "source" : "MedImmune, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "MIL",
+      "source" : "Miles",
+      "target" : ""
+    },
+    {
+      "id" : "MIL@codesystem-concept-comments",
+      "source" : "[Inactive--use BAY]",
+      "target" : ""
+    },
+    {
+      "id" : "MIP",
+      "source" : "Bioport Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "MIP@codesystem-concept-comments",
+      "source" : "(formerly Michigan Biologic Products Institute)",
+      "target" : ""
+    },
+    {
+      "id" : "MSD",
+      "source" : "Merck & Co., Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "NAB",
+      "source" : "NABI",
+      "target" : ""
+    },
+    {
+      "id" : "NAB@codesystem-concept-comments",
+      "source" : "(formerly North American Biologicals, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "NAV",
+      "source" : "North American Vaccine, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "NAV@codesystem-concept-comments",
+      "source" : "[Inactive--use BAH]",
+      "target" : ""
+    },
+    {
+      "id" : "NOV",
+      "source" : "Novartis Pharmaceutical Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "NOV@codesystem-concept-comments",
+      "source" : "(includes Chiron, PowderJect Pharmaceuticals, Celltech Medeva Vaccines and Evans Limited, Ciba-Geigy Limited and Sandoz Limited)",
+      "target" : ""
+    },
+    {
+      "id" : "NVX",
+      "source" : "Novavax, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "NVX@codesystem-concept-comments",
+      "source" : "CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "NYB",
+      "source" : "New York Blood Center",
+      "target" : ""
+    },
+    {
+      "id" : "ORT",
+      "source" : "Ortho-Clinical Diagnostics",
+      "target" : ""
+    },
+    {
+      "id" : "ORT@codesystem-concept-comments",
+      "source" : "(formerly Ortho Diagnostic Systems, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "OTC",
+      "source" : "Organon Teknika Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "OTH",
+      "source" : "Other manufacturer",
+      "target" : ""
+    },
+    {
+      "id" : "PD",
+      "source" : "Parkedale Pharmaceuticals",
+      "target" : ""
+    },
+    {
+      "id" : "PD@codesystem-concept-comments",
+      "source" : "(formerly Parke-Davis)",
+      "target" : ""
+    },
+    {
+      "id" : "PMC",
+      "source" : "sanofi pasteur",
+      "target" : ""
+    },
+    {
+      "id" : "PMC@codesystem-concept-comments",
+      "source" : "(formerly Aventis Pasteur, Pasteur Merieux Connaught; includes Connaught Laboratories and Pasteur Merieux) CDC Changes made on: Feb. 28, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "PRX",
+      "source" : "Praxis Biologics",
+      "target" : ""
+    },
+    {
+      "id" : "PRX@codesystem-concept-comments",
+      "source" : "[Inactive--use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "PWJ",
+      "source" : "PowderJect Pharmaceuticals",
+      "target" : ""
+    },
+    {
+      "id" : "PWJ@codesystem-concept-comments",
+      "source" : "(includes Celltech Medeva Vaccines and Evans Medical Limited) [Inactive--use NOV] CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "SCL",
+      "source" : "Sclavo, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "SI",
+      "source" : "Swiss Serum and Vaccine Inst.",
+      "target" : ""
+    },
+    {
+      "id" : "SI@codesystem-concept-comments",
+      "source" : "[Inactive--use BPC]",
+      "target" : ""
+    },
+    {
+      "id" : "SKB",
+      "source" : "GlaxoSmithKline",
+      "target" : ""
+    },
+    {
+      "id" : "SKB@codesystem-concept-comments",
+      "source" : "(formerly SmithKline Beecham; includes SmithKline Beecham and Glaxo Welcome)",
+      "target" : ""
+    },
+    {
+      "id" : "SOL",
+      "source" : "Solvay Pharmaceuticals",
+      "target" : ""
+    },
+    {
+      "id" : "SOL@codesystem-concept-comments",
+      "source" : "CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "TAL",
+      "source" : "Talecris Biotherapeutics",
+      "target" : ""
+    },
+    {
+      "id" : "TAL@codesystem-concept-comments",
+      "source" : "(includes Bayer Biologicals) CDC Changes made on: Feb. 28, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "UNK",
+      "source" : "Unknown manufacturer",
+      "target" : ""
+    },
+    {
+      "id" : "USA",
+      "source" : "United States Army Medical Research and Material Command",
+      "target" : ""
+    },
+    {
+      "id" : "VXG",
+      "source" : "VaxGen",
+      "target" : ""
+    },
+    {
+      "id" : "VXG@codesystem-concept-comments",
+      "source" : "CDC Changes made on: July 14, 2006",
+      "target" : ""
+    },
+    {
+      "id" : "WA",
+      "source" : "Wyeth-Ayerst",
+      "target" : ""
+    },
+    {
+      "id" : "WA@codesystem-concept-comments",
+      "source" : "[Inactive--use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "WAL",
+      "source" : "Wyeth-Ayerst",
+      "target" : ""
+    },
+    {
+      "id" : "WAL@codesystem-concept-comments",
+      "source" : "(includes Wyeth-Lederle Vaccines and Pediatrics, Wyeth Laboratories, Lederle Laboratories, and Praxis Biologics)",
+      "target" : ""
+    },
+    {
+      "id" : "ZLB",
+      "source" : "ZLB Behring",
+      "target" : ""
+    },
+    {
+      "id" : "ZLB@codesystem-concept-comments",
+      "source" : "(includes Aventis Behring and Armour Pharmaceutical Company) CDC Changes made on: Feb. 28, 2006",
+      "target" : ""
+    }]
+  }]
+}

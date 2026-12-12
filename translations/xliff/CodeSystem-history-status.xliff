@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-history-status" original="Resource CodeSystem-history-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-history-status" resname="partial">
+        <source>Partial</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="partial@definition">
+        <source>Some health information is known and captured, but not complete - see notes for details.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="completed">
+        <source>Completed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="completed@definition">
+        <source>All available related health information is captured as of the date (and possibly time) when the family member history was taken.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="health-unknown">
+        <source>Health Unknown</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-history-status" resname="health-unknown@definition">
+        <source>Health information for this family member is unavailable/unknown.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

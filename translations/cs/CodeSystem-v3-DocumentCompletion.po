@@ -1,0 +1,98 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: AU
+msgctxt "AU"
+msgid "authenticated"
+msgstr ""
+
+#: AU@definition
+msgctxt "AU@definition"
+msgid "A completion status in which a document has been signed manually or electronically by one or more individuals who attest to its accuracy.  No explicit determination is made that the assigned individual has performed the authentication.  While the standard allows multiple instances of authentication, it would be typical to have a single instance of authentication, usually by the assigned individual."
+msgstr ""
+
+#: DI
+msgctxt "DI"
+msgid "dictated"
+msgstr ""
+
+#: DI@definition
+msgctxt "DI@definition"
+msgid "A completion status in which information has been orally recorded but not yet transcribed."
+msgstr ""
+
+#: DO
+msgctxt "DO"
+msgid "documented"
+msgstr ""
+
+#: DO@definition
+msgctxt "DO@definition"
+msgid "A completion status in which document content, other than dictation, has been received but has not been translated into the final electronic format.  Examples include paper documents, whether hand-written or typewritten, and intermediate electronic forms, such as voice to text."
+msgstr ""
+
+#: IN
+msgctxt "IN"
+msgid "incomplete"
+msgstr ""
+
+#: IN@definition
+msgctxt "IN@definition"
+msgid "A completion status in which information is known to be missing from a transcribed document."
+msgstr ""
+
+#: IP
+msgctxt "IP"
+msgid "in progress"
+msgstr ""
+
+#: IP@definition
+msgctxt "IP@definition"
+msgid "A workflow status where the material has been assigned to personnel to perform the task of transcription. The document remains in this state until the document is transcribed."
+msgstr ""
+
+#: LA
+msgctxt "LA"
+msgid "legally authenticated"
+msgstr ""
+
+#: LA@definition
+msgctxt "LA@definition"
+msgid "A completion status in which a document has been signed manually or electronically by the individual who is legally responsible for that document. This is the most mature state in the workflow progression."
+msgstr ""
+
+#: NU
+msgctxt "NU"
+msgid "nullified document"
+msgstr ""
+
+#: NU@definition
+msgctxt "NU@definition"
+msgid "A completion status in which a document was created in error or was placed in the wrong chart. The document is no longer available."
+msgstr ""
+
+#: PA
+msgctxt "PA"
+msgid "pre-authenticated"
+msgstr ""
+
+#: PA@definition
+msgctxt "PA@definition"
+msgid "A completion status in which a document is transcribed but not authenticated."
+msgstr ""
+
+#: UC
+msgctxt "UC"
+msgid "unsigned completed document"
+msgstr ""
+
+#: UC@definition
+msgctxt "UC@definition"
+msgid "A completion status where the document is complete and there is no expectation that the document will be signed."
+msgstr ""

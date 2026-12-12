@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-group-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "person",
+      "source" : "Person",
+      "target" : ""
+    },
+    {
+      "id" : "person@definition",
+      "source" : "Group contains \"person\" Patient resources.",
+      "target" : ""
+    },
+    {
+      "id" : "animal",
+      "source" : "Animal",
+      "target" : ""
+    },
+    {
+      "id" : "animal@definition",
+      "source" : "Group contains \"animal\" Patient resources.",
+      "target" : ""
+    },
+    {
+      "id" : "practitioner",
+      "source" : "Practitioner",
+      "target" : ""
+    },
+    {
+      "id" : "practitioner@definition",
+      "source" : "Group contains healthcare practitioner resources (Practitioner or PractitionerRole).",
+      "target" : ""
+    },
+    {
+      "id" : "device",
+      "source" : "Device",
+      "target" : ""
+    },
+    {
+      "id" : "device@definition",
+      "source" : "Group contains Device resources.",
+      "target" : ""
+    },
+    {
+      "id" : "medication",
+      "source" : "Medication",
+      "target" : ""
+    },
+    {
+      "id" : "medication@definition",
+      "source" : "Group contains Medication resources.",
+      "target" : ""
+    },
+    {
+      "id" : "substance",
+      "source" : "Substance",
+      "target" : ""
+    },
+    {
+      "id" : "substance@definition",
+      "source" : "Group contains Substance resources.",
+      "target" : ""
+    }]
+  }]
+}

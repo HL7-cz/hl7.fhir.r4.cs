@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-v3-MaritalStatus",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Annulled",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Marriage contract has been declared null and to not have existed",
+      "target" : ""
+    },
+    {
+      "id" : "D",
+      "source" : "Divorced",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "source" : "Marriage contract has been declared dissolved and inactive",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "Interlocutory",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Subject to an Interlocutory Decree.",
+      "target" : ""
+    },
+    {
+      "id" : "L",
+      "source" : "Legally Separated",
+      "target" : ""
+    },
+    {
+      "id" : "M",
+      "source" : "Married",
+      "target" : ""
+    },
+    {
+      "id" : "M@definition",
+      "source" : "A current marriage contract is active",
+      "target" : ""
+    },
+    {
+      "id" : "C",
+      "source" : "Common Law",
+      "target" : null
+    },
+    {
+      "id" : "C@definition",
+      "source" : "a marriage recognized in some jurisdictions and based on the parties' agreement to consider themselves married and can also be based on documentation of cohabitation.\r\n\r\nThis definition was based on https://www.merriam-webster.com/dictionary/common-law%20marriage.",
+      "target" : null
+    },
+    {
+      "id" : "P",
+      "source" : "Polygamous",
+      "target" : ""
+    },
+    {
+      "id" : "P@definition",
+      "source" : "More than 1 current spouse",
+      "target" : ""
+    },
+    {
+      "id" : "T",
+      "source" : "Domestic partner",
+      "target" : ""
+    },
+    {
+      "id" : "T@definition",
+      "source" : "Person declares that a domestic partner relationship exists.",
+      "target" : ""
+    },
+    {
+      "id" : "U",
+      "source" : "unmarried",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "source" : "Currently not in a marriage contract.",
+      "target" : ""
+    },
+    {
+      "id" : "S",
+      "source" : "Never Married",
+      "target" : ""
+    },
+    {
+      "id" : "S@definition",
+      "source" : "No marriage contract has ever been entered",
+      "target" : ""
+    },
+    {
+      "id" : "W",
+      "source" : "Widowed",
+      "target" : ""
+    },
+    {
+      "id" : "W@definition",
+      "source" : "The spouse has died",
+      "target" : ""
+    },
+    {
+      "id" : "!!L@definition",
+      "source" : "Legally Separated",
+      "target" : ""
+    }]
+  }]
+}

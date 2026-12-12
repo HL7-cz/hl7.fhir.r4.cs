@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-event-capability-mode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "sender",
+      "source" : "Sender",
+      "target" : ""
+    },
+    {
+      "id" : "sender@definition",
+      "source" : "The application sends requests and receives responses.",
+      "target" : ""
+    },
+    {
+      "id" : "receiver",
+      "source" : "Receiver",
+      "target" : ""
+    },
+    {
+      "id" : "receiver@definition",
+      "source" : "The application receives requests and sends responses.",
+      "target" : ""
+    }]
+  }]
+}

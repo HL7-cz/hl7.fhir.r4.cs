@@ -1,0 +1,176 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-medicationdispense-status-reason" original="Resource CodeSystem-medicationdispense-status-reason" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr01">
+        <source>Order Stopped</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr01@definition">
+        <source>The order has been stopped by the prescriber but this fact has not necessarily captured electronically. Example: A verbal stop, a fax, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr02">
+        <source>Stale-dated Order</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr02@definition">
+        <source>Order has not been fulfilled within a reasonable amount of time, and might not be current.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr03">
+        <source>Incomplete data</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr03@definition">
+        <source>Data needed to safely act on the order which was expected to become available independent of the order is not yet available. Example: Lab results, diagnostic imaging, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr04">
+        <source>Product unavailable</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr04@definition">
+        <source>Product not available or manufactured. Cannot supply.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr05">
+        <source>Ethical/religious</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr05@definition">
+        <source>The dispenser has ethical, religious or moral objections to fulfilling the order/dispensing the product.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr06">
+        <source>Unable to provide care</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="frr06@definition">
+        <source>Fulfiller not able to provide appropriate care associated with fulfilling the order. Example: Therapy requires ongoing monitoring by fulfiller and fulfiller will be ending practice, leaving town, unable to schedule necessary time, etc.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="altchoice">
+        <source>Try another treatment first</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="altchoice@definition">
+        <source>This therapy has been ordered as a backup to a preferred therapy. This order will be released when and if the preferred therapy is unsuccessful.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="clarif">
+        <source>Prescription/Request requires clarification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="clarif@definition">
+        <source>Clarification is required before the order can be acted upon.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="drughigh">
+        <source>Drug level too high</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="drughigh@definition">
+        <source>The current level of the medication in the patient's system is too high. The medication is suspended to allow the level to subside to a safer level.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="hospadm">
+        <source>Admission to hospital</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="hospadm@definition">
+        <source>The patient has been admitted to a care facility and their community medications are suspended until hospital discharge.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="labint">
+        <source>Lab interference issues</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="labint@definition">
+        <source>The therapy would interfere with a planned lab test and the therapy is being withdrawn until the test is completed.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="non-avail">
+        <source>Patient not available</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="non-avail@definition">
+        <source>Patient not available for a period of time due to a scheduled therapy, leave of absence or other reason.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="preg">
+        <source>Patient is pregnant or breastfeeding</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="preg@definition">
+        <source>The patient is pregnant or breast feeding. The therapy will be resumed when the pregnancy is complete and the patient is no longer breastfeeding.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="saig">
+        <source>Allergy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="saig@definition">
+        <source>The patient is believed to be allergic to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="sddi">
+        <source>Drug interacts with another drug</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="sddi@definition">
+        <source>The drug interacts with a short-term treatment that is more urgently required. This order will be resumed when the short-term treatment is complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="sdupther">
+        <source>Duplicate therapy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="sdupther@definition">
+        <source>Another short-term co-occurring therapy fulfills the same purpose as this therapy. This therapy will be resumed when the co-occuring therapy is complete.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="sintol">
+        <source>Suspected intolerance</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="sintol@definition">
+        <source>The patient is believed to have an intolerance to a substance that is part of the therapy and the therapy is being temporarily withdrawn to confirm.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="surg">
+        <source>Patient scheduled for surgery</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="surg@definition">
+        <source>The drug is contraindicated for patients receiving surgery and the patient is scheduled to be admitted for surgery in the near future. The drug will be resumed when the patient has sufficiently recovered from the surgery.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="washout">
+        <source>Washout</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="washout@definition">
+        <source>The patient was previously receiving a medication contraindicated with the current medication. The current medication will remain on hold until the prior medication has been cleansed from their system.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="outofstock">
+        <source>Drug not available - out of stock</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="outofstock@definition">
+        <source>Drug out of stock. Cannot supply.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="offmarket">
+        <source>Drug not available - off market</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-medicationdispense-status-reason" resname="offmarket@definition">
+        <source>Drug no longer marketed Cannot supply.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

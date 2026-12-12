@@ -1,0 +1,112 @@
+{
+  "id" : "CodeSystem-v2-0871",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "COR",
+      "source" : "Corrosive",
+      "target" : ""
+    },
+    {
+      "id" : "COR@definition",
+      "source" : "Corrosive",
+      "target" : null
+    },
+    {
+      "id" : "FLA",
+      "source" : "Flammable",
+      "target" : ""
+    },
+    {
+      "id" : "FLA@definition",
+      "source" : "Flammable",
+      "target" : null
+    },
+    {
+      "id" : "EXP",
+      "source" : "Explosive",
+      "target" : ""
+    },
+    {
+      "id" : "EXP@definition",
+      "source" : "Explosive",
+      "target" : null
+    },
+    {
+      "id" : "INJ",
+      "source" : "Injury Hazard",
+      "target" : ""
+    },
+    {
+      "id" : "INJ@definition",
+      "source" : "Injury Hazard",
+      "target" : null
+    },
+    {
+      "id" : "TOX",
+      "source" : "Toxic",
+      "target" : ""
+    },
+    {
+      "id" : "TOX@definition",
+      "source" : "Toxic",
+      "target" : null
+    },
+    {
+      "id" : "RAD",
+      "source" : "Radioactive",
+      "target" : ""
+    },
+    {
+      "id" : "RAD@definition",
+      "source" : "Radioactive",
+      "target" : null
+    },
+    {
+      "id" : "UNK",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "UNK@definition",
+      "source" : "Unknown",
+      "target" : null
+    },
+    {
+      "id" : "!!COR@codesystem-concept-comments",
+      "source" : "Material is corrosive and may cause severe injury to skin, mucous membranes and eyes. Avoid any unprotected contact.",
+      "target" : ""
+    },
+    {
+      "id" : "!!EXP@codesystem-concept-comments",
+      "source" : "Material is an explosive mixture.  Keep away from fire, sparks, and heat.",
+      "target" : ""
+    },
+    {
+      "id" : "!!FLA@codesystem-concept-comments",
+      "source" : "Material is highly flammable and in certain mixtures (with air) may lead to explosions.  Keep away from fire, sparks and excessive heat.",
+      "target" : ""
+    },
+    {
+      "id" : "!!INJ@codesystem-concept-comments",
+      "source" : "Material is solid and sharp (e.g., cannulas.)  Dispose in hard container.",
+      "target" : ""
+    },
+    {
+      "id" : "!!RAD@codesystem-concept-comments",
+      "source" : "Material is a source for ionizing radiation and must be handled with special care to avoid injury of those who handle it and to avoid environmental hazards.",
+      "target" : ""
+    },
+    {
+      "id" : "!!TOX@codesystem-concept-comments",
+      "source" : "Material is toxic to humans and/or animals.  Special care must be taken to avoid incorporation, even of small amounts.",
+      "target" : ""
+    },
+    {
+      "id" : "!!UNK@codesystem-concept-comments",
+      "source" : "Material hazard level is unknown.",
+      "target" : ""
+    }]
+  }]
+}

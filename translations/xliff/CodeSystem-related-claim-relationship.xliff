@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-related-claim-relationship" original="Resource CodeSystem-related-claim-relationship" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-related-claim-relationship" resname="prior">
+        <source>Prior Claim</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-claim-relationship" resname="prior@definition">
+        <source>A prior claim instance for the same intended suite of services.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-claim-relationship" resname="associated">
+        <source>Associated Claim</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-claim-relationship" resname="associated@definition">
+        <source>A claim for a different suite of services which is related the suite claimed here.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

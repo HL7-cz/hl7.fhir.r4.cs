@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-expansion-processing-rule" original="Resource CodeSystem-expansion-processing-rule" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-expansion-processing-rule" resname="all-codes">
+        <source>All Codes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-processing-rule" resname="all-codes@definition">
+        <source>The expansion (when in UI mode) includes all codes *and* any defined groups (in extensions).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-processing-rule" resname="ungrouped">
+        <source>Groups + Ungrouped codes</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-processing-rule" resname="ungrouped@definition">
+        <source>The expanion (when in UI mode) lists the groups, and then any codes that have not been included in a group.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-processing-rule" resname="groups-only">
+        <source>Groups Only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-expansion-processing-rule" resname="groups-only@definition">
+        <source>The expansion (when in UI mode) only includes the defined groups.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

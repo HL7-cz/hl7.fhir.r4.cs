@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-service-provision-conditions",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "free",
+      "source" : "Free",
+      "target" : ""
+    },
+    {
+      "id" : "free@definition",
+      "source" : "This service is available for no patient cost.",
+      "target" : ""
+    },
+    {
+      "id" : "disc",
+      "source" : "Discounts Available",
+      "target" : ""
+    },
+    {
+      "id" : "disc@definition",
+      "source" : "There are discounts available on this service for qualifying patients.",
+      "target" : ""
+    },
+    {
+      "id" : "cost",
+      "source" : "Fees apply",
+      "target" : ""
+    },
+    {
+      "id" : "cost@definition",
+      "source" : "Fees apply for this service.",
+      "target" : ""
+    }]
+  }]
+}

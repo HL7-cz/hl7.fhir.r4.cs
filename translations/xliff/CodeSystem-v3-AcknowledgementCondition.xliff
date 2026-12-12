@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-AcknowledgementCondition" original="Resource CodeSystem-v3-AcknowledgementCondition" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="AL">
+        <source>Always</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="AL@definition">
+        <source>Always send an acknowledgement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="ER">
+        <source>Error/reject only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="ER@definition">
+        <source>Send an acknowledgement for error/reject conditions only.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="NE">
+        <source>Never</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="NE@definition">
+        <source>Never send an acknowledgement.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="SU">
+        <source>Successful only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-AcknowledgementCondition" resname="SU@definition">
+        <source>Send an acknowledgement for successful completions only.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

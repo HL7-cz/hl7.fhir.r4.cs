@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-immunization-funding-source",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "private",
+      "source" : "Private",
+      "target" : ""
+    },
+    {
+      "id" : "private@definition",
+      "source" : "The vaccine was purchased with private funds.",
+      "target" : ""
+    },
+    {
+      "id" : "public",
+      "source" : "Public",
+      "target" : ""
+    },
+    {
+      "id" : "public@definition",
+      "source" : "The vaccine was purchased with public funds.",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-encounter-admit-source" original="Resource CodeSystem-encounter-admit-source" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="hosp-trans">
+        <source>Transferred from other hospital</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="hosp-trans@definition">
+        <source>The Patient has been transferred from another hospital for this encounter.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="emd">
+        <source>From accident/emergency department</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="emd@definition">
+        <source>The patient has been transferred from the emergency department within the hospital. This is typically used in the transition to an inpatient encounter</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="outp">
+        <source>From outpatient department</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="outp@definition">
+        <source>The patient has been transferred from an outpatient department within the hospital.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="born">
+        <source>Born in hospital</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="born@definition">
+        <source>The patient is a newborn and the encounter will track the baby related activities (as opposed to the Mothers encounter - that may be associated using the newborn encounters partof property)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="gp">
+        <source>General Practitioner referral</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="gp@definition">
+        <source>The patient has been admitted due to a referred from a General Practitioner.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="mp">
+        <source>Medical Practitioner/physician referral</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="mp@definition">
+        <source>The patient has been admitted due to a referred from a Specialist (as opposed to a General Practitioner).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="nursing">
+        <source>From nursing home</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="nursing@definition">
+        <source>The patient has been transferred from a nursing home.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="psych">
+        <source>From psychiatric hospital</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="psych@definition">
+        <source>The patient has been transferred from a psychiatric facility.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="rehab">
+        <source>From rehabilitation facility</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="rehab@definition">
+        <source>The patient has been transferred from a rehabilitation facility or clinic.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="other">
+        <source>Other</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="other@definition">
+        <source>The patient has been admitted from a source otherwise not specified here.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

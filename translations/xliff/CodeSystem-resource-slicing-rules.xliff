@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-resource-slicing-rules" original="Resource CodeSystem-resource-slicing-rules" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-resource-slicing-rules" resname="closed">
+        <source>Closed</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-slicing-rules" resname="closed@definition">
+        <source>No additional content is allowed other than that described by the slices in this profile.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-slicing-rules" resname="open">
+        <source>Open</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-slicing-rules" resname="open@definition">
+        <source>Additional content is allowed anywhere in the list.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-slicing-rules" resname="openAtEnd">
+        <source>Open at End</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-slicing-rules" resname="openAtEnd@definition">
+        <source>Additional content is allowed, but only at the end of the list. Note that using this requires that the slices be ordered, which makes it hard to share uses. This should only be done where absolutely required.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

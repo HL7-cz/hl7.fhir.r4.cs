@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-v3-ResponseLevel" original="Resource CodeSystem-v3-ResponseLevel" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="C">
+        <source>completion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="C@definition">
+        <source>Respond with exceptions and a notification of completion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="D">
+        <source>detail</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="D@definition">
+        <source>Respond with exceptions, completion, modifications and include more detail information (if applicable)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="E">
+        <source>exception</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="E@definition">
+        <source>Respond with exceptions only</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="F">
+        <source>confirmation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="F@definition">
+        <source>Respond with exceptions, completion, and modification with detail (as above), and send positive confirmations even if no modifications are being made.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="N">
+        <source>message-control</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="N@definition">
+        <source>Respond only with message level acknowledgements, i.e., only notify acceptance or rejection of the message, do not include any application-level detail</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="R">
+        <source>modification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="R@definition">
+        <source>Respond with exceptions, completions and modifications or revisions done before completion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="X">
+        <source>none</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-ResponseLevel" resname="X@definition">
+        <source>Do not send any kind of response</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-group-code",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "patient-list",
+      "source" : "Patient-List",
+      "target" : ""
+    },
+    {
+      "id" : "patient-list@definition",
+      "source" : "A list of patients for the purpose of some kind of clinical treatment.",
+      "target" : ""
+    },
+    {
+      "id" : "family",
+      "source" : "Family",
+      "target" : ""
+    },
+    {
+      "id" : "family@definition",
+      "source" : "A group of persons and/or animals that constitute a family. The definition of family is not precisely fixed and subject to much variableness in interpretation.",
+      "target" : ""
+    },
+    {
+      "id" : "household",
+      "source" : "Household",
+      "target" : ""
+    },
+    {
+      "id" : "household@definition",
+      "source" : "A group of persons and/or animals that reside in a singe house. Both the definitions of 'reside' and 'house' are not precisely fixed.",
+      "target" : ""
+    },
+    {
+      "id" : "workplace",
+      "source" : "Workplace",
+      "target" : ""
+    },
+    {
+      "id" : "workplace@definition",
+      "source" : "A group of persons who work together in a single place.",
+      "target" : ""
+    },
+    {
+      "id" : "event-attendee",
+      "source" : "Event Attendee",
+      "target" : ""
+    },
+    {
+      "id" : "event-attendee@definition",
+      "source" : "Group contains a set of persons and/or animals who were at the same place at the same time. This is typically used for an infection event",
+      "target" : ""
+    },
+    {
+      "id" : "exposure-group",
+      "source" : "Exposure Group",
+      "target" : ""
+    },
+    {
+      "id" : "exposure-group@definition",
+      "source" : "Group contains a set of persons and/or animals who were exposed to some antigen or infectious agent.",
+      "target" : ""
+    },
+    {
+      "id" : "herd",
+      "source" : "Herd",
+      "target" : ""
+    },
+    {
+      "id" : "herd@definition",
+      "source" : "Group contains a set of animals that are treated as a coherent group.",
+      "target" : ""
+    },
+    {
+      "id" : "locality",
+      "source" : "Locality",
+      "target" : ""
+    },
+    {
+      "id" : "locality@definition",
+      "source" : "Group contains HealthcareService resources that are found in a single geographical location.",
+      "target" : ""
+    },
+    {
+      "id" : "organization",
+      "source" : "Organization",
+      "target" : ""
+    },
+    {
+      "id" : "organization@definition",
+      "source" : "A collection of healthcare services.",
+      "target" : ""
+    },
+    {
+      "id" : "collection",
+      "source" : "Collection",
+      "target" : ""
+    },
+    {
+      "id" : "collection@definition",
+      "source" : "A collection of entities for an arbitrary reason.",
+      "target" : ""
+    }]
+  }]
+}

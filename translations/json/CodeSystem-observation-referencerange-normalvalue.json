@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-observation-referencerange-normalvalue",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "negative",
+      "source" : "Negative",
+      "target" : ""
+    },
+    {
+      "id" : "negative@definition",
+      "source" : "The expected normal value for the observation is negative.",
+      "target" : ""
+    },
+    {
+      "id" : "absent",
+      "source" : "Absent",
+      "target" : ""
+    },
+    {
+      "id" : "absent@definition",
+      "source" : "The expected normal value for the observation is absent.",
+      "target" : ""
+    }]
+  }]
+}

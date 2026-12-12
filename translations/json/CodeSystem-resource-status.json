@@ -1,0 +1,312 @@
+{
+  "id" : "CodeSystem-resource-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "error",
+      "source" : "error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "The resource was created in error, and should not be treated as valid (note: in many cases, for various data integrity related reasons, the information cannot be removed from the record)",
+      "target" : ""
+    },
+    {
+      "id" : "proposed",
+      "source" : "proposed",
+      "target" : ""
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "The resource describes an action or plan that is proposed, and not yet approved by the participants",
+      "target" : ""
+    },
+    {
+      "id" : "planned",
+      "source" : "planned",
+      "target" : ""
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "The resource describes a course of action that is planned and agreed/approved, but at the time of recording was still future",
+      "target" : ""
+    },
+    {
+      "id" : "draft",
+      "source" : "draft",
+      "target" : ""
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "The information in the resource is still being prepared and edited",
+      "target" : ""
+    },
+    {
+      "id" : "requested",
+      "source" : "requested",
+      "target" : ""
+    },
+    {
+      "id" : "requested@definition",
+      "source" : "A fulfiller has been asked to perform this action, but it has not yet occurred",
+      "target" : ""
+    },
+    {
+      "id" : "received",
+      "source" : "received",
+      "target" : ""
+    },
+    {
+      "id" : "received@definition",
+      "source" : "The fulfiller has received the request, but not yet agreed to carry out the action",
+      "target" : ""
+    },
+    {
+      "id" : "declined",
+      "source" : "declined",
+      "target" : ""
+    },
+    {
+      "id" : "declined@definition",
+      "source" : "The fulfiller chose not to perform the action",
+      "target" : ""
+    },
+    {
+      "id" : "accepted",
+      "source" : "accepted",
+      "target" : ""
+    },
+    {
+      "id" : "accepted@definition",
+      "source" : "The fulfiller has decided to perform the action, and plans are in train to do this in the future",
+      "target" : ""
+    },
+    {
+      "id" : "arrived",
+      "source" : "arrived",
+      "target" : ""
+    },
+    {
+      "id" : "arrived@definition",
+      "source" : "The pre-conditions for the action are all fulfilled, and it is imminent",
+      "target" : ""
+    },
+    {
+      "id" : "active",
+      "source" : "active",
+      "target" : ""
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The resource describes information that is currently valid or a process that is presently occuring",
+      "target" : ""
+    },
+    {
+      "id" : "suspended",
+      "source" : "suspended",
+      "target" : ""
+    },
+    {
+      "id" : "suspended@definition",
+      "source" : "The process described/requested in this resource has been halted for some reason",
+      "target" : ""
+    },
+    {
+      "id" : "failed",
+      "source" : "failed",
+      "target" : ""
+    },
+    {
+      "id" : "failed@definition",
+      "source" : "The process described/requested in the resource could not be completed, and no further action is planned",
+      "target" : ""
+    },
+    {
+      "id" : "replaced",
+      "source" : "replaced",
+      "target" : ""
+    },
+    {
+      "id" : "replaced@definition",
+      "source" : "The information in this resource has been replaced by information in another resource",
+      "target" : ""
+    },
+    {
+      "id" : "complete",
+      "source" : "complete",
+      "target" : ""
+    },
+    {
+      "id" : "complete@definition",
+      "source" : "The process described/requested in the resource has been completed, and no further action is planned",
+      "target" : ""
+    },
+    {
+      "id" : "inactive",
+      "source" : "inactive",
+      "target" : ""
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The resource describes information that is no longer valid or a process that is stopped occurring",
+      "target" : ""
+    },
+    {
+      "id" : "abandoned",
+      "source" : "abandoned",
+      "target" : ""
+    },
+    {
+      "id" : "abandoned@definition",
+      "source" : "The process described/requested in the resource did not complete - usually due to some workflow error, and no further action is planned",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "unknown",
+      "target" : ""
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "Authoring system does not know the status",
+      "target" : ""
+    },
+    {
+      "id" : "unconfirmed",
+      "source" : "unconfirmed",
+      "target" : ""
+    },
+    {
+      "id" : "unconfirmed@definition",
+      "source" : "The information in this resource is not yet approved",
+      "target" : ""
+    },
+    {
+      "id" : "confirmed",
+      "source" : "confirmed",
+      "target" : ""
+    },
+    {
+      "id" : "confirmed@definition",
+      "source" : "The information in this resource is approved",
+      "target" : ""
+    },
+    {
+      "id" : "resolved",
+      "source" : "resolved",
+      "target" : ""
+    },
+    {
+      "id" : "resolved@definition",
+      "source" : "The issue identified by this resource is no longer of concern",
+      "target" : ""
+    },
+    {
+      "id" : "refuted",
+      "source" : "refuted",
+      "target" : ""
+    },
+    {
+      "id" : "refuted@definition",
+      "source" : "This information has been ruled out by testing and evaluation",
+      "target" : ""
+    },
+    {
+      "id" : "differential",
+      "source" : "differential",
+      "target" : ""
+    },
+    {
+      "id" : "differential@definition",
+      "source" : "Potentially true?",
+      "target" : ""
+    },
+    {
+      "id" : "partial",
+      "source" : "partial",
+      "target" : ""
+    },
+    {
+      "id" : "partial@definition",
+      "source" : "This information is still being assembled",
+      "target" : ""
+    },
+    {
+      "id" : "busy-unavailable",
+      "source" : "busy-unavailable",
+      "target" : ""
+    },
+    {
+      "id" : "busy-unavailable@definition",
+      "source" : "not available at this time/location",
+      "target" : ""
+    },
+    {
+      "id" : "free",
+      "source" : "free",
+      "target" : ""
+    },
+    {
+      "id" : "free@definition",
+      "source" : "Free for scheduling",
+      "target" : ""
+    },
+    {
+      "id" : "on-target",
+      "source" : "on-target",
+      "target" : ""
+    },
+    {
+      "id" : "on-target@definition",
+      "source" : "Ready to act",
+      "target" : ""
+    },
+    {
+      "id" : "ahead-of-target",
+      "source" : "ahead-of-target",
+      "target" : ""
+    },
+    {
+      "id" : "ahead-of-target@definition",
+      "source" : "Ahead of the planned timelines",
+      "target" : ""
+    },
+    {
+      "id" : "behind-target",
+      "source" : "behind-target",
+      "target" : ""
+    },
+    {
+      "id" : "not-ready",
+      "source" : "not-ready",
+      "target" : ""
+    },
+    {
+      "id" : "not-ready@definition",
+      "source" : "Behind the planned timelines",
+      "target" : ""
+    },
+    {
+      "id" : "transduc-discon",
+      "source" : "transduc-discon",
+      "target" : ""
+    },
+    {
+      "id" : "transduc-discon@definition",
+      "source" : "The device transducer is disconnected",
+      "target" : ""
+    },
+    {
+      "id" : "hw-discon",
+      "source" : "hw-discon",
+      "target" : ""
+    },
+    {
+      "id" : "hw-discon@definition",
+      "source" : "The hardware is disconnected",
+      "target" : ""
+    }]
+  }]
+}

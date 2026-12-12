@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v2-0507",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "F",
+      "source" : "Film-with-patient",
+      "target" : ""
+    },
+    {
+      "id" : "F@definition",
+      "source" : "Film-with-patient",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "Notify provider when ready",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "source" : "Notify provider when ready",
+      "target" : null
+    },
+    {
+      "id" : "A",
+      "source" : "Alert provider when abnormal",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "source" : "Alert provider when abnormal",
+      "target" : null
+    },
+    {
+      "id" : "CC",
+      "source" : "Copies requested",
+      "target" : ""
+    },
+    {
+      "id" : "CC@definition",
+      "source" : "Copies requested",
+      "target" : null
+    },
+    {
+      "id" : "BCC",
+      "source" : "Blind copy",
+      "target" : ""
+    },
+    {
+      "id" : "BCC@definition",
+      "source" : "Blind copy",
+      "target" : null
+    }]
+  }]
+}

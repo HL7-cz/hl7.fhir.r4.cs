@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: named-event
+msgctxt "named-event"
+msgid "Named Event"
+msgstr ""
+
+#: named-event@definition
+msgctxt "named-event@definition"
+msgid "The trigger occurs in response to a specific named event, and no other information about the trigger is specified. Named events are completely pre-coordinated, and the formal semantics of the trigger are not provided."
+msgstr ""
+
+#: periodic
+msgctxt "periodic"
+msgid "Periodic"
+msgstr ""
+
+#: periodic@definition
+msgctxt "periodic@definition"
+msgid "The trigger occurs at a specific time or periodically as described by a timing or schedule. A periodic event cannot have any data elements, but may have a name assigned as a shorthand for the event."
+msgstr ""
+
+#: data-changed
+msgctxt "data-changed"
+msgid "Data Changed"
+msgstr ""
+
+#: data-changed@definition
+msgctxt "data-changed@definition"
+msgid "The trigger occurs whenever data of a particular type is changed in any way, either added, modified, or removed."
+msgstr ""
+
+#: data-added
+msgctxt "data-added"
+msgid "Data Added"
+msgstr ""
+
+#: data-added@definition
+msgctxt "data-added@definition"
+msgid "The trigger occurs whenever data of a particular type is added."
+msgstr ""
+
+#: data-modified
+msgctxt "data-modified"
+msgid "Data Updated"
+msgstr ""
+
+#: data-modified@definition
+msgctxt "data-modified@definition"
+msgid "The trigger occurs whenever data of a particular type is modified."
+msgstr ""
+
+#: data-removed
+msgctxt "data-removed"
+msgid "Data Removed"
+msgstr ""
+
+#: data-removed@definition
+msgctxt "data-removed@definition"
+msgid "The trigger occurs whenever data of a particular type is removed."
+msgstr ""
+
+#: data-accessed
+msgctxt "data-accessed"
+msgid "Data Accessed"
+msgstr ""
+
+#: data-accessed@definition
+msgctxt "data-accessed@definition"
+msgid "The trigger occurs whenever data of a particular type is accessed."
+msgstr ""
+
+#: data-access-ended
+msgctxt "data-access-ended"
+msgid "Data Access Ended"
+msgstr ""
+
+#: data-access-ended@definition
+msgctxt "data-access-ended@definition"
+msgid "The trigger occurs whenever access to data of a particular type is completed."
+msgstr ""

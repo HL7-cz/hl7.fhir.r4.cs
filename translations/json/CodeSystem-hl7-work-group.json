@@ -1,0 +1,706 @@
+{
+  "id" : "CodeSystem-hl7-work-group",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "gas",
+      "source" : "Anesthesia",
+      "target" : null
+    },
+    {
+      "id" : "gas@definition",
+      "source" : "Anesthesia (https://www.hl7.org/Special/committees/gas/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "aid",
+      "source" : "Application Implementation and Design",
+      "target" : ""
+    },
+    {
+      "id" : "aid@definition",
+      "original" : "Application Implementation and Design (http://www.hl7.org/Special/committees/java/index.cfm).",
+      "source" : "Application Implementation and Design (http://www.hl7.org/Special/committees/java/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "arb",
+      "source" : "Architecture Review Board",
+      "target" : null
+    },
+    {
+      "id" : "arb@definition",
+      "source" : "Architecture Review Board (https://www.hl7.org/Special/committees/arb/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "arden",
+      "source" : "Arden Syntax",
+      "target" : null
+    },
+    {
+      "id" : "arden@definition",
+      "source" : "Arden Syntax (http://www.hl7.org/Special/committees/arden/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "brr",
+      "source" : "Biomedical Research and Regulation",
+      "target" : ""
+    },
+    {
+      "id" : "brr@definition",
+      "original" : "Biomedical Research and Regulation (http://www.hl7.org/Special/committees/rcrim/index.cfm).",
+      "source" : "Biomedical Research and Regulation (http://www.hl7.org/Special/committees/rcrim/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "cdamg",
+      "source" : "CDA Management Group",
+      "target" : null
+    },
+    {
+      "id" : "cdamg@definition",
+      "source" : "CDA Management Group (http://www.hl7.org/Special/committees/cdamg/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "cds",
+      "source" : "Clinical Decision Support",
+      "target" : ""
+    },
+    {
+      "id" : "cds@definition",
+      "original" : "Clinical Decision Support (http://www.hl7.org/Special/committees/dss/index.cfm).",
+      "source" : "Clinical Decision Support (http://www.hl7.org/Special/committees/dss/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "cg",
+      "source" : "Clinical Genomics",
+      "target" : ""
+    },
+    {
+      "id" : "cg@definition",
+      "original" : "Clinical Genomics (http://www.hl7.org/Special/committees/clingenomics/index.cfm).",
+      "source" : "Clinical Genomics (http://www.hl7.org/Special/committees/clingenomics/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "cimi",
+      "source" : "Clinical Information Modeling Initiative",
+      "target" : null
+    },
+    {
+      "id" : "cimi@definition",
+      "source" : "Clinical Information Modeling Initiative (http://www.hl7.org/Special/committees/cimi/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "cic",
+      "source" : "Clinical Interoperability Council",
+      "target" : null
+    },
+    {
+      "id" : "cic@definition",
+      "source" : "Clinical Interoperability Council (http://www.hl7.org/Special/committees/cic/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "cqi",
+      "source" : "Clinical Quality Information",
+      "target" : ""
+    },
+    {
+      "id" : "cqi@definition",
+      "original" : "Clinical Quality Information (http://www.hl7.org/Special/committees/cqi/index.cfm).",
+      "source" : "Clinical Quality Information (http://www.hl7.org/Special/committees/cqi/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "cbcc",
+      "original" : "Community Based Collaborative Care",
+      "source" : "Community-Based Care and Privacy",
+      "target" : "!!"
+    },
+    {
+      "id" : "cbcc@definition",
+      "original" : "Community Based Collaborative Care (http://www.hl7.org/Special/committees/cbcc/index.cfm).",
+      "source" : "Community-Based Care and Privacy (https://www.hl7.org/Special/committees/homehealth/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "ictc",
+      "source" : "Conformance",
+      "target" : null
+    },
+    {
+      "id" : "ictc@definition",
+      "source" : "Conformance (http://www.hl7.org/Special/committees/ictc/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "cgp",
+      "source" : "Cross-Group Projects",
+      "target" : null
+    },
+    {
+      "id" : "cgp@definition",
+      "source" : "Cross-Group Projects (http://www.hl7.org/Special/committees/cgp/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "dev",
+      "original" : "Health Care Devices",
+      "source" : "Devices",
+      "target" : "!!"
+    },
+    {
+      "id" : "dev@definition",
+      "original" : "Health Care Devices (http://www.hl7.org/Special/committees/healthcaredevices/index.cfm).",
+      "source" : "Devices (http://www.hl7.org/Special/committees/healthcaredevices/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "education",
+      "source" : "Education Advisory Council",
+      "target" : null
+    },
+    {
+      "id" : "education@definition",
+      "source" : "Education Advisory Council (http://www.hl7.org/Special/committees/education/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "ehr",
+      "source" : "Electronic Health Records",
+      "target" : ""
+    },
+    {
+      "id" : "ehr@definition",
+      "original" : "Electronic Health Records (http://www.hl7.org/special/committees/ehr/index.cfm).",
+      "source" : "Electronic Health Records (http://www.hl7.org/special/committees/ehr/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "ec",
+      "source" : "Emergency Care",
+      "target" : null
+    },
+    {
+      "id" : "ec@definition",
+      "source" : "Emergency Care (http://www.hl7.org/Special/committees/emergencycare/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "ex",
+      "source" : "Executive Committee",
+      "target" : null
+    },
+    {
+      "id" : "ex@definition",
+      "source" : "Executive Committee (https://www.hl7.org/Special/committees/execcomm/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "fgb",
+      "source" : "FHIR Governance Board",
+      "target" : null
+    },
+    {
+      "id" : "fgb@definition",
+      "source" : "FHIR Governance Board (https://www.hl7.org/Special/committees/fhirgb/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "fhir",
+      "source" : "FHIR Infrastructure",
+      "target" : ""
+    },
+    {
+      "id" : "fhir@definition",
+      "original" : "FHIR Infrastructure (http://www.hl7.org/Special/committees/fiwg/index.cfm).",
+      "source" : "FHIR Infrastructure (http://www.hl7.org/Special/committees/fiwg/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "fmg",
+      "source" : "FHIR Management Group",
+      "target" : null
+    },
+    {
+      "id" : "fmg@definition",
+      "source" : "FHIR Management Group (http://www.hl7.org/Special/committees/fhirmg/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "fm",
+      "source" : "Financial Management",
+      "target" : ""
+    },
+    {
+      "id" : "fm@definition",
+      "original" : "Financial Management (http://www.hl7.org/Special/committees/fm/index.cfm).",
+      "source" : "Financial Management (http://www.hl7.org/Special/committees/fm/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "hsi",
+      "source" : "Health Standards Integration",
+      "target" : ""
+    },
+    {
+      "id" : "hsi@definition",
+      "original" : "Health Standards Integration (http://www.hl7.org/Special/committees/hsi/index.cfm).",
+      "source" : "Health Standards Integration (http://www.hl7.org/Special/committees/hsi/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "eu",
+      "source" : "HL7 Europe",
+      "target" : null
+    },
+    {
+      "id" : "eu@definition",
+      "source" : "HL7 Europe (https://www.hl7.org/about/hl7europeoffice.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "hsswg",
+      "source" : "Human and Social Services",
+      "target" : null
+    },
+    {
+      "id" : "hsswg@definition",
+      "source" : "Human and Social Services (http://www.hl7.org/Special/committees/hsswg/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "ii",
+      "source" : "Imaging Integration",
+      "target" : ""
+    },
+    {
+      "id" : "ii@definition",
+      "original" : "Imaging Integration (http://www.hl7.org/Special/committees/imagemgt/index.cfm).",
+      "source" : "Imaging Integration (http://www.hl7.org/Special/committees/imagemgt/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "its",
+      "source" : "Implementable Technology Specifications",
+      "target" : ""
+    },
+    {
+      "id" : "its@definition",
+      "original" : "Implementable Technology Specifications (http://www.hl7.org/special/committees/xml/index.cfm).",
+      "source" : "Implementable Technology Specifications (http://www.hl7.org/special/committees/xml/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "inm",
+      "original" : "Infrastructure And Messaging",
+      "source" : "Infrastructure and Messaging",
+      "target" : "!!"
+    },
+    {
+      "id" : "inm@definition",
+      "original" : "Infrastructure And Messaging (http://www.hl7.org/special/committees/inm/index.cfm).",
+      "source" : "Infrastructure and Messaging (http://www.hl7.org/special/committees/inm/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "ic",
+      "source" : "International Council",
+      "target" : null
+    },
+    {
+      "id" : "ic@definition",
+      "source" : "International Council (https://www.hl7.org/Special/committees/international/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "lhs",
+      "source" : "Learning Health Systems",
+      "target" : null
+    },
+    {
+      "id" : "lhs@definition",
+      "source" : "Learning Health Systems (http://www.hl7.org/Special/committees/lhs/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "mobile",
+      "source" : "Mobile Health",
+      "target" : null
+    },
+    {
+      "id" : "mobile@definition",
+      "source" : "Mobile Health (http://www.hl7.org/Special/committees/mobile/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "mnm",
+      "source" : "Modeling and Methodology",
+      "target" : ""
+    },
+    {
+      "id" : "mnm@definition",
+      "original" : "Modeling and Methodology (http://www.hl7.org/Special/committees/mnm/index.cfm).",
+      "source" : "Modeling and Methodology (http://www.hl7.org/Special/committees/mnm/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "soa",
+      "source" : "Orchestration, Services, and Architecture",
+      "target" : null
+    },
+    {
+      "id" : "soa@definition",
+      "source" : "Orchestration, Services, and Architecture (http://www.hl7.org/Special/committees/soa/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "oo",
+      "source" : "Orders and Observations",
+      "target" : ""
+    },
+    {
+      "id" : "oo@definition",
+      "original" : "Orders and Observations (http://www.hl7.org/Special/committees/orders/index.cfm).",
+      "source" : "Orders and Observations (http://www.hl7.org/Special/committees/orders/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "pa",
+      "source" : "Patient Administration",
+      "target" : ""
+    },
+    {
+      "id" : "pa@definition",
+      "original" : "Patient Administration (http://www.hl7.org/Special/committees/pafm/index.cfm).",
+      "source" : "Patient Administration (http://www.hl7.org/Special/committees/pafm/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "pc",
+      "source" : "Patient Care",
+      "target" : ""
+    },
+    {
+      "id" : "pc@definition",
+      "original" : "Patient Care (http://www.hl7.org/Special/committees/patientcare/index.cfm).",
+      "source" : "Patient Care (http://www.hl7.org/Special/committees/patientcare/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "pe",
+      "source" : "Patient Empowerment",
+      "target" : null
+    },
+    {
+      "id" : "pe@definition",
+      "source" : "Patient Empowerment (https://www.hl7.org/Special/committees/patientempowerment/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "claims",
+      "source" : "Payer/Provider Information Exchange",
+      "target" : null
+    },
+    {
+      "id" : "claims@definition",
+      "source" : "Payer/Provider Information Exchange (http://www.hl7.org/Special/committees/claims/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "phx",
+      "source" : "Pharmacy",
+      "target" : ""
+    },
+    {
+      "id" : "phx@definition",
+      "original" : "Pharmacy (http://www.hl7.org/Special/committees/medication/index.cfm).",
+      "source" : "Pharmacy (http://www.hl7.org/Special/committees/medication/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "pic",
+      "source" : "Process Improvement",
+      "target" : null
+    },
+    {
+      "id" : "pic@definition",
+      "source" : "Process Improvement (http://www.hl7.org/Special/committees/pi/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "ps",
+      "source" : "Project Services",
+      "target" : null
+    },
+    {
+      "id" : "ps@definition",
+      "source" : "Project Services (https://www.hl7.org/Special/committees/projectServices/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "pher",
+      "source" : "Public Health and Emergency Response",
+      "target" : ""
+    },
+    {
+      "id" : "pher@definition",
+      "original" : "Public Health and Emergency Response (http://www.hl7.org/Special/committees/pher/index.cfm).",
+      "source" : "Public Health and Emergency Response (http://www.hl7.org/Special/committees/pher/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "pest",
+      "source" : "Publishing - Electronic Services and Tooling",
+      "target" : null
+    },
+    {
+      "id" : "pest@definition",
+      "source" : "Publishing - Electronic Services and Tooling (https://www.hl7.org/Special/committees/esTools/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "sec",
+      "source" : "Security",
+      "target" : ""
+    },
+    {
+      "id" : "sec@definition",
+      "original" : "Security (http://www.hl7.org/Special/committees/secure/index.cfm).",
+      "source" : "Security (http://www.hl7.org/Special/committees/secure/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "sgb",
+      "source" : "Standards Governance Board",
+      "target" : null
+    },
+    {
+      "id" : "sgb@definition",
+      "source" : "Standards Governance Board (https://www.hl7.org/Special/committees/sgb/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "sd",
+      "source" : "Structured Documents",
+      "target" : ""
+    },
+    {
+      "id" : "sd@definition",
+      "original" : "Structured Documents (http://www.hl7.org/Special/committees/structure/index.cfm).",
+      "source" : "Structured Documents (http://www.hl7.org/Special/committees/structure/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "tsc",
+      "source" : "Technical Steering Committee",
+      "target" : null
+    },
+    {
+      "id" : "tsc@definition",
+      "source" : "Technical Steering Committee (http://www.hl7.org/Special/committees/tsc/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "templates",
+      "source" : "Templates",
+      "target" : null
+    },
+    {
+      "id" : "templates@definition",
+      "source" : "Templates (https://www.hl7.org/Special/committees/template/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "hta",
+      "source" : "Terminology Authority",
+      "target" : null
+    },
+    {
+      "id" : "hta@definition",
+      "source" : "Terminology Authority (http://www.hl7.org/Special/committees/termauth/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "ti",
+      "source" : "Terminology Infrastructure",
+      "target" : null
+    },
+    {
+      "id" : "ti@definition",
+      "source" : "Terminology Infrastructure (http://www.hl7.org/Special/committees/Vocab/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "vocab",
+      "original" : "Vocabulary",
+      "source" : "Terminology Infrastructure",
+      "target" : "!!"
+    },
+    {
+      "id" : "vocab@definition",
+      "original" : "Vocabulary (http://www.hl7.org/Special/committees/Vocab/index.cfm).",
+      "source" : "Terminology Infrastructure (https://www.hl7.org/Special/committees/vocab/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "tsmg",
+      "source" : "Terminology Services Management Group (TSMG)",
+      "target" : null
+    },
+    {
+      "id" : "tsmg@definition",
+      "source" : "Terminology Services Management Group (http://www.hl7.org/Special/committees/tsmg/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "us",
+      "original" : "US Realm Taskforce",
+      "source" : "US Realm Steering Committee",
+      "target" : "!!"
+    },
+    {
+      "id" : "us@definition",
+      "original" : "US Realm Taskforce (http://www.hl7.org/Special/committees/usrealm/index.cfm).",
+      "source" : "US Realm Steering Committee (http://www.hl7.org/Special/committees/usrealm/index.cfm)",
+      "target" : "!!"
+    },
+    {
+      "id" : "v2",
+      "source" : "V2 Management Group",
+      "target" : null
+    },
+    {
+      "id" : "v2@definition",
+      "source" : "V2 Management Group (http://www.hl7.org/Special/committees/v2management/index.cfm)",
+      "target" : null
+    },
+    {
+      "id" : "!!cbcc@definition",
+      "source" : "Community Based Collaborative Care (http://www.hl7.org/Special/committees/cbcc/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!cds@definition",
+      "source" : "Clinical Decision Support (http://www.hl7.org/Special/committees/dss/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!cqi@definition",
+      "source" : "Clinical Quality Information (http://www.hl7.org/Special/committees/cqi/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!cg@definition",
+      "source" : "Clinical Genomics (http://www.hl7.org/Special/committees/clingenomics/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!dev@definition",
+      "source" : "Health Care Devices (http://www.hl7.org/Special/committees/healthcaredevices/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ehr@definition",
+      "source" : "Electronic Health Records (http://www.hl7.org/special/committees/ehr/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!fhir@definition",
+      "source" : "FHIR Infrastructure (http://www.hl7.org/Special/committees/fiwg/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!fm@definition",
+      "source" : "Financial Management (http://www.hl7.org/Special/committees/fm/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!hsi@definition",
+      "source" : "Health Standards Integration (http://www.hl7.org/Special/committees/hsi/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!ii@definition",
+      "source" : "Imaging Integration (http://www.hl7.org/Special/committees/imagemgt/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!inm@definition",
+      "source" : "Infrastructure And Messaging (http://www.hl7.org/special/committees/inm/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!its@definition",
+      "source" : "Implementable Technology Specifications (http://www.hl7.org/special/committees/xml/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!mnm@definition",
+      "source" : "Modeling and Methodology (http://www.hl7.org/Special/committees/mnm/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!oo@definition",
+      "source" : "Orders and Observations (http://www.hl7.org/Special/committees/orders/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!pa@definition",
+      "source" : "Patient Administration (http://www.hl7.org/Special/committees/pafm/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!pc@definition",
+      "source" : "Patient Care (http://www.hl7.org/Special/committees/patientcare/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!pher@definition",
+      "source" : "Public Health and Emergency Response (http://www.hl7.org/Special/committees/pher/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!phx@definition",
+      "source" : "Pharmacy (http://www.hl7.org/Special/committees/medication/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!brr@definition",
+      "source" : "Biomedical Research and Regulation (http://www.hl7.org/Special/committees/rcrim/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!sd@definition",
+      "source" : "Structured Documents (http://www.hl7.org/Special/committees/structure/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!sec@definition",
+      "source" : "Security (http://www.hl7.org/Special/committees/secure/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!us@definition",
+      "source" : "US Realm Taskforce (http://www.hl7.org/Special/committees/usrealm/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!vocab@definition",
+      "source" : "Vocabulary (http://www.hl7.org/Special/committees/Vocab/index.cfm).",
+      "target" : ""
+    },
+    {
+      "id" : "!!aid@definition",
+      "source" : "Application Implementation and Design (http://www.hl7.org/Special/committees/java/index.cfm).",
+      "target" : ""
+    }]
+  }]
+}

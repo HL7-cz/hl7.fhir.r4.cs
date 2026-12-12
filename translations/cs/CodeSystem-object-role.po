@@ -1,0 +1,248 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: 1
+msgctxt "1"
+msgid "Patient"
+msgstr ""
+
+#: 1@definition
+msgctxt "1@definition"
+msgid "This object is the patient that is the subject of care related to this event.  It is identifiable by patient ID or equivalent.  The patient may be either human or animal."
+msgstr ""
+
+#: 2
+msgctxt "2"
+msgid "Location"
+msgstr ""
+
+#: 2@definition
+msgctxt "2@definition"
+msgid "This is a location identified as related to the event.  This is usually the location where the event took place.  Note that for shipping, the usual events are arrival at a location or departure from a location."
+msgstr ""
+
+#: 3
+msgctxt "3"
+msgid "Report"
+msgstr ""
+
+#: 3@definition
+msgctxt "3@definition"
+msgid "This object is any kind of persistent document created as a result of the event.  This could be a paper report, film, electronic report, DICOM Study, etc.  Issues related to medical records life cycle management are conveyed elsewhere."
+msgstr ""
+
+#: 4
+msgctxt "4"
+msgid "Domain Resource"
+msgstr ""
+
+#: 4@definition
+msgctxt "4@definition"
+msgid "A logical object related to a health record event.  This is any healthcare  specific resource (object) not restricted to FHIR defined Resources."
+msgstr ""
+
+#: 5
+msgctxt "5"
+msgid "Master file"
+msgstr ""
+
+#: 5@definition
+msgctxt "5@definition"
+msgid "This is any configurable file used to control creation of documents.  Examples include the objects maintained by the HL7 Master File transactions, Value Sets, etc."
+msgstr ""
+
+#: 6
+msgctxt "6"
+msgid "User"
+msgstr ""
+
+#: 6@definition
+msgctxt "6@definition"
+msgid "A human participant not otherwise identified by some other category."
+msgstr ""
+
+#: 7
+msgctxt "7"
+msgid "List"
+msgstr ""
+
+#: 7@definition
+msgctxt "7@definition"
+msgid "(deprecated)."
+msgstr ""
+
+#: 8
+msgctxt "8"
+msgid "Doctor"
+msgstr ""
+
+#: 8@definition
+msgctxt "8@definition"
+msgid "Typically, a licensed person who is providing or performing care related to the event, generally a physician.   The key distinction between doctor and practitioner is with regards to their role, not the licensing.  The doctor is the human who actually performed the work.  The practitioner is the human or organization that is responsible for the work."
+msgstr ""
+
+#: 9
+msgctxt "9"
+msgid "Subscriber"
+msgstr ""
+
+#: 9@definition
+msgctxt "9@definition"
+msgid "A person or system that is being notified as part of the event.  This is relevant in situations where automated systems provide notifications to other parties when an event took place."
+msgstr ""
+
+#: 10
+msgctxt "10"
+msgid "Guarantor"
+msgstr ""
+
+#: 10@definition
+msgctxt "10@definition"
+msgid "Insurance company, or any other organization who accepts responsibility for paying for the healthcare event."
+msgstr ""
+
+#: 11
+msgctxt "11"
+msgid "Security User Entity"
+msgstr ""
+
+#: 11@definition
+msgctxt "11@definition"
+msgid "A person or active system object involved in the event with a security role."
+msgstr ""
+
+#: 12
+msgctxt "12"
+msgid "Security User Group"
+msgstr ""
+
+#: 12@definition
+msgctxt "12@definition"
+msgid "A person or system object involved in the event with the authority to modify security roles of other objects."
+msgstr ""
+
+#: 13
+msgctxt "13"
+msgid "Security Resource"
+msgstr ""
+
+#: 13@definition
+msgctxt "13@definition"
+msgid "A passive object, such as a role table, that is relevant to the event."
+msgstr ""
+
+#: 14
+msgctxt "14"
+msgid "Security Granularity Definition"
+msgstr ""
+
+#: 14@definition
+msgctxt "14@definition"
+msgid "(deprecated)  Relevant to certain RBAC security methodologies."
+msgstr ""
+
+#: 15
+msgctxt "15"
+msgid "Practitioner"
+msgstr ""
+
+#: 15@definition
+msgctxt "15@definition"
+msgid "Any person or organization responsible for providing care.  This encompasses all forms of care, licensed or otherwise, and all sorts of teams and care groups. Note the distinction between practitioner and the doctor that actually provided the care to the patient."
+msgstr ""
+
+#: 16
+msgctxt "16"
+msgid "Data Destination"
+msgstr ""
+
+#: 16@definition
+msgctxt "16@definition"
+msgid "The source or destination for data transfer, when it does not match some other role."
+msgstr ""
+
+#: 17
+msgctxt "17"
+msgid "Data Repository"
+msgstr ""
+
+#: 17@definition
+msgctxt "17@definition"
+msgid "A source or destination for data transfer that acts as an archive, database, or similar role."
+msgstr ""
+
+#: 18
+msgctxt "18"
+msgid "Schedule"
+msgstr ""
+
+#: 18@definition
+msgctxt "18@definition"
+msgid "An object that holds schedule information.  This could be an appointment book, availability information, etc."
+msgstr ""
+
+#: 19
+msgctxt "19"
+msgid "Customer"
+msgstr ""
+
+#: 19@definition
+msgctxt "19@definition"
+msgid "An organization or person that is the recipient of services.  This could be an organization that is buying services for a patient, or a person that is buying services for an animal."
+msgstr ""
+
+#: 20
+msgctxt "20"
+msgid "Job"
+msgstr ""
+
+#: 20@definition
+msgctxt "20@definition"
+msgid "An order, task, work item, procedure step, or other description of work to be performed; e.g. a particular instance of an MPPS."
+msgstr ""
+
+#: 21
+msgctxt "21"
+msgid "Job Stream"
+msgstr ""
+
+#: 21@definition
+msgctxt "21@definition"
+msgid "A list of jobs or a system that provides lists of jobs; e.g. an MWL SCP."
+msgstr ""
+
+#: 22
+msgctxt "22"
+msgid "Table"
+msgstr ""
+
+#: 22@definition
+msgctxt "22@definition"
+msgid "(Deprecated)."
+msgstr ""
+
+#: 23
+msgctxt "23"
+msgid "Routing Criteria"
+msgstr ""
+
+#: 23@definition
+msgctxt "23@definition"
+msgid "An object that specifies or controls the routing or delivery of items.  For example, a distribution list is the routing criteria for mail.  The items delivered may be documents, jobs, or other objects."
+msgstr ""
+
+#: 24
+msgctxt "24"
+msgid "Query"
+msgstr ""
+
+#: 24@definition
+msgctxt "24@definition"
+msgid "The contents of a query.  This is used to capture the contents of any kind of query.  For security surveillance purposes knowing the queries being made is very important."
+msgstr ""

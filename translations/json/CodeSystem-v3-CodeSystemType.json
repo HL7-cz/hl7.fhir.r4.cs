@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-CodeSystemType",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "E",
+      "source" : "External",
+      "target" : ""
+    },
+    {
+      "id" : "E@definition",
+      "source" : "Code system is created and maintained by an organization outside of HL7",
+      "target" : ""
+    },
+    {
+      "id" : "EI",
+      "source" : "external-internal",
+      "target" : ""
+    },
+    {
+      "id" : "EI@definition",
+      "source" : "Code system is created and updated by an organization outside of HL7, but an internal copy is mainted by HL7 for convenience",
+      "target" : ""
+    },
+    {
+      "id" : "I",
+      "source" : "Internal",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Code system is created and maintained by HL7",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,93 @@
+{
+  "id" : "CodeSystem-device-status-reason",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "online",
+      "source" : "Online",
+      "target" : ""
+    },
+    {
+      "id" : "online@definition",
+      "original" : "The device is off.",
+      "source" : "The device is online.",
+      "target" : "!!"
+    },
+    {
+      "id" : "paused",
+      "source" : "Paused",
+      "target" : ""
+    },
+    {
+      "id" : "paused@definition",
+      "source" : "The device is paused.",
+      "target" : ""
+    },
+    {
+      "id" : "standby",
+      "source" : "Standby",
+      "target" : ""
+    },
+    {
+      "id" : "standby@definition",
+      "source" : "The device is ready but not actively operating.",
+      "target" : ""
+    },
+    {
+      "id" : "offline",
+      "source" : "Offline",
+      "target" : ""
+    },
+    {
+      "id" : "offline@definition",
+      "source" : "The device is offline.",
+      "target" : ""
+    },
+    {
+      "id" : "not-ready",
+      "source" : "Not Ready",
+      "target" : ""
+    },
+    {
+      "id" : "not-ready@definition",
+      "source" : "The device is not ready.",
+      "target" : ""
+    },
+    {
+      "id" : "transduc-discon",
+      "source" : "Transducer Disconnected",
+      "target" : ""
+    },
+    {
+      "id" : "transduc-discon@definition",
+      "source" : "The device transducer is disconnected.",
+      "target" : ""
+    },
+    {
+      "id" : "hw-discon",
+      "source" : "Hardware Disconnected",
+      "target" : ""
+    },
+    {
+      "id" : "hw-discon@definition",
+      "source" : "The device hardware is disconnected.",
+      "target" : ""
+    },
+    {
+      "id" : "off",
+      "source" : "Off",
+      "target" : ""
+    },
+    {
+      "id" : "off@definition",
+      "source" : "The device is off.",
+      "target" : ""
+    },
+    {
+      "id" : "!!online@definition",
+      "source" : "The device is off.",
+      "target" : ""
+    }]
+  }]
+}

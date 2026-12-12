@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-guidance-response-status",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "success",
+      "source" : "Success",
+      "target" : ""
+    },
+    {
+      "id" : "success@definition",
+      "source" : "The request was processed successfully.",
+      "target" : ""
+    },
+    {
+      "id" : "data-requested",
+      "source" : "Data Requested",
+      "target" : ""
+    },
+    {
+      "id" : "data-requested@definition",
+      "source" : "The request was processed successfully, but more data may result in a more complete evaluation.",
+      "target" : ""
+    },
+    {
+      "id" : "data-required",
+      "source" : "Data Required",
+      "target" : ""
+    },
+    {
+      "id" : "data-required@definition",
+      "source" : "The request was processed, but more data is required to complete the evaluation.",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : ""
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The request is currently being processed.",
+      "target" : ""
+    },
+    {
+      "id" : "failure",
+      "source" : "Failure",
+      "target" : ""
+    },
+    {
+      "id" : "failure@definition",
+      "source" : "The request was not processed successfully.",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered In Error",
+      "target" : ""
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The response was entered in error.",
+      "target" : ""
+    }]
+  }]
+}

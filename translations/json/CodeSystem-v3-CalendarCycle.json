@@ -1,0 +1,232 @@
+{
+  "id" : "CodeSystem-v3-CalendarCycle",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "_CalendarCycleOneLetter",
+      "source" : "CalendarCycleOneLetter",
+      "target" : ""
+    },
+    {
+      "id" : "_CalendarCycleTwoLetter",
+      "source" : "CalendarCycleTwoLetter",
+      "target" : ""
+    },
+    {
+      "id" : "WM",
+      "source" : "week of the month",
+      "target" : ""
+    },
+    {
+      "id" : "WM@definition",
+      "source" : "The week with the month's first Thursday in it (analagous to the ISO 8601 definition for week of the year).",
+      "target" : ""
+    },
+    {
+      "id" : "CW",
+      "source" : "week (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "W",
+      "source" : "week (continuous)",
+      "target" : null
+    },
+    {
+      "id" : "CY",
+      "source" : "year",
+      "target" : ""
+    },
+    {
+      "id" : "Y",
+      "source" : "year",
+      "target" : null
+    },
+    {
+      "id" : "D",
+      "source" : "day of the month",
+      "target" : ""
+    },
+    {
+      "id" : "DM",
+      "source" : "day of the month",
+      "target" : null
+    },
+    {
+      "id" : "DW",
+      "source" : "day of the week (begins with Monday)",
+      "target" : ""
+    },
+    {
+      "id" : "J",
+      "source" : "day of the week (begins with Monday)",
+      "target" : null
+    },
+    {
+      "id" : "H",
+      "source" : "hour of the day",
+      "target" : ""
+    },
+    {
+      "id" : "HD",
+      "source" : "hour of the day",
+      "target" : null
+    },
+    {
+      "id" : "M",
+      "source" : "month of the year",
+      "target" : ""
+    },
+    {
+      "id" : "MY",
+      "source" : "month of the year",
+      "target" : null
+    },
+    {
+      "id" : "N",
+      "source" : "minute of the hour",
+      "target" : ""
+    },
+    {
+      "id" : "NH",
+      "source" : "minute of the hour",
+      "target" : null
+    },
+    {
+      "id" : "S",
+      "source" : "second of the minute",
+      "target" : ""
+    },
+    {
+      "id" : "SN",
+      "source" : "second of the minute",
+      "target" : null
+    },
+    {
+      "id" : "_GregorianCalendarCycle",
+      "source" : "GregorianCalendarCycle",
+      "target" : null
+    },
+    {
+      "id" : "CD",
+      "source" : "day (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "CH",
+      "source" : "hour (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "CM",
+      "source" : "month (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "CN",
+      "source" : "minute (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "CS",
+      "source" : "second (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "DY",
+      "source" : "day of the year",
+      "target" : ""
+    },
+    {
+      "id" : "WY",
+      "source" : "week of the year",
+      "target" : ""
+    },
+    {
+      "id" : "!!_CalendarCycleOneLetter@definition",
+      "source" : "CalendarCycleOneLetter",
+      "target" : ""
+    },
+    {
+      "id" : "!!CW@definition",
+      "source" : "week (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CY@definition",
+      "source" : "year",
+      "target" : ""
+    },
+    {
+      "id" : "!!D@definition",
+      "source" : "day of the month",
+      "target" : ""
+    },
+    {
+      "id" : "!!DW@definition",
+      "source" : "day of the week (begins with Monday)",
+      "target" : ""
+    },
+    {
+      "id" : "!!H@definition",
+      "source" : "hour of the day",
+      "target" : ""
+    },
+    {
+      "id" : "!!M@definition",
+      "source" : "month of the year",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@definition",
+      "source" : "minute of the hour",
+      "target" : ""
+    },
+    {
+      "id" : "!!S@definition",
+      "source" : "second of the minute",
+      "target" : ""
+    },
+    {
+      "id" : "!!_CalendarCycleTwoLetter@definition",
+      "source" : "CalendarCycleTwoLetter",
+      "target" : ""
+    },
+    {
+      "id" : "!!CD@definition",
+      "source" : "day (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CH@definition",
+      "source" : "hour (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CM@definition",
+      "source" : "month (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CN@definition",
+      "source" : "minute (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "!!CS@definition",
+      "source" : "second (continuous)",
+      "target" : ""
+    },
+    {
+      "id" : "!!DY@definition",
+      "source" : "day of the year",
+      "target" : ""
+    },
+    {
+      "id" : "!!WY@definition",
+      "source" : "week of the year",
+      "target" : ""
+    }]
+  }]
+}

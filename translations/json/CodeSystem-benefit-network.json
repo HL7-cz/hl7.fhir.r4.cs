@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-benefit-network",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "in",
+      "source" : "In Network",
+      "target" : ""
+    },
+    {
+      "id" : "in@definition",
+      "source" : "Services rendered by a Network provider",
+      "target" : ""
+    },
+    {
+      "id" : "out",
+      "source" : "Out of Network",
+      "target" : ""
+    },
+    {
+      "id" : "out@definition",
+      "source" : "Services rendered by a provider who is not in the Network",
+      "target" : ""
+    },
+    {
+      "id" : "negotiated",
+      "source" : "Negotiated Service or Product",
+      "target" : null
+    },
+    {
+      "id" : "negotiated@definition",
+      "source" : "Special negotiated status for a service or product in relation to a patient's coverage that is established outside of a formal network contract",
+      "target" : null
+    }]
+  }]
+}

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-adverse-event-outcome",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "resolved",
+      "source" : "Resolved",
+      "target" : ""
+    },
+    {
+      "id" : "recovering",
+      "source" : "Recovering",
+      "target" : ""
+    },
+    {
+      "id" : "ongoing",
+      "source" : "Ongoing",
+      "target" : ""
+    },
+    {
+      "id" : "resolvedWithSequelae",
+      "source" : "Resolved with Sequelae",
+      "target" : ""
+    },
+    {
+      "id" : "fatal",
+      "source" : "Fatal",
+      "target" : ""
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-repository-type" original="Resource CodeSystem-repository-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-repository-type" resname="directlink">
+        <source>Click and see</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="directlink@definition">
+        <source>When URL is clicked, the resource can be seen directly (by webpage or by download link format).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="openapi">
+        <source>The URL is the RESTful or other kind of API that can access to the result.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="openapi@definition">
+        <source>When the API method (e.g. [base_url]/[parameter]) related with the URL of the website is executed, the resource can be seen directly (usually in JSON or XML format).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="login">
+        <source>Result cannot be access unless an account is logged in</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="login@definition">
+        <source>When logged into the website, the resource can be seen.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="oauth">
+        <source>Result need to be fetched with API and need LOGIN( or cookies are required when visiting the link of resource)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="oauth@definition">
+        <source>When logged in and  follow the API in the website related with URL, the resource can be seen.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="other">
+        <source>Some other complicated or particular way to get resource from URL.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-repository-type" resname="other@definition">
+        <source>Some other complicated or particular way to get resource from URL.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,168 @@
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: A
+msgctxt "A"
+msgid "Add"
+msgstr ""
+
+#: A@definition
+msgctxt "A@definition"
+msgid "Description:The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)"
+msgstr ""
+
+#: AR
+msgctxt "AR"
+msgid "Add or Replace"
+msgstr ""
+
+#: AR@definition
+msgctxt "AR@definition"
+msgid "Description:The item was (or is to be) either added or replaced."
+msgstr ""
+
+#: D
+msgctxt "D"
+msgid "Remove"
+msgstr ""
+
+#: D@definition
+msgctxt "D@definition"
+msgid "Description:The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items."
+msgstr ""
+
+#: K
+msgctxt "K"
+msgid "Key"
+msgstr ""
+
+#: K@definition
+msgctxt "K@definition"
+msgid "Description:This item is part of the identifying information for this object."
+msgstr ""
+
+#: N
+msgctxt "N"
+msgid "No Change"
+msgstr ""
+
+#: N@definition
+msgctxt "N@definition"
+msgid "Description:There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed."
+msgstr ""
+
+#: R
+msgctxt "R"
+msgid "Replace"
+msgstr ""
+
+#: R@definition
+msgctxt "R@definition"
+msgid "Description:The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)"
+msgstr ""
+
+#: REF
+msgctxt "REF"
+msgid "Reference"
+msgstr ""
+
+#: REF@definition
+msgctxt "REF@definition"
+msgid "Description:This item provides enough information to allow a processing system to locate the full applicable record by identifying the object."
+msgstr ""
+
+#: U
+msgctxt "U"
+msgid "Unknown"
+msgstr ""
+
+#: U@definition
+msgctxt "U@definition"
+msgid "Description:Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property."
+msgstr ""
+
+#: _SetUpdateMode
+msgctxt "_SetUpdateMode"
+msgid "SetUpdateMode"
+msgstr ""
+
+#: _SetUpdateMode@definition
+msgctxt "_SetUpdateMode@definition"
+msgid "These concepts apply when the element and/or message is updating a set of items."
+msgstr ""
+
+#: ESA
+msgctxt "ESA"
+msgid "Set Add"
+msgstr ""
+
+#: ESA@definition
+msgctxt "ESA@definition"
+msgid "Add the message element to the collection of items on the receiving system that correspond to the message element."
+msgstr ""
+
+#: ESAC
+msgctxt "ESAC"
+msgid "Set Add or Change"
+msgstr ""
+
+#: ESAC@definition
+msgctxt "ESAC@definition"
+msgid "Change the item on the receiving system that corresponds to this message element; if a matching element does not exist, add a new one created with the values in the message."
+msgstr ""
+
+#: ESC
+msgctxt "ESC"
+msgid "Set Change"
+msgstr ""
+
+#: ESC@definition
+msgctxt "ESC@definition"
+msgid "Change the item on the receiving system that corresponds to this message element; do not process if a matching element does not exist."
+msgstr ""
+
+#: ESD
+msgctxt "ESD"
+msgid "Set Delete"
+msgstr ""
+
+#: ESD@definition
+msgctxt "ESD@definition"
+msgid "Delete the item on the receiving system that corresponds to this message element."
+msgstr ""
+
+#: AU
+msgctxt "AU"
+msgid "Add or Update"
+msgstr ""
+
+#: AU@definition
+msgctxt "AU@definition"
+msgid "Description: AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection."
+msgstr ""
+
+#: I
+msgctxt "I"
+msgid "Ignore"
+msgstr ""
+
+#: I@definition
+msgctxt "I@definition"
+msgid "Ignore this role, it is not relevant to the update."
+msgstr ""
+
+#: V
+msgctxt "V"
+msgid "Verify"
+msgstr ""
+
+#: V@definition
+msgctxt "V@definition"
+msgid "Verify - this message element must match a value already in the receiving systems database in order to process the message."
+msgstr ""

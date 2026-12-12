@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-bundle-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "document",
+      "source" : "Document",
+      "target" : ""
+    },
+    {
+      "id" : "document@definition",
+      "source" : "The bundle is a document. The first resource is a Composition.",
+      "target" : ""
+    },
+    {
+      "id" : "message",
+      "source" : "Message",
+      "target" : ""
+    },
+    {
+      "id" : "message@definition",
+      "source" : "The bundle is a message. The first resource is a MessageHeader.",
+      "target" : ""
+    },
+    {
+      "id" : "transaction",
+      "source" : "Transaction",
+      "target" : ""
+    },
+    {
+      "id" : "transaction@definition",
+      "source" : "The bundle is a transaction - intended to be processed by a server as an atomic commit.",
+      "target" : ""
+    },
+    {
+      "id" : "transaction-response",
+      "source" : "Transaction Response",
+      "target" : ""
+    },
+    {
+      "id" : "transaction-response@definition",
+      "source" : "The bundle is a transaction response. Because the response is a transaction response, the transaction has succeeded, and all responses are error free.",
+      "target" : ""
+    },
+    {
+      "id" : "batch",
+      "source" : "Batch",
+      "target" : ""
+    },
+    {
+      "id" : "batch@definition",
+      "source" : "The bundle is a set of actions - intended to be processed by a server as a group of independent actions.",
+      "target" : ""
+    },
+    {
+      "id" : "batch-response",
+      "source" : "Batch Response",
+      "target" : ""
+    },
+    {
+      "id" : "batch-response@definition",
+      "source" : "The bundle is a batch response. Note that as a batch, some responses may indicate failure and others success.",
+      "target" : ""
+    },
+    {
+      "id" : "history",
+      "source" : "History List",
+      "target" : ""
+    },
+    {
+      "id" : "history@definition",
+      "source" : "The bundle is a list of resources from a history interaction on a server.",
+      "target" : ""
+    },
+    {
+      "id" : "searchset",
+      "source" : "Search Results",
+      "target" : ""
+    },
+    {
+      "id" : "searchset@definition",
+      "source" : "The bundle is a list of resources returned as a result of a search/query interaction, operation, or message.",
+      "target" : ""
+    },
+    {
+      "id" : "collection",
+      "source" : "Collection",
+      "target" : ""
+    },
+    {
+      "id" : "collection@definition",
+      "source" : "The bundle is a set of resources collected into a single package for ease of distribution that imposes no processing obligations or behavioral rules beyond persistence.",
+      "target" : ""
+    }]
+  }]
+}

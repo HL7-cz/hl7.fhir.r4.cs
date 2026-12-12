@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-medicationrequest-course-of-therapy",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "continuous",
+      "source" : "Continuous long term therapy",
+      "target" : ""
+    },
+    {
+      "id" : "continuous@definition",
+      "source" : "A medication which is expected to be continued beyond the present order and which the patient should be assumed to be taking unless explicitly stopped.",
+      "target" : ""
+    },
+    {
+      "id" : "acute",
+      "source" : "Short course (acute) therapy",
+      "target" : ""
+    },
+    {
+      "id" : "acute@definition",
+      "source" : "A medication which the patient is only expected to consume for the duration of the current order and which is not expected to be renewed.",
+      "target" : ""
+    },
+    {
+      "id" : "seasonal",
+      "source" : "Seasonal",
+      "target" : ""
+    },
+    {
+      "id" : "seasonal@definition",
+      "source" : "A medication which is expected to be used on a part time basis at certain times of the year",
+      "target" : ""
+    }]
+  }]
+}

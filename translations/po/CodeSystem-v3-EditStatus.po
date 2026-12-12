@@ -1,0 +1,51 @@
+
+# null
+#: A
+msgid "Active"
+msgstr ""
+
+# null
+#: A@definition
+msgid "The item has been reviewed and approved and is now valid for use in HL7 standards and messages."
+msgstr ""
+
+# null
+#: I
+msgid "Inactive"
+msgstr ""
+
+# null
+#: I@definition
+msgid "A previously active item has been retired from use. The item may exist as previously stored data in a database, but no current or new HL7 standards or messges should use this item. The code for an inactive item will not be reused by HL7."
+msgstr ""
+
+# null
+#: O
+msgid "Obsolete"
+msgstr ""
+
+# null
+#: O@definition
+msgid "A previously active item that is scheduled to be retired from use, but for practical reasons can not be immediately inactivated. It is still legal to use an obsolete item in HL7 standards or messages, but those creating new messages should make every effort to use an active concept instead."
+msgstr ""
+
+# null
+#: P
+msgid "Proposed"
+msgstr ""
+
+# null
+#: P@definition
+msgid "The item has been suggested for incorporation but has not been officially approved. The item is not yet legal for use in HL7 standards and messages."
+msgstr ""
+
+# null
+#: R
+msgid "Rejected"
+msgstr ""
+
+# null
+#: R@definition
+msgid "The item has been reviewed and rejected. The item is not legal for use in HL7 standards and messages."
+msgstr ""
+

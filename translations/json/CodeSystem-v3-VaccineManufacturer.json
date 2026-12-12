@@ -1,0 +1,461 @@
+{
+  "id" : "CodeSystem-v3-VaccineManufacturer",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "AB",
+      "source" : "Abbott Laboratories (includes Ross Products Division)",
+      "target" : ""
+    },
+    {
+      "id" : "AB@definition",
+      "source" : "Abbott Laboratories (includes Ross Products Division)",
+      "target" : ""
+    },
+    {
+      "id" : "AD",
+      "source" : "Adams Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "AD@definition",
+      "source" : "Adams Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "ALP",
+      "source" : "Alpha Therapeutic Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "ALP@definition",
+      "source" : "Alpha Therapeutic Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "AR",
+      "source" : "Armour [Inactive - use CEN]",
+      "target" : ""
+    },
+    {
+      "id" : "AR@definition",
+      "original" : "Armour [Inactive-use CEN]",
+      "source" : "Armour \\[Inactive-use CEN\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "AVI",
+      "source" : "Aviron",
+      "target" : ""
+    },
+    {
+      "id" : "AVI@definition",
+      "source" : "Aviron",
+      "target" : ""
+    },
+    {
+      "id" : "BA",
+      "source" : "Baxter Healthcare Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "BA@definition",
+      "source" : "Baxter Healthcare Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "BAY",
+      "source" : "Bayer Corporation (includes Miles, Inc. and Cutter Laboratories)",
+      "target" : ""
+    },
+    {
+      "id" : "BAY@definition",
+      "source" : "Bayer Corporation (includes Miles, Inc. and Cutter Laboratories)",
+      "target" : ""
+    },
+    {
+      "id" : "BP",
+      "source" : "Berna Products [Inactive - use BPC]",
+      "target" : ""
+    },
+    {
+      "id" : "BP@definition",
+      "original" : "Berna Products [Inactive-use BPC]",
+      "source" : "Berna Products \\[Inactive-use BPC\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "BPC",
+      "source" : "Berna Products Corporation (includes Swiss Serum and Vaccine Institute Berne)",
+      "target" : ""
+    },
+    {
+      "id" : "BPC@definition",
+      "source" : "Berna Products Corporation (includes Swiss Serum and Vaccine Institute Berne)",
+      "target" : ""
+    },
+    {
+      "id" : "CEN",
+      "source" : "Centeon L.L.C. (includes Armour Pharmaceutical Company)",
+      "target" : ""
+    },
+    {
+      "id" : "CEN@definition",
+      "source" : "Centeon L.L.C. (includes Armour Pharmaceutical Company)",
+      "target" : ""
+    },
+    {
+      "id" : "CHI",
+      "source" : "Chiron Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "CHI@definition",
+      "source" : "Chiron Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "CON",
+      "source" : "Connaught [Inactive - use PMC]",
+      "target" : ""
+    },
+    {
+      "id" : "CON@definition",
+      "original" : "Connaught [Inactive-use PMC]",
+      "source" : "Connaught \\[Inactive-use PMC\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "EVN",
+      "source" : "Evans Medical Limited (an affiliate of Medeva Pharmaceuticals, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "EVN@definition",
+      "source" : "Evans Medical Limited (an affiliate of Medeva Pharmaceuticals, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "GRE",
+      "source" : "Greer Laboratories, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "GRE@definition",
+      "source" : "Greer Laboratories, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "IAG",
+      "source" : "Immuno International AG",
+      "target" : ""
+    },
+    {
+      "id" : "IAG@definition",
+      "source" : "Immuno International AG",
+      "target" : ""
+    },
+    {
+      "id" : "IM",
+      "source" : "Merieux [Inactive - use PMC]",
+      "target" : ""
+    },
+    {
+      "id" : "IM@definition",
+      "original" : "Merieux [Inactive-use PMC]",
+      "source" : "Merieux \\[Inactive-use PMC\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "IUS",
+      "source" : "Immuno-U.S., Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "IUS@definition",
+      "source" : "Immuno-U.S., Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "JPN",
+      "source" : "The Research Foundation for Microbial Diseases of Osaka University (BIKEN)",
+      "target" : ""
+    },
+    {
+      "id" : "JPN@definition",
+      "source" : "The Research Foundation for Microbial Diseases of Osaka University (BIKEN)",
+      "target" : ""
+    },
+    {
+      "id" : "KGC",
+      "source" : "Korea Green Cross Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "KGC@definition",
+      "source" : "Korea Green Cross Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "LED",
+      "source" : "Lederle [Inactive - use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "LED@definition",
+      "original" : "Lederle [Inactive-use WAL]",
+      "source" : "Lederle \\[Inactive-use WAL\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "MA",
+      "source" : "Massachusetts Public Health Biologic Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "MA@definition",
+      "source" : "Massachusetts Public Health Biologic Laboratories",
+      "target" : ""
+    },
+    {
+      "id" : "MED",
+      "source" : "MedImmune, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "MED@definition",
+      "source" : "MedImmune, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "MIL",
+      "source" : "Miles [Inactive - use BAY]",
+      "target" : ""
+    },
+    {
+      "id" : "MIL@definition",
+      "original" : "Miles [Inactive-use BAY]",
+      "source" : "Miles \\[Inactive-use BAY\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "MIP",
+      "source" : "Bioport Corporation (formerly Michigan Biologic Products Institute)",
+      "target" : ""
+    },
+    {
+      "id" : "MIP@definition",
+      "source" : "Bioport Corporation (formerly Michigan Biologic Products Institute)",
+      "target" : ""
+    },
+    {
+      "id" : "MSD",
+      "source" : "Merck and Co., Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "MSD@definition",
+      "source" : "Merck & Co., Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "NAB",
+      "source" : "NABI (formerly North American Biologicals, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "NAB@definition",
+      "source" : "NABI (formerly North American Biologicals, Inc.)",
+      "target" : ""
+    },
+    {
+      "id" : "NAV",
+      "source" : "North American Vaccine, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "NAV@definition",
+      "source" : "North American Vaccine, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "NOV",
+      "source" : "Novartis Pharmaceutical Corporation (includes Ciba-Geigy Limited and Sandoz Limited)",
+      "target" : ""
+    },
+    {
+      "id" : "NOV@definition",
+      "source" : "Novartis Pharmaceutical Corporation (includes Ciba-Geigy Limited and Sandoz Limited)",
+      "target" : ""
+    },
+    {
+      "id" : "NYB",
+      "source" : "New York Blood Center",
+      "target" : ""
+    },
+    {
+      "id" : "NYB@definition",
+      "source" : "New York Blood Center",
+      "target" : ""
+    },
+    {
+      "id" : "ORT",
+      "source" : "Ortho Diagnostic Systems, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "ORT@definition",
+      "source" : "Ortho Diagnostic Systems, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "OTC",
+      "source" : "Organon Teknika Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "OTC@definition",
+      "source" : "Organon Teknika Corporation",
+      "target" : ""
+    },
+    {
+      "id" : "PD",
+      "source" : "Parkedale Pharmaceuticals (formerly Parke-Davis)",
+      "target" : ""
+    },
+    {
+      "id" : "PD@definition",
+      "source" : "Parkedale Pharmaceuticals (formerly Parke-Davis)",
+      "target" : ""
+    },
+    {
+      "id" : "PMC",
+      "source" : "Aventis Pasteur Inc. (formerly Pasteur Merieux Connaught; includes Connaught Laboratories and Pasteur Merieux)",
+      "target" : ""
+    },
+    {
+      "id" : "PMC@definition",
+      "source" : "Aventis Pasteur Inc. (formerly Pasteur Merieux Connaught; includes Connaught Laboratories and Pasteur Merieux)",
+      "target" : ""
+    },
+    {
+      "id" : "PRX",
+      "source" : "Praxis Biologics [Inactive - use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "PRX@definition",
+      "original" : "Praxis Biologics [Inactive-use WAL]",
+      "source" : "Praxis Biologics \\[Inactive-use WAL\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "SCL",
+      "source" : "Sclavo, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "SCL@definition",
+      "source" : "Sclavo, Inc.",
+      "target" : ""
+    },
+    {
+      "id" : "SI",
+      "source" : "Swiss Serum and Vaccine Inst. [Inactive - use BPC]",
+      "target" : ""
+    },
+    {
+      "id" : "SI@definition",
+      "original" : "Swiss Serum and Vaccine Inst. [Inactive-use BPC]",
+      "source" : "Swiss Serum and Vaccine Inst. \\[Inactive-use BPC\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "SKB",
+      "source" : "SmithKline Beecham",
+      "target" : ""
+    },
+    {
+      "id" : "SKB@definition",
+      "source" : "SmithKline Beecham",
+      "target" : ""
+    },
+    {
+      "id" : "USA",
+      "source" : "United States Army Medical Research and Materiel Command",
+      "target" : ""
+    },
+    {
+      "id" : "USA@definition",
+      "source" : "United States Army Medical Research and Materiel Command",
+      "target" : ""
+    },
+    {
+      "id" : "WA",
+      "source" : "Wyeth-Ayerst [Inactive - use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "WA@definition",
+      "original" : "Wyeth-Ayerst [Inactive-use WAL]",
+      "source" : "Wyeth-Ayerst \\[Inactive-use WAL\\]",
+      "target" : "!!"
+    },
+    {
+      "id" : "WAL",
+      "source" : "Wyeth-Ayerst (includes Wyeth-Lederle Vaccines and Pediatrics, Wyeth Laboratories, Lederle Laboratories, and Praxis Biologics)",
+      "target" : ""
+    },
+    {
+      "id" : "WAL@definition",
+      "source" : "Wyeth-Ayerst (includes Wyeth-Lederle Vaccines and Pediatrics, Wyeth Laboratories, Lederle Laboratories, and Praxis Biologics)",
+      "target" : ""
+    },
+    {
+      "id" : "!!AR@definition",
+      "source" : "Armour [Inactive-use CEN]",
+      "target" : ""
+    },
+    {
+      "id" : "!!BP@definition",
+      "source" : "Berna Products [Inactive-use BPC]",
+      "target" : ""
+    },
+    {
+      "id" : "!!CON@definition",
+      "source" : "Connaught [Inactive-use PMC]",
+      "target" : ""
+    },
+    {
+      "id" : "!!IM@definition",
+      "source" : "Merieux [Inactive-use PMC]",
+      "target" : ""
+    },
+    {
+      "id" : "!!LED@definition",
+      "source" : "Lederle [Inactive-use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "!!MIL@definition",
+      "source" : "Miles [Inactive-use BAY]",
+      "target" : ""
+    },
+    {
+      "id" : "!!PRX@definition",
+      "source" : "Praxis Biologics [Inactive-use WAL]",
+      "target" : ""
+    },
+    {
+      "id" : "!!SI@definition",
+      "source" : "Swiss Serum and Vaccine Inst. [Inactive-use BPC]",
+      "target" : ""
+    },
+    {
+      "id" : "!!WA@definition",
+      "source" : "Wyeth-Ayerst [Inactive-use WAL]",
+      "target" : ""
+    }]
+  }]
+}

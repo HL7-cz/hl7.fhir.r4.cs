@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-ex-procedure-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "primary",
+      "source" : "Primary procedure",
+      "target" : ""
+    },
+    {
+      "id" : "primary@definition",
+      "source" : "The first procedure in a series required to produce and overall patient outcome.",
+      "target" : ""
+    },
+    {
+      "id" : "secondary",
+      "source" : "Secondary procedure",
+      "target" : ""
+    },
+    {
+      "id" : "secondary@definition",
+      "source" : "The second procedure in a series required to produce and overall patient outcome.",
+      "target" : ""
+    }]
+  }]
+}

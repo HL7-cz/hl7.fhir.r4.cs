@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-devicealert-activationState" original="Resource CodeSystem-devicealert-activationState" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-devicealert-activationState" resname="on">
+        <source>On</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-activationState" resname="on@definition">
+        <source>The signal will be announciated during an alert condition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-activationState" resname="off">
+        <source>Off</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-activationState" resname="off@definition">
+        <source>The signal will not be announciated during an alert condition</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-activationState" resname="paused">
+        <source>Paused</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-devicealert-activationState" resname="paused@definition">
+        <source>Annunciation of the signal during an alert condition has been suppressed temporarily</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-versioning-policy" original="Resource CodeSystem-versioning-policy" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-versioning-policy" resname="no-version">
+        <source>No VersionId Support</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-versioning-policy" resname="no-version@definition">
+        <source>VersionId meta-property is not supported (server) or used (client).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-versioning-policy" resname="versioned">
+        <source>Versioned</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-versioning-policy" resname="versioned@definition">
+        <source>VersionId meta-property is supported (server) or used (client).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-versioning-policy" resname="versioned-update">
+        <source>VersionId tracked fully</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-versioning-policy" resname="versioned-update@definition">
+        <source>VersionId must be correct for updates (server) or will be specified (If-match header) for updates (client).</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

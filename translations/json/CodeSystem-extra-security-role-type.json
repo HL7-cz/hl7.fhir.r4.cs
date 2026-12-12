@@ -1,0 +1,62 @@
+{
+  "id" : "CodeSystem-extra-security-role-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "authserver",
+      "original" : "authorization server",
+      "source" : "Authorization Server",
+      "target" : "!!"
+    },
+    {
+      "id" : "authserver@definition",
+      "source" : "An entity providing authorization services to enable the electronic sharing of health-related information based on resource owner's preapproved permissions. For example, an UMA Authorization Server[UMA]",
+      "target" : ""
+    },
+    {
+      "id" : "datacollector",
+      "original" : "data collector",
+      "source" : "Data Collector",
+      "target" : "!!"
+    },
+    {
+      "id" : "datacollector@definition",
+      "source" : "An entity that collects information over which the data subject may have certain rights under policy or law to control that information's management and distribution by data collectors, including the right to access, retrieve, distribute, or delete that information.",
+      "target" : ""
+    },
+    {
+      "id" : "dataprocessor",
+      "original" : "data processor",
+      "source" : "Data Processor",
+      "target" : "!!"
+    },
+    {
+      "id" : "dataprocessor@definition",
+      "source" : "An entity that processes collected information over which the data subject may have certain rights under policy or law to control that information's management and distribution by data processors, including the right to access, retrieve, distribute, or delete that information.",
+      "target" : ""
+    },
+    {
+      "id" : "datasubject",
+      "original" : "data subject",
+      "source" : "Data Subject",
+      "target" : "!!"
+    },
+    {
+      "id" : "datasubject@definition",
+      "source" : "A person whose personal information is collected or processed, and who may have certain rights under policy or law to control that information's management and distribution by data collectors or processors, including the right to access, retrieve, distribute, or delete that information.",
+      "target" : ""
+    },
+    {
+      "id" : "humanuser",
+      "original" : "human user",
+      "source" : "Human User",
+      "target" : "!!"
+    },
+    {
+      "id" : "humanuser@definition",
+      "source" : "The human user that has participated.",
+      "target" : ""
+    }]
+  }]
+}

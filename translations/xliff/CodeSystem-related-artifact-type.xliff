@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-related-artifact-type" original="Resource CodeSystem-related-artifact-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="documentation">
+        <source>Documentation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="documentation@definition">
+        <source>Additional documentation for the knowledge resource. This would include additional instructions on usage as well as additional information on clinical context or appropriateness.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="justification">
+        <source>Justification</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="justification@definition">
+        <source>A summary of the justification for the knowledge resource including supporting evidence, relevant guidelines, or other clinically important information. This information is intended to provide a way to make the justification for the knowledge resource available to the consumer of interventions or results produced by the knowledge resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="citation">
+        <source>Citation</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="citation@definition">
+        <source>Bibliographic citation for papers, references, or other relevant material for the knowledge resource. This is intended to allow for citation of related material, but that was not necessarily specifically prepared in connection with this knowledge resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="predecessor">
+        <source>Predecessor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="predecessor@definition">
+        <source>The previous version of the knowledge resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="successor">
+        <source>Successor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="successor@definition">
+        <source>The next version of the knowledge resource.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="derived-from">
+        <source>Derived From</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="derived-from@definition">
+        <source>The knowledge resource is derived from the related artifact. This is intended to capture the relationship in which a particular knowledge resource is based on the content of another artifact, but is modified to capture either a different set of overall requirements, or a more specific set of requirements such as those involved in a particular institution or clinical setting.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="depends-on">
+        <source>Depends On</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="depends-on@definition">
+        <source>The knowledge resource depends on the given related artifact.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="composed-of">
+        <source>Composed Of</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-related-artifact-type" resname="composed-of@definition">
+        <source>The knowledge resource is composed of the given related artifact.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

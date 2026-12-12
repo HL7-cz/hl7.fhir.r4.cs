@@ -1,0 +1,221 @@
+{
+  "id" : "CodeSystem-v3-HL7UpdateMode",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "A",
+      "source" : "Add",
+      "target" : ""
+    },
+    {
+      "id" : "A@definition",
+      "original" : "Description:The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)",
+      "source" : "**Description:**The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "AR",
+      "source" : "Add or Replace",
+      "target" : ""
+    },
+    {
+      "id" : "AR@definition",
+      "original" : "Description:The item was (or is to be) either added or replaced.",
+      "source" : "**Description:**The item was (or is to be) either added or replaced.",
+      "target" : "!!"
+    },
+    {
+      "id" : "D",
+      "source" : "Remove",
+      "target" : ""
+    },
+    {
+      "id" : "D@definition",
+      "original" : "Description:The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items.",
+      "source" : "**Description:**The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items.",
+      "target" : "!!"
+    },
+    {
+      "id" : "K",
+      "source" : "Key",
+      "target" : ""
+    },
+    {
+      "id" : "K@definition",
+      "original" : "Description:This item is part of the identifying information for this object.",
+      "source" : "**Description:**This item is part of the identifying information for this object.",
+      "target" : "!!"
+    },
+    {
+      "id" : "N",
+      "source" : "No Change",
+      "target" : ""
+    },
+    {
+      "id" : "N@definition",
+      "original" : "Description:There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed.",
+      "source" : "**Description:**There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed.",
+      "target" : "!!"
+    },
+    {
+      "id" : "R",
+      "source" : "Replace",
+      "target" : ""
+    },
+    {
+      "id" : "R@definition",
+      "original" : "Description:The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)",
+      "source" : "**Description:**The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)",
+      "target" : "!!"
+    },
+    {
+      "id" : "REF",
+      "source" : "Reference",
+      "target" : ""
+    },
+    {
+      "id" : "REF@definition",
+      "original" : "Description:This item provides enough information to allow a processing system to locate the full applicable record by identifying the object.",
+      "source" : "**Description:**This item provides enough information to allow a processing system to locate the full applicable record by identifying the object.",
+      "target" : "!!"
+    },
+    {
+      "id" : "U",
+      "source" : "Unknown",
+      "target" : ""
+    },
+    {
+      "id" : "U@definition",
+      "original" : "Description:Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property.",
+      "source" : "**Description:**Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property.",
+      "target" : "!!"
+    },
+    {
+      "id" : "_SetUpdateMode",
+      "source" : "SetUpdateMode",
+      "target" : ""
+    },
+    {
+      "id" : "_SetUpdateMode@definition",
+      "source" : "These concepts apply when the element and/or message is updating a set of items.",
+      "target" : ""
+    },
+    {
+      "id" : "ESA",
+      "source" : "Set Add",
+      "target" : ""
+    },
+    {
+      "id" : "ESA@definition",
+      "source" : "Add the message element to the collection of items on the receiving system that correspond to the message element.",
+      "target" : ""
+    },
+    {
+      "id" : "ESAC",
+      "source" : "Set Add or Change",
+      "target" : ""
+    },
+    {
+      "id" : "ESAC@definition",
+      "source" : "Change the item on the receiving system that corresponds to this message element; if a matching element does not exist, add a new one created with the values in the message.",
+      "target" : ""
+    },
+    {
+      "id" : "ESC",
+      "source" : "Set Change",
+      "target" : ""
+    },
+    {
+      "id" : "ESC@definition",
+      "source" : "Change the item on the receiving system that corresponds to this message element; do not process if a matching element does not exist.",
+      "target" : ""
+    },
+    {
+      "id" : "ESD",
+      "source" : "Set Delete",
+      "target" : ""
+    },
+    {
+      "id" : "ESD@definition",
+      "source" : "Delete the item on the receiving system that corresponds to this message element.",
+      "target" : ""
+    },
+    {
+      "id" : "AU",
+      "source" : "Add or Update",
+      "target" : ""
+    },
+    {
+      "id" : "AU@definition",
+      "original" : "Description: AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection.",
+      "source" : "**Description:** AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection.",
+      "target" : "!!"
+    },
+    {
+      "id" : "I",
+      "source" : "Ignore",
+      "target" : ""
+    },
+    {
+      "id" : "I@definition",
+      "source" : "Ignore this role, it is not relevant to the update.",
+      "target" : ""
+    },
+    {
+      "id" : "V",
+      "source" : "Verify",
+      "target" : ""
+    },
+    {
+      "id" : "V@definition",
+      "source" : "Verify - this message element must match a value already in the receiving systems database in order to process the message.",
+      "target" : ""
+    },
+    {
+      "id" : "!!A@definition",
+      "source" : "Description:The item was (or is to be) added, having not been present immediately before. (If it is already present, this may be treated as an error condition.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!AR@definition",
+      "source" : "Description:The item was (or is to be) either added or replaced.",
+      "target" : ""
+    },
+    {
+      "id" : "!!D@definition",
+      "source" : "Description:The item was (or is to be) removed (sometimes referred to as deleted). If the item is part of a collection, delete any matching items.",
+      "target" : ""
+    },
+    {
+      "id" : "!!K@definition",
+      "source" : "Description:This item is part of the identifying information for this object.",
+      "target" : ""
+    },
+    {
+      "id" : "!!N@definition",
+      "source" : "Description:There was (or is to be) no change to the item. This is primarily used when this element has not changed, but other attributes in the instance have changed.",
+      "target" : ""
+    },
+    {
+      "id" : "!!R@definition",
+      "source" : "Description:The item existed previously and has (or is to be) revised. (If an item does not already exist, this may be treated as an error condition.)",
+      "target" : ""
+    },
+    {
+      "id" : "!!REF@definition",
+      "source" : "Description:This item provides enough information to allow a processing system to locate the full applicable record by identifying the object.",
+      "target" : ""
+    },
+    {
+      "id" : "!!U@definition",
+      "source" : "Description:Description:</b>It is not specified whether or what kind of change has occurred to the item, or whether the item is present as a reference or identifying property.",
+      "target" : ""
+    },
+    {
+      "id" : "!!AU@definition",
+      "source" : "Description: AU: If this item exists, update it with these values. If it does not exist, create it with these values. If the item is part of the collection, update each item that matches this item, and if no items match, add a new item to the collection.",
+      "target" : ""
+    }]
+  }]
+}

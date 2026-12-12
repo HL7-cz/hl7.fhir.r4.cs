@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-permitted-data-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "Quantity",
+      "source" : "Quantity",
+      "target" : ""
+    },
+    {
+      "id" : "Quantity@definition",
+      "source" : "A measured amount.",
+      "target" : ""
+    },
+    {
+      "id" : "CodeableConcept",
+      "source" : "CodeableConcept",
+      "target" : ""
+    },
+    {
+      "id" : "CodeableConcept@definition",
+      "source" : "A coded concept from a reference terminology and/or text.",
+      "target" : ""
+    },
+    {
+      "id" : "string",
+      "source" : "string",
+      "target" : ""
+    },
+    {
+      "id" : "string@definition",
+      "source" : "A sequence of Unicode characters.",
+      "target" : ""
+    },
+    {
+      "id" : "boolean",
+      "source" : "boolean",
+      "target" : ""
+    },
+    {
+      "id" : "boolean@definition",
+      "source" : "true or false.",
+      "target" : ""
+    },
+    {
+      "id" : "integer",
+      "source" : "integer",
+      "target" : ""
+    },
+    {
+      "id" : "integer@definition",
+      "source" : "A signed integer.",
+      "target" : ""
+    },
+    {
+      "id" : "Range",
+      "source" : "Range",
+      "target" : ""
+    },
+    {
+      "id" : "Range@definition",
+      "source" : "A set of values bounded by low and high.",
+      "target" : ""
+    },
+    {
+      "id" : "Ratio",
+      "source" : "Ratio",
+      "target" : ""
+    },
+    {
+      "id" : "Ratio@definition",
+      "source" : "A ratio of two Quantity values - a numerator and a denominator.",
+      "target" : ""
+    },
+    {
+      "id" : "SampledData",
+      "source" : "SampledData",
+      "target" : ""
+    },
+    {
+      "id" : "SampledData@definition",
+      "source" : "A series of measurements taken by a device.",
+      "target" : ""
+    },
+    {
+      "id" : "time",
+      "source" : "time",
+      "target" : ""
+    },
+    {
+      "id" : "time@definition",
+      "source" : "A time during the day, in the format hh:mm:ss.",
+      "target" : ""
+    },
+    {
+      "id" : "dateTime",
+      "source" : "dateTime",
+      "target" : ""
+    },
+    {
+      "id" : "dateTime@definition",
+      "source" : "A date, date-time or partial date (e.g. just year or year + month) as used in human communication.",
+      "target" : ""
+    },
+    {
+      "id" : "Period",
+      "source" : "Period",
+      "target" : ""
+    },
+    {
+      "id" : "Period@definition",
+      "source" : "A time range defined by start and end date/time.",
+      "target" : ""
+    }]
+  }]
+}

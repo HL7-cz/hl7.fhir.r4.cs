@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-participantrequired",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "required",
+      "source" : "Required",
+      "target" : ""
+    },
+    {
+      "id" : "required@definition",
+      "source" : "The participant is required to attend the appointment.",
+      "target" : ""
+    },
+    {
+      "id" : "optional",
+      "source" : "Optional",
+      "target" : ""
+    },
+    {
+      "id" : "optional@definition",
+      "source" : "The participant may optionally attend the appointment.",
+      "target" : ""
+    },
+    {
+      "id" : "information-only",
+      "source" : "Information Only",
+      "target" : ""
+    },
+    {
+      "id" : "information-only@definition",
+      "source" : "The participant is excluded from the appointment, and might not be informed of the appointment taking place. (Appointment is about them, not for them - such as 2 doctors discussing results about a patient's test).",
+      "target" : ""
+    }]
+  }]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="en" target-language="cs" id="CodeSystem-resource-validation-mode" original="Resource CodeSystem-resource-validation-mode" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="create">
+        <source>Validate for Create</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="create@definition">
+        <source>The server checks the content, and then checks that the content would be acceptable as a create (e.g. that the content would not violate any uniqueness constraints).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="update">
+        <source>Validate for Update</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="update@definition">
+        <source>The server checks the content, and then checks that it would accept it as an update against the nominated specific resource (e.g. that there are no changes to immutable fields the server does not allow to change and checking version integrity if appropriate).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="delete">
+        <source>Validate for Delete</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="delete@definition">
+        <source>The server ignores the content and checks that the nominated resource is allowed to be deleted (e.g. checking referential integrity rules).</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="profile">
+        <source>Validate Against a Profile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-resource-validation-mode" resname="profile@definition">
+        <source>The server checks an existing resource (must be nominated by id, not provided as a parameter) as valid against the nominated profile.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

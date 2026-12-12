@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-citation-classification-type",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "citation-source",
+      "source" : "Citation Source",
+      "target" : ""
+    },
+    {
+      "id" : "citation-source@definition",
+      "source" : "Citation repository where this citation was created or copied from",
+      "target" : ""
+    },
+    {
+      "id" : "medline-owner",
+      "source" : "MEDLINE Citation Owner",
+      "target" : ""
+    },
+    {
+      "id" : "medline-owner@definition",
+      "source" : "The party responsible for creating and validating the MEDLINE citation",
+      "target" : ""
+    },
+    {
+      "id" : "fevir-platform-use",
+      "source" : "FEvIR Platform Use",
+      "target" : ""
+    },
+    {
+      "id" : "fevir-platform-use@definition",
+      "source" : "Used for Citation sharing on the Fast Evidence Interoperability Resources (FEvIR) Platform",
+      "target" : ""
+    }]
+  }]
+}

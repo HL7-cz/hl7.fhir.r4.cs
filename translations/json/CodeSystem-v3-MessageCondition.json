@@ -1,0 +1,137 @@
+{
+  "id" : "CodeSystem-v3-MessageCondition",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "0",
+      "source" : "Message accepted",
+      "target" : ""
+    },
+    {
+      "id" : "0@definition",
+      "source" : "Success. Optional, as in version 2.x the AA conveys success. Used for systems that must always return a status code.",
+      "target" : ""
+    },
+    {
+      "id" : "100",
+      "source" : "Sequence error",
+      "target" : ""
+    },
+    {
+      "id" : "100@definition",
+      "source" : "The message elements were not in the proper order, or required elements are missing.",
+      "target" : ""
+    },
+    {
+      "id" : "101",
+      "source" : "Missing required element.",
+      "target" : ""
+    },
+    {
+      "id" : "101@definition",
+      "source" : "A required message element is missing.",
+      "target" : ""
+    },
+    {
+      "id" : "102",
+      "source" : "Data type error",
+      "target" : ""
+    },
+    {
+      "id" : "102@definition",
+      "source" : "An element is represented by a data type that is not compatible with that which is allowable.",
+      "target" : ""
+    },
+    {
+      "id" : "103",
+      "source" : "Table value not found",
+      "target" : ""
+    },
+    {
+      "id" : "103@definition",
+      "source" : "The value received for a common HL7 or user defined table was not found to match allowable table values.",
+      "target" : ""
+    },
+    {
+      "id" : "200",
+      "source" : "Unsupported message type",
+      "target" : ""
+    },
+    {
+      "id" : "200@definition",
+      "source" : "The message type is not supported.",
+      "target" : ""
+    },
+    {
+      "id" : "201",
+      "source" : "Unsupported interaction",
+      "target" : ""
+    },
+    {
+      "id" : "201@definition",
+      "source" : "The identified interaction is not supported.",
+      "target" : ""
+    },
+    {
+      "id" : "202",
+      "source" : "Unsupported ProcessingID",
+      "target" : ""
+    },
+    {
+      "id" : "202@definition",
+      "source" : "The ProcessingID is not supported.",
+      "target" : ""
+    },
+    {
+      "id" : "203",
+      "source" : "Unsupported VersionID",
+      "target" : ""
+    },
+    {
+      "id" : "203@definition",
+      "source" : "The VersionID is not supported.",
+      "target" : ""
+    },
+    {
+      "id" : "204",
+      "source" : "Unknown key identifier",
+      "target" : ""
+    },
+    {
+      "id" : "204@definition",
+      "source" : "The identifier for a patient, order, etc. was not found. Occurs for transactions other than additions.",
+      "target" : ""
+    },
+    {
+      "id" : "205",
+      "source" : "Duplicate key identifier",
+      "target" : ""
+    },
+    {
+      "id" : "205@definition",
+      "source" : "The identifier for a patient, order, etc. already exists. Occurs in response to addition transactions (e.g. new Admit, new Order, etc.).",
+      "target" : ""
+    },
+    {
+      "id" : "206",
+      "source" : "Application record locked",
+      "target" : ""
+    },
+    {
+      "id" : "206@definition",
+      "source" : "The transaction could not be performed at the application storage level, e.g. database locked.",
+      "target" : ""
+    },
+    {
+      "id" : "207",
+      "source" : "Application internal error",
+      "target" : ""
+    },
+    {
+      "id" : "207@definition",
+      "source" : "A catchall for internal errors not explicitly covered by other error codes.",
+      "target" : ""
+    }]
+  }]
+}

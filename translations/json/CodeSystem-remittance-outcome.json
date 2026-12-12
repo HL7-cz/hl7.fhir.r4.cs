@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-remittance-outcome",
+  "baseLang" : "en",
+  "languages" : [{
+    "targetLang" : "cs",
+    "entries" : [{
+      "id" : "queued",
+      "source" : "Queued",
+      "target" : ""
+    },
+    {
+      "id" : "queued@definition",
+      "source" : "The Claim/Pre-authorization/Pre-determination has been received but processing has not begun.",
+      "target" : ""
+    },
+    {
+      "id" : "complete",
+      "source" : "Processing Complete",
+      "target" : ""
+    },
+    {
+      "id" : "complete@definition",
+      "source" : "The processing has completed without errors",
+      "target" : ""
+    },
+    {
+      "id" : "error",
+      "source" : "Error",
+      "target" : ""
+    },
+    {
+      "id" : "error@definition",
+      "source" : "One or more errors have been detected in the Claim",
+      "target" : ""
+    },
+    {
+      "id" : "partial",
+      "source" : "Partial Processing",
+      "target" : ""
+    },
+    {
+      "id" : "partial@definition",
+      "source" : "No errors have been detected in the Claim and some of the adjudication has been performed.",
+      "target" : ""
+    }]
+  }]
+}
