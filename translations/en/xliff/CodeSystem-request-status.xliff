@@ -1,0 +1,64 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-request-status" original="Resource CodeSystem-request-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-request-status" resname="draft">
+        <source>Draft</source>
+        <target>návrh</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="draft@definition">
+        <source>The request has been created but is not yet complete or ready for action.</source>
+        <target>Požadavek byl vytvořen, ale dosud není úplný nebo připravený k provedení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="active">
+        <source>Active</source>
+        <target>aktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="active@definition">
+        <source>The request is in force and ready to be acted upon.</source>
+        <target>Požadavek je platný a připravený k provedení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="on-hold">
+        <source>On Hold</source>
+        <target>pozastavený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="on-hold@definition">
+        <source>The request (and any implicit authorization to act) has been temporarily withdrawn but is expected to resume in the future.</source>
+        <target>Požadavek i případné oprávnění k provedení činnosti, které z něj vyplývá, byly dočasně pozastaveny. Očekává se jejich pozdější obnovení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="revoked">
+        <source>Revoked</source>
+        <target>odvolaný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="revoked@definition">
+        <source>The request (and any implicit authorization to act) has been terminated prior to the known full completion of the intended actions.  No further activity should occur.</source>
+        <target>Požadavek i případné oprávnění k provedení činnosti, které z něj vyplývá, byly ukončeny před známým úplným dokončením zamýšlených činností. Žádná další činnost již nemá být prováděna.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="completed">
+        <source>Completed</source>
+        <target>dokončený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="completed@definition">
+        <source>The activity described by the request has been fully performed.  No further activity will occur.</source>
+        <target>Činnost popsaná požadavkem byla plně provedena. Žádná další činnost již nebude prováděna.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="entered-in-error@definition">
+        <source>This request should never have existed and should be considered 'void'.  (It is possible that real-world decisions were based on it.  If real-world activity has occurred, the status should be &quot;revoked&quot; rather than &quot;entered-in-error&quot;.).</source>
+        <target>Tento požadavek neměl vůbec vzniknout a má být považován za neplatný. Je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. Pokud již byla činnost skutečně provedena, má být použit stav „odvolaný“ místo „zadáno chybně“.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="unknown">
+        <source>Unknown</source>
+        <target>neznámý</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this request.  Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply,  but the authoring/source system does not know which.</source>
+        <target>Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na požadavek aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém neví který.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

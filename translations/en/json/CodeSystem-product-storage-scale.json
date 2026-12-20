@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-product-storage-scale",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "farenheit",
+      "source" : "Fahrenheit",
+      "target" : "Fahrenheitova stupnice"
+    },
+    {
+      "id" : "farenheit@definition",
+      "source" : "Fahrenheit temperature scale.",
+      "target" : "Fahrenheitova teplotní stupnice."
+    },
+    {
+      "id" : "celsius",
+      "source" : "Celsius",
+      "target" : "Celsiova stupnice"
+    },
+    {
+      "id" : "celsius@definition",
+      "source" : "Celsius or centigrade temperature scale.",
+      "target" : "Celsiova neboli stostupňová teplotní stupnice."
+    },
+    {
+      "id" : "kelvin",
+      "source" : "Kelvin",
+      "target" : "Kelvinova stupnice"
+    },
+    {
+      "id" : "kelvin@definition",
+      "source" : "Kelvin absolute thermodynamic temperature scale.",
+      "target" : "Kelvinova absolutní termodynamická teplotní stupnice."
+    }]
+  }]
+}

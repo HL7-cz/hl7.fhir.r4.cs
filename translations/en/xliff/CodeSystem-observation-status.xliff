@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-observation-status" original="Resource CodeSystem-observation-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-observation-status" resname="registered">
+        <source>Registered</source>
+        <target>zaregistrováno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="registered@definition">
+        <source>The existence of the observation is registered, but there is no result yet available.</source>
+        <target>Existence pozorování je zaregistrována, ale výsledek zatím není k dispozici.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="preliminary">
+        <source>Preliminary</source>
+        <target>předběžné</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="preliminary@definition">
+        <source>This is an initial or interim observation: data may be incomplete or unverified.</source>
+        <target>Počáteční nebo průběžné pozorování: údaje mohou být neúplné nebo neověřené.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="final">
+        <source>Final</source>
+        <target>konečné</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="final@definition">
+        <source>The observation is complete and there are no further actions needed. Additional information such &quot;released&quot;, &quot;signed&quot;, etc would be represented using [Provenance](provenance.html) which provides not only the act but also the actors and dates and other related data. These act states would be associated with an observation status of `preliminary` until they are all completed and then a status of `final` would be applied.</source>
+        <target>Pozorování je dokončeno a nejsou nutné další kroky. Další informace, například „zveřejněno“ nebo „podepsáno“, se zaznamenávají pomocí zdroje [Provenance](provenance.html), který zachycuje samotný úkon, jeho účastníky i data a další související údaje. Dokud nejsou všechny tyto kroky dokončeny, má pozorování stav `preliminary`; poté se použije stav `final`.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="amended">
+        <source>Amended</source>
+        <target>doplněné nebo změněné</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="amended@definition">
+        <source>Subsequent to being Final, the observation has been modified subsequent.  This includes updates/new information and corrections.</source>
+        <target>Pozorování bylo po dosažení konečného stavu změněno. Zahrnuje doplnění nových informací i opravy.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="corrected">
+        <source>Corrected</source>
+        <target>opravené</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="corrected@definition">
+        <source>Subsequent to being Final, the observation has been modified to correct an error in the test result.</source>
+        <target>Pozorování bylo po dosažení konečného stavu změněno za účelem opravy chyby ve výsledku vyšetření.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target>zrušené</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="cancelled@definition">
+        <source>The observation is unavailable because the measurement was not started or not completed (also sometimes called &quot;aborted&quot;).</source>
+        <target>Pozorování není k dispozici, protože měření nebylo zahájeno nebo dokončeno; někdy se označuje jako přerušené.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="entered-in-error@definition">
+        <source>The observation has been withdrawn following previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be &quot;cancelled&quot; rather than &quot;entered-in-error&quot;.).</source>
+        <target>Pozorování bylo po předchozím vydání konečného výsledku staženo. Tento elektronický záznam neměl nikdy vzniknout, přesto na jeho základě mohla být učiněna skutečná rozhodnutí. Pokud skutečná činnost proběhla, má se místo `entered-in-error` použít stav `cancelled`.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="unknown">
+        <source>Unknown</source>
+        <target>neznámé</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-observation-status" resname="unknown@definition">
+        <source>The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for &quot;other&quot; - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.</source>
+        <target>Vytvářející nebo zdrojový systém neví, který stav se na toto pozorování vztahuje. Koncept se nepoužívá ve významu „jiný“; předpokládá se některý z uvedených stavů, ale zdrojový systém neví který.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

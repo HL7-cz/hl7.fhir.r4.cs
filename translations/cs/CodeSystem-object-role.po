@@ -1,3 +1,4 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/object-role|4.0.1
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -10,239 +11,239 @@ msgstr ""
 #: 1
 msgctxt "1"
 msgid "Patient"
-msgstr ""
+msgstr "pacient"
 
 #: 1@definition
 msgctxt "1@definition"
 msgid "This object is the patient that is the subject of care related to this event.  It is identifiable by patient ID or equivalent.  The patient may be either human or animal."
-msgstr ""
+msgstr "Tento objekt představuje pacienta, kterému je poskytována péče související s událostí. Lze jej identifikovat pomocí identifikátoru pacienta nebo obdobného údaje. Pacientem může být člověk i zvíře."
 
 #: 2
 msgctxt "2"
 msgid "Location"
-msgstr ""
+msgstr "místo"
 
 #: 2@definition
 msgctxt "2@definition"
 msgid "This is a location identified as related to the event.  This is usually the location where the event took place.  Note that for shipping, the usual events are arrival at a location or departure from a location."
-msgstr ""
+msgstr "Místo související s událostí, obvykle místo, kde událost nastala. Při přepravě jde obvykle o příjezd na určité místo nebo odjezd z něj."
 
 #: 3
 msgctxt "3"
 msgid "Report"
-msgstr ""
+msgstr "zpráva"
 
 #: 3@definition
 msgctxt "3@definition"
 msgid "This object is any kind of persistent document created as a result of the event.  This could be a paper report, film, electronic report, DICOM Study, etc.  Issues related to medical records life cycle management are conveyed elsewhere."
-msgstr ""
+msgstr "Jakýkoli trvale uchovávaný dokument vytvořený v důsledku události, například papírová zpráva, film, elektronická zpráva nebo studie DICOM. Otázky správy životního cyklu zdravotnické dokumentace jsou popsány jinde."
 
 #: 4
 msgctxt "4"
 msgid "Domain Resource"
-msgstr ""
+msgstr "doménový zdroj"
 
 #: 4@definition
 msgctxt "4@definition"
 msgid "A logical object related to a health record event.  This is any healthcare  specific resource (object) not restricted to FHIR defined Resources."
-msgstr ""
+msgstr "Logický objekt související s událostí ve zdravotním záznamu. Může jít o jakýkoli zdroj či objekt specifický pro zdravotnictví, nejen o zdroje definované ve FHIR."
 
 #: 5
 msgctxt "5"
 msgid "Master file"
-msgstr ""
+msgstr "kmenový soubor"
 
 #: 5@definition
 msgctxt "5@definition"
 msgid "This is any configurable file used to control creation of documents.  Examples include the objects maintained by the HL7 Master File transactions, Value Sets, etc."
-msgstr ""
+msgstr "Jakýkoli konfigurovatelný soubor používaný k řízení tvorby dokumentů. Příkladem jsou objekty spravované transakcemi HL7 Master File, sady hodnot a podobně."
 
 #: 6
 msgctxt "6"
 msgid "User"
-msgstr ""
+msgstr "uživatel"
 
 #: 6@definition
 msgctxt "6@definition"
 msgid "A human participant not otherwise identified by some other category."
-msgstr ""
+msgstr "Lidský účastník, který není zařazen do jiné kategorie."
 
 #: 7
 msgctxt "7"
 msgid "List"
-msgstr ""
+msgstr "seznam"
 
 #: 7@definition
 msgctxt "7@definition"
 msgid "(deprecated)."
-msgstr ""
+msgstr "Zastaralý koncept."
 
 #: 8
 msgctxt "8"
 msgid "Doctor"
-msgstr ""
+msgstr "lékař"
 
 #: 8@definition
 msgctxt "8@definition"
 msgid "Typically, a licensed person who is providing or performing care related to the event, generally a physician.   The key distinction between doctor and practitioner is with regards to their role, not the licensing.  The doctor is the human who actually performed the work.  The practitioner is the human or organization that is responsible for the work."
-msgstr ""
+msgstr "Obvykle osoba s oprávněním poskytovat péči, zpravidla lékař, která poskytuje nebo provádí péči související s událostí. Rozdíl mezi rolemi doctor a practitioner spočívá v roli, nikoli v oprávnění. Doctor je člověk, který práci skutečně vykonal. Practitioner je osoba nebo organizace, která za tuto práci odpovídá."
 
 #: 9
 msgctxt "9"
 msgid "Subscriber"
-msgstr ""
+msgstr "odběratel oznámení"
 
 #: 9@definition
 msgctxt "9@definition"
 msgid "A person or system that is being notified as part of the event.  This is relevant in situations where automated systems provide notifications to other parties when an event took place."
-msgstr ""
+msgstr "Osoba nebo systém, kterému je v rámci události zasíláno oznámení. Používá se, když automatizované systémy informují další strany o tom, že nastala událost."
 
 #: 10
 msgctxt "10"
 msgid "Guarantor"
-msgstr ""
+msgstr "garant"
 
 #: 10@definition
 msgctxt "10@definition"
 msgid "Insurance company, or any other organization who accepts responsibility for paying for the healthcare event."
-msgstr ""
+msgstr "Pojišťovna nebo jiná organizace, která přebírá odpovědnost za úhradu zdravotní péče související s událostí."
 
 #: 11
 msgctxt "11"
 msgid "Security User Entity"
-msgstr ""
+msgstr "uživatelská entita zabezpečení"
 
 #: 11@definition
 msgctxt "11@definition"
 msgid "A person or active system object involved in the event with a security role."
-msgstr ""
+msgstr "Osoba nebo aktivní systémový objekt, který se účastní události v roli související se zabezpečením."
 
 #: 12
 msgctxt "12"
 msgid "Security User Group"
-msgstr ""
+msgstr "uživatelská skupina zabezpečení"
 
 #: 12@definition
 msgctxt "12@definition"
 msgid "A person or system object involved in the event with the authority to modify security roles of other objects."
-msgstr ""
+msgstr "Osoba nebo systémový objekt s oprávněním měnit bezpečnostní role jiných objektů, který se účastní události."
 
 #: 13
 msgctxt "13"
 msgid "Security Resource"
-msgstr ""
+msgstr "objekt zabezpečení"
 
 #: 13@definition
 msgctxt "13@definition"
 msgid "A passive object, such as a role table, that is relevant to the event."
-msgstr ""
+msgstr "Pasivní objekt související s událostí, například tabulka rolí."
 
 #: 14
 msgctxt "14"
 msgid "Security Granularity Definition"
-msgstr ""
+msgstr "definice podrobnosti zabezpečení"
 
 #: 14@definition
 msgctxt "14@definition"
 msgid "(deprecated)  Relevant to certain RBAC security methodologies."
-msgstr ""
+msgstr "Zastaralý koncept. Používá se v některých metodikách řízení přístupu na základě rolí (RBAC)."
 
 #: 15
 msgctxt "15"
 msgid "Practitioner"
-msgstr ""
+msgstr "poskytovatel péče"
 
 #: 15@definition
 msgctxt "15@definition"
 msgid "Any person or organization responsible for providing care.  This encompasses all forms of care, licensed or otherwise, and all sorts of teams and care groups. Note the distinction between practitioner and the doctor that actually provided the care to the patient."
-msgstr ""
+msgstr "Jakákoli osoba nebo organizace odpovědná za poskytování péče. Zahrnuje všechny formy péče, s odborným oprávněním i bez něj, a všechny druhy týmů a pečujících skupin. Tuto roli je třeba odlišovat od role lékaře, který péči pacientovi skutečně poskytl."
 
 #: 16
 msgctxt "16"
 msgid "Data Destination"
-msgstr ""
+msgstr "cíl přenosu dat"
 
 #: 16@definition
 msgctxt "16@definition"
 msgid "The source or destination for data transfer, when it does not match some other role."
-msgstr ""
+msgstr "Zdroj nebo cíl přenosu dat, pokud neodpovídá jiné roli."
 
 #: 17
 msgctxt "17"
 msgid "Data Repository"
-msgstr ""
+msgstr "datové úložiště"
 
 #: 17@definition
 msgctxt "17@definition"
 msgid "A source or destination for data transfer that acts as an archive, database, or similar role."
-msgstr ""
+msgstr "Zdroj nebo cíl přenosu dat, který plní úlohu archivu, databáze nebo obdobného úložiště."
 
 #: 18
 msgctxt "18"
 msgid "Schedule"
-msgstr ""
+msgstr "rozvrh"
 
 #: 18@definition
 msgctxt "18@definition"
 msgid "An object that holds schedule information.  This could be an appointment book, availability information, etc."
-msgstr ""
+msgstr "Objekt obsahující informace o plánování, například objednávkový kalendář nebo informace o dostupnosti."
 
 #: 19
 msgctxt "19"
 msgid "Customer"
-msgstr ""
+msgstr "zákazník"
 
 #: 19@definition
 msgctxt "19@definition"
 msgid "An organization or person that is the recipient of services.  This could be an organization that is buying services for a patient, or a person that is buying services for an animal."
-msgstr ""
+msgstr "Organizace nebo osoba, která je příjemcem služeb. Může jít o organizaci nakupující služby pro pacienta nebo o osobu objednávající služby pro zvíře."
 
 #: 20
 msgctxt "20"
 msgid "Job"
-msgstr ""
+msgstr "pracovní úloha"
 
 #: 20@definition
 msgctxt "20@definition"
 msgid "An order, task, work item, procedure step, or other description of work to be performed; e.g. a particular instance of an MPPS."
-msgstr ""
+msgstr "Objednávka, úkol, pracovní položka, krok postupu nebo jiný popis práce, která má být provedena; například konkrétní instance MPPS."
 
 #: 21
 msgctxt "21"
 msgid "Job Stream"
-msgstr ""
+msgstr "proud pracovních úloh"
 
 #: 21@definition
 msgctxt "21@definition"
 msgid "A list of jobs or a system that provides lists of jobs; e.g. an MWL SCP."
-msgstr ""
+msgstr "Seznam pracovních úloh nebo systém, který tyto seznamy poskytuje; například MWL SCP."
 
 #: 22
 msgctxt "22"
 msgid "Table"
-msgstr ""
+msgstr "tabulka"
 
 #: 22@definition
 msgctxt "22@definition"
 msgid "(Deprecated)."
-msgstr ""
+msgstr "Zastaralý koncept."
 
 #: 23
 msgctxt "23"
 msgid "Routing Criteria"
-msgstr ""
+msgstr "kritéria směrování"
 
 #: 23@definition
 msgctxt "23@definition"
 msgid "An object that specifies or controls the routing or delivery of items.  For example, a distribution list is the routing criteria for mail.  The items delivered may be documents, jobs, or other objects."
-msgstr ""
+msgstr "Objekt, který určuje nebo řídí směrování či doručování položek. Například distribuční seznam je kritériem směrování pošty. Doručovanými položkami mohou být dokumenty, pracovní úlohy nebo jiné objekty."
 
 #: 24
 msgctxt "24"
 msgid "Query"
-msgstr ""
+msgstr "dotaz"
 
 #: 24@definition
 msgctxt "24@definition"
 msgid "The contents of a query.  This is used to capture the contents of any kind of query.  For security surveillance purposes knowing the queries being made is very important."
-msgstr ""
+msgstr "Obsah dotazu. Slouží k zachycení obsahu libovolného druhu dotazu. Pro bezpečnostní dohled je znalost prováděných dotazů velmi důležitá."

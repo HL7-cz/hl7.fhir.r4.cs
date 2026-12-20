@@ -5,22 +5,33 @@ including changing realm -->
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://hl7.org/fhir ../input-cache/schemas/R4/fhir-single.xsd">
   <id value="hl7.fhir.r4.cs" />
-  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
-    <valueCode value="draft" />
-  </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm">
+  <language value="cs" />
+  <!-- <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
+    <valueCode value="informative" />
+  </extension> -->
+  <!-- <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm">
     <valueInteger value="0" />
-  </extension>
-  <url value="http://hl7.org/fhir/langs/ImplementationGuide/hl7.fhir.r4.cs" />
+  </extension> -->
+  <url value="https://hl7.cz/fhir/langs/cs/ImplementationGuide/hl7.fhir.r4.cs" />
   <!-- This version will propagate to all artifacts unless the "propagate-version" extension is
   overridden -->
   <version value="0.1.0" />
   <name value="FHIRLangPackCzech" />
-  <title value="Czech Language pack" />
+  <title value="Český jazykový balíček FHIR R4">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang"><valueCode value="en" /></extension>
+      <extension url="content"><valueString value="Czech FHIR R4 Language Pack" /></extension>
+    </extension>
+  </title>
   <status value="active" />
   <experimental value="false" />
   <publisher value="HL7 Czech Republic" />
-  <description value="FHIR Language Pack - Czech Translations of HL7 resources" />
+  <description value="Český jazykový balíček FHIR – překlady zdrojů HL7.">
+    <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+      <extension url="lang"><valueCode value="en" /></extension>
+      <extension url="content"><valueString value="FHIR Language Pack - Czech Translations of HL7 resources" /></extension>
+    </extension>
+  </description>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166" />
@@ -45,13 +56,65 @@ including changing realm -->
       <reference>
         <reference value="CodeSystem/bcp47-cs" />
       </reference>
-      <name value="České názvy jazyků BCP 47" />
-      <description value="Globální český jazykový supplement pro urn:ietf:bcp:47." />
+      <name value="České názvy jazyků BCP 47">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang"><valueCode value="en" /></extension>
+          <extension url="content"><valueString value="Czech BCP 47 language names" /></extension>
+        </extension>
+      </name>
+      <description value="Globální český jazykový supplement pro urn:ietf:bcp:47.">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang"><valueCode value="en" /></extension>
+          <extension url="content"><valueString value="Global Czech language supplement for urn:ietf:bcp:47." /></extension>
+        </extension>
+      </description>
+    </resource>
+    <resource>
+      <reference>
+        <reference value="CodeSystem/iso3166-1-cs" />
+      </reference>
+      <name value="České názvy zemí ISO 3166-1">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang"><valueCode value="en" /></extension>
+          <extension url="content"><valueString value="Czech ISO 3166-1 country names" /></extension>
+        </extension>
+      </name>
+      <description value="Globální český jazykový supplement pro urn:iso:std:iso:3166.">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang"><valueCode value="en" /></extension>
+          <extension url="content"><valueString value="Global Czech language supplement for urn:iso:std:iso:3166." /></extension>
+        </extension>
+      </description>
     </resource>
     <page>
       <nameUrl value="index.html" />
-      <title value="Home Page" />
+      <title value="Úvod">
+        <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+          <extension url="lang"><valueCode value="en" /></extension>
+          <extension url="content"><valueString value="Home" /></extension>
+        </extension>
+      </title>
       <generation value="html" />
+      <page>
+        <nameUrl value="changelog.html" />
+        <title value="Přehled změn">
+          <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+            <extension url="lang"><valueCode value="en" /></extension>
+            <extension url="content"><valueString value="Changelog" /></extension>
+          </extension>
+        </title>
+        <generation value="markdown" />
+      </page>
+      <page>
+        <nameUrl value="translationinfo.html" />
+        <title value="O překladech">
+          <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+            <extension url="lang"><valueCode value="en" /></extension>
+            <extension url="content"><valueString value="About the translations" /></extension>
+          </extension>
+        </title>
+        <generation value="markdown" />
+      </page>
     </page>
     <!--     <page>
       <nameUrl value="translation-principles.html" />
@@ -68,10 +131,22 @@ including changing realm -->
       <code value="releaselabel" />
       <value value="Working Copy" />
     </parameter>
+    <parameter>
+      <code value="auto-oid-root" />
+      <value value="2.16.840.1.113883.2.40.2.1" />
+    </parameter>
     <!-- The actual default working language -->
     <parameter>
       <code value="i18n-default-lang" />
       <value value="cs" />
+    </parameter>
+    <parameter>
+      <code value="i18n-lang" />
+      <value value="en" />
+    </parameter>
+    <parameter>
+      <code value="translation-sources" />
+      <value value="input/site-translations/en" />
     </parameter>
     <!-- folder to scan for translations to turn into supplements -->
     <parameter>

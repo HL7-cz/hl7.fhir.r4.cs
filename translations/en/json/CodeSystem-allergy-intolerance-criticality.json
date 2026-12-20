@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-allergy-intolerance-criticality",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "low",
+      "source" : "Low Risk",
+      "target" : "nízké riziko"
+    },
+    {
+      "id" : "low@definition",
+      "source" : "Worst case result of a future exposure is not assessed to be life-threatening or having high potential for organ system failure.",
+      "target" : "Podle posouzení by ani nejhorší možný následek budoucí expozice nebyl život ohrožující ani by nebyl spojen s vysokým rizikem selhání orgánového systému."
+    },
+    {
+      "id" : "high",
+      "source" : "High Risk",
+      "target" : "vysoké riziko"
+    },
+    {
+      "id" : "high@definition",
+      "source" : "Worst case result of a future exposure is assessed to be life-threatening or having high potential for organ system failure.",
+      "target" : "Podle posouzení by nejhorší možný následek budoucí expozice byl život ohrožující nebo by byl spojen s vysokým rizikem selhání orgánového systému."
+    },
+    {
+      "id" : "unable-to-assess",
+      "source" : "Unable to Assess Risk",
+      "target" : "riziko nelze posoudit"
+    },
+    {
+      "id" : "unable-to-assess@definition",
+      "source" : "Unable to assess the worst case result of a future exposure.",
+      "target" : "Nejhorší možný následek budoucí expozice nelze posoudit."
+    }]
+  }]
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-condition-clinical" original="Resource CodeSystem-condition-clinical" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-condition-clinical" resname="active">
+        <source>Active</source>
+        <target>aktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="active@definition">
+        <source>The subject is currently experiencing the symptoms of the condition or there is evidence of the condition.</source>
+        <target>Pacient má aktuálně příznaky zdravotního problému nebo existují důkazy o jeho přítomnosti.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="recurrence">
+        <source>Recurrence</source>
+        <target>rekurence</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="recurrence@definition">
+        <source>The subject is experiencing a re-occurence or repeating of a previously resolved condition, e.g. urinary tract infection, pancreatitis, cholangitis, conjunctivitis.</source>
+        <target>U pacienta se znovu vyskytuje nebo opakuje dříve vyřešený zdravotní problém, například infekce močových cest, pankreatitida, cholangitida nebo konjunktivitida.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="relapse">
+        <source>Relapse</source>
+        <target>relaps</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="relapse@definition">
+        <source>The subject is experiencing a return of a condition, or signs and symptoms after a period of improvement or remission, e.g. relapse of cancer, multiple sclerosis, rheumatoid arthritis, systemic lupus erythematosus, bipolar disorder, [psychotic relapse of] schizophrenia, etc.</source>
+        <target>U pacienta se po období zlepšení nebo remise vrací zdravotní problém či jeho známky a příznaky, například při relapsu nádorového onemocnění, roztroušené sklerózy, revmatoidní artritidy, systémového lupus erythematodes, bipolární poruchy nebo při psychotickém relapsu schizofrenie.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="inactive">
+        <source>Inactive</source>
+        <target>neaktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="inactive@definition">
+        <source>The subject is no longer experiencing the symptoms of the condition or there is no longer evidence of the condition.</source>
+        <target>Pacient již nemá příznaky zdravotního problému nebo již nejsou důkazy o jeho přítomnosti.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="remission">
+        <source>Remission</source>
+        <target>remise</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="remission@definition">
+        <source>The subject is no longer experiencing the symptoms of the condition, but there is a risk of the symptoms returning.</source>
+        <target>Pacient již nemá příznaky zdravotního problému, ale existuje riziko jejich návratu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="resolved">
+        <source>Resolved</source>
+        <target>vyřešený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-clinical" resname="resolved@definition">
+        <source>The subject is no longer experiencing the symptoms of the condition and there is a negligible perceived risk of the symptoms returning.</source>
+        <target>Pacient již nemá příznaky zdravotního problému a riziko jejich návratu je hodnoceno jako zanedbatelné.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

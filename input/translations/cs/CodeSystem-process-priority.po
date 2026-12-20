@@ -1,0 +1,39 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/processpriority|4.0.1
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: stat
+msgctxt "stat"
+msgid "Immediate"
+msgstr "okamžitě"
+
+#: stat@definition
+msgctxt "stat@definition"
+msgid "Immediately in real time."
+msgstr "Okamžitě, v reálném čase."
+
+#: normal
+msgctxt "normal"
+msgid "Normal"
+msgstr "běžná priorita"
+
+#: normal@definition
+msgctxt "normal@definition"
+msgid "With best effort."
+msgstr "S vynaložením maximálního úsilí."
+
+#: deferred
+msgctxt "deferred"
+msgid "Deferred"
+msgstr "odloženo"
+
+#: deferred@definition
+msgctxt "deferred@definition"
+msgid "Later, when possible."
+msgstr "Později, až to bude možné."

@@ -1,0 +1,1828 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-iso3166-1-cs" original="Resource CodeSystem-iso3166-1-cs" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.name">
+             <notes>
+               <note id="n1">CodeSystem.name</note>
+             </notes>
+        <source>ISO31661CzechLanguageSupplement</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.title">
+             <notes>
+               <note id="n1">CodeSystem.title</note>
+             </notes>
+        <source>České názvy zemí ISO 3166-1</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.publisher">
+             <notes>
+               <note id="n1">CodeSystem.publisher</note>
+             </notes>
+        <source>HL7 Czech Republic</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.description">
+             <notes>
+               <note id="n1">CodeSystem.description</note>
+             </notes>
+        <source>Globální český jazykový supplement pro názvy států a území systému urn:iso:std:iso:3166. Pokrývá 249 států a území z FHIR R4 ValueSetu iso3166-1-2 ve třech podobách ISO 3166-1: alpha-2, alpha-3 a numeric (celkem 747 kódů). České názvy a mapování kódů pocházejí z Unicode CLDR 48.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.copyright">
+             <notes>
+               <note id="n1">CodeSystem.copyright</note>
+             </notes>
+        <source>České názvy a mapování kódů vycházejí z Unicode CLDR 48 (cldr-json 48.0.0): https://github.com/unicode-org/cldr-json/blob/48.0.0/cldr-json/cldr-localenames-full/main/cs/territories.json a https://github.com/unicode-org/cldr-json/blob/48.0.0/cldr-json/cldr-core/supplemental/codeMappings.json . Rozsah států a území odpovídá http://hl7.org/fhir/ValueSet/iso3166-1-2|4.0.1. Použity jsou výchozí české názvy CLDR bez alternativních variant.
+
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 2015-2024 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the &quot;Data Files&quot;) or
+software and any associated documentation (the &quot;Software&quot;) to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
+
+SPDX-License-Identifier: Unicode-3.0</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Afghánistán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Albánie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Antarktida</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Alžírsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Americká Samoa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Andorra</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Angola</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Antigua a Barbuda</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Ázerbájdžán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Argentina</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Austrálie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Rakousko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bahamy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bahrajn</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bangladéš</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Arménie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Barbados</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Belgie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bermudy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bhútán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bolívie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bosna a Hercegovina</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Botswana</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bouvetův ostrov</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Brazílie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Belize</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Britské indickooceánské území</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Šalamounovy ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Britské Panenské ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Brunej</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bulharsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Myanmar (Barma)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Burundi</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Bělorusko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kambodža</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kamerun</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kanada</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kapverdy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kajmanské ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Středoafrická republika</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Srí Lanka</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Čad</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Chile</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Čína</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tchaj-wan</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Vánoční ostrov</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kokosové ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kolumbie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Komory</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mayotte</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kongo – Brazzaville</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kongo – Kinshasa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Cookovy ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kostarika</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Chorvatsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kuba</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kypr</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Česko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Benin</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Dánsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Dominika</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Dominikánská republika</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Ekvádor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Salvador</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Rovníková Guinea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Etiopie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Eritrea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Estonsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Faerské ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Falklandské ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jižní Georgie a Jižní Sandwichovy ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Fidži</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Finsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Ålandy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Francie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Francouzská Guyana</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Francouzská Polynésie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Francouzská jižní území</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Džibutsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Gabon</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Gruzie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Gambie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Palestinská území</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Německo</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Ghana</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Gibraltar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kiribati</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Řecko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Grónsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Grenada</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guadeloupe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guam</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guatemala</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guinea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guyana</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Haiti</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Heardův ostrov a McDonaldovy ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Vatikán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Honduras</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Hongkong – ZAO Číny</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Maďarsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Island</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Indie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Indonésie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Írán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Irák</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Irsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Izrael</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Itálie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Pobřeží slonoviny</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jamajka</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Japonsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kazachstán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jordánsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Keňa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Severní Korea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jižní Korea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kuvajt</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Kyrgyzstán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Laos</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Libanon</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Lesotho</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Lotyšsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Libérie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Libye</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Lichtenštejnsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Litva</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Lucembursko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Macao – ZAO Číny</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Madagaskar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Malawi</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Malajsie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Maledivy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mali</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Malta</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Martinik</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mauritánie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mauricius</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mexiko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Monako</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mongolsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Moldavsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Černá Hora</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Montserrat</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Maroko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mosambik</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Omán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Namibie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nauru</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nepál</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nizozemsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Curaçao</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Aruba</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatý Martin (Nizozemsko)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Karibské Nizozemsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nová Kaledonie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Vanuatu</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nový Zéland</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nikaragua</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Niger</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Nigérie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Niue</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Norfolk</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Norsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Severní Mariany</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Menší odlehlé ostrovy USA</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Mikronésie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Marshallovy ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Palau</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Pákistán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Panama</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Papua-Nová Guinea</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Paraguay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Peru</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Filipíny</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Pitcairnovy ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Polsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Portugalsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guinea-Bissau</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Východní Timor</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Portoriko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Katar</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Réunion</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Rumunsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Rusko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Rwanda</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatý Bartoloměj</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatá Helena</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatý Kryštof a Nevis</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Anguilla</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatá Lucie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatý Martin (Francie)</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Saint-Pierre a Miquelon</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatý Vincenc a Grenadiny</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>San Marino</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Svatý Tomáš a Princův ostrov</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Saúdská Arábie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Senegal</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Srbsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Seychely</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Sierra Leone</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Singapur</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Slovensko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Vietnam</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Slovinsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Somálsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jihoafrická republika</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Zimbabwe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Španělsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jižní Súdán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Súdán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Západní Sahara</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Surinam</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Špicberky a Jan Mayen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Eswatini</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Švédsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Švýcarsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Sýrie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tádžikistán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Thajsko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Togo</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tokelau</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tonga</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Trinidad a Tobago</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Spojené arabské emiráty</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tunisko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Turecko</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Turkmenistán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Turks a Caicos</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tuvalu</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Uganda</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Ukrajina</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Severní Makedonie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Egypt</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Spojené království</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Guernsey</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jersey</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Ostrov Man</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Tanzanie</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Spojené státy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Americké Panenské ostrovy</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Burkina Faso</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Uruguay</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Uzbekistán</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Venezuela</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Wallis a Futuna</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Samoa</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Jemen</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-iso3166-1-cs" resname="CodeSystem.concept.designation.value">
+             <notes>
+               <note id="n1">CodeSystem.concept.designation.value</note>
+             </notes>
+        <source>Zambie</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

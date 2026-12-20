@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-payment-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "paid",
+      "source" : "Paid",
+      "target" : "odesláno"
+    },
+    {
+      "id" : "paid@definition",
+      "source" : "The payment has been sent physically or electronically.",
+      "target" : "Platba byla odeslána fyzicky nebo elektronicky."
+    },
+    {
+      "id" : "cleared",
+      "source" : "Cleared",
+      "target" : "přijato"
+    },
+    {
+      "id" : "cleared@definition",
+      "source" : "The payment has been received by the payee.",
+      "target" : "Příjemce platbu obdržel."
+    }]
+  }]
+}

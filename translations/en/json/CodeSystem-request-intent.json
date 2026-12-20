@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-request-intent",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "proposal",
+      "source" : "Proposal",
+      "target" : "návrh"
+    },
+    {
+      "id" : "proposal@definition",
+      "source" : "The request is a suggestion made by someone/something that does not have an intention to ensure it occurs and without providing an authorization to act.",
+      "target" : "Požadavek je návrhem osoby nebo systému, který nezamýšlí zajistit jeho uskutečnění a neuděluje oprávnění k provedení činnosti."
+    },
+    {
+      "id" : "plan",
+      "source" : "Plan",
+      "target" : "plán"
+    },
+    {
+      "id" : "plan@definition",
+      "source" : "The request represents an intention to ensure something occurs without providing an authorization for others to act.",
+      "target" : "Požadavek vyjadřuje záměr zajistit uskutečnění určité činnosti, ale neuděluje ostatním oprávnění k jejímu provedení."
+    },
+    {
+      "id" : "directive",
+      "source" : "Directive",
+      "target" : "závazný pokyn"
+    },
+    {
+      "id" : "directive@definition",
+      "source" : "The request represents a legally binding instruction authored by a Patient or RelatedPerson.",
+      "target" : "Požadavek představuje právně závazný pokyn, jehož autorem je pacient nebo osoba se vztahem k pacientovi."
+    },
+    {
+      "id" : "order",
+      "source" : "Order",
+      "target" : "požadavek"
+    },
+    {
+      "id" : "order@definition",
+      "source" : "The request represents a request/demand and authorization for action by a Practitioner.",
+      "target" : "Požadavek vyjadřuje požadovanou činnost a současně oprávnění k jejímu provedení zdravotnickým pracovníkem."
+    },
+    {
+      "id" : "original-order",
+      "source" : "Original Order",
+      "target" : "původní požadavek"
+    },
+    {
+      "id" : "original-order@definition",
+      "source" : "The request represents an original authorization for action.",
+      "target" : "Požadavek představuje původní oprávnění k provedení činnosti."
+    },
+    {
+      "id" : "reflex-order",
+      "source" : "Reflex Order",
+      "target" : "reflexní požadavek"
+    },
+    {
+      "id" : "reflex-order@definition",
+      "source" : "The request represents an automatically generated supplemental authorization for action based on a parent authorization together with initial results of the action taken against that parent authorization.",
+      "target" : "Požadavek představuje automaticky vytvořené doplňující oprávnění k provedení činnosti na základě nadřazeného oprávnění a počátečních výsledků činnosti provedené podle tohoto nadřazeného oprávnění."
+    },
+    {
+      "id" : "filler-order",
+      "source" : "Filler Order",
+      "target" : "požadavek na straně realizátora"
+    },
+    {
+      "id" : "filler-order@definition",
+      "source" : "The request represents the view of an authorization instantiated by a fulfilling system representing the details of the fulfiller's intention to act upon a submitted order.",
+      "target" : "Požadavek představuje oprávnění zachycené v systému realizátora a upřesňuje, jak realizátor zamýšlí splnit předaný požadavek."
+    },
+    {
+      "id" : "instance-order",
+      "source" : "Instance Order",
+      "target" : "požadavek na jednorázové provedení"
+    },
+    {
+      "id" : "instance-order@definition",
+      "source" : "An order created in fulfillment of a broader order that represents the authorization for a single activity occurrence.  E.g. The administration of a single dose of a drug.",
+      "target" : "Požadavek vytvořený v rámci plnění širšího požadavku, který opravňuje k jednomu konkrétnímu provedení činnosti, například k podání jedné dávky léčivého přípravku."
+    },
+    {
+      "id" : "option",
+      "source" : "Option",
+      "target" : "volba"
+    },
+    {
+      "id" : "option@definition",
+      "source" : "The request represents a component or option for a RequestGroup that establishes timing, conditionality and/or other constraints among a set of requests.  Refer to [[[RequestGroup]]] for additional information on how this status is used.",
+      "target" : "Požadavek představuje součást nebo volbu v rámci zdroje RequestGroup, který stanovuje časové vztahy, podmínky nebo jiná omezení mezi požadavky. Další informace o použití této hodnoty jsou uvedeny v [[[RequestGroup]]]."
+    }]
+  }]
+}

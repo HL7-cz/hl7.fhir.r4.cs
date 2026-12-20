@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-contact-point-use",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "home",
+      "source" : "Home",
+      "target" : "domů"
+    },
+    {
+      "id" : "home@definition",
+      "source" : "A communication contact point at a home; attempted contacts for business purposes might intrude privacy and chances are one will contact family or other household members instead of the person one wishes to call. Typically used with urgent cases, or if no other contacts are available.",
+      "target" : "Kontakt v místě bydliště. Kontaktování v pracovních záležitostech může narušit soukromí a namísto požadované osoby mohou být zastiženi členové rodiny nebo jiné osoby ve společné domácnosti. Obvykle se používá v naléhavých případech nebo pokud nejsou k dispozici jiné kontakty."
+    },
+    {
+      "id" : "work",
+      "source" : "Work",
+      "target" : "práce"
+    },
+    {
+      "id" : "work@definition",
+      "source" : "An office contact point. First choice for business related contacts during business hours.",
+      "target" : "Kontakt na pracoviště. První volba pro pracovní záležitosti v pracovní době."
+    },
+    {
+      "id" : "temp",
+      "source" : "Temp",
+      "target" : "dočasný"
+    },
+    {
+      "id" : "temp@definition",
+      "source" : "A temporary contact point. The period can provide more detailed information.",
+      "target" : "Dočasný kontakt. Doba jeho používání může být blíže určena obdobím platnosti."
+    },
+    {
+      "id" : "old",
+      "source" : "Old",
+      "target" : "předchozí/neaktuální"
+    },
+    {
+      "id" : "old@definition",
+      "source" : "This contact point is no longer in use (or was never correct, but retained for records).",
+      "target" : "Tento kontakt se již nepoužívá nebo nikdy nebyl správný, ale byl ponechán pro evidenci."
+    },
+    {
+      "id" : "mobile",
+      "source" : "Mobile",
+      "target" : "mobilní"
+    },
+    {
+      "id" : "mobile@definition",
+      "source" : "A telecommunication device that moves and stays with its owner. May have characteristics of all other use codes, suitable for urgent matters, not the first choice for routine business.",
+      "target" : "Telekomunikační zařízení, které se pohybuje se svým vlastníkem a zůstává u něj. Může mít charakteristiky všech ostatních kódů použití kontaktu. Je vhodné pro naléhavé záležitosti, ale není první volbou pro běžné pracovní záležitosti."
+    }]
+  }]
+}

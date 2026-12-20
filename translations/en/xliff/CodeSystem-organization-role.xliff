@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-organization-role" original="Resource CodeSystem-organization-role" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-organization-role" resname="provider">
+        <source>Provider</source>
+        <target>poskytovatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="agency">
+        <source>Agency</source>
+        <target>agentura nebo služba</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="agency@definition">
+        <source>An organization such as a public health agency, community/social services provider, etc.</source>
+        <target>Organizace, například orgán ochrany veřejného zdraví nebo poskytovatel komunitních či sociálních služeb.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="research">
+        <source>Research</source>
+        <target>výzkum</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="research@definition">
+        <source>An organization providing research-related services such as conducting research, recruiting research participants, analyzing data, etc.</source>
+        <target>Organizace poskytující služby související s výzkumem, například provádění výzkumu, nábor účastníků nebo analýzu dat.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="payer">
+        <source>Payer</source>
+        <target>plátce</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="payer@definition">
+        <source>An organization providing reimbursement, payment, or related services</source>
+        <target>Organizace poskytující úhrady, platby nebo související služby.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="diagnostics">
+        <source>Diagnostics</source>
+        <target>diagnostika</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="diagnostics@definition">
+        <source>An organization providing diagnostic testing/laboratory services</source>
+        <target>Organizace poskytující diagnostická vyšetření nebo laboratorní služby.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="supplier">
+        <source>Supplier</source>
+        <target>dodavatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="supplier@definition">
+        <source>An organization that provides medical supplies (e.g. medical devices, equipment, pharmaceutical products, etc.)</source>
+        <target>Organizace dodávající zdravotnický materiál, například zdravotnické prostředky, vybavení nebo léčivé přípravky.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="HIE/HIO">
+        <source>HIE/HIO</source>
+        <target>organizace pro výměnu zdravotnických informací (HIE/HIO)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="HIE/HIO@definition">
+        <source>An organization that facilitates electronic clinical data exchange between entities</source>
+        <target>Organizace zprostředkující elektronickou výměnu klinických údajů mezi subjekty.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="member">
+        <source>Member</source>
+        <target>člen</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-role" resname="member@definition">
+        <source>A type of non-ownership relationship between entities (encompasses partnerships, collaboration, joint ventures, etc.)</source>
+        <target>Typ vztahu mezi subjekty, který není založen na vlastnictví; zahrnuje partnerství, spolupráci, společné podniky a podobně.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

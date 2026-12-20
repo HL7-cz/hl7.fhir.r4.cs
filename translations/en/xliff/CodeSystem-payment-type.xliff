@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-payment-type" original="Resource CodeSystem-payment-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-payment-type" resname="payment">
+        <source>Payment</source>
+        <target>platba</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payment-type" resname="payment@definition">
+        <source>The amount is partial or complete settlement of the amounts due.</source>
+        <target>Částka představuje částečné nebo úplné vyrovnání splatných závazků.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payment-type" resname="adjustment">
+        <source>Adjustment</source>
+        <target>úprava</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payment-type" resname="adjustment@definition">
+        <source>The amount is an adjustment regarding claims already paid.</source>
+        <target>Částka představuje úpravu již uhrazených nároků na úhradu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payment-type" resname="advance">
+        <source>Advance</source>
+        <target>záloha</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payment-type" resname="advance@definition">
+        <source>The amount is an advance against future claims.</source>
+        <target>Částka představuje zálohu na budoucí nároky na úhradu.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-operation-kind",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "operation",
+      "source" : "Operation",
+      "target" : "operace"
+    },
+    {
+      "id" : "operation@definition",
+      "source" : "This operation is invoked as an operation.",
+      "target" : "Tato operace se vyvolává jako operace."
+    },
+    {
+      "id" : "query",
+      "source" : "Query",
+      "target" : "dotaz"
+    },
+    {
+      "id" : "query@definition",
+      "source" : "This operation is a named query, invoked using the search mechanism.",
+      "target" : "Tato operace představuje pojmenovaný dotaz vyvolávaný mechanismem vyhledávání."
+    }]
+  }]
+}

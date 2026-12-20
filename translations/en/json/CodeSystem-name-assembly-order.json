@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-name-assembly-order",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "NL1",
+      "source" : "Own Name",
+      "target" : "vlastní příjmení"
+    },
+    {
+      "id" : "NL2",
+      "source" : "Partner Name",
+      "target" : "příjmení partnera nebo partnerky"
+    },
+    {
+      "id" : "NL3",
+      "source" : "Partner Name followed by Maiden Name",
+      "target" : "příjmení partnera nebo partnerky následované rodným příjmením"
+    },
+    {
+      "id" : "NL4",
+      "source" : "Own Name followed by Partner Name",
+      "target" : "vlastní příjmení následované příjmením partnera nebo partnerky"
+    }]
+  }]
+}

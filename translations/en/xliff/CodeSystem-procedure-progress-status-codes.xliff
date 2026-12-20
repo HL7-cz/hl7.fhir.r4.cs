@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-procedure-progress-status-codes" original="Resource CodeSystem-procedure-progress-status-codes" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="in-operating-room">
+        <source>In Operating Room</source>
+        <target>na operačním sále</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="in-operating-room@definition">
+        <source>A patient is in the Operating Room.</source>
+        <target>Pacient je na operačním sále.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="prepared">
+        <source>Prepared</source>
+        <target>připraven</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="prepared@definition">
+        <source>The patient is prepared for a procedure.</source>
+        <target>Pacient je připraven k výkonu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="anesthesia-induced">
+        <source>Anesthesia Induced</source>
+        <target>v anestezii</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="anesthesia-induced@definition">
+        <source>The patient is under anesthesia.</source>
+        <target>Pacient je v anestezii.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="open-incision">
+        <source>Open Incision</source>
+        <target>otevřená operační rána</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="open-incision@definition">
+        <source>The patient has open incision(s).</source>
+        <target>Pacient má otevřenou operační ránu nebo rány.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="closed-incision">
+        <source>Closed Incision</source>
+        <target>uzavřená operační rána</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="closed-incision@definition">
+        <source>The patient has incision(s) closed.</source>
+        <target>Operační rána nebo rány pacienta jsou uzavřeny.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="in-recovery-room">
+        <source>In Recovery Room</source>
+        <target>na dospávacím pokoji</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-progress-status-codes" resname="in-recovery-room@definition">
+        <source>The patient is in the recovery room.</source>
+        <target>Pacient je na dospávacím pokoji.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

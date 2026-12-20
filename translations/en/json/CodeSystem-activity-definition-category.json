@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-activity-definition-category",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "treatment",
+      "source" : "Treatment",
+      "target" : "léčba"
+    },
+    {
+      "id" : "treatment@definition",
+      "source" : "The activity is intended to provide or is related to treatment of the patient.",
+      "target" : "Činnost je určena k léčbě pacienta nebo s jeho léčbou souvisí."
+    },
+    {
+      "id" : "education",
+      "source" : "Education",
+      "target" : "edukace"
+    },
+    {
+      "id" : "education@definition",
+      "source" : "The activity is intended to provide or is related to education of the patient.",
+      "target" : "Činnost je určena k edukaci pacienta nebo s jeho edukací souvisí."
+    },
+    {
+      "id" : "assessment",
+      "source" : "Assessment",
+      "target" : "posouzení stavu"
+    },
+    {
+      "id" : "assessment@definition",
+      "source" : "The activity is intended to perform or is related to assessment of the patient.",
+      "target" : "Činnost je určena k posouzení stavu pacienta nebo s tímto posouzením souvisí."
+    }]
+  }]
+}

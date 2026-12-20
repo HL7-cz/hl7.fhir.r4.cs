@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-consent-action",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "collect",
+      "source" : "Collect",
+      "target" : "shromažďování"
+    },
+    {
+      "id" : "collect@definition",
+      "source" : "Gather retrieved information for storage",
+      "target" : "Shromažďování získaných informací za účelem jejich uložení."
+    },
+    {
+      "id" : "access",
+      "source" : "Access",
+      "target" : "pouze prohlížení"
+    },
+    {
+      "id" : "access@definition",
+      "source" : "Retrieval without permitting collection, use or disclosure. e.g., no screen-scraping for collection, use or disclosure (view-only access)",
+      "target" : "Získání informací pouze za účelem prohlížení, bez oprávnění k jejich shromažďování, použití nebo předání. Není například dovoleno automaticky získávat údaje z obrazovky za účelem jejich shromažďování, použití nebo předání."
+    },
+    {
+      "id" : "use",
+      "source" : "Use",
+      "target" : "použití"
+    },
+    {
+      "id" : "use@definition",
+      "source" : "Utilize the retrieved information",
+      "target" : "Použití získaných informací."
+    },
+    {
+      "id" : "disclose",
+      "source" : "Disclose",
+      "target" : "předání informací"
+    },
+    {
+      "id" : "disclose@definition",
+      "source" : "Transfer retrieved information",
+      "target" : "Předání získaných informací."
+    },
+    {
+      "id" : "correct",
+      "source" : "Access and Correct",
+      "target" : "přístup za účelem aktualizace nebo opravy"
+    },
+    {
+      "id" : "correct@definition",
+      "source" : "Allow retrieval of a patient's information for the purpose of update or rectify",
+      "target" : "Umožnění přístupu k informacím o pacientovi za účelem jejich aktualizace nebo opravy."
+    }]
+  }]
+}

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-care-team-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "proposed",
+      "source" : "Proposed",
+      "target" : "navržený"
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "The care team has been drafted and proposed, but not yet participating in the coordination and delivery of patient care.",
+      "target" : "Byl připraven návrh týmu péče, ale tým se dosud nepodílí na koordinaci a poskytování péče o pacienta."
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : "aktivní"
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The care team is currently participating in the coordination and delivery of care.",
+      "target" : "Tým péče se právě podílí na koordinaci a poskytování péče."
+    },
+    {
+      "id" : "suspended",
+      "source" : "Suspended",
+      "target" : "činnost pozastavena"
+    },
+    {
+      "id" : "suspended@definition",
+      "source" : "The care team is temporarily on hold or suspended and not participating in the coordination and delivery of care.",
+      "target" : "Činnost týmu péče je dočasně pozastavena a tým se nepodílí na koordinaci a poskytování péče."
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : "neaktivní"
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The care team was, but is no longer, participating in the coordination and delivery of care.",
+      "target" : "Tým péče se dříve podílel na koordinaci a poskytování péče, ale již se na nich nepodílí."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The care team should have never existed.",
+      "target" : "Záznam o tomto týmu péče neměl vůbec vzniknout."
+    }]
+  }]
+}

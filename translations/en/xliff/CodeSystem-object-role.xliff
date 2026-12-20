@@ -1,0 +1,200 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-object-role" original="Resource CodeSystem-object-role" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-object-role" resname="1">
+        <source>Patient</source>
+        <target>pacient</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="1@definition">
+        <source>This object is the patient that is the subject of care related to this event.  It is identifiable by patient ID or equivalent.  The patient may be either human or animal.</source>
+        <target>Tento objekt představuje pacienta, kterému je poskytována péče související s událostí. Lze jej identifikovat pomocí identifikátoru pacienta nebo obdobného údaje. Pacientem může být člověk i zvíře.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="2">
+        <source>Location</source>
+        <target>místo</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="2@definition">
+        <source>This is a location identified as related to the event.  This is usually the location where the event took place.  Note that for shipping, the usual events are arrival at a location or departure from a location.</source>
+        <target>Místo související s událostí, obvykle místo, kde událost nastala. Při přepravě jde obvykle o příjezd na určité místo nebo odjezd z něj.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="3">
+        <source>Report</source>
+        <target>zpráva</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="3@definition">
+        <source>This object is any kind of persistent document created as a result of the event.  This could be a paper report, film, electronic report, DICOM Study, etc.  Issues related to medical records life cycle management are conveyed elsewhere.</source>
+        <target>Jakýkoli trvale uchovávaný dokument vytvořený v důsledku události, například papírová zpráva, film, elektronická zpráva nebo studie DICOM. Otázky správy životního cyklu zdravotnické dokumentace jsou popsány jinde.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="4">
+        <source>Domain Resource</source>
+        <target>doménový zdroj</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="4@definition">
+        <source>A logical object related to a health record event.  This is any healthcare  specific resource (object) not restricted to FHIR defined Resources.</source>
+        <target>Logický objekt související s událostí ve zdravotním záznamu. Může jít o jakýkoli zdroj či objekt specifický pro zdravotnictví, nejen o zdroje definované ve FHIR.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="5">
+        <source>Master file</source>
+        <target>kmenový soubor</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="5@definition">
+        <source>This is any configurable file used to control creation of documents.  Examples include the objects maintained by the HL7 Master File transactions, Value Sets, etc.</source>
+        <target>Jakýkoli konfigurovatelný soubor používaný k řízení tvorby dokumentů. Příkladem jsou objekty spravované transakcemi HL7 Master File, sady hodnot a podobně.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="6">
+        <source>User</source>
+        <target>uživatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="6@definition">
+        <source>A human participant not otherwise identified by some other category.</source>
+        <target>Lidský účastník, který není zařazen do jiné kategorie.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="7">
+        <source>List</source>
+        <target>seznam</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="7@definition">
+        <source>(deprecated).</source>
+        <target>Zastaralý koncept.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="8">
+        <source>Doctor</source>
+        <target>lékař</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="8@definition">
+        <source>Typically, a licensed person who is providing or performing care related to the event, generally a physician.   The key distinction between doctor and practitioner is with regards to their role, not the licensing.  The doctor is the human who actually performed the work.  The practitioner is the human or organization that is responsible for the work.</source>
+        <target>Obvykle osoba s oprávněním poskytovat péči, zpravidla lékař, která poskytuje nebo provádí péči související s událostí. Rozdíl mezi rolemi doctor a practitioner spočívá v roli, nikoli v oprávnění. Doctor je člověk, který práci skutečně vykonal. Practitioner je osoba nebo organizace, která za tuto práci odpovídá.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="9">
+        <source>Subscriber</source>
+        <target>odběratel oznámení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="9@definition">
+        <source>A person or system that is being notified as part of the event.  This is relevant in situations where automated systems provide notifications to other parties when an event took place.</source>
+        <target>Osoba nebo systém, kterému je v rámci události zasíláno oznámení. Používá se, když automatizované systémy informují další strany o tom, že nastala událost.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="10">
+        <source>Guarantor</source>
+        <target>garant</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="10@definition">
+        <source>Insurance company, or any other organization who accepts responsibility for paying for the healthcare event.</source>
+        <target>Pojišťovna nebo jiná organizace, která přebírá odpovědnost za úhradu zdravotní péče související s událostí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="11">
+        <source>Security User Entity</source>
+        <target>uživatelská entita zabezpečení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="11@definition">
+        <source>A person or active system object involved in the event with a security role.</source>
+        <target>Osoba nebo aktivní systémový objekt, který se účastní události v roli související se zabezpečením.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="12">
+        <source>Security User Group</source>
+        <target>uživatelská skupina zabezpečení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="12@definition">
+        <source>A person or system object involved in the event with the authority to modify security roles of other objects.</source>
+        <target>Osoba nebo systémový objekt s oprávněním měnit bezpečnostní role jiných objektů, který se účastní události.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="13">
+        <source>Security Resource</source>
+        <target>objekt zabezpečení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="13@definition">
+        <source>A passive object, such as a role table, that is relevant to the event.</source>
+        <target>Pasivní objekt související s událostí, například tabulka rolí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="14">
+        <source>Security Granularity Definition</source>
+        <target>definice podrobnosti zabezpečení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="14@definition">
+        <source>(deprecated)  Relevant to certain RBAC security methodologies.</source>
+        <target>Zastaralý koncept. Používá se v některých metodikách řízení přístupu na základě rolí (RBAC).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="15">
+        <source>Practitioner</source>
+        <target>poskytovatel péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="15@definition">
+        <source>Any person or organization responsible for providing care.  This encompasses all forms of care, licensed or otherwise, and all sorts of teams and care groups. Note the distinction between practitioner and the doctor that actually provided the care to the patient.</source>
+        <target>Jakákoli osoba nebo organizace odpovědná za poskytování péče. Zahrnuje všechny formy péče, s odborným oprávněním i bez něj, a všechny druhy týmů a pečujících skupin. Tuto roli je třeba odlišovat od role lékaře, který péči pacientovi skutečně poskytl.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="16">
+        <source>Data Destination</source>
+        <target>cíl přenosu dat</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="16@definition">
+        <source>The source or destination for data transfer, when it does not match some other role.</source>
+        <target>Zdroj nebo cíl přenosu dat, pokud neodpovídá jiné roli.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="17">
+        <source>Data Repository</source>
+        <target>datové úložiště</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="17@definition">
+        <source>A source or destination for data transfer that acts as an archive, database, or similar role.</source>
+        <target>Zdroj nebo cíl přenosu dat, který plní úlohu archivu, databáze nebo obdobného úložiště.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="18">
+        <source>Schedule</source>
+        <target>rozvrh</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="18@definition">
+        <source>An object that holds schedule information.  This could be an appointment book, availability information, etc.</source>
+        <target>Objekt obsahující informace o plánování, například objednávkový kalendář nebo informace o dostupnosti.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="19">
+        <source>Customer</source>
+        <target>zákazník</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="19@definition">
+        <source>An organization or person that is the recipient of services.  This could be an organization that is buying services for a patient, or a person that is buying services for an animal.</source>
+        <target>Organizace nebo osoba, která je příjemcem služeb. Může jít o organizaci nakupující služby pro pacienta nebo o osobu objednávající služby pro zvíře.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="20">
+        <source>Job</source>
+        <target>pracovní úloha</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="20@definition">
+        <source>An order, task, work item, procedure step, or other description of work to be performed; e.g. a particular instance of an MPPS.</source>
+        <target>Objednávka, úkol, pracovní položka, krok postupu nebo jiný popis práce, která má být provedena; například konkrétní instance MPPS.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="21">
+        <source>Job Stream</source>
+        <target>proud pracovních úloh</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="21@definition">
+        <source>A list of jobs or a system that provides lists of jobs; e.g. an MWL SCP.</source>
+        <target>Seznam pracovních úloh nebo systém, který tyto seznamy poskytuje; například MWL SCP.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="22">
+        <source>Table</source>
+        <target>tabulka</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="22@definition">
+        <source>(Deprecated).</source>
+        <target>Zastaralý koncept.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="23">
+        <source>Routing Criteria</source>
+        <target>kritéria směrování</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="23@definition">
+        <source>An object that specifies or controls the routing or delivery of items.  For example, a distribution list is the routing criteria for mail.  The items delivered may be documents, jobs, or other objects.</source>
+        <target>Objekt, který určuje nebo řídí směrování či doručování položek. Například distribuční seznam je kritériem směrování pošty. Doručovanými položkami mohou být dokumenty, pracovní úlohy nebo jiné objekty.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="24">
+        <source>Query</source>
+        <target>dotaz</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-object-role" resname="24@definition">
+        <source>The contents of a query.  This is used to capture the contents of any kind of query.  For security surveillance purposes knowing the queries being made is very important.</source>
+        <target>Obsah dotazu. Slouží k zachycení obsahu libovolného druhu dotazu. Pro bezpečnostní dohled je znalost prováděných dotazů velmi důležitá.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

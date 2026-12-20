@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-procedure-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "principal",
+      "source" : "Principal procedure",
+      "target" : "hlavní výkon"
+    },
+    {
+      "id" : "principal@definition",
+      "source" : "The principal procedure is the procedure performed for definitive treatment most related to the principal diagnosis.",
+      "target" : "Hlavní výkon je výkon provedený za účelem definitivní léčby, který nejúžeji souvisí s hlavní diagnózou."
+    },
+    {
+      "id" : "procedure-requiring-anesthesia",
+      "source" : "Procedure requiring anesthesia",
+      "target" : "výkon vyžadující anestezii"
+    },
+    {
+      "id" : "procedure-requiring-anesthesia@definition",
+      "source" : "A procedure requiring anesthesia.",
+      "target" : "Výkon vyžadující anestezii."
+    }]
+  }]
+}

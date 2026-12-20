@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-operation-parameter-use",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "in",
+      "source" : "In",
+      "target" : "vstupní"
+    },
+    {
+      "id" : "in@definition",
+      "source" : "This is an input parameter.",
+      "target" : "Toto je vstupní parametr."
+    },
+    {
+      "id" : "out",
+      "source" : "Out",
+      "target" : "výstupní"
+    },
+    {
+      "id" : "out@definition",
+      "source" : "This is an output parameter.",
+      "target" : "Toto je výstupní parametr."
+    }]
+  }]
+}

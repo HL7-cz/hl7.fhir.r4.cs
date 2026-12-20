@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-product-category",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "organ",
+      "source" : "Organ",
+      "target" : "orgán"
+    },
+    {
+      "id" : "organ@definition",
+      "source" : "A collection of tissues joined in a structural unit to serve a common function.",
+      "target" : "Soubor tkání spojených do strukturní jednotky, která plní společnou funkci."
+    },
+    {
+      "id" : "tissue",
+      "source" : "Tissue",
+      "target" : "tkáň"
+    },
+    {
+      "id" : "tissue@definition",
+      "source" : "An ensemble of similar cells and their extracellular matrix from the same origin that together carry out a specific function.",
+      "target" : "Soubor podobných buněk a jejich mezibuněčné hmoty stejného původu, které společně vykonávají určitou funkci."
+    },
+    {
+      "id" : "fluid",
+      "source" : "Fluid",
+      "target" : "tělesná tekutina"
+    },
+    {
+      "id" : "fluid@definition",
+      "source" : "Body fluid.",
+      "target" : "Tělesná tekutina."
+    },
+    {
+      "id" : "cells",
+      "source" : "Cells",
+      "target" : "buňky"
+    },
+    {
+      "id" : "cells@definition",
+      "source" : "Collection of cells.",
+      "target" : "Soubor buněk."
+    },
+    {
+      "id" : "biologicalAgent",
+      "source" : "BiologicalAgent",
+      "target" : "biologický činitel"
+    },
+    {
+      "id" : "biologicalAgent@definition",
+      "source" : "Biological agent of unspecified type.",
+      "target" : "Biologický činitel blíže neurčeného typu."
+    }]
+  }]
+}

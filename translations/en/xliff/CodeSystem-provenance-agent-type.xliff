@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-provenance-agent-type" original="Resource CodeSystem-provenance-agent-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="enterer">
+        <source>Enterer</source>
+        <target>zadavatel údajů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="enterer@definition">
+        <source>A person entering the data into the originating system</source>
+        <target>Osoba zadávající údaje do původního systému.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="performer">
+        <source>Performer</source>
+        <target>vykonavatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="performer@definition">
+        <source>A person, animal, organization or device that who actually and principally carries out the activity</source>
+        <target>Osoba, zvíře, organizace nebo zařízení, které činnost skutečně a převážně vykonává.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="author">
+        <source>Author</source>
+        <target>autor</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="author@definition">
+        <source>A party that originates the resource and therefore has responsibility for the information given in the resource and ownership of this resource</source>
+        <target>Strana, od níž zdroj pochází, která proto odpovídá za informace v něm uvedené a je vlastníkem tohoto zdroje.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="verifier">
+        <source>Verifier</source>
+        <target>ověřovatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="verifier@definition">
+        <source>A person who verifies the correctness and appropriateness of activity</source>
+        <target>Osoba ověřující správnost a přiměřenost činnosti.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="legal">
+        <source>Legal Authenticator</source>
+        <target>právně odpovědná ověřující osoba</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="legal@definition">
+        <source>The person authenticated the content and accepted legal responsibility for its content</source>
+        <target>Osoba, která ověřila obsah a přijala právní odpovědnost za jeho obsah.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="attester">
+        <source>Attester</source>
+        <target>osvědčující osoba</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="attester@definition">
+        <source>A verifier who attests to the accuracy of the resource</source>
+        <target>Ověřovatel, který osvědčuje správnost zdroje.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="informant">
+        <source>Informant</source>
+        <target>informátor</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="informant@definition">
+        <source>A person who reported information that contributed to the resource</source>
+        <target>Osoba, která sdělila informace přispívající k obsahu zdroje.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="custodian">
+        <source>Custodian</source>
+        <target>správce</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="custodian@definition">
+        <source>The entity that is accountable for maintaining a true an accurate copy of the original record</source>
+        <target>Subjekt odpovědný za uchovávání věrné a přesné kopie původního záznamu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="assembler">
+        <source>Assembler</source>
+        <target>automatický sestavovatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="assembler@definition">
+        <source>A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact.</source>
+        <target>Zařízení, které nezávisle na autorovi zpracovává algoritmy správce pro získávání existujících informací za účelem vytvoření nového artefaktu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="composer">
+        <source>Composer</source>
+        <target>tvůrce záznamu</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-provenance-agent-type" resname="composer@definition">
+        <source>A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact.</source>
+        <target>Zařízení používané autorem k zaznamenávání nových informací. Autor je může použít také k výběru existujících informací a jejich spojení s nově zaznamenanými informacemi za účelem vytvoření nového artefaktu.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

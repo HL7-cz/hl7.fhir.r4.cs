@@ -1,0 +1,217 @@
+{
+  "id" : "CodeSystem-observation-statistics",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "average",
+      "source" : "Average",
+      "target" : "průměr"
+    },
+    {
+      "id" : "average@definition",
+      "source" : "The [mean](https://en.wikipedia.org/wiki/Arithmetic_mean) of N measurements over the stated period.",
+      "target" : "[Aritmetický průměr](https://en.wikipedia.org/wiki/Arithmetic_mean) N měření za uvedené období."
+    },
+    {
+      "id" : "maximum",
+      "source" : "Maximum",
+      "target" : "maximum"
+    },
+    {
+      "id" : "maximum@definition",
+      "source" : "The [maximum](https://en.wikipedia.org/wiki/Maximal_element) value of N measurements over the stated period.",
+      "target" : "[Maximum](https://en.wikipedia.org/wiki/Maximal_element) z N měření za uvedené období."
+    },
+    {
+      "id" : "minimum",
+      "source" : "Minimum",
+      "target" : "minimum"
+    },
+    {
+      "id" : "minimum@definition",
+      "source" : "The [minimum](https://en.wikipedia.org/wiki/Minimal_element) value of N measurements over the stated period.",
+      "target" : "[Minimum](https://en.wikipedia.org/wiki/Minimal_element) z N měření za uvedené období."
+    },
+    {
+      "id" : "count",
+      "source" : "Count",
+      "target" : "počet"
+    },
+    {
+      "id" : "count@definition",
+      "source" : "The [number] of valid measurements over the stated period that contributed to the other statistical outputs.",
+      "target" : "[Počet] platných měření za uvedené období, která přispěla k ostatním statistickým výstupům."
+    },
+    {
+      "id" : "total-count",
+      "source" : "Total Count",
+      "target" : "celkový počet"
+    },
+    {
+      "id" : "total-count@definition",
+      "source" : "The total [number] of valid measurements over the stated period, including observations that were ignored because they did not contain valid result values.",
+      "target" : "Celkový [počet] platných měření za uvedené období, včetně pozorování, která byla vynechána, protože neobsahovala platné výsledné hodnoty."
+    },
+    {
+      "id" : "median",
+      "source" : "Median",
+      "target" : "medián"
+    },
+    {
+      "id" : "median@definition",
+      "source" : "The [median](https://en.wikipedia.org/wiki/Median) of N measurements over the stated period.",
+      "target" : "[Medián](https://en.wikipedia.org/wiki/Median) N měření za uvedené období."
+    },
+    {
+      "id" : "std-dev",
+      "source" : "Standard Deviation",
+      "target" : "směrodatná odchylka"
+    },
+    {
+      "id" : "std-dev@definition",
+      "source" : "The [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of N measurements over the stated period.",
+      "target" : "[Směrodatná odchylka](https://en.wikipedia.org/wiki/Standard_deviation) N měření za uvedené období."
+    },
+    {
+      "id" : "sum",
+      "source" : "Sum",
+      "target" : "součet"
+    },
+    {
+      "id" : "sum@definition",
+      "source" : "The [sum](https://en.wikipedia.org/wiki/Summation) of N measurements over the stated period.",
+      "target" : "[Součet](https://en.wikipedia.org/wiki/Summation) N měření za uvedené období."
+    },
+    {
+      "id" : "variance",
+      "source" : "Variance",
+      "target" : "rozptyl"
+    },
+    {
+      "id" : "variance@definition",
+      "source" : "The [variance](https://en.wikipedia.org/wiki/Variance) of N measurements over the stated period.",
+      "target" : "[Rozptyl](https://en.wikipedia.org/wiki/Variance) N měření za uvedené období."
+    },
+    {
+      "id" : "20-percent",
+      "source" : "20th Percentile",
+      "target" : "20. percentil"
+    },
+    {
+      "id" : "20-percent@definition",
+      "source" : "The 20th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period.",
+      "target" : "20. [percentil](https://en.wikipedia.org/wiki/Percentile) N měření za uvedené období."
+    },
+    {
+      "id" : "80-percent",
+      "source" : "80th Percentile",
+      "target" : "80. percentil"
+    },
+    {
+      "id" : "80-percent@definition",
+      "source" : "The 80th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period.",
+      "target" : "80. [percentil](https://en.wikipedia.org/wiki/Percentile) N měření za uvedené období."
+    },
+    {
+      "id" : "4-lower",
+      "source" : "Lower Quartile",
+      "target" : "dolní kvartil"
+    },
+    {
+      "id" : "4-lower@definition",
+      "source" : "The lower [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period.",
+      "target" : "Dolní [kvartilová](https://en.wikipedia.org/wiki/Quartile) hranice N měření za uvedené období."
+    },
+    {
+      "id" : "4-upper",
+      "source" : "Upper Quartile",
+      "target" : "horní kvartil"
+    },
+    {
+      "id" : "4-upper@definition",
+      "source" : "The upper [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period.",
+      "target" : "Horní [kvartilová](https://en.wikipedia.org/wiki/Quartile) hranice N měření za uvedené období."
+    },
+    {
+      "id" : "4-dev",
+      "source" : "Quartile Deviation",
+      "target" : "kvartilová odchylka"
+    },
+    {
+      "id" : "4-dev@definition",
+      "source" : "The difference between the upper and lower [Quartiles](https://en.wikipedia.org/wiki/Quartile) is called the Interquartile range. (IQR = Q3-Q1) Quartile deviation or Semi-interquartile range is one-half the difference between the first and the third quartiles.",
+      "target" : "Rozdíl mezi horním a dolním [kvartilem](https://en.wikipedia.org/wiki/Quartile) se nazývá mezikvartilové rozpětí (IQR = Q3 − Q1). Kvartilová odchylka neboli polovina mezikvartilového rozpětí je polovinou rozdílu mezi prvním a třetím kvartilem."
+    },
+    {
+      "id" : "5-1",
+      "source" : "1st Quintile",
+      "target" : "1. kvintil"
+    },
+    {
+      "id" : "5-1@definition",
+      "source" : "The lowest of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : "Nejnižší ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+    },
+    {
+      "id" : "5-2",
+      "source" : "2nd Quintile",
+      "target" : "2. kvintil"
+    },
+    {
+      "id" : "5-2@definition",
+      "source" : "The second of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : "Druhá ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+    },
+    {
+      "id" : "5-3",
+      "source" : "3rd Quintile",
+      "target" : "3. kvintil"
+    },
+    {
+      "id" : "5-3@definition",
+      "source" : "The third of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : "Třetí ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+    },
+    {
+      "id" : "5-4",
+      "source" : "4th Quintile",
+      "target" : "4. kvintil"
+    },
+    {
+      "id" : "5-4@definition",
+      "source" : "The fourth of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population.",
+      "target" : "Čtvrtá ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+    },
+    {
+      "id" : "skew",
+      "source" : "Skew",
+      "target" : "šikmost"
+    },
+    {
+      "id" : "skew@definition",
+      "source" : "Skewness is a measure of the asymmetry of the probability distribution of a real-valued random variable about its mean. The skewness value can be positive or negative, or even undefined.  Source: [Wikipedia](https://en.wikipedia.org/wiki/Skewness).",
+      "target" : "Šikmost je mírou nesymetrie rozdělení pravděpodobnosti reálné náhodné veličiny vzhledem k jejímu průměru. Může být kladná, záporná nebo nemusí být definována. Zdroj: [Wikipedia](https://en.wikipedia.org/wiki/Skewness)."
+    },
+    {
+      "id" : "kurtosis",
+      "source" : "Kurtosis",
+      "target" : "špičatost"
+    },
+    {
+      "id" : "kurtosis@definition",
+      "source" : "Kurtosis  is a measure of the \"tailedness\" of the probability distribution of a real-valued random variable.   Source: [Wikipedia](https://en.wikipedia.org/wiki/Kurtosis).",
+      "target" : "Špičatost je mírou charakteru chvostů rozdělení pravděpodobnosti reálné náhodné veličiny. Zdroj: [Wikipedia](https://en.wikipedia.org/wiki/Kurtosis)."
+    },
+    {
+      "id" : "regression",
+      "source" : "Regression",
+      "target" : "regrese"
+    },
+    {
+      "id" : "regression@definition",
+      "source" : "Linear regression is an approach for modeling two-dimensional sample points with one independent variable and one dependent variable (conventionally, the x and y coordinates in a Cartesian coordinate system) and finds a linear function (a non-vertical straight line) that, as accurately as possible, predicts the dependent variable values as a function of the independent variables. Source: [Wikipedia](https://en.wikipedia.org/wiki/Simple_linear_regression)  This Statistic code will return both a gradient and an intercept value.",
+      "target" : "Lineární regrese modeluje dvourozměrné výběrové body s jednou nezávislou a jednou závislou proměnnou (obvykle souřadnice x a y v kartézské soustavě). Hledá lineární funkci, tedy nesvislou přímku, která co nejpřesněji předpovídá hodnoty závislé proměnné na základě nezávislé proměnné. Zdroj: [Wikipedia](https://en.wikipedia.org/wiki/Simple_linear_regression). Tento statistický kód vrací směrnici i absolutní člen."
+    }]
+  }]
+}

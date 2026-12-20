@@ -1,0 +1,104 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-organization-type" original="Resource CodeSystem-organization-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-organization-type" resname="prov">
+        <source>Healthcare Provider</source>
+        <target>poskytovatel zdravotních služeb</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="prov@definition">
+        <source>An organization that provides healthcare services.</source>
+        <target>Organizace poskytující zdravotní služby.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="dept">
+        <source>Hospital Department</source>
+        <target>nemocniční oddělení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="dept@definition">
+        <source>A department or ward within a hospital (Generally is not applicable to top level organizations)</source>
+        <target>Oddělení nebo lůžková stanice v nemocnici; zpravidla se nevztahuje na organizace nejvyšší úrovně.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="team">
+        <source>Organizational team</source>
+        <target>organizační tým</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="team@definition">
+        <source>An organizational team is usually a grouping of practitioners that perform a specific function within an organization (which could be a top level organization, or a department).</source>
+        <target>Organizační tým je obvykle skupina zdravotnických pracovníků vykonávající určitou funkci v rámci organizace, kterou může být organizace nejvyšší úrovně nebo oddělení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="govt">
+        <source>Government</source>
+        <target>orgán veřejné správy</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="govt@definition">
+        <source>A political body, often used when including organization records for government bodies such as a Federal Government, State or Local Government.</source>
+        <target>Orgán veřejné moci, například federální, státní nebo místní vláda či správa.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="ins">
+        <source>Insurance Company</source>
+        <target>pojišťovna</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="ins@definition">
+        <source>A company that provides insurance to its subscribers that may include healthcare related policies.</source>
+        <target>Společnost poskytující pojištění svým pojištěncům; může zahrnovat i pojištění zdravotní péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="pay">
+        <source>Payer</source>
+        <target>plátce</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="pay@definition">
+        <source>A company, charity, or governmental organization, which processes claims and/or issues payments to providers on behalf of patients or groups of patients.</source>
+        <target>Společnost, charitativní nebo veřejná organizace, která zpracovává nároky na úhradu nebo provádí platby poskytovatelům za pacienty či skupiny pacientů.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="edu">
+        <source>Educational Institute</source>
+        <target>vzdělávací instituce</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="edu@definition">
+        <source>An educational institution that provides education or research facilities.</source>
+        <target>Vzdělávací instituce poskytující vzdělávání nebo zázemí pro výzkum.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="reli">
+        <source>Religious Institution</source>
+        <target>náboženská instituce</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="reli@definition">
+        <source>An organization that is identified as a part of a religious institution.</source>
+        <target>Organizace, která je součástí náboženské instituce.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="crs">
+        <source>Clinical Research Sponsor</source>
+        <target>zadavatel klinického výzkumu</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="crs@definition">
+        <source>An organization that is identified as a Pharmaceutical/Clinical Research Sponsor.</source>
+        <target>Organizace působící jako zadavatel farmaceutického nebo klinického výzkumu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="cg">
+        <source>Community Group</source>
+        <target>komunitní skupina</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="cg@definition">
+        <source>An un-incorporated community group.</source>
+        <target>Komunitní skupina bez samostatné právní subjektivity.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="bus">
+        <source>Non-Healthcare Business or Corporation</source>
+        <target>nezdravotnický podnik nebo společnost</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="bus@definition">
+        <source>An organization that is a registered business or corporation but not identified by other types.</source>
+        <target>Organizace registrovaná jako podnik nebo obchodní společnost, která nespadá do jiného uvedeného typu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="other">
+        <source>Other</source>
+        <target>jiná</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-type" resname="other@definition">
+        <source>Other type of organization not already specified.</source>
+        <target>Jiný, dosud neuvedený typ organizace.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

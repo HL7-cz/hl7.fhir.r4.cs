@@ -1,0 +1,91 @@
+
+# null
+#: acd
+msgid "Advance Directive"
+msgstr "dříve vyslovené přání"
+
+# null
+#: acd@definition
+msgid "Any instructions, written or given verbally by a patient to a health care provider in anticipation of potential need for medical treatment. [2005 Honor My Wishes]"
+msgstr "Jakékoli pokyny, které pacient písemně nebo ústně sdělil poskytovateli zdravotní péče pro případ budoucí potřeby léčby. [2005 Honor My Wishes]"
+
+# null
+#: dnr
+msgid "Do Not Resuscitate"
+msgstr "neresuscitovat"
+
+# null
+#: dnr@definition
+msgid "A legal document, signed by both the patient and their provider, stating a desire not to have CPR initiated in case of a cardiac event. Note: This form was replaced in 2003 with the Physician Orders for Life-Sustaining Treatment [POLST]."
+msgstr "Právní dokument podepsaný pacientem i jeho poskytovatelem, který vyjadřuje přání nezahajovat kardiopulmonální resuscitaci v případě srdeční příhody. Poznámka zdroje: Tento formulář byl v roce 2003 nahrazen formulářem Physician Orders for Life-Sustaining Treatment [POLST]."
+
+# null
+#: emrgonly
+msgid "Emergency Only"
+msgstr "předání informací pouze pro neodkladnou péči"
+
+# null
+#: emrgonly@definition
+msgid "Opt-in to disclosure of health information for emergency only consent directive. Comment: This general consent directive specifically limits disclosure of health information for purpose of emergency treatment. Additional parameters may further limit the disclosure to specific users, roles, duration, types of information, and impose uses obligations. [ActConsentDirective (2.16.840.1.113883.1.11.20425)]"
+msgstr "Výslovný souhlas se předáním zdravotních informací pouze pro účely neodkladné péče. Komentář: Toto obecné prohlášení o souhlasu výslovně omezuje předání zdravotních informací na účel neodkladné péče. Další parametry mohou předání dále omezit na konkrétní uživatele, role, dobu nebo typy informací a stanovit povinnosti při jejich použití. [ActConsentDirective (2.16.840.1.113883.1.11.20425)]"
+
+# null
+#: hcd
+msgid "Health Care Directive"
+msgstr "pokyny k poskytování zdravotní péče"
+
+# null
+#: hcd@definition
+msgid "Patient's document telling patient's health care provider what the patient wants or does not want if the patient is diagnosed as being terminally ill and in a persistent vegetative state or in a permanently unconscious condition.[2005 Honor My Wishes]"
+msgstr "Dokument, v němž pacient sděluje poskytovateli zdravotní péče, co si přeje nebo nepřeje, pokud u něj bude diagnostikováno terminální onemocnění a přetrvávající vegetativní stav nebo trvalé bezvědomí. [2005 Honor My Wishes]"
+
+# null
+#: npp
+msgid "Notice of Privacy Practices"
+msgstr "potvrzení seznámení s postupy ochrany soukromí"
+
+# null
+#: npp@definition
+msgid "Acknowledgement of custodian notice of privacy practices. Usage Notes: This type of consent directive acknowledges a custodian's notice of privacy practices including its permitted collection, access, use and disclosure of health information to users and for purposes of use specified. [ActConsentDirective (2.16.840.1.113883.1.11.20425)]"
+msgstr "Potvrzení seznámení s oznámením správce zdravotních informací o postupech ochrany soukromí. Poznámky k použití: Tento typ prohlášení o souhlasu potvrzuje seznámení s oznámením správce o postupech ochrany soukromí, včetně povoleného shromažďování zdravotních informací, přístupu k nim, jejich použití a předání určeným uživatelům pro stanovené účely. [ActConsentDirective (2.16.840.1.113883.1.11.20425)]"
+
+# null
+#: polst
+msgid "POLST"
+msgstr "POLST"
+
+# null
+#: polst@definition
+msgid "The Physician Order for Life-Sustaining Treatment form records a person's health care wishes for end of life emergency treatment and translates them into an order by the physician. It must be reviewed and signed by both the patient and the physician, Advanced Registered Nurse Practitioner or Physician Assistant. [2005 Honor My Wishes] Comment: Opt-in Consent Directive with restrictions."
+msgstr "Formulář lékařského pokynu k život udržující léčbě (POLST) zaznamenává přání osoby týkající se neodkladné péče v závěru života a převádí je do podoby lékařského pokynu. Musí jej přezkoumat a podepsat jak pacient, tak lékař, registrovaná sestra s rozšířenými kompetencemi (Advanced Registered Nurse Practitioner) nebo asistent lékaře (Physician Assistant). [2005 Honor My Wishes] Komentář: Prohlášení o výslovném souhlasu s omezeními."
+
+# null
+#: research
+msgid "Research Information Access"
+msgstr "souhlas s přístupem k informacím pro výzkum"
+
+# null
+#: research@definition
+msgid "Consent to have healthcare information in an electronic health record accessed for research purposes. [VALUE SET: ActConsentType (2.16.840.1.113883.1.11.19897)]"
+msgstr "Souhlas s přístupem ke zdravotním informacím v elektronickém zdravotním záznamu pro výzkumné účely. [VALUE SET: ActConsentType (2.16.840.1.113883.1.11.19897)]"
+
+# null
+#: rsdid
+msgid "De-identified Information Access"
+msgstr "souhlas s přístupem bez možnosti opětovné identifikace"
+
+# null
+#: rsdid@definition
+msgid "Consent to have de-identified healthcare information in an electronic health record that is accessed for research purposes, but without consent to re-identify the information under any circumstance. [VALUE SET: ActConsentType (2.16.840.1.113883.1.11.19897)"
+msgstr "Souhlas s přístupem k deidentifikovaným zdravotním informacím v elektronickém zdravotním záznamu pro výzkumné účely, bez souhlasu s opětovnou identifikací za jakýchkoli okolností. [VALUE SET: ActConsentType (2.16.840.1.113883.1.11.19897)]"
+
+# null
+#: rsreid
+msgid "Re-identifiable Information Access"
+msgstr "souhlas s přístupem a podmíněnou opětovnou identifikací"
+
+# null
+#: rsreid@definition
+msgid "Consent to have de-identified healthcare information in an electronic health record that is accessed for research purposes re-identified under specific circumstances outlined in the consent. [VALUE SET: ActConsentType (2.16.840.1.113883.1.11.19897)]"
+msgstr "Souhlas s opětovnou identifikací deidentifikovaných zdravotních informací v elektronickém zdravotním záznamu, k nimž je přistupováno pro výzkumné účely, za konkrétních okolností uvedených v souhlasu. [VALUE SET: ActConsentType (2.16.840.1.113883.1.11.19897)]"
+

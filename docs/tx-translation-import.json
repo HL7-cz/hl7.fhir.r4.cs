@@ -1,0 +1,83 @@
+{
+  "legacyPackage": "hl7.fhir.cz.tx-terminology#1.0.0",
+  "legacyArchive": "hl7.fhir.cz.tx-terminology-1.0.0.tgz",
+  "legacyArchiveSha256": "b49832b1fec982dec8fbb544f3cb8eb76af6f3c502a57382dad758904c39cdc3",
+  "translationPolicy": "Preserve Czech text exactly; map Czech definition designations to concept definitions. English label differences require review and do not authorize Czech rewording.",
+  "entries": [
+    {
+      "id": "reaction-event-severity",
+      "legacyMember": "package/CodeSystem-reaction-event-severity-cz.json",
+      "legacyResourceSha256": "889b9ef5dd95bc132c067271ad9da8aa8b0d01ba11ef251a90f9b7092ac5e520",
+      "legacyCanonical": "https://hl7.cz/terminology/CodeSystem/reaction-event-severity-cz",
+      "legacyTarget": "http://hl7.org/fhir/reaction-event-severity|4.0.1",
+      "source": "http://hl7.org/fhir/reaction-event-severity|4.0.1",
+      "sourcePackage": "hl7.fhir.r4.core#4.0.1",
+      "newCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-reaction-event-severity",
+      "translatedConcepts": 3,
+      "translatedEntries": 6,
+      "englishLabelDifferencesForReview": [],
+      "workingFile": "translations/cs/CodeSystem-reaction-event-severity.po",
+      "publishedFile": "input/translations/cs/CodeSystem-reaction-event-severity.po"
+    },
+    {
+      "id": "v2-0131",
+      "legacyMember": "package/CodeSystem-v2-0131-cz.json",
+      "legacyResourceSha256": "693c1dbede285d94cad08029f552aaf2c7ce91f5d48d80d451a404b3057aeaf4",
+      "legacyCanonical": "https://hl7.cz/terminology/CodeSystem/v2-0131-cz",
+      "legacyTarget": "http://terminology.hl7.org/CodeSystem/v2-0131|3.0.0",
+      "source": "http://terminology.hl7.org/CodeSystem/v2-0131|3.0.0",
+      "sourcePackage": "hl7.terminology.r4#7.5.0",
+      "newCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-v2-0131",
+      "translatedConcepts": 8,
+      "translatedEntries": 16,
+      "englishLabelDifferencesForReview": [],
+      "workingFile": "translations/cs/CodeSystem-v2-0131.po",
+      "publishedFile": "input/translations/cs/CodeSystem-v2-0131.po"
+    },
+    {
+      "id": "v3-ActCode",
+      "legacyMember": "package/CodeSystem-v3-ActCode-cz.json",
+      "legacyResourceSha256": "1b5f90689cf6644b7e85f3c5b039699bd8bc0156da9b8f5167e23d169f7c6851",
+      "legacyCanonical": "https://hl7.cz/terminology/CodeSystem/v3-ActCode-cz",
+      "legacyTarget": "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0",
+      "source": "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0",
+      "sourcePackage": "hl7.terminology.r4#7.5.0",
+      "newCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-v3-ActCode",
+      "translatedConcepts": 11,
+      "translatedEntries": 20,
+      "englishLabelDifferencesForReview": [],
+      "workingFile": "translations/cs/CodeSystem-v3-ActCode.po",
+      "publishedFile": "input/translations/cs/CodeSystem-v3-ActCode.po"
+    },
+    {
+      "id": "v3-NullFlavor",
+      "legacyMember": "package/CodeSystem-v3-NullFlavor-cz.json",
+      "legacyResourceSha256": "a193634aee5c447108d919b5ed879c61874efdd08b870f97f19a9841ed53d15b",
+      "legacyCanonical": "https://hl7.cz/terminology/CodeSystem/v3-NullFlavor-cz",
+      "legacyTarget": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0",
+      "source": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0",
+      "sourcePackage": "hl7.terminology.r4#7.5.0",
+      "newCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-v3-NullFlavor",
+      "translatedConcepts": 17,
+      "translatedEntries": 34,
+      "englishLabelDifferencesForReview": [],
+      "workingFile": "translations/cs/CodeSystem-v3-NullFlavor.po",
+      "publishedFile": "input/translations/cs/CodeSystem-v3-NullFlavor.po"
+    },
+    {
+      "id": "v3-RoleCode",
+      "legacyMember": "package/CodeSystem-v3-RoleCode-cz.json",
+      "legacyResourceSha256": "cec5184e32cc8812dd42b5e0c061066c861a7fd66d30bede476b5816b35769dd",
+      "legacyCanonical": "https://hl7.cz/terminology/CodeSystem/v3-RoleCode-cz",
+      "legacyTarget": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+      "source": "http://terminology.hl7.org/CodeSystem/v3-RoleCode|4.0.0",
+      "sourcePackage": "hl7.terminology.r4#7.5.0",
+      "newCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-v3-RoleCode",
+      "translatedConcepts": 411,
+      "translatedEntries": 731,
+      "englishLabelDifferencesForReview": [],
+      "workingFile": "translations/cs/CodeSystem-v3-RoleCode.po",
+      "publishedFile": "input/translations/cs/CodeSystem-v3-RoleCode.po"
+    }
+  ]
+}

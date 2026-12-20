@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-allergyintolerance-clinical" original="Resource CodeSystem-allergyintolerance-clinical" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="active">
+        <source>Active</source>
+        <target>aktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="active@definition">
+        <source>The subject is currently experiencing, or is at risk of, a reaction to the identified substance.</source>
+        <target>U pacienta právě probíhá reakce na identifikovanou látku nebo mu taková reakce hrozí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="inactive">
+        <source>Inactive</source>
+        <target>neaktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="inactive@definition">
+        <source>The subject is no longer at risk of a reaction to the identified substance.</source>
+        <target>Pacient již není ohrožen reakcí na identifikovanou látku.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="resolved">
+        <source>Resolved</source>
+        <target>již nepřítomná</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergyintolerance-clinical" resname="resolved@definition">
+        <source>A reaction to the identified substance has been clinically reassessed by testing or re-exposure and is considered no longer to be present. Re-exposure could be accidental, unplanned, or outside of any clinical setting.</source>
+        <target>Reakce na identifikovanou látku byla klinicky znovu posouzena pomocí testování nebo opětovné expozice a je považována za již nepřítomnou. Opětovná expozice mohla být náhodná, neplánovaná nebo mohla nastat mimo zdravotnické prostředí.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

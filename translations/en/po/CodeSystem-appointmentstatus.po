@@ -1,0 +1,103 @@
+
+# null
+#: proposed
+msgid "Proposed"
+msgstr "navrženo"
+
+# null
+#: proposed@definition
+msgid "None of the participant(s) have finalized their acceptance of the appointment request, and the start/end time might not be set yet."
+msgstr "Žádný z účastníků dosud definitivně nepotvrdil přijetí požadavku na objednání. Čas zahájení a ukončení ještě nemusí být stanoven."
+
+# null
+#: pending
+msgid "Pending"
+msgstr "čeká na potvrzení"
+
+# null
+#: pending@definition
+msgid "Some or all of the participant(s) have not finalized their acceptance of the appointment request."
+msgstr "Někteří nebo všichni účastníci dosud definitivně nepotvrdili přijetí požadavku na objednání."
+
+# null
+#: booked
+msgid "Booked"
+msgstr "potvrzeno"
+
+# null
+#: booked@definition
+msgid "All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified."
+msgstr "Byli informováni všichni účastníci a je potvrzeno, že se objednaná návštěva uskuteční v uvedeném datu a čase."
+
+# null
+#: arrived
+msgid "Arrived"
+msgstr "pacient se dostavil"
+
+# null
+#: arrived@definition
+msgid "The patient/patients has/have arrived and is/are waiting to be seen."
+msgstr "Pacient nebo pacienti se dostavili a čekají na poskytnutí péče."
+
+# null
+#: fulfilled
+msgid "Fulfilled"
+msgstr "plánování dokončeno"
+
+# null
+#: fulfilled@definition
+msgid "The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons."
+msgstr "Plánovací fáze objednání jsou dokončeny. Existuje zdroj Encounter, v němž se sledují další změny stavu. Zdroj Encounter může z různých důvodů existovat již před přechodem objednání do tohoto stavu."
+
+# null
+#: cancelled
+msgid "Cancelled"
+msgstr "zrušeno"
+
+# null
+#: cancelled@definition
+msgid "The appointment has been cancelled."
+msgstr "Objednání bylo zrušeno."
+
+# null
+#: noshow
+msgid "No Show"
+msgstr "nedostavil se"
+
+# null
+#: noshow@definition
+msgid "Some or all of the participant(s) have not/did not appear for the appointment (usually the patient)."
+msgstr "Někteří nebo všichni účastníci se k objednané návštěvě nedostavili (obvykle jde o pacienta)."
+
+# null
+#: entered-in-error
+msgid "Entered in error"
+msgstr "zadáno chybně"
+
+# null
+#: entered-in-error@definition
+msgid "This instance should not have been part of this patient's medical record."
+msgstr "Tento záznam neměl být součástí zdravotnické dokumentace tohoto pacienta."
+
+# null
+#: checked-in
+msgid "Checked In"
+msgstr "příjem dokončen"
+
+# null
+#: checked-in@definition
+msgid "When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present)."
+msgstr "Veškeré administrativní úkony před zahájením poskytování péče jsou dokončeny a událost poskytování zdravotní péče může začít. Pokud se účastní více pacientů, jsou přítomni všichni."
+
+# null
+#: waitlist
+msgid "Waitlisted"
+msgstr "na čekací listině"
+
+# null
+#: waitlist@definition
+msgid "The appointment has been placed on a waitlist, to be scheduled/confirmed in the future when a slot/service is available.
+A specific time might or might not be pre-allocated."
+msgstr "Objednání bylo zařazeno na čekací listinu. Termín bude stanoven nebo potvrzen později, až bude k dispozici volný časový úsek nebo služba.
+Konkrétní čas může, ale nemusí být předběžně vyhrazen."
+

@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-adverse-event-actuality" original="Resource CodeSystem-adverse-event-actuality" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-adverse-event-actuality" resname="actual">
+        <source>Adverse Event</source>
+        <target>nežádoucí událost</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adverse-event-actuality" resname="actual@definition">
+        <source>The adverse event actually happened regardless of whether anyone was affected or harmed.</source>
+        <target>Nežádoucí událost, ke které skutečně došlo, bez ohledu na to, zda byla některá osoba zasažena nebo utrpěla újmu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adverse-event-actuality" resname="potential">
+        <source>Potential Adverse Event</source>
+        <target>potenciální nežádoucí událost</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-adverse-event-actuality" resname="potential@definition">
+        <source>A potential adverse event.</source>
+        <target>Možná nežádoucí událost.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-observation-referencerange-normalvalue",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "negative",
+      "source" : "Negative",
+      "target" : "negativní"
+    },
+    {
+      "id" : "negative@definition",
+      "source" : "The expected normal value for the observation is negative.",
+      "target" : "Očekávaná normální hodnota pozorování je negativní."
+    },
+    {
+      "id" : "absent",
+      "source" : "Absent",
+      "target" : "nepřítomné"
+    },
+    {
+      "id" : "absent@definition",
+      "source" : "The expected normal value for the observation is absent.",
+      "target" : "Očekávanou normální hodnotou pozorování je nepřítomnost sledovaného jevu."
+    }]
+  }]
+}

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-reaction-event-severity",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "mild",
+      "source" : "Mild",
+      "target" : "mírná"
+    },
+    {
+      "id" : "mild@definition",
+      "source" : "Causes mild physiological effects.",
+      "target" : "Vyvolává mírné fyziologické účinky."
+    },
+    {
+      "id" : "moderate",
+      "source" : "Moderate",
+      "target" : "střední"
+    },
+    {
+      "id" : "moderate@definition",
+      "source" : "Causes moderate physiological effects.",
+      "target" : "Způsobuje středně silné fyziologické účinky."
+    },
+    {
+      "id" : "severe",
+      "source" : "Severe",
+      "target" : "závažná"
+    },
+    {
+      "id" : "severe@definition",
+      "source" : "Causes severe physiological effects.",
+      "target" : "Způsobuje závažné fyziologické účinky."
+    }]
+  }]
+}

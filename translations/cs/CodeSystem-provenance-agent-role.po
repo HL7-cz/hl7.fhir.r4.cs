@@ -1,3 +1,4 @@
+#. fhir:sourceCanonical: http://hl7.org/fhir/provenance-participant-role|4.0.1
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -10,99 +11,99 @@ msgstr ""
 #: enterer
 msgctxt "enterer"
 msgid "Enterer"
-msgstr ""
+msgstr "zadavatel údajů"
 
 #: enterer@definition
 msgctxt "enterer@definition"
 msgid "A person entering the data into the originating system"
-msgstr ""
+msgstr "Osoba zadávající údaje do původního systému."
 
 #: performer
 msgctxt "performer"
 msgid "Performer"
-msgstr ""
+msgstr "vykonavatel"
 
 #: performer@definition
 msgctxt "performer@definition"
 msgid "A person, animal, organization or device that who actually and principally carries out the activity"
-msgstr ""
+msgstr "Osoba, zvíře, organizace nebo zařízení, které činnost skutečně a převážně vykonává."
 
 #: author
 msgctxt "author"
 msgid "Author"
-msgstr ""
+msgstr "autor"
 
 #: author@definition
 msgctxt "author@definition"
 msgid "A party that originates the resource and therefore has responsibility for the information given in the resource and ownership of this resource"
-msgstr ""
+msgstr "Strana, od níž zdroj pochází, která proto odpovídá za informace v něm uvedené a je vlastníkem tohoto zdroje."
 
 #: verifier
 msgctxt "verifier"
 msgid "Verifier"
-msgstr ""
+msgstr "ověřovatel"
 
 #: verifier@definition
 msgctxt "verifier@definition"
 msgid "A person who verifies the correctness and appropriateness of activity"
-msgstr ""
+msgstr "Osoba ověřující správnost a přiměřenost činnosti."
 
 #: legal
 msgctxt "legal"
 msgid "Legal Authenticator"
-msgstr ""
+msgstr "právně odpovědná ověřující osoba"
 
 #: legal@definition
 msgctxt "legal@definition"
 msgid "The person authenticated the content and accepted legal responsibility for its content"
-msgstr ""
+msgstr "Osoba, která ověřila obsah a přijala právní odpovědnost za jeho obsah."
 
 #: attester
 msgctxt "attester"
 msgid "Attester"
-msgstr ""
+msgstr "osvědčující osoba"
 
 #: attester@definition
 msgctxt "attester@definition"
 msgid "A verifier who attests to the accuracy of the resource"
-msgstr ""
+msgstr "Ověřovatel, který osvědčuje správnost zdroje."
 
 #: informant
 msgctxt "informant"
 msgid "Informant"
-msgstr ""
+msgstr "informátor"
 
 #: informant@definition
 msgctxt "informant@definition"
 msgid "A person who reported information that contributed to the resource"
-msgstr ""
+msgstr "Osoba, která sdělila informace přispívající k obsahu zdroje."
 
 #: custodian
 msgctxt "custodian"
 msgid "Custodian"
-msgstr ""
+msgstr "správce"
 
 #: custodian@definition
 msgctxt "custodian@definition"
 msgid "The entity that is accountable for maintaining a true an accurate copy of the original record"
-msgstr ""
+msgstr "Subjekt odpovědný za uchovávání věrné a přesné kopie původního záznamu."
 
 #: assembler
 msgctxt "assembler"
 msgid "Assembler"
-msgstr ""
+msgstr "automatický sestavovatel"
 
 #: assembler@definition
 msgctxt "assembler@definition"
 msgid "A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact."
-msgstr ""
+msgstr "Zařízení, které nezávisle na autorovi zpracovává algoritmy správce pro získávání existujících informací za účelem vytvoření nového artefaktu."
 
 #: composer
 msgctxt "composer"
 msgid "Composer"
-msgstr ""
+msgstr "tvůrce záznamu"
 
 #: composer@definition
 msgctxt "composer@definition"
 msgid "A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact."
-msgstr ""
+msgstr "Zařízení používané autorem k zaznamenávání nových informací. Autor je může použít také k výběru existujících informací a jejich spojení s nově zaznamenanými informacemi za účelem vytvoření nového artefaktu."

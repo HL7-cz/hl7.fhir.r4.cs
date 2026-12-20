@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-allergy-intolerance-category" original="Resource CodeSystem-allergy-intolerance-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="food">
+        <source>Food</source>
+        <target>potravina</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="food@definition">
+        <source>Any substance consumed to provide nutritional support for the body.</source>
+        <target>Jakákoli látka konzumovaná za účelem výživy organismu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="medication">
+        <source>Medication</source>
+        <target>léčivo</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="medication@definition">
+        <source>Substances administered to achieve a physiological effect.</source>
+        <target>Látky podávané za účelem dosažení fyziologického účinku.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="environment">
+        <source>Environment</source>
+        <target>prostředí</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="environment@definition">
+        <source>Any substances that are encountered in the environment, including any substance not already classified as food, medication, or biologic.</source>
+        <target>Jakékoli látky, s nimiž se lze setkat v okolním prostředí, včetně látek, které nejsou zařazeny mezi potraviny, léčiva nebo biologické přípravky.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="biologic">
+        <source>Biologic</source>
+        <target>biologický přípravek</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-category" resname="biologic@definition">
+        <source>A preparation that is synthesized from living organisms or their products, especially a human or animal protein, such as a hormone or antitoxin, that is used as a diagnostic, preventive, or therapeutic agent. Examples of biologic medications include: vaccines; allergenic extracts, which are used for both diagnosis and treatment (for example, allergy shots); gene therapies; cellular therapies.  There are other biologic products, such as tissues, which are not typically associated with allergies.</source>
+        <target>Přípravek vytvářený z živých organismů nebo jejich produktů, zejména lidská nebo živočišná bílkovina, například hormon či antitoxin, používaný k diagnostice, prevenci nebo léčbě. Mezi biologické léčivé přípravky patří vakcíny, alergenové extrakty používané k diagnostice i léčbě (například injekční alergenová imunoterapie), přípravky pro genovou terapii a přípravky pro buněčnou terapii. Existují i jiné biologické produkty, například tkáně, které obvykle nejsou spojovány s alergiemi.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-allergy-intolerance-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "allergy",
+      "source" : "Allergy",
+      "target" : "alergie"
+    },
+    {
+      "id" : "allergy@definition",
+      "source" : "A propensity for hypersensitive reaction(s) to a substance.  These reactions are most typically type I hypersensitivity, plus other \"allergy-like\" reactions, including pseudoallergy.",
+      "target" : "Náchylnost k hypersenzitivním reakcím na určitou látku. Nejčastěji jde o hypersenzitivitu I. typu a další reakce podobné alergii, včetně pseudoalergie."
+    },
+    {
+      "id" : "intolerance",
+      "source" : "Intolerance",
+      "target" : "intolerance"
+    },
+    {
+      "id" : "intolerance@definition",
+      "source" : "A propensity for adverse reactions to a substance that is not judged to be allergic or \"allergy-like\".  These reactions are typically (but not necessarily) non-immune.  They are to some degree idiosyncratic and/or patient-specific (i.e. are not a reaction that is expected to occur with most or all patients given similar circumstances).",
+      "target" : "Náchylnost k nežádoucím reakcím na určitou látku, které nejsou považovány za alergické ani za reakce podobné alergii. Tyto reakce obvykle, nikoli však nutně, nemají imunitní podklad. Do určité míry jsou idiosynkratické nebo specifické pro daného pacienta, případně obojí (tj. nejde o reakce, které by za obdobných okolností byly očekávány u většiny nebo všech pacientů)."
+    }]
+  }]
+}

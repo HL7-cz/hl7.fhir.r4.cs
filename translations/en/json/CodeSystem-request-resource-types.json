@@ -1,0 +1,157 @@
+{
+  "id" : "CodeSystem-request-resource-types",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "Appointment",
+      "source" : "Appointment",
+      "target" : "objednání"
+    },
+    {
+      "id" : "Appointment@definition",
+      "source" : "A booking of a healthcare event among patient(s), practitioner(s), related person(s) and/or device(s) for a specific date/time. This may result in one or more Encounter(s).",
+      "target" : "Rezervace události poskytování zdravotní péče pro pacienta či pacienty, zdravotnické pracovníky, osoby se vztahem k pacientovi nebo zařízení na konkrétní datum a čas. Může vést k jedné nebo více událostem poskytování péče (Encounter)."
+    },
+    {
+      "id" : "AppointmentResponse",
+      "source" : "AppointmentResponse",
+      "target" : "odpověď na objednání"
+    },
+    {
+      "id" : "AppointmentResponse@definition",
+      "source" : "A reply to an appointment request for a patient and/or practitioner(s), such as a confirmation or rejection.",
+      "target" : "Odpověď na požadavek na objednání pacienta nebo zdravotnických pracovníků, například potvrzení či odmítnutí."
+    },
+    {
+      "id" : "CarePlan",
+      "source" : "CarePlan",
+      "target" : "plán péče"
+    },
+    {
+      "id" : "CarePlan@definition",
+      "source" : "Healthcare plan for patient or group.",
+      "target" : "Plán zdravotní péče o pacienta nebo skupinu."
+    },
+    {
+      "id" : "Claim",
+      "source" : "Claim",
+      "target" : "požadavek na úhradu"
+    },
+    {
+      "id" : "Claim@definition",
+      "source" : "Claim, Pre-determination or Pre-authorization.",
+      "target" : "Požadavek na úhradu, předběžné posouzení úhrady nebo předchozí schválení úhrady."
+    },
+    {
+      "id" : "CommunicationRequest",
+      "source" : "CommunicationRequest",
+      "target" : "požadavek na předání informací"
+    },
+    {
+      "id" : "CommunicationRequest@definition",
+      "source" : "A request for information to be sent to a receiver.",
+      "target" : "Požadavek na odeslání informací příjemci."
+    },
+    {
+      "id" : "Contract",
+      "source" : "Contract",
+      "target" : "smlouva"
+    },
+    {
+      "id" : "Contract@definition",
+      "source" : "Legal Agreement.",
+      "target" : "Právní dohoda."
+    },
+    {
+      "id" : "DeviceRequest",
+      "source" : "DeviceRequest",
+      "target" : "požadavek na zdravotnický prostředek"
+    },
+    {
+      "id" : "DeviceRequest@definition",
+      "source" : "Medical device request.",
+      "target" : "Požadavek na zdravotnický prostředek."
+    },
+    {
+      "id" : "EnrollmentRequest",
+      "source" : "EnrollmentRequest",
+      "target" : "žádost o registraci"
+    },
+    {
+      "id" : "EnrollmentRequest@definition",
+      "source" : "Enrollment request.",
+      "target" : "Žádost o registraci."
+    },
+    {
+      "id" : "ImmunizationRecommendation",
+      "source" : "ImmunizationRecommendation",
+      "target" : "doporučení očkování"
+    },
+    {
+      "id" : "ImmunizationRecommendation@definition",
+      "source" : "Guidance or advice relating to an immunization.",
+      "target" : "Pokyny nebo doporučení týkající se očkování."
+    },
+    {
+      "id" : "MedicationRequest",
+      "source" : "MedicationRequest",
+      "target" : "požadavek na medikaci"
+    },
+    {
+      "id" : "MedicationRequest@definition",
+      "source" : "Ordering of medication for patient or group.",
+      "target" : "Ordinace medikace pro pacienta nebo skupinu."
+    },
+    {
+      "id" : "NutritionOrder",
+      "source" : "NutritionOrder",
+      "target" : "ordinace výživy"
+    },
+    {
+      "id" : "NutritionOrder@definition",
+      "source" : "Diet, formula or nutritional supplement request.",
+      "target" : "Požadavek na dietu, nutriční přípravek nebo doplněk výživy."
+    },
+    {
+      "id" : "ServiceRequest",
+      "source" : "ServiceRequest",
+      "target" : "požadavek na službu"
+    },
+    {
+      "id" : "ServiceRequest@definition",
+      "source" : "A record of a request for service such as diagnostic investigations, treatments, or operations to be performed.",
+      "target" : "Záznam požadavku na provedení služby, například diagnostického vyšetření, léčby nebo operace."
+    },
+    {
+      "id" : "SupplyRequest",
+      "source" : "SupplyRequest",
+      "target" : "požadavek na dodání"
+    },
+    {
+      "id" : "SupplyRequest@definition",
+      "source" : "Request for a medication, substance or device.",
+      "target" : "Požadavek na léčivý přípravek, látku nebo zařízení."
+    },
+    {
+      "id" : "Task",
+      "source" : "Task",
+      "target" : "úkol"
+    },
+    {
+      "id" : "Task@definition",
+      "source" : "A task to be performed.",
+      "target" : "Úkol, který má být proveden."
+    },
+    {
+      "id" : "VisionPrescription",
+      "source" : "VisionPrescription",
+      "target" : "předpis pomůcek pro korekci zraku"
+    },
+    {
+      "id" : "VisionPrescription@definition",
+      "source" : "Prescription for vision correction products for a patient.",
+      "target" : "Předpis pomůcek pro korekci zraku pro pacienta."
+    }]
+  }]
+}

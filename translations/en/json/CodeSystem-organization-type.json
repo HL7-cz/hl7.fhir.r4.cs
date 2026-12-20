@@ -1,0 +1,127 @@
+{
+  "id" : "CodeSystem-organization-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "prov",
+      "source" : "Healthcare Provider",
+      "target" : "poskytovatel zdravotních služeb"
+    },
+    {
+      "id" : "prov@definition",
+      "source" : "An organization that provides healthcare services.",
+      "target" : "Organizace poskytující zdravotní služby."
+    },
+    {
+      "id" : "dept",
+      "source" : "Hospital Department",
+      "target" : "nemocniční oddělení"
+    },
+    {
+      "id" : "dept@definition",
+      "source" : "A department or ward within a hospital (Generally is not applicable to top level organizations)",
+      "target" : "Oddělení nebo lůžková stanice v nemocnici; zpravidla se nevztahuje na organizace nejvyšší úrovně."
+    },
+    {
+      "id" : "team",
+      "source" : "Organizational team",
+      "target" : "organizační tým"
+    },
+    {
+      "id" : "team@definition",
+      "source" : "An organizational team is usually a grouping of practitioners that perform a specific function within an organization (which could be a top level organization, or a department).",
+      "target" : "Organizační tým je obvykle skupina zdravotnických pracovníků vykonávající určitou funkci v rámci organizace, kterou může být organizace nejvyšší úrovně nebo oddělení."
+    },
+    {
+      "id" : "govt",
+      "source" : "Government",
+      "target" : "orgán veřejné správy"
+    },
+    {
+      "id" : "govt@definition",
+      "source" : "A political body, often used when including organization records for government bodies such as a Federal Government, State or Local Government.",
+      "target" : "Orgán veřejné moci, například federální, státní nebo místní vláda či správa."
+    },
+    {
+      "id" : "ins",
+      "source" : "Insurance Company",
+      "target" : "pojišťovna"
+    },
+    {
+      "id" : "ins@definition",
+      "source" : "A company that provides insurance to its subscribers that may include healthcare related policies.",
+      "target" : "Společnost poskytující pojištění svým pojištěncům; může zahrnovat i pojištění zdravotní péče."
+    },
+    {
+      "id" : "pay",
+      "source" : "Payer",
+      "target" : "plátce"
+    },
+    {
+      "id" : "pay@definition",
+      "source" : "A company, charity, or governmental organization, which processes claims and/or issues payments to providers on behalf of patients or groups of patients.",
+      "target" : "Společnost, charitativní nebo veřejná organizace, která zpracovává nároky na úhradu nebo provádí platby poskytovatelům za pacienty či skupiny pacientů."
+    },
+    {
+      "id" : "edu",
+      "source" : "Educational Institute",
+      "target" : "vzdělávací instituce"
+    },
+    {
+      "id" : "edu@definition",
+      "source" : "An educational institution that provides education or research facilities.",
+      "target" : "Vzdělávací instituce poskytující vzdělávání nebo zázemí pro výzkum."
+    },
+    {
+      "id" : "reli",
+      "source" : "Religious Institution",
+      "target" : "náboženská instituce"
+    },
+    {
+      "id" : "reli@definition",
+      "source" : "An organization that is identified as a part of a religious institution.",
+      "target" : "Organizace, která je součástí náboženské instituce."
+    },
+    {
+      "id" : "crs",
+      "source" : "Clinical Research Sponsor",
+      "target" : "zadavatel klinického výzkumu"
+    },
+    {
+      "id" : "crs@definition",
+      "source" : "An organization that is identified as a Pharmaceutical/Clinical Research Sponsor.",
+      "target" : "Organizace působící jako zadavatel farmaceutického nebo klinického výzkumu."
+    },
+    {
+      "id" : "cg",
+      "source" : "Community Group",
+      "target" : "komunitní skupina"
+    },
+    {
+      "id" : "cg@definition",
+      "source" : "An un-incorporated community group.",
+      "target" : "Komunitní skupina bez samostatné právní subjektivity."
+    },
+    {
+      "id" : "bus",
+      "source" : "Non-Healthcare Business or Corporation",
+      "target" : "nezdravotnický podnik nebo společnost"
+    },
+    {
+      "id" : "bus@definition",
+      "source" : "An organization that is a registered business or corporation but not identified by other types.",
+      "target" : "Organizace registrovaná jako podnik nebo obchodní společnost, která nespadá do jiného uvedeného typu."
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : "jiná"
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Other type of organization not already specified.",
+      "target" : "Jiný, dosud neuvedený typ organizace."
+    }]
+  }]
+}

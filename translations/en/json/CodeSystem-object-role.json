@@ -1,0 +1,247 @@
+{
+  "id" : "CodeSystem-object-role",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "1",
+      "source" : "Patient",
+      "target" : "pacient"
+    },
+    {
+      "id" : "1@definition",
+      "source" : "This object is the patient that is the subject of care related to this event.  It is identifiable by patient ID or equivalent.  The patient may be either human or animal.",
+      "target" : "Tento objekt představuje pacienta, kterému je poskytována péče související s událostí. Lze jej identifikovat pomocí identifikátoru pacienta nebo obdobného údaje. Pacientem může být člověk i zvíře."
+    },
+    {
+      "id" : "2",
+      "source" : "Location",
+      "target" : "místo"
+    },
+    {
+      "id" : "2@definition",
+      "source" : "This is a location identified as related to the event.  This is usually the location where the event took place.  Note that for shipping, the usual events are arrival at a location or departure from a location.",
+      "target" : "Místo související s událostí, obvykle místo, kde událost nastala. Při přepravě jde obvykle o příjezd na určité místo nebo odjezd z něj."
+    },
+    {
+      "id" : "3",
+      "source" : "Report",
+      "target" : "zpráva"
+    },
+    {
+      "id" : "3@definition",
+      "source" : "This object is any kind of persistent document created as a result of the event.  This could be a paper report, film, electronic report, DICOM Study, etc.  Issues related to medical records life cycle management are conveyed elsewhere.",
+      "target" : "Jakýkoli trvale uchovávaný dokument vytvořený v důsledku události, například papírová zpráva, film, elektronická zpráva nebo studie DICOM. Otázky správy životního cyklu zdravotnické dokumentace jsou popsány jinde."
+    },
+    {
+      "id" : "4",
+      "source" : "Domain Resource",
+      "target" : "doménový zdroj"
+    },
+    {
+      "id" : "4@definition",
+      "source" : "A logical object related to a health record event.  This is any healthcare  specific resource (object) not restricted to FHIR defined Resources.",
+      "target" : "Logický objekt související s událostí ve zdravotním záznamu. Může jít o jakýkoli zdroj či objekt specifický pro zdravotnictví, nejen o zdroje definované ve FHIR."
+    },
+    {
+      "id" : "5",
+      "source" : "Master file",
+      "target" : "kmenový soubor"
+    },
+    {
+      "id" : "5@definition",
+      "source" : "This is any configurable file used to control creation of documents.  Examples include the objects maintained by the HL7 Master File transactions, Value Sets, etc.",
+      "target" : "Jakýkoli konfigurovatelný soubor používaný k řízení tvorby dokumentů. Příkladem jsou objekty spravované transakcemi HL7 Master File, sady hodnot a podobně."
+    },
+    {
+      "id" : "6",
+      "source" : "User",
+      "target" : "uživatel"
+    },
+    {
+      "id" : "6@definition",
+      "source" : "A human participant not otherwise identified by some other category.",
+      "target" : "Lidský účastník, který není zařazen do jiné kategorie."
+    },
+    {
+      "id" : "7",
+      "source" : "List",
+      "target" : "seznam"
+    },
+    {
+      "id" : "7@definition",
+      "source" : "(deprecated).",
+      "target" : "Zastaralý koncept."
+    },
+    {
+      "id" : "8",
+      "source" : "Doctor",
+      "target" : "lékař"
+    },
+    {
+      "id" : "8@definition",
+      "source" : "Typically, a licensed person who is providing or performing care related to the event, generally a physician.   The key distinction between doctor and practitioner is with regards to their role, not the licensing.  The doctor is the human who actually performed the work.  The practitioner is the human or organization that is responsible for the work.",
+      "target" : "Obvykle osoba s oprávněním poskytovat péči, zpravidla lékař, která poskytuje nebo provádí péči související s událostí. Rozdíl mezi rolemi doctor a practitioner spočívá v roli, nikoli v oprávnění. Doctor je člověk, který práci skutečně vykonal. Practitioner je osoba nebo organizace, která za tuto práci odpovídá."
+    },
+    {
+      "id" : "9",
+      "source" : "Subscriber",
+      "target" : "odběratel oznámení"
+    },
+    {
+      "id" : "9@definition",
+      "source" : "A person or system that is being notified as part of the event.  This is relevant in situations where automated systems provide notifications to other parties when an event took place.",
+      "target" : "Osoba nebo systém, kterému je v rámci události zasíláno oznámení. Používá se, když automatizované systémy informují další strany o tom, že nastala událost."
+    },
+    {
+      "id" : "10",
+      "source" : "Guarantor",
+      "target" : "garant"
+    },
+    {
+      "id" : "10@definition",
+      "source" : "Insurance company, or any other organization who accepts responsibility for paying for the healthcare event.",
+      "target" : "Pojišťovna nebo jiná organizace, která přebírá odpovědnost za úhradu zdravotní péče související s událostí."
+    },
+    {
+      "id" : "11",
+      "source" : "Security User Entity",
+      "target" : "uživatelská entita zabezpečení"
+    },
+    {
+      "id" : "11@definition",
+      "source" : "A person or active system object involved in the event with a security role.",
+      "target" : "Osoba nebo aktivní systémový objekt, který se účastní události v roli související se zabezpečením."
+    },
+    {
+      "id" : "12",
+      "source" : "Security User Group",
+      "target" : "uživatelská skupina zabezpečení"
+    },
+    {
+      "id" : "12@definition",
+      "source" : "A person or system object involved in the event with the authority to modify security roles of other objects.",
+      "target" : "Osoba nebo systémový objekt s oprávněním měnit bezpečnostní role jiných objektů, který se účastní události."
+    },
+    {
+      "id" : "13",
+      "source" : "Security Resource",
+      "target" : "objekt zabezpečení"
+    },
+    {
+      "id" : "13@definition",
+      "source" : "A passive object, such as a role table, that is relevant to the event.",
+      "target" : "Pasivní objekt související s událostí, například tabulka rolí."
+    },
+    {
+      "id" : "14",
+      "source" : "Security Granularity Definition",
+      "target" : "definice podrobnosti zabezpečení"
+    },
+    {
+      "id" : "14@definition",
+      "source" : "(deprecated)  Relevant to certain RBAC security methodologies.",
+      "target" : "Zastaralý koncept. Používá se v některých metodikách řízení přístupu na základě rolí (RBAC)."
+    },
+    {
+      "id" : "15",
+      "source" : "Practitioner",
+      "target" : "poskytovatel péče"
+    },
+    {
+      "id" : "15@definition",
+      "source" : "Any person or organization responsible for providing care.  This encompasses all forms of care, licensed or otherwise, and all sorts of teams and care groups. Note the distinction between practitioner and the doctor that actually provided the care to the patient.",
+      "target" : "Jakákoli osoba nebo organizace odpovědná za poskytování péče. Zahrnuje všechny formy péče, s odborným oprávněním i bez něj, a všechny druhy týmů a pečujících skupin. Tuto roli je třeba odlišovat od role lékaře, který péči pacientovi skutečně poskytl."
+    },
+    {
+      "id" : "16",
+      "source" : "Data Destination",
+      "target" : "cíl přenosu dat"
+    },
+    {
+      "id" : "16@definition",
+      "source" : "The source or destination for data transfer, when it does not match some other role.",
+      "target" : "Zdroj nebo cíl přenosu dat, pokud neodpovídá jiné roli."
+    },
+    {
+      "id" : "17",
+      "source" : "Data Repository",
+      "target" : "datové úložiště"
+    },
+    {
+      "id" : "17@definition",
+      "source" : "A source or destination for data transfer that acts as an archive, database, or similar role.",
+      "target" : "Zdroj nebo cíl přenosu dat, který plní úlohu archivu, databáze nebo obdobného úložiště."
+    },
+    {
+      "id" : "18",
+      "source" : "Schedule",
+      "target" : "rozvrh"
+    },
+    {
+      "id" : "18@definition",
+      "source" : "An object that holds schedule information.  This could be an appointment book, availability information, etc.",
+      "target" : "Objekt obsahující informace o plánování, například objednávkový kalendář nebo informace o dostupnosti."
+    },
+    {
+      "id" : "19",
+      "source" : "Customer",
+      "target" : "zákazník"
+    },
+    {
+      "id" : "19@definition",
+      "source" : "An organization or person that is the recipient of services.  This could be an organization that is buying services for a patient, or a person that is buying services for an animal.",
+      "target" : "Organizace nebo osoba, která je příjemcem služeb. Může jít o organizaci nakupující služby pro pacienta nebo o osobu objednávající služby pro zvíře."
+    },
+    {
+      "id" : "20",
+      "source" : "Job",
+      "target" : "pracovní úloha"
+    },
+    {
+      "id" : "20@definition",
+      "source" : "An order, task, work item, procedure step, or other description of work to be performed; e.g. a particular instance of an MPPS.",
+      "target" : "Objednávka, úkol, pracovní položka, krok postupu nebo jiný popis práce, která má být provedena; například konkrétní instance MPPS."
+    },
+    {
+      "id" : "21",
+      "source" : "Job Stream",
+      "target" : "proud pracovních úloh"
+    },
+    {
+      "id" : "21@definition",
+      "source" : "A list of jobs or a system that provides lists of jobs; e.g. an MWL SCP.",
+      "target" : "Seznam pracovních úloh nebo systém, který tyto seznamy poskytuje; například MWL SCP."
+    },
+    {
+      "id" : "22",
+      "source" : "Table",
+      "target" : "tabulka"
+    },
+    {
+      "id" : "22@definition",
+      "source" : "(Deprecated).",
+      "target" : "Zastaralý koncept."
+    },
+    {
+      "id" : "23",
+      "source" : "Routing Criteria",
+      "target" : "kritéria směrování"
+    },
+    {
+      "id" : "23@definition",
+      "source" : "An object that specifies or controls the routing or delivery of items.  For example, a distribution list is the routing criteria for mail.  The items delivered may be documents, jobs, or other objects.",
+      "target" : "Objekt, který určuje nebo řídí směrování či doručování položek. Například distribuční seznam je kritériem směrování pošty. Doručovanými položkami mohou být dokumenty, pracovní úlohy nebo jiné objekty."
+    },
+    {
+      "id" : "24",
+      "source" : "Query",
+      "target" : "dotaz"
+    },
+    {
+      "id" : "24@definition",
+      "source" : "The contents of a query.  This is used to capture the contents of any kind of query.  For security surveillance purposes knowing the queries being made is very important.",
+      "target" : "Obsah dotazu. Slouží k zachycení obsahu libovolného druhu dotazu. Pro bezpečnostní dohled je znalost prováděných dotazů velmi důležitá."
+    }]
+  }]
+}

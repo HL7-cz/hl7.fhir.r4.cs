@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-condition-clinical",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : "aktivní"
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The subject is currently experiencing the symptoms of the condition or there is evidence of the condition.",
+      "target" : "Pacient má aktuálně příznaky zdravotního problému nebo existují důkazy o jeho přítomnosti."
+    },
+    {
+      "id" : "recurrence",
+      "source" : "Recurrence",
+      "target" : "rekurence"
+    },
+    {
+      "id" : "recurrence@definition",
+      "source" : "The subject is experiencing a re-occurence or repeating of a previously resolved condition, e.g. urinary tract infection, pancreatitis, cholangitis, conjunctivitis.",
+      "target" : "U pacienta se znovu vyskytuje nebo opakuje dříve vyřešený zdravotní problém, například infekce močových cest, pankreatitida, cholangitida nebo konjunktivitida."
+    },
+    {
+      "id" : "relapse",
+      "source" : "Relapse",
+      "target" : "relaps"
+    },
+    {
+      "id" : "relapse@definition",
+      "source" : "The subject is experiencing a return of a condition, or signs and symptoms after a period of improvement or remission, e.g. relapse of cancer, multiple sclerosis, rheumatoid arthritis, systemic lupus erythematosus, bipolar disorder, [psychotic relapse of] schizophrenia, etc.",
+      "target" : "U pacienta se po období zlepšení nebo remise vrací zdravotní problém či jeho známky a příznaky, například při relapsu nádorového onemocnění, roztroušené sklerózy, revmatoidní artritidy, systémového lupus erythematodes, bipolární poruchy nebo při psychotickém relapsu schizofrenie."
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : "neaktivní"
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The subject is no longer experiencing the symptoms of the condition or there is no longer evidence of the condition.",
+      "target" : "Pacient již nemá příznaky zdravotního problému nebo již nejsou důkazy o jeho přítomnosti."
+    },
+    {
+      "id" : "remission",
+      "source" : "Remission",
+      "target" : "remise"
+    },
+    {
+      "id" : "remission@definition",
+      "source" : "The subject is no longer experiencing the symptoms of the condition, but there is a risk of the symptoms returning.",
+      "target" : "Pacient již nemá příznaky zdravotního problému, ale existuje riziko jejich návratu."
+    },
+    {
+      "id" : "resolved",
+      "source" : "Resolved",
+      "target" : "vyřešený"
+    },
+    {
+      "id" : "resolved@definition",
+      "source" : "The subject is no longer experiencing the symptoms of the condition and there is a negligible perceived risk of the symptoms returning.",
+      "target" : "Pacient již nemá příznaky zdravotního problému a riziko jejich návratu je hodnoceno jako zanedbatelné."
+    }]
+  }]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-participationstatus" original="Resource CodeSystem-participationstatus" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-participationstatus" resname="accepted">
+        <source>Accepted</source>
+        <target>přijato</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="accepted@definition">
+        <source>The participant has accepted the appointment.</source>
+        <target>Účastník přijal pozvání na objednanou návštěvu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="declined">
+        <source>Declined</source>
+        <target>odmítnuto</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="declined@definition">
+        <source>The participant has declined the appointment and will not participate in the appointment.</source>
+        <target>Účastník odmítl pozvání na objednanou návštěvu a nezúčastní se jí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="tentative">
+        <source>Tentative</source>
+        <target>předběžně přijato</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="tentative@definition">
+        <source>The participant has  tentatively accepted the appointment. This could be automatically created by a system and requires further processing before it can be accepted. There is no commitment that attendance will occur.</source>
+        <target>Účastník předběžně přijal pozvání na objednanou návštěvu. Tento stav může systém vytvořit automaticky a před konečným přijetím vyžaduje další zpracování. Účast zatím není závazně potvrzena.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="needs-action">
+        <source>Needs Action</source>
+        <target>vyžaduje odpověď</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participationstatus" resname="needs-action@definition">
+        <source>The participant needs to indicate if they accept the appointment by changing this status to one of the other statuses.</source>
+        <target>Účastník musí změnou tohoto stavu na některý z ostatních stavů vyjádřit, zda pozvání na objednanou návštěvu přijímá.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,64 @@
+{
+  "checkedAtUtc": "2026-12-14T18:28:54.277901+00:00",
+  "server": "https://tx.fhir.org/r4",
+  "manifestSha256": "c2716926393e087c08fd16cc7fa6b7eebe9be007784ed4aa6728ac2e412c80bd",
+  "translationSha256": [
+    "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591"
+  ],
+  "fhirVersion": "4.0.1",
+  "mode": "read-only terminology operations with FHIR-context-checked manifest sources and supplements in request-scoped tx-resource; no installation",
+  "results": [
+    {
+      "case": "lookup-4.0.1",
+      "passed": true,
+      "requestSha256": "a9fe7addd64a22ebb4e0975631f22239b7c041eae9406d9f89847333df0daa31",
+      "responseSha256": "e8c5468e462ee1518789bcf54ec5c7d429488fdde1e1f14401118f2b5baeafa5",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender|0.1.0"
+      ],
+      "version": "4.0.1",
+      "display": "muž"
+    },
+    {
+      "case": "expand-4.0.1",
+      "passed": true,
+      "requestSha256": "e9be83cfa20deab99f7a0e538f596ba83d8089ef537e6cc8bb647cccb649a64f",
+      "responseSha256": "2e8c7dac66ef866eba9f000277fbba62239bf387ca4d953f2326977d40d07097",
+      "httpStatus": 200,
+      "responseType": "ValueSet",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender|0.1.0"
+      ],
+      "sourceVersion": "4.0.1"
+    },
+    {
+      "case": "validate-code-4.0.1",
+      "passed": true,
+      "requestSha256": "f0cbd507d98317ec62bdfa56a97d97e6e2a563c3d31b0eaf8c4d50b7b2e06f9e",
+      "responseSha256": "2f5d22f69266cfc9710176d9e9533c8c1582c08942c7c212197f8ca9305dbdec",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [],
+      "result": true,
+      "message": null,
+      "version": "4.0.1",
+      "display": "muž"
+    },
+    {
+      "case": "expand-default",
+      "passed": true,
+      "requestSha256": "1374f79567fe6fdf5871be66f800258085fdc320f7c0ef569615cb625252e553",
+      "responseSha256": "a467dcf8bba1ba587f02bbaaefaa97988ab2f1a1b0d1cd26c169c0e54d73b6b2",
+      "httpStatus": 200,
+      "responseType": "ValueSet",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender|0.1.0"
+      ],
+      "sourceVersion": "4.0.1"
+    }
+  ],
+  "passed": 4,
+  "total": 4
+}

@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-observation-range-category",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "reference",
+      "source" : "reference range",
+      "target" : "referenční rozmezí"
+    },
+    {
+      "id" : "reference@definition",
+      "source" : "Reference (Normal) Range for Ordinal and Continuous Observations.",
+      "target" : "Referenční (normální) rozmezí pro ordinální a spojitá pozorování."
+    },
+    {
+      "id" : "critical",
+      "source" : "critical range",
+      "target" : "kritické rozmezí"
+    },
+    {
+      "id" : "critical@definition",
+      "source" : "Critical Range for Ordinal and Continuous Observations.",
+      "target" : "Kritické rozmezí pro ordinální a spojitá pozorování."
+    },
+    {
+      "id" : "absolute",
+      "source" : "absolute range",
+      "target" : "absolutní rozmezí"
+    },
+    {
+      "id" : "absolute@definition",
+      "source" : "Absolute Range for Ordinal and Continuous Observations. Results outside this range are not possible.",
+      "target" : "Absolutní rozmezí pro ordinální a spojitá pozorování. Výsledky mimo toto rozmezí nejsou možné."
+    }]
+  }]
+}

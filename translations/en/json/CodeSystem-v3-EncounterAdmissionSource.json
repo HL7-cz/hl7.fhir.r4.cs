@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-v3-EncounterAdmissionSource",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "E",
+      "source" : "emergency",
+      "target" : "urgentní příjem"
+    },
+    {
+      "id" : "E@definition",
+      "source" : "emergency",
+      "target" : ""
+    },
+    {
+      "id" : "LD",
+      "source" : "labor and delivery",
+      "target" : "porod"
+    },
+    {
+      "id" : "LD@definition",
+      "source" : "labor and delivery",
+      "target" : ""
+    },
+    {
+      "id" : "NB",
+      "source" : "newborn",
+      "target" : "novorozenec"
+    },
+    {
+      "id" : "NB@definition",
+      "source" : "newborn",
+      "target" : ""
+    }]
+  }]
+}

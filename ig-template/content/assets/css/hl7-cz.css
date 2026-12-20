@@ -1,0 +1,73 @@
+:root {
+    --ig-status-text-color: #183C62;
+    --navbar-bg-color: #0E4194;
+    --footer-bg-color: #CEDFFA;
+    --footer-container-bg-color:#015085;
+    --stripe-bg-color: #777799;
+    --btn-hover-color: #a7c7e8;
+    --btn-active-color: #a7c7e8;
+    --btn-text-color: #f5f5f0;
+    --ig-header-color: #f2fbff;
+    --btn-gradient-start-color: #428bca;
+    --btn-gradient-end-color: #357ebd;
+    --btn-gradient-start-color-alpha: #428bcaff;
+    --btn-gradient-end-color-alpha: #357ebdff;
+    --link-color: #334c99;
+    --link-hover-color: #492f7a;
+    --publish-box-bg-color: #ffff99;
+    --publish-box-border: 1px solid #aaaa00;
+    --toc-box-bg-color: #ddeeff;
+    --toc-box-border: 1px solid navy;
+    --stu-note-background-color: #f2f2ff;
+    --stu-note-border-left-color: #a0a0ff;
+    --ig-header-color: #f2fbff;
+    --ig-header-container-color: #ffffff;
+    --footer-nav-bg-color: #f5f5f5;
+    --footer-text-color: #ffffff;
+    --footer-hyperlink-text-color: #9dfee1;
+    --footer-highlight-text-color: #ffff77;
+    --breadcrumb-bg-color: #e0e5eb  ;
+    --breadcrumb-text-color: #000000;
+    --dragon-background-color: #ebe7ee;
+    --dragon-font-color: #c76139;
+    --must-color: #ba4328;
+    --must-bg-color: #fedfd0;
+    --should-color: #b1a730;
+    --should-bg-color: #fefad0;
+    --may-color: #388fa7;
+    --may-bg-color: #daf7ff;
+}
+#segment-footer > .container {background-color: #183C62;}
+.navbar-inverse {background-color: #183C62;}
+
+/* The title and release status remain supplied by the multilingual base. */
+#segment-header > .container {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) 120px;
+  align-items: center;
+  gap: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.cz-header-brand { grid-column: 1; grid-row: 1; }
+.cz-header-brand img { max-width: 100%; width: auto; }
+#segment-header #ig-status {
+  grid-column: 2;
+  grid-row: 1;
+  height: auto;
+  margin: 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+#segment-header #ig-status p { margin: 0; }
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus {
+  color: #183c62;
+  background: #a7c7e8;
+}
+.cz-header-brand a:focus-visible { outline: 2px solid #183c62; outline-offset: 4px; }
+@media (max-width: 767px) {
+  #segment-header > .container { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .cz-header-brand { justify-self: center; }
+  #segment-header #ig-status { grid-column: 1; grid-row: 2; }
+}

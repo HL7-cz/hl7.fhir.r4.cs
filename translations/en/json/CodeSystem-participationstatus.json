@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-participationstatus",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "accepted",
+      "source" : "Accepted",
+      "target" : "přijato"
+    },
+    {
+      "id" : "accepted@definition",
+      "source" : "The participant has accepted the appointment.",
+      "target" : "Účastník přijal pozvání na objednanou návštěvu."
+    },
+    {
+      "id" : "declined",
+      "source" : "Declined",
+      "target" : "odmítnuto"
+    },
+    {
+      "id" : "declined@definition",
+      "source" : "The participant has declined the appointment and will not participate in the appointment.",
+      "target" : "Účastník odmítl pozvání na objednanou návštěvu a nezúčastní se jí."
+    },
+    {
+      "id" : "tentative",
+      "source" : "Tentative",
+      "target" : "předběžně přijato"
+    },
+    {
+      "id" : "tentative@definition",
+      "source" : "The participant has  tentatively accepted the appointment. This could be automatically created by a system and requires further processing before it can be accepted. There is no commitment that attendance will occur.",
+      "target" : "Účastník předběžně přijal pozvání na objednanou návštěvu. Tento stav může systém vytvořit automaticky a před konečným přijetím vyžaduje další zpracování. Účast zatím není závazně potvrzena."
+    },
+    {
+      "id" : "needs-action",
+      "source" : "Needs Action",
+      "target" : "vyžaduje odpověď"
+    },
+    {
+      "id" : "needs-action@definition",
+      "source" : "The participant needs to indicate if they accept the appointment by changing this status to one of the other statuses.",
+      "target" : "Účastník musí změnou tohoto stavu na některý z ostatních stavů vyjádřit, zda pozvání na objednanou návštěvu přijímá."
+    }]
+  }]
+}

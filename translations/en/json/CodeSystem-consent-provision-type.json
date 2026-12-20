@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-consent-provision-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "deny",
+      "source" : "Opt Out",
+      "target" : "zákaz"
+    },
+    {
+      "id" : "deny@definition",
+      "source" : "Consent is denied for actions meeting these rules.",
+      "target" : "Činnosti splňující tato pravidla nejsou souhlasem povoleny."
+    },
+    {
+      "id" : "permit",
+      "source" : "Opt In",
+      "target" : "povolení"
+    },
+    {
+      "id" : "permit@definition",
+      "source" : "Consent is provided for actions meeting these rules.",
+      "target" : "Činnosti splňující tato pravidla jsou souhlasem povoleny."
+    }]
+  }]
+}

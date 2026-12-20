@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-participantrequired" original="Resource CodeSystem-participantrequired" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-participantrequired" resname="required">
+        <source>Required</source>
+        <target>povinná účast</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participantrequired" resname="required@definition">
+        <source>The participant is required to attend the appointment.</source>
+        <target>Účastník se musí zúčastnit objednané návštěvy.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participantrequired" resname="optional">
+        <source>Optional</source>
+        <target>volitelná účast</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participantrequired" resname="optional@definition">
+        <source>The participant may optionally attend the appointment.</source>
+        <target>Účastník se může objednané návštěvy zúčastnit, ale jeho účast není povinná.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participantrequired" resname="information-only">
+        <source>Information Only</source>
+        <target>pouze pro informaci</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-participantrequired" resname="information-only@definition">
+        <source>The participant is excluded from the appointment, and might not be informed of the appointment taking place. (Appointment is about them, not for them - such as 2 doctors discussing results about a patient's test).</source>
+        <target>Účastník se objednaného setkání neúčastní a nemusí být o jeho konání ani informován. Setkání se jej týká, ale není určeno jemu; například dva lékaři probírají výsledky vyšetření pacienta.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

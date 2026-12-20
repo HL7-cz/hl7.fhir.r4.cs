@@ -1,0 +1,167 @@
+{
+  "id" : "CodeSystem-appointment-cancellation-reason",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "pat",
+      "source" : "Patient",
+      "target" : "pacient"
+    },
+    {
+      "id" : "pat-crs",
+      "source" : "Patient: Canceled via automated reminder system",
+      "target" : "pacient: zrušeno prostřednictvím notifikačního systému"
+    },
+    {
+      "id" : "pat-cpp",
+      "source" : "Patient: Canceled via Patient Portal",
+      "target" : "pacient: zrušeno prostřednictvím pacientského portálu"
+    },
+    {
+      "id" : "pat-dec",
+      "source" : "Patient: Deceased",
+      "target" : "pacient: úmrtí"
+    },
+    {
+      "id" : "pat-fb",
+      "source" : "Patient: Feeling Better",
+      "target" : "pacient: zlepšení zdravotního stavu"
+    },
+    {
+      "id" : "pat-lt",
+      "source" : "Patient: Lack of Transportation",
+      "target" : "pacient: nedostupná doprava"
+    },
+    {
+      "id" : "pat-mt",
+      "source" : "Patient: No longer covered by insurance or other payers",
+      "target" : "pacient: ukončené krytí pojištěním nebo jiným plátcem"
+    },
+    {
+      "id" : "pat-mv",
+      "source" : "Patient: Moved Residence",
+      "target" : "pacient: přestěhování"
+    },
+    {
+      "id" : "pat-preg",
+      "source" : "Patient: Pregnant",
+      "target" : "pacient: těhotenství"
+    },
+    {
+      "id" : "pat-swl",
+      "source" : "Patient: Scheduled from Wait List",
+      "target" : "pacient: přidělení termínu z čekací listiny"
+    },
+    {
+      "id" : "pat-ucp",
+      "source" : "Patient: Unhappy/Changed Provider",
+      "target" : "pacient: nespokojenost nebo změna poskytovatele"
+    },
+    {
+      "id" : "prov",
+      "source" : "Provider",
+      "target" : "poskytovatel"
+    },
+    {
+      "id" : "prov-pers",
+      "source" : "Provider: Personal",
+      "target" : "poskytovatel: osobní důvody"
+    },
+    {
+      "id" : "prov-dch",
+      "source" : "Provider: Discharged",
+      "target" : "poskytovatel: propuštění pacienta"
+    },
+    {
+      "id" : "prov-edu",
+      "source" : "Provider: Edu/Meeting",
+      "target" : "poskytovatel: vzdělávání nebo jednání"
+    },
+    {
+      "id" : "prov-hosp",
+      "source" : "Provider: Hospitalized",
+      "target" : "poskytovatel: hospitalizace"
+    },
+    {
+      "id" : "prov-labs",
+      "source" : "Provider: Labs Out of Acceptable Range",
+      "target" : "poskytovatel: laboratorní výsledky mimo přijatelné rozmezí"
+    },
+    {
+      "id" : "prov-mri",
+      "source" : "Provider: MRI Screening Form Marked Do Not Proceed",
+      "target" : "poskytovatel: ve screeningovém formuláři pro MR uveden pokyn nepokračovat"
+    },
+    {
+      "id" : "prov-onc",
+      "source" : "Provider: Oncology Treatment Plan Changes",
+      "target" : "poskytovatel: změna plánu onkologické léčby"
+    },
+    {
+      "id" : "maint",
+      "source" : "Equipment Maintenance/Repair",
+      "target" : "údržba nebo oprava vybavení"
+    },
+    {
+      "id" : "meds-inc",
+      "source" : "Prep/Med Incomplete",
+      "target" : "nedokončená příprava nebo medikace"
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : "jiný důvod"
+    },
+    {
+      "id" : "oth-cms",
+      "source" : "Other: CMS Therapy Cap Service Not Authorized",
+      "target" : ""
+    },
+    {
+      "id" : "oth-err",
+      "source" : "Other: Error",
+      "target" : "jiný důvod: chyba"
+    },
+    {
+      "id" : "oth-fin",
+      "source" : "Other: Financial",
+      "target" : "jiný důvod: finanční důvody"
+    },
+    {
+      "id" : "oth-iv",
+      "source" : "Other: Improper IV Access/Infiltrate IV",
+      "target" : "jiný důvod: nevyhovující nitrožilní vstup nebo únik infuze mimo žílu"
+    },
+    {
+      "id" : "oth-int",
+      "source" : "Other: No Interpreter Available",
+      "target" : "jiný důvod: nedostupný tlumočník"
+    },
+    {
+      "id" : "oth-mu",
+      "source" : "Other: Prep/Med/Results Unavailable",
+      "target" : "jiný důvod: nedostupná příprava, léčiva nebo výsledky"
+    },
+    {
+      "id" : "oth-room",
+      "source" : "Other: Room/Resource Maintenance",
+      "target" : "jiný důvod: údržba místnosti nebo jiného zdroje"
+    },
+    {
+      "id" : "oth-oerr",
+      "source" : "Other: Schedule Order Error",
+      "target" : "jiný důvod: chyba při zadání objednání"
+    },
+    {
+      "id" : "oth-swie",
+      "source" : "Other: Silent Walk In Error",
+      "target" : ""
+    },
+    {
+      "id" : "oth-weath",
+      "source" : "Other: Weather",
+      "target" : "jiný důvod: počasí"
+    }]
+  }]
+}

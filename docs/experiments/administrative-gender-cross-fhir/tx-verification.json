@@ -1,0 +1,135 @@
+{
+  "checkedAtUtc": "2026-12-14T14:12:45.158791+00:00",
+  "server": "https://tx.fhir.org/r4",
+  "manifestSha256": "efec4431286841d318b727feb7d97b90759fca366b99b449c79286f0686e157e",
+  "translationSha256": [
+    "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591",
+    "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591"
+  ],
+  "mode": "read-only terminology operations with both source CodeSystems and supplements in request-scoped tx-resource; no installation",
+  "results": [
+    {
+      "case": "lookup-4.0.1",
+      "passed": true,
+      "requestSha256": "ecf643de40426724c17e68ea39e5075615604b558de979751749fe28c9683422",
+      "responseSha256": "e8c5468e462ee1518789bcf54ec5c7d429488fdde1e1f14401118f2b5baeafa5",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender|0.1.0"
+      ],
+      "version": "4.0.1",
+      "display": "muž"
+    },
+    {
+      "case": "expand-4.0.1",
+      "passed": true,
+      "requestSha256": "5eb528d715e33c8ac208f450c37a1549404775ea8165fd138c22819183a8d3a1",
+      "responseSha256": "571e160243be996bac9f9e8c73d15ab0df010715ade31a5ef8a25f835eec1d5c",
+      "httpStatus": 200,
+      "responseType": "ValueSet",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender|0.1.0"
+      ],
+      "sourceVersion": "4.0.1"
+    },
+    {
+      "case": "validate-code-4.0.1",
+      "passed": true,
+      "requestSha256": "48970e579b5d5dd0cc3401a36fe98813ad477471b70edbed74fd2465f775125e",
+      "responseSha256": "2f5d22f69266cfc9710176d9e9533c8c1582c08942c7c212197f8ca9305dbdec",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [],
+      "result": true,
+      "message": null,
+      "version": "4.0.1",
+      "display": "muž"
+    },
+    {
+      "case": "lookup-5.0.0",
+      "passed": true,
+      "requestSha256": "3d8fe3928c3b5eaf1578c58105b882b146314b7b6c9f7a64928445cbeaaf6c43",
+      "responseSha256": "504e1642df7db6b3ae38d2869162e05e9b2740159f07c3bb14b3401ce11eff81",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender-v5-0-0|0.1.0"
+      ],
+      "version": "5.0.0",
+      "display": "muž"
+    },
+    {
+      "case": "expand-5.0.0",
+      "passed": true,
+      "requestSha256": "ebb94420abdf856b68a18924b2b8cd903b14f7d39f784dbfc3174e75561d3c06",
+      "responseSha256": "ca0c8df70f4db834c3c0ea6c3e592c913073591b500231d6b4034dae8a8fd116",
+      "httpStatus": 200,
+      "responseType": "ValueSet",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender-v5-0-0|0.1.0"
+      ],
+      "sourceVersion": "5.0.0"
+    },
+    {
+      "case": "validate-code-5.0.0",
+      "passed": true,
+      "requestSha256": "68fd2cc5150125c12720fd6a79d11c78462132702e3f19d0e9e392e40f24f8d8",
+      "responseSha256": "4959d690eb05a2e910544bc03eb16d2a63e60701ce195547436c6f6f7ec63d12",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [],
+      "result": true,
+      "message": null,
+      "version": "5.0.0",
+      "display": "muž"
+    },
+    {
+      "case": "expand-default",
+      "passed": true,
+      "requestSha256": "dc05d8b9a81b86177cd23f312cfdc7b3a413f90bea39ae43f19b68ceadf8a3f9",
+      "responseSha256": "6affc48c1d18bead9f68eed37717d4856260d2003b4fb31d188b0218c7d88d64",
+      "httpStatus": 200,
+      "responseType": "ValueSet",
+      "usedSupplements": [
+        "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender-v5-0-0|0.1.0"
+      ],
+      "sourceVersion": "5.0.0"
+    },
+    {
+      "case": "lookup-wrong-version-pack",
+      "passed": true,
+      "requestSha256": "4f18645011568d141bc00a62b2a071e15a0932d9188e57016a053cd2af8f4d97",
+      "responseSha256": "4d20dbeac8fec5009c46449e50099ff07d0f1463cab9f638c07ec04fbc9bcf0a",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [],
+      "version": "5.0.0",
+      "display": "Male"
+    },
+    {
+      "case": "validate-wrong-version-pack",
+      "passed": true,
+      "requestSha256": "75d5358fb748cf5279f12a80d242c34e4c1f0b112da3fce893fe47c6e1ee4ca2",
+      "responseSha256": "3ce15ed44d941821950c6715c4693cfdd1c7409c99031283dce5f331891170b9",
+      "httpStatus": 200,
+      "responseType": "Parameters",
+      "usedSupplements": [],
+      "result": false,
+      "message": "Wrong Display Name 'muž' for http://hl7.org/fhir/administrative-gender#male. Valid display is 'Male' (for the language(s) 'cs')",
+      "version": "5.0.0",
+      "display": "Male"
+    },
+    {
+      "case": "expand-wrong-required-pack",
+      "passed": true,
+      "requestSha256": "55d3755bbc59edaa8389e4f6dd87464a474c4281f24157a77aa8d855b1bac6a9",
+      "responseSha256": "7ef4d65eec109f50b73a6de21502121fa76d007014036da8544720452e92ebf2",
+      "httpStatus": 422,
+      "responseType": "OperationOutcome",
+      "usedSupplements": []
+    }
+  ],
+  "passed": 10,
+  "total": 10
+}

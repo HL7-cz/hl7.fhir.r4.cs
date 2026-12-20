@@ -1,3 +1,4 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/paymentstatus|4.0.1
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -10,19 +11,19 @@ msgstr ""
 #: paid
 msgctxt "paid"
 msgid "Paid"
-msgstr ""
+msgstr "odesláno"
 
 #: paid@definition
 msgctxt "paid@definition"
 msgid "The payment has been sent physically or electronically."
-msgstr ""
+msgstr "Platba byla odeslána fyzicky nebo elektronicky."
 
 #: cleared
 msgctxt "cleared"
 msgid "Cleared"
-msgstr ""
+msgstr "přijato"
 
 #: cleared@definition
 msgctxt "cleared@definition"
 msgid "The payment has been received by the payee."
-msgstr ""
+msgstr "Příjemce platbu obdržel."

@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-appointmentstatus",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "proposed",
+      "source" : "Proposed",
+      "target" : "navrženo"
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "None of the participant(s) have finalized their acceptance of the appointment request, and the start/end time might not be set yet.",
+      "target" : "Žádný z účastníků dosud definitivně nepotvrdil přijetí požadavku na objednání. Čas zahájení a ukončení ještě nemusí být stanoven."
+    },
+    {
+      "id" : "pending",
+      "source" : "Pending",
+      "target" : "čeká na potvrzení"
+    },
+    {
+      "id" : "pending@definition",
+      "source" : "Some or all of the participant(s) have not finalized their acceptance of the appointment request.",
+      "target" : "Někteří nebo všichni účastníci dosud definitivně nepotvrdili přijetí požadavku na objednání."
+    },
+    {
+      "id" : "booked",
+      "source" : "Booked",
+      "target" : "potvrzeno"
+    },
+    {
+      "id" : "booked@definition",
+      "source" : "All participant(s) have been considered and the appointment is confirmed to go ahead at the date/times specified.",
+      "target" : "Byli informováni všichni účastníci a je potvrzeno, že se objednaná návštěva uskuteční v uvedeném datu a čase."
+    },
+    {
+      "id" : "arrived",
+      "source" : "Arrived",
+      "target" : "pacient se dostavil"
+    },
+    {
+      "id" : "arrived@definition",
+      "source" : "The patient/patients has/have arrived and is/are waiting to be seen.",
+      "target" : "Pacient nebo pacienti se dostavili a čekají na poskytnutí péče."
+    },
+    {
+      "id" : "fulfilled",
+      "source" : "Fulfilled",
+      "target" : "plánování dokončeno"
+    },
+    {
+      "id" : "fulfilled@definition",
+      "source" : "The planning stages of the appointment are now complete, the encounter resource will exist and will track further status changes. Note that an encounter may exist before the appointment status is fulfilled for many reasons.",
+      "target" : "Plánovací fáze objednání jsou dokončeny. Existuje zdroj Encounter, v němž se sledují další změny stavu. Zdroj Encounter může z různých důvodů existovat již před přechodem objednání do tohoto stavu."
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : "zrušeno"
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The appointment has been cancelled.",
+      "target" : "Objednání bylo zrušeno."
+    },
+    {
+      "id" : "noshow",
+      "source" : "No Show",
+      "target" : "nedostavil se"
+    },
+    {
+      "id" : "noshow@definition",
+      "source" : "Some or all of the participant(s) have not/did not appear for the appointment (usually the patient).",
+      "target" : "Někteří nebo všichni účastníci se k objednané návštěvě nedostavili (obvykle jde o pacienta)."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This instance should not have been part of this patient's medical record.",
+      "target" : "Tento záznam neměl být součástí zdravotnické dokumentace tohoto pacienta."
+    },
+    {
+      "id" : "checked-in",
+      "source" : "Checked In",
+      "target" : "příjem dokončen"
+    },
+    {
+      "id" : "checked-in@definition",
+      "source" : "When checked in, all pre-encounter administrative work is complete, and the encounter may begin. (where multiple patients are involved, they are all present).",
+      "target" : "Veškeré administrativní úkony před zahájením poskytování péče jsou dokončeny a událost poskytování zdravotní péče může začít. Pokud se účastní více pacientů, jsou přítomni všichni."
+    },
+    {
+      "id" : "waitlist",
+      "source" : "Waitlisted",
+      "target" : "na čekací listině"
+    },
+    {
+      "id" : "waitlist@definition",
+      "source" : "The appointment has been placed on a waitlist, to be scheduled/confirmed in the future when a slot/service is available.\nA specific time might or might not be pre-allocated.",
+      "target" : "Objednání bylo zařazeno na čekací listinu. Termín bude stanoven nebo potvrzen později, až bude k dispozici volný časový úsek nebo služba.\nKonkrétní čas může, ale nemusí být předběžně vyhrazen."
+    }]
+  }]
+}

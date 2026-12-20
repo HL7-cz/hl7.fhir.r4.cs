@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-address-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "postal",
+      "source" : "Postal",
+      "target" : "poštovní"
+    },
+    {
+      "id" : "postal@definition",
+      "source" : "Mailing addresses - PO Boxes and care-of addresses.",
+      "target" : "Adresa pro doručování pošty – poštovní přihrádka nebo adresa pro doručování prostřednictvím jiné osoby (c/o)."
+    },
+    {
+      "id" : "physical",
+      "source" : "Physical",
+      "target" : "fyzická"
+    },
+    {
+      "id" : "physical@definition",
+      "source" : "A physical address that can be visited.",
+      "target" : "Fyzická adresa místa, které lze osobně navštívit."
+    },
+    {
+      "id" : "both",
+      "source" : "Postal & Physical",
+      "target" : "poštovní i fyzická"
+    },
+    {
+      "id" : "both@definition",
+      "source" : "An address that is both physical and postal.",
+      "target" : "Adresa, která slouží současně jako fyzická i poštovní adresa."
+    }]
+  }]
+}

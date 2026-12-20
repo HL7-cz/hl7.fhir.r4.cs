@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-encounter-participant-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "translator",
+      "source" : "Translator",
+      "target" : "tlumočník"
+    },
+    {
+      "id" : "translator@definition",
+      "source" : "A translator who is facilitating communication with the patient during the encounter.",
+      "target" : "Tlumočník, který během události poskytování zdravotní péče zprostředkovává komunikaci s pacientem."
+    },
+    {
+      "id" : "emergency",
+      "source" : "Emergency",
+      "target" : "emergentní kontakt"
+    },
+    {
+      "id" : "emergency@definition",
+      "source" : "A person to be contacted in case of an emergency during the encounter.",
+      "target" : "Osoba, kterou je třeba kontaktovat v případě nouze během události poskytování zdravotní péče."
+    }]
+  }]
+}

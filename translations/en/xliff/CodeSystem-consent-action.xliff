@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-consent-action" original="Resource CodeSystem-consent-action" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consent-action" resname="collect">
+        <source>Collect</source>
+        <target>shromažďování</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="collect@definition">
+        <source>Gather retrieved information for storage</source>
+        <target>Shromažďování získaných informací za účelem jejich uložení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="access">
+        <source>Access</source>
+        <target>pouze prohlížení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="access@definition">
+        <source>Retrieval without permitting collection, use or disclosure. e.g., no screen-scraping for collection, use or disclosure (view-only access)</source>
+        <target>Získání informací pouze za účelem prohlížení, bez oprávnění k jejich shromažďování, použití nebo předání. Není například dovoleno automaticky získávat údaje z obrazovky za účelem jejich shromažďování, použití nebo předání.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="use">
+        <source>Use</source>
+        <target>použití</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="use@definition">
+        <source>Utilize the retrieved information</source>
+        <target>Použití získaných informací.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="disclose">
+        <source>Disclose</source>
+        <target>předání informací</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="disclose@definition">
+        <source>Transfer retrieved information</source>
+        <target>Předání získaných informací.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="correct">
+        <source>Access and Correct</source>
+        <target>přístup za účelem aktualizace nebo opravy</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-action" resname="correct@definition">
+        <source>Allow retrieval of a patient's information for the purpose of update or rectify</source>
+        <target>Umožnění přístupu k informacím o pacientovi za účelem jejich aktualizace nebo opravy.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

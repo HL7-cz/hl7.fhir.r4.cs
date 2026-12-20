@@ -1,0 +1,39 @@
+{
+  "checkedAtUtc": "2026-12-14T18:28:54.443486+00:00",
+  "requestScope": "native read-only lookups without tx-resource",
+  "results": [
+    {
+      "endpoint": "https://tx.fhir.org/r4",
+      "resource": "administrative-gender",
+      "code": "male",
+      "system": "http://hl7.org/fhir/administrative-gender",
+      "version": "4.0.1",
+      "display": "Male"
+    },
+    {
+      "endpoint": "https://tx.fhir.org/r4",
+      "resource": "v3-ActCode",
+      "code": "HIP",
+      "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+      "version": "11.0.0",
+      "display": "health insurance plan policy"
+    },
+    {
+      "endpoint": "https://tx.fhir.org/r5",
+      "resource": "administrative-gender",
+      "code": "male",
+      "system": "http://hl7.org/fhir/administrative-gender",
+      "version": "5.0.0",
+      "display": "Male"
+    },
+    {
+      "endpoint": "https://tx.fhir.org/r5",
+      "resource": "v3-ActCode",
+      "code": "HIP",
+      "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+      "version": "11.0.0",
+      "display": "health insurance plan policy"
+    }
+  ],
+  "conclusion": "FHIR core AdministrativeGender follows R4/R5 endpoint context; THO ActCode is version 11.0.0 on both endpoints. API FHIR version and CodeSystem business version are independent."
+}

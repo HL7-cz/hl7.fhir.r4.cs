@@ -1,0 +1,219 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/observation-statistics|4.0.1
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: average
+msgctxt "average"
+msgid "Average"
+msgstr "průměr"
+
+#: average@definition
+msgctxt "average@definition"
+msgid "The [mean](https://en.wikipedia.org/wiki/Arithmetic_mean) of N measurements over the stated period."
+msgstr "[Aritmetický průměr](https://en.wikipedia.org/wiki/Arithmetic_mean) N měření za uvedené období."
+
+#: maximum
+msgctxt "maximum"
+msgid "Maximum"
+msgstr "maximum"
+
+#: maximum@definition
+msgctxt "maximum@definition"
+msgid "The [maximum](https://en.wikipedia.org/wiki/Maximal_element) value of N measurements over the stated period."
+msgstr "[Maximum](https://en.wikipedia.org/wiki/Maximal_element) z N měření za uvedené období."
+
+#: minimum
+msgctxt "minimum"
+msgid "Minimum"
+msgstr "minimum"
+
+#: minimum@definition
+msgctxt "minimum@definition"
+msgid "The [minimum](https://en.wikipedia.org/wiki/Minimal_element) value of N measurements over the stated period."
+msgstr "[Minimum](https://en.wikipedia.org/wiki/Minimal_element) z N měření za uvedené období."
+
+#: count
+msgctxt "count"
+msgid "Count"
+msgstr "počet"
+
+#: count@definition
+msgctxt "count@definition"
+msgid "The [number] of valid measurements over the stated period that contributed to the other statistical outputs."
+msgstr "[Počet] platných měření za uvedené období, která přispěla k ostatním statistickým výstupům."
+
+#: total-count
+msgctxt "total-count"
+msgid "Total Count"
+msgstr "celkový počet"
+
+#: total-count@definition
+msgctxt "total-count@definition"
+msgid "The total [number] of valid measurements over the stated period, including observations that were ignored because they did not contain valid result values."
+msgstr "Celkový [počet] platných měření za uvedené období, včetně pozorování, která byla vynechána, protože neobsahovala platné výsledné hodnoty."
+
+#: median
+msgctxt "median"
+msgid "Median"
+msgstr "medián"
+
+#: median@definition
+msgctxt "median@definition"
+msgid "The [median](https://en.wikipedia.org/wiki/Median) of N measurements over the stated period."
+msgstr "[Medián](https://en.wikipedia.org/wiki/Median) N měření za uvedené období."
+
+#: std-dev
+msgctxt "std-dev"
+msgid "Standard Deviation"
+msgstr "směrodatná odchylka"
+
+#: std-dev@definition
+msgctxt "std-dev@definition"
+msgid "The [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of N measurements over the stated period."
+msgstr "[Směrodatná odchylka](https://en.wikipedia.org/wiki/Standard_deviation) N měření za uvedené období."
+
+#: sum
+msgctxt "sum"
+msgid "Sum"
+msgstr "součet"
+
+#: sum@definition
+msgctxt "sum@definition"
+msgid "The [sum](https://en.wikipedia.org/wiki/Summation) of N measurements over the stated period."
+msgstr "[Součet](https://en.wikipedia.org/wiki/Summation) N měření za uvedené období."
+
+#: variance
+msgctxt "variance"
+msgid "Variance"
+msgstr "rozptyl"
+
+#: variance@definition
+msgctxt "variance@definition"
+msgid "The [variance](https://en.wikipedia.org/wiki/Variance) of N measurements over the stated period."
+msgstr "[Rozptyl](https://en.wikipedia.org/wiki/Variance) N měření za uvedené období."
+
+#: 20-percent
+msgctxt "20-percent"
+msgid "20th Percentile"
+msgstr "20. percentil"
+
+#: 20-percent@definition
+msgctxt "20-percent@definition"
+msgid "The 20th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period."
+msgstr "20. [percentil](https://en.wikipedia.org/wiki/Percentile) N měření za uvedené období."
+
+#: 80-percent
+msgctxt "80-percent"
+msgid "80th Percentile"
+msgstr "80. percentil"
+
+#: 80-percent@definition
+msgctxt "80-percent@definition"
+msgid "The 80th [Percentile](https://en.wikipedia.org/wiki/Percentile) of N measurements over the stated period."
+msgstr "80. [percentil](https://en.wikipedia.org/wiki/Percentile) N měření za uvedené období."
+
+#: 4-lower
+msgctxt "4-lower"
+msgid "Lower Quartile"
+msgstr "dolní kvartil"
+
+#: 4-lower@definition
+msgctxt "4-lower@definition"
+msgid "The lower [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period."
+msgstr "Dolní [kvartilová](https://en.wikipedia.org/wiki/Quartile) hranice N měření za uvedené období."
+
+#: 4-upper
+msgctxt "4-upper"
+msgid "Upper Quartile"
+msgstr "horní kvartil"
+
+#: 4-upper@definition
+msgctxt "4-upper@definition"
+msgid "The upper [Quartile](https://en.wikipedia.org/wiki/Quartile) Boundary of N measurements over the stated period."
+msgstr "Horní [kvartilová](https://en.wikipedia.org/wiki/Quartile) hranice N měření za uvedené období."
+
+#: 4-dev
+msgctxt "4-dev"
+msgid "Quartile Deviation"
+msgstr "kvartilová odchylka"
+
+#: 4-dev@definition
+msgctxt "4-dev@definition"
+msgid "The difference between the upper and lower [Quartiles](https://en.wikipedia.org/wiki/Quartile) is called the Interquartile range. (IQR = Q3-Q1) Quartile deviation or Semi-interquartile range is one-half the difference between the first and the third quartiles."
+msgstr "Rozdíl mezi horním a dolním [kvartilem](https://en.wikipedia.org/wiki/Quartile) se nazývá mezikvartilové rozpětí (IQR = Q3 − Q1). Kvartilová odchylka neboli polovina mezikvartilového rozpětí je polovinou rozdílu mezi prvním a třetím kvartilem."
+
+#: 5-1
+msgctxt "5-1"
+msgid "1st Quintile"
+msgstr "1. kvintil"
+
+#: 5-1@definition
+msgctxt "5-1@definition"
+msgid "The lowest of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population."
+msgstr "Nejnižší ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+
+#: 5-2
+msgctxt "5-2"
+msgid "2nd Quintile"
+msgstr "2. kvintil"
+
+#: 5-2@definition
+msgctxt "5-2@definition"
+msgid "The second of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population."
+msgstr "Druhá ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+
+#: 5-3
+msgctxt "5-3"
+msgid "3rd Quintile"
+msgstr "3. kvintil"
+
+#: 5-3@definition
+msgctxt "5-3@definition"
+msgid "The third of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population."
+msgstr "Třetí ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+
+#: 5-4
+msgctxt "5-4"
+msgid "4th Quintile"
+msgstr "4. kvintil"
+
+#: 5-4@definition
+msgctxt "5-4@definition"
+msgid "The fourth of four values that divide the N measurements into a frequency distribution of five classes with each containing one fifth of the total population."
+msgstr "Čtvrtá ze čtyř hodnot, které rozdělují N měření do pěti tříd četnostního rozdělení, z nichž každá obsahuje jednu pětinu celého souboru."
+
+#: skew
+msgctxt "skew"
+msgid "Skew"
+msgstr "šikmost"
+
+#: skew@definition
+msgctxt "skew@definition"
+msgid "Skewness is a measure of the asymmetry of the probability distribution of a real-valued random variable about its mean. The skewness value can be positive or negative, or even undefined.  Source: [Wikipedia](https://en.wikipedia.org/wiki/Skewness)."
+msgstr "Šikmost je mírou nesymetrie rozdělení pravděpodobnosti reálné náhodné veličiny vzhledem k jejímu průměru. Může být kladná, záporná nebo nemusí být definována. Zdroj: [Wikipedia](https://en.wikipedia.org/wiki/Skewness)."
+
+#: kurtosis
+msgctxt "kurtosis"
+msgid "Kurtosis"
+msgstr "špičatost"
+
+#: kurtosis@definition
+msgctxt "kurtosis@definition"
+msgid "Kurtosis  is a measure of the \"tailedness\" of the probability distribution of a real-valued random variable.   Source: [Wikipedia](https://en.wikipedia.org/wiki/Kurtosis)."
+msgstr "Špičatost je mírou charakteru chvostů rozdělení pravděpodobnosti reálné náhodné veličiny. Zdroj: [Wikipedia](https://en.wikipedia.org/wiki/Kurtosis)."
+
+#: regression
+msgctxt "regression"
+msgid "Regression"
+msgstr "regrese"
+
+#: regression@definition
+msgctxt "regression@definition"
+msgid "Linear regression is an approach for modeling two-dimensional sample points with one independent variable and one dependent variable (conventionally, the x and y coordinates in a Cartesian coordinate system) and finds a linear function (a non-vertical straight line) that, as accurately as possible, predicts the dependent variable values as a function of the independent variables. Source: [Wikipedia](https://en.wikipedia.org/wiki/Simple_linear_regression)  This Statistic code will return both a gradient and an intercept value."
+msgstr "Lineární regrese modeluje dvourozměrné výběrové body s jednou nezávislou a jednou závislou proměnnou (obvykle souřadnice x a y v kartézské soustavě). Hledá lineární funkci, tedy nesvislou přímku, která co nejpřesněji předpovídá hodnoty závislé proměnné na základě nezávislé proměnné. Zdroj: [Wikipedia](https://en.wikipedia.org/wiki/Simple_linear_regression). Tento statistický kód vrací směrnici i absolutní člen."

@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-accepting-patients" original="Resource CodeSystem-accepting-patients" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-accepting-patients" resname="nopt">
+        <source>Not Accepting</source>
+        <target>nepřijímá pacienty</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="nopt@definition">
+        <source>Not accepting patients</source>
+        <target>Nepřijímá pacienty.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="newpt">
+        <source>Accepting new and existing patients</source>
+        <target>přijímá nové i stávající pacienty</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="newpt@definition">
+        <source>Accepting new and existing patients</source>
+        <target>Přijímá nové i stávající pacienty.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="existptonly">
+        <source>Accepting existing patients only</source>
+        <target>přijímá pouze stávající pacienty</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="existptonly@definition">
+        <source>Accepting existing patients only</source>
+        <target>Přijímá pouze stávající pacienty.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="existptfam">
+        <source>Accepting existing patients and their families only</source>
+        <target>přijímá pouze stávající pacienty a jejich rodinné příslušníky</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-accepting-patients" resname="existptfam@definition">
+        <source>Accepting existing patients and members of their families only</source>
+        <target>Přijímá pouze stávající pacienty a jejich rodinné příslušníky.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

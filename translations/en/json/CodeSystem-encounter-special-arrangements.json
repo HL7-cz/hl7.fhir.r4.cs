@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-encounter-special-arrangements",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "wheel",
+      "source" : "Wheelchair",
+      "target" : "invalidní vozík"
+    },
+    {
+      "id" : "wheel@definition",
+      "source" : "The patient requires a wheelchair to be made available for the encounter.",
+      "target" : "Pacient potřebuje, aby byl pro tuto událost poskytování zdravotní péče k dispozici invalidní vozík."
+    },
+    {
+      "id" : "add-bed",
+      "source" : "Additional bedding",
+      "target" : "přistýlka pro doprovod"
+    },
+    {
+      "id" : "add-bed@definition",
+      "source" : "An additional bed made available for a person accompanying the patient, for example a parent accompanying a child.",
+      "target" : "Další lůžko pro osobu doprovázející pacienta, například pro rodiče doprovázejícího dítě."
+    },
+    {
+      "id" : "int",
+      "source" : "Interpreter",
+      "target" : "tlumočník"
+    },
+    {
+      "id" : "int@definition",
+      "source" : "The patient is not fluent in the local language and requires an interpreter to be available. Refer to the Patient.Language property for the type of interpreter required.",
+      "target" : "Pacient neovládá dostatečně místní jazyk a potřebuje tlumočníka. Požadovaný jazyk tlumočení je uveden ve vlastnosti Patient.Language."
+    },
+    {
+      "id" : "att",
+      "source" : "Attendant",
+      "target" : "doprovázející osoba"
+    },
+    {
+      "id" : "att@definition",
+      "source" : "A person who accompanies a patient to provide assistive services necessary for the patient's care during the encounter.",
+      "target" : "Osoba doprovázející pacienta, která během události poskytování zdravotní péče zajišťuje pomoc nezbytnou pro péči o pacienta."
+    },
+    {
+      "id" : "dog",
+      "source" : "Guide dog",
+      "target" : "vodicí pes"
+    },
+    {
+      "id" : "dog@definition",
+      "source" : "The patient has a guide dog and the location used for the encounter should be able to support the presence of the service animal.",
+      "target" : "Pacient má vodicího psa a místo poskytování péče musí umožňovat přítomnost tohoto asistenčního zvířete."
+    }]
+  }]
+}

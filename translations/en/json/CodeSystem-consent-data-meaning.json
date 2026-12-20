@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-consent-data-meaning",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "instance",
+      "source" : "Instance",
+      "target" : "konkrétní instance zdroje"
+    },
+    {
+      "id" : "instance@definition",
+      "source" : "The consent applies directly to the instance of the resource.",
+      "target" : "Souhlas se vztahuje přímo na danou instanci zdroje."
+    },
+    {
+      "id" : "related",
+      "source" : "Related",
+      "target" : "instance zdroje a jí odkazované instance"
+    },
+    {
+      "id" : "related@definition",
+      "source" : "The consent applies directly to the instance of the resource and instances it refers to.",
+      "target" : "Souhlas se vztahuje přímo na danou instanci zdroje a na instance, na které odkazuje."
+    },
+    {
+      "id" : "dependents",
+      "source" : "Dependents",
+      "target" : "instance zdroje a instance, které na ni odkazují"
+    },
+    {
+      "id" : "dependents@definition",
+      "source" : "The consent applies directly to the instance of the resource and instances that refer to it.",
+      "target" : "Souhlas se vztahuje přímo na danou instanci zdroje a na instance, které na ni odkazují."
+    },
+    {
+      "id" : "authoredby",
+      "source" : "AuthoredBy",
+      "target" : "podle autora zdrojů"
+    },
+    {
+      "id" : "authoredby@definition",
+      "source" : "The consent applies to instances of resources that are authored by.",
+      "target" : "Souhlas se vztahuje na instance zdrojů vymezené jejich autorem."
+    }]
+  }]
+}

@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-abstract-types",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "Type",
+      "source" : "Type",
+      "target" : "Typ"
+    },
+    {
+      "id" : "Type@definition",
+      "source" : "A place holder that means any kind of data type",
+      "target" : "Zástupné označení pro libovolný datový typ."
+    },
+    {
+      "id" : "Any",
+      "source" : "Any",
+      "target" : "libovolný zdroj"
+    },
+    {
+      "id" : "Any@definition",
+      "source" : "A place holder that means any kind of resource",
+      "target" : "Zástupné označení pro libovolný typ zdroje FHIR."
+    }]
+  }]
+}

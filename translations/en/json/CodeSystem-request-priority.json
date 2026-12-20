@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-request-priority",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "routine",
+      "source" : "Routine",
+      "target" : "běžná"
+    },
+    {
+      "id" : "routine@definition",
+      "source" : "The request has normal priority.",
+      "target" : "Požadavek má běžnou prioritu."
+    },
+    {
+      "id" : "urgent",
+      "source" : "Urgent",
+      "target" : "naléhavá"
+    },
+    {
+      "id" : "urgent@definition",
+      "source" : "The request should be actioned promptly - higher priority than routine.",
+      "target" : "Požadavek má být vyřízen bez zbytečného odkladu. Priorita je vyšší než běžná."
+    },
+    {
+      "id" : "asap",
+      "source" : "ASAP",
+      "target" : "co nejdříve"
+    },
+    {
+      "id" : "asap@definition",
+      "source" : "The request should be actioned as soon as possible - higher priority than urgent.",
+      "target" : "Požadavek má být vyřízen co nejdříve. Priorita je vyšší než naléhavá."
+    },
+    {
+      "id" : "stat",
+      "source" : "STAT",
+      "target" : "okamžitě"
+    },
+    {
+      "id" : "stat@definition",
+      "source" : "The request should be actioned immediately - highest possible priority.  E.g. an emergency.",
+      "target" : "Požadavek má být vyřízen okamžitě. Jde o nejvyšší možnou prioritu, například v případě ohrožení vyžadujícího neodkladný zásah."
+    }]
+  }]
+}

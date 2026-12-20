@@ -1,0 +1,117 @@
+{
+  "id" : "CodeSystem-permitted-data-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "Quantity",
+      "source" : "Quantity",
+      "target" : "Quantity"
+    },
+    {
+      "id" : "Quantity@definition",
+      "source" : "A measured amount.",
+      "target" : "Naměřená veličina."
+    },
+    {
+      "id" : "CodeableConcept",
+      "source" : "CodeableConcept",
+      "target" : "CodeableConcept"
+    },
+    {
+      "id" : "CodeableConcept@definition",
+      "source" : "A coded concept from a reference terminology and/or text.",
+      "target" : "Kódovaný pojem z referenční terminologie nebo textové vyjádření."
+    },
+    {
+      "id" : "string",
+      "source" : "string",
+      "target" : "string"
+    },
+    {
+      "id" : "string@definition",
+      "source" : "A sequence of Unicode characters.",
+      "target" : "Posloupnost znaků Unicode."
+    },
+    {
+      "id" : "boolean",
+      "source" : "boolean",
+      "target" : "boolean"
+    },
+    {
+      "id" : "boolean@definition",
+      "source" : "true or false.",
+      "target" : "Hodnota true nebo false."
+    },
+    {
+      "id" : "integer",
+      "source" : "integer",
+      "target" : "integer"
+    },
+    {
+      "id" : "integer@definition",
+      "source" : "A signed integer.",
+      "target" : "Celé číslo se znaménkem."
+    },
+    {
+      "id" : "Range",
+      "source" : "Range",
+      "target" : "Range"
+    },
+    {
+      "id" : "Range@definition",
+      "source" : "A set of values bounded by low and high.",
+      "target" : "Množina hodnot ohraničená dolní a horní mezí."
+    },
+    {
+      "id" : "Ratio",
+      "source" : "Ratio",
+      "target" : "Ratio"
+    },
+    {
+      "id" : "Ratio@definition",
+      "source" : "A ratio of two Quantity values - a numerator and a denominator.",
+      "target" : "Poměr dvou hodnot typu Quantity: čitatele a jmenovatele."
+    },
+    {
+      "id" : "SampledData",
+      "source" : "SampledData",
+      "target" : "SampledData"
+    },
+    {
+      "id" : "SampledData@definition",
+      "source" : "A series of measurements taken by a device.",
+      "target" : "Řada měření provedených přístrojem."
+    },
+    {
+      "id" : "time",
+      "source" : "time",
+      "target" : "time"
+    },
+    {
+      "id" : "time@definition",
+      "source" : "A time during the day, in the format hh:mm:ss.",
+      "target" : "Čas v průběhu dne ve formátu hh:mm:ss."
+    },
+    {
+      "id" : "dateTime",
+      "source" : "dateTime",
+      "target" : "dateTime"
+    },
+    {
+      "id" : "dateTime@definition",
+      "source" : "A date, date-time or partial date (e.g. just year or year + month) as used in human communication.",
+      "target" : "Datum, datum s časem nebo neúplné datum (například pouze rok nebo rok a měsíc), jak se používá při komunikaci mezi lidmi."
+    },
+    {
+      "id" : "Period",
+      "source" : "Period",
+      "target" : "Period"
+    },
+    {
+      "id" : "Period@definition",
+      "source" : "A time range defined by start and end date/time.",
+      "target" : "Časové období vymezené počátečním a koncovým datem a časem."
+    }]
+  }]
+}

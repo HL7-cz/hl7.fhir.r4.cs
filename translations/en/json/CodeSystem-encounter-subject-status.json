@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-encounter-subject-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "arrived",
+      "source" : "Arrived",
+      "target" : "pacient se dostavil"
+    },
+    {
+      "id" : "arrived@definition",
+      "source" : "The subject has arrived at the physical or virtual location and is ready to receive care.",
+      "target" : "Subjekt péče se dostavil na fyzické nebo virtuální místo poskytování péče a je připraven přijmout péči."
+    },
+    {
+      "id" : "triaged",
+      "source" : "Triaged",
+      "target" : "po triáži"
+    },
+    {
+      "id" : "triaged@definition",
+      "source" : "The subject has been seen triaged by staff and is waiting for further care.",
+      "target" : "Subjekt péče prošel triáží provedenou personálem a čeká na další péči."
+    },
+    {
+      "id" : "receiving-care",
+      "source" : "Receiving Care",
+      "target" : "přijímá péči"
+    },
+    {
+      "id" : "receiving-care@definition",
+      "source" : "The subject is present and commenced receiving care.  This can include periods of waiting between care.",
+      "target" : "Subjekt péče je přítomen a bylo zahájeno poskytování péče. Tento stav může zahrnovat i dobu čekání mezi jednotlivými úkony péče."
+    },
+    {
+      "id" : "on-leave",
+      "source" : "On Leave",
+      "target" : "dočasně nepřítomen"
+    },
+    {
+      "id" : "on-leave@definition",
+      "source" : "The subject has left the physical or virtual location, but is expected to return and resume care as part of this encounter.",
+      "target" : "Subjekt péče opustil fyzické nebo virtuální místo poskytování péče, ale očekává se jeho návrat a pokračování péče v rámci této události."
+    },
+    {
+      "id" : "departed",
+      "source" : "Departed",
+      "target" : "odešel"
+    },
+    {
+      "id" : "departed@definition",
+      "source" : "The subject has left the physical or virtual location, and is not expected to return as part of this encounter.",
+      "target" : "Subjekt péče opustil fyzické nebo virtuální místo poskytování péče a jeho návrat v rámci této události se neočekává."
+    }]
+  }]
+}

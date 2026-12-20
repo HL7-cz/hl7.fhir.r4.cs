@@ -1,0 +1,217 @@
+{
+  "scope": "pilot",
+  "manifestSha256": "efec4431286841d318b727feb7d97b90759fca366b99b449c79286f0686e157e",
+  "packageId": "hl7.fhir.r4.cs",
+  "packageVersion": "0.1.0",
+  "targets": [
+    {
+      "source": "http://hl7.org/fhir/administrative-gender|4.0.1",
+      "sourcePackage": "hl7.fhir.r4.core#4.0.1",
+      "sourceSha256": "928e86ab4bd68d6c4d2a306f97b6c28f0ac5e5d11e1c1d5e7a72b96fa5cc3b7f",
+      "translationFile": "translations/cs/CodeSystem-administrative-gender.po",
+      "translationSha256": "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591",
+      "translationReuse": "identical-source-semantics",
+      "translatedEntries": 12,
+      "outputCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender",
+      "outputId": "cs-cs-administrative-gender",
+      "outputMode": "publisher-po",
+      "outputFile": "input/translations/cs/CodeSystem-administrative-gender.po",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "cs-cs-administrative-gender",
+        "language": "cs",
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
+            "valueCode": "lang-pack"
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-global",
+            "valueBoolean": true
+          }
+        ],
+        "url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender",
+        "version": "0.1.0",
+        "name": "AdministrativeGender",
+        "title": "AdministrativeGender",
+        "status": "active",
+        "experimental": false,
+        "publisher": "HL7 Czech Republic",
+        "description": "Český jazykový supplement pro http://hl7.org/fhir/administrative-gender|4.0.1.",
+        "content": "supplement",
+        "supplements": "http://hl7.org/fhir/administrative-gender|4.0.1",
+        "concept": [
+          {
+            "code": "male",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "muž"
+              }
+            ],
+            "definition": "Muž.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Muž"
+              }
+            ]
+          },
+          {
+            "code": "female",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "žena"
+              }
+            ],
+            "definition": "Žena.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Žena"
+              }
+            ]
+          },
+          {
+            "code": "other",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "jiné"
+              }
+            ],
+            "definition": "Jiné.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Administrativní pohlaví jiné než mužské/ženské/neznámé. Pokud je zvolena tato hodnota, systémy se mohou rozhodnout přidat extenzi s lokalizovanou specifičtější hodnotou."
+              }
+            ]
+          },
+          {
+            "code": "unknown",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "neznámé"
+              }
+            ],
+            "definition": "Neznámé.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Odpovídající hodnota existuje, ale není známa.\n\nPoznámky k použití: Neznámá je samotná skutečná hodnota. Pokud není známo pouze to, jak hodnotu správně vyjádřit v rámci požadovaných omezení (množina hodnot, datový typ apod.), má být použit příznak chybějící hodnoty OTH nebo UNC. U datového typu s tímto příznakem se nemají uvádět žádné vlastnosti kromě těch, které:\n– samy přímo vyjadřují význam „neznámé“ (např. místní kód uvedený jako překlad s významem „neznámé“);\n– blíže upřesňují, co není známo (např. kód použití „H“ a předpona URL „tel:“ vyjadřují, že není známo domácí telefonní číslo)."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "http://hl7.org/fhir/administrative-gender|5.0.0",
+      "sourcePackage": "hl7.fhir.r5.core#5.0.0",
+      "sourceSha256": "b9ec7d9e22989768bd0e88e46dce5c2c8d3d6f1aa86df9406b068277d3f28e47",
+      "translationFile": "translations/cs/CodeSystem-administrative-gender.po",
+      "translationSha256": "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591",
+      "translationReuse": "identical-source-semantics",
+      "translatedEntries": 12,
+      "outputCanonical": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender-v5-0-0",
+      "outputId": "cs-cs-administrative-gender-v5-0-0",
+      "outputMode": "resource",
+      "outputFile": "input/resources/CodeSystem-cs-cs-administrative-gender-v5-0-0.json",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "cs-cs-administrative-gender-v5-0-0",
+        "language": "cs",
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
+            "valueCode": "lang-pack"
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-global",
+            "valueBoolean": true
+          }
+        ],
+        "url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender-v5-0-0",
+        "version": "0.1.0",
+        "name": "AdministrativeGenderCzechV500",
+        "title": "Český AdministrativeGender pro verzi 5.0.0",
+        "status": "active",
+        "experimental": false,
+        "publisher": "HL7 Czech Republic",
+        "description": "Český jazykový supplement pro http://hl7.org/fhir/administrative-gender|5.0.0.",
+        "content": "supplement",
+        "supplements": "http://hl7.org/fhir/administrative-gender|5.0.0",
+        "concept": [
+          {
+            "code": "male",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "muž"
+              }
+            ],
+            "definition": "Muž.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Muž"
+              }
+            ]
+          },
+          {
+            "code": "female",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "žena"
+              }
+            ],
+            "definition": "Žena.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Žena"
+              }
+            ]
+          },
+          {
+            "code": "other",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "jiné"
+              }
+            ],
+            "definition": "Jiné.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Administrativní pohlaví jiné než mužské/ženské/neznámé. Pokud je zvolena tato hodnota, systémy se mohou rozhodnout přidat extenzi s lokalizovanou specifičtější hodnotou."
+              }
+            ]
+          },
+          {
+            "code": "unknown",
+            "designation": [
+              {
+                "language": "cs",
+                "value": "neznámé"
+              }
+            ],
+            "definition": "Neznámé.",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/codesystem-concept-comments",
+                "valueString": "Odpovídající hodnota existuje, ale není známa.\n\nPoznámky k použití: Neznámá je samotná skutečná hodnota. Pokud není známo pouze to, jak hodnotu správně vyjádřit v rámci požadovaných omezení (množina hodnot, datový typ apod.), má být použit příznak chybějící hodnoty OTH nebo UNC. U datového typu s tímto příznakem se nemají uvádět žádné vlastnosti kromě těch, které:\n– samy přímo vyjadřují význam „neznámé“ (např. místní kód uvedený jako překlad s významem „neznámé“);\n– blíže upřesňují, co není známo (např. kód použití „H“ a předpona URL „tel:“ vyjadřují, že není známo domácí telefonní číslo)."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "buildStatus": "Input verification only; the user runs the IG build separately."
+}

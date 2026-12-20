@@ -1,0 +1,80 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-encounter-status" original="Resource CodeSystem-encounter-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-status" resname="planned">
+        <source>Planned</source>
+        <target>plánováno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="planned@definition">
+        <source>The Encounter has not yet started.</source>
+        <target>Událost poskytování zdravotní péče ještě nezačala.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="arrived">
+        <source>Arrived</source>
+        <target>pacient se dostavil</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="arrived@definition">
+        <source>The Patient is present for the encounter, however is not currently meeting with a practitioner.</source>
+        <target>Pacient je přítomen za účelem poskytnutí zdravotní péče, ale právě neprobíhá jeho kontakt se zdravotnickým pracovníkem.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="triaged">
+        <source>Triaged</source>
+        <target>po triáži</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="triaged@definition">
+        <source>The patient has been assessed for the priority of their treatment based on the severity of their condition.</source>
+        <target>Na základě závažnosti stavu pacienta byla posouzena naléhavost jeho ošetření.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="in-progress">
+        <source>In Progress</source>
+        <target>probíhá</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="in-progress@definition">
+        <source>The Encounter has begun and the patient is present / the practitioner and the patient are meeting.</source>
+        <target>Událost poskytování zdravotní péče byla zahájena a pacient je přítomen, respektive probíhá kontakt pacienta se zdravotnickým pracovníkem.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="onleave">
+        <source>On Leave</source>
+        <target>pacient dočasně nepřítomen</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="onleave@definition">
+        <source>The Encounter has begun, but the patient is temporarily on leave.</source>
+        <target>Událost poskytování zdravotní péče byla zahájena, ale pacient je dočasně nepřítomen.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="finished">
+        <source>Finished</source>
+        <target>ukončeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="finished@definition">
+        <source>The Encounter has ended.</source>
+        <target>Událost poskytování zdravotní péče byla ukončena.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="cancelled">
+        <source>Cancelled</source>
+        <target>zrušeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="cancelled@definition">
+        <source>The Encounter has ended before it has begun.</source>
+        <target>Událost poskytování zdravotní péče byla zrušena ještě před zahájením.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="entered-in-error@definition">
+        <source>This instance should not have been part of this patient's medical record.</source>
+        <target>Tento záznam neměl být součástí zdravotnické dokumentace tohoto pacienta.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="unknown">
+        <source>Unknown</source>
+        <target>neznámý</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-status" resname="unknown@definition">
+        <source>The encounter status is unknown. Note that &quot;unknown&quot; is a value of last resort and every attempt should be made to provide a meaningful value other than &quot;unknown&quot;.</source>
+        <target>Stav události poskytování zdravotní péče není znám. Hodnota „neznámý“ se používá pouze jako krajní možnost; vždy je třeba usilovat o uvedení jiné, významově odpovídající hodnoty.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

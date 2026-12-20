@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-encounter-admit-source" original="Resource CodeSystem-encounter-admit-source" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="hosp-trans">
+        <source>Transferred from other hospital</source>
+        <target>předán z jiné nemocnice</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="hosp-trans@definition">
+        <source>The Patient has been transferred from another hospital for this encounter.</source>
+        <target>Pacient byl pro tuto událost předán/přeložen z jiné nemocnice.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="emd">
+        <source>From accident/emergency department</source>
+        <target>z oddělení urgentní péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="emd@definition">
+        <source>The patient has been transferred from the emergency department within the hospital. This is typically used in the transition to an inpatient encounter</source>
+        <target>Pacient byl předán z oddělení urgentního příjmu v rámci této nemocnice. K tomuto postupu se obvykle přistupuje při převodu pacienta na lůžkové oddělení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="outp">
+        <source>From outpatient department</source>
+        <target>z ambulance</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="outp@definition">
+        <source>The patient has been transferred from an outpatient department within the hospital.</source>
+        <target>Pacient byl předán z ambulantního oddělení této nemocnice.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="born">
+        <source>Born in hospital</source>
+        <target>narozen v nemocnici</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="born@definition">
+        <source>The patient is a newborn and the encounter will track the baby related activities (as opposed to the Mothers encounter - that may be associated using the newborn encounters partof property)</source>
+        <target>Pacientem je novorozenec a v rámci této události budou zaznamenávány činnosti související s dítětem (na rozdíl od události „Matka“, kterou lze propojit pomocí vlastnosti partOf „události novorozence“).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="gp">
+        <source>General Practitioner referral</source>
+        <target>doporučení od praktického lékaře</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="gp@definition">
+        <source>The patient has been admitted due to a referred from a General Practitioner.</source>
+        <target>Pacient byl přijat na základě doporučení praktického lékaře.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="mp">
+        <source>Medical Practitioner/physician referral</source>
+        <target>doporučení od specialisty</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="mp@definition">
+        <source>The patient has been admitted due to a referred from a Specialist (as opposed to a General Practitioner).</source>
+        <target>Pacient byl přijat na základě doporučení od specialisty (nikoli od praktického lékaře).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="nursing">
+        <source>From nursing home</source>
+        <target>předán ze zařízení ošetřovatelské péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="nursing@definition">
+        <source>The patient has been transferred from a nursing home.</source>
+        <target>Pacient byl předán ze zařízení ošetřovatelské péče či s pečovatelskou službou.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="psych">
+        <source>From psychiatric hospital</source>
+        <target>z psychiatrické nemocnice</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="psych@definition">
+        <source>The patient has been transferred from a psychiatric facility.</source>
+        <target>Pacient byl převezen z psychiatrického zařízení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="rehab">
+        <source>From rehabilitation facility</source>
+        <target>z rehabilitační péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="rehab@definition">
+        <source>The patient has been transferred from a rehabilitation facility or clinic.</source>
+        <target>Pacient byl předán z rehabilitačního zařízení nebo kliniky.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="other">
+        <source>Other</source>
+        <target>jiný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-admit-source" resname="other@definition">
+        <source>The patient has been admitted from a source otherwise not specified here.</source>
+        <target>Pacient byl přijat ze zdroje, který zde není blíže určen.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

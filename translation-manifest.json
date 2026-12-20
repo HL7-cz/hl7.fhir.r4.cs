@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "scope": "pilot",
+  "packageId": "hl7.fhir.r4.cs",
+  "language": "cs",
+  "systems": [
+    {
+      "canonical": "http://hl7.org/fhir/administrative-gender",
+      "translationSource": {
+        "file": "translations/cs/CodeSystem-administrative-gender.po",
+        "source": {
+          "package": "hl7.fhir.r4.core#4.0.1",
+          "canonical": "http://hl7.org/fhir/administrative-gender",
+          "id": "administrative-gender",
+          "version": "4.0.1",
+          "sha256": "928e86ab4bd68d6c4d2a306f97b6c28f0ac5e5d11e1c1d5e7a72b96fa5cc3b7f"
+        }
+      },
+      "targets": [
+        {
+          "source": {
+            "package": "hl7.fhir.r4.core#4.0.1",
+            "canonical": "http://hl7.org/fhir/administrative-gender",
+            "id": "administrative-gender",
+            "version": "4.0.1",
+            "sha256": "928e86ab4bd68d6c4d2a306f97b6c28f0ac5e5d11e1c1d5e7a72b96fa5cc3b7f"
+          },
+          "output": {
+            "mode": "publisher-po",
+            "id": "cs-cs-administrative-gender",
+            "name": "AdministrativeGender",
+            "title": "AdministrativeGender",
+            "file": "input/translations/cs/CodeSystem-administrative-gender.po"
+          }
+        }
+      ]
+    }
+  ],
+  "fhirVersion": "4.0.1"
+}

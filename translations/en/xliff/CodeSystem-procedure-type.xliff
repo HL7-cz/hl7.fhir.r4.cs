@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-procedure-type" original="Resource CodeSystem-procedure-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-procedure-type" resname="principal">
+        <source>Principal procedure</source>
+        <target>hlavní výkon</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-type" resname="principal@definition">
+        <source>The principal procedure is the procedure performed for definitive treatment most related to the principal diagnosis.</source>
+        <target>Hlavní výkon je výkon provedený za účelem definitivní léčby, který nejúžeji souvisí s hlavní diagnózou.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-type" resname="procedure-requiring-anesthesia">
+        <source>Procedure requiring anesthesia</source>
+        <target>výkon vyžadující anestezii</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-procedure-type" resname="procedure-requiring-anesthesia@definition">
+        <source>A procedure requiring anesthesia.</source>
+        <target>Výkon vyžadující anestezii.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

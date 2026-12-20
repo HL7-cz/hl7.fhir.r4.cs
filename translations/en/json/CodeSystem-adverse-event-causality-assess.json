@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-adverse-event-causality-assess",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "Certain",
+      "source" : "Certain",
+      "target" : "jistá"
+    },
+    {
+      "id" : "Certain@definition",
+      "source" : "i) Event or laboratory test abnormality, with plausible time relationship to drug intake; ii) Cannot be explained by disease or other drugs; iii) Response to withdrawal plausible (pharmacologically, pathologically); iv) Event definitive pharmacologically or phenomenologically (i.e. an objective and specific medical disorder or a recognized pharmacological phenomenon); or v) Re-challenge satisfactory, if necessary.",
+      "target" : "i) Událost nebo abnormální výsledek laboratorního vyšetření s věrohodnou časovou souvislostí s užitím léčivého přípravku; ii) nelze vysvětlit onemocněním ani jinými léčivými přípravky; iii) odezva na vysazení je věrohodná z farmakologického a patologického hlediska; iv) událost je jednoznačná z farmakologického nebo fenomenologického hlediska (tj. jde o objektivní a specifickou zdravotní poruchu nebo známý farmakologický jev); nebo v) opětovné podání přináší průkazný výsledek, je-li nutné."
+    },
+    {
+      "id" : "Probably-Likely",
+      "source" : "Probably/Likely",
+      "target" : "pravděpodobná"
+    },
+    {
+      "id" : "Probably-Likely@definition",
+      "source" : "i) Event or laboratory test abnormality, with reasonable time relationship to drug intake; ii) Unlikely to be attributed to disease or other drugs; iii) Response to withdrawal clinically reasonable; or iv) Re-challenge not required.",
+      "target" : "i) Událost nebo abnormální výsledek laboratorního vyšetření s přiměřenou časovou souvislostí s užitím léčivého přípravku; ii) souvislost s onemocněním nebo jinými léčivými přípravky je nepravděpodobná; iii) odezva na vysazení je klinicky odpovídající; nebo iv) opětovné podání není vyžadováno."
+    },
+    {
+      "id" : "Possible",
+      "source" : "Possible",
+      "target" : "možná"
+    },
+    {
+      "id" : "Possible@definition",
+      "source" : "i) Event or laboratory test abnormality, with reasonable time relationship to drug intake; ii) Could also be explained by disease or other drugs; or iii) Information on drug withdrawal may be lacking or unclear.",
+      "target" : "i) Událost nebo abnormální výsledek laboratorního vyšetření s přiměřenou časovou souvislostí s užitím léčivého přípravku; ii) lze vysvětlit také onemocněním nebo jinými léčivými přípravky; nebo iii) informace o vysazení léčivého přípravku mohou chybět nebo být nejasné."
+    },
+    {
+      "id" : "Unlikely",
+      "source" : "Unlikely",
+      "target" : "nepravděpodobná"
+    },
+    {
+      "id" : "Unlikely@definition",
+      "source" : "i) Event or laboratory test abnormality, with a time to drug intake that makes a relationship improbable (but not impossible); or ii) Disease or other drugs provide plausible explanations.",
+      "target" : "i) Událost nebo abnormální výsledek laboratorního vyšetření s takovým časovým odstupem od užití léčivého přípravku, že je příčinná souvislost nepravděpodobná, avšak nikoli nemožná; nebo ii) onemocnění či jiné léčivé přípravky poskytují věrohodné vysvětlení."
+    },
+    {
+      "id" : "Conditional-Classified",
+      "source" : "Conditional/Classified",
+      "target" : "podmíněná / klasifikovaná"
+    },
+    {
+      "id" : "Conditional-Classified@definition",
+      "source" : "i) Event or laboratory test abnormality; ii) More data for proper assessment needed; or iii) Additional data under examination.",
+      "target" : "i) Událost nebo abnormální výsledek laboratorního vyšetření; ii) ke správnému posouzení jsou zapotřebí další údaje; nebo iii) doplňující údaje se právě posuzují."
+    },
+    {
+      "id" : "Unassessable-Unclassifiable",
+      "source" : "Unassessable/Unclassifiable",
+      "target" : "neposouditelná / neklasifikovatelná"
+    },
+    {
+      "id" : "Unassessable-Unclassifiable@definition",
+      "source" : "i) Report suggesting an adverse reaction; ii) Cannot be judged because information is insufficient or contradictory; or iii) Data cannot be supplemented or verified.",
+      "target" : "i) Hlášení naznačuje nežádoucí reakci; ii) posouzení není možné, protože informace jsou nedostatečné nebo rozporné; nebo iii) údaje nelze doplnit ani ověřit."
+    }]
+  }]
+}

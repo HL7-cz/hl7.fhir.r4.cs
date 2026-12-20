@@ -1,0 +1,1841 @@
+{
+  "dryRun": true,
+  "sourceMatrix": "docs/language-pack-version-matrix.csv",
+  "sourceMatrixSha256": "84a661b109757814f9927895ea212e6b50fc19daf997ebdfc16a04964ade38fb",
+  "sourceInventorySha256": "3c54072a8b1969ecf52377d9167a5ec5f28b0b026bc0b75e4c784a6682145975",
+  "excludedSystems": [
+    "http://dicom.nema.org/resources/ontology/DCM",
+    "http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips"
+  ],
+  "counts": {
+    "untranslated-skipped": 1088,
+    "already-pinned": 123
+  },
+  "files": [
+    {
+      "file": "CodeSystem-abstract-types.po",
+      "paths": [
+        "translations/cs/CodeSystem-abstract-types.po",
+        "input/translations/cs/CodeSystem-abstract-types.po"
+      ],
+      "source": "http://hl7.org/fhir/abstract-types|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-abstract-types.po": "baf2c3820ace954d2d23e780782d1b684f205375d27a052575d28c75f7a6adb5",
+        "input/translations/cs/CodeSystem-abstract-types.po": "baf2c3820ace954d2d23e780782d1b684f205375d27a052575d28c75f7a6adb5"
+      }
+    },
+    {
+      "file": "CodeSystem-accepting-patients.po",
+      "paths": [
+        "translations/cs/CodeSystem-accepting-patients.po",
+        "input/translations/cs/CodeSystem-accepting-patients.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/accepting-patients|1.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-accepting-patients.po": "011378e23b2d7df5825d1c0afaf1e8a4d7c169efce7a36e14b0d0d8efa9c6d5e",
+        "input/translations/cs/CodeSystem-accepting-patients.po": "011378e23b2d7df5825d1c0afaf1e8a4d7c169efce7a36e14b0d0d8efa9c6d5e"
+      }
+    },
+    {
+      "file": "CodeSystem-account-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-account-status.po",
+        "input/translations/cs/CodeSystem-account-status.po"
+      ],
+      "source": "http://hl7.org/fhir/account-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-account-status.po": "fd3f0c576bb4c77c107c3c0d2fda9d7e9f50df7a5394ccd94ca7d4844fcc47bf",
+        "input/translations/cs/CodeSystem-account-status.po": "fd3f0c576bb4c77c107c3c0d2fda9d7e9f50df7a5394ccd94ca7d4844fcc47bf"
+      }
+    },
+    {
+      "file": "CodeSystem-action-cardinality-behavior.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-cardinality-behavior.po"
+      ],
+      "source": "http://hl7.org/fhir/action-cardinality-behavior|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-cardinality-behavior.po": "490dbee8eca349d23bc6c529d235accca78a6f2ced2970235db1827dc8fcec77"
+      }
+    },
+    {
+      "file": "CodeSystem-action-condition-kind.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-condition-kind.po"
+      ],
+      "source": "http://hl7.org/fhir/action-condition-kind|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-condition-kind.po": "9a4f08f66c019d4340c3985c64a2b5cdf6fc316db1b0f16cfea627dc28e79c4c"
+      }
+    },
+    {
+      "file": "CodeSystem-action-grouping-behavior.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-grouping-behavior.po"
+      ],
+      "source": "http://hl7.org/fhir/action-grouping-behavior|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-grouping-behavior.po": "00c141b109e6eb4cd356efc24c427b7645ef7443ecbf5b7e5397df7a4307ab3d"
+      }
+    },
+    {
+      "file": "CodeSystem-action-participant-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-participant-type.po"
+      ],
+      "source": "http://hl7.org/fhir/action-participant-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-participant-type.po": "135b3f52d030fd5b06cbbe350b040b023f2674eb8f621ff3dfb1c3142783908d"
+      }
+    },
+    {
+      "file": "CodeSystem-action-precheck-behavior.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-precheck-behavior.po"
+      ],
+      "source": "http://hl7.org/fhir/action-precheck-behavior|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-precheck-behavior.po": "cd518da95cdbf5e6380ed5e91b054e510c10d42ec9093543bf12189ff7074e66"
+      }
+    },
+    {
+      "file": "CodeSystem-action-relationship-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-relationship-type.po"
+      ],
+      "source": "http://hl7.org/fhir/action-relationship-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-relationship-type.po": "6fde332380dd28aed1fb25a807ca9dbe92ac66a9569d2466a272b8dda0f49098"
+      }
+    },
+    {
+      "file": "CodeSystem-action-required-behavior.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-required-behavior.po"
+      ],
+      "source": "http://hl7.org/fhir/action-required-behavior|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-required-behavior.po": "cac282af9fc761f19df3cfa5752b9a16b10396c894aa2231692bbf34e32b972e"
+      }
+    },
+    {
+      "file": "CodeSystem-action-selection-behavior.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-selection-behavior.po"
+      ],
+      "source": "http://hl7.org/fhir/action-selection-behavior|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-selection-behavior.po": "fbebc8f7bed5c7f63f83aaa2f7fde77a6fb25a77bd4d6d6afcd3448fac735d41"
+      }
+    },
+    {
+      "file": "CodeSystem-action-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-action-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/action-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-action-type.po": "7fbfe0bea49f76d1ce45e44013b535b5059d3a099808f1541b6cf27304329f60"
+      }
+    },
+    {
+      "file": "CodeSystem-activity-definition-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-activity-definition-category.po",
+        "input/translations/cs/CodeSystem-activity-definition-category.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/activity-definition-category|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-activity-definition-category.po": "20613bcb399d859e549061ebe21ec15c6d46132f698669ebb4d36eb76f426d11",
+        "input/translations/cs/CodeSystem-activity-definition-category.po": "20613bcb399d859e549061ebe21ec15c6d46132f698669ebb4d36eb76f426d11"
+      }
+    },
+    {
+      "file": "CodeSystem-address-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-address-type.po",
+        "input/translations/cs/CodeSystem-address-type.po"
+      ],
+      "source": "http://hl7.org/fhir/address-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-address-type.po": "7a49953a8d0564ebd7ab39523c6c162087bd176895b41801d5b65e381951c746",
+        "input/translations/cs/CodeSystem-address-type.po": "7a49953a8d0564ebd7ab39523c6c162087bd176895b41801d5b65e381951c746"
+      }
+    },
+    {
+      "file": "CodeSystem-address-use.po",
+      "paths": [
+        "translations/cs/CodeSystem-address-use.po",
+        "input/translations/cs/CodeSystem-address-use.po"
+      ],
+      "source": "http://hl7.org/fhir/address-use|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-address-use.po": "25de0fcc5b3af46ada17c3dba6046217bcf5700c23c9f32b5a0ec22987ce3fa4",
+        "input/translations/cs/CodeSystem-address-use.po": "25de0fcc5b3af46ada17c3dba6046217bcf5700c23c9f32b5a0ec22987ce3fa4"
+      }
+    },
+    {
+      "file": "CodeSystem-administrative-gender.po",
+      "paths": [
+        "translations/cs/CodeSystem-administrative-gender.po",
+        "input/translations/cs/CodeSystem-administrative-gender.po"
+      ],
+      "source": "http://hl7.org/fhir/administrative-gender|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-administrative-gender.po": "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591",
+        "input/translations/cs/CodeSystem-administrative-gender.po": "76ad13b9fb5d07b78acde5d76b442274843ae8fee0463b5743e736c72f678591"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-actuality.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-actuality.po",
+        "input/translations/cs/CodeSystem-adverse-event-actuality.po"
+      ],
+      "source": "http://hl7.org/fhir/adverse-event-actuality|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-actuality.po": "01c666167a3335bcc795ecbcbe51c2cd9b3105e6739be57057c9310a42887e09",
+        "input/translations/cs/CodeSystem-adverse-event-actuality.po": "01c666167a3335bcc795ecbcbe51c2cd9b3105e6739be57057c9310a42887e09"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-category.po",
+        "input/translations/cs/CodeSystem-adverse-event-category.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/adverse-event-category|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-category.po": "4db7c3c5fd91d4c186e2c06e584138f6e950ee96b9793b9d5d2c214da5f45fa7",
+        "input/translations/cs/CodeSystem-adverse-event-category.po": "4db7c3c5fd91d4c186e2c06e584138f6e950ee96b9793b9d5d2c214da5f45fa7"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-causality-assess.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-causality-assess.po",
+        "input/translations/cs/CodeSystem-adverse-event-causality-assess.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/adverse-event-causality-assess|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-causality-assess.po": "2134760be81f6fd3af252bfa0d1bbaa80eb4e77f200375581adb94d9394a686d",
+        "input/translations/cs/CodeSystem-adverse-event-causality-assess.po": "2134760be81f6fd3af252bfa0d1bbaa80eb4e77f200375581adb94d9394a686d"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-causality-method.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-causality-method.po",
+        "input/translations/cs/CodeSystem-adverse-event-causality-method.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/adverse-event-causality-method|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-causality-method.po": "44dcad86d3d83ee6d8bb6dc31c8ed2b4e3b14d9d43c829d1d350ff26a6aedcf8",
+        "input/translations/cs/CodeSystem-adverse-event-causality-method.po": "44dcad86d3d83ee6d8bb6dc31c8ed2b4e3b14d9d43c829d1d350ff26a6aedcf8"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-outcome.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-outcome.po",
+        "input/translations/cs/CodeSystem-adverse-event-outcome.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/adverse-event-outcome|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-outcome.po": "f2020459b404404e1259df4cee8dc0559ef4b5dc4ccfe095010368e5c956f7c6",
+        "input/translations/cs/CodeSystem-adverse-event-outcome.po": "f2020459b404404e1259df4cee8dc0559ef4b5dc4ccfe095010368e5c956f7c6"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-seriousness.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-seriousness.po",
+        "input/translations/cs/CodeSystem-adverse-event-seriousness.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/adverse-event-seriousness|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-seriousness.po": "35089ad72cffdf6985e75170e4cfbd2e9db6b0c307ba1a4831273f523f36c06d",
+        "input/translations/cs/CodeSystem-adverse-event-seriousness.po": "35089ad72cffdf6985e75170e4cfbd2e9db6b0c307ba1a4831273f523f36c06d"
+      }
+    },
+    {
+      "file": "CodeSystem-adverse-event-severity.po",
+      "paths": [
+        "translations/cs/CodeSystem-adverse-event-severity.po",
+        "input/translations/cs/CodeSystem-adverse-event-severity.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/adverse-event-severity|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-adverse-event-severity.po": "ee7fd2d29120d5040cad61c56d29c7a6ba36f3048e6fb7bad77173d39c37bc65",
+        "input/translations/cs/CodeSystem-adverse-event-severity.po": "ee7fd2d29120d5040cad61c56d29c7a6ba36f3048e6fb7bad77173d39c37bc65"
+      }
+    },
+    {
+      "file": "CodeSystem-allerg-intol-substance-exp-risk.po",
+      "paths": [
+        "translations/cs/CodeSystem-allerg-intol-substance-exp-risk.po",
+        "input/translations/cs/CodeSystem-allerg-intol-substance-exp-risk.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/allerg-intol-substance-exp-risk|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-allerg-intol-substance-exp-risk.po": "573081f44ded8010f94df670034ff940e0697021d0f8f61e44fb59c8a4333fc2",
+        "input/translations/cs/CodeSystem-allerg-intol-substance-exp-risk.po": "573081f44ded8010f94df670034ff940e0697021d0f8f61e44fb59c8a4333fc2"
+      }
+    },
+    {
+      "file": "CodeSystem-allergy-intolerance-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-allergy-intolerance-category.po",
+        "input/translations/cs/CodeSystem-allergy-intolerance-category.po"
+      ],
+      "source": "http://hl7.org/fhir/allergy-intolerance-category|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-allergy-intolerance-category.po": "aa1632ab7ae51a8dae610eae0d144e54cfabf0ba4acf8382c3e3ce864fe72820",
+        "input/translations/cs/CodeSystem-allergy-intolerance-category.po": "aa1632ab7ae51a8dae610eae0d144e54cfabf0ba4acf8382c3e3ce864fe72820"
+      }
+    },
+    {
+      "file": "CodeSystem-allergy-intolerance-criticality.po",
+      "paths": [
+        "translations/cs/CodeSystem-allergy-intolerance-criticality.po",
+        "input/translations/cs/CodeSystem-allergy-intolerance-criticality.po"
+      ],
+      "source": "http://hl7.org/fhir/allergy-intolerance-criticality|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-allergy-intolerance-criticality.po": "0aa5a5a2944057794e7b6d7399e7893f7b7d15b2923cfd90505b4f119af2e676",
+        "input/translations/cs/CodeSystem-allergy-intolerance-criticality.po": "0aa5a5a2944057794e7b6d7399e7893f7b7d15b2923cfd90505b4f119af2e676"
+      }
+    },
+    {
+      "file": "CodeSystem-allergy-intolerance-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-allergy-intolerance-type.po",
+        "input/translations/cs/CodeSystem-allergy-intolerance-type.po"
+      ],
+      "source": "http://hl7.org/fhir/allergy-intolerance-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-allergy-intolerance-type.po": "6b2ba927b4113c119f6533323d2e9ed7bcced234b9ea0bde6c582c284eaf7948",
+        "input/translations/cs/CodeSystem-allergy-intolerance-type.po": "6b2ba927b4113c119f6533323d2e9ed7bcced234b9ea0bde6c582c284eaf7948"
+      }
+    },
+    {
+      "file": "CodeSystem-allergyintolerance-clinical.po",
+      "paths": [
+        "translations/cs/CodeSystem-allergyintolerance-clinical.po",
+        "input/translations/cs/CodeSystem-allergyintolerance-clinical.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical|1.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-allergyintolerance-clinical.po": "4e0c9758f8a087f96df57e68cee9dca1572a399efa67bcb5c17ea326254435a4",
+        "input/translations/cs/CodeSystem-allergyintolerance-clinical.po": "4e0c9758f8a087f96df57e68cee9dca1572a399efa67bcb5c17ea326254435a4"
+      }
+    },
+    {
+      "file": "CodeSystem-allergyintolerance-verification.po",
+      "paths": [
+        "translations/cs/CodeSystem-allergyintolerance-verification.po",
+        "input/translations/cs/CodeSystem-allergyintolerance-verification.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-allergyintolerance-verification.po": "b349169fbbd029b6157470e387f8ba20b2a93875316f3716151c6c9c9a7303ed",
+        "input/translations/cs/CodeSystem-allergyintolerance-verification.po": "b349169fbbd029b6157470e387f8ba20b2a93875316f3716151c6c9c9a7303ed"
+      }
+    },
+    {
+      "file": "CodeSystem-appointment-cancellation-reason.po",
+      "paths": [
+        "translations/cs/CodeSystem-appointment-cancellation-reason.po",
+        "input/translations/cs/CodeSystem-appointment-cancellation-reason.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason|2.1.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-appointment-cancellation-reason.po": "f9456b471701db50d1b6d1d400c86aaf7b165c5934055d0f07904b4d11c372c2",
+        "input/translations/cs/CodeSystem-appointment-cancellation-reason.po": "f9456b471701db50d1b6d1d400c86aaf7b165c5934055d0f07904b4d11c372c2"
+      }
+    },
+    {
+      "file": "CodeSystem-appointmentstatus.po",
+      "paths": [
+        "translations/cs/CodeSystem-appointmentstatus.po",
+        "input/translations/cs/CodeSystem-appointmentstatus.po"
+      ],
+      "source": "http://hl7.org/fhir/appointmentstatus|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-appointmentstatus.po": "1c93b57aeda9611e8e31d3ce211ca9c9f0a2899da700c22020b09ede23b2a462",
+        "input/translations/cs/CodeSystem-appointmentstatus.po": "1c93b57aeda9611e8e31d3ce211ca9c9f0a2899da700c22020b09ede23b2a462"
+      }
+    },
+    {
+      "file": "CodeSystem-care-plan-activity-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-care-plan-activity-status.po",
+        "input/translations/cs/CodeSystem-care-plan-activity-status.po"
+      ],
+      "source": "http://hl7.org/fhir/care-plan-activity-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-care-plan-activity-status.po": "3172abbfbda755cbb572b7dfc622ad6d64b8f07daabc8a96d62ca8f4a8961bcb",
+        "input/translations/cs/CodeSystem-care-plan-activity-status.po": "3172abbfbda755cbb572b7dfc622ad6d64b8f07daabc8a96d62ca8f4a8961bcb"
+      }
+    },
+    {
+      "file": "CodeSystem-care-team-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-care-team-status.po",
+        "input/translations/cs/CodeSystem-care-team-status.po"
+      ],
+      "source": "http://hl7.org/fhir/care-team-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-care-team-status.po": "a637763696bdbbcc5f49be4d171a28af6187432e12a8225419f36484a2f6d931",
+        "input/translations/cs/CodeSystem-care-team-status.po": "a637763696bdbbcc5f49be4d171a28af6187432e12a8225419f36484a2f6d931"
+      }
+    },
+    {
+      "file": "CodeSystem-composition-altcode-kind.po",
+      "paths": [
+        "translations/cs/CodeSystem-composition-altcode-kind.po",
+        "input/translations/cs/CodeSystem-composition-altcode-kind.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/composition-altcode-kind|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-composition-altcode-kind.po": "0f6195a55275e7990aa0f510192bc4be761e0c6ce11119444299f5a28d58a532",
+        "input/translations/cs/CodeSystem-composition-altcode-kind.po": "0f6195a55275e7990aa0f510192bc4be761e0c6ce11119444299f5a28d58a532"
+      }
+    },
+    {
+      "file": "CodeSystem-composition-attestation-mode.po",
+      "paths": [
+        "translations/cs/CodeSystem-composition-attestation-mode.po",
+        "input/translations/cs/CodeSystem-composition-attestation-mode.po"
+      ],
+      "source": "http://hl7.org/fhir/composition-attestation-mode|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-composition-attestation-mode.po": "2758625f369a2a3c184ac4591f08b2aee3c6ef80522f9bd381e58604981f59eb",
+        "input/translations/cs/CodeSystem-composition-attestation-mode.po": "2758625f369a2a3c184ac4591f08b2aee3c6ef80522f9bd381e58604981f59eb"
+      }
+    },
+    {
+      "file": "CodeSystem-composition-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-composition-status.po",
+        "input/translations/cs/CodeSystem-composition-status.po"
+      ],
+      "source": "http://hl7.org/fhir/composition-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-composition-status.po": "9b6e476454a20eb58a7965c31f983e66c5e1fd0f183e38d581684513168d76ca",
+        "input/translations/cs/CodeSystem-composition-status.po": "9b6e476454a20eb58a7965c31f983e66c5e1fd0f183e38d581684513168d76ca"
+      }
+    },
+    {
+      "file": "CodeSystem-condition-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-condition-category.po",
+        "input/translations/cs/CodeSystem-condition-category.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/condition-category|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-condition-category.po": "ac70540771659502168a07281723add6b855691b9ceb9f8673171ffeef34b20b",
+        "input/translations/cs/CodeSystem-condition-category.po": "ac70540771659502168a07281723add6b855691b9ceb9f8673171ffeef34b20b"
+      }
+    },
+    {
+      "file": "CodeSystem-condition-clinical.po",
+      "paths": [
+        "translations/cs/CodeSystem-condition-clinical.po",
+        "input/translations/cs/CodeSystem-condition-clinical.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/condition-clinical|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-condition-clinical.po": "9b84afe2328125bc1ae49ed6d562e5e089e1d842f1e7bc818a9e8320c2267951",
+        "input/translations/cs/CodeSystem-condition-clinical.po": "9b84afe2328125bc1ae49ed6d562e5e089e1d842f1e7bc818a9e8320c2267951"
+      }
+    },
+    {
+      "file": "CodeSystem-condition-state.po",
+      "paths": [
+        "translations/cs/CodeSystem-condition-state.po",
+        "input/translations/cs/CodeSystem-condition-state.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/condition-state|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-condition-state.po": "f6dc5f81000370939c75c975f16898e3393017e75b1e8f5d74a2a007afc835c6",
+        "input/translations/cs/CodeSystem-condition-state.po": "f6dc5f81000370939c75c975f16898e3393017e75b1e8f5d74a2a007afc835c6"
+      }
+    },
+    {
+      "file": "CodeSystem-condition-ver-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-condition-ver-status.po",
+        "input/translations/cs/CodeSystem-condition-ver-status.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/condition-ver-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-condition-ver-status.po": "28f995581fb4e215d8652c61cc529c85896dca235dd28c5ecce2fd06299f10c5",
+        "input/translations/cs/CodeSystem-condition-ver-status.po": "28f995581fb4e215d8652c61cc529c85896dca235dd28c5ecce2fd06299f10c5"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-action.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-action.po",
+        "input/translations/cs/CodeSystem-consent-action.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/consentaction|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-action.po": "1ceff65ba744c3332a39219624156377c36fca0416877573c60dba2be8136bda",
+        "input/translations/cs/CodeSystem-consent-action.po": "1ceff65ba744c3332a39219624156377c36fca0416877573c60dba2be8136bda"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-category.po",
+        "input/translations/cs/CodeSystem-consent-category.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/consentcategorycodes|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-category.po": "f9a908b0896c63952f6c78cf8cc35e584f0abd21094966c6122bca1d8acffdd8",
+        "input/translations/cs/CodeSystem-consent-category.po": "f9a908b0896c63952f6c78cf8cc35e584f0abd21094966c6122bca1d8acffdd8"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-data-meaning.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-data-meaning.po",
+        "input/translations/cs/CodeSystem-consent-data-meaning.po"
+      ],
+      "source": "http://hl7.org/fhir/consent-data-meaning|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-data-meaning.po": "b48eb205af7cdf7bc53a91e4781510f654925b0bdb343ed3c2295b12946b6c74",
+        "input/translations/cs/CodeSystem-consent-data-meaning.po": "b48eb205af7cdf7bc53a91e4781510f654925b0bdb343ed3c2295b12946b6c74"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-performer.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-performer.po",
+        "input/translations/cs/CodeSystem-consent-performer.po"
+      ],
+      "source": "http://hl7.org/fhir/consentperformer|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-performer.po": "9b4ca861b162dd818fadcd5b6cf22a73eacfd4c5ac809d9ffd510f5e1b5614ea",
+        "input/translations/cs/CodeSystem-consent-performer.po": "9b4ca861b162dd818fadcd5b6cf22a73eacfd4c5ac809d9ffd510f5e1b5614ea"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-policy.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-policy.po",
+        "input/translations/cs/CodeSystem-consent-policy.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/consentpolicycodes|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-policy.po": "e4d56c546e486a75865e4f0cbd0b1a69561fb375f99c72395491a82526c22b6e",
+        "input/translations/cs/CodeSystem-consent-policy.po": "e4d56c546e486a75865e4f0cbd0b1a69561fb375f99c72395491a82526c22b6e"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-provision-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-provision-type.po",
+        "input/translations/cs/CodeSystem-consent-provision-type.po"
+      ],
+      "source": "http://hl7.org/fhir/consent-provision-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-provision-type.po": "aba8e2e48e7e849e19116568c9417972e43edc7528b4fe95cfa58c698085d67d",
+        "input/translations/cs/CodeSystem-consent-provision-type.po": "aba8e2e48e7e849e19116568c9417972e43edc7528b4fe95cfa58c698085d67d"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-scope.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-scope.po",
+        "input/translations/cs/CodeSystem-consent-scope.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/consentscope|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-scope.po": "32fb0035193c9e7c356e8291589922f475637d53d9196faa6db295109788a86f",
+        "input/translations/cs/CodeSystem-consent-scope.po": "32fb0035193c9e7c356e8291589922f475637d53d9196faa6db295109788a86f"
+      }
+    },
+    {
+      "file": "CodeSystem-consent-state-codes.po",
+      "paths": [
+        "translations/cs/CodeSystem-consent-state-codes.po",
+        "input/translations/cs/CodeSystem-consent-state-codes.po"
+      ],
+      "source": "http://hl7.org/fhir/consent-state-codes|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consent-state-codes.po": "3543f9055d63cb76c78a40e68507015dbf779271195d1b01f15423e67540ec71",
+        "input/translations/cs/CodeSystem-consent-state-codes.po": "3543f9055d63cb76c78a40e68507015dbf779271195d1b01f15423e67540ec71"
+      }
+    },
+    {
+      "file": "CodeSystem-consentverification.po",
+      "paths": [
+        "translations/cs/CodeSystem-consentverification.po",
+        "input/translations/cs/CodeSystem-consentverification.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/consentverification|1.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-consentverification.po": "1543b76822f22c3c033fe0e1cae25f449b519aa1eb3137c8c6fd128fa770113f",
+        "input/translations/cs/CodeSystem-consentverification.po": "1543b76822f22c3c033fe0e1cae25f449b519aa1eb3137c8c6fd128fa770113f"
+      }
+    },
+    {
+      "file": "CodeSystem-contact-point-system.po",
+      "paths": [
+        "translations/cs/CodeSystem-contact-point-system.po",
+        "input/translations/cs/CodeSystem-contact-point-system.po"
+      ],
+      "source": "http://hl7.org/fhir/contact-point-system|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-contact-point-system.po": "4344dc6e80436b0a1af789989e4acde3d6a9e9cf16987fec53295c8eb7c56a3e",
+        "input/translations/cs/CodeSystem-contact-point-system.po": "4344dc6e80436b0a1af789989e4acde3d6a9e9cf16987fec53295c8eb7c56a3e"
+      }
+    },
+    {
+      "file": "CodeSystem-contact-point-use.po",
+      "paths": [
+        "translations/cs/CodeSystem-contact-point-use.po",
+        "input/translations/cs/CodeSystem-contact-point-use.po"
+      ],
+      "source": "http://hl7.org/fhir/contact-point-use|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-contact-point-use.po": "3ac0e2a664992571d121c4ceed0679f4fd08b98225b619f38832d59b72aa7354",
+        "input/translations/cs/CodeSystem-contact-point-use.po": "3ac0e2a664992571d121c4ceed0679f4fd08b98225b619f38832d59b72aa7354"
+      }
+    },
+    {
+      "file": "CodeSystem-contactentity-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-contactentity-type.po",
+        "input/translations/cs/CodeSystem-contactentity-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/contactentity-type|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-contactentity-type.po": "598756e12baa594b28d0b907736bb09598cfbe0c63c7b3d8faf8be8a8b4639ff",
+        "input/translations/cs/CodeSystem-contactentity-type.po": "598756e12baa594b28d0b907736bb09598cfbe0c63c7b3d8faf8be8a8b4639ff"
+      }
+    },
+    {
+      "file": "CodeSystem-coverage-selfpay.po",
+      "paths": [
+        "translations/cs/CodeSystem-coverage-selfpay.po",
+        "input/translations/cs/CodeSystem-coverage-selfpay.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/coverage-selfpay|1.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-coverage-selfpay.po": "562ddcbcb3421098d9bab75daba0bee7dda70c0058cf181feba194f6833c462f",
+        "input/translations/cs/CodeSystem-coverage-selfpay.po": "562ddcbcb3421098d9bab75daba0bee7dda70c0058cf181feba194f6833c462f"
+      }
+    },
+    {
+      "file": "CodeSystem-data-absent-reason.po",
+      "paths": [
+        "translations/cs/CodeSystem-data-absent-reason.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/data-absent-reason|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-data-absent-reason.po": "49b8da75964f1ba2edb5872a4c904bbc3cda94aeee5db2d3430d85bdf2853860"
+      }
+    },
+    {
+      "file": "CodeSystem-diagnostic-report-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-diagnostic-report-status.po",
+        "input/translations/cs/CodeSystem-diagnostic-report-status.po"
+      ],
+      "source": "http://hl7.org/fhir/diagnostic-report-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-diagnostic-report-status.po": "4f99897755c34c847325e59c7832166b78b2e7533550948c1aa88788b8389fc5",
+        "input/translations/cs/CodeSystem-diagnostic-report-status.po": "4f99897755c34c847325e59c7832166b78b2e7533550948c1aa88788b8389fc5"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-admit-source.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-admit-source.po",
+        "input/translations/cs/CodeSystem-encounter-admit-source.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/admit-source|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-admit-source.po": "28a977a66f6ab175aadf86235702521c3d525ae5cf9e0ef6f19093a6e6df7f7a",
+        "input/translations/cs/CodeSystem-encounter-admit-source.po": "28a977a66f6ab175aadf86235702521c3d525ae5cf9e0ef6f19093a6e6df7f7a"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-diet.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-diet.po",
+        "input/translations/cs/CodeSystem-encounter-diet.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/diet|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-diet.po": "ba9f488316f35b1091070838bfb2d474f67fe90a039732d688b9345386e5b3c2",
+        "input/translations/cs/CodeSystem-encounter-diet.po": "ba9f488316f35b1091070838bfb2d474f67fe90a039732d688b9345386e5b3c2"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-discharge-disposition.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-discharge-disposition.po",
+        "input/translations/cs/CodeSystem-encounter-discharge-disposition.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/discharge-disposition|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-discharge-disposition.po": "0604f8e3a71fb3bd770ac09baccd850f83a0c8f94da230039f8617bb15397702",
+        "input/translations/cs/CodeSystem-encounter-discharge-disposition.po": "0604f8e3a71fb3bd770ac09baccd850f83a0c8f94da230039f8617bb15397702"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-location-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-location-status.po",
+        "input/translations/cs/CodeSystem-encounter-location-status.po"
+      ],
+      "source": "http://hl7.org/fhir/encounter-location-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-location-status.po": "9dfce9c81ea66204ae91cff63e44890022ffa8fbb116917905b771a4693bc3a9",
+        "input/translations/cs/CodeSystem-encounter-location-status.po": "9dfce9c81ea66204ae91cff63e44890022ffa8fbb116917905b771a4693bc3a9"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-participant-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-participant-type.po",
+        "input/translations/cs/CodeSystem-encounter-participant-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/participant-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-participant-type.po": "36b2c45477d662e3fb805c7ff4664cd6659ecb308038fb345afb6353efaa2a75",
+        "input/translations/cs/CodeSystem-encounter-participant-type.po": "36b2c45477d662e3fb805c7ff4664cd6659ecb308038fb345afb6353efaa2a75"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-special-arrangements.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-special-arrangements.po",
+        "input/translations/cs/CodeSystem-encounter-special-arrangements.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/encounter-special-arrangements|1.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-special-arrangements.po": "dcadee07bef2b5a37f0a41eb9b1955dd5f66a91e0d02c5d74741f322e7266cd4",
+        "input/translations/cs/CodeSystem-encounter-special-arrangements.po": "dcadee07bef2b5a37f0a41eb9b1955dd5f66a91e0d02c5d74741f322e7266cd4"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-status.po",
+        "input/translations/cs/CodeSystem-encounter-status.po"
+      ],
+      "source": "http://hl7.org/fhir/encounter-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-status.po": "c1d4f92fa3dded292cb90e24199b53386528e629cc09693c3c99043aeecdf7ca",
+        "input/translations/cs/CodeSystem-encounter-status.po": "c1d4f92fa3dded292cb90e24199b53386528e629cc09693c3c99043aeecdf7ca"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-subject-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-subject-status.po",
+        "input/translations/cs/CodeSystem-encounter-subject-status.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/encounter-subject-status|2.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-subject-status.po": "bbcf7934b4d4012abe86a92a5baa2e8d8f1c628d3168b829d63063fff6f20ed7",
+        "input/translations/cs/CodeSystem-encounter-subject-status.po": "bbcf7934b4d4012abe86a92a5baa2e8d8f1c628d3168b829d63063fff6f20ed7"
+      }
+    },
+    {
+      "file": "CodeSystem-encounter-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-encounter-type.po",
+        "input/translations/cs/CodeSystem-encounter-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/encounter-type|1.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-encounter-type.po": "175e30834da12a10cd1d9a9c7628d9b7ef4ca6280caa3381b7761b375245f0cc",
+        "input/translations/cs/CodeSystem-encounter-type.po": "175e30834da12a10cd1d9a9c7628d9b7ef4ca6280caa3381b7761b375245f0cc"
+      }
+    },
+    {
+      "file": "CodeSystem-event-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-event-status.po",
+        "input/translations/cs/CodeSystem-event-status.po"
+      ],
+      "source": "http://hl7.org/fhir/event-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-event-status.po": "d5f81cfda4717ddfa04374d81a0f43f44a14b1c8af930a72af10e0a4a16fe777",
+        "input/translations/cs/CodeSystem-event-status.po": "d5f81cfda4717ddfa04374d81a0f43f44a14b1c8af930a72af10e0a4a16fe777"
+      }
+    },
+    {
+      "file": "CodeSystem-link-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-link-type.po",
+        "input/translations/cs/CodeSystem-link-type.po"
+      ],
+      "source": "http://hl7.org/fhir/link-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-link-type.po": "d0db1eea4423d09dd45454799b718c45387c548983aa2bd51f458681b752feba",
+        "input/translations/cs/CodeSystem-link-type.po": "d0db1eea4423d09dd45454799b718c45387c548983aa2bd51f458681b752feba"
+      }
+    },
+    {
+      "file": "CodeSystem-message-reason-encounter.po",
+      "paths": [
+        "translations/cs/CodeSystem-message-reason-encounter.po",
+        "input/translations/cs/CodeSystem-message-reason-encounter.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/message-reasons-encounter|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-message-reason-encounter.po": "201ad11ab62ed55e087cbb2a733ca267614350b9a23bc29874861f1be770e8bc",
+        "input/translations/cs/CodeSystem-message-reason-encounter.po": "201ad11ab62ed55e087cbb2a733ca267614350b9a23bc29874861f1be770e8bc"
+      }
+    },
+    {
+      "file": "CodeSystem-name-assembly-order.po",
+      "paths": [
+        "translations/cs/CodeSystem-name-assembly-order.po",
+        "input/translations/cs/CodeSystem-name-assembly-order.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/name-assembly-order|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-name-assembly-order.po": "f0f01b447171b078faedd5f7175efe645971bfa2b3552023c811ccc57428fe48",
+        "input/translations/cs/CodeSystem-name-assembly-order.po": "f0f01b447171b078faedd5f7175efe645971bfa2b3552023c811ccc57428fe48"
+      }
+    },
+    {
+      "file": "CodeSystem-name-use.po",
+      "paths": [
+        "translations/cs/CodeSystem-name-use.po",
+        "input/translations/cs/CodeSystem-name-use.po"
+      ],
+      "source": "http://hl7.org/fhir/name-use|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-name-use.po": "31445cc706ad53e6e314a38e310707f8ceedd848f176363de032bfc94eef0b8a",
+        "input/translations/cs/CodeSystem-name-use.po": "31445cc706ad53e6e314a38e310707f8ceedd848f176363de032bfc94eef0b8a"
+      }
+    },
+    {
+      "file": "CodeSystem-object-role.po",
+      "paths": [
+        "translations/cs/CodeSystem-object-role.po",
+        "input/translations/cs/CodeSystem-object-role.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/object-role|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-object-role.po": "8c1c377d6b09be2709d9b93ef076366e7ab700005a40ff2aae5df596e0539740",
+        "input/translations/cs/CodeSystem-object-role.po": "8c1c377d6b09be2709d9b93ef076366e7ab700005a40ff2aae5df596e0539740"
+      }
+    },
+    {
+      "file": "CodeSystem-observation-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-observation-category.po",
+        "input/translations/cs/CodeSystem-observation-category.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/observation-category|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-observation-category.po": "559476725f636c589715ee682e5e2515f71cc96ee8c52cf4a20696f5bb29c053",
+        "input/translations/cs/CodeSystem-observation-category.po": "559476725f636c589715ee682e5e2515f71cc96ee8c52cf4a20696f5bb29c053"
+      }
+    },
+    {
+      "file": "CodeSystem-observation-range-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-observation-range-category.po",
+        "input/translations/cs/CodeSystem-observation-range-category.po"
+      ],
+      "source": "http://hl7.org/fhir/observation-range-category|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-observation-range-category.po": "bfde9e564cc0a35ba32940c09934e0559018a144c68a77e60247f51e04a30ea9",
+        "input/translations/cs/CodeSystem-observation-range-category.po": "bfde9e564cc0a35ba32940c09934e0559018a144c68a77e60247f51e04a30ea9"
+      }
+    },
+    {
+      "file": "CodeSystem-observation-referencerange-normalvalue.po",
+      "paths": [
+        "translations/cs/CodeSystem-observation-referencerange-normalvalue.po",
+        "input/translations/cs/CodeSystem-observation-referencerange-normalvalue.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/observation-referencerange-normalvalue|1.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-observation-referencerange-normalvalue.po": "7f581b7f2863d9ce12a02566ff34fc3171d7803b376803ce7c15b8c010ccb3af",
+        "input/translations/cs/CodeSystem-observation-referencerange-normalvalue.po": "7f581b7f2863d9ce12a02566ff34fc3171d7803b376803ce7c15b8c010ccb3af"
+      }
+    },
+    {
+      "file": "CodeSystem-observation-statistics.po",
+      "paths": [
+        "translations/cs/CodeSystem-observation-statistics.po",
+        "input/translations/cs/CodeSystem-observation-statistics.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/observation-statistics|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-observation-statistics.po": "d81757c5fe724601fb665be754f48258c623e02e4fb766bebd4f44e36ef8f8a3",
+        "input/translations/cs/CodeSystem-observation-statistics.po": "d81757c5fe724601fb665be754f48258c623e02e4fb766bebd4f44e36ef8f8a3"
+      }
+    },
+    {
+      "file": "CodeSystem-observation-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-observation-status.po",
+        "input/translations/cs/CodeSystem-observation-status.po"
+      ],
+      "source": "http://hl7.org/fhir/observation-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-observation-status.po": "2af0d92f7bd28f7a3574ad91cdd19a664de7de7ae1cd20778f527a5dde70717a",
+        "input/translations/cs/CodeSystem-observation-status.po": "2af0d92f7bd28f7a3574ad91cdd19a664de7de7ae1cd20778f527a5dde70717a"
+      }
+    },
+    {
+      "file": "CodeSystem-operation-kind.po",
+      "paths": [
+        "translations/cs/CodeSystem-operation-kind.po",
+        "input/translations/cs/CodeSystem-operation-kind.po"
+      ],
+      "source": "http://hl7.org/fhir/operation-kind|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-operation-kind.po": "4d462a3415f38595c878d6121e5ce8bb9cb3468a2044799f84d3cc8471fdcb18",
+        "input/translations/cs/CodeSystem-operation-kind.po": "4d462a3415f38595c878d6121e5ce8bb9cb3468a2044799f84d3cc8471fdcb18"
+      }
+    },
+    {
+      "file": "CodeSystem-operation-outcome.po",
+      "paths": [
+        "translations/cs/CodeSystem-operation-outcome.po",
+        "input/translations/cs/CodeSystem-operation-outcome.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/operation-outcome|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-operation-outcome.po": "fe9c08907a79f6f4b5942b8ddbd3278cd22b5b628197cd3ba058af774a06aa21",
+        "input/translations/cs/CodeSystem-operation-outcome.po": "fe9c08907a79f6f4b5942b8ddbd3278cd22b5b628197cd3ba058af774a06aa21"
+      }
+    },
+    {
+      "file": "CodeSystem-operation-parameter-use.po",
+      "paths": [
+        "translations/cs/CodeSystem-operation-parameter-use.po",
+        "input/translations/cs/CodeSystem-operation-parameter-use.po"
+      ],
+      "source": "http://hl7.org/fhir/operation-parameter-use|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-operation-parameter-use.po": "3b0ca729317b59de9dabaf0d864bff1409a46a99144672dcfdd5524528bfb171",
+        "input/translations/cs/CodeSystem-operation-parameter-use.po": "3b0ca729317b59de9dabaf0d864bff1409a46a99144672dcfdd5524528bfb171"
+      }
+    },
+    {
+      "file": "CodeSystem-oral-prosthodontic-material.po",
+      "paths": [
+        "translations/cs/CodeSystem-oral-prosthodontic-material.po",
+        "input/translations/cs/CodeSystem-oral-prosthodontic-material.po"
+      ],
+      "source": "http://hl7.org/fhir/ex-oralprostho|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-oral-prosthodontic-material.po": "782248a0f6af3272217714007e6b0c632155b9e1172e5eda09b49d8c6aa4b349",
+        "input/translations/cs/CodeSystem-oral-prosthodontic-material.po": "782248a0f6af3272217714007e6b0c632155b9e1172e5eda09b49d8c6aa4b349"
+      }
+    },
+    {
+      "file": "CodeSystem-organization-affiliation-role-for-hie.po",
+      "paths": [
+        "translations/cs/CodeSystem-organization-affiliation-role-for-hie.po",
+        "input/translations/cs/CodeSystem-organization-affiliation-role-for-hie.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/organization-affiliation-role-for-hie|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-organization-affiliation-role-for-hie.po": "716b7cce5133c5497cde63475b478de628ad5a66cb8b12efdcb4ad9d8c6287db",
+        "input/translations/cs/CodeSystem-organization-affiliation-role-for-hie.po": "716b7cce5133c5497cde63475b478de628ad5a66cb8b12efdcb4ad9d8c6287db"
+      }
+    },
+    {
+      "file": "CodeSystem-organization-affiliation-role.po",
+      "paths": [
+        "translations/cs/CodeSystem-organization-affiliation-role.po",
+        "input/translations/cs/CodeSystem-organization-affiliation-role.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/organization-affiliation-role|1.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-organization-affiliation-role.po": "bbf7d418eda1f42774eb3d89db72cbc6d4e06e4592e92f836a40a8f9cb44d69c",
+        "input/translations/cs/CodeSystem-organization-affiliation-role.po": "bbf7d418eda1f42774eb3d89db72cbc6d4e06e4592e92f836a40a8f9cb44d69c"
+      }
+    },
+    {
+      "file": "CodeSystem-organization-alias-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-organization-alias-type.po",
+        "input/translations/cs/CodeSystem-organization-alias-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/organization-alias-type|3.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-organization-alias-type.po": "1eb6945ac8576008fbc12946b8e9a59fda254e4784b88e21093415879f74f102",
+        "input/translations/cs/CodeSystem-organization-alias-type.po": "1eb6945ac8576008fbc12946b8e9a59fda254e4784b88e21093415879f74f102"
+      }
+    },
+    {
+      "file": "CodeSystem-organization-role.po",
+      "paths": [
+        "translations/cs/CodeSystem-organization-role.po",
+        "input/translations/cs/CodeSystem-organization-role.po"
+      ],
+      "source": "http://hl7.org/fhir/organization-role|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-organization-role.po": "40c4a6178fdf36e8000a849b88dd620ee8f471fb9d3bf877baf0cf3d392bbee1",
+        "input/translations/cs/CodeSystem-organization-role.po": "40c4a6178fdf36e8000a849b88dd620ee8f471fb9d3bf877baf0cf3d392bbee1"
+      }
+    },
+    {
+      "file": "CodeSystem-organization-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-organization-type.po",
+        "input/translations/cs/CodeSystem-organization-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/organization-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-organization-type.po": "5f4dc3b26b61af2cc234863f4cfa04da9fc6fc86282a83ac9358b08208c67606",
+        "input/translations/cs/CodeSystem-organization-type.po": "5f4dc3b26b61af2cc234863f4cfa04da9fc6fc86282a83ac9358b08208c67606"
+      }
+    },
+    {
+      "file": "CodeSystem-orientation-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-orientation-type.po",
+        "input/translations/cs/CodeSystem-orientation-type.po"
+      ],
+      "source": "http://hl7.org/fhir/orientation-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-orientation-type.po": "b85db26853cb12b4148b9d310ed90f2ed8b70dfd829d83f125b5bbf0773797f2",
+        "input/translations/cs/CodeSystem-orientation-type.po": "b85db26853cb12b4148b9d310ed90f2ed8b70dfd829d83f125b5bbf0773797f2"
+      }
+    },
+    {
+      "file": "CodeSystem-parameter-group.po",
+      "paths": [
+        "translations/cs/CodeSystem-parameter-group.po",
+        "input/translations/cs/CodeSystem-parameter-group.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/parameter-group|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-parameter-group.po": "144bdaa2d3550b6ee1644edc899880c6872f25e414ff0e93c5f8a51e6c468167",
+        "input/translations/cs/CodeSystem-parameter-group.po": "144bdaa2d3550b6ee1644edc899880c6872f25e414ff0e93c5f8a51e6c468167"
+      }
+    },
+    {
+      "file": "CodeSystem-participantrequired.po",
+      "paths": [
+        "translations/cs/CodeSystem-participantrequired.po",
+        "input/translations/cs/CodeSystem-participantrequired.po"
+      ],
+      "source": "http://hl7.org/fhir/participantrequired|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-participantrequired.po": "7c997a74a76d010e8ef955f862f1551d22789ebfc38e4d9c1d97109b12dcbe94",
+        "input/translations/cs/CodeSystem-participantrequired.po": "7c997a74a76d010e8ef955f862f1551d22789ebfc38e4d9c1d97109b12dcbe94"
+      }
+    },
+    {
+      "file": "CodeSystem-participationstatus.po",
+      "paths": [
+        "translations/cs/CodeSystem-participationstatus.po",
+        "input/translations/cs/CodeSystem-participationstatus.po"
+      ],
+      "source": "http://hl7.org/fhir/participationstatus|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-participationstatus.po": "a95b190e017f46b6d3a5d85b47ac7b389694d98db7762a63479a474f1bee2515",
+        "input/translations/cs/CodeSystem-participationstatus.po": "a95b190e017f46b6d3a5d85b47ac7b389694d98db7762a63479a474f1bee2515"
+      }
+    },
+    {
+      "file": "CodeSystem-payeetype.po",
+      "paths": [
+        "translations/cs/CodeSystem-payeetype.po",
+        "input/translations/cs/CodeSystem-payeetype.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/payeetype|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-payeetype.po": "dbd04b346911bd3b1a1bc89f7e5e52b332d9dbcea338979e6b796865491d3888",
+        "input/translations/cs/CodeSystem-payeetype.po": "dbd04b346911bd3b1a1bc89f7e5e52b332d9dbcea338979e6b796865491d3888"
+      }
+    },
+    {
+      "file": "CodeSystem-payment-adjustment-reason.po",
+      "paths": [
+        "translations/cs/CodeSystem-payment-adjustment-reason.po",
+        "input/translations/cs/CodeSystem-payment-adjustment-reason.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/payment-adjustment-reason|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-payment-adjustment-reason.po": "aa55a43184d06994e3f8d76a5d67942a05c8505085567fb59c4db34501035c55",
+        "input/translations/cs/CodeSystem-payment-adjustment-reason.po": "aa55a43184d06994e3f8d76a5d67942a05c8505085567fb59c4db34501035c55"
+      }
+    },
+    {
+      "file": "CodeSystem-payment-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-payment-status.po",
+        "input/translations/cs/CodeSystem-payment-status.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/paymentstatus|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-payment-status.po": "65e8441e0ea7238cc61fabffb2dc813ddbf0c775f6cb52406c0a0df6cc05c096",
+        "input/translations/cs/CodeSystem-payment-status.po": "65e8441e0ea7238cc61fabffb2dc813ddbf0c775f6cb52406c0a0df6cc05c096"
+      }
+    },
+    {
+      "file": "CodeSystem-payment-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-payment-type.po",
+        "input/translations/cs/CodeSystem-payment-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/payment-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-payment-type.po": "253bae1ce3968f581460ee28403e47b97161a596bdff89754cbe0266d5299960",
+        "input/translations/cs/CodeSystem-payment-type.po": "253bae1ce3968f581460ee28403e47b97161a596bdff89754cbe0266d5299960"
+      }
+    },
+    {
+      "file": "CodeSystem-permitted-data-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-permitted-data-type.po",
+        "input/translations/cs/CodeSystem-permitted-data-type.po"
+      ],
+      "source": "http://hl7.org/fhir/permitted-data-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-permitted-data-type.po": "504b8c045f85008646fa59c188af149a2d46beef5bb11eed4884c803ae593d1c",
+        "input/translations/cs/CodeSystem-permitted-data-type.po": "504b8c045f85008646fa59c188af149a2d46beef5bb11eed4884c803ae593d1c"
+      }
+    },
+    {
+      "file": "CodeSystem-plan-definition-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-plan-definition-type.po",
+        "input/translations/cs/CodeSystem-plan-definition-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/plan-definition-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-plan-definition-type.po": "b5afbaad4b627af01783affd93caf46611342c2fa2f1c5198efe48472a01980c",
+        "input/translations/cs/CodeSystem-plan-definition-type.po": "b5afbaad4b627af01783affd93caf46611342c2fa2f1c5198efe48472a01980c"
+      }
+    },
+    {
+      "file": "CodeSystem-practitioner-role.po",
+      "paths": [
+        "translations/cs/CodeSystem-practitioner-role.po",
+        "input/translations/cs/CodeSystem-practitioner-role.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/practitioner-role|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-practitioner-role.po": "9ac3b47438672a8c7f543a2ca8d28600408c8a8c3910dfab7f03c42702e49799",
+        "input/translations/cs/CodeSystem-practitioner-role.po": "9ac3b47438672a8c7f543a2ca8d28600408c8a8c3910dfab7f03c42702e49799"
+      }
+    },
+    {
+      "file": "CodeSystem-practitioner-specialty.po",
+      "paths": [
+        "translations/cs/CodeSystem-practitioner-specialty.po",
+        "input/translations/cs/CodeSystem-practitioner-specialty.po"
+      ],
+      "source": "http://hl7.org/fhir/practitioner-specialty|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-practitioner-specialty.po": "0123f5cb76e9c338ff09176cd83e4449a68c3bd6a478c4666968a80cf836fd56",
+        "input/translations/cs/CodeSystem-practitioner-specialty.po": "0123f5cb76e9c338ff09176cd83e4449a68c3bd6a478c4666968a80cf836fd56"
+      }
+    },
+    {
+      "file": "CodeSystem-precision-estimate-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-precision-estimate-type.po",
+        "input/translations/cs/CodeSystem-precision-estimate-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/precision-estimate-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-precision-estimate-type.po": "e320771c0a04554f756a0fe1629e7c8e173afa6caa2a6222c8933a386139c62e",
+        "input/translations/cs/CodeSystem-precision-estimate-type.po": "e320771c0a04554f756a0fe1629e7c8e173afa6caa2a6222c8933a386139c62e"
+      }
+    },
+    {
+      "file": "CodeSystem-procedure-progress-status-codes.po",
+      "paths": [
+        "translations/cs/CodeSystem-procedure-progress-status-codes.po",
+        "input/translations/cs/CodeSystem-procedure-progress-status-codes.po"
+      ],
+      "source": "http://hl7.org/fhir/procedure-progress-status-code|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-procedure-progress-status-codes.po": "dcd6b7da45529a0243148d14ae22eb3d225b027e03051533e8bdf4e576acd8bf",
+        "input/translations/cs/CodeSystem-procedure-progress-status-codes.po": "dcd6b7da45529a0243148d14ae22eb3d225b027e03051533e8bdf4e576acd8bf"
+      }
+    },
+    {
+      "file": "CodeSystem-procedure-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-procedure-type.po",
+        "input/translations/cs/CodeSystem-procedure-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/procedure-type|1.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-procedure-type.po": "cce14cc463cc9dd955d5b08b702f22eed4d41101e1551d420df19cf0b79664ab",
+        "input/translations/cs/CodeSystem-procedure-type.po": "cce14cc463cc9dd955d5b08b702f22eed4d41101e1551d420df19cf0b79664ab"
+      }
+    },
+    {
+      "file": "CodeSystem-process-priority.po",
+      "paths": [
+        "translations/cs/CodeSystem-process-priority.po",
+        "input/translations/cs/CodeSystem-process-priority.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/processpriority|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-process-priority.po": "f6c74335a2af4d1032c5372526bfd6f6fc16d4f548fe1f9d733614fb4186fd40",
+        "input/translations/cs/CodeSystem-process-priority.po": "f6c74335a2af4d1032c5372526bfd6f6fc16d4f548fe1f9d733614fb4186fd40"
+      }
+    },
+    {
+      "file": "CodeSystem-product-category.po",
+      "paths": [
+        "translations/cs/CodeSystem-product-category.po",
+        "input/translations/cs/CodeSystem-product-category.po"
+      ],
+      "source": "http://hl7.org/fhir/product-category|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-product-category.po": "646969fda4385d3039b7fe51149dfab489a90c8ef96ab3bf94966ad60d92e3c5",
+        "input/translations/cs/CodeSystem-product-category.po": "646969fda4385d3039b7fe51149dfab489a90c8ef96ab3bf94966ad60d92e3c5"
+      }
+    },
+    {
+      "file": "CodeSystem-product-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-product-status.po",
+        "input/translations/cs/CodeSystem-product-status.po"
+      ],
+      "source": "http://hl7.org/fhir/product-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-product-status.po": "b67ef78ad9874ee778a532d9d03f7ee50e7249840598c111313ecc758f0f1a80",
+        "input/translations/cs/CodeSystem-product-status.po": "b67ef78ad9874ee778a532d9d03f7ee50e7249840598c111313ecc758f0f1a80"
+      }
+    },
+    {
+      "file": "CodeSystem-product-storage-scale.po",
+      "paths": [
+        "translations/cs/CodeSystem-product-storage-scale.po",
+        "input/translations/cs/CodeSystem-product-storage-scale.po"
+      ],
+      "source": "http://hl7.org/fhir/product-storage-scale|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-product-storage-scale.po": "6e089963ee1d0fb5a544e3aa233a3f39e83718287b2c3243c3107ff0690f95d4",
+        "input/translations/cs/CodeSystem-product-storage-scale.po": "6e089963ee1d0fb5a544e3aa233a3f39e83718287b2c3243c3107ff0690f95d4"
+      }
+    },
+    {
+      "file": "CodeSystem-professional-credential-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-professional-credential-status.po",
+        "input/translations/cs/CodeSystem-professional-credential-status.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/professional-credential-status|2.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-professional-credential-status.po": "dbd373db62878d3a30530abd0c4248227a6115460cac18102c86056272886ec9",
+        "input/translations/cs/CodeSystem-professional-credential-status.po": "dbd373db62878d3a30530abd0c4248227a6115460cac18102c86056272886ec9"
+      }
+    },
+    {
+      "file": "CodeSystem-program.po",
+      "paths": [
+        "translations/cs/CodeSystem-program.po",
+        "input/translations/cs/CodeSystem-program.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/program|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-program.po": "f2e0640b223d83914e6ce050fb216f511b091bdb78012b848c57e76b86086d66",
+        "input/translations/cs/CodeSystem-program.po": "f2e0640b223d83914e6ce050fb216f511b091bdb78012b848c57e76b86086d66"
+      }
+    },
+    {
+      "file": "CodeSystem-property-representation.po",
+      "paths": [
+        "translations/cs/CodeSystem-property-representation.po",
+        "input/translations/cs/CodeSystem-property-representation.po"
+      ],
+      "source": "http://hl7.org/fhir/property-representation|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-property-representation.po": "05cffd21e1f877a0c3fecc45c631fa63d2ed1b30540054bb95aae291a499a429",
+        "input/translations/cs/CodeSystem-property-representation.po": "05cffd21e1f877a0c3fecc45c631fa63d2ed1b30540054bb95aae291a499a429"
+      }
+    },
+    {
+      "file": "CodeSystem-provenance-agent-role.po",
+      "paths": [
+        "translations/cs/CodeSystem-provenance-agent-role.po",
+        "input/translations/cs/CodeSystem-provenance-agent-role.po"
+      ],
+      "source": "http://hl7.org/fhir/provenance-participant-role|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-provenance-agent-role.po": "f5c18a45c6974f6fb102dd7b921900e89e38a10ff8f13bceb392c4bf69dd5adc",
+        "input/translations/cs/CodeSystem-provenance-agent-role.po": "f5c18a45c6974f6fb102dd7b921900e89e38a10ff8f13bceb392c4bf69dd5adc"
+      }
+    },
+    {
+      "file": "CodeSystem-provenance-agent-type.po",
+      "paths": [
+        "translations/cs/CodeSystem-provenance-agent-type.po",
+        "input/translations/cs/CodeSystem-provenance-agent-type.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/provenance-participant-type|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-provenance-agent-type.po": "f10151ca0d6bfd834709c35b8fcea56270f03217032588860e8ee3d65e7ce114",
+        "input/translations/cs/CodeSystem-provenance-agent-type.po": "f10151ca0d6bfd834709c35b8fcea56270f03217032588860e8ee3d65e7ce114"
+      }
+    },
+    {
+      "file": "CodeSystem-provenance-entity-role.po",
+      "paths": [
+        "translations/cs/CodeSystem-provenance-entity-role.po",
+        "input/translations/cs/CodeSystem-provenance-entity-role.po"
+      ],
+      "source": "http://hl7.org/fhir/provenance-entity-role|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-provenance-entity-role.po": "0805e80bd68990324602edc248345317e14c0e903dd2e2512aa63b764f5a6b58",
+        "input/translations/cs/CodeSystem-provenance-entity-role.po": "0805e80bd68990324602edc248345317e14c0e903dd2e2512aa63b764f5a6b58"
+      }
+    },
+    {
+      "file": "CodeSystem-provider-qualification.po",
+      "paths": [
+        "translations/cs/CodeSystem-provider-qualification.po",
+        "input/translations/cs/CodeSystem-provider-qualification.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/ex-providerqualification|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-provider-qualification.po": "26f12dd8970573ec038940f84927286401a3c63f0e9070cba0baf38f3d559712",
+        "input/translations/cs/CodeSystem-provider-qualification.po": "26f12dd8970573ec038940f84927286401a3c63f0e9070cba0baf38f3d559712"
+      }
+    },
+    {
+      "file": "CodeSystem-publication-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-publication-status.po",
+        "input/translations/cs/CodeSystem-publication-status.po"
+      ],
+      "source": "http://hl7.org/fhir/publication-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-publication-status.po": "5d0244516aaae75ceebe4894e8f35c3e3a434b2caf3917bf2d5ddeeece0dffcf",
+        "input/translations/cs/CodeSystem-publication-status.po": "5d0244516aaae75ceebe4894e8f35c3e3a434b2caf3917bf2d5ddeeece0dffcf"
+      }
+    },
+    {
+      "file": "CodeSystem-reaction-event-severity.po",
+      "paths": [
+        "translations/cs/CodeSystem-reaction-event-severity.po",
+        "input/translations/cs/CodeSystem-reaction-event-severity.po"
+      ],
+      "source": "http://hl7.org/fhir/reaction-event-severity|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-reaction-event-severity.po": "8799cd7596118c3e14a6c34c8f5a00ac124f1a77752e50bc78c94aecb2c6af81",
+        "input/translations/cs/CodeSystem-reaction-event-severity.po": "8799cd7596118c3e14a6c34c8f5a00ac124f1a77752e50bc78c94aecb2c6af81"
+      }
+    },
+    {
+      "file": "CodeSystem-request-intent.po",
+      "paths": [
+        "translations/cs/CodeSystem-request-intent.po",
+        "input/translations/cs/CodeSystem-request-intent.po"
+      ],
+      "source": "http://hl7.org/fhir/request-intent|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-request-intent.po": "5451866ae1c4453a95c98e1c1ec3df1c64bd8ec8640e4bc4c3187a9c14713a84",
+        "input/translations/cs/CodeSystem-request-intent.po": "c42993319ff2ec946d3e1b0dca4f5953480cf29990f67c88556e41eb29a1c1a3"
+      }
+    },
+    {
+      "file": "CodeSystem-request-priority.po",
+      "paths": [
+        "translations/cs/CodeSystem-request-priority.po",
+        "input/translations/cs/CodeSystem-request-priority.po"
+      ],
+      "source": "http://hl7.org/fhir/request-priority|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-request-priority.po": "1e191287446e985921925761ae37980c919dfbf25114b66c086f93ca4c3b245e",
+        "input/translations/cs/CodeSystem-request-priority.po": "1e191287446e985921925761ae37980c919dfbf25114b66c086f93ca4c3b245e"
+      }
+    },
+    {
+      "file": "CodeSystem-request-resource-types.po",
+      "paths": [
+        "translations/cs/CodeSystem-request-resource-types.po",
+        "input/translations/cs/CodeSystem-request-resource-types.po"
+      ],
+      "source": "http://hl7.org/fhir/request-resource-types|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-request-resource-types.po": "4d6cea4e4ca92e3eb43a3f35cf4967fae80700f37571bb5b5f44952159c8100e",
+        "input/translations/cs/CodeSystem-request-resource-types.po": "4d6cea4e4ca92e3eb43a3f35cf4967fae80700f37571bb5b5f44952159c8100e"
+      }
+    },
+    {
+      "file": "CodeSystem-request-status.po",
+      "paths": [
+        "translations/cs/CodeSystem-request-status.po",
+        "input/translations/cs/CodeSystem-request-status.po"
+      ],
+      "source": "http://hl7.org/fhir/request-status|4.0.1",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-request-status.po": "c4595cd2681b597edd7600980ae45c3663802296e3de7f47d37b86843d4e22b6",
+        "input/translations/cs/CodeSystem-request-status.po": "c4595cd2681b597edd7600980ae45c3663802296e3de7f47d37b86843d4e22b6"
+      }
+    },
+    {
+      "file": "CodeSystem-v2-0131.po",
+      "paths": [
+        "translations/cs/CodeSystem-v2-0131.po",
+        "input/translations/cs/CodeSystem-v2-0131.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v2-0131|3.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v2-0131.po": "134ba6bb6d12020de89893ceedfef15f94bbf09d0a0c76f70cefb38e7868102d",
+        "input/translations/cs/CodeSystem-v2-0131.po": "134ba6bb6d12020de89893ceedfef15f94bbf09d0a0c76f70cefb38e7868102d"
+      }
+    },
+    {
+      "file": "CodeSystem-v3-ActCode.po",
+      "paths": [
+        "translations/cs/CodeSystem-v3-ActCode.po",
+        "input/translations/cs/CodeSystem-v3-ActCode.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v3-ActCode.po": "093c131046b97fb2e015c62d6aff094939d4cb4dbc15fea48c80459555ef79d2",
+        "input/translations/cs/CodeSystem-v3-ActCode.po": "093c131046b97fb2e015c62d6aff094939d4cb4dbc15fea48c80459555ef79d2"
+      }
+    },
+    {
+      "file": "CodeSystem-v3-EncounterAdmissionSource.po",
+      "paths": [
+        "translations/cs/CodeSystem-v3-EncounterAdmissionSource.po",
+        "input/translations/cs/CodeSystem-v3-EncounterAdmissionSource.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v3-EncounterAdmissionSource|2018-08-12",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v3-EncounterAdmissionSource.po": "523b06dc8ce290424e075f8e65e806deace8ae2b8464074969252ba683d75f5a",
+        "input/translations/cs/CodeSystem-v3-EncounterAdmissionSource.po": "523b06dc8ce290424e075f8e65e806deace8ae2b8464074969252ba683d75f5a"
+      }
+    },
+    {
+      "file": "CodeSystem-v3-EncounterReferralSource.po",
+      "paths": [
+        "translations/cs/CodeSystem-v3-EncounterReferralSource.po",
+        "input/translations/cs/CodeSystem-v3-EncounterReferralSource.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v3-EncounterReferralSource|2.0.1",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v3-EncounterReferralSource.po": "77e2dd9458c5a53a1ba34ba82e7cbad0cd4e7a95e18881bf3eaad930fbdef6ff",
+        "input/translations/cs/CodeSystem-v3-EncounterReferralSource.po": "77e2dd9458c5a53a1ba34ba82e7cbad0cd4e7a95e18881bf3eaad930fbdef6ff"
+      }
+    },
+    {
+      "file": "CodeSystem-v3-EncounterSpecialCourtesy.po",
+      "paths": [
+        "translations/cs/CodeSystem-v3-EncounterSpecialCourtesy.po",
+        "input/translations/cs/CodeSystem-v3-EncounterSpecialCourtesy.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v3-EncounterSpecialCourtesy|2018-08-12",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v3-EncounterSpecialCourtesy.po": "eb1158752c429124d554b81e2e63fa355a755bec549e97210187d4aa24c8bfaa",
+        "input/translations/cs/CodeSystem-v3-EncounterSpecialCourtesy.po": "eb1158752c429124d554b81e2e63fa355a755bec549e97210187d4aa24c8bfaa"
+      }
+    },
+    {
+      "file": "CodeSystem-v3-NullFlavor.po",
+      "paths": [
+        "translations/cs/CodeSystem-v3-NullFlavor.po",
+        "input/translations/cs/CodeSystem-v3-NullFlavor.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v3-NullFlavor.po": "97ed318fa4b6586cda276ca67197b6c5e1ba50a6d769530eb800cbc439ca6b16",
+        "input/translations/cs/CodeSystem-v3-NullFlavor.po": "97ed318fa4b6586cda276ca67197b6c5e1ba50a6d769530eb800cbc439ca6b16"
+      }
+    },
+    {
+      "file": "CodeSystem-v3-RoleCode.po",
+      "paths": [
+        "translations/cs/CodeSystem-v3-RoleCode.po",
+        "input/translations/cs/CodeSystem-v3-RoleCode.po"
+      ],
+      "source": "http://terminology.hl7.org/CodeSystem/v3-RoleCode|4.0.0",
+      "package": "hl7.terminology.r4#7.5.0",
+      "status": "already-pinned",
+      "changedPaths": [],
+      "inputSha256": {
+        "translations/cs/CodeSystem-v3-RoleCode.po": "048ecbeeab885dcf00d63732e9580cfd1ced5aa324cfdf2377c9adffa96a53e0",
+        "input/translations/cs/CodeSystem-v3-RoleCode.po": "048ecbeeab885dcf00d63732e9580cfd1ced5aa324cfdf2377c9adffa96a53e0"
+      }
+    }
+  ]
+}

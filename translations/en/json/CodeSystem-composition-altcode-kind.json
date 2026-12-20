@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-composition-altcode-kind",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "alternate",
+      "source" : "Alternate Code",
+      "target" : "alternativní kód"
+    },
+    {
+      "id" : "alternate@definition",
+      "source" : "The code is an alternative code that can be used in any of the circumstances that the primary code can be used.",
+      "target" : "Kód je alternativou, kterou lze použít za všech okolností, za nichž lze použít primární kód."
+    },
+    {
+      "id" : "deprecated",
+      "source" : "Deprecated",
+      "target" : "nedoporučený"
+    },
+    {
+      "id" : "deprecated@definition",
+      "source" : "The code should no longer be used, but was used in the past.",
+      "target" : "Kód byl používán v minulosti, ale již se nemá používat."
+    },
+    {
+      "id" : "case-insensitive",
+      "source" : "Case Insensitive",
+      "target" : "nerozlišující velikost písmen"
+    },
+    {
+      "id" : "case-insensitive@definition",
+      "source" : "The code is an alternative to be used when a case insensitive code is required (when the primary codes are case sensitive).",
+      "target" : "Kód se použije pokud je požadováno aby kód nerozlišoval velikost písmen, na rozdíl od kódů rozlišujících velikost písmen."
+    },
+    {
+      "id" : "case-sensitive",
+      "source" : "Case Sensitive",
+      "target" : "rozlišující velikost písmen"
+    },
+    {
+      "id" : "case-sensitive@definition",
+      "source" : "The code is an alternative to be used when a case sensitive code is required (when the primary codes are case insensitive).",
+      "target" : "Kód se použije v případech, kdy je požadován kód rozlišující velikost písmen, na rozdíl od kódů nerozlišujících velikost písmen."
+    },
+    {
+      "id" : "expression",
+      "source" : "Expression",
+      "target" : "výraz"
+    },
+    {
+      "id" : "expression@definition",
+      "source" : "The code is an alternative for the primary code that is built using the expression grammar defined by the code system.",
+      "target" : "Kód se použije v případech kdy je kód vytvořen pomocí gramatiky výrazů definované daným kódovým systémem."
+    }]
+  }]
+}

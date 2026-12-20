@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-consent-state-codes",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "Pending",
+      "target" : "v přípravě"
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "The consent is in development or awaiting use but is not yet intended to be acted upon.",
+      "target" : "Souhlas se připravuje nebo čeká na použití, ale dosud není určen k tomu, aby se podle něj postupovalo."
+    },
+    {
+      "id" : "proposed",
+      "source" : "Proposed",
+      "target" : "navržený"
+    },
+    {
+      "id" : "proposed@definition",
+      "source" : "The consent has been proposed but not yet agreed to by all parties. The negotiation stage.",
+      "target" : "Souhlas byl navržen, ale dosud jej neodsouhlasily všechny strany. Probíhá fáze vyjednávání."
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : "aktivní"
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The consent is to be followed and enforced.",
+      "target" : "Podle souhlasu se má postupovat a dodržování jeho podmínek má být zajištěno."
+    },
+    {
+      "id" : "rejected",
+      "source" : "Rejected",
+      "target" : "odmítnutý"
+    },
+    {
+      "id" : "rejected@definition",
+      "source" : "The consent has been rejected by one or more of the parties.",
+      "target" : "Souhlas byl odmítnut jednou nebo více stranami."
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : "neaktivní"
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The consent is terminated or replaced.",
+      "target" : "Platnost souhlasu byla ukončena nebo byl souhlas nahrazen."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The consent was created wrongly (e.g. wrong patient) and should be ignored.",
+      "target" : "Záznam souhlasu byl vytvořen chybně, například pro nesprávného pacienta, a nemá být brán v úvahu."
+    }]
+  }]
+}

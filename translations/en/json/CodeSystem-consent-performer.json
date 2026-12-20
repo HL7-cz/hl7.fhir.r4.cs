@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-consent-performer",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "consenter",
+      "source" : "Consenter",
+      "target" : "subjekt udělující souhlas"
+    },
+    {
+      "id" : "consenter@definition",
+      "source" : "An entity or an entity's delegatee who is the grantee in an agreement such as a consent for services, advanced directive, or a privacy consent directive in accordance with jurisdictional, organizational, or patient policy.",
+      "target" : "Subjekt nebo jím pověřený zástupce, který je příjemcem práv v rámci dohody, například souhlasu s poskytnutím služeb, dříve vysloveného přání nebo prohlášení o souhlasu s nakládáním s informacemi, v souladu s pravidly příslušné jurisdikce, organizace nebo pacienta."
+    },
+    {
+      "id" : "grantee",
+      "source" : "Grantee",
+      "target" : "příjemce oprávnění"
+    },
+    {
+      "id" : "grantee@definition",
+      "source" : "An entity which accepts certain rights or authority from a grantor.",
+      "target" : "Subjekt, který od udělovatele oprávnění přijímá určitá práva nebo oprávnění."
+    },
+    {
+      "id" : "grantor",
+      "source" : "Grantor",
+      "target" : "udělovatel oprávnění"
+    },
+    {
+      "id" : "grantor@definition",
+      "source" : "An entity which agrees to confer certain rights or authority to a grantee.",
+      "target" : "Subjekt, který souhlasí s udělením určitých práv nebo oprávnění jejich příjemci."
+    },
+    {
+      "id" : "delegatee",
+      "source" : "Delegatee",
+      "target" : "pověřený subjekt"
+    },
+    {
+      "id" : "delegatee@definition",
+      "source" : "A party to whom some right or authority is granted by a delegator.",
+      "target" : "Strana, které pověřující subjekt uděluje určité právo nebo oprávnění."
+    },
+    {
+      "id" : "delegator",
+      "source" : "Delegator",
+      "target" : "pověřující subjekt"
+    },
+    {
+      "id" : "delegator@definition",
+      "source" : "A party that grants all or some portion its right or authority to another party.",
+      "target" : "Strana, která jiné straně uděluje všechna svá práva nebo oprávnění či jejich část."
+    }]
+  }]
+}

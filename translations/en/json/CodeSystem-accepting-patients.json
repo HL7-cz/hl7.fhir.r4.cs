@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-accepting-patients",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "nopt",
+      "source" : "Not Accepting",
+      "target" : "nepřijímá pacienty"
+    },
+    {
+      "id" : "nopt@definition",
+      "source" : "Not accepting patients",
+      "target" : "Nepřijímá pacienty."
+    },
+    {
+      "id" : "newpt",
+      "source" : "Accepting new and existing patients",
+      "target" : "přijímá nové i stávající pacienty"
+    },
+    {
+      "id" : "newpt@definition",
+      "source" : "Accepting new and existing patients",
+      "target" : "Přijímá nové i stávající pacienty."
+    },
+    {
+      "id" : "existptonly",
+      "source" : "Accepting existing patients only",
+      "target" : "přijímá pouze stávající pacienty"
+    },
+    {
+      "id" : "existptonly@definition",
+      "source" : "Accepting existing patients only",
+      "target" : "Přijímá pouze stávající pacienty."
+    },
+    {
+      "id" : "existptfam",
+      "source" : "Accepting existing patients and their families only",
+      "target" : "přijímá pouze stávající pacienty a jejich rodinné příslušníky"
+    },
+    {
+      "id" : "existptfam@definition",
+      "source" : "Accepting existing patients and members of their families only",
+      "target" : "Přijímá pouze stávající pacienty a jejich rodinné příslušníky."
+    }]
+  }]
+}

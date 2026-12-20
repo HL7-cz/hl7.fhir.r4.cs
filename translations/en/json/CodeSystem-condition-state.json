@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-condition-state",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "active",
+      "source" : "Active",
+      "target" : "aktivní"
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The condition is active.",
+      "target" : "Zdravotní problém je aktivní."
+    },
+    {
+      "id" : "inactive",
+      "source" : "Inactive",
+      "target" : "neaktivní"
+    },
+    {
+      "id" : "inactive@definition",
+      "source" : "The condition is inactive, but not resolved.",
+      "target" : "Zdravotní problém je neaktivní, ale dosud není vyřešen."
+    },
+    {
+      "id" : "resolved",
+      "source" : "Resolved",
+      "target" : "vyřešený"
+    },
+    {
+      "id" : "resolved@definition",
+      "source" : "The condition is resolved.",
+      "target" : "Zdravotní problém je vyřešen."
+    }]
+  }]
+}

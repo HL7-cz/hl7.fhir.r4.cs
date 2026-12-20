@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-payment-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "payment",
+      "source" : "Payment",
+      "target" : "platba"
+    },
+    {
+      "id" : "payment@definition",
+      "source" : "The amount is partial or complete settlement of the amounts due.",
+      "target" : "Částka představuje částečné nebo úplné vyrovnání splatných závazků."
+    },
+    {
+      "id" : "adjustment",
+      "source" : "Adjustment",
+      "target" : "úprava"
+    },
+    {
+      "id" : "adjustment@definition",
+      "source" : "The amount is an adjustment regarding claims already paid.",
+      "target" : "Částka představuje úpravu již uhrazených nároků na úhradu."
+    },
+    {
+      "id" : "advance",
+      "source" : "Advance",
+      "target" : "záloha"
+    },
+    {
+      "id" : "advance@definition",
+      "source" : "The amount is an advance against future claims.",
+      "target" : "Částka představuje zálohu na budoucí nároky na úhradu."
+    }]
+  }]
+}

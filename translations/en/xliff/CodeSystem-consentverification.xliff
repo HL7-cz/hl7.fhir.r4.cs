@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-consentverification" original="Resource CodeSystem-consentverification" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consentverification" resname="family">
+        <source>FamilyVerified</source>
+        <target>ověřeno rodinou nebo osobou se vztahem k pacientovi</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consentverification" resname="family@definition">
+        <source>Verification by Family/RelatedPerson</source>
+        <target>Ověření rodinou nebo osobou se vztahem k pacientovi.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consentverification" resname="validation">
+        <source>Validation</source>
+        <target>opakované ověření</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consentverification" resname="validation@definition">
+        <source>Periodic Re-validation of Grantee decision</source>
+        <target>Pravidelné opakované ověřování rozhodnutí příjemce oprávnění.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

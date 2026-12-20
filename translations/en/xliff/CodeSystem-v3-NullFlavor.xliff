@@ -1,0 +1,161 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-v3-NullFlavor" original="Resource CodeSystem-v3-NullFlavor" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NI">
+        <source>NoInformation</source>
+        <target>žádné informace</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NI@definition">
+        <source>**Description:**The value is exceptional (missing, omitted, incomplete, improper). No information as to the reason for being an exceptional value is provided. This is the most general exceptional value. It is also the default exceptional value.</source>
+        <target>**Popis:** Hodnota je výjimečná (chybí, je vynechána, je neúplná, je nesprávná). Není uvedeno žádné vysvětlení, proč je hodnota označena jako výjimečná. Jedná se o nejobecnější a také výchozí způsob označení výjimečné hodnoty.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NP">
+        <source>not present</source>
+        <target>není uvedeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NP@definition">
+        <source>Value is not present in a message. This is only defined in messages, never in application data! All values not present in the message must be replaced by the applicable default, or no-information (NI) as the default of all defaults.</source>
+        <target>Hodnota není přítomna ve zprávě. Definuje se pouze ve zprávách, nikdy v aplikačních datech! Všechny hodnoty, které nejsou přítomny ve zprávě, musí být v aplikačních datech nahrazeny příslušnou implicitní hodnotou nebo hodnotou „bez informací“ (NI).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NAV">
+        <source>temporarily unavailable</source>
+        <target>dočasně neznámé</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NAV@definition">
+        <source>Information is not available at this time but it is expected that it will be available later.</source>
+        <target>Informace nejsou v tuto chvíli k dispozici, ale očekává se, že budou k dispozici později.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="DER">
+        <source>derived</source>
+        <target>odvozeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="DER@definition">
+        <source>**Description:**An actual value may exist, but it must be derived from the provided information (usually an EXPR generic data type extension will be used to convey the derivation expressionexpression .</source>
+        <target>**Popis:** Skutečná hodnota může existovat, ale musí být odvozena z poskytnutých informací (k vyjádření odvozeného výrazu se obvykle používá rozšíření generického datového typu EXPR).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="OTH">
+        <source>other</source>
+        <target>jinak</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="OTH@definition">
+        <source>**Description:**The actual value is not a member of the set of permitted data values in the constrained value domain of a variable. (e.g., concept not provided by required code system).
+
+**Usage Notes**: This flavor and its specializations are most commonly used with the CD datatype and its flavors. However, it may apply to \*any\* datatype where the constraints of the type are tighter than can be conveyed. For example, a PQ that is for a true measured amount whose units are not supported in UCUM, a need to convey a REAL when the type has been constrained to INT, etc.
+
+With coded datatypes, this null flavor may only be used if the vocabulary binding has a coding strength of CNE. By definition, all local codes and original text are part of the value set if the coding strength is CWE.</source>
+        <target>**Popis:** Skutečná hodnota není členem oboru hodnot proměnné. (např. pojem není obsažen v požadovaném kódovém systému). **Poznámky k použití**: Tento typ a jeho specializace se nejčastěji používají s datovým typem CD a jeho typy. Může se však vztahovat na \*jakýkoli\* datový typ, u kterého jsou omezení typu přísnější, než lze vyjádřit. U kódovaných datových typů lze tento typ null flavor použít pouze v případě, že vazba slovníku má kódovací sílu CNE. Podle definice jsou všechny místní kódy a původní text součástí sady hodnot, pokud je kódovací síla CWE.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="UNC">
+        <source>un-encoded</source>
+        <target>nekódováno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="UNC@definition">
+        <source>**Description:** The actual value has not yet been encoded within the approved value domain.
+
+**Example**: Original text or a local code has been specified but translation or encoding to the approved value set has not yet occurred due to limitations of the sending system. Original text has been captured for a PQ, but not attempt has been made to split the value and unit or to encode the unit in UCUM.
+
+**Usage Notes**: If it is known that it is not possible to encode the concept, OTH should be used instead. However, use of UNC does not necessarily guarantee the concept will be encodable, only that encoding has not been attempted.
+
+Data type properties such as original text and translations may be present when this null flavor is included.</source>
+        <target>**Popis:** Skutečná hodnota ještě nebyla zakódována pomocí schváleného oboru hodnot. **Příklad**: Byl zadán původní text nebo lokální kód, ale překlad nebo kódování do schválené sady hodnot ještě neproběhlo z důvodu omezení na straně odesílacího systému. Původní text byl zaznamenán pro PQ, ale nebyl proveden pokus o rozdělení hodnoty a jednotky nebo o zakódování jednotky v UCUM. **Poznámky k použití**: Pokud je známo, že není možné koncept zakódovat, mělo by se místo toho použít OTH. Použití UNC však nutně nezaručuje, že koncept bude zakódovatelný, pouze to, že se o kódování nepokusili. Vlastnosti datového typu, jako je původní text a překlady, mohou být přítomny, pokud je použita tato varianta.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="INV">
+        <source>invalid</source>
+        <target>neplatné</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="INV@definition">
+        <source>**Description:**The value as represented in the instance is not a member of the set of permitted data values in the constrained value domain of a variable.</source>
+        <target>**Popis:** Hodnota reprezentovaná v instanci není součástí stanoveného oboru hodnot proměnné.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="MSK">
+        <source>masked</source>
+        <target>zatajeno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="MSK@definition">
+        <source>There is information on this item available but it has not been provided by the sender due to security, privacy or other reasons. There may be an alternate mechanism for gaining access to this information.
+
+Note: using this null flavor does provide information that may be a breach of confidentiality, even though no detail data is provided. Its primary purpose is for those circumstances where it is necessary to inform the receiver that the information does exist without providing any detail.</source>
+        <target>K této položce jsou k dispozici informace, ale odesílatel je z bezpečnostních, soukromých nebo jiných důvodů neposkytl. K získání přístupu k těmto informacím může existovat alternativní mechanismus. Poznámka: použití této varianty null flavor sice neposkytuje žádné podrobné údaje, ale přesto může dojít k porušení důvěrnosti informací. Její primární účel spočívá v situacích, kdy je nutné informovat příjemce o existenci informací, aniž by byl poskytnut jejich obsah.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NA">
+        <source>not applicable</source>
+        <target>neuplatní se</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NA@definition">
+        <source>Known to have no proper value (e.g., last menstrual period for a male).</source>
+        <target>Je známo, že nemá žádnou odpovídající hodnotu (např. poslední menstruace u muže).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="UNK">
+        <source>unknown</source>
+        <target>není známo</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="UNK@definition">
+        <source>**Description:**A proper value is applicable, but not known.
+
+**Usage Notes**: This means the actual value is not known. If the only thing that is unknown is how to properly express the value in the necessary constraints (value set, datatype, etc.), then the OTH or UNC flavor should be used. No properties should be included for a datatype with this property unless:
+
+1.  Those properties themselves directly translate to a semantic of &quot;unknown&quot;. (E.g. a local code sent as a translation that conveys 'unknown')
+2.  Those properties further qualify the nature of what is unknown. (E.g. specifying a use code of &quot;H&quot; and a URL prefix of &quot;tel:&quot; to convey that it is the home phone number that is unknown.)</source>
+        <target>**Popis:** Správná hodnota by měla být použita, ale není známa. **Poznámky k použití**: To znamená, že skutečná hodnota není známa. Pokud jedinou neznámou věcí je, jak správně vyjádřit požadovanou hodnotu v rámci daných omezení (sada hodnot, datový typ atd.), pak by se měla použít varianta OTH nebo UNC. Pro datový typ s touto vlastností by neměly být uvedeny žádné jiné vlastnosti, ledaže: 1. Tyto vlastnosti samy o sobě přímo odpovídají sémantice „neznámé“. (Např. lokální kód odeslaný jako překlad, který vyjadřuje „neznámé“). 2. Tyto vlastnosti dále upřesňují povahu toho, co je neznámé. (Např. zadání kódu použití „H“ a předpony URL „tel:“, aby bylo zřejmé, že se jedná o neznámé číslo domácího telefonu.)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NINF">
+        <source>negative infinity</source>
+        <target>záporná nekonečnost</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NINF@definition">
+        <source>Negative infinity of numbers.</source>
+        <target>Záporná nekonečnost čísel.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="PINF">
+        <source>positive infinity</source>
+        <target>kladná nekonečnost</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="PINF@definition">
+        <source>Positive infinity of numbers.</source>
+        <target>Kladná nekonečnost čísel.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="ASKU">
+        <source>asked but unknown</source>
+        <target>dotázáno, ale neznámé</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="ASKU@definition">
+        <source>Information was sought but not found (e.g., patient was asked but didn't know)</source>
+        <target>Informace byla zjišťována, ale nebyla získána (např. pacient byl dotázán, ale nevěděl).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NASK">
+        <source>not asked</source>
+        <target>nezjišťováno</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NASK@definition">
+        <source>This information has not been sought (e.g., patient was not asked)</source>
+        <target>Tato informace nebyla zjišťována (např. pacient nebyl dotazován).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NAVU">
+        <source>Not available</source>
+        <target>neznámé</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="NAVU@definition">
+        <source>Information is not available at this time (with no expectation regarding whether it will or will not be available in the future).</source>
+        <target>Informace nejsou v současné době k dispozici (bez očekávání, zda budou nebo nebudou k dispozici v budoucnu).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="QS">
+        <source>Sufficient Quantity</source>
+        <target>dostatečné množství</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="QS@definition">
+        <source>**Description:**The specific quantity is not known, but is known to be non-zero and is not specified because it makes up the bulk of the material. e.g. 'Add 10mg of ingredient X, 50mg of ingredient Y, and sufficient quantity of water to 100mL.' The null flavor would be used to express the quantity of water.</source>
+        <target>**Popis:**Konkrétní množství není známo, ale je známo, že není nulové a není specifikováno, protože tvoří většinu materiálu. Např. „Přidejte 10 mg složky X, 50 mg složky Y a dostatečné množství vody na 100 ml.“ K vyjádření množství vody by se použila taro hodnota null flavor.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="TRC">
+        <source>trace</source>
+        <target>stopa</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-v3-NullFlavor" resname="TRC@definition">
+        <source>The content is greater than zero, but too small to be quantified.</source>
+        <target>Obsah je větší než nula, ale příliš malý na to, aby mohl být kvantifikován.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

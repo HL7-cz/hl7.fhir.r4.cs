@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-condition-ver-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "unconfirmed",
+      "source" : "Unconfirmed",
+      "target" : "nepotvrzený"
+    },
+    {
+      "id" : "unconfirmed@definition",
+      "source" : "There is not sufficient diagnostic and/or clinical evidence to treat this as a confirmed condition.",
+      "target" : "Neexistuje dostatek diagnostických nebo klinických důkazů pro potvrzení zdravotního problému."
+    },
+    {
+      "id" : "provisional",
+      "source" : "Provisional",
+      "target" : "pracovní diagnóza"
+    },
+    {
+      "id" : "provisional@definition",
+      "source" : "This is a tentative diagnosis - still a candidate that is under consideration.",
+      "target" : "Jde o pracovní diagnózu, která je dosud zvažována."
+    },
+    {
+      "id" : "differential",
+      "source" : "Differential",
+      "target" : "diferenciální diagnóza"
+    },
+    {
+      "id" : "differential@definition",
+      "source" : "One of a set of potential (and typically mutually exclusive) diagnoses asserted to further guide the diagnostic process and preliminary treatment.",
+      "target" : "Jedna ze souboru možných, obvykle vzájemně se vylučujících diagnóz, uvedená pro další vedení diagnostického postupu a předběžné léčby."
+    },
+    {
+      "id" : "confirmed",
+      "source" : "Confirmed",
+      "target" : "potvrzený"
+    },
+    {
+      "id" : "confirmed@definition",
+      "source" : "There is sufficient diagnostic and/or clinical evidence to treat this as a confirmed condition.",
+      "target" : "Existuje dostatek diagnostických nebo klinických důkazů pro potvrzení zdravotního problému."
+    },
+    {
+      "id" : "refuted",
+      "source" : "Refuted",
+      "target" : "vyloučený"
+    },
+    {
+      "id" : "refuted@definition",
+      "source" : "This condition has been ruled out by diagnostic and clinical evidence.",
+      "target" : "Zdravotní problém byl vyloučen na základě diagnostických a klinických důkazů."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The statement was entered in error and is not valid.",
+      "target" : "Tvrzení bylo zadáno chybně a není platné."
+    }]
+  }]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-address-type" original="Resource CodeSystem-address-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-address-type" resname="postal">
+        <source>Postal</source>
+        <target>poštovní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="postal@definition">
+        <source>Mailing addresses - PO Boxes and care-of addresses.</source>
+        <target>Adresa pro doručování pošty – poštovní přihrádka nebo adresa pro doručování prostřednictvím jiné osoby (c/o).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="physical">
+        <source>Physical</source>
+        <target>fyzická</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="physical@definition">
+        <source>A physical address that can be visited.</source>
+        <target>Fyzická adresa místa, které lze osobně navštívit.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="both">
+        <source>Postal &amp; Physical</source>
+        <target>poštovní i fyzická</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-address-type" resname="both@definition">
+        <source>An address that is both physical and postal.</source>
+        <target>Adresa, která slouží současně jako fyzická i poštovní adresa.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

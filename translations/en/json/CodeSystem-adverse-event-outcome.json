@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-adverse-event-outcome",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "resolved",
+      "source" : "Resolved",
+      "target" : "odezněl"
+    },
+    {
+      "id" : "recovering",
+      "source" : "Recovering",
+      "target" : "ustupuje"
+    },
+    {
+      "id" : "ongoing",
+      "source" : "Ongoing",
+      "target" : "přetrvává"
+    },
+    {
+      "id" : "resolvedWithSequelae",
+      "source" : "Resolved with Sequelae",
+      "target" : "odezněl s následky"
+    },
+    {
+      "id" : "fatal",
+      "source" : "Fatal",
+      "target" : "úmrtí"
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : "neznámý"
+    }]
+  }]
+}

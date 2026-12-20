@@ -1,0 +1,32 @@
+{
+  "id" : "CodeSystem-practitioner-specialty",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "cardio",
+      "source" : "Cardiologist",
+      "target" : "kardiolog"
+    },
+    {
+      "id" : "dent",
+      "source" : "Dentist",
+      "target" : "zubní lékař"
+    },
+    {
+      "id" : "dietary",
+      "source" : "Dietary consultant",
+      "target" : "nutriční poradce"
+    },
+    {
+      "id" : "midw",
+      "source" : "Midwife",
+      "target" : "porodní asistentka"
+    },
+    {
+      "id" : "sysarch",
+      "source" : "Systems architect",
+      "target" : "systémový architekt"
+    }]
+  }]
+}

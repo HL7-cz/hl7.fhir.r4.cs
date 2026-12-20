@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-permitted-data-type" original="Resource CodeSystem-permitted-data-type" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Quantity">
+        <source>Quantity</source>
+        <target>Quantity</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Quantity@definition">
+        <source>A measured amount.</source>
+        <target>Naměřená veličina.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="CodeableConcept">
+        <source>CodeableConcept</source>
+        <target>CodeableConcept</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="CodeableConcept@definition">
+        <source>A coded concept from a reference terminology and/or text.</source>
+        <target>Kódovaný pojem z referenční terminologie nebo textové vyjádření.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="string">
+        <source>string</source>
+        <target>string</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="string@definition">
+        <source>A sequence of Unicode characters.</source>
+        <target>Posloupnost znaků Unicode.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="boolean">
+        <source>boolean</source>
+        <target>boolean</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="boolean@definition">
+        <source>true or false.</source>
+        <target>Hodnota true nebo false.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="integer">
+        <source>integer</source>
+        <target>integer</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="integer@definition">
+        <source>A signed integer.</source>
+        <target>Celé číslo se znaménkem.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Range">
+        <source>Range</source>
+        <target>Range</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Range@definition">
+        <source>A set of values bounded by low and high.</source>
+        <target>Množina hodnot ohraničená dolní a horní mezí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Ratio">
+        <source>Ratio</source>
+        <target>Ratio</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Ratio@definition">
+        <source>A ratio of two Quantity values - a numerator and a denominator.</source>
+        <target>Poměr dvou hodnot typu Quantity: čitatele a jmenovatele.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="SampledData">
+        <source>SampledData</source>
+        <target>SampledData</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="SampledData@definition">
+        <source>A series of measurements taken by a device.</source>
+        <target>Řada měření provedených přístrojem.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="time">
+        <source>time</source>
+        <target>time</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="time@definition">
+        <source>A time during the day, in the format hh:mm:ss.</source>
+        <target>Čas v průběhu dne ve formátu hh:mm:ss.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="dateTime">
+        <source>dateTime</source>
+        <target>dateTime</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="dateTime@definition">
+        <source>A date, date-time or partial date (e.g. just year or year + month) as used in human communication.</source>
+        <target>Datum, datum s časem nebo neúplné datum (například pouze rok nebo rok a měsíc), jak se používá při komunikaci mezi lidmi.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Period">
+        <source>Period</source>
+        <target>Period</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-permitted-data-type" resname="Period@definition">
+        <source>A time range defined by start and end date/time.</source>
+        <target>Časové období vymezené počátečním a koncovým datem a časem.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-provenance-entity-role",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "derivation",
+      "source" : "Derivation",
+      "target" : "odvození"
+    },
+    {
+      "id" : "derivation@definition",
+      "source" : "A transformation of an entity into another, an update of an entity resulting in a new one, or the construction of a new entity based on a pre-existing entity.",
+      "target" : "Přeměna entity na jinou entitu, její aktualizace na novou verzi nebo vytvoření nové entity na základě již existující entity."
+    },
+    {
+      "id" : "revision",
+      "source" : "Revision",
+      "target" : "revize"
+    },
+    {
+      "id" : "revision@definition",
+      "source" : "A derivation for which the resulting entity is a revised version of some original.",
+      "target" : "Odvození, při němž výsledná entita představuje revidovanou verzi určitého originálu."
+    },
+    {
+      "id" : "quotation",
+      "source" : "Quotation",
+      "target" : "citace"
+    },
+    {
+      "id" : "quotation@definition",
+      "source" : "The repeat of (some or all of) an entity, such as text or image, by someone who might or might not be its original author.",
+      "target" : "Převzetí části nebo celku entity, například textu nebo obrázku, osobou, která může, ale nemusí být jejím původním autorem."
+    },
+    {
+      "id" : "source",
+      "source" : "Source",
+      "target" : "primární zdroj"
+    },
+    {
+      "id" : "source@definition",
+      "source" : "A primary source for a topic refers to something produced by some agent with direct experience and knowledge about the topic, at the time of the topic's study, without benefit from hindsight.",
+      "target" : "Primární zdroj k určitému tématu je něco vytvořeného osobou nebo subjektem s přímou zkušeností a znalostí daného tématu v době jeho studia, bez využití zpětného pohledu."
+    },
+    {
+      "id" : "removal",
+      "source" : "Removal",
+      "target" : "odstranění"
+    },
+    {
+      "id" : "removal@definition",
+      "source" : "A derivation for which the entity is removed from accessibility usually through the use of the Delete operation.",
+      "target" : "Odvození, při němž je entita odstraněna z dostupnosti, obvykle pomocí operace Delete."
+    }]
+  }]
+}

@@ -1,3 +1,4 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/organization-type|4.0.1
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -10,119 +11,119 @@ msgstr ""
 #: prov
 msgctxt "prov"
 msgid "Healthcare Provider"
-msgstr ""
+msgstr "poskytovatel zdravotních služeb"
 
 #: prov@definition
 msgctxt "prov@definition"
 msgid "An organization that provides healthcare services."
-msgstr ""
+msgstr "Organizace poskytující zdravotní služby."
 
 #: dept
 msgctxt "dept"
 msgid "Hospital Department"
-msgstr ""
+msgstr "nemocniční oddělení"
 
 #: dept@definition
 msgctxt "dept@definition"
 msgid "A department or ward within a hospital (Generally is not applicable to top level organizations)"
-msgstr ""
+msgstr "Oddělení nebo lůžková stanice v nemocnici; zpravidla se nevztahuje na organizace nejvyšší úrovně."
 
 #: team
 msgctxt "team"
 msgid "Organizational team"
-msgstr ""
+msgstr "organizační tým"
 
 #: team@definition
 msgctxt "team@definition"
 msgid "An organizational team is usually a grouping of practitioners that perform a specific function within an organization (which could be a top level organization, or a department)."
-msgstr ""
+msgstr "Organizační tým je obvykle skupina zdravotnických pracovníků vykonávající určitou funkci v rámci organizace, kterou může být organizace nejvyšší úrovně nebo oddělení."
 
 #: govt
 msgctxt "govt"
 msgid "Government"
-msgstr ""
+msgstr "orgán veřejné správy"
 
 #: govt@definition
 msgctxt "govt@definition"
 msgid "A political body, often used when including organization records for government bodies such as a Federal Government, State or Local Government."
-msgstr ""
+msgstr "Orgán veřejné moci, například federální, státní nebo místní vláda či správa."
 
 #: ins
 msgctxt "ins"
 msgid "Insurance Company"
-msgstr ""
+msgstr "pojišťovna"
 
 #: ins@definition
 msgctxt "ins@definition"
 msgid "A company that provides insurance to its subscribers that may include healthcare related policies."
-msgstr ""
+msgstr "Společnost poskytující pojištění svým pojištěncům; může zahrnovat i pojištění zdravotní péče."
 
 #: pay
 msgctxt "pay"
 msgid "Payer"
-msgstr ""
+msgstr "plátce"
 
 #: pay@definition
 msgctxt "pay@definition"
 msgid "A company, charity, or governmental organization, which processes claims and/or issues payments to providers on behalf of patients or groups of patients."
-msgstr ""
+msgstr "Společnost, charitativní nebo veřejná organizace, která zpracovává nároky na úhradu nebo provádí platby poskytovatelům za pacienty či skupiny pacientů."
 
 #: edu
 msgctxt "edu"
 msgid "Educational Institute"
-msgstr ""
+msgstr "vzdělávací instituce"
 
 #: edu@definition
 msgctxt "edu@definition"
 msgid "An educational institution that provides education or research facilities."
-msgstr ""
+msgstr "Vzdělávací instituce poskytující vzdělávání nebo zázemí pro výzkum."
 
 #: reli
 msgctxt "reli"
 msgid "Religious Institution"
-msgstr ""
+msgstr "náboženská instituce"
 
 #: reli@definition
 msgctxt "reli@definition"
 msgid "An organization that is identified as a part of a religious institution."
-msgstr ""
+msgstr "Organizace, která je součástí náboženské instituce."
 
 #: crs
 msgctxt "crs"
 msgid "Clinical Research Sponsor"
-msgstr ""
+msgstr "zadavatel klinického výzkumu"
 
 #: crs@definition
 msgctxt "crs@definition"
 msgid "An organization that is identified as a Pharmaceutical/Clinical Research Sponsor."
-msgstr ""
+msgstr "Organizace působící jako zadavatel farmaceutického nebo klinického výzkumu."
 
 #: cg
 msgctxt "cg"
 msgid "Community Group"
-msgstr ""
+msgstr "komunitní skupina"
 
 #: cg@definition
 msgctxt "cg@definition"
 msgid "An un-incorporated community group."
-msgstr ""
+msgstr "Komunitní skupina bez samostatné právní subjektivity."
 
 #: bus
 msgctxt "bus"
 msgid "Non-Healthcare Business or Corporation"
-msgstr ""
+msgstr "nezdravotnický podnik nebo společnost"
 
 #: bus@definition
 msgctxt "bus@definition"
 msgid "An organization that is a registered business or corporation but not identified by other types."
-msgstr ""
+msgstr "Organizace registrovaná jako podnik nebo obchodní společnost, která nespadá do jiného uvedeného typu."
 
 #: other
 msgctxt "other"
 msgid "Other"
-msgstr ""
+msgstr "jiná"
 
 #: other@definition
 msgctxt "other@definition"
 msgid "Other type of organization not already specified."
-msgstr ""
+msgstr "Jiný, dosud neuvedený typ organizace."

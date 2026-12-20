@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-v3-EncounterSpecialCourtesy",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "EXT",
+      "source" : "extended courtesy",
+      "target" : "nadstandardní ohledy"
+    },
+    {
+      "id" : "EXT@definition",
+      "source" : "extended courtesy",
+      "target" : ""
+    },
+    {
+      "id" : "NRM",
+      "source" : "normal courtesy",
+      "target" : "standardní ohledy"
+    },
+    {
+      "id" : "NRM@definition",
+      "source" : "normal courtesy",
+      "target" : ""
+    },
+    {
+      "id" : "PRF",
+      "source" : "professional courtesy",
+      "target" : "profesní ohledy"
+    },
+    {
+      "id" : "PRF@definition",
+      "source" : "professional courtesy",
+      "target" : ""
+    },
+    {
+      "id" : "STF",
+      "source" : "staff",
+      "target" : "zaměstnanec"
+    },
+    {
+      "id" : "STF@definition",
+      "source" : "Courtesies extended to the staff of the entity providing service.",
+      "target" : "Zvláštní ohledy poskytované zaměstnancům organizace, která poskytuje službu."
+    },
+    {
+      "id" : "VIP",
+      "source" : "very important person",
+      "target" : "významná osoba"
+    },
+    {
+      "id" : "VIP@definition",
+      "source" : "very important person",
+      "target" : ""
+    }]
+  }]
+}

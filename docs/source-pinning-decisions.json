@@ -1,0 +1,551 @@
+{
+  "reviewedOn": "2026-12-13",
+  "method": "Source identity and exact English PO entry comparison against cached R4 core; existing Czech translations unchanged. This is source selection, not a linguistic review.",
+  "scope": "R4 core and THO; IPS and DICOM excluded",
+  "initialPass": {
+    "untranslated-skipped": 1137,
+    "pinned": 44,
+    "review-required": 28,
+    "already-pinned": 2
+  },
+  "decisions": [
+    {
+      "file": "CodeSystem-action-cardinality-behavior.po",
+      "canonical": "http://hl7.org/fhir/action-cardinality-behavior",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-cardinality-behavior",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-cardinality-behavior.po",
+          "sha256": "6f0e1180f9d106ec93d414567b41deb030705b39e408008814e0076e039899b8",
+          "entriesVerified": 4
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-condition-kind.po",
+      "canonical": "http://hl7.org/fhir/action-condition-kind",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-condition-kind",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-condition-kind.po",
+          "sha256": "bf6dd60f07ec664e4787f4a465af0061dfdf98bc1b55f4a40dc0cc69e677a8ff",
+          "entriesVerified": 6
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-grouping-behavior.po",
+      "canonical": "http://hl7.org/fhir/action-grouping-behavior",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-grouping-behavior",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-grouping-behavior.po",
+          "sha256": "a3ae8704f205e725b4c6551c48f7d7c2e4d54cb3527c037861d6669a9d1f815f",
+          "entriesVerified": 6
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-participant-type.po",
+      "canonical": "http://hl7.org/fhir/action-participant-type",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-participant-type",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-participant-type.po",
+          "sha256": "996b589e57575bd5a2e3334a2b0b80e2693564ab8648848e5695c55a971a7bd5",
+          "entriesVerified": 8
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-precheck-behavior.po",
+      "canonical": "http://hl7.org/fhir/action-precheck-behavior",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-precheck-behavior",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-precheck-behavior.po",
+          "sha256": "5d48c38a353deb93a0aa64ed8eb7c0a980a194e370648ce3533ccf8bbce6e783",
+          "entriesVerified": 4
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-relationship-type.po",
+      "canonical": "http://hl7.org/fhir/action-relationship-type",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-relationship-type",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-relationship-type.po",
+          "sha256": "95017fdadeaae734ddfe176bdc3ef46b655a693f80372b331ce16e3f1ed20add",
+          "entriesVerified": 18
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-required-behavior.po",
+      "canonical": "http://hl7.org/fhir/action-required-behavior",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-required-behavior",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-required-behavior.po",
+          "sha256": "c1406b209c8390a9e20563842a9d54e6e2c5f066bfa6ab7deb740c1b188263ad",
+          "entriesVerified": 6
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-selection-behavior.po",
+      "canonical": "http://hl7.org/fhir/action-selection-behavior",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-selection-behavior",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-selection-behavior.po",
+          "sha256": "89446a87424388b53ec69bd14fce84e447631b8389eab07b59624bc137e52e9a",
+          "entriesVerified": 12
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-action-type.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/action-type",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "action-type",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-action-type.po",
+          "sha256": "617f6cc10d6868b7d1c95f7d7fb001e2f8f2fd82e270578ccefca665471d64c4",
+          "entriesVerified": 8
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-adverse-event-category.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/adverse-event-category",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "adverse-event-category",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-adverse-event-category.po",
+          "sha256": "fd434be69ad3141fa1c3894d536dd22fd765e3bcf6cead28cab0f23d7cb2f039",
+          "entriesVerified": 28
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-adverse-event-category.po",
+          "sha256": "fd434be69ad3141fa1c3894d536dd22fd765e3bcf6cead28cab0f23d7cb2f039",
+          "entriesVerified": 28
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-adverse-event-causality-assess.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/adverse-event-causality-assess",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "adverse-event-causality-assess",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-adverse-event-causality-assess.po",
+          "sha256": "6383b4cfe01ccbefcd14e199d76c55faa9307a108246644ad5b1cffa0f9a7bfd",
+          "entriesVerified": 12
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-adverse-event-causality-assess.po",
+          "sha256": "6383b4cfe01ccbefcd14e199d76c55faa9307a108246644ad5b1cffa0f9a7bfd",
+          "entriesVerified": 12
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-adverse-event-causality-method.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/adverse-event-causality-method",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "adverse-event-causality-method",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-adverse-event-causality-method.po",
+          "sha256": "25b586a40dda89381340dcb903ce440b254be339048ba601005af89916f721a2",
+          "entriesVerified": 3
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-adverse-event-causality-method.po",
+          "sha256": "25b586a40dda89381340dcb903ce440b254be339048ba601005af89916f721a2",
+          "entriesVerified": 3
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-adverse-event-seriousness.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/adverse-event-seriousness",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "adverse-event-seriousness",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-adverse-event-seriousness.po",
+          "sha256": "185bf1313d75fed5539b33d58e5330ca4d161c6ca5e5022d465dfdd0a270bd12",
+          "entriesVerified": 16
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-adverse-event-seriousness.po",
+          "sha256": "185bf1313d75fed5539b33d58e5330ca4d161c6ca5e5022d465dfdd0a270bd12",
+          "entriesVerified": 16
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-allergyintolerance-verification.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "allergyintolerance-verification",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-allergyintolerance-verification.po",
+          "sha256": "d4828a210062cb7b84f56e0317c16663401e0ee5d15ecdedc550ba956a109397",
+          "entriesVerified": 8
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-allergyintolerance-verification.po",
+          "sha256": "d4828a210062cb7b84f56e0317c16663401e0ee5d15ecdedc550ba956a109397",
+          "entriesVerified": 8
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-condition-clinical.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "condition-clinical",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-condition-clinical.po",
+          "sha256": "dcf0bd3748becf23a9167d1841b284a49478b248d55df7fd908be23323bf4791",
+          "entriesVerified": 12
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-condition-clinical.po",
+          "sha256": "dcf0bd3748becf23a9167d1841b284a49478b248d55df7fd908be23323bf4791",
+          "entriesVerified": 12
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-condition-ver-status.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "condition-ver-status",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-condition-ver-status.po",
+          "sha256": "c4b406f40ef15d70608520ce769f6727acd713039f9c3fdac8dbae00d8674057",
+          "entriesVerified": 12
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-condition-ver-status.po",
+          "sha256": "c4b406f40ef15d70608520ce769f6727acd713039f9c3fdac8dbae00d8674057",
+          "entriesVerified": 12
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-consent-action.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/consentaction",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "consent-action",
+      "previousReason": "Selected source ID 'consentaction' differs from input ID 'consent-action'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-consent-action.po",
+          "sha256": "d6dd781085519b31a46b0d2a0afbc8b8716b152bac3fcaf70f19b5c073ec9206",
+          "entriesVerified": 10
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-consent-action.po",
+          "sha256": "d6dd781085519b31a46b0d2a0afbc8b8716b152bac3fcaf70f19b5c073ec9206",
+          "entriesVerified": 10
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-consent-category.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/consentcategorycodes",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "consent-category",
+      "previousReason": "Selected source ID 'consentcategorycodes' differs from input ID 'consent-category'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-consent-category.po",
+          "sha256": "928d40f9774a0097ad13cd31db3857e9cdadaa33e33ac3f0672bd538aeab1d7f",
+          "entriesVerified": 18
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-consent-category.po",
+          "sha256": "928d40f9774a0097ad13cd31db3857e9cdadaa33e33ac3f0672bd538aeab1d7f",
+          "entriesVerified": 18
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-consent-policy.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/consentpolicycodes",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "consent-policy",
+      "previousReason": "Selected source ID 'consentpolicycodes' differs from input ID 'consent-policy'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-consent-policy.po",
+          "sha256": "0fc101d7fe5f11a7023b030857fdaa501ad9c18769a4f557625589ad4e131879",
+          "entriesVerified": 52
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-consent-policy.po",
+          "sha256": "0fc101d7fe5f11a7023b030857fdaa501ad9c18769a4f557625589ad4e131879",
+          "entriesVerified": 52
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-consent-scope.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/consentscope",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "consent-scope",
+      "previousReason": "Selected source ID 'consentscope' differs from input ID 'consent-scope'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-consent-scope.po",
+          "sha256": "b662dfc57116888eac2c04c70c7291bf1f84ea9dc17039689f1b46b0ffbe3b81",
+          "entriesVerified": 8
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-consent-scope.po",
+          "sha256": "b662dfc57116888eac2c04c70c7291bf1f84ea9dc17039689f1b46b0ffbe3b81",
+          "entriesVerified": 8
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-data-absent-reason.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "data-absent-reason",
+      "previousReason": "Source system is missing from the selected matrix",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-data-absent-reason.po",
+          "sha256": "afac2eb1f629567dc86a723da23c00f762dc94f302dde26d68705620ceb9bd50",
+          "entriesVerified": 36
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-encounter-admit-source.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/admit-source",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "encounter-admit-source",
+      "previousReason": "Selected source ID 'admit-source' differs from input ID 'encounter-admit-source'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-encounter-admit-source.po",
+          "sha256": "fe1c7bed88d231e1b714e6a8fce9cc64bfade493a93dcac0bad038cdbe0d0f42",
+          "entriesVerified": 20
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-encounter-admit-source.po",
+          "sha256": "fe1c7bed88d231e1b714e6a8fce9cc64bfade493a93dcac0bad038cdbe0d0f42",
+          "entriesVerified": 20
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-encounter-diet.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/diet",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "encounter-diet",
+      "previousReason": "Selected source ID 'diet' differs from input ID 'encounter-diet'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-encounter-diet.po",
+          "sha256": "7b941078d58e1b7a5fbd5d1d73362117fddd594b4e806ed7a5cebdb1ee7bfbac",
+          "entriesVerified": 14
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-encounter-diet.po",
+          "sha256": "7b941078d58e1b7a5fbd5d1d73362117fddd594b4e806ed7a5cebdb1ee7bfbac",
+          "entriesVerified": 14
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-encounter-discharge-disposition.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/discharge-disposition",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "encounter-discharge-disposition",
+      "previousReason": "Selected source ID 'discharge-disposition' differs from input ID 'encounter-discharge-disposition'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-encounter-discharge-disposition.po",
+          "sha256": "86e4b8ab9d68fbf88a5b3e9c0651498217605f44768daae46031e6c531c684a8",
+          "entriesVerified": 22
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-encounter-discharge-disposition.po",
+          "sha256": "86e4b8ab9d68fbf88a5b3e9c0651498217605f44768daae46031e6c531c684a8",
+          "entriesVerified": 22
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-encounter-participant-type.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/participant-type",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "encounter-participant-type",
+      "previousReason": "Selected source ID 'participant-type' differs from input ID 'encounter-participant-type'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-encounter-participant-type.po",
+          "sha256": "2496b241bf03773b2fd7535e06fd8735e7966a9f7ce2db14324b4650ec705daa",
+          "entriesVerified": 4
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-encounter-participant-type.po",
+          "sha256": "2496b241bf03773b2fd7535e06fd8735e7966a9f7ce2db14324b4650ec705daa",
+          "entriesVerified": 4
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-message-reason-encounter.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/message-reasons-encounter",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "4.0.1",
+      "sourceId": "message-reason-encounter",
+      "previousReason": "Selected source ID 'message-reasons-encounter' differs from input ID 'message-reason-encounter'; review naming and canonical URLs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-message-reason-encounter.po",
+          "sha256": "677624cb70ff9ce21382d7c8840ba39bc5fc5feee3ed26018c2cf6195a8fb4a3",
+          "entriesVerified": 12
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-message-reason-encounter.po",
+          "sha256": "677624cb70ff9ce21382d7c8840ba39bc5fc5feee3ed26018c2cf6195a8fb4a3",
+          "entriesVerified": 12
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-v3-EncounterAdmissionSource.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/v3-EncounterAdmissionSource",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "2018-08-12",
+      "sourceId": "v3-EncounterAdmissionSource",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-v3-EncounterAdmissionSource.po",
+          "sha256": "aafd561a6626f6e1785231e36a634603a884a54d8ef48504b3cc9316d595f648",
+          "entriesVerified": 6
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-v3-EncounterAdmissionSource.po",
+          "sha256": "aafd561a6626f6e1785231e36a634603a884a54d8ef48504b3cc9316d595f648",
+          "entriesVerified": 6
+        }
+      ]
+    },
+    {
+      "file": "CodeSystem-v3-EncounterSpecialCourtesy.po",
+      "canonical": "http://terminology.hl7.org/CodeSystem/v3-EncounterSpecialCourtesy",
+      "package": "hl7.fhir.r4.core#4.0.1",
+      "sourceVersion": "2018-08-12",
+      "sourceId": "v3-EncounterSpecialCourtesy",
+      "previousReason": "English source text or context differs",
+      "decision": "Verified existing translation: source ID and all English PO texts exactly match the R4 core definition; preserve the translated R4 source.",
+      "inputs": [
+        {
+          "path": "translations/cs/CodeSystem-v3-EncounterSpecialCourtesy.po",
+          "sha256": "e7d6a337283af7f24fe1b1f28facfc85ba149d85a3987e86778dc5c69a610ac6",
+          "entriesVerified": 10
+        },
+        {
+          "path": "input/translations/cs/CodeSystem-v3-EncounterSpecialCourtesy.po",
+          "sha256": "e7d6a337283af7f24fe1b1f28facfc85ba149d85a3987e86778dc5c69a610ac6",
+          "entriesVerified": 10
+        }
+      ]
+    }
+  ]
+}

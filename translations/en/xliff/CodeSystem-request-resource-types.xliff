@@ -1,0 +1,128 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-request-resource-types" original="Resource CodeSystem-request-resource-types" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Appointment">
+        <source>Appointment</source>
+        <target>objednání</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Appointment@definition">
+        <source>A booking of a healthcare event among patient(s), practitioner(s), related person(s) and/or device(s) for a specific date/time. This may result in one or more Encounter(s).</source>
+        <target>Rezervace události poskytování zdravotní péče pro pacienta či pacienty, zdravotnické pracovníky, osoby se vztahem k pacientovi nebo zařízení na konkrétní datum a čas. Může vést k jedné nebo více událostem poskytování péče (Encounter).</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="AppointmentResponse">
+        <source>AppointmentResponse</source>
+        <target>odpověď na objednání</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="AppointmentResponse@definition">
+        <source>A reply to an appointment request for a patient and/or practitioner(s), such as a confirmation or rejection.</source>
+        <target>Odpověď na požadavek na objednání pacienta nebo zdravotnických pracovníků, například potvrzení či odmítnutí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="CarePlan">
+        <source>CarePlan</source>
+        <target>plán péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="CarePlan@definition">
+        <source>Healthcare plan for patient or group.</source>
+        <target>Plán zdravotní péče o pacienta nebo skupinu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Claim">
+        <source>Claim</source>
+        <target>požadavek na úhradu</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Claim@definition">
+        <source>Claim, Pre-determination or Pre-authorization.</source>
+        <target>Požadavek na úhradu, předběžné posouzení úhrady nebo předchozí schválení úhrady.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="CommunicationRequest">
+        <source>CommunicationRequest</source>
+        <target>požadavek na předání informací</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="CommunicationRequest@definition">
+        <source>A request for information to be sent to a receiver.</source>
+        <target>Požadavek na odeslání informací příjemci.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Contract">
+        <source>Contract</source>
+        <target>smlouva</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Contract@definition">
+        <source>Legal Agreement.</source>
+        <target>Právní dohoda.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="DeviceRequest">
+        <source>DeviceRequest</source>
+        <target>požadavek na zdravotnický prostředek</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="DeviceRequest@definition">
+        <source>Medical device request.</source>
+        <target>Požadavek na zdravotnický prostředek.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="EnrollmentRequest">
+        <source>EnrollmentRequest</source>
+        <target>žádost o registraci</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="EnrollmentRequest@definition">
+        <source>Enrollment request.</source>
+        <target>Žádost o registraci.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="ImmunizationRecommendation">
+        <source>ImmunizationRecommendation</source>
+        <target>doporučení očkování</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="ImmunizationRecommendation@definition">
+        <source>Guidance or advice relating to an immunization.</source>
+        <target>Pokyny nebo doporučení týkající se očkování.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="MedicationRequest">
+        <source>MedicationRequest</source>
+        <target>požadavek na medikaci</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="MedicationRequest@definition">
+        <source>Ordering of medication for patient or group.</source>
+        <target>Ordinace medikace pro pacienta nebo skupinu.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="NutritionOrder">
+        <source>NutritionOrder</source>
+        <target>ordinace výživy</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="NutritionOrder@definition">
+        <source>Diet, formula or nutritional supplement request.</source>
+        <target>Požadavek na dietu, nutriční přípravek nebo doplněk výživy.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="ServiceRequest">
+        <source>ServiceRequest</source>
+        <target>požadavek na službu</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="ServiceRequest@definition">
+        <source>A record of a request for service such as diagnostic investigations, treatments, or operations to be performed.</source>
+        <target>Záznam požadavku na provedení služby, například diagnostického vyšetření, léčby nebo operace.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="SupplyRequest">
+        <source>SupplyRequest</source>
+        <target>požadavek na dodání</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="SupplyRequest@definition">
+        <source>Request for a medication, substance or device.</source>
+        <target>Požadavek na léčivý přípravek, látku nebo zařízení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Task">
+        <source>Task</source>
+        <target>úkol</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="Task@definition">
+        <source>A task to be performed.</source>
+        <target>Úkol, který má být proveden.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="VisionPrescription">
+        <source>VisionPrescription</source>
+        <target>předpis pomůcek pro korekci zraku</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-request-resource-types" resname="VisionPrescription@definition">
+        <source>Prescription for vision correction products for a patient.</source>
+        <target>Předpis pomůcek pro korekci zraku pro pacienta.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

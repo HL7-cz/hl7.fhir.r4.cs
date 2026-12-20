@@ -1,3 +1,6 @@
+#. Imported from hl7.fhir.cz.tx-terminology#1.0.0; archive SHA-256: b49832b1fec982dec8fbb544f3cb8eb76af6f3c502a57382dad758904c39cdc3
+#. Legacy supplement: https://hl7.cz/terminology/CodeSystem/v2-0131-cz
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/v2-0131|3.0.0
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -12,9 +15,9 @@ msgctxt "BP"
 msgid "Billing contact person"
 msgstr ""
 
-#: C
-msgctxt "C"
-msgid "Emergency Contact"
+#: BP@definition
+msgctxt "BP@definition"
+msgid "Billing contact person"
 msgstr ""
 
 #: CP
@@ -22,9 +25,9 @@ msgctxt "CP"
 msgid "Contact person"
 msgstr ""
 
-#: E
-msgctxt "E"
-msgid "Employer"
+#: CP@definition
+msgctxt "CP@definition"
+msgid "Contact person"
 msgstr ""
 
 #: EP
@@ -32,24 +35,9 @@ msgctxt "EP"
 msgid "Emergency contact person"
 msgstr ""
 
-#: F
-msgctxt "F"
-msgid "Federal Agency"
-msgstr ""
-
-#: I
-msgctxt "I"
-msgid "Insurance Company"
-msgstr ""
-
-#: N
-msgctxt "N"
-msgid "Next-of-Kin"
-msgstr ""
-
-#: O
-msgctxt "O"
-msgid "Other"
+#: EP@definition
+msgctxt "EP@definition"
+msgid "Emergency contact person"
 msgstr ""
 
 #: PR
@@ -57,12 +45,87 @@ msgctxt "PR"
 msgid "Person preparing referral"
 msgstr ""
 
+#: PR@definition
+msgctxt "PR@definition"
+msgid "Person preparing referral"
+msgstr ""
+
+#: E
+msgctxt "E"
+msgid "Employer"
+msgstr "zaměstnavatel"
+
+#: E@definition
+msgctxt "E@definition"
+msgid "Employer"
+msgstr "Zaměstnavatel"
+
+#: C
+msgctxt "C"
+msgid "Emergency Contact"
+msgstr "emergentní kontakt"
+
+#: C@definition
+msgctxt "C@definition"
+msgid "Emergency Contact"
+msgstr "Emergentní kontakt"
+
+#: F
+msgctxt "F"
+msgid "Federal Agency"
+msgstr "federální orgán"
+
+#: F@definition
+msgctxt "F@definition"
+msgid "Federal Agency"
+msgstr "Federální orgán"
+
+#: I
+msgctxt "I"
+msgid "Insurance Company"
+msgstr "pojišťovna"
+
+#: I@definition
+msgctxt "I@definition"
+msgid "Insurance Company"
+msgstr "Pojišťovna"
+
+#: N
+msgctxt "N"
+msgid "Next-of-Kin"
+msgstr "příbuzný"
+
+#: N@definition
+msgctxt "N@definition"
+msgid "Next-of-Kin"
+msgstr "Příbuzný"
+
 #: S
 msgctxt "S"
 msgid "State Agency"
-msgstr ""
+msgstr "státní orgán"
+
+#: S@definition
+msgctxt "S@definition"
+msgid "State Agency"
+msgstr "Státní orgán"
+
+#: O
+msgctxt "O"
+msgid "Other"
+msgstr "ostatní"
+
+#: O@definition
+msgctxt "O@definition"
+msgid "Other"
+msgstr "Ostatní"
 
 #: U
 msgctxt "U"
 msgid "Unknown"
-msgstr ""
+msgstr "neznámý"
+
+#: U@definition
+msgctxt "U@definition"
+msgid "Unknown"
+msgstr "Neznámý"

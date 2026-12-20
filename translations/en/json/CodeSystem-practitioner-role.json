@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-practitioner-role",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "doctor",
+      "source" : "Doctor",
+      "target" : "lékař"
+    },
+    {
+      "id" : "doctor@definition",
+      "source" : "A qualified/registered medical practitioner",
+      "target" : "Odborně způsobilý nebo registrovaný lékař."
+    },
+    {
+      "id" : "nurse",
+      "source" : "Nurse",
+      "target" : "sestra"
+    },
+    {
+      "id" : "nurse@definition",
+      "source" : "A practitioner with nursing experience that may be qualified/registered",
+      "target" : "Zdravotnický pracovník se zkušenostmi v ošetřovatelství, který může mít příslušnou kvalifikaci nebo registraci."
+    },
+    {
+      "id" : "pharmacist",
+      "source" : "Pharmacist",
+      "target" : "farmaceut"
+    },
+    {
+      "id" : "pharmacist@definition",
+      "source" : "A qualified/registered/licensed pharmacist",
+      "target" : "Odborně způsobilý, registrovaný nebo oprávněný farmaceut."
+    },
+    {
+      "id" : "researcher",
+      "source" : "Researcher",
+      "target" : "výzkumný pracovník"
+    },
+    {
+      "id" : "researcher@definition",
+      "source" : "A practitioner that may perform research",
+      "target" : "Pracovník, který může provádět výzkum."
+    },
+    {
+      "id" : "teacher",
+      "source" : "Teacher/educator",
+      "target" : "učitel nebo vzdělavatel"
+    },
+    {
+      "id" : "teacher@definition",
+      "source" : "Someone who is able to provide educational services",
+      "target" : "Osoba schopná poskytovat vzdělávací služby."
+    },
+    {
+      "id" : "ict",
+      "source" : "ICT professional",
+      "target" : "odborník na informační a komunikační technologie"
+    },
+    {
+      "id" : "ict@definition",
+      "source" : "Someone who is qualified in Information and Communication Technologies",
+      "target" : "Osoba s kvalifikací v oblasti informačních a komunikačních technologií."
+    }]
+  }]
+}

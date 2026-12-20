@@ -1,0 +1,56 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-condition-ver-status" original="Resource CodeSystem-condition-ver-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="unconfirmed">
+        <source>Unconfirmed</source>
+        <target>nepotvrzený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="unconfirmed@definition">
+        <source>There is not sufficient diagnostic and/or clinical evidence to treat this as a confirmed condition.</source>
+        <target>Neexistuje dostatek diagnostických nebo klinických důkazů pro potvrzení zdravotního problému.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="provisional">
+        <source>Provisional</source>
+        <target>pracovní diagnóza</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="provisional@definition">
+        <source>This is a tentative diagnosis - still a candidate that is under consideration.</source>
+        <target>Jde o pracovní diagnózu, která je dosud zvažována.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="differential">
+        <source>Differential</source>
+        <target>diferenciální diagnóza</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="differential@definition">
+        <source>One of a set of potential (and typically mutually exclusive) diagnoses asserted to further guide the diagnostic process and preliminary treatment.</source>
+        <target>Jedna ze souboru možných, obvykle vzájemně se vylučujících diagnóz, uvedená pro další vedení diagnostického postupu a předběžné léčby.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="confirmed">
+        <source>Confirmed</source>
+        <target>potvrzený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="confirmed@definition">
+        <source>There is sufficient diagnostic and/or clinical evidence to treat this as a confirmed condition.</source>
+        <target>Existuje dostatek diagnostických nebo klinických důkazů pro potvrzení zdravotního problému.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="refuted">
+        <source>Refuted</source>
+        <target>vyloučený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="refuted@definition">
+        <source>This condition has been ruled out by diagnostic and clinical evidence.</source>
+        <target>Zdravotní problém byl vyloučen na základě diagnostických a klinických důkazů.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-ver-status" resname="entered-in-error@definition">
+        <source>The statement was entered in error and is not valid.</source>
+        <target>Tvrzení bylo zadáno chybně a není platné.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

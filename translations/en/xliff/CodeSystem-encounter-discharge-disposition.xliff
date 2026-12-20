@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-encounter-discharge-disposition" original="Resource CodeSystem-encounter-discharge-disposition" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="home">
+        <source>Home</source>
+        <target>propuštěn domů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="home@definition">
+        <source>The patient was dicharged and has indicated that they are going to return home afterwards.</source>
+        <target>Pacient byl propuštěn a uvedl, že se po propuštění vrátí k sobě domů.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="alt-home">
+        <source>Alternative home</source>
+        <target>propuštěn do jiného domácího prostředí</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="alt-home@definition">
+        <source>The patient was discharged and has indicated that they are going to return home afterwards, but not the patient's home - e.g. a family member's home.</source>
+        <target>Pacient byl propuštěn a uvedl, že se poté vrátí domů, avšak ne do svého vlastního domova – například do domu některého z příbuzných.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="other-hcf">
+        <source>Other healthcare facility</source>
+        <target>předán do jiného zdravotnického zařízení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="other-hcf@definition">
+        <source>The patient was transferred to another healthcare facility.</source>
+        <target>Pacient byl předán do jiného zdravotnického zařízení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="hosp">
+        <source>Hospice</source>
+        <target>předán do paliativní péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="hosp@definition">
+        <source>The patient has been discharged into palliative care.</source>
+        <target>Pacient byl předán do paliativní péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="long">
+        <source>Long-term care</source>
+        <target>předán do dlouhodobé péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="long@definition">
+        <source>The patient has been discharged into long-term care where is likely to be monitored through an ongoing episode-of-care.</source>
+        <target>Pacient byl předán do zařízení dlouhodobé péče, kde bude dále sledován v rámci poskytování léčebné péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="aadvice">
+        <source>Left against advice</source>
+        <target>propuštěn proti doporučení lékaře</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="aadvice@definition">
+        <source>The patient self discharged against medical advice.</source>
+        <target>Pacient ukončil hospitalizaci z vlastního rozhodnutí navzdory doporučení lékaře pokračovat v péči.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="exp">
+        <source>Expired</source>
+        <target>zemřel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="exp@definition">
+        <source>The patient has deceased during this encounter.</source>
+        <target>Pacient zemřel v průběhu této epizody poskytování zdravotní péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="psy">
+        <source>Psychiatric hospital</source>
+        <target>předán do psychiatrického zařízení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="psy@definition">
+        <source>The patient has been transferred to a psychiatric facility.</source>
+        <target>Pacient byl přeložen do zdravotnického zařízení poskytujícího psychiatrickou péči.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="rehab">
+        <source>Rehabilitation</source>
+        <target>předán do rehabilitační péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="rehab@definition">
+        <source>The patient was discharged and is to receive post acute care rehabilitation services.</source>
+        <target>Pacient byl propuštěn a bude mu poskytována následná rehabilitační péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="snf">
+        <source>Skilled nursing facility</source>
+        <target>předán do zařízení ošetřovatelské péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="snf@definition">
+        <source>The patient has been discharged to a skilled nursing facility for the patient to receive additional care.</source>
+        <target>Pacient byl předán do zařízení poskytujícího odbornou ošetřovatelskou péči, kde mu bude poskytována další potřebná péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="oth">
+        <source>Other</source>
+        <target>jiný způsob ukončení péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-encounter-discharge-disposition" resname="oth@definition">
+        <source>The discharge disposition has not otherwise defined.</source>
+        <target>Jiný blíže neurčený způsob ukončení péče.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

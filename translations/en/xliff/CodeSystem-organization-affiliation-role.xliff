@@ -1,0 +1,136 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-organization-affiliation-role" original="Resource CodeSystem-organization-affiliation-role" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="behavioral">
+        <source>Outpatient Behavioral Health Provider</source>
+        <target>ambulantní poskytovatel péče o duševní zdraví</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="behavioral@definition">
+        <source>Provider of services related to the promotion of mental health, resilience and wellbeing; the treatment of mental and substance use 9.disorders; and the support of those who experience and/or are in recovery from these conditions, along with their families and communities.</source>
+        <target>Poskytovatel služeb zaměřených na podporu duševního zdraví, odolnosti a duševní pohody, na léčbu duševních poruch a poruch způsobených užíváním návykových látek a na podporu osob s těmito obtížemi nebo zotavujících se z nich, jejich rodin a komunit.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="bt">
+        <source>Member Of</source>
+        <target>člen organizace nebo sítě</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="bt@definition">
+        <source>Has a relationship of participation with. This does NOT represent a member of an insurance plan, but other types of membership such as membership of a hospital in an HIE</source>
+        <target>Účastnický vztah k jinému subjektu. Nejde o účast v pojistném plánu, ale o jiné druhy členství, například členství nemocnice v síti pro výměnu zdravotnických informací.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="dme">
+        <source>DME/Medical Supplier</source>
+        <target>dodavatel zdravotnického materiálu a vybavení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="dme@definition">
+        <source>Supplier of health care consumables or equipments supplied to patients.</source>
+        <target>Dodavatel zdravotnického spotřebního materiálu nebo vybavení poskytovaného pacientům.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="group">
+        <source>Medical Group</source>
+        <target>skupina zdravotnických pracovníků</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="group@definition">
+        <source>A group of people, e.g. a group of Physicians, who render health care services.</source>
+        <target>Skupina osob, například lékařů, která poskytuje zdravotní služby.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="home">
+        <source>Home Health Provider</source>
+        <target>poskytovatel domácí zdravotní péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="home@definition">
+        <source>Provider of health care services delivered to patients within their residence rather than a clinical setting; usually provided by nurses, home health aides, and other professionals on a regularly scheduled visit.</source>
+        <target>Poskytovatel zdravotních služeb poskytovaných pacientům v jejich bydlišti místo ve zdravotnickém zařízení. Péči obvykle poskytují sestry, pracovníci domácí péče a další odborníci při pravidelných návštěvách.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="hospital">
+        <source>Hospital</source>
+        <target>nemocnice</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="hospital@definition">
+        <source>An inpatient facility, other than long-term care, providng patient treatment with specialzed medical and nursing staff and medical equipment.</source>
+        <target>Lůžkové zařízení poskytující léčbu pacientům pomocí specializovaného lékařského a ošetřovatelského personálu a zdravotnického vybavení; nezahrnuje zařízení dlouhodobé péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="laboratory">
+        <source>Laboratory</source>
+        <target>laboratoř</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="laboratory@definition">
+        <source>Pathology and laboratory testing on clinical specimenst to obtain informaion about the health of a paeint to aid in diagnosis, treatment and prevention of disease.</source>
+        <target>Patologická a laboratorní vyšetření klinických vzorků za účelem získání informací o zdravotním stavu pacienta pro diagnostiku, léčbu a prevenci onemocnění.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="outpatient">
+        <source>Clinic or Outpatient Facility</source>
+        <target>ambulance nebo ambulantní zařízení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="outpatient@definition">
+        <source>An outpatient facility providing patient services, e.g. medical procedures, surgeries, etc.</source>
+        <target>Ambulantní zařízení poskytující pacientům služby, například vyšetření, výkony nebo chirurgické zákroky.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="pharmacy">
+        <source>Pharmacy</source>
+        <target>lékárna</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="pharmacy@definition">
+        <source>An entity which provider services related to the storage, compounding, dispensing and sale of drugs.</source>
+        <target>Subjekt poskytující služby související s uchováváním, přípravou, výdejem a prodejem léčiv.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="transport">
+        <source>Transporation Provider</source>
+        <target>poskytovatel přepravy pacientů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="transport@definition">
+        <source>A provider which transports patients to or from a medical facility, e.g., ambulance.</source>
+        <target>Poskytovatel zajišťující přepravu pacientů do zdravotnického zařízení nebo z něj, například sanitním vozidlem.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="urgent">
+        <source>Urgent Care Center</source>
+        <target>centrum neodkladné péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="urgent@definition">
+        <source>A center in which unscheduled health care services are provided for point-in-time evaluation or treatment of a non-life-threatening medical condition.</source>
+        <target>Zařízení poskytující neplánované zdravotní služby pro jednorázové posouzení nebo léčbu zdravotního stavu, který neohrožuje život.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="hospice">
+        <source>Hospice</source>
+        <target>hospic</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="hospice@definition">
+        <source>Hospice</source>
+        <target>Hospic.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="nurseCustodial">
+        <source>Nursing and Custodial Care Facility</source>
+        <target>zařízení ošetřovatelské a pečovatelské péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="nurseCustodial@definition">
+        <source>Nursing and Custodial Care Facility</source>
+        <target>Zařízení ošetřovatelské a pečovatelské péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="residential">
+        <source>Residential Treatment Facility</source>
+        <target>pobytové léčebné zařízení</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="residential@definition">
+        <source>Residential Treatment Facility</source>
+        <target>Pobytové léčebné zařízení.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="respite">
+        <source>Respite Care Facility</source>
+        <target>zařízení odlehčovací péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="respite@definition">
+        <source>Respite Care Facility.</source>
+        <target>Zařízení odlehčovací péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="retail">
+        <source>Retail Health Center</source>
+        <target>zdravotnické pracoviště v maloobchodní provozovně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-organization-affiliation-role" resname="retail@definition">
+        <source>Retail Health Center</source>
+        <target>Zdravotnické pracoviště v maloobchodní provozovně.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

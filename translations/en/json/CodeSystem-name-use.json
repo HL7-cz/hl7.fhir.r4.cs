@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-name-use",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "usual",
+      "source" : "Usual",
+      "target" : "běžné"
+    },
+    {
+      "id" : "usual@definition",
+      "source" : "Known as/conventional/the one you normally use.",
+      "target" : "Jméno, pod kterým je osoba známá a které běžně používá."
+    },
+    {
+      "id" : "official",
+      "source" : "Official",
+      "target" : "oficiální"
+    },
+    {
+      "id" : "official@definition",
+      "source" : "The formal name as registered in an official (government) registry, but which name might not be commonly used. May be called \"legal name\".",
+      "target" : "Úřední jméno zapsané v oficiálním registru veřejné správy, které však nemusí být běžně používáno. Může být označováno jako právní jméno."
+    },
+    {
+      "id" : "temp",
+      "source" : "Temp",
+      "target" : "dočasné"
+    },
+    {
+      "id" : "temp@definition",
+      "source" : "A temporary name. Name.period can provide more detailed information. This may also be used for temporary names assigned at birth or in emergency situations.",
+      "target" : "Dočasné jméno. Podrobnější informace lze uvést v Name.period. Používá se také pro dočasná jména přidělená při narození nebo v naléhavých situacích."
+    },
+    {
+      "id" : "nickname",
+      "source" : "Nickname",
+      "target" : "přezdívka"
+    },
+    {
+      "id" : "nickname@definition",
+      "source" : "A name that is used to address the person in an informal manner, but is not part of their formal or usual name.",
+      "target" : "Jméno používané k neformálnímu oslovování osoby, které není součástí jejího úředního ani běžného jména."
+    },
+    {
+      "id" : "anonymous",
+      "source" : "Anonymous",
+      "target" : "anonymní"
+    },
+    {
+      "id" : "anonymous@definition",
+      "source" : "Anonymous assigned name, alias, or pseudonym (used to protect a person's identity for privacy reasons).",
+      "target" : "Anonymně přidělené jméno, alias nebo pseudonym sloužící k ochraně totožnosti osoby a jejího soukromí."
+    },
+    {
+      "id" : "old",
+      "source" : "Old",
+      "target" : "staré"
+    },
+    {
+      "id" : "old@definition",
+      "source" : "This name is no longer in use (or was never correct, but retained for records).",
+      "target" : "Toto jméno se již nepoužívá, případně nikdy nebylo správné, ale zůstává uchováno v záznamech."
+    },
+    {
+      "id" : "maiden",
+      "source" : "Name changed for Marriage",
+      "target" : "za svobodna"
+    },
+    {
+      "id" : "maiden@definition",
+      "source" : "A name used prior to changing name because of marriage. This name use is for use by applications that collect and store names that were used prior to a marriage. Marriage naming customs vary greatly around the world, and are constantly changing. This term is not gender specific. The use of this term does not imply any particular history for a person's name.",
+      "target" : "Jméno používané před změnou jména v souvislosti s uzavřením manželství. Tento způsob použití je určen pro aplikace shromažďující a uchovávající jména používaná před uzavřením manželství. Zvyklosti změny jména při sňatku se ve světě výrazně liší a průběžně se mění. Termín není vázán na určité pohlaví a jeho použití nevyjadřuje žádný konkrétní předchozí vývoj jména osoby."
+    }]
+  }]
+}

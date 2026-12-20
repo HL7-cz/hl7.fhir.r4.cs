@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-process-priority",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "stat",
+      "source" : "Immediate",
+      "target" : "okamžitě"
+    },
+    {
+      "id" : "stat@definition",
+      "source" : "Immediately in real time.",
+      "target" : "Okamžitě, v reálném čase."
+    },
+    {
+      "id" : "normal",
+      "source" : "Normal",
+      "target" : "běžná priorita"
+    },
+    {
+      "id" : "normal@definition",
+      "source" : "With best effort.",
+      "target" : "S vynaložením maximálního úsilí."
+    },
+    {
+      "id" : "deferred",
+      "source" : "Deferred",
+      "target" : "odloženo"
+    },
+    {
+      "id" : "deferred@definition",
+      "source" : "Later, when possible.",
+      "target" : "Později, až to bude možné."
+    }]
+  }]
+}

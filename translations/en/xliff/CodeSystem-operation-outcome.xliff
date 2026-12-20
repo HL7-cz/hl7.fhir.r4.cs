@@ -1,0 +1,208 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-operation-outcome" original="Resource CodeSystem-operation-outcome" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-operation-outcome" resname="DELETE_MULTIPLE_MATCHES">
+        <source>Error: Multiple matches exist for the conditional delete</source>
+        <target>Chyba: podmíněnému odstranění odpovídá více záznamů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_AUTH_REQUIRED">
+        <source>You must authenticate before you can use this service</source>
+        <target>Před použitím této služby se musíte autentizovat</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_BAD_FORMAT">
+        <source>Bad Syntax: &quot;%s&quot; must be a %s'</source>
+        <target>Chybná syntaxe: „%s“ musí být typu %s</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_BAD_SYNTAX">
+        <source>Bad Syntax in %s</source>
+        <target>Chybná syntaxe v %s</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_CANT_PARSE_CONTENT">
+        <source>Unable to parse feed (entry content type = &quot;%s&quot;)</source>
+        <target>Nelze zpracovat datový kanál (typ obsahu položky = „%s“)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_CANT_PARSE_ROOT">
+        <source>Unable to parse feed (root element name = &quot;%s&quot;)</source>
+        <target>Nelze zpracovat datový kanál (název kořenového elementu = „%s“)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_CREATED">
+        <source>New resource created</source>
+        <target>Byl vytvořen nový zdroj</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_DATE_FORMAT">
+        <source>The Date value %s is not in the correct format (Xml Date Format required)</source>
+        <target>Hodnota data %s nemá správný formát (je požadován formát data XML)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_DELETED">
+        <source>This resource has been deleted</source>
+        <target>Tento zdroj byl odstraněn</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_DELETED_DONE">
+        <source>Resource deleted</source>
+        <target>Zdroj byl odstraněn</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_DELETED_ID">
+        <source>The resource &quot;%s&quot; has been deleted</source>
+        <target>Zdroj „%s“ byl odstraněn</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_DUPLICATE_ID">
+        <source>Duplicate Id %s for resource type %s</source>
+        <target>Duplicitní identifikátor %s pro typ zdroje %s</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_ERROR_PARSING">
+        <source>Error parsing resource Xml (%s)</source>
+        <target>Chyba při zpracování XML zdroje (%s)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_ID_INVALID">
+        <source>Id &quot;%s&quot; has an invalid character &quot;%s&quot;</source>
+        <target>Identifikátor „%s“ obsahuje neplatný znak „%s“</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_ID_TOO_LONG">
+        <source>Id &quot;%s&quot; too long (length limit 36)</source>
+        <target>Identifikátor „%s“ je příliš dlouhý (nejvýše 36 znaků)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_INVALID_ID">
+        <source>Id not accepted</source>
+        <target>Identifikátor nebyl přijat</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_JSON_OBJECT">
+        <source>Json Source for a resource should start with an object</source>
+        <target>Reprezentace zdroje v JSON musí začínat objektem</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_LOCAL_FAIL">
+        <source>Unable to resolve local reference to resource %s</source>
+        <target>Nelze vyřešit lokální odkaz na zdroj %s</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_NO_EXIST">
+        <source>Resource Id &quot;%s&quot; does not exist</source>
+        <target>Zdroj s identifikátorem „%s“ neexistuje</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_NO_MATCH">
+        <source>No Resource found matching the query &quot;%s&quot;</source>
+        <target>Dotazu „%s“ neodpovídá žádný zdroj</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_NO_MODULE">
+        <source>No module could be found to handle the request &quot;%s&quot;</source>
+        <target>Nebyl nalezen modul pro zpracování požadavku „%s“</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_NO_SUMMARY">
+        <source>No Summary for this resource</source>
+        <target>Pro tento zdroj není k dispozici souhrn</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_OP_NOT_ALLOWED">
+        <source>Operation %s not allowed for resource %s (due to local configuration)</source>
+        <target>Operace %s není pro zdroj %s povolena kvůli místní konfiguraci</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_PARAM_CHAINED">
+        <source>Unknown chained parameter name &quot;%s&quot;</source>
+        <target>Neznámý název řetězeného parametru „%s“</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_PARAM_INVALID">
+        <source>Parameter &quot;%s&quot; content is invalid</source>
+        <target>Obsah parametru „%s“ je neplatný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_PARAM_MODIFIER_INVALID">
+        <source>Parameter &quot;%s&quot; modifier is invalid</source>
+        <target>Modifikátor parametru „%s“ je neplatný</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_PARAM_NO_REPEAT">
+        <source>Parameter &quot;%s&quot; is not allowed to repeat</source>
+        <target>Parametr „%s“ se nesmí opakovat</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_PARAM_UNKNOWN">
+        <source>Parameter &quot;%s&quot; not understood</source>
+        <target>Parametr „%s“ nebyl rozpoznán</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_EXAMPLE_PROTECTED">
+        <source>Resources with identity &quot;example&quot; cannot be deleted (for testing/training purposes)</source>
+        <target>Zdroje s identifikátorem „example“ nelze odstranit (slouží k testování nebo školení)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_ID_FAIL">
+        <source>unable to allocate resource id</source>
+        <target>Nelze přidělit identifikátor zdroje</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_ID_MISMATCH">
+        <source>Resource Id Mismatch</source>
+        <target>Neshoda identifikátoru zdroje</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_ID_MISSING">
+        <source>Resource Id Missing</source>
+        <target>Chybí identifikátor zdroje</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_NOT_ALLOWED">
+        <source>Not allowed to submit a resource for this operation</source>
+        <target>Pro tuto operaci není povoleno odeslat zdroj</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_REQUIRED">
+        <source>A resource is required</source>
+        <target>Je vyžadován zdroj</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_RESOURCE_TYPE_MISMATCH">
+        <source>Resource Type Mismatch</source>
+        <target>Neshoda typu zdroje</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_SORT_UNKNOWN">
+        <source>Unknown sort parameter name &quot;%s&quot;</source>
+        <target>Neznámý název parametru řazení „%s“</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_TRANSACTION_DUPLICATE_ID">
+        <source>Duplicate Identifier in transaction: %s</source>
+        <target>Duplicitní identifikátor v transakci: %s</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_TRANSACTION_MISSING_ID">
+        <source>Missing Identifier in transaction - an entry.id must be provided</source>
+        <target>V transakci chybí identifikátor; musí být uvedeno entry.id</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_UNHANDLED_NODE_TYPE">
+        <source>Unhandled xml node type &quot;%s&quot;</source>
+        <target>Nepodporovaný typ uzlu XML „%s“</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_UNKNOWN_CONTENT">
+        <source>Unknown Content (%s) at %s</source>
+        <target>Neznámý obsah (%s) v %s</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_UNKNOWN_OPERATION">
+        <source>unknown FHIR http operation</source>
+        <target>Neznámá HTTP operace FHIR</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_UNKNOWN_TYPE">
+        <source>Resource Type &quot;%s&quot; not recognised</source>
+        <target>Typ zdroje „%s“ nebyl rozpoznán</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_UPDATED">
+        <source>existing resource updated</source>
+        <target>Existující zdroj byl aktualizován</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_VERSION_AWARE">
+        <source>Version aware updates are required for this resource</source>
+        <target>Pro tento zdroj jsou vyžadovány aktualizace zohledňující verzi</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_VERSION_AWARE_CONFLICT">
+        <source>Update Conflict (server current version = &quot;%s&quot;, client version referenced = &quot;%s&quot;)</source>
+        <target>Konflikt při aktualizaci (aktuální verze na serveru = „%s“, verze odkazovaná klientem = „%s“)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_VERSION_AWARE_URL">
+        <source>Version specific URL not recognised</source>
+        <target>URL odkazující na konkrétní verzi nebyla rozpoznána</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="MSG_WRONG_NS">
+        <source>This does not appear to be a FHIR element or resource (wrong namespace &quot;%s&quot;)</source>
+        <target>Toto zřejmě není element ani zdroj FHIR (nesprávný jmenný prostor „%s“)</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="SEARCH_MULTIPLE">
+        <source>Error: Multiple matches exist for %s search parameters &quot;%s&quot;</source>
+        <target>Chyba: vyhledávacím parametrům %s „%s“ odpovídá více záznamů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="SEARCH_NONE">
+        <source>Error: no processable search found for %s search parameters &quot;%s&quot;</source>
+        <target>Chyba: pro vyhledávací parametry %s „%s“ nebylo nalezeno žádné zpracovatelné vyhledávání</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-operation-outcome" resname="UPDATE_MULTIPLE_MATCHES">
+        <source>Error: Multiple matches exist for the conditional update</source>
+        <target>Chyba: podmíněné aktualizaci odpovídá více záznamů</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

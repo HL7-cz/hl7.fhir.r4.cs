@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-provenance-agent-role",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "enterer",
+      "source" : "Enterer",
+      "target" : "zadavatel údajů"
+    },
+    {
+      "id" : "enterer@definition",
+      "source" : "A person entering the data into the originating system",
+      "target" : "Osoba zadávající údaje do původního systému."
+    },
+    {
+      "id" : "performer",
+      "source" : "Performer",
+      "target" : "vykonavatel"
+    },
+    {
+      "id" : "performer@definition",
+      "source" : "A person, animal, organization or device that who actually and principally carries out the activity",
+      "target" : "Osoba, zvíře, organizace nebo zařízení, které činnost skutečně a převážně vykonává."
+    },
+    {
+      "id" : "author",
+      "source" : "Author",
+      "target" : "autor"
+    },
+    {
+      "id" : "author@definition",
+      "source" : "A party that originates the resource and therefore has responsibility for the information given in the resource and ownership of this resource",
+      "target" : "Strana, od níž zdroj pochází, která proto odpovídá za informace v něm uvedené a je vlastníkem tohoto zdroje."
+    },
+    {
+      "id" : "verifier",
+      "source" : "Verifier",
+      "target" : "ověřovatel"
+    },
+    {
+      "id" : "verifier@definition",
+      "source" : "A person who verifies the correctness and appropriateness of activity",
+      "target" : "Osoba ověřující správnost a přiměřenost činnosti."
+    },
+    {
+      "id" : "legal",
+      "source" : "Legal Authenticator",
+      "target" : "právně odpovědná ověřující osoba"
+    },
+    {
+      "id" : "legal@definition",
+      "source" : "The person authenticated the content and accepted legal responsibility for its content",
+      "target" : "Osoba, která ověřila obsah a přijala právní odpovědnost za jeho obsah."
+    },
+    {
+      "id" : "attester",
+      "source" : "Attester",
+      "target" : "osvědčující osoba"
+    },
+    {
+      "id" : "attester@definition",
+      "source" : "A verifier who attests to the accuracy of the resource",
+      "target" : "Ověřovatel, který osvědčuje správnost zdroje."
+    },
+    {
+      "id" : "informant",
+      "source" : "Informant",
+      "target" : "informátor"
+    },
+    {
+      "id" : "informant@definition",
+      "source" : "A person who reported information that contributed to the resource",
+      "target" : "Osoba, která sdělila informace přispívající k obsahu zdroje."
+    },
+    {
+      "id" : "custodian",
+      "source" : "Custodian",
+      "target" : "správce"
+    },
+    {
+      "id" : "custodian@definition",
+      "source" : "The entity that is accountable for maintaining a true an accurate copy of the original record",
+      "target" : "Subjekt odpovědný za uchovávání věrné a přesné kopie původního záznamu."
+    },
+    {
+      "id" : "assembler",
+      "source" : "Assembler",
+      "target" : "automatický sestavovatel"
+    },
+    {
+      "id" : "assembler@definition",
+      "source" : "A device that operates independently of an author on custodian's algorithms for data extraction of existing information for purpose of generating a new artifact.",
+      "target" : "Zařízení, které nezávisle na autorovi zpracovává algoritmy správce pro získávání existujících informací za účelem vytvoření nového artefaktu."
+    },
+    {
+      "id" : "composer",
+      "source" : "Composer",
+      "target" : "tvůrce záznamu"
+    },
+    {
+      "id" : "composer@definition",
+      "source" : "A device used by an author to record new information, which may also be used by the author to select existing information for aggregation with newly recorded information for the purpose of generating a new artifact.",
+      "target" : "Zařízení používané autorem k zaznamenávání nových informací. Autor je může použít také k výběru existujících informací a jejich spojení s nově zaznamenanými informacemi za účelem vytvoření nového artefaktu."
+    }]
+  }]
+}

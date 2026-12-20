@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-allergy-intolerance-criticality" original="Resource CodeSystem-allergy-intolerance-criticality" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-allergy-intolerance-criticality" resname="low">
+        <source>Low Risk</source>
+        <target>nízké riziko</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-criticality" resname="low@definition">
+        <source>Worst case result of a future exposure is not assessed to be life-threatening or having high potential for organ system failure.</source>
+        <target>Podle posouzení by ani nejhorší možný následek budoucí expozice nebyl život ohrožující ani by nebyl spojen s vysokým rizikem selhání orgánového systému.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-criticality" resname="high">
+        <source>High Risk</source>
+        <target>vysoké riziko</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-criticality" resname="high@definition">
+        <source>Worst case result of a future exposure is assessed to be life-threatening or having high potential for organ system failure.</source>
+        <target>Podle posouzení by nejhorší možný následek budoucí expozice byl život ohrožující nebo by byl spojen s vysokým rizikem selhání orgánového systému.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-criticality" resname="unable-to-assess">
+        <source>Unable to Assess Risk</source>
+        <target>riziko nelze posoudit</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-allergy-intolerance-criticality" resname="unable-to-assess@definition">
+        <source>Unable to assess the worst case result of a future exposure.</source>
+        <target>Nejhorší možný následek budoucí expozice nelze posoudit.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

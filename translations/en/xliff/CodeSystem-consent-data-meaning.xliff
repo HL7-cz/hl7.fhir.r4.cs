@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-consent-data-meaning" original="Resource CodeSystem-consent-data-meaning" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="instance">
+        <source>Instance</source>
+        <target>konkrétní instance zdroje</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="instance@definition">
+        <source>The consent applies directly to the instance of the resource.</source>
+        <target>Souhlas se vztahuje přímo na danou instanci zdroje.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="related">
+        <source>Related</source>
+        <target>instance zdroje a jí odkazované instance</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="related@definition">
+        <source>The consent applies directly to the instance of the resource and instances it refers to.</source>
+        <target>Souhlas se vztahuje přímo na danou instanci zdroje a na instance, na které odkazuje.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="dependents">
+        <source>Dependents</source>
+        <target>instance zdroje a instance, které na ni odkazují</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="dependents@definition">
+        <source>The consent applies directly to the instance of the resource and instances that refer to it.</source>
+        <target>Souhlas se vztahuje přímo na danou instanci zdroje a na instance, které na ni odkazují.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="authoredby">
+        <source>AuthoredBy</source>
+        <target>podle autora zdrojů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-consent-data-meaning" resname="authoredby@definition">
+        <source>The consent applies to instances of resources that are authored by.</source>
+        <target>Souhlas se vztahuje na instance zdrojů vymezené jejich autorem.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

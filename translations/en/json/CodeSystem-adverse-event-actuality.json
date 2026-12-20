@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-adverse-event-actuality",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "actual",
+      "source" : "Adverse Event",
+      "target" : "nežádoucí událost"
+    },
+    {
+      "id" : "actual@definition",
+      "source" : "The adverse event actually happened regardless of whether anyone was affected or harmed.",
+      "target" : "Nežádoucí událost, ke které skutečně došlo, bez ohledu na to, zda byla některá osoba zasažena nebo utrpěla újmu."
+    },
+    {
+      "id" : "potential",
+      "source" : "Potential Adverse Event",
+      "target" : "potenciální nežádoucí událost"
+    },
+    {
+      "id" : "potential@definition",
+      "source" : "A potential adverse event.",
+      "target" : "Možná nežádoucí událost."
+    }]
+  }]
+}

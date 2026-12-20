@@ -1,0 +1,251 @@
+
+# null
+#: DELETE_MULTIPLE_MATCHES
+msgid "Error: Multiple matches exist for the conditional delete"
+msgstr "Chyba: podmíněnému odstranění odpovídá více záznamů"
+
+# null
+#: MSG_AUTH_REQUIRED
+msgid "You must authenticate before you can use this service"
+msgstr "Před použitím této služby se musíte autentizovat"
+
+# null
+#: MSG_BAD_FORMAT
+msgid "Bad Syntax: \"%s\" must be a %s'"
+msgstr "Chybná syntaxe: „%s“ musí být typu %s"
+
+# null
+#: MSG_BAD_SYNTAX
+msgid "Bad Syntax in %s"
+msgstr "Chybná syntaxe v %s"
+
+# null
+#: MSG_CANT_PARSE_CONTENT
+msgid "Unable to parse feed (entry content type = \"%s\")"
+msgstr "Nelze zpracovat datový kanál (typ obsahu položky = „%s“)"
+
+# null
+#: MSG_CANT_PARSE_ROOT
+msgid "Unable to parse feed (root element name = \"%s\")"
+msgstr "Nelze zpracovat datový kanál (název kořenového elementu = „%s“)"
+
+# null
+#: MSG_CREATED
+msgid "New resource created"
+msgstr "Byl vytvořen nový zdroj"
+
+# null
+#: MSG_DATE_FORMAT
+msgid "The Date value %s is not in the correct format (Xml Date Format required)"
+msgstr "Hodnota data %s nemá správný formát (je požadován formát data XML)"
+
+# null
+#: MSG_DELETED
+msgid "This resource has been deleted"
+msgstr "Tento zdroj byl odstraněn"
+
+# null
+#: MSG_DELETED_DONE
+msgid "Resource deleted"
+msgstr "Zdroj byl odstraněn"
+
+# null
+#: MSG_DELETED_ID
+msgid "The resource \"%s\" has been deleted"
+msgstr "Zdroj „%s“ byl odstraněn"
+
+# null
+#: MSG_DUPLICATE_ID
+msgid "Duplicate Id %s for resource type %s"
+msgstr "Duplicitní identifikátor %s pro typ zdroje %s"
+
+# null
+#: MSG_ERROR_PARSING
+msgid "Error parsing resource Xml (%s)"
+msgstr "Chyba při zpracování XML zdroje (%s)"
+
+# null
+#: MSG_ID_INVALID
+msgid "Id \"%s\" has an invalid character \"%s\""
+msgstr "Identifikátor „%s“ obsahuje neplatný znak „%s“"
+
+# null
+#: MSG_ID_TOO_LONG
+msgid "Id \"%s\" too long (length limit 36)"
+msgstr "Identifikátor „%s“ je příliš dlouhý (nejvýše 36 znaků)"
+
+# null
+#: MSG_INVALID_ID
+msgid "Id not accepted"
+msgstr "Identifikátor nebyl přijat"
+
+# null
+#: MSG_JSON_OBJECT
+msgid "Json Source for a resource should start with an object"
+msgstr "Reprezentace zdroje v JSON musí začínat objektem"
+
+# null
+#: MSG_LOCAL_FAIL
+msgid "Unable to resolve local reference to resource %s"
+msgstr "Nelze vyřešit lokální odkaz na zdroj %s"
+
+# null
+#: MSG_NO_EXIST
+msgid "Resource Id \"%s\" does not exist"
+msgstr "Zdroj s identifikátorem „%s“ neexistuje"
+
+# null
+#: MSG_NO_MATCH
+msgid "No Resource found matching the query \"%s\""
+msgstr "Dotazu „%s“ neodpovídá žádný zdroj"
+
+# null
+#: MSG_NO_MODULE
+msgid "No module could be found to handle the request \"%s\""
+msgstr "Nebyl nalezen modul pro zpracování požadavku „%s“"
+
+# null
+#: MSG_NO_SUMMARY
+msgid "No Summary for this resource"
+msgstr "Pro tento zdroj není k dispozici souhrn"
+
+# null
+#: MSG_OP_NOT_ALLOWED
+msgid "Operation %s not allowed for resource %s (due to local configuration)"
+msgstr "Operace %s není pro zdroj %s povolena kvůli místní konfiguraci"
+
+# null
+#: MSG_PARAM_CHAINED
+msgid "Unknown chained parameter name \"%s\""
+msgstr "Neznámý název řetězeného parametru „%s“"
+
+# null
+#: MSG_PARAM_INVALID
+msgid "Parameter \"%s\" content is invalid"
+msgstr "Obsah parametru „%s“ je neplatný"
+
+# null
+#: MSG_PARAM_MODIFIER_INVALID
+msgid "Parameter \"%s\" modifier is invalid"
+msgstr "Modifikátor parametru „%s“ je neplatný"
+
+# null
+#: MSG_PARAM_NO_REPEAT
+msgid "Parameter \"%s\" is not allowed to repeat"
+msgstr "Parametr „%s“ se nesmí opakovat"
+
+# null
+#: MSG_PARAM_UNKNOWN
+msgid "Parameter \"%s\" not understood"
+msgstr "Parametr „%s“ nebyl rozpoznán"
+
+# null
+#: MSG_RESOURCE_EXAMPLE_PROTECTED
+msgid "Resources with identity \"example\" cannot be deleted (for testing/training purposes)"
+msgstr "Zdroje s identifikátorem „example“ nelze odstranit (slouží k testování nebo školení)"
+
+# null
+#: MSG_RESOURCE_ID_FAIL
+msgid "unable to allocate resource id"
+msgstr "Nelze přidělit identifikátor zdroje"
+
+# null
+#: MSG_RESOURCE_ID_MISMATCH
+msgid "Resource Id Mismatch"
+msgstr "Neshoda identifikátoru zdroje"
+
+# null
+#: MSG_RESOURCE_ID_MISSING
+msgid "Resource Id Missing"
+msgstr "Chybí identifikátor zdroje"
+
+# null
+#: MSG_RESOURCE_NOT_ALLOWED
+msgid "Not allowed to submit a resource for this operation"
+msgstr "Pro tuto operaci není povoleno odeslat zdroj"
+
+# null
+#: MSG_RESOURCE_REQUIRED
+msgid "A resource is required"
+msgstr "Je vyžadován zdroj"
+
+# null
+#: MSG_RESOURCE_TYPE_MISMATCH
+msgid "Resource Type Mismatch"
+msgstr "Neshoda typu zdroje"
+
+# null
+#: MSG_SORT_UNKNOWN
+msgid "Unknown sort parameter name \"%s\""
+msgstr "Neznámý název parametru řazení „%s“"
+
+# null
+#: MSG_TRANSACTION_DUPLICATE_ID
+msgid "Duplicate Identifier in transaction: %s"
+msgstr "Duplicitní identifikátor v transakci: %s"
+
+# null
+#: MSG_TRANSACTION_MISSING_ID
+msgid "Missing Identifier in transaction - an entry.id must be provided"
+msgstr "V transakci chybí identifikátor; musí být uvedeno entry.id"
+
+# null
+#: MSG_UNHANDLED_NODE_TYPE
+msgid "Unhandled xml node type \"%s\""
+msgstr "Nepodporovaný typ uzlu XML „%s“"
+
+# null
+#: MSG_UNKNOWN_CONTENT
+msgid "Unknown Content (%s) at %s"
+msgstr "Neznámý obsah (%s) v %s"
+
+# null
+#: MSG_UNKNOWN_OPERATION
+msgid "unknown FHIR http operation"
+msgstr "Neznámá HTTP operace FHIR"
+
+# null
+#: MSG_UNKNOWN_TYPE
+msgid "Resource Type \"%s\" not recognised"
+msgstr "Typ zdroje „%s“ nebyl rozpoznán"
+
+# null
+#: MSG_UPDATED
+msgid "existing resource updated"
+msgstr "Existující zdroj byl aktualizován"
+
+# null
+#: MSG_VERSION_AWARE
+msgid "Version aware updates are required for this resource"
+msgstr "Pro tento zdroj jsou vyžadovány aktualizace zohledňující verzi"
+
+# null
+#: MSG_VERSION_AWARE_CONFLICT
+msgid "Update Conflict (server current version = \"%s\", client version referenced = \"%s\")"
+msgstr "Konflikt při aktualizaci (aktuální verze na serveru = „%s“, verze odkazovaná klientem = „%s“)"
+
+# null
+#: MSG_VERSION_AWARE_URL
+msgid "Version specific URL not recognised"
+msgstr "URL odkazující na konkrétní verzi nebyla rozpoznána"
+
+# null
+#: MSG_WRONG_NS
+msgid "This does not appear to be a FHIR element or resource (wrong namespace \"%s\")"
+msgstr "Toto zřejmě není element ani zdroj FHIR (nesprávný jmenný prostor „%s“)"
+
+# null
+#: SEARCH_MULTIPLE
+msgid "Error: Multiple matches exist for %s search parameters \"%s\""
+msgstr "Chyba: vyhledávacím parametrům %s „%s“ odpovídá více záznamů"
+
+# null
+#: SEARCH_NONE
+msgid "Error: no processable search found for %s search parameters \"%s\""
+msgstr "Chyba: pro vyhledávací parametry %s „%s“ nebylo nalezeno žádné zpracovatelné vyhledávání"
+
+# null
+#: UPDATE_MULTIPLE_MATCHES
+msgid "Error: Multiple matches exist for the conditional update"
+msgstr "Chyba: podmíněné aktualizaci odpovídá více záznamů"
+

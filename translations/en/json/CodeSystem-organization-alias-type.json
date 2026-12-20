@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-organization-alias-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "legalalternative",
+      "source" : "Legal Alternative",
+      "target" : "alternativní obchodní název"
+    },
+    {
+      "id" : "legalalternative@definition",
+      "source" : "A pseudonym used by an organization to perform their business under a name that differs from the registered, legal name of the business, also known as a trade name, business name, or 'doing business as' (d.b.a.).",
+      "target" : "Název používaný organizací při podnikání, který se liší od jejího registrovaného právního názvu. Označuje se také jako obchodní název nebo „doing business as“ (d.b.a.)."
+    },
+    {
+      "id" : "DBA",
+      "source" : "Doing Business As",
+      "target" : "název pro podnikání (DBA)"
+    },
+    {
+      "id" : "DBA@definition",
+      "source" : "A DBA, or 'doing business as' is a trade name that allows a business to operate under a name different from its legal name, without creating a separate legal entity.",
+      "target" : "DBA neboli „doing business as“ je obchodní název umožňující podnikat pod jiným než právním názvem bez založení samostatné právnické osoby."
+    },
+    {
+      "id" : "Trademark",
+      "source" : "Owned Trademark",
+      "target" : "vlastněná ochranná známka"
+    },
+    {
+      "id" : "Trademark@definition",
+      "source" : "The owner of a trademark is the person who applies the mark to goods that they produce, or uses the mark in the sale or advertising of services that they perform.",
+      "target" : "Vlastníkem ochranné známky je osoba, která ji umisťuje na jí vyráběné zboží nebo ji používá při prodeji či propagaci jí poskytovaných služeb."
+    },
+    {
+      "id" : "legal",
+      "source" : "Legal Business Name",
+      "target" : "právní název podnikatelského subjektu"
+    },
+    {
+      "id" : "legal@definition",
+      "source" : "The official name recorded on government documents, tax filings, and contracts. For a sole proprietor, it's the owner's full legal name.",
+      "target" : "Oficiální název uvedený v úředních dokumentech, daňových podáních a smlouvách. U samostatně podnikající fyzické osoby jde o její úplné úřední jméno."
+    },
+    {
+      "id" : "historical",
+      "source" : "Historical",
+      "target" : "dřívější název"
+    },
+    {
+      "id" : "historical@definition",
+      "source" : "Any previously used legal or trade names used by an organization since the creation of the business. Could include names used by independent organizations before a merger or other reorganization.",
+      "target" : "Jakýkoli právní nebo obchodní název, který organizace používala od svého vzniku. Může zahrnovat i názvy samostatných organizací před fúzí nebo jinou reorganizací."
+    },
+    {
+      "id" : "common",
+      "source" : "Common",
+      "target" : "běžný název"
+    },
+    {
+      "id" : "common@definition",
+      "source" : "Common name, i.e. SNAF, Rehab, etc.",
+      "target" : "Běžně používaný název, například SNAF nebo Rehab."
+    }]
+  }]
+}

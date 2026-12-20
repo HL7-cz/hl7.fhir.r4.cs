@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-activity-definition-category" original="Resource CodeSystem-activity-definition-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-activity-definition-category" resname="treatment">
+        <source>Treatment</source>
+        <target>léčba</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-activity-definition-category" resname="treatment@definition">
+        <source>The activity is intended to provide or is related to treatment of the patient.</source>
+        <target>Činnost je určena k léčbě pacienta nebo s jeho léčbou souvisí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-activity-definition-category" resname="education">
+        <source>Education</source>
+        <target>edukace</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-activity-definition-category" resname="education@definition">
+        <source>The activity is intended to provide or is related to education of the patient.</source>
+        <target>Činnost je určena k edukaci pacienta nebo s jeho edukací souvisí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-activity-definition-category" resname="assessment">
+        <source>Assessment</source>
+        <target>posouzení stavu</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-activity-definition-category" resname="assessment@definition">
+        <source>The activity is intended to perform or is related to assessment of the patient.</source>
+        <target>Činnost je určena k posouzení stavu pacienta nebo s tímto posouzením souvisí.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

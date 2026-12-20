@@ -1,0 +1,33 @@
+{
+  "checkedAtUtc": "2026-12-14T14:12:45.298510+00:00",
+  "server": "https://tx.fhir.org/r4",
+  "requestScope": "lookup without tx-resource, after request-scoped pilot tests; no server changes",
+  "withoutVersion": {
+    "system": "http://hl7.org/fhir/administrative-gender",
+    "version": "4.0.1",
+    "display": "Male"
+  },
+  "explicitVersion500": {
+    "httpStatus": 422,
+    "response": {
+      "resourceType": "OperationOutcome",
+      "issue": [
+        {
+          "severity": "error",
+          "code": "not-found",
+          "details": {
+            "text": "CodeSystem not found: http://hl7.org/fhir/administrative-gender version 5.0.0",
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+                "code": "not-found"
+              }
+            ]
+          },
+          "diagnostics": "CodeSystem not found: http://hl7.org/fhir/administrative-gender version 5.0.0"
+        }
+      ]
+    }
+  },
+  "conclusion": "Native default remains 4.0.1; source version 5.0.0 is not installed. Pilot passed with both source versions and supplements supplied in tx-resource."
+}

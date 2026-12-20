@@ -1,0 +1,37 @@
+{
+  "id" : "CodeSystem-payeetype",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "subscriber",
+      "source" : "Subscriber",
+      "target" : "pojistník"
+    },
+    {
+      "id" : "subscriber@definition",
+      "source" : "The subscriber (policy holder) will be reimbursed.",
+      "target" : "Náhrada bude vyplacena pojistníkovi."
+    },
+    {
+      "id" : "provider",
+      "source" : "Provider",
+      "target" : "poskytovatel"
+    },
+    {
+      "id" : "provider@definition",
+      "source" : "Any benefit payable will be paid to the provider (Assignment of Benefit).",
+      "target" : "Veškeré splatné pojistné plnění bude vyplaceno poskytovateli na základě postoupení nároku na plnění."
+    },
+    {
+      "id" : "other",
+      "source" : "Provider",
+      "target" : "poskytovatel"
+    },
+    {
+      "id" : "other@definition",
+      "source" : "Any benefit payable will be paid to a third party such as a guarrantor.",
+      "target" : "Veškeré splatné pojistné plnění bude vyplaceno třetí straně, například ručiteli úhrady."
+    }]
+  }]
+}

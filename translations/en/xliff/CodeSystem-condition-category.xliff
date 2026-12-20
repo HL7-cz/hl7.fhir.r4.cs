@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-condition-category" original="Resource CodeSystem-condition-category" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-condition-category" resname="problem-list-item">
+        <source>Problem List Item</source>
+        <target>položka seznamu zdravotních problémů</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-category" resname="problem-list-item@definition">
+        <source>An item on a problem list that can be managed over time and can be expressed by a practitioner (e.g. physician, nurse), patient, or related person.</source>
+        <target>Položka seznamu zdravotních problémů, kterou lze průběžně spravovat a kterou může uvést zdravotnický pracovník (například lékař nebo zdravotní sestra), pacient nebo osoba se vztahem k pacientovi.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-category" resname="encounter-diagnosis">
+        <source>Encounter Diagnosis</source>
+        <target>diagnóza v rámci události poskytování péče</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-category" resname="encounter-diagnosis@definition">
+        <source>A point in time diagnosis (e.g. from a physician or nurse) in context of an encounter.</source>
+        <target>Diagnóza stanovená v určitém okamžiku (například lékařem nebo zdravotní sestrou) v rámci události poskytování zdravotní péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-category" resname="diagnostic-report-impression">
+        <source>Diagnostic Report Impression</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-category" resname="diagnostic-report-impression@definition">
+        <source>A diagnosis or differential diagnosis item that is expressed in a diagnostic report.</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

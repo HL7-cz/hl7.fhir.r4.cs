@@ -1,0 +1,87 @@
+{
+  "id" : "CodeSystem-adverse-event-seriousness",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "Non-serious",
+      "source" : "Non-serious",
+      "target" : "nezávažný"
+    },
+    {
+      "id" : "Non-serious@definition",
+      "source" : "Non-serious.",
+      "target" : "Nezávažný."
+    },
+    {
+      "id" : "Serious",
+      "source" : "Serious",
+      "target" : "závažný"
+    },
+    {
+      "id" : "Serious@definition",
+      "source" : "Serious.",
+      "target" : "Závažný."
+    },
+    {
+      "id" : "SeriousResultsInDeath",
+      "source" : "Results in death",
+      "target" : "vede k úmrtí"
+    },
+    {
+      "id" : "SeriousResultsInDeath@definition",
+      "source" : "Results in death.",
+      "target" : "Vede k úmrtí."
+    },
+    {
+      "id" : "SeriousIsLifeThreatening",
+      "source" : "Is Life-threatening",
+      "target" : "ohrožuje život"
+    },
+    {
+      "id" : "SeriousIsLifeThreatening@definition",
+      "source" : "Is Life-threatening.",
+      "target" : "Ohrožuje život."
+    },
+    {
+      "id" : "SeriousResultsInHospitalization",
+      "source" : "Requires or prolongs inpatient hospitalization",
+      "target" : "vyžaduje hospitalizaci nebo její prodloužení"
+    },
+    {
+      "id" : "SeriousResultsInHospitalization@definition",
+      "source" : "Requires inpatient hospitalization or causes prolongation of existing hospitalization.",
+      "target" : "Vyžaduje hospitalizaci nebo způsobuje prodloužení stávající hospitalizace."
+    },
+    {
+      "id" : "SeriousResultsInDisability",
+      "source" : "Results in persistent or significant disability/incapacity",
+      "target" : "vede k trvalému nebo významnému postižení či neschopnosti"
+    },
+    {
+      "id" : "SeriousResultsInDisability@definition",
+      "source" : "Results in persistent or significant disability/incapacity.",
+      "target" : "Vede k trvalému nebo významnému postižení či neschopnosti."
+    },
+    {
+      "id" : "SeriousIsBirthDefect",
+      "source" : "Is a congenital anomaly/birth defect",
+      "target" : "vrozená anomálie nebo vada"
+    },
+    {
+      "id" : "SeriousIsBirthDefect@definition",
+      "source" : "Is a congenital anomaly/birth defect.",
+      "target" : "Jde o vrozenou anomálii nebo vadu."
+    },
+    {
+      "id" : "SeriousRequiresPreventImpairment",
+      "source" : "Requires intervention to prevent permanent impairment",
+      "target" : "vyžaduje zásah k zabránění trvalému poškození"
+    },
+    {
+      "id" : "SeriousRequiresPreventImpairment@definition",
+      "source" : "Requires intervention to prevent permanent impairment or damage (i.e., an important medical event that requires medical judgement).",
+      "target" : "Vyžaduje zásah k zabránění trvalému poškození nebo újmě (tj. jde o významnou zdravotní událost, která vyžaduje lékařské posouzení)."
+    }]
+  }]
+}

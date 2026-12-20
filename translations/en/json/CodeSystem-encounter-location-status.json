@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-encounter-location-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : "plánováno"
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "The patient is planned to be moved to this location at some point in the future.",
+      "target" : "Přesun pacienta na toto místo je plánován na pozdější dobu."
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : "aktivní"
+    },
+    {
+      "id" : "active@definition",
+      "source" : "The patient is currently at this location, or was between the period specified.\r\rA system may update these records when the patient leaves the location to either reserved, or completed.",
+      "target" : "Pacient se na tomto místě právě nachází nebo se zde nacházel v uvedeném období.\r\rPři odchodu pacienta z tohoto místa může systém změnit stav příslušných záznamů na „rezervováno“ nebo „ukončeno“."
+    },
+    {
+      "id" : "reserved",
+      "source" : "Reserved",
+      "target" : "rezervováno"
+    },
+    {
+      "id" : "reserved@definition",
+      "source" : "This location is held empty for this patient.",
+      "target" : "Toto místo je ponecháno volné pro tohoto pacienta."
+    },
+    {
+      "id" : "completed",
+      "source" : "Completed",
+      "target" : "ukončeno"
+    },
+    {
+      "id" : "completed@definition",
+      "source" : "The patient was at this location during the period specified.\r\rNot to be used when the patient is currently at the location.",
+      "target" : "Pacient se na tomto místě nacházel v uvedeném období.\r\rTento stav se nepoužívá, pokud se pacient na tomto místě právě nachází."
+    }]
+  }]
+}

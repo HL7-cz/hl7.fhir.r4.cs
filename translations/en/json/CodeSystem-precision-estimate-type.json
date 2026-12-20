@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-precision-estimate-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "CI",
+      "source" : "confidence interval",
+      "target" : "interval spolehlivosti"
+    },
+    {
+      "id" : "CI@definition",
+      "source" : "confidence interval.",
+      "target" : "Interval spolehlivosti."
+    },
+    {
+      "id" : "IQR",
+      "source" : "interquartile range",
+      "target" : "mezikvartilové rozpětí"
+    },
+    {
+      "id" : "IQR@definition",
+      "source" : "interquartile range.",
+      "target" : "Mezikvartilové rozpětí."
+    },
+    {
+      "id" : "SD",
+      "source" : "standard deviation",
+      "target" : "směrodatná odchylka"
+    },
+    {
+      "id" : "SD@definition",
+      "source" : "standard deviation.",
+      "target" : "Směrodatná odchylka."
+    },
+    {
+      "id" : "SE",
+      "source" : "standard error",
+      "target" : "standardní chyba"
+    },
+    {
+      "id" : "SE@definition",
+      "source" : "standard error.",
+      "target" : "Standardní chyba."
+    }]
+  }]
+}

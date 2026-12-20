@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-condition-state" original="Resource CodeSystem-condition-state" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-condition-state" resname="active">
+        <source>Active</source>
+        <target>aktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-state" resname="active@definition">
+        <source>The condition is active.</source>
+        <target>Zdravotní problém je aktivní.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-state" resname="inactive">
+        <source>Inactive</source>
+        <target>neaktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-state" resname="inactive@definition">
+        <source>The condition is inactive, but not resolved.</source>
+        <target>Zdravotní problém je neaktivní, ale dosud není vyřešen.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-state" resname="resolved">
+        <source>Resolved</source>
+        <target>vyřešený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-condition-state" resname="resolved@definition">
+        <source>The condition is resolved.</source>
+        <target>Zdravotní problém je vyřešen.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

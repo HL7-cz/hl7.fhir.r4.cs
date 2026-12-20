@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-property-representation" original="Resource CodeSystem-property-representation" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlAttr">
+        <source>XML Attribute</source>
+        <target>atribut XML</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlAttr@definition">
+        <source>In XML, this property is represented as an attribute not an element.</source>
+        <target>Tato vlastnost je v XML reprezentována jako atribut, nikoli jako element.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlText">
+        <source>XML Text</source>
+        <target>text XML</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xmlText@definition">
+        <source>This element is represented using the XML text attribute (primitives only).</source>
+        <target>Tento element je reprezentován pomocí textového atributu XML; pouze pro primitivní typy.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="typeAttr">
+        <source>Type Attribute</source>
+        <target>atribut typu</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="typeAttr@definition">
+        <source>The type of this element is indicated using xsi:type.</source>
+        <target>Typ tohoto elementu je uveden pomocí xsi:type.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="cdaText">
+        <source>CDA Text Format</source>
+        <target>textový formát CDA</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="cdaText@definition">
+        <source>Use CDA narrative instead of XHTML.</source>
+        <target>Místo XHTML se použije narativní text CDA.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xhtml">
+        <source>XHTML</source>
+        <target>XHTML</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-property-representation" resname="xhtml@definition">
+        <source>The property is represented using XHTML.</source>
+        <target>Vlastnost je reprezentována pomocí XHTML.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

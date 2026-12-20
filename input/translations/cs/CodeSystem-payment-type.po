@@ -1,0 +1,39 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/payment-type|4.0.1
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# en -> cs
+
+#: payment
+msgctxt "payment"
+msgid "Payment"
+msgstr "platba"
+
+#: payment@definition
+msgctxt "payment@definition"
+msgid "The amount is partial or complete settlement of the amounts due."
+msgstr "Částka představuje částečné nebo úplné vyrovnání splatných závazků."
+
+#: adjustment
+msgctxt "adjustment"
+msgid "Adjustment"
+msgstr "úprava"
+
+#: adjustment@definition
+msgctxt "adjustment@definition"
+msgid "The amount is an adjustment regarding claims already paid."
+msgstr "Částka představuje úpravu již uhrazených nároků na úhradu."
+
+#: advance
+msgctxt "advance"
+msgid "Advance"
+msgstr "záloha"
+
+#: advance@definition
+msgctxt "advance@definition"
+msgid "The amount is an advance against future claims."
+msgstr "Částka představuje zálohu na budoucí nároky na úhradu."

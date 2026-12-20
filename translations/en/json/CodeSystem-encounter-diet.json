@@ -1,0 +1,77 @@
+{
+  "id" : "CodeSystem-encounter-diet",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "vegetarian",
+      "source" : "Vegetarian",
+      "target" : "vegetariánská"
+    },
+    {
+      "id" : "vegetarian@definition",
+      "source" : "Food without meat, poultry or seafood.",
+      "target" : "Jídlo bez masa, drůbeže a mořských plodů."
+    },
+    {
+      "id" : "dairy-free",
+      "source" : "Dairy Free",
+      "target" : "bezlaktózová"
+    },
+    {
+      "id" : "dairy-free@definition",
+      "source" : "Excludes dairy products.",
+      "target" : "Bez mléčných výrobků."
+    },
+    {
+      "id" : "nut-free",
+      "source" : "Nut Free",
+      "target" : "bezořechová"
+    },
+    {
+      "id" : "nut-free@definition",
+      "source" : "Excludes ingredients containing nuts.",
+      "target" : "Bez přísad s obsahem ořechů."
+    },
+    {
+      "id" : "gluten-free",
+      "source" : "Gluten Free",
+      "target" : "bezlepková"
+    },
+    {
+      "id" : "gluten-free@definition",
+      "source" : "Excludes ingredients containing gluten.",
+      "target" : "Bez přísad s obsahem lepku."
+    },
+    {
+      "id" : "vegan",
+      "source" : "Vegan",
+      "target" : "veganská"
+    },
+    {
+      "id" : "vegan@definition",
+      "source" : "Food without meat, poultry, seafood, eggs, dairy products and other animal-derived substances.",
+      "target" : "Jídlo bez masa, drůbeže, mořských plodů, vajec, mléčných výrobků a dalších látek živočišného původu."
+    },
+    {
+      "id" : "halal",
+      "source" : "Halal",
+      "target" : "halal"
+    },
+    {
+      "id" : "halal@definition",
+      "source" : "Foods that conform to Islamic law.",
+      "target" : "Potraviny, které jsou v souladu s islámskými stravovacími zásadami."
+    },
+    {
+      "id" : "kosher",
+      "source" : "Kosher",
+      "target" : "košer"
+    },
+    {
+      "id" : "kosher@definition",
+      "source" : "Foods that conform to Jewish dietary law.",
+      "target" : "Potraviny, které splňují požadavky židovských stravovacích zásad."
+    }]
+  }]
+}

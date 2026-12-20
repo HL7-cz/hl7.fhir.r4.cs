@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-contactentity-type",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "BILL",
+      "source" : "Billing",
+      "target" : "fakturace"
+    },
+    {
+      "id" : "BILL@definition",
+      "source" : "Contact details for information regarding to billing/general finance enquiries.",
+      "target" : "Kontaktní údaje pro dotazy týkající se fakturace a obecných finančních záležitostí."
+    },
+    {
+      "id" : "ADMIN",
+      "source" : "Administrative",
+      "target" : "administrativa"
+    },
+    {
+      "id" : "ADMIN@definition",
+      "source" : "Contact details for administrative enquiries.",
+      "target" : "Kontaktní údaje pro administrativní dotazy."
+    },
+    {
+      "id" : "HR",
+      "source" : "Human Resource",
+      "target" : "personální záležitosti"
+    },
+    {
+      "id" : "HR@definition",
+      "source" : "Contact details for issues related to Human Resources, such as staff matters, OH&S etc.",
+      "target" : "Kontaktní údaje pro personální záležitosti, například zaměstnanecké otázky nebo bezpečnost a ochranu zdraví při práci."
+    },
+    {
+      "id" : "PAYOR",
+      "source" : "Payor",
+      "target" : "plátce"
+    },
+    {
+      "id" : "PAYOR@definition",
+      "source" : "Contact details for dealing with issues related to insurance claims/adjudication/payment.",
+      "target" : "Kontaktní údaje pro řešení záležitostí souvisejících s pojistnými nároky, jejich posouzením a úhradou."
+    },
+    {
+      "id" : "PATINF",
+      "source" : "Patient",
+      "target" : "informace pro pacienty"
+    },
+    {
+      "id" : "PATINF@definition",
+      "source" : "Generic information contact for patients.",
+      "target" : "Obecný informační kontakt pro pacienty."
+    },
+    {
+      "id" : "PRESS",
+      "source" : "Press",
+      "target" : "média"
+    },
+    {
+      "id" : "PRESS@definition",
+      "source" : "Dedicated contact point for matters relating to press enquiries.",
+      "target" : "Vyhrazený kontakt pro dotazy médií."
+    }]
+  }]
+}

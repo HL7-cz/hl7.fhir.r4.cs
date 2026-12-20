@@ -1,0 +1,67 @@
+{
+  "id" : "CodeSystem-procedure-progress-status-codes",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "in-operating-room",
+      "source" : "In Operating Room",
+      "target" : "na operačním sále"
+    },
+    {
+      "id" : "in-operating-room@definition",
+      "source" : "A patient is in the Operating Room.",
+      "target" : "Pacient je na operačním sále."
+    },
+    {
+      "id" : "prepared",
+      "source" : "Prepared",
+      "target" : "připraven"
+    },
+    {
+      "id" : "prepared@definition",
+      "source" : "The patient is prepared for a procedure.",
+      "target" : "Pacient je připraven k výkonu."
+    },
+    {
+      "id" : "anesthesia-induced",
+      "source" : "Anesthesia Induced",
+      "target" : "v anestezii"
+    },
+    {
+      "id" : "anesthesia-induced@definition",
+      "source" : "The patient is under anesthesia.",
+      "target" : "Pacient je v anestezii."
+    },
+    {
+      "id" : "open-incision",
+      "source" : "Open Incision",
+      "target" : "otevřená operační rána"
+    },
+    {
+      "id" : "open-incision@definition",
+      "source" : "The patient has open incision(s).",
+      "target" : "Pacient má otevřenou operační ránu nebo rány."
+    },
+    {
+      "id" : "closed-incision",
+      "source" : "Closed Incision",
+      "target" : "uzavřená operační rána"
+    },
+    {
+      "id" : "closed-incision@definition",
+      "source" : "The patient has incision(s) closed.",
+      "target" : "Operační rána nebo rány pacienta jsou uzavřeny."
+    },
+    {
+      "id" : "in-recovery-room",
+      "source" : "In Recovery Room",
+      "target" : "na dospávacím pokoji"
+    },
+    {
+      "id" : "in-recovery-room@definition",
+      "source" : "The patient is in the recovery room.",
+      "target" : "Pacient je na dospávacím pokoji."
+    }]
+  }]
+}

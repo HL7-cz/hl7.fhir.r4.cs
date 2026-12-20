@@ -1,0 +1,97 @@
+{
+  "id" : "CodeSystem-encounter-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "planned",
+      "source" : "Planned",
+      "target" : "plánováno"
+    },
+    {
+      "id" : "planned@definition",
+      "source" : "The Encounter has not yet started.",
+      "target" : "Událost poskytování zdravotní péče ještě nezačala."
+    },
+    {
+      "id" : "arrived",
+      "source" : "Arrived",
+      "target" : "pacient se dostavil"
+    },
+    {
+      "id" : "arrived@definition",
+      "source" : "The Patient is present for the encounter, however is not currently meeting with a practitioner.",
+      "target" : "Pacient je přítomen za účelem poskytnutí zdravotní péče, ale právě neprobíhá jeho kontakt se zdravotnickým pracovníkem."
+    },
+    {
+      "id" : "triaged",
+      "source" : "Triaged",
+      "target" : "po triáži"
+    },
+    {
+      "id" : "triaged@definition",
+      "source" : "The patient has been assessed for the priority of their treatment based on the severity of their condition.",
+      "target" : "Na základě závažnosti stavu pacienta byla posouzena naléhavost jeho ošetření."
+    },
+    {
+      "id" : "in-progress",
+      "source" : "In Progress",
+      "target" : "probíhá"
+    },
+    {
+      "id" : "in-progress@definition",
+      "source" : "The Encounter has begun and the patient is present / the practitioner and the patient are meeting.",
+      "target" : "Událost poskytování zdravotní péče byla zahájena a pacient je přítomen, respektive probíhá kontakt pacienta se zdravotnickým pracovníkem."
+    },
+    {
+      "id" : "onleave",
+      "source" : "On Leave",
+      "target" : "pacient dočasně nepřítomen"
+    },
+    {
+      "id" : "onleave@definition",
+      "source" : "The Encounter has begun, but the patient is temporarily on leave.",
+      "target" : "Událost poskytování zdravotní péče byla zahájena, ale pacient je dočasně nepřítomen."
+    },
+    {
+      "id" : "finished",
+      "source" : "Finished",
+      "target" : "ukončeno"
+    },
+    {
+      "id" : "finished@definition",
+      "source" : "The Encounter has ended.",
+      "target" : "Událost poskytování zdravotní péče byla ukončena."
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : "zrušeno"
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The Encounter has ended before it has begun.",
+      "target" : "Událost poskytování zdravotní péče byla zrušena ještě před zahájením."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "This instance should not have been part of this patient's medical record.",
+      "target" : "Tento záznam neměl být součástí zdravotnické dokumentace tohoto pacienta."
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : "neznámý"
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The encounter status is unknown. Note that \"unknown\" is a value of last resort and every attempt should be made to provide a meaningful value other than \"unknown\".",
+      "target" : "Stav události poskytování zdravotní péče není znám. Hodnota „neznámý“ se používá pouze jako krajní možnost; vždy je třeba usilovat o uvedení jiné, významově odpovídající hodnoty."
+    }]
+  }]
+}

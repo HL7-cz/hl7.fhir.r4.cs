@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-process-priority" original="Resource CodeSystem-process-priority" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-process-priority" resname="stat">
+        <source>Immediate</source>
+        <target>okamžitě</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-process-priority" resname="stat@definition">
+        <source>Immediately in real time.</source>
+        <target>Okamžitě, v reálném čase.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-process-priority" resname="normal">
+        <source>Normal</source>
+        <target>běžná priorita</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-process-priority" resname="normal@definition">
+        <source>With best effort.</source>
+        <target>S vynaložením maximálního úsilí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-process-priority" resname="deferred">
+        <source>Deferred</source>
+        <target>odloženo</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-process-priority" resname="deferred@definition">
+        <source>Later, when possible.</source>
+        <target>Později, až to bude možné.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

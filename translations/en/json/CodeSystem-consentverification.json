@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-consentverification",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "family",
+      "source" : "FamilyVerified",
+      "target" : "ověřeno rodinou nebo osobou se vztahem k pacientovi"
+    },
+    {
+      "id" : "family@definition",
+      "source" : "Verification by Family/RelatedPerson",
+      "target" : "Ověření rodinou nebo osobou se vztahem k pacientovi."
+    },
+    {
+      "id" : "validation",
+      "source" : "Validation",
+      "target" : "opakované ověření"
+    },
+    {
+      "id" : "validation@definition",
+      "source" : "Periodic Re-validation of Grantee decision",
+      "target" : "Pravidelné opakované ověřování rozhodnutí příjemce oprávnění."
+    }]
+  }]
+}

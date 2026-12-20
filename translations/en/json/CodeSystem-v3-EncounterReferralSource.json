@@ -1,0 +1,52 @@
+{
+  "id" : "CodeSystem-v3-EncounterReferralSource",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "CREF",
+      "source" : "clinical referral",
+      "target" : "doporučení ze zdravotnického pracoviště"
+    },
+    {
+      "id" : "ER",
+      "source" : "emergency room",
+      "target" : "urgentní příjem"
+    },
+    {
+      "id" : "HREF",
+      "source" : "HMO referral",
+      "target" : ""
+    },
+    {
+      "id" : "LENF",
+      "source" : "court/law enforcement organization",
+      "target" : "soud nebo orgán činný v trestním řízení"
+    },
+    {
+      "id" : "PREF",
+      "source" : "physician referral",
+      "target" : "doporučení od lékaře"
+    },
+    {
+      "id" : "THSP",
+      "source" : "transfer from hospital",
+      "target" : "překlad z nemocnice"
+    },
+    {
+      "id" : "TOHCF",
+      "source" : "transfer from another healthcare facility",
+      "target" : "překlad z jiného zdravotnického zařízení"
+    },
+    {
+      "id" : "TSNF",
+      "source" : "transfer from skilled nursing facility",
+      "target" : "překlad ze zařízení odborné ošetřovatelské péče"
+    },
+    {
+      "id" : "WI",
+      "source" : "walk-in",
+      "target" : "příchod bez doporučení"
+    }]
+  }]
+}

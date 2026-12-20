@@ -1,0 +1,101 @@
+
+# null
+#: hosp-trans
+msgid "Transferred from other hospital"
+msgstr "předán z jiné nemocnice"
+
+# null
+#: hosp-trans@definition
+msgid "The Patient has been transferred from another hospital for this encounter."
+msgstr "Pacient byl pro tuto událost předán/přeložen z jiné nemocnice."
+
+# null
+#: emd
+msgid "From accident/emergency department"
+msgstr "z oddělení urgentní péče"
+
+# null
+#: emd@definition
+msgid "The patient has been transferred from the emergency department within the hospital. This is typically used in the transition to an inpatient encounter"
+msgstr "Pacient byl předán z oddělení urgentního příjmu v rámci této nemocnice. K tomuto postupu se obvykle přistupuje při převodu pacienta na lůžkové oddělení."
+
+# null
+#: outp
+msgid "From outpatient department"
+msgstr "z ambulance"
+
+# null
+#: outp@definition
+msgid "The patient has been transferred from an outpatient department within the hospital."
+msgstr "Pacient byl předán z ambulantního oddělení této nemocnice."
+
+# null
+#: born
+msgid "Born in hospital"
+msgstr "narozen v nemocnici"
+
+# null
+#: born@definition
+msgid "The patient is a newborn and the encounter will track the baby related activities (as opposed to the Mothers encounter - that may be associated using the newborn encounters partof property)"
+msgstr "Pacientem je novorozenec a v rámci této události budou zaznamenávány činnosti související s dítětem (na rozdíl od události „Matka“, kterou lze propojit pomocí vlastnosti partOf „události novorozence“)."
+
+# null
+#: gp
+msgid "General Practitioner referral"
+msgstr "doporučení od praktického lékaře"
+
+# null
+#: gp@definition
+msgid "The patient has been admitted due to a referred from a General Practitioner."
+msgstr "Pacient byl přijat na základě doporučení praktického lékaře."
+
+# null
+#: mp
+msgid "Medical Practitioner/physician referral"
+msgstr "doporučení od specialisty"
+
+# null
+#: mp@definition
+msgid "The patient has been admitted due to a referred from a Specialist (as opposed to a General Practitioner)."
+msgstr "Pacient byl přijat na základě doporučení od specialisty (nikoli od praktického lékaře)."
+
+# null
+#: nursing
+msgid "From nursing home"
+msgstr "předán ze zařízení ošetřovatelské péče"
+
+# null
+#: nursing@definition
+msgid "The patient has been transferred from a nursing home."
+msgstr "Pacient byl předán ze zařízení ošetřovatelské péče či s pečovatelskou službou."
+
+# null
+#: psych
+msgid "From psychiatric hospital"
+msgstr "z psychiatrické nemocnice"
+
+# null
+#: psych@definition
+msgid "The patient has been transferred from a psychiatric facility."
+msgstr "Pacient byl převezen z psychiatrického zařízení."
+
+# null
+#: rehab
+msgid "From rehabilitation facility"
+msgstr "z rehabilitační péče"
+
+# null
+#: rehab@definition
+msgid "The patient has been transferred from a rehabilitation facility or clinic."
+msgstr "Pacient byl předán z rehabilitačního zařízení nebo kliniky."
+
+# null
+#: other
+msgid "Other"
+msgstr "jiný"
+
+# null
+#: other@definition
+msgid "The patient has been admitted from a source otherwise not specified here."
+msgstr "Pacient byl přijat ze zdroje, který zde není blíže určen."
+

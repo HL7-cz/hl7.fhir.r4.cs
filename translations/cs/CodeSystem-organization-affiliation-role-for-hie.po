@@ -1,3 +1,4 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/organization-affiliation-role-for-hie|2.0.0
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -10,49 +11,49 @@ msgstr ""
 #: HieInitiator
 msgctxt "HieInitiator"
 msgid "HIE Initiator"
-msgstr ""
+msgstr "iniciátor výměny zdravotnických informací"
 
 #: HieInitiator@definition
 msgctxt "HieInitiator@definition"
 msgid "Indicate that the organization referenced in .participatingOrganization is a member of the network led by the organization mentioned in .organization. It has both the permission and the intention to request data from other members of the network. In this context, OrganizationAffiliation.endpoint refers to the endpoint utilized by .participatingOrganization to make requests to the Initiating Gateway, acting under the authority of .organization."
-msgstr ""
+msgstr "Organizace uvedená v .participatingOrganization je členem sítě vedené organizací uvedenou v .organization. Má oprávnění i záměr vyžadovat údaje od ostatních členů sítě. OrganizationAffiliation.endpoint zde označuje koncový bod, který .participatingOrganization používá k odesílání požadavků na iniciující bránu jednající z pověření .organization."
 
 #: HieResponder
 msgctxt "HieResponder"
 msgid "HIE Responder"
-msgstr ""
+msgstr "respondent výměny zdravotnických informací"
 
 #: HieResponder@definition
 msgctxt "HieResponder@definition"
 msgid "Indicate that the organization linked in .participatingOrganization is a member of the network overseen by the organization in .organization. It possesses an Endpoint capable of receiving requests from other network members that maintain an HIEInitiator relationship with the network's governing organization. In this context, OrganizationAffiliation.endpoint includes endpoints utilized by other network members to transmit requests to .participatingOrganization. This Endpoint may also serve Initiating and Responding gateways operated by .organization."
-msgstr ""
+msgstr "Organizace uvedená v .participatingOrganization je členem sítě spravované organizací uvedenou v .organization. Má koncový bod Endpoint schopný přijímat požadavky od ostatních členů sítě, kteří mají ke spravující organizaci vztah HIEInitiator. OrganizationAffiliation.endpoint zde zahrnuje koncové body, které ostatní členové sítě používají k odesílání požadavků organizaci .participatingOrganization. Tento koncový bod může obsluhovat také iniciující a odpovídající brány provozované organizací .organization."
 
 #: PartnerConnectivity
 msgctxt "PartnerConnectivity"
 msgid "Partner Connectivity"
-msgstr ""
+msgstr "přímé propojení partnerů"
 
 #: PartnerConnectivity@definition
 msgctxt "PartnerConnectivity@definition"
 msgid "Indicate that .participatingOrganization should be able to directly contact .organization via .Endpoint. It does not assert the availability of connectivity for any organizations other than those two directly linked through the OrganizationAffiliation Resource. It's important to note that many document-sharing networks might opt to distribute the information required to establish these connections out of band, rather than through the directory."
-msgstr ""
+msgstr "Organizace .participatingOrganization má mít možnost přímo kontaktovat .organization prostřednictvím .Endpoint. Tento vztah nevyjadřuje dostupnost spojení pro jiné organizace než pro dvě organizace přímo propojené zdrojem OrganizationAffiliation. Mnohé sítě pro sdílení dokumentů mohou informace potřebné k navázání těchto spojení distribuovat jinou cestou než prostřednictvím adresáře."
 
 #: DocShareFederateInt
 msgctxt "DocShareFederateInt"
 msgid "Document Sharing Federated Internal"
-msgstr ""
+msgstr "federované sdílení dokumentů uvnitř sítě"
 
 #: DocShareFederateInt@definition
 msgctxt "DocShareFederateInt@definition"
 msgid "Indicate that documents from .participatingOrganization are accessible to organizations within the network through communication with the network's Initiating Gateway, which is operated by .organization. In this context, 'within the network' refers to organizations that maintain an HIEInitiator relationship with .organization. This code is analogous to the DocShare-federate code in mCSD (Mobile Care Services Directory), but its scope is confined to organizations internal to the network."
-msgstr ""
+msgstr "Dokumenty organizace .participatingOrganization jsou dostupné organizacím uvnitř sítě prostřednictvím komunikace s iniciující bránou sítě, kterou provozuje .organization. „Uvnitř sítě“ zde označuje organizace se vztahem HIEInitiator k .organization. Tento kód je obdobou kódu DocShare-federate v mCSD (Mobile Care Services Directory), ale jeho působnost je omezena na organizace uvnitř sítě."
 
 #: DocShareFederateExt
 msgctxt "DocShareFederateExt"
 msgid "Document Sharing Federated External"
-msgstr ""
+msgstr "federované sdílení dokumentů mimo síť"
 
 #: DocShareFederateExt@definition
 msgctxt "DocShareFederateExt@definition"
 msgid "Indicate that documents from .participatingOrganization are accessible to organizations outside the network through communication with the network's Responding Gateway, operated by .organization. Here, 'outside the network' refers to organizations that do not have a child relationship with .organization, yet possess upper-level network or peer connectivity with that organization. This code is analogous to the DocShare-federate code in mCSD (Mobile Care Services Directory), but its scope is restricted to organizations external to the network."
-msgstr ""
+msgstr "Dokumenty organizace .participatingOrganization jsou dostupné organizacím mimo síť prostřednictvím komunikace s odpovídající bránou provozovanou .organization. „Mimo síť“ zde označuje organizace, které nejsou podřízené organizaci .organization, ale mají s ní propojení na úrovni nadřazené sítě nebo rovnocenných partnerů. Tento kód je obdobou kódu DocShare-federate v mCSD (Mobile Care Services Directory), ale jeho působnost je omezena na organizace mimo síť."

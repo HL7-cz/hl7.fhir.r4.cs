@@ -1,0 +1,57 @@
+{
+  "id" : "CodeSystem-property-representation",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "xmlAttr",
+      "source" : "XML Attribute",
+      "target" : "atribut XML"
+    },
+    {
+      "id" : "xmlAttr@definition",
+      "source" : "In XML, this property is represented as an attribute not an element.",
+      "target" : "Tato vlastnost je v XML reprezentována jako atribut, nikoli jako element."
+    },
+    {
+      "id" : "xmlText",
+      "source" : "XML Text",
+      "target" : "text XML"
+    },
+    {
+      "id" : "xmlText@definition",
+      "source" : "This element is represented using the XML text attribute (primitives only).",
+      "target" : "Tento element je reprezentován pomocí textového atributu XML; pouze pro primitivní typy."
+    },
+    {
+      "id" : "typeAttr",
+      "source" : "Type Attribute",
+      "target" : "atribut typu"
+    },
+    {
+      "id" : "typeAttr@definition",
+      "source" : "The type of this element is indicated using xsi:type.",
+      "target" : "Typ tohoto elementu je uveden pomocí xsi:type."
+    },
+    {
+      "id" : "cdaText",
+      "source" : "CDA Text Format",
+      "target" : "textový formát CDA"
+    },
+    {
+      "id" : "cdaText@definition",
+      "source" : "Use CDA narrative instead of XHTML.",
+      "target" : "Místo XHTML se použije narativní text CDA."
+    },
+    {
+      "id" : "xhtml",
+      "source" : "XHTML",
+      "target" : "XHTML"
+    },
+    {
+      "id" : "xhtml@definition",
+      "source" : "The property is represented using XHTML.",
+      "target" : "Vlastnost je reprezentována pomocí XHTML."
+    }]
+  }]
+}

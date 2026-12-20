@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-composition-altcode-kind" original="Resource CodeSystem-composition-altcode-kind" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="alternate">
+        <source>Alternate Code</source>
+        <target>alternativní kód</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="alternate@definition">
+        <source>The code is an alternative code that can be used in any of the circumstances that the primary code can be used.</source>
+        <target>Kód je alternativou, kterou lze použít za všech okolností, za nichž lze použít primární kód.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="deprecated">
+        <source>Deprecated</source>
+        <target>nedoporučený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="deprecated@definition">
+        <source>The code should no longer be used, but was used in the past.</source>
+        <target>Kód byl používán v minulosti, ale již se nemá používat.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="case-insensitive">
+        <source>Case Insensitive</source>
+        <target>nerozlišující velikost písmen</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="case-insensitive@definition">
+        <source>The code is an alternative to be used when a case insensitive code is required (when the primary codes are case sensitive).</source>
+        <target>Kód se použije pokud je požadováno aby kód nerozlišoval velikost písmen, na rozdíl od kódů rozlišujících velikost písmen.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="case-sensitive">
+        <source>Case Sensitive</source>
+        <target>rozlišující velikost písmen</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="case-sensitive@definition">
+        <source>The code is an alternative to be used when a case sensitive code is required (when the primary codes are case insensitive).</source>
+        <target>Kód se použije v případech, kdy je požadován kód rozlišující velikost písmen, na rozdíl od kódů nerozlišujících velikost písmen.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="expression">
+        <source>Expression</source>
+        <target>výraz</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-composition-altcode-kind" resname="expression@definition">
+        <source>The code is an alternative for the primary code that is built using the expression grammar defined by the code system.</source>
+        <target>Kód se použije v případech kdy je kód vytvořen pomocí gramatiky výrazů definované daným kódovým systémem.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

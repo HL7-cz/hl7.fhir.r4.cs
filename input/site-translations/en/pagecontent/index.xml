@@ -1,0 +1,10 @@
+<div xmlns="http://www.w3.org/1999/xhtml">
+  <p>The Czech language pack for HL7 FHIR R4 is maintained by HL7 Czech Republic.
+    It contains Czech translations of FHIR code systems and other FHIR resources.</p>
+  <p>It also includes Czech names for BCP 47 languages and ISO 3166-1 countries.
+    Translations are distributed as supplements to the original code systems.</p>
+  <p>Available content is listed in the <a href="artifacts.html">translation summary</a>.</p>
+  <h3>Using the translations</h3>
+  <p>Global supplements are applied automatically when the terminology server has loaded them and supports their global use. Request the language <code>cs</code> for Czech names (for example, with <code>displayLanguage=cs</code> when expanding a ValueSet).</p>
+  <p>Continue to use the original code system identifier in <code>Coding.system</code> and <code>ValueSet.compose.include.system</code>, for example <code>urn:ietf:bcp:47</code> or <code>urn:iso:std:iso:3166</code>. Do not substitute the supplement URL in these elements. Ordinary use of these global translations does not require an explicit supplement reference in the ValueSet.</p>
+</div>

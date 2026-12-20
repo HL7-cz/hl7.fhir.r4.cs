@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-publication-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "draft",
+      "source" : "Draft",
+      "target" : "návrh"
+    },
+    {
+      "id" : "draft@definition",
+      "source" : "This resource is still under development and is not yet considered to be ready for normal use.",
+      "target" : "Tento zdroj je stále ve vývoji a dosud není považován za připravený k běžnému použití."
+    },
+    {
+      "id" : "active",
+      "source" : "Active",
+      "target" : "aktivní"
+    },
+    {
+      "id" : "active@definition",
+      "source" : "This resource is ready for normal use.",
+      "target" : "Tento zdroj je připraven k běžnému použití."
+    },
+    {
+      "id" : "retired",
+      "source" : "Retired",
+      "target" : "vyřazený"
+    },
+    {
+      "id" : "retired@definition",
+      "source" : "This resource has been withdrawn or superseded and should no longer be used.",
+      "target" : "Tento zdroj byl stažen nebo nahrazen a již se nemá používat."
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : "neznámý"
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The authoring system does not know which of the status values currently applies for this resource.  Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, it's just not known which one.",
+      "target" : "Vytvářející systém neví, který stav se na tento zdroj vztahuje. Koncept se nepoužívá ve významu „jiný“; předpokládá se některý z uvedených stavů, ale není známo který."
+    }]
+  }]
+}

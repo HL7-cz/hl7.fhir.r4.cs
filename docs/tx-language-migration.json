@@ -1,0 +1,1371 @@
+{
+  "checkedOn": "2026-12-13",
+  "legacyPackage": "hl7.fhir.cz.tx-terminology#1.0.0",
+  "legacyArchive": "build_package/hl7.fhir.cz.tx-terminology#1.0.0/20261123-171138/hl7.fhir.cz.tx-terminology-1.0.0.tgz (tx-terminology repository)",
+  "server": "https://tx.hl7.cz/r4",
+  "serverVerification": "All 17 legacy supplement canonical URLs, resource versions and supplemented canonicals match live server metadata. content search filter was not applied by the server; all 2080 CodeSystem entries were read across two pages. Package membership is established from the local archive, not from server search.",
+  "languagePackage": "hl7.fhir.r4.cs#0.1.0",
+  "languagePackageSha256": "f2dc7a6db6477b60d0ce7e5ca909e531bdc262b98f5ae8af941891d86f6355f0",
+  "entries": [
+    {
+      "old_id": "absent-unknown-uv-ips-cz",
+      "old_url": "https://ncez.mzcr.cz/terminology/CodeSystem/absent-unknown-uv-ips-cz",
+      "old_target": "http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips|1.1.0",
+      "destination": "Keep separate from hl7.fhir.r4.cs; retain current distribution during this migration",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 15,
+      "new_codes": null,
+      "missing_codes": [
+        "no-allergy-info",
+        "no-device-info",
+        "no-immunization-info",
+        "no-known-allergies",
+        "no-known-devices",
+        "no-known-environmental-allergies",
+        "no-known-food-allergies",
+        "no-known-immunizations",
+        "no-known-medication-allergies",
+        "no-known-medications",
+        "no-known-problems",
+        "no-known-procedures",
+        "no-medication-info",
+        "no-problem-info",
+        "no-procedure-info"
+      ],
+      "label_differences": [],
+      "references": [
+        "eHDSIAbsentOrUnknownAllergy.extension[0].valueCanonical",
+        "eHDSIAbsentOrUnknownDevice.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "administrative-gender-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/administrative-gender-cz",
+      "old_target": "http://hl7.org/fhir/administrative-gender|4.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-administrative-gender",
+      "new_target": "http://hl7.org/fhir/administrative-gender|5.0.0",
+      "status": "overlap-review-required",
+      "old_codes": 4,
+      "new_codes": 4,
+      "missing_codes": [],
+      "label_differences": [],
+      "references": [
+        "administrative-gender-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "allergy-intolerance-category-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/allergy-intolerance-category-cz",
+      "old_target": "http://hl7.org/fhir/allergy-intolerance-category",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-allergy-intolerance-category",
+      "new_target": "http://hl7.org/fhir/allergy-intolerance-category|5.0.0",
+      "status": "overlap-review-required",
+      "old_codes": 4,
+      "new_codes": 4,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "biologic",
+          "old": [
+            "biologický"
+          ],
+          "new": [
+            "biologický přípravek"
+          ]
+        }
+      ],
+      "references": [
+        "allergy-intolerance-category-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "allergy-intolerance-clinical-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/allergy-intolerance-clinical-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical|1.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-allergyintolerance-clinical",
+      "new_target": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical|0.5.0",
+      "status": "overlap-review-required",
+      "old_codes": 3,
+      "new_codes": 3,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "resolved",
+          "old": [
+            "vyřešeno"
+          ],
+          "new": [
+            "již nepřítomná"
+          ]
+        }
+      ],
+      "references": [
+        "allergy-intolerance-clinical-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "allergy-intolerance-criticality-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/allergy-intolerance-criticality-cz",
+      "old_target": "http://hl7.org/fhir/allergy-intolerance-criticality|4.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-allergy-intolerance-criticality",
+      "new_target": "http://hl7.org/fhir/allergy-intolerance-criticality|5.0.0",
+      "status": "overlap-review-required",
+      "old_codes": 3,
+      "new_codes": 3,
+      "missing_codes": [],
+      "label_differences": [],
+      "references": [
+        "allergy-intolerance-criticality-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "allergy-intolerance-type-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/allergy-intolerance-type-cz",
+      "old_target": "http://hl7.org/fhir/allergy-intolerance-type|4.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-allergy-intolerance-type",
+      "new_target": "http://hl7.org/fhir/allergy-intolerance-type|5.0.0",
+      "status": "overlap-review-required",
+      "old_codes": 2,
+      "new_codes": 2,
+      "missing_codes": [],
+      "label_differences": [],
+      "references": [
+        "allergy-intolerance-type-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "allergy-intolerance-verification-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/allergy-intolerance-verification-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification|1.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-allergyintolerance-verification",
+      "new_target": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification|0.5.0",
+      "status": "overlap-review-required",
+      "old_codes": 4,
+      "new_codes": 4,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "entered-in-error",
+          "old": [
+            "chybně zadáno"
+          ],
+          "new": [
+            "zadáno chybně"
+          ]
+        }
+      ],
+      "references": [
+        "allergy-intolerance-verification-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "bcp47-cs-supplement",
+      "old_url": "https://ncez.mzcr.cz/terminology/CodeSystem/bcp47-cs-supplement",
+      "old_target": "urn:ietf:bcp:47",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/bcp47-cs",
+      "new_target": "urn:ietf:bcp:47",
+      "status": "overlap-review-required",
+      "old_codes": 117,
+      "new_codes": 670,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "ee",
+          "old": [
+            "eveština"
+          ],
+          "new": [
+            "eweština"
+          ]
+        },
+        {
+          "code": "es",
+          "old": [
+            "španělština, kastilština"
+          ],
+          "new": [
+            "španělština"
+          ]
+        },
+        {
+          "code": "ig",
+          "old": [
+            "iboština"
+          ],
+          "new": [
+            "igboština"
+          ]
+        },
+        {
+          "code": "km",
+          "old": [
+            "khmerština"
+          ],
+          "new": [
+            "khmérština"
+          ]
+        },
+        {
+          "code": "sg",
+          "old": [
+            "sangoština"
+          ],
+          "new": [
+            "sangština"
+          ]
+        },
+        {
+          "code": "ln",
+          "old": [
+            "ngalština"
+          ],
+          "new": [
+            "lingalština"
+          ]
+        },
+        {
+          "code": "om",
+          "old": [
+            "oromo"
+          ],
+          "new": [
+            "oromština"
+          ]
+        },
+        {
+          "code": "ti",
+          "old": [
+            "tigriňňa"
+          ],
+          "new": [
+            "tigrinijština"
+          ]
+        },
+        {
+          "code": "ca",
+          "old": [
+            "katalánština, valencijština"
+          ],
+          "new": [
+            "katalánština"
+          ]
+        },
+        {
+          "code": "el",
+          "old": [
+            "řečtina (1453–)"
+          ],
+          "new": [
+            "řečtina"
+          ]
+        },
+        {
+          "code": "fy",
+          "old": [
+            "západní fríština"
+          ],
+          "new": [
+            "fríština (západní)"
+          ]
+        },
+        {
+          "code": "ii",
+          "old": [
+            "i, Nuosu"
+          ],
+          "new": [
+            "iština (sečuánská)"
+          ]
+        },
+        {
+          "code": "nl",
+          "old": [
+            "nizozemština, vlámština"
+          ],
+          "new": [
+            "nizozemština"
+          ]
+        },
+        {
+          "code": "qu",
+          "old": [
+            "kečujština"
+          ],
+          "new": [
+            "kečuánština"
+          ]
+        },
+        {
+          "code": "se",
+          "old": [
+            "severní sámština"
+          ],
+          "new": [
+            "sámština (severní)"
+          ]
+        },
+        {
+          "code": "si",
+          "old": [
+            "sinhalština, Sinhala"
+          ],
+          "new": [
+            "sinhálština"
+          ]
+        },
+        {
+          "code": "ky",
+          "old": [
+            "kirgizština, Kyrgyz"
+          ],
+          "new": [
+            "kyrgyzština"
+          ]
+        },
+        {
+          "code": "dz",
+          "old": [
+            "dzongkha"
+          ],
+          "new": [
+            "dzongkä"
+          ]
+        },
+        {
+          "code": "nd",
+          "old": [
+            "severní ndebelština"
+          ],
+          "new": [
+            "ndebele (Zimbabwe)"
+          ]
+        },
+        {
+          "code": "rw",
+          "old": [
+            "rwandština"
+          ],
+          "new": [
+            "kiňarwandština"
+          ]
+        },
+        {
+          "code": "ki",
+          "old": [
+            "kikujština, Gikuyu"
+          ],
+          "new": [
+            "kikujština"
+          ]
+        },
+        {
+          "code": "nb",
+          "old": [
+            "bokmål (norština)"
+          ],
+          "new": [
+            "norština (bokmål)"
+          ]
+        },
+        {
+          "code": "ug",
+          "old": [
+            "ujgurština, Uyghur"
+          ],
+          "new": [
+            "ujgurština"
+          ]
+        },
+        {
+          "code": "kl",
+          "old": [
+            "grónština, kalaallisut"
+          ],
+          "new": [
+            "grónština"
+          ]
+        },
+        {
+          "code": "rn",
+          "old": [
+            "rundština"
+          ],
+          "new": [
+            "kirundština"
+          ]
+        },
+        {
+          "code": "zu",
+          "old": [
+            "zulština"
+          ],
+          "new": [
+            "zuluština"
+          ]
+        },
+        {
+          "code": "lu",
+          "old": [
+            "katangská lubština"
+          ],
+          "new": [
+            "lubu-katanžština"
+          ]
+        },
+        {
+          "code": "nn",
+          "old": [
+            "nynorsk (norština)"
+          ],
+          "new": [
+            "norština (nynorsk)"
+          ]
+        }
+      ],
+      "references": []
+    },
+    {
+      "old_id": "coverage-selfpay-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/coverage-selfpay-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/coverage-selfpay|1.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-coverage-selfpay",
+      "new_target": "http://terminology.hl7.org/CodeSystem/coverage-selfpay|0.1.0",
+      "status": "overlap-review-required",
+      "old_codes": 1,
+      "new_codes": 1,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "pay",
+          "old": [
+            "úhrada"
+          ],
+          "new": [
+            "samoplátce"
+          ]
+        }
+      ],
+      "references": [
+        "cz-coverage-type.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "dcm-cz",
+      "old_url": "https://ncez.mzcr.cz/terminology/CodeSystem/dcm-cz",
+      "old_target": "http://dicom.nema.org/resources/ontology/DCM",
+      "destination": "Keep separate from hl7.fhir.r4.cs; retain current distribution during this migration",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 43,
+      "new_codes": null,
+      "missing_codes": [
+        "AR",
+        "BDUS",
+        "BI",
+        "BMD",
+        "CFM",
+        "CR",
+        "CT",
+        "DG",
+        "DMS",
+        "DX",
+        "ES",
+        "GM",
+        "IO",
+        "IVOCT",
+        "IVUS",
+        "KER",
+        "LEN",
+        "LS",
+        "MG",
+        "MR",
+        "NM",
+        "OAM",
+        "OCT",
+        "OP",
+        "OPM",
+        "OPT",
+        "OPTBSV",
+        "OPTENF",
+        "OPV",
+        "OSS",
+        "PA",
+        "PT",
+        "PX",
+        "RF",
+        "RG",
+        "RTIMAGE",
+        "SM",
+        "SRF",
+        "TG",
+        "US",
+        "VA",
+        "XA",
+        "XC"
+      ],
+      "label_differences": [],
+      "references": [
+        "cz-modality.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "iso-3166-cs-supplement",
+      "old_url": "https://ncez.mzcr.cz/terminology/CodeSystem/iso-3166-cs-supplement",
+      "old_target": "urn:iso:std:iso:3166",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/iso3166-1-cs",
+      "new_target": "urn:iso:std:iso:3166",
+      "status": "overlap-review-required",
+      "old_codes": 249,
+      "new_codes": 747,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "MO",
+          "old": [
+            "Macao"
+          ],
+          "new": [
+            "Macao – ZAO Číny"
+          ]
+        },
+        {
+          "code": "SB",
+          "old": [
+            "Šalomounovy ostrovy"
+          ],
+          "new": [
+            "Šalamounovy ostrovy"
+          ]
+        },
+        {
+          "code": "BQ",
+          "old": [
+            "Bonaire, Svatý Eustach a Saba"
+          ],
+          "new": [
+            "Karibské Nizozemsko"
+          ]
+        },
+        {
+          "code": "CG",
+          "old": [
+            "Konžská republika"
+          ],
+          "new": [
+            "Kongo – Brazzaville"
+          ]
+        },
+        {
+          "code": "MK",
+          "old": [
+            "Makedonie"
+          ],
+          "new": [
+            "Severní Makedonie"
+          ]
+        },
+        {
+          "code": "MF",
+          "old": [
+            "Svatý Martin (FR)"
+          ],
+          "new": [
+            "Svatý Martin (Francie)"
+          ]
+        },
+        {
+          "code": "CD",
+          "old": [
+            "Demokratická republika Kongo"
+          ],
+          "new": [
+            "Kongo – Kinshasa"
+          ]
+        },
+        {
+          "code": "FK",
+          "old": [
+            "Falklandy"
+          ],
+          "new": [
+            "Falklandské ostrovy"
+          ]
+        },
+        {
+          "code": "KR",
+          "old": [
+            "Korejská republika"
+          ],
+          "new": [
+            "Jižní Korea"
+          ]
+        },
+        {
+          "code": "PN",
+          "old": [
+            "Pitcairn"
+          ],
+          "new": [
+            "Pitcairnovy ostrovy"
+          ]
+        },
+        {
+          "code": "SZ",
+          "old": [
+            "Svazijsko"
+          ],
+          "new": [
+            "Eswatini"
+          ]
+        },
+        {
+          "code": "ZA",
+          "old": [
+            "Jižní Afrika"
+          ],
+          "new": [
+            "Jihoafrická republika"
+          ]
+        },
+        {
+          "code": "AX",
+          "old": [
+            "Alandy"
+          ],
+          "new": [
+            "Ålandy"
+          ]
+        },
+        {
+          "code": "GB",
+          "old": [
+            "Velká Británie"
+          ],
+          "new": [
+            "Spojené království"
+          ]
+        },
+        {
+          "code": "HM",
+          "old": [
+            "Heardův ostrov a MacDonaldovy ostrovy"
+          ],
+          "new": [
+            "Heardův ostrov a McDonaldovy ostrovy"
+          ]
+        },
+        {
+          "code": "PS",
+          "old": [
+            "Palestina"
+          ],
+          "new": [
+            "Palestinská území"
+          ]
+        },
+        {
+          "code": "SX",
+          "old": [
+            "Svatý Martin (NL)"
+          ],
+          "new": [
+            "Svatý Martin (Nizozemsko)"
+          ]
+        },
+        {
+          "code": "LK",
+          "old": [
+            "Šrí Lanka"
+          ],
+          "new": [
+            "Srí Lanka"
+          ]
+        },
+        {
+          "code": "PG",
+          "old": [
+            "Papua Nová Guinea"
+          ],
+          "new": [
+            "Papua-Nová Guinea"
+          ]
+        },
+        {
+          "code": "CC",
+          "old": [
+            "Kokosové (Keelingovy) ostrovy"
+          ],
+          "new": [
+            "Kokosové ostrovy"
+          ]
+        },
+        {
+          "code": "HK",
+          "old": [
+            "Hongkong"
+          ],
+          "new": [
+            "Hongkong – ZAO Číny"
+          ]
+        },
+        {
+          "code": "IM",
+          "old": [
+            "Man"
+          ],
+          "new": [
+            "Ostrov Man"
+          ]
+        },
+        {
+          "code": "KP",
+          "old": [
+            "Korejská lidově demokratická republika"
+          ],
+          "new": [
+            "Severní Korea"
+          ]
+        },
+        {
+          "code": "MM",
+          "old": [
+            "Myanmar"
+          ],
+          "new": [
+            "Myanmar (Barma)"
+          ]
+        },
+        {
+          "code": "PM",
+          "old": [
+            "Saint Pierre a Miquelon"
+          ],
+          "new": [
+            "Saint-Pierre a Miquelon"
+          ]
+        },
+        {
+          "code": "TF",
+          "old": [
+            "Francouzská jižní a antarktická území"
+          ],
+          "new": [
+            "Francouzská jižní území"
+          ]
+        }
+      ],
+      "references": []
+    },
+    {
+      "old_id": "reaction-event-severity-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/reaction-event-severity-cz",
+      "old_target": "http://hl7.org/fhir/reaction-event-severity|4.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 3,
+      "new_codes": null,
+      "missing_codes": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "label_differences": [],
+      "references": [
+        "allergy-intolerance-severity-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "request-priority-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/request-priority-cz",
+      "old_target": "http://hl7.org/fhir/request-priority|4.0.1",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": "https://hl7.cz/fhir/langs/cs/CodeSystem/cs-cs-request-priority",
+      "new_target": "http://hl7.org/fhir/request-priority|5.0.0",
+      "status": "overlap-review-required",
+      "old_codes": 4,
+      "new_codes": 4,
+      "missing_codes": [],
+      "label_differences": [
+        {
+          "code": "routine",
+          "old": [
+            "rutinně"
+          ],
+          "new": [
+            "běžná"
+          ]
+        },
+        {
+          "code": "urgent",
+          "old": [
+            "přednostně"
+          ],
+          "new": [
+            "naléhavá"
+          ]
+        },
+        {
+          "code": "asap",
+          "old": [
+            "ASAP"
+          ],
+          "new": [
+            "co nejdříve"
+          ]
+        },
+        {
+          "code": "stat",
+          "old": [
+            "STATIM"
+          ],
+          "new": [
+            "okamžitě"
+          ]
+        }
+      ],
+      "references": [
+        "request-priority-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "v2-0131-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/v2-0131-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/v2-0131|3.0.0",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 8,
+      "new_codes": null,
+      "missing_codes": [
+        "C",
+        "E",
+        "F",
+        "I",
+        "N",
+        "O",
+        "S",
+        "U"
+      ],
+      "label_differences": [],
+      "references": [
+        "contactrole-cz.extension[0].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "v3-ActCode-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/v3-ActCode-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 11,
+      "new_codes": null,
+      "missing_codes": [
+        "ACUTE",
+        "AMB",
+        "EMER",
+        "FLD",
+        "HH",
+        "HIP",
+        "IMP",
+        "NONAC",
+        "OBSENC",
+        "PRENC",
+        "_ActEncounterCode"
+      ],
+      "label_differences": [],
+      "references": [
+        "cz-coverage-type.extension[1].valueCanonical"
+      ]
+    },
+    {
+      "old_id": "v3-NullFlavor-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/v3-NullFlavor-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor|4.0.0",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 17,
+      "new_codes": null,
+      "missing_codes": [
+        "ASKU",
+        "DER",
+        "INV",
+        "MSK",
+        "NA",
+        "NASK",
+        "NAV",
+        "NAVU",
+        "NI",
+        "NINF",
+        "NP",
+        "OTH",
+        "PINF",
+        "QS",
+        "TRC",
+        "UNC",
+        "UNK"
+      ],
+      "label_differences": [],
+      "references": []
+    },
+    {
+      "old_id": "v3-RoleCode-cz",
+      "old_url": "https://hl7.cz/terminology/CodeSystem/v3-RoleCode-cz",
+      "old_target": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+      "destination": "hl7.fhir.r4.cs",
+      "new_url": null,
+      "new_target": null,
+      "status": "translation-missing",
+      "old_codes": 411,
+      "new_codes": null,
+      "missing_codes": [
+        "ACC",
+        "ACHFID",
+        "ACTMIL",
+        "ADOPT",
+        "ADOPTF",
+        "ADOPTM",
+        "ADOPTP",
+        "ALL",
+        "AMB",
+        "AMENDER",
+        "AMPUT",
+        "ANTIBIOT",
+        "ASSIST",
+        "AUNT",
+        "B",
+        "BF",
+        "BILL",
+        "BIOTH",
+        "BL",
+        "BMTC",
+        "BMTU",
+        "BR",
+        "BREAST",
+        "BRO",
+        "BROINLAW",
+        "C",
+        "CANC",
+        "CAPC",
+        "CARD",
+        "CAS",
+        "CASM",
+        "CATH",
+        "CCO",
+        "CCU",
+        "CHEST",
+        "CHILD",
+        "CHLDADOPT",
+        "CHLDFOST",
+        "CHLDINLAW",
+        "CHR",
+        "CLAIM",
+        "CLASSIFIER",
+        "CN",
+        "CNRP",
+        "CNRPM",
+        "CO",
+        "COAG",
+        "COCBEN",
+        "COMM",
+        "CONSENTER",
+        "CONSWIT",
+        "COPART",
+        "COUSN",
+        "CPCA",
+        "CRIMEVIC",
+        "CRP",
+        "CRPM",
+        "CRS",
+        "CSC",
+        "CVDX",
+        "DA",
+        "DADDR",
+        "DAU",
+        "DAUADOPT",
+        "DAUC",
+        "DAUFOST",
+        "DAUINLAW",
+        "DC",
+        "DEBR",
+        "DECLASSIFIER",
+        "DELEGATEE",
+        "DELEGATOR",
+        "DEPEN",
+        "DERM",
+        "DIFFABL",
+        "DOMPART",
+        "DOWNGRDER",
+        "DPOWATT",
+        "DR",
+        "DRIVCLASSIFIER",
+        "DU",
+        "DX",
+        "E",
+        "ECHO",
+        "ECON",
+        "ENDO",
+        "ENDOS",
+        "ENROLBKR",
+        "ENT",
+        "EPIL",
+        "ER",
+        "ERL",
+        "ETU",
+        "EXCEST",
+        "EXT",
+        "F",
+        "FAMDEP",
+        "FAMMEMB",
+        "FI",
+        "FM",
+        "FMC",
+        "FMRSPS",
+        "FRND",
+        "FSTUD",
+        "FTH",
+        "FTHFOST",
+        "FTHINLAW",
+        "FTWIN",
+        "FTWINBRO",
+        "FTWINSIS",
+        "FULLINS",
+        "G",
+        "GACH",
+        "GCHILD",
+        "GD",
+        "GDF",
+        "GDS",
+        "GDSF",
+        "GESTM",
+        "GGRFTH",
+        "GGRMTH",
+        "GGRPRN",
+        "GI",
+        "GIDX",
+        "GIM",
+        "GPARNT",
+        "GRANTEE",
+        "GRANTOR",
+        "GRFTH",
+        "GRMTH",
+        "GRNDCHILD",
+        "GRNDDAU",
+        "GRNDSON",
+        "GRPRN",
+        "GT",
+        "GUADLTM",
+        "GUARD",
+        "GYN",
+        "HAND",
+        "HANDIC",
+        "HBRO",
+        "HD",
+        "HEM",
+        "HLAB",
+        "HOSP",
+        "HPOWATT",
+        "HRAD",
+        "HSIB",
+        "HSIS",
+        "HTN",
+        "HU",
+        "HUSB",
+        "HUSCS",
+        "ICU",
+        "IEC",
+        "INDIG",
+        "INDIV",
+        "INFD",
+        "INJ",
+        "INJWKR",
+        "INLAB",
+        "INLAW",
+        "INPHARM",
+        "INTPRTER",
+        "INV",
+        "ITWIN",
+        "ITWINBRO",
+        "ITWINSIS",
+        "JURID",
+        "L",
+        "LOCHFID",
+        "LY",
+        "LYMPH",
+        "MAUNT",
+        "MBL",
+        "MCOUSN",
+        "MGDSF",
+        "MGEN",
+        "MGGRFTH",
+        "MGGRMTH",
+        "MGGRPRN",
+        "MGRFTH",
+        "MGRMTH",
+        "MGRPRN",
+        "MHSP",
+        "MIL",
+        "MOBL",
+        "MT",
+        "MTH",
+        "MTHFOST",
+        "MTHINLAW",
+        "MTHINLOAW",
+        "MU",
+        "MUNCLE",
+        "NAMED",
+        "NAT",
+        "NBOR",
+        "NBRO",
+        "NCCF",
+        "NCCS",
+        "NCHILD",
+        "NEPH",
+        "NEPHEW",
+        "NEUR",
+        "NFTH",
+        "NFTHF",
+        "NIECE",
+        "NIENE",
+        "NIENEPH",
+        "NMTH",
+        "NMTHF",
+        "NOK",
+        "NPRN",
+        "NS",
+        "NSIB",
+        "NSIS",
+        "O",
+        "OB",
+        "OF",
+        "OMS",
+        "ONCL",
+        "ONESELF",
+        "OPH",
+        "OPTC",
+        "ORG",
+        "ORTHO",
+        "OUTLAB",
+        "OUTPHARM",
+        "P",
+        "PAINCL",
+        "PARNT",
+        "PAUNT",
+        "PAYOR",
+        "PC",
+        "PCOUSN",
+        "PEDC",
+        "PEDCARD",
+        "PEDE",
+        "PEDGI",
+        "PEDHEM",
+        "PEDHO",
+        "PEDICU",
+        "PEDID",
+        "PEDNEPH",
+        "PEDNICU",
+        "PEDRHEUM",
+        "PEDU",
+        "PGGRFTH",
+        "PGGRMTH",
+        "PGGRPRN",
+        "PGRFTH",
+        "PGRMTH",
+        "PGRPRN",
+        "PH",
+        "PHARM",
+        "PHU",
+        "PL",
+        "PLS",
+        "POD",
+        "POWATT",
+        "PRC",
+        "PREV",
+        "PRN",
+        "PRNFOST",
+        "PRNINLAW",
+        "PROCTO",
+        "PROFF",
+        "PROG",
+        "PROS",
+        "PSI",
+        "PSTUD",
+        "PSY",
+        "PSYCHF",
+        "PT",
+        "PTRES",
+        "PUNCLE",
+        "Q",
+        "R",
+        "RADDX",
+        "RADO",
+        "RC",
+        "RESPRSN",
+        "RETIREE",
+        "RETMIL",
+        "REVIEWER",
+        "RH",
+        "RHAT",
+        "RHEUM",
+        "RHII",
+        "RHMAD",
+        "RHPI",
+        "RHPIH",
+        "RHPIMS",
+        "RHPIVS",
+        "RHU",
+        "RHYAD",
+        "RNEU",
+        "ROOM",
+        "RTF",
+        "SCHOOL",
+        "SCN",
+        "SEE",
+        "SELF",
+        "SELFINS",
+        "SH",
+        "SIB",
+        "SIBINLAW",
+        "SIGOTHR",
+        "SIS",
+        "SISINLAW",
+        "SISLINLAW",
+        "SLEEP",
+        "SNF",
+        "SNIFF",
+        "SON",
+        "SONADOPT",
+        "SONC",
+        "SONFOST",
+        "SONINLAW",
+        "SPMED",
+        "SPON",
+        "SPOWATT",
+        "SPS",
+        "SPSE",
+        "STEP",
+        "STPBRO",
+        "STPCHLD",
+        "STPDAU",
+        "STPFTH",
+        "STPMTH",
+        "STPPRN",
+        "STPSIB",
+        "STPSIS",
+        "STPSON",
+        "STUD",
+        "SU",
+        "SUBSCR",
+        "SURF",
+        "TPA",
+        "TR",
+        "TRAVEL",
+        "TRB",
+        "TWIN",
+        "TWINBRO",
+        "TWINSIS",
+        "UMO",
+        "UNCLE",
+        "UPC",
+        "UPGRDER",
+        "URO",
+        "V",
+        "VALIDATOR",
+        "VET",
+        "VL",
+        "WARD",
+        "WIFE",
+        "WL",
+        "WND",
+        "WO",
+        "WORK",
+        "_AdministrativeContactRoleType",
+        "_AdministrativeLocationRoleType",
+        "_AffiliationRoleType",
+        "_AgentRoleType",
+        "_AssignedNonPersonLivingSubjectRoleType",
+        "_AssignedRoleType",
+        "_CertifiedEntityType",
+        "_CitizenRoleType",
+        "_ClaimantCoveredPartyRoleType",
+        "_ClinicalOrganizationRoleType",
+        "_CommissioningPartyRoleType",
+        "_ContactRoleType",
+        "_CoverageRoleType",
+        "_CoverageSponsorRoleType",
+        "_CoveredPartyRoleType",
+        "_DedicatedClinicalLocationRoleType",
+        "_DedicatedNonClinicalLocationRoleType",
+        "_DedicatedServiceDeliveryLocationRoleType",
+        "_DependentCoveredPartyRoleType",
+        "_DeviceOperatorType",
+        "_EmployeeRoleType",
+        "_HealthcareProviderRoleType",
+        "_IdentifiedEntityType",
+        "_IncidentalServiceDeliveryLocationRoleType",
+        "_IndividualInsuredPartyRoleType",
+        "_LicensedRoleType",
+        "_LivingSubjectProductionClass",
+        "_LocationIdentifiedEntityRoleCode",
+        "_MedicationGeneralizationRoleType",
+        "_MemberRoleType",
+        "_NDCRelatedDrugEntityType",
+        "_OrganizationPartRoleType",
+        "_PayorRoleType",
+        "_PersonalRelationshipRoleType",
+        "_PolicyOrProgramCoverageRoleType",
+        "_PractitionerCertifiedEntityType",
+        "_ProductProcessingOrganizationRoleType",
+        "_ProductSafetyReportPartyRoleType",
+        "_ProgramEligiblePartyRoleType",
+        "_QualifiedRoleType",
+        "_ResearchSubjectRoleBasis",
+        "_ServiceDeliveryLocationRoleType",
+        "_SpecimenRoleType",
+        "_SubscriberCoveredPartyRoleType",
+        "communityLaboratory",
+        "homeHealth",
+        "laboratory",
+        "pathologist",
+        "phlebotomist",
+        "subject",
+        "thirdParty"
+      ],
+      "label_differences": [],
+      "references": [
+        "personal-relationship-cz.extension[0].valueCanonical",
+        "v3-ServiceDeliveryLocationRoleType-cz.extension[0].valueCanonical"
+      ]
+    }
+  ],
+  "scopeDecisions": {
+    "excludedFromLanguagePack": [
+      "http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips",
+      "http://dicom.nema.org/resources/ontology/DCM"
+    ],
+    "decisionDate": "2026-12-13",
+    "note": "IPS and DICOM remain separately managed; this migration does not remove them from their current distribution."
+  },
+  "subsequentImport": {
+    "report": "docs/tx-translation-import.json",
+    "status": "five missing HL7 supplements imported into inputs; build pending; original entries retain the historical comparison"
+  }
+}

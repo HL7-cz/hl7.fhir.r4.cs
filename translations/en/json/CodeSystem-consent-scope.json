@@ -1,0 +1,47 @@
+{
+  "id" : "CodeSystem-consent-scope",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "adr",
+      "source" : "Advanced Care Directive",
+      "target" : "dříve vyslovené přání"
+    },
+    {
+      "id" : "adr@definition",
+      "source" : "Actions to be taken if they are no longer able to make decisions for themselves",
+      "target" : "Postupy, které mají být uplatněny, pokud osoba již nebude schopna sama o sobě rozhodovat."
+    },
+    {
+      "id" : "research",
+      "source" : "Research",
+      "target" : "souhlas s účastí ve výzkumu"
+    },
+    {
+      "id" : "research@definition",
+      "source" : "Consent to participate in research protocol and information sharing required",
+      "target" : "Souhlas s účastí ve výzkumu podle výzkumného protokolu a s požadovaným sdílením informací."
+    },
+    {
+      "id" : "patient-privacy",
+      "source" : "Privacy Consent",
+      "target" : "souhlas se zpracováním osobních údajů"
+    },
+    {
+      "id" : "patient-privacy@definition",
+      "source" : "Agreement to collect, access, use or disclose (share) information",
+      "target" : "Souhlas se shromažďováním osobních údajů, přístupem k nim, jejich použitím nebo předáním (sdílením)."
+    },
+    {
+      "id" : "treatment",
+      "source" : "Treatment",
+      "target" : "souhlas s léčbou"
+    },
+    {
+      "id" : "treatment@definition",
+      "source" : "Consent to undergo a specific treatment",
+      "target" : "Souhlas s podstoupením konkrétní léčby."
+    }]
+  }]
+}

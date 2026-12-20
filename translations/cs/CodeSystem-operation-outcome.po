@@ -1,3 +1,4 @@
+#. fhir:sourceCanonical: http://terminology.hl7.org/CodeSystem/operation-outcome|4.0.1
 msgid ""
 msgstr ""
 "Language: cs\n"
@@ -10,249 +11,249 @@ msgstr ""
 #: DELETE_MULTIPLE_MATCHES
 msgctxt "DELETE_MULTIPLE_MATCHES"
 msgid "Error: Multiple matches exist for the conditional delete"
-msgstr ""
+msgstr "Chyba: podmíněnému odstranění odpovídá více záznamů"
 
 #: MSG_AUTH_REQUIRED
 msgctxt "MSG_AUTH_REQUIRED"
 msgid "You must authenticate before you can use this service"
-msgstr ""
+msgstr "Před použitím této služby se musíte autentizovat"
 
 #: MSG_BAD_FORMAT
 msgctxt "MSG_BAD_FORMAT"
 msgid "Bad Syntax: \"%s\" must be a %s'"
-msgstr ""
+msgstr "Chybná syntaxe: „%s“ musí být typu %s"
 
 #: MSG_BAD_SYNTAX
 msgctxt "MSG_BAD_SYNTAX"
 msgid "Bad Syntax in %s"
-msgstr ""
+msgstr "Chybná syntaxe v %s"
 
 #: MSG_CANT_PARSE_CONTENT
 msgctxt "MSG_CANT_PARSE_CONTENT"
 msgid "Unable to parse feed (entry content type = \"%s\")"
-msgstr ""
+msgstr "Nelze zpracovat datový kanál (typ obsahu položky = „%s“)"
 
 #: MSG_CANT_PARSE_ROOT
 msgctxt "MSG_CANT_PARSE_ROOT"
 msgid "Unable to parse feed (root element name = \"%s\")"
-msgstr ""
+msgstr "Nelze zpracovat datový kanál (název kořenového elementu = „%s“)"
 
 #: MSG_CREATED
 msgctxt "MSG_CREATED"
 msgid "New resource created"
-msgstr ""
+msgstr "Byl vytvořen nový zdroj"
 
 #: MSG_DATE_FORMAT
 msgctxt "MSG_DATE_FORMAT"
 msgid "The Date value %s is not in the correct format (Xml Date Format required)"
-msgstr ""
+msgstr "Hodnota data %s nemá správný formát (je požadován formát data XML)"
 
 #: MSG_DELETED
 msgctxt "MSG_DELETED"
 msgid "This resource has been deleted"
-msgstr ""
+msgstr "Tento zdroj byl odstraněn"
 
 #: MSG_DELETED_DONE
 msgctxt "MSG_DELETED_DONE"
 msgid "Resource deleted"
-msgstr ""
+msgstr "Zdroj byl odstraněn"
 
 #: MSG_DELETED_ID
 msgctxt "MSG_DELETED_ID"
 msgid "The resource \"%s\" has been deleted"
-msgstr ""
+msgstr "Zdroj „%s“ byl odstraněn"
 
 #: MSG_DUPLICATE_ID
 msgctxt "MSG_DUPLICATE_ID"
 msgid "Duplicate Id %s for resource type %s"
-msgstr ""
+msgstr "Duplicitní identifikátor %s pro typ zdroje %s"
 
 #: MSG_ERROR_PARSING
 msgctxt "MSG_ERROR_PARSING"
 msgid "Error parsing resource Xml (%s)"
-msgstr ""
+msgstr "Chyba při zpracování XML zdroje (%s)"
 
 #: MSG_ID_INVALID
 msgctxt "MSG_ID_INVALID"
 msgid "Id \"%s\" has an invalid character \"%s\""
-msgstr ""
+msgstr "Identifikátor „%s“ obsahuje neplatný znak „%s“"
 
 #: MSG_ID_TOO_LONG
 msgctxt "MSG_ID_TOO_LONG"
 msgid "Id \"%s\" too long (length limit 36)"
-msgstr ""
+msgstr "Identifikátor „%s“ je příliš dlouhý (nejvýše 36 znaků)"
 
 #: MSG_INVALID_ID
 msgctxt "MSG_INVALID_ID"
 msgid "Id not accepted"
-msgstr ""
+msgstr "Identifikátor nebyl přijat"
 
 #: MSG_JSON_OBJECT
 msgctxt "MSG_JSON_OBJECT"
 msgid "Json Source for a resource should start with an object"
-msgstr ""
+msgstr "Reprezentace zdroje v JSON musí začínat objektem"
 
 #: MSG_LOCAL_FAIL
 msgctxt "MSG_LOCAL_FAIL"
 msgid "Unable to resolve local reference to resource %s"
-msgstr ""
+msgstr "Nelze vyřešit lokální odkaz na zdroj %s"
 
 #: MSG_NO_EXIST
 msgctxt "MSG_NO_EXIST"
 msgid "Resource Id \"%s\" does not exist"
-msgstr ""
+msgstr "Zdroj s identifikátorem „%s“ neexistuje"
 
 #: MSG_NO_MATCH
 msgctxt "MSG_NO_MATCH"
 msgid "No Resource found matching the query \"%s\""
-msgstr ""
+msgstr "Dotazu „%s“ neodpovídá žádný zdroj"
 
 #: MSG_NO_MODULE
 msgctxt "MSG_NO_MODULE"
 msgid "No module could be found to handle the request \"%s\""
-msgstr ""
+msgstr "Nebyl nalezen modul pro zpracování požadavku „%s“"
 
 #: MSG_NO_SUMMARY
 msgctxt "MSG_NO_SUMMARY"
 msgid "No Summary for this resource"
-msgstr ""
+msgstr "Pro tento zdroj není k dispozici souhrn"
 
 #: MSG_OP_NOT_ALLOWED
 msgctxt "MSG_OP_NOT_ALLOWED"
 msgid "Operation %s not allowed for resource %s (due to local configuration)"
-msgstr ""
+msgstr "Operace %s není pro zdroj %s povolena kvůli místní konfiguraci"
 
 #: MSG_PARAM_CHAINED
 msgctxt "MSG_PARAM_CHAINED"
 msgid "Unknown chained parameter name \"%s\""
-msgstr ""
+msgstr "Neznámý název řetězeného parametru „%s“"
 
 #: MSG_PARAM_INVALID
 msgctxt "MSG_PARAM_INVALID"
 msgid "Parameter \"%s\" content is invalid"
-msgstr ""
+msgstr "Obsah parametru „%s“ je neplatný"
 
 #: MSG_PARAM_MODIFIER_INVALID
 msgctxt "MSG_PARAM_MODIFIER_INVALID"
 msgid "Parameter \"%s\" modifier is invalid"
-msgstr ""
+msgstr "Modifikátor parametru „%s“ je neplatný"
 
 #: MSG_PARAM_NO_REPEAT
 msgctxt "MSG_PARAM_NO_REPEAT"
 msgid "Parameter \"%s\" is not allowed to repeat"
-msgstr ""
+msgstr "Parametr „%s“ se nesmí opakovat"
 
 #: MSG_PARAM_UNKNOWN
 msgctxt "MSG_PARAM_UNKNOWN"
 msgid "Parameter \"%s\" not understood"
-msgstr ""
+msgstr "Parametr „%s“ nebyl rozpoznán"
 
 #: MSG_RESOURCE_EXAMPLE_PROTECTED
 msgctxt "MSG_RESOURCE_EXAMPLE_PROTECTED"
 msgid "Resources with identity \"example\" cannot be deleted (for testing/training purposes)"
-msgstr ""
+msgstr "Zdroje s identifikátorem „example“ nelze odstranit (slouží k testování nebo školení)"
 
 #: MSG_RESOURCE_ID_FAIL
 msgctxt "MSG_RESOURCE_ID_FAIL"
 msgid "unable to allocate resource id"
-msgstr ""
+msgstr "Nelze přidělit identifikátor zdroje"
 
 #: MSG_RESOURCE_ID_MISMATCH
 msgctxt "MSG_RESOURCE_ID_MISMATCH"
 msgid "Resource Id Mismatch"
-msgstr ""
+msgstr "Neshoda identifikátoru zdroje"
 
 #: MSG_RESOURCE_ID_MISSING
 msgctxt "MSG_RESOURCE_ID_MISSING"
 msgid "Resource Id Missing"
-msgstr ""
+msgstr "Chybí identifikátor zdroje"
 
 #: MSG_RESOURCE_NOT_ALLOWED
 msgctxt "MSG_RESOURCE_NOT_ALLOWED"
 msgid "Not allowed to submit a resource for this operation"
-msgstr ""
+msgstr "Pro tuto operaci není povoleno odeslat zdroj"
 
 #: MSG_RESOURCE_REQUIRED
 msgctxt "MSG_RESOURCE_REQUIRED"
 msgid "A resource is required"
-msgstr ""
+msgstr "Je vyžadován zdroj"
 
 #: MSG_RESOURCE_TYPE_MISMATCH
 msgctxt "MSG_RESOURCE_TYPE_MISMATCH"
 msgid "Resource Type Mismatch"
-msgstr ""
+msgstr "Neshoda typu zdroje"
 
 #: MSG_SORT_UNKNOWN
 msgctxt "MSG_SORT_UNKNOWN"
 msgid "Unknown sort parameter name \"%s\""
-msgstr ""
+msgstr "Neznámý název parametru řazení „%s“"
 
 #: MSG_TRANSACTION_DUPLICATE_ID
 msgctxt "MSG_TRANSACTION_DUPLICATE_ID"
 msgid "Duplicate Identifier in transaction: %s"
-msgstr ""
+msgstr "Duplicitní identifikátor v transakci: %s"
 
 #: MSG_TRANSACTION_MISSING_ID
 msgctxt "MSG_TRANSACTION_MISSING_ID"
 msgid "Missing Identifier in transaction - an entry.id must be provided"
-msgstr ""
+msgstr "V transakci chybí identifikátor; musí být uvedeno entry.id"
 
 #: MSG_UNHANDLED_NODE_TYPE
 msgctxt "MSG_UNHANDLED_NODE_TYPE"
 msgid "Unhandled xml node type \"%s\""
-msgstr ""
+msgstr "Nepodporovaný typ uzlu XML „%s“"
 
 #: MSG_UNKNOWN_CONTENT
 msgctxt "MSG_UNKNOWN_CONTENT"
 msgid "Unknown Content (%s) at %s"
-msgstr ""
+msgstr "Neznámý obsah (%s) v %s"
 
 #: MSG_UNKNOWN_OPERATION
 msgctxt "MSG_UNKNOWN_OPERATION"
 msgid "unknown FHIR http operation"
-msgstr ""
+msgstr "Neznámá HTTP operace FHIR"
 
 #: MSG_UNKNOWN_TYPE
 msgctxt "MSG_UNKNOWN_TYPE"
 msgid "Resource Type \"%s\" not recognised"
-msgstr ""
+msgstr "Typ zdroje „%s“ nebyl rozpoznán"
 
 #: MSG_UPDATED
 msgctxt "MSG_UPDATED"
 msgid "existing resource updated"
-msgstr ""
+msgstr "Existující zdroj byl aktualizován"
 
 #: MSG_VERSION_AWARE
 msgctxt "MSG_VERSION_AWARE"
 msgid "Version aware updates are required for this resource"
-msgstr ""
+msgstr "Pro tento zdroj jsou vyžadovány aktualizace zohledňující verzi"
 
 #: MSG_VERSION_AWARE_CONFLICT
 msgctxt "MSG_VERSION_AWARE_CONFLICT"
 msgid "Update Conflict (server current version = \"%s\", client version referenced = \"%s\")"
-msgstr ""
+msgstr "Konflikt při aktualizaci (aktuální verze na serveru = „%s“, verze odkazovaná klientem = „%s“)"
 
 #: MSG_VERSION_AWARE_URL
 msgctxt "MSG_VERSION_AWARE_URL"
 msgid "Version specific URL not recognised"
-msgstr ""
+msgstr "URL odkazující na konkrétní verzi nebyla rozpoznána"
 
 #: MSG_WRONG_NS
 msgctxt "MSG_WRONG_NS"
 msgid "This does not appear to be a FHIR element or resource (wrong namespace \"%s\")"
-msgstr ""
+msgstr "Toto zřejmě není element ani zdroj FHIR (nesprávný jmenný prostor „%s“)"
 
 #: SEARCH_MULTIPLE
 msgctxt "SEARCH_MULTIPLE"
 msgid "Error: Multiple matches exist for %s search parameters \"%s\""
-msgstr ""
+msgstr "Chyba: vyhledávacím parametrům %s „%s“ odpovídá více záznamů"
 
 #: SEARCH_NONE
 msgctxt "SEARCH_NONE"
 msgid "Error: no processable search found for %s search parameters \"%s\""
-msgstr ""
+msgstr "Chyba: pro vyhledávací parametry %s „%s“ nebylo nalezeno žádné zpracovatelné vyhledávání"
 
 #: UPDATE_MULTIPLE_MATCHES
 msgctxt "UPDATE_MULTIPLE_MATCHES"
 msgid "Error: Multiple matches exist for the conditional update"
-msgstr ""
+msgstr "Chyba: podmíněné aktualizaci odpovídá více záznamů"

@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-care-team-status" original="Resource CodeSystem-care-team-status" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-care-team-status" resname="proposed">
+        <source>Proposed</source>
+        <target>navržený</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="proposed@definition">
+        <source>The care team has been drafted and proposed, but not yet participating in the coordination and delivery of patient care.</source>
+        <target>Byl připraven návrh týmu péče, ale tým se dosud nepodílí na koordinaci a poskytování péče o pacienta.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="active">
+        <source>Active</source>
+        <target>aktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="active@definition">
+        <source>The care team is currently participating in the coordination and delivery of care.</source>
+        <target>Tým péče se právě podílí na koordinaci a poskytování péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="suspended">
+        <source>Suspended</source>
+        <target>činnost pozastavena</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="suspended@definition">
+        <source>The care team is temporarily on hold or suspended and not participating in the coordination and delivery of care.</source>
+        <target>Činnost týmu péče je dočasně pozastavena a tým se nepodílí na koordinaci a poskytování péče.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="inactive">
+        <source>Inactive</source>
+        <target>neaktivní</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="inactive@definition">
+        <source>The care team was, but is no longer, participating in the coordination and delivery of care.</source>
+        <target>Tým péče se dříve podílel na koordinaci a poskytování péče, ale již se na nich nepodílí.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="entered-in-error">
+        <source>Entered in Error</source>
+        <target>zadáno chybně</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-care-team-status" resname="entered-in-error@definition">
+        <source>The care team should have never existed.</source>
+        <target>Záznam o tomto týmu péče neměl vůbec vzniknout.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

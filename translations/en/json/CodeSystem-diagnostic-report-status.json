@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-diagnostic-report-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "registered",
+      "source" : "Registered",
+      "target" : "registrovaný"
+    },
+    {
+      "id" : "registered@definition",
+      "source" : "The existence of the report is registered, but there is nothing yet available.",
+      "target" : "Existence zprávy je evidována, ale její obsah zatím není k dispozici."
+    },
+    {
+      "id" : "partial",
+      "source" : "Partial",
+      "target" : "částečný"
+    },
+    {
+      "id" : "partial@definition",
+      "source" : "This is a partial (e.g. initial, interim or preliminary) report: data in the report may be incomplete or unverified.",
+      "target" : "Částečná zpráva (např. počáteční, průběžná nebo předběžná). Údaje ve zprávě mohou být neúplné nebo neověřené."
+    },
+    {
+      "id" : "preliminary",
+      "source" : "Preliminary",
+      "target" : "předběžný"
+    },
+    {
+      "id" : "preliminary@definition",
+      "source" : "Verified early results are available, but not all  results are final.",
+      "target" : "Jsou k dispozici ověřené počáteční výsledky, ale ne všechny výsledky jsou konečné."
+    },
+    {
+      "id" : "final",
+      "source" : "Final",
+      "target" : "konečný"
+    },
+    {
+      "id" : "final@definition",
+      "source" : "The report is complete and verified by an authorized person.",
+      "target" : "Zpráva je úplná a ověřená oprávněnou osobou."
+    },
+    {
+      "id" : "amended",
+      "source" : "Amended",
+      "target" : "upravený"
+    },
+    {
+      "id" : "amended@definition",
+      "source" : "Subsequent to being final, the report has been modified.  This includes any change in the results, diagnosis, narrative text, or other content of a report that has been issued.",
+      "target" : "Po vydání ve stavu „konečný“ byla zpráva upravena. Tento stav zahrnuje jakoukoli změnu výsledků, diagnózy, souvislého textu nebo jiného obsahu vydané zprávy."
+    },
+    {
+      "id" : "corrected",
+      "source" : "Corrected",
+      "target" : "opravený"
+    },
+    {
+      "id" : "corrected@definition",
+      "source" : "Subsequent to being final, the report has been modified  to correct an error in the report or referenced results.",
+      "target" : "Po vydání ve stavu „konečný“ byla zpráva upravena za účelem opravy chyby ve zprávě nebo v odkazovaných výsledcích."
+    },
+    {
+      "id" : "appended",
+      "source" : "Appended",
+      "target" : "doplněný"
+    },
+    {
+      "id" : "appended@definition",
+      "source" : "Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged.",
+      "target" : "Po vydání ve stavu „konečný“ byla zpráva doplněna o nový obsah. Původní obsah zůstává beze změny."
+    },
+    {
+      "id" : "cancelled",
+      "source" : "Cancelled",
+      "target" : "zrušený"
+    },
+    {
+      "id" : "cancelled@definition",
+      "source" : "The report is unavailable because the measurement was not started or not completed (also sometimes called \"aborted\").",
+      "target" : "Zpráva není k dispozici, protože měření nebylo zahájeno nebo nebylo dokončeno (někdy též označováno jako „přerušené“)."
+    },
+    {
+      "id" : "entered-in-error",
+      "source" : "Entered in Error",
+      "target" : "zadáno chybně"
+    },
+    {
+      "id" : "entered-in-error@definition",
+      "source" : "The report has been withdrawn following a previous final release.  This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be \"cancelled\" rather than \"entered-in-error\".).",
+      "target" : "Zpráva byla po předchozím vydání ve stavu „konečný“ stažena. Tento elektronický záznam neměl vůbec vzniknout, přesto je možné, že na jeho základě byla učiněna rozhodnutí v reálné praxi. (Pokud již byly související úkony skutečně provedeny, má být použit stav „zrušený“ místo „zadáno chybně“.)"
+    },
+    {
+      "id" : "unknown",
+      "source" : "Unknown",
+      "target" : "neznámý"
+    },
+    {
+      "id" : "unknown@definition",
+      "source" : "The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for \"other\" - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.",
+      "target" : "Systém, který záznam vytvořil, nebo zdrojový systém neví, který ze stavů se na toto pozorování aktuálně vztahuje. Poznámka: Tento koncept se nesmí používat ve významu „jiný“. Předpokládá se, že platí některý z uvedených stavů, ale systém, který záznam vytvořil, nebo zdrojový systém neví který."
+    }]
+  }]
+}

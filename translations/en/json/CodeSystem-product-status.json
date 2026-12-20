@@ -1,0 +1,27 @@
+{
+  "id" : "CodeSystem-product-status",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "available",
+      "source" : "Available",
+      "target" : "dostupný"
+    },
+    {
+      "id" : "available@definition",
+      "source" : "Product is currently available for use.",
+      "target" : "Produkt je aktuálně dostupný k použití."
+    },
+    {
+      "id" : "unavailable",
+      "source" : "Unavailable",
+      "target" : "nedostupný"
+    },
+    {
+      "id" : "unavailable@definition",
+      "source" : "Product is not currently available for use.",
+      "target" : "Produkt aktuálně není dostupný k použití."
+    }]
+  }]
+}

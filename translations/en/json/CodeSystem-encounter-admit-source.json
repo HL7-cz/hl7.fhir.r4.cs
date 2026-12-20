@@ -1,0 +1,107 @@
+{
+  "id" : "CodeSystem-encounter-admit-source",
+  "baseLang" : "cs",
+  "languages" : [{
+    "targetLang" : "en",
+    "entries" : [{
+      "id" : "hosp-trans",
+      "source" : "Transferred from other hospital",
+      "target" : "předán z jiné nemocnice"
+    },
+    {
+      "id" : "hosp-trans@definition",
+      "source" : "The Patient has been transferred from another hospital for this encounter.",
+      "target" : "Pacient byl pro tuto událost předán/přeložen z jiné nemocnice."
+    },
+    {
+      "id" : "emd",
+      "source" : "From accident/emergency department",
+      "target" : "z oddělení urgentní péče"
+    },
+    {
+      "id" : "emd@definition",
+      "source" : "The patient has been transferred from the emergency department within the hospital. This is typically used in the transition to an inpatient encounter",
+      "target" : "Pacient byl předán z oddělení urgentního příjmu v rámci této nemocnice. K tomuto postupu se obvykle přistupuje při převodu pacienta na lůžkové oddělení."
+    },
+    {
+      "id" : "outp",
+      "source" : "From outpatient department",
+      "target" : "z ambulance"
+    },
+    {
+      "id" : "outp@definition",
+      "source" : "The patient has been transferred from an outpatient department within the hospital.",
+      "target" : "Pacient byl předán z ambulantního oddělení této nemocnice."
+    },
+    {
+      "id" : "born",
+      "source" : "Born in hospital",
+      "target" : "narozen v nemocnici"
+    },
+    {
+      "id" : "born@definition",
+      "source" : "The patient is a newborn and the encounter will track the baby related activities (as opposed to the Mothers encounter - that may be associated using the newborn encounters partof property)",
+      "target" : "Pacientem je novorozenec a v rámci této události budou zaznamenávány činnosti související s dítětem (na rozdíl od události „Matka“, kterou lze propojit pomocí vlastnosti partOf „události novorozence“)."
+    },
+    {
+      "id" : "gp",
+      "source" : "General Practitioner referral",
+      "target" : "doporučení od praktického lékaře"
+    },
+    {
+      "id" : "gp@definition",
+      "source" : "The patient has been admitted due to a referred from a General Practitioner.",
+      "target" : "Pacient byl přijat na základě doporučení praktického lékaře."
+    },
+    {
+      "id" : "mp",
+      "source" : "Medical Practitioner/physician referral",
+      "target" : "doporučení od specialisty"
+    },
+    {
+      "id" : "mp@definition",
+      "source" : "The patient has been admitted due to a referred from a Specialist (as opposed to a General Practitioner).",
+      "target" : "Pacient byl přijat na základě doporučení od specialisty (nikoli od praktického lékaře)."
+    },
+    {
+      "id" : "nursing",
+      "source" : "From nursing home",
+      "target" : "předán ze zařízení ošetřovatelské péče"
+    },
+    {
+      "id" : "nursing@definition",
+      "source" : "The patient has been transferred from a nursing home.",
+      "target" : "Pacient byl předán ze zařízení ošetřovatelské péče či s pečovatelskou službou."
+    },
+    {
+      "id" : "psych",
+      "source" : "From psychiatric hospital",
+      "target" : "z psychiatrické nemocnice"
+    },
+    {
+      "id" : "psych@definition",
+      "source" : "The patient has been transferred from a psychiatric facility.",
+      "target" : "Pacient byl převezen z psychiatrického zařízení."
+    },
+    {
+      "id" : "rehab",
+      "source" : "From rehabilitation facility",
+      "target" : "z rehabilitační péče"
+    },
+    {
+      "id" : "rehab@definition",
+      "source" : "The patient has been transferred from a rehabilitation facility or clinic.",
+      "target" : "Pacient byl předán z rehabilitačního zařízení nebo kliniky."
+    },
+    {
+      "id" : "other",
+      "source" : "Other",
+      "target" : "jiný"
+    },
+    {
+      "id" : "other@definition",
+      "source" : "The patient has been admitted from a source otherwise not specified here.",
+      "target" : "Pacient byl přijat ze zdroje, který zde není blíže určen."
+    }]
+  }]
+}

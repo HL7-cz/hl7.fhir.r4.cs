@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="cs" target-language="en" id="CodeSystem-payeetype" original="Resource CodeSystem-payeetype" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="CodeSystem-payeetype" resname="subscriber">
+        <source>Subscriber</source>
+        <target>pojistník</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="subscriber@definition">
+        <source>The subscriber (policy holder) will be reimbursed.</source>
+        <target>Náhrada bude vyplacena pojistníkovi.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="provider">
+        <source>Provider</source>
+        <target>poskytovatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="provider@definition">
+        <source>Any benefit payable will be paid to the provider (Assignment of Benefit).</source>
+        <target>Veškeré splatné pojistné plnění bude vyplaceno poskytovateli na základě postoupení nároku na plnění.</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="other">
+        <source>Provider</source>
+        <target>poskytovatel</target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-payeetype" resname="other@definition">
+        <source>Any benefit payable will be paid to a third party such as a guarrantor.</source>
+        <target>Veškeré splatné pojistné plnění bude vyplaceno třetí straně, například ručiteli úhrady.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
